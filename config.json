@@ -1,0 +1,10 @@
+{
+  "mots_cles": [],
+  "mots_exclus": [],
+  "lieux": [],
+  "categories": [],
+  "ignorer_annulations": false,
+  "envoyer_pdf": true,
+  "max_par_execution": 60,
+  "heures_premier_lancement": 24
+}
