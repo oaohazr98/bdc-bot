@@ -1,0 +1,598 @@
+"""Bot qui collecte les nouveaux bons de commande (avis d'achat) du Portail
+Marocain des Marchés Publics, lit leurs PDF (OCR si scannés), extrait les
+conditions et envoie le tout sur Telegram.
+
+Usage :
+    python bdc_bot.py            # exécution normale
+    python bdc_bot.py --dry-run  # n'envoie rien, écrit les messages dans out/
+
+Variables d'environnement :
+    TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID  (sans elles : mode dry-run)
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import io
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import zipfile
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+from bs4 import BeautifulSoup
+
+BASE = "https://www.marchespublics.gov.ma"
+LIST_URL = BASE + "/bdc/entreprise/consultation/"
+ROOT = Path(__file__).resolve().parent
+STATE_FILE = ROOT / "data" / "seen.json"
+CONFIG_FILE = ROOT / "config.json"
+OUT_DIR = ROOT / "out"
+MAROC_TZ = timezone(timedelta(hours=1))  # heure du Maroc (hors Ramadan)
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept-Language": "fr-FR,fr;q=0.9",
+}
+
+# Mots qui signalent une condition dans le PDF (comparés sans accents, en minuscules)
+CONDITION_KEYWORDS = [
+    "delai", "lieu d", "lieu de livraison", "date limite", "date et heure", "heure limite",
+    "caution", "garantie", "piece", "attestation", "dossier", "echantillon", "visite",
+    "paiement", "reglement", "livraison", "depot", "depose", "plis", "devis",
+    "condition", "exige", "obligatoire", "certificat", "fiche technique", "catalogue",
+    "prospectus", "penalit", "validite", "ttc", "hors taxe", "estimation", "montant",
+    "registre de commerce", "cnss", "patente", "reception", "agrement",
+    "qualification", "classification", "marque", "origine", "norme", "installation",
+    "formation", "maintenance", "service apres", "remise", "offre", "ecartement", "rejet",
+]
+
+
+# --------------------------------------------------------------------------- utils
+def log(*a):
+    print(*a, flush=True)
+
+
+def norm(s: str) -> str:
+    """minuscules sans accents, pour comparer des mots-clés."""
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+def clean(s: str | None) -> str:
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def esc(s: str) -> str:
+    return html.escape(s or "", quote=False)
+
+
+class Http:
+    def __init__(self):
+        self.s = requests.Session()
+        self.s.headers.update(HEADERS)
+
+    def get(self, url, **kw):
+        last = None
+        for attempt in range(4):
+            try:
+                r = self.s.get(url, timeout=kw.pop("timeout", 60), **kw)
+                if r.status_code == 200:
+                    return r
+                last = f"HTTP {r.status_code}"
+            except requests.RequestException as e:
+                last = str(e)
+            time.sleep(3 * (attempt + 1))
+        raise RuntimeError(f"Echec GET {url}: {last}")
+
+
+# --------------------------------------------------------------------------- model
+@dataclass
+class Card:
+    id: int
+    ref: str
+    titre: str
+    acheteur: str
+    lieu: str
+    cloture: str
+    annule: bool
+
+
+@dataclass
+class Detail:
+    id: int
+    ref: str = ""
+    objet: str = ""
+    acheteur: str = ""
+    mise_en_ligne: str = ""
+    date_limite: str = ""
+    lieu: str = ""
+    categorie: str = ""
+    nature: str = ""
+    annule: bool = False
+    articles: list[dict] = field(default_factory=list)
+    pieces: list[tuple[str, str]] = field(default_factory=list)  # (nom, url)
+
+    @property
+    def url(self):
+        return f"{LIST_URL}show/{self.id}"
+
+
+# --------------------------------------------------------------------------- scraping
+def parse_list_page(html_text: str) -> list[Card]:
+    soup = BeautifulSoup(html_text, "html.parser")
+    cards = []
+    for art in soup.select("article.bdc-card"):
+        a = art.select_one("a.bdc-card__title")
+        if not a:
+            continue
+        m = re.search(r"/show/(\d+)", a.get("href", ""))
+        if not m:
+            continue
+        meta = art.select(".bdc-card__meta span")
+        side = " ".join(clean(x.get_text()) for x in art.select(".bdc-card__side span")[1:])
+        badges = " ".join(clean(b.get_text()) for b in art.select(".badge"))
+        cards.append(Card(
+            id=int(m.group(1)),
+            ref=clean(art.select_one(".bdc-card__ref").get_text()) if art.select_one(".bdc-card__ref") else "",
+            titre=clean(a.get_text()),
+            acheteur=clean(meta[0].get_text()) if meta else "",
+            lieu=clean(meta[1].get_text()) if len(meta) > 1 else "",
+            cloture=side,
+            annule="annul" in norm(badges),
+        ))
+    return cards
+
+
+def list_all_cards(http: Http, max_pages: int = 100) -> list[Card]:
+    """Parcourt toutes les pages de la liste des avis d'achat en cours."""
+    by_id: dict[int, Card] = {}
+    for page in range(1, max_pages + 1):
+        r = http.get(LIST_URL, params={"page": page, "search_consultation_entreprise[pageSize]": 50})
+        cards = parse_list_page(r.text)
+        new = [c for c in cards if c.id not in by_id]
+        for c in new:
+            by_id[c.id] = c
+        log(f"  page {page}: {len(cards)} avis")
+        if not new or f"page={page + 1}" not in r.text:
+            break
+        time.sleep(0.7)
+    return sorted(by_id.values(), key=lambda c: c.id)
+
+
+def _field(soup: BeautifulSoup, label: str) -> str:
+    for span in soup.find_all("span"):
+        if norm(clean(span.get_text())) == norm(label):
+            nxt = span.find_next_sibling("span")
+            if nxt:
+                return clean(nxt.get("data-bs-title") or nxt.get_text())
+    return ""
+
+
+def fetch_detail(http: Http, bdc_id: int) -> Detail:
+    r = http.get(f"{LIST_URL}show/{bdc_id}")
+    soup = BeautifulSoup(r.text, "html.parser")
+    d = Detail(id=bdc_id)
+    h4 = soup.find("h4", string=re.compile(r"^\s*#"))
+    d.ref = clean(h4.get_text()).lstrip("#") if h4 else ""
+    obj = soup.select_one(".bdc-objet")
+    d.objet = clean(obj.get_text()) if obj else ""
+    d.acheteur = _field(soup, "Acheteur public")
+    d.mise_en_ligne = _field(soup, "Date mise en ligne")
+    d.date_limite = _field(soup, "Date limite de réception des devis")
+    d.lieu = _field(soup, "Lieu d'exécution")
+    d.categorie = _field(soup, "Catégorie principale")
+    d.nature = _field(soup, "Nature de prestation")
+    d.annule = bool(soup.find(class_="badge", string=re.compile("annul", re.I))) or "annulation" in norm(d.objet)
+
+    for a in soup.select('a[href*="/consultation/download/"]'):
+        d.pieces.append((clean(a.get_text()) or "piece.pdf", BASE + a["href"] if a["href"].startswith("/") else a["href"]))
+
+    for item in soup.select(".accordion-item"):
+        btn = item.select_one(".accordion-button")
+        if not btn:
+            continue
+        num = btn.select_one("span")
+        numtxt = clean(num.get_text()) if num else ""
+        name = clean(btn.get_text()).removeprefix(numtxt).strip()
+        art = {"num": numtxt, "designation": name}
+        spec = item.select_one(".text-gray .text-black")
+        art["specs"] = clean(spec.get_text()) if spec else ""
+        for row in item.select(".content__article__miniCard > div"):
+            k = row.find("span")
+            v = row.select_one(".content__article--subMiniCard")
+            if k and v:
+                art[clean(k.get_text())] = clean(v.get_text())
+        d.articles.append(art)
+    return d
+
+
+# --------------------------------------------------------------------------- PDF / OCR
+_ocr_engine = None
+
+
+def _ocr():
+    global _ocr_engine
+    if _ocr_engine is None:
+        from rapidocr_onnxruntime import RapidOCR
+        _ocr_engine = RapidOCR()
+    return _ocr_engine
+
+
+def _ocr_page_lines(page) -> list[str]:
+    import numpy as np
+    import pymupdf
+
+    # ~200 dpi, mais jamais plus de 2400 px de côté (sinon l'OCR plante sur les gros scans)
+    side = max(page.rect.width, page.rect.height) or 842
+    zoom = min(200 / 72, 2400 / side)
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), alpha=False)
+    img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.h, pix.w, pix.n)[:, :, :3]
+    result, _ = _ocr()(img)
+    if not result:
+        return []
+    boxes = []
+    for box, text, _conf in result:
+        ys = [p[1] for p in box]
+        boxes.append((min(ys), max(ys), box[0][0], text))
+    boxes.sort()
+    # regroupe les morceaux qui sont sur la même ligne visuelle
+    lines, cur, centers = [], [], []
+    for top, bottom, x, text in boxes:
+        if cur and top > sum(centers) / len(centers):
+            lines.append(" ".join(t for _, t in sorted(cur)))
+            cur, centers = [], []
+        cur.append((x, text))
+        centers.append((top + bottom) / 2)
+    if cur:
+        lines.append(" ".join(t for _, t in sorted(cur)))
+    return lines
+
+
+def pdf_text_lines(data: bytes, max_ocr_pages: int = 8) -> tuple[list[str], bool]:
+    """Renvoie les lignes du PDF, et True si l'OCR a été utilisé."""
+    import pymupdf
+
+    doc = pymupdf.open(stream=data, filetype="pdf")
+    lines, used_ocr = [], False
+    for i, page in enumerate(doc):
+        txt = page.get_text()
+        if len(txt.strip()) > 80:
+            lines += [clean(l) for l in txt.splitlines() if clean(l)]
+        elif i < max_ocr_pages:
+            used_ocr = True
+            try:
+                lines += [clean(l) for l in _ocr_page_lines(page) if clean(l)]
+            except Exception as e:
+                log(f"    OCR page {i + 1} échouée : {e}")
+    return lines, used_ocr
+
+
+def expand_files(name: str, data: bytes, depth: int = 0) -> list[tuple[str, bytes]]:
+    """Ouvre les ZIP (parfois imbriqués) et renvoie les fichiers qu'ils contiennent."""
+    if data[:2] != b"PK" or depth > 2 or name.lower().endswith((".docx", ".xlsx")):
+        return [(name, data)]
+    try:
+        z = zipfile.ZipFile(io.BytesIO(data))
+        names = z.namelist()
+        if "word/document.xml" in names or "xl/workbook.xml" in names:
+            return [(name, data)]  # c'est un docx / xlsx sans la bonne extension
+        out = []
+        for info in z.infolist():
+            if info.is_dir() or info.file_size > 60 * 1024 * 1024:
+                continue
+            member = info.filename.rsplit("/", 1)[-1]
+            out += expand_files(member, z.read(info), depth + 1)
+        return out or [(name, data)]
+    except zipfile.BadZipFile:
+        return [(name, data)]
+
+
+def docx_lines(data: bytes) -> list[str]:
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        xml = z.read("word/document.xml").decode("utf-8", "ignore")
+    paras = re.findall(r"<w:p[ >].*?</w:p>", xml, flags=re.S)
+    lines = [clean(html.unescape("".join(re.findall(r"<w:t[^>]*>(.*?)</w:t>", p, flags=re.S)))) for p in paras]
+    return [l for l in lines if l]
+
+
+def file_lines(name: str, data: bytes) -> tuple[list[str], bool]:
+    """Texte d'une pièce jointe (PDF, Word). Renvoie (lignes, ocr_utilisé)."""
+    if data.startswith(b"%PDF"):
+        return pdf_text_lines(data)
+    if data[:2] == b"PK":
+        try:
+            return docx_lines(data), False
+        except (KeyError, zipfile.BadZipFile):
+            return [], False
+    return [], False
+
+
+def extract_conditions(lines: list[str]) -> list[str]:
+    """Garde les phrases du PDF qui parlent de conditions (délai, caution, pièces...)."""
+    out, i = [], 0
+    keys = [norm(k) for k in CONDITION_KEYWORDS]
+    while i < len(lines):
+        ln = lines[i]
+        n = norm(ln)
+        if any(re.search(r"\b" + re.escape(k), n) for k in keys) and len(ln) > 12:
+            sentence = ln
+            j = i + 1
+            # recolle la suite si la phrase est coupée sur plusieurs lignes
+            while j < len(lines) and j - i <= 3 and not re.search(r"[.:;!?]\s*$", sentence):
+                nxt = lines[j]
+                if re.match(r"^(\d+[).-]|[-•*·])\s", nxt):
+                    break
+                sentence += " " + nxt
+                j += 1
+            sentence = re.sub(r"^[\s•·*-]+", "", sentence)
+            if sentence and sentence not in out:
+                out.append(sentence)
+            i = j
+        else:
+            i += 1
+    # retire le bla-bla juridique standard
+    skip = ("decret n", "relatif aux marches", "en application des dispositions")
+    return [s for s in out if not any(k in norm(s) for k in skip)][:25]
+
+
+# --------------------------------------------------------------------------- filtres
+def load_config() -> dict:
+    cfg = {
+        "mots_cles": [], "mots_exclus": [], "lieux": [], "categories": [],
+        "ignorer_annulations": False, "envoyer_pdf": True, "max_par_execution": 60,
+        "heures_premier_lancement": 24,
+    }
+    if CONFIG_FILE.exists():
+        cfg.update(json.loads(CONFIG_FILE.read_text(encoding="utf-8")))
+    return cfg
+
+
+def passes_filters(d: Detail, pdf_text: str, cfg: dict) -> tuple[bool, str]:
+    hay = norm(" ".join([d.objet, d.nature, d.categorie, d.acheteur, d.lieu, pdf_text,
+                         " ".join(a["designation"] for a in d.articles)]))
+    if cfg["ignorer_annulations"] and d.annule:
+        return False, "annulé"
+    if cfg["categories"] and not any(norm(c) in norm(d.categorie) for c in cfg["categories"]):
+        return False, "catégorie"
+    if cfg["lieux"] and not any(norm(l) in norm(d.lieu + " " + d.acheteur) for l in cfg["lieux"]):
+        return False, "lieu"
+    if any(norm(k) in hay for k in cfg["mots_exclus"]):
+        return False, "mot exclu"
+    if cfg["mots_cles"] and not any(norm(k) in hay for k in cfg["mots_cles"]):
+        return False, "aucun mot-clé"
+    return True, ""
+
+
+# --------------------------------------------------------------------------- message
+def build_message(d: Detail, conditions: list[str], used_ocr: bool, pdf_errors: list[str]) -> str:
+    head = "❌ <b>ANNULATION</b>" if d.annule else "🆕 <b>Nouveau bon de commande</b>"
+    parts = [
+        f"{head}  <code>#{esc(d.ref)}</code>",
+        f"<b>{esc(d.objet)}</b>",
+        "",
+        f"🏛 <b>Acheteur :</b> {esc(d.acheteur)}",
+        f"📍 <b>Lieu :</b> {esc(d.lieu)}",
+        f"🗂 <b>Catégorie :</b> {esc(d.categorie)}" + (f" — {esc(d.nature)}" if d.nature else ""),
+        f"📅 <b>Mise en ligne :</b> {esc(d.mise_en_ligne)}",
+        f"⏳ <b>Date limite devis :</b> {esc(d.date_limite)}",
+    ]
+    if d.articles:
+        parts += ["", f"📦 <b>Articles ({len(d.articles)}) :</b>"]
+        for a in d.articles[:30]:
+            qty = a.get("Quantité", "?")
+            unit = a.get("Unité de mesure", "")
+            line = f"• {esc(a['num'])} {esc(a['designation'])} — <b>{esc(qty)} {esc(unit)}</b>"
+            if a.get("specs") and norm(a["specs"]) not in ("-", "bonne qualite", ""):
+                specs = a["specs"] if len(a["specs"]) <= 700 else a["specs"][:700] + "…"
+                line += f"\n   <i>{esc(specs)}</i>"
+            g = a.get("Garanties exigées", "-")
+            if g and g != "-":
+                line += f"\n   Garantie : {esc(g)}"
+            parts.append(line)
+        if len(d.articles) > 30:
+            parts.append(f"… +{len(d.articles) - 30} articles (voir le site)")
+    if conditions:
+        src = " (lu par OCR, vérifiez sur le PDF)" if used_ocr else ""
+        parts += ["", f"📋 <b>Conditions trouvées dans le PDF{src} :</b>"]
+        parts += [f"• {esc(c)}" for c in conditions]
+    elif d.pieces:
+        parts += ["", "📋 Aucune condition détectée automatiquement, lisez le PDF joint."]
+    else:
+        parts += ["", "📋 Pas de pièce jointe sur le portail."]
+    if pdf_errors:
+        parts += ["⚠️ " + esc(e) for e in pdf_errors]
+    parts += ["", f'🔗 <a href="{d.url}">Voir sur le portail</a>']
+    return "\n".join(parts)
+
+
+def split_message(text: str, limit: int = 4000) -> list[str]:
+    chunks, cur = [], ""
+    for line in text.split("\n"):
+        if len(cur) + len(line) + 1 > limit and cur:
+            chunks.append(cur)
+            cur = ""
+        cur += (("\n" if cur else "") + line)[:limit]
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+# --------------------------------------------------------------------------- envoi
+class Sender:
+    def __init__(self, dry_run: bool):
+        self.token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+        self.chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+        self.dry = dry_run or not (self.token and self.chat)
+        if self.dry:
+            OUT_DIR.mkdir(exist_ok=True)
+            log("Mode dry-run : les messages sont écrits dans out/")
+
+    def _api(self, method, **kw):
+        url = f"https://api.telegram.org/bot{self.token}/{method}"
+        for attempt in range(5):
+            r = requests.post(url, timeout=120, **kw)
+            if r.status_code == 429:  # trop de messages, Telegram demande d'attendre
+                wait = r.json().get("parameters", {}).get("retry_after", 5)
+                time.sleep(wait + 1)
+                continue
+            if r.ok:
+                time.sleep(1.1)
+                return r.json()
+            raise RuntimeError(f"Telegram {method}: {r.status_code} {r.text[:300]}")
+        raise RuntimeError(f"Telegram {method}: trop de tentatives")
+
+    def text(self, msg: str, key: str):
+        if self.dry:
+            with open(OUT_DIR / f"{key}.txt", "a", encoding="utf-8") as f:
+                f.write(msg + "\n\n")
+            return
+        for chunk in split_message(msg):
+            self._api("sendMessage", data={"chat_id": self.chat, "text": chunk,
+                                           "parse_mode": "HTML", "disable_web_page_preview": "true"})
+
+    def document(self, name: str, data: bytes, caption: str, key: str):
+        if self.dry:
+            safe = re.sub(r"[^\w.-]+", "_", name)
+            (OUT_DIR / f"{key}_{safe}").write_bytes(data)
+            return
+        self._api("sendDocument", data={"chat_id": self.chat, "caption": caption[:1000]},
+                  files={"document": (name, data)})
+
+
+# --------------------------------------------------------------------------- état
+def load_state() -> dict | None:
+    if STATE_FILE.exists():
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    return None
+
+
+def save_state(state: dict):
+    STATE_FILE.parent.mkdir(exist_ok=True)
+    state["seen"] = sorted(set(state["seen"]))[-20000:]
+    state["derniere_execution"] = datetime.now(MAROC_TZ).strftime("%Y-%m-%d %H:%M")
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def parse_dt(s: str) -> datetime | None:
+    try:
+        return datetime.strptime(s.strip(), "%d/%m/%Y %H:%M").replace(tzinfo=MAROC_TZ)
+    except ValueError:
+        return None
+
+
+# --------------------------------------------------------------------------- main
+def process(http: Http, sender: Sender, d: Detail, cfg: dict) -> str:
+    pdfs, lines, used_ocr, errors = [], [], False, []
+    for name, url in d.pieces:
+        try:
+            raw = http.get(url, timeout=180).content
+        except Exception as e:
+            errors.append(f"Pièce « {name} » non téléchargée : {e}")
+            continue
+        for fname, data in expand_files(name, raw):
+            pdfs.append((fname, data))
+            try:
+                l, o = file_lines(fname, data)
+                lines += l
+                used_ocr |= o
+            except Exception as e:  # un fichier illisible ne doit pas bloquer les autres
+                errors.append(f"Fichier « {fname} » non lu : {e}")
+    ok, why = passes_filters(d, " ".join(lines), cfg)
+    if not ok:
+        return f"filtré ({why})"
+    conditions = extract_conditions(lines)
+    key = f"{d.id}"
+    sender.text(build_message(d, conditions, used_ocr, errors), key)
+    if cfg["envoyer_pdf"]:
+        for name, data in pdfs:
+            if len(data) < 49 * 1024 * 1024:
+                sender.document(name, data, f"#{d.ref} — {d.objet}", key)
+    return "envoyé"
+
+
+def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--limit", type=int, help="nombre max d'avis à envoyer")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    http = Http()
+    sender = Sender(args.dry_run)
+    limit = args.limit or cfg["max_par_execution"]
+    started = datetime.now(MAROC_TZ)
+
+    log("Lecture de la liste des avis d'achat…")
+    cards = list_all_cards(http)
+    log(f"{len(cards)} avis en cours sur le portail")
+    if not cards:
+        raise SystemExit("Aucun avis trouvé : le portail est peut-être fermé ou a changé.")
+
+    state = load_state()
+    first_run = state is None
+    if first_run:
+        # Premier lancement : on n'examine que les 60 avis les plus récents
+        # (les ID sont attribués dans l'ordre), le reste est marqué comme vu.
+        top = {c.id for c in sorted(cards, key=lambda c: -c.id)[:60]}
+        state = {"seen": [c.id for c in cards if c.id not in top]}
+        cutoff = started - timedelta(hours=cfg["heures_premier_lancement"])
+        log("Premier lancement : seuls les avis publiés depuis "
+            f"{cfg['heures_premier_lancement']} h seront envoyés")
+    else:
+        prev = state.get("debut_derniere_execution")
+        prev_dt = datetime.fromisoformat(prev) if prev else started - timedelta(hours=24)
+        # marge de 48 h : un avis peut apparaître dans la liste après sa date de mise en ligne
+        cutoff = prev_dt - timedelta(hours=48)
+    seen = set(state["seen"])
+    new_cards = sorted((c for c in cards if c.id not in seen), key=lambda c: -c.id)
+    log(f"{len(new_cards)} avis pas encore vus")
+
+    stats = {"envoyé": 0, "filtré": 0, "ancien": 0, "erreur": 0}
+    checked = 0
+    for c in new_cards:
+        if stats["envoyé"] >= limit or checked >= 500:
+            break
+        checked += 1
+        bid = c.id
+        try:
+            d = fetch_detail(http, bid)
+            dt = parse_dt(d.mise_en_ligne)
+            if dt and dt < cutoff:
+                # publié avant : il avait juste échappé à la liste la dernière fois
+                stats["ancien"] += 1
+                res = "ancien, ignoré"
+            else:
+                res = process(http, sender, d, cfg)
+                stats["envoyé" if res == "envoyé" else "filtré"] += 1
+                log(f"  #{bid} {d.ref} : {res}")
+            state["seen"].append(bid)
+            save_state(state)  # sauvegarde après chaque avis : rien n'est envoyé deux fois
+        except Exception as e:
+            stats["erreur"] += 1
+            fails = state.setdefault("echecs", {})
+            fails[str(bid)] = fails.get(str(bid), 0) + 1
+            log(f"  #{bid} ERREUR ({fails[str(bid)]}/3) : {e}")
+            if fails[str(bid)] >= 3:  # on abandonne après 3 essais
+                state["seen"].append(bid)
+                fails.pop(str(bid))
+            save_state(state)
+        time.sleep(0.4)
+
+    rest = len(new_cards) - checked
+    log(f"Terminé : {stats}" + (f", {rest} restent pour la prochaine exécution" if rest else ""))
+    state["debut_derniere_execution"] = started.isoformat()
+    save_state(state)
+
+
+if __name__ == "__main__":
+    main()
