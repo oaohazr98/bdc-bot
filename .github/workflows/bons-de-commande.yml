@@ -1,0 +1,48 @@
+name: Bons de commande
+
+on:
+  schedule:
+    # Heures en UTC. Maroc = UTC+1 -> 8h, 12h, 16h et 20h au Maroc
+    # (le portail est ouvert de 7h30 à minuit).
+    - cron: "0 7,11,15,19 * * *"
+  workflow_dispatch: {}   # bouton "Run workflow" pour lancer à la main
+
+permissions:
+  contents: write         # pour sauvegarder data/seen.json dans le dépôt
+
+concurrency:
+  group: bdc-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dépendances système (OpenCV)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libglib2.0-0
+
+      - name: Dépendances Python
+        run: pip install -r requirements.txt
+
+      - name: Collecter et envoyer les bons de commande
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bdc_bot.py
+
+      - name: Sauvegarder l'état (avis déjà envoyés)
+        if: always()
+        run: |
+          git config user.name "bdc-bot"
+          git config user.email "bdc-bot@users.noreply.github.com"
+          git add data/seen.json || true
+          git diff --cached --quiet || git commit -m "maj des avis déjà envoyés"
+          git push || (git pull --rebase && git push)
