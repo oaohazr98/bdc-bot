@@ -431,6 +431,16 @@ class Sender:
         self.token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
         self.chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
         self.dry = dry_run or not (self.token and self.chat)
+        if self.dry and os.environ.get("GITHUB_ACTIONS") == "true" and not dry_run:
+            missing = [n for n, v in (("TELEGRAM_BOT_TOKEN", self.token), ("TELEGRAM_CHAT_ID", self.chat)) if not v]
+            raise SystemExit(f"Secret(s) manquant(s) : {', '.join(missing)}. "
+                             "Ajoutez-les dans Settings > Secrets and variables > Actions.")
+        if not self.dry:
+            # vérifie le token tout de suite, avant de marquer des avis comme envoyés
+            r = requests.get(f"https://api.telegram.org/bot{self.token}/getMe", timeout=30)
+            if not r.ok:
+                raise SystemExit(f"Token Telegram refusé ({r.status_code}). Vérifiez TELEGRAM_BOT_TOKEN.")
+            log(f"Telegram OK : bot @{r.json()['result'].get('username')}")
         if self.dry:
             OUT_DIR.mkdir(exist_ok=True)
             log("Mode dry-run : les messages sont écrits dans out/")
@@ -446,6 +456,11 @@ class Sender:
             if r.ok:
                 time.sleep(1.1)
                 return r.json()
+            if "chat not found" in r.text or r.status_code in (401, 403):
+                # mauvais chat id / bot bloqué : on arrête tout, sinon les avis
+                # seraient marqués comme envoyés alors qu'ils ne sont jamais arrivés
+                raise SystemExit(f"Telegram refuse l'envoi ({r.status_code} {r.text[:200]}). "
+                                 "Vérifiez TELEGRAM_CHAT_ID et que vous avez fait /start au bot.")
             raise RuntimeError(f"Telegram {method}: {r.status_code} {r.text[:300]}")
         raise RuntimeError(f"Telegram {method}: trop de tentatives")
 
