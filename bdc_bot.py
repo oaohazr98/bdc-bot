@@ -302,7 +302,12 @@ def docx_lines(data: bytes) -> list[str]:
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         xml = z.read("word/document.xml").decode("utf-8", "ignore")
     paras = re.findall(r"<w:p[ >].*?</w:p>", xml, flags=re.S)
-    lines = [clean(html.unescape("".join(re.findall(r"<w:t[^>]*>(.*?)</w:t>", p, flags=re.S)))) for p in paras]
+    lines = []
+    for p in paras:
+        p = re.sub(r"<w:(?:tab|br|cr)\b[^>]*/>", "<w:t> </w:t>", p)  # tabulations / retours = espace
+        # <w:t> ou <w:t xml:space=…> seulement (pas <w:tab>, <w:tabs>, <w:tbl>…)
+        parts = re.findall(r"<w:t(?:\s[^>]*)?>([^<]*)</w:t>", p)
+        lines.append(clean(html.unescape("".join(parts))))
     return [l for l in lines if l]
 
 
