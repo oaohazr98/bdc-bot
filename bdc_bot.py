@@ -351,7 +351,7 @@ def load_config() -> dict:
     cfg = {
         "mots_cles": [], "mots_exclus": [], "lieux": [], "categories": [],
         "ignorer_annulations": False, "messages_detailles": False, "envoyer_pdf": False,
-        "max_par_execution": 120, "jours_avant_suppression": 60, "message_si_rien": True,
+        "max_par_execution": 0, "minutes_max": 120, "jours_avant_suppression": 60, "message_si_rien": True,
         "heures_premier_lancement": 24,
     }
     if CONFIG_FILE.exists():
@@ -553,13 +553,14 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--limit", type=int, help="nombre max d'avis à traiter")
+    ap.add_argument("--limit", type=int, help="nombre max d'avis à traiter (0 = tous)")
     args = ap.parse_args()
 
     cfg = load_config()
     http = Http()
     sender = Sender(args.dry_run)
-    limit = args.limit or cfg["max_par_execution"]
+    limit = args.limit or cfg["max_par_execution"] or 10**9  # 0 = pas de limite
+    deadline = time.monotonic() + cfg["minutes_max"] * 60  # GitHub coupe les exécutions trop longues
     started = datetime.now(MAROC_TZ)
     db = organiser.load_db()
 
@@ -601,7 +602,10 @@ def main():
     stats = {"nouveau": 0, "filtré": 0, "ancien": 0, "erreur": 0}
     checked = 0
     for c in new_cards:
-        if stats["nouveau"] >= limit or checked >= 500:
+        if stats["nouveau"] >= limit:
+            break
+        if time.monotonic() > deadline:
+            log(f"Temps max ({cfg['minutes_max']} min) atteint : la suite à la prochaine exécution")
             break
         checked += 1
         bid = c.id
