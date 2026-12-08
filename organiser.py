@@ -3,7 +3,7 @@
 - offres/<Catégorie>/<Nature de prestation>/<date-limite>_<réf>_<id>.md : une fiche par avis
 - offres/<Catégorie>/<Nature>/README.md : liste des avis de ce domaine (en cours / clôturés)
 - offres/README.md : sommaire de tous les domaines
-- un rapport HTML (un seul fichier par exécution) groupé par domaine, envoyé sur Telegram
+- un rapport HTML interactif (rapport.html + données) envoyé sur Telegram
 """
 from __future__ import annotations
 
@@ -231,88 +231,37 @@ def build_summary(records: list[dict]) -> str:
     return "\n".join(L)
 
 
-def build_report_html(records: list[dict]) -> str:
+TEMPLATE_FILE = ROOT / "rapport.html"
+
+
+def _ts(s: str) -> int | None:
+    dt = parse_dt(s)
+    return int(dt.timestamp() * 1000) if dt else None
+
+
+def build_report_html(new_records: list[dict], db: dict) -> str:
+    """Rapport interactif : tous les avis encore ouverts, les nouveaux marqués."""
     now = datetime.now(MAROC_TZ)
-    g = group(records)
-    sections = []
-    for cat in sorted(g):
-        for nature, recs in sorted(g[cat].items(), key=lambda kv: -len(kv[1])):
-            cards = []
-            for r in sorted(recs, key=_sort_key):
-                dl = parse_dt(r["date_limite"])
-                urgent = dl is not None and dl - now < timedelta(days=2)
-                arts = "".join(
-                    f"<li><b>{esc(a.get('designation'))}</b> — {esc(a.get('Quantité'))} {esc(a.get('Unité de mesure'))}"
-                    + (f"<br><small>{esc(a.get('specs'))}</small>" if a.get("specs") and a.get("specs") != "-" else "")
-                    + (f"<br><small>Garantie : {esc(a.get('Garanties exigées'))}</small>"
-                       if a.get("Garanties exigées") not in (None, "", "-") else "")
-                    + "</li>" for a in r["articles"])
-                conds = "".join(f"<li>{esc(c)}</li>" for c in r["conditions"])
-                links = [f'<a href="{esc(r["url"])}">Portail</a>']
-                links += [f'<a href="{esc(p["url"])}">📄 {esc(p["nom"])}</a>' for p in r["pieces"]]
-                gh = github_url(r["fiche"])
-                if gh:
-                    links.append(f'<a href="{esc(gh)}">Fiche GitHub</a>')
-                cards.append(f"""
-<article class="card{' annule' if r['annule'] else ''}">
-  <div class="top"><span class="ref">#{esc(r['ref'])}</span>{'<span class="badge">ANNULÉ</span>' if r['annule'] else ''}
-  <span class="dl{' urgent' if urgent else ''}">⏳ {esc(r['date_limite'])}</span></div>
-  <h3>{esc(r['objet'])}</h3>
-  <p class="meta">🏛 {esc(r['acheteur'])} · 📍 {esc(r['lieu'])} · publié le {esc(r['mise_en_ligne'])}</p>
-  {f'<details><summary>📦 Articles ({len(r["articles"])})</summary><ul>{arts}</ul></details>' if arts else ''}
-  {f'<details open><summary>📋 Conditions{" (OCR, à vérifier)" if r["ocr"] else ""}</summary><ul>{conds}</ul></details>'
-   if conds else '<p class="muted">📋 Aucune condition détectée : lisez le PDF.</p>'}
-  <p class="links">{' · '.join(links)}</p>
-</article>""")
-            sections.append(f"""
-<details class="domain" open>
-  <summary><span>{CAT_ICONS.get(cat, '📁')} {esc(cat)} › {esc(nature)}</span><span class="count">{len(recs)}</span></summary>
-  {''.join(cards)}
-</details>""")
-    return f"""<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bons de commande — {now.strftime('%d/%m/%Y %H:%M')}</title>
-<style>
-:root {{ --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --muted:#667085; --line:#e4e7ec; --accent:#0b6bcb; --red:#c4320a; }}
-* {{ box-sizing:border-box }}
-body {{ margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink) }}
-header {{ position:sticky; top:0; background:var(--ink); color:#fff; padding:12px 16px; z-index:2 }}
-header h1 {{ margin:0; font-size:17px }} header p {{ margin:2px 0 8px; opacity:.75; font-size:13px }}
-input {{ width:100%; padding:9px 12px; border-radius:8px; border:0; font-size:15px }}
-main {{ max-width:860px; margin:0 auto; padding:12px }}
-.domain {{ margin:0 0 14px }}
-.domain > summary {{ display:flex; justify-content:space-between; gap:8px; cursor:pointer; list-style:none;
-  font-weight:600; padding:10px 12px; background:#e9eef6; border-radius:8px }}
-.count {{ background:var(--accent); color:#fff; border-radius:99px; padding:0 9px; font-size:13px; align-self:center }}
-.card {{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin:10px 0 }}
-.card.annule {{ opacity:.7; border-style:dashed }}
-.top {{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:13px }}
-.ref {{ font-family:ui-monospace,Consolas,monospace; color:var(--muted) }}
-.badge {{ background:var(--red); color:#fff; border-radius:4px; padding:0 6px; font-weight:600 }}
-.dl {{ margin-left:auto; font-weight:600 }} .dl.urgent {{ color:var(--red) }}
-h3 {{ margin:6px 0 2px; font-size:16px }}
-.meta, .muted {{ color:var(--muted); font-size:13px; margin:0 0 6px }}
-details summary {{ cursor:pointer; font-weight:600; margin-top:6px }}
-ul {{ margin:6px 0; padding-left:20px }} li {{ margin:3px 0 }}
-.links {{ margin:8px 0 0; font-size:14px }} a {{ color:var(--accent) }}
-</style></head><body>
-<header><h1>📊 {len(records)} nouveau(x) bon(s) de commande</h1>
-<p>{now.strftime('%d/%m/%Y à %H:%M')} · {sum(len(v) for v in g.values())} domaine(s)</p>
-<input id="q" type="search" placeholder="Filtrer : ville, mot-clé, acheteur…"></header>
-<main>{''.join(sections)}</main>
-<script>
-document.getElementById('q').addEventListener('input', e => {{
-  const plain = t => t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
-  const q = plain(e.target.value);
-  document.querySelectorAll('.domain').forEach(d => {{
-    let n = 0;
-    const dom = plain(d.querySelector('summary').textContent);
-    d.querySelectorAll('.card').forEach(c => {{
-      const ok = (dom + ' ' + plain(c.textContent)).includes(q);
-      c.style.display = ok ? '' : 'none'; n += ok;
-    }});
-    d.style.display = n ? '' : 'none';
-  }});
-}});
-</script></body></html>"""
+    new_ids = {r["id"] for r in new_records}
+    rows = []
+    for r in db.values():
+        dl = parse_dt(r["date_limite"])
+        if dl and dl < now and r["id"] not in new_ids:
+            continue  # déjà clôturé
+        rows.append({
+            "id": r["id"], "ref": r["ref"], "objet": r["objet"], "acheteur": r["acheteur"], "lieu": r["lieu"],
+            "cat": r["categorie"], "nature": r["nature"], "pub": r["mise_en_ligne"], "dl": r["date_limite"],
+            "pub_ts": _ts(r["mise_en_ligne"]), "dl_ts": _ts(r["date_limite"]),
+            "annule": r["annule"], "nouveau": r["id"] in new_ids, "url": r["url"], "ocr": r["ocr"],
+            "conditions": r["conditions"][:25],
+            "articles": [{"n": a.get("num", ""), "d": a.get("designation", ""), "q": a.get("Quantité", ""),
+                          "u": a.get("Unité de mesure", ""), "s": (a.get("specs") or "")[:500],
+                          "g": "" if a.get("Garanties exigées") in (None, "-") else a.get("Garanties exigées")}
+                         for a in r["articles"][:80]],
+            "pieces": r["pieces"], "fiche": github_url(r["fiche"]),
+        })
+    data = {"genere": now.strftime("%d/%m/%Y à %H:%M"), "nouveaux": len(new_ids),
+            "repo": github_tree_url(), "offres": rows}
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    payload = payload.replace("<", chr(92) + "u003c")  # aucune donnée ne peut fermer la balise <script>
+    return TEMPLATE_FILE.read_text(encoding="utf-8").replace("/*__DATA__*/", payload, 1)
