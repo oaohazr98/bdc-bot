@@ -7,7 +7,33 @@ Had l-app katkhdem **wa7dha f GitHub, 4 marrat f nhar** (8h, 12h, 16h, 20h b wa9
 3. Katdkhel l kol wa7ed: acheteur, lieu, date limite, catégorie, **les articles w les quantités**.
 4. Kattelechargi **les PDF** w kat9rahom (b **OCR** ila kano scannés).
 5. Katjbed **les conditions** mn l-PDF: délai, lieu, caution, pièces exigées, échantillons, paiement…
-6. Katsifet lik kolchi f **Telegram**, m3a l-PDF.
+6. Katrtteb kol BC f **dossier dyal domaine dyalo** f repo (`offres/`).
+7. Katsifet lik f **Telegram 2 messages ghir** f kol execution: résumé + rapport HTML.
+
+## Chno kaywslek f Telegram
+
+- **Résumé:** ch7al mn BC jdid f kol catégorie › domaine, w ch7al menhom kaysaliw f a9al mn 48 sa3a.
+- **Rapport HTML:** 7ellou f téléphone. Fih les BC mrttbin b domaine, w kol BC fih détails, articles, conditions, w liens dyal PDF, portail w fiche GitHub. Lfo9 kayn champ de recherche (ville, mot-clé, acheteur…).
+- Ila ma kan 7ta BC jdid, kaywslek message sghir: *✅ Aucun nouveau bon de commande*.
+- Ila kan l-portail msdoud, kaywslek: *⚠️ Portail inaccessible*.
+
+## Les dossiers f GitHub (`offres/`)
+
+```
+offres/
+├── README.md                          ← sommaire: kol domaine w ch7al fih BC en cours
+├── Fournitures/
+│   ├── Matériel informatique/
+│   │   ├── README.md                  ← les BC dyal had domaine, mrttbin b date limite
+│   │   └── 2026-12-17_18-2026_424207.md   ← fiche dyal BC (date limite_réf_id)
+│   └── ...
+├── Services/...
+└── Travaux/...
+```
+
+- 7ell `offres/README.md` f GitHub (7ta mn téléphone, b l-app GitHub) w dkhel l domaine li kayhmmek.
+- F kol domaine: **En cours** (mazal ma tsdo) lfo9, w **Clôturés** ta7t.
+- Les fiches li fat 3la date limite dyalhom 60 jour katms7 wa7dha.
 
 ---
 
@@ -27,7 +53,7 @@ Had l-app katkhdem **wa7dha f GitHub, 4 marrat f nhar** (8h, 12h, 16h, 20h b wa9
 
 1. Créer compte f **github.com** (ila ma 3ndekch).
 2. Clicki **New repository**: smiya `bdc-bot`, w khtar **Private**, w clicki **Create repository**.
-3. Clicki **uploading an existing file**, w jerr ga3 les fichiers dyal had l-dossier (`bdc_bot.py`, `config.json`, `requirements.txt`, `README.md`, `.gitignore` w dossier `.github`).
+3. Clicki **uploading an existing file**, w jerr ga3 les fichiers dyal had l-dossier (`bdc_bot.py`, `organiser.py`, `config.json`, `requirements.txt`, `README.md`, `.gitignore` w dossier `.github`).
    > ⚠️ Dossier `.github` kaykon mkhbi f Windows. Ila ma bancch lik, mchi l **Add file → Create new file**, w kteb smiya `.github/workflows/bons-de-commande.yml`, w colli fih contenu dyal l-fichier.
 4. Clicki **Commit changes**.
 
@@ -46,7 +72,7 @@ F repo: **Settings → Secrets and variables → Actions → New repository secr
 
 - Awwel merra katsifet ghir les BC li tnchrou f **24 sa3a l-lekhra** (ma ghadich tsifet lik 1300 message).
 - Mn b3d, katkhdem wa7dha 4 marrat f nhar w katsifet ghir l-jdid.
-- Kol execution katsauvegardi `data/seen.json` (la liste dyal les BC li tsaftou), bach ma ytsaft walo jouj marrat.
+- Kol execution katsauvegardi `data/seen.json` (les BC li tchafou), `data/offres.json` w dossier `offres/`, bach ma ytsaft walo jouj marrat.
 
 ---
 
@@ -61,8 +87,11 @@ Bddel `config.json` mn GitHub (clicki 3lih → ✏️ → Commit):
   "lieux": ["CASABLANCA", "RABAT"],
   "categories": ["Fournitures", "Services"],
   "ignorer_annulations": true,
-  "envoyer_pdf": true,
-  "max_par_execution": 60,
+  "messages_detailles": false,
+  "envoyer_pdf": false,
+  "message_si_rien": true,
+  "max_par_execution": 120,
+  "jours_avant_suppression": 60,
   "heures_premier_lancement": 24
 }
 ```
@@ -74,8 +103,11 @@ Bddel `config.json` mn GitHub (clicki 3lih → ✏️ → Commit):
 | `lieux` | Ghir had les villes/provinces (lieu d'exécution wla acheteur). |
 | `categories` | `Travaux`, `Fournitures`, `Services`. |
 | `ignorer_annulations` | `true` = ma tsiftch les décisions d'annulation. |
-| `envoyer_pdf` | `false` = ghir message bla PDF. |
+| `messages_detailles` | `true` = message l kol BC (l-mode l-9dim), f blast résumé + rapport. |
+| `envoyer_pdf` | Ghir m3a `messages_detailles: true`: `true` = ysifet l-PDF m3a kol message. |
+| `message_si_rien` | `true` = ysifet message ila ma l9a walo (wla ila l-portail msdoud). `false` = ma ysifet walo. |
 | `max_par_execution` | Max dyal les BC f kol execution (l-ba9i kaytsaft f l-execution jaya). |
+| `jours_avant_suppression` | Ch7al mn jour mn ba3d date limite 3ad tms7 l-fiche (default 60). |
 
 Les majuscules w les accents ma kaythsbouch (`Fès` = `fes`).
 
