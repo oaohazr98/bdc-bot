@@ -4,7 +4,10 @@
   "lieux": [],
   "categories": [],
   "ignorer_annulations": false,
-  "envoyer_pdf": true,
-  "max_par_execution": 60,
+  "messages_detailles": false,
+  "envoyer_pdf": false,
+  "message_si_rien": true,
+  "max_par_execution": 120,
+  "jours_avant_suppression": 60,
   "heures_premier_lancement": 24
 }
