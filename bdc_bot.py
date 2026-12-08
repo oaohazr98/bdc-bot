@@ -1,6 +1,7 @@
 """Bot qui collecte les nouveaux bons de commande (avis d'achat) du Portail
 Marocain des Marchés Publics, lit leurs PDF (OCR si scannés), extrait les
-conditions et envoie le tout sur Telegram.
+conditions, range chaque avis dans un dossier par domaine (offres/) et envoie
+sur Telegram un résumé + un rapport HTML par exécution.
 
 Usage :
     python bdc_bot.py            # exécution normale
@@ -27,6 +28,8 @@ from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup
+
+import organiser
 
 BASE = "https://www.marchespublics.gov.ma"
 LIST_URL = BASE + "/bdc/entreprise/consultation/"
@@ -347,7 +350,8 @@ def extract_conditions(lines: list[str]) -> list[str]:
 def load_config() -> dict:
     cfg = {
         "mots_cles": [], "mots_exclus": [], "lieux": [], "categories": [],
-        "ignorer_annulations": False, "envoyer_pdf": True, "max_par_execution": 60,
+        "ignorer_annulations": False, "messages_detailles": False, "envoyer_pdf": False,
+        "max_par_execution": 120, "jours_avant_suppression": 60, "message_si_rien": True,
         "heures_premier_lancement": 24,
     }
     if CONFIG_FILE.exists():
@@ -504,8 +508,9 @@ def parse_dt(s: str) -> datetime | None:
 
 
 # --------------------------------------------------------------------------- main
-def process(http: Http, sender: Sender, d: Detail, cfg: dict) -> str:
-    pdfs, lines, used_ocr, errors = [], [], False, []
+def process(http: Http, sender: Sender, d: Detail, cfg: dict) -> dict | str:
+    """Lit les pièces jointes et renvoie la fiche de l'avis, ou la raison du filtrage."""
+    files, lines, used_ocr, errors = [], [], False, []
     for name, url in d.pieces:
         try:
             raw = http.get(url, timeout=180).content
@@ -513,7 +518,7 @@ def process(http: Http, sender: Sender, d: Detail, cfg: dict) -> str:
             errors.append(f"Pièce « {name} » non téléchargée : {e}")
             continue
         for fname, data in expand_files(name, raw):
-            pdfs.append((fname, data))
+            files.append((fname, data))
             try:
                 l, o = file_lines(fname, data)
                 lines += l
@@ -524,13 +529,23 @@ def process(http: Http, sender: Sender, d: Detail, cfg: dict) -> str:
     if not ok:
         return f"filtré ({why})"
     conditions = extract_conditions(lines)
-    key = f"{d.id}"
-    sender.text(build_message(d, conditions, used_ocr, errors), key)
-    if cfg["envoyer_pdf"]:
-        for name, data in pdfs:
-            if len(data) < 49 * 1024 * 1024:
-                sender.document(name, data, f"#{d.ref} — {d.objet}", key)
-    return "envoyé"
+    if cfg["messages_detailles"]:  # ancien mode : un message (+ PDF) par avis
+        key = f"{d.id}"
+        sender.text(build_message(d, conditions, used_ocr, errors), key)
+        if cfg["envoyer_pdf"]:
+            for name, data in files:
+                if len(data) < 49 * 1024 * 1024:
+                    sender.document(name, data, f"#{d.ref} — {d.objet}", key)
+    return organiser.make_record(d, conditions, used_ocr, errors)
+
+
+def send_report(sender: Sender, records: list[dict]):
+    """Un résumé + un rapport HTML pour toute l'exécution."""
+    now = datetime.now(MAROC_TZ)
+    sender.text(organiser.build_summary(records), "resume")
+    report = organiser.build_report_html(records).encode("utf-8")
+    name = f"bons_de_commande_{now.strftime('%Y-%m-%d_%Hh%M')}.html"
+    sender.document(name, report, f"📊 {len(records)} nouveau(x) bon(s) de commande, classés par domaine", "rapport")
 
 
 def main():
@@ -538,7 +553,7 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--limit", type=int, help="nombre max d'avis à envoyer")
+    ap.add_argument("--limit", type=int, help="nombre max d'avis à traiter")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -546,12 +561,22 @@ def main():
     sender = Sender(args.dry_run)
     limit = args.limit or cfg["max_par_execution"]
     started = datetime.now(MAROC_TZ)
+    db = organiser.load_db()
 
     log("Lecture de la liste des avis d'achat…")
-    cards = list_all_cards(http)
+    try:
+        cards = list_all_cards(http)
+    except Exception as e:
+        cards, list_error = [], str(e)
+    else:
+        list_error = ""
     log(f"{len(cards)} avis en cours sur le portail")
     if not cards:
-        raise SystemExit("Aucun avis trouvé : le portail est peut-être fermé ou a changé.")
+        if cfg["message_si_rien"]:
+            sender.text("⚠️ <b>Portail des marchés publics inaccessible</b>\n"
+                        f"<i>{started.strftime('%d/%m/%Y %H:%M')}</i>\n"
+                        "Le bot réessaiera à la prochaine exécution.", "erreur")
+        raise SystemExit("Aucun avis trouvé : le portail est peut-être fermé ou a changé. " + list_error)
 
     state = load_state()
     first_run = state is None
@@ -568,14 +593,15 @@ def main():
         prev_dt = datetime.fromisoformat(prev) if prev else started - timedelta(hours=24)
         # marge de 48 h : un avis peut apparaître dans la liste après sa date de mise en ligne
         cutoff = prev_dt - timedelta(hours=48)
+    state.setdefault("a_envoyer", [])  # avis rangés mais pas encore dans un rapport Telegram
     seen = set(state["seen"])
     new_cards = sorted((c for c in cards if c.id not in seen), key=lambda c: -c.id)
     log(f"{len(new_cards)} avis pas encore vus")
 
-    stats = {"envoyé": 0, "filtré": 0, "ancien": 0, "erreur": 0}
+    stats = {"nouveau": 0, "filtré": 0, "ancien": 0, "erreur": 0}
     checked = 0
     for c in new_cards:
-        if stats["envoyé"] >= limit or checked >= 500:
+        if stats["nouveau"] >= limit or checked >= 500:
             break
         checked += 1
         bid = c.id
@@ -585,13 +611,20 @@ def main():
             if dt and dt < cutoff:
                 # publié avant : il avait juste échappé à la liste la dernière fois
                 stats["ancien"] += 1
-                res = "ancien, ignoré"
             else:
                 res = process(http, sender, d, cfg)
-                stats["envoyé" if res == "envoyé" else "filtré"] += 1
-                log(f"  #{bid} {d.ref} : {res}")
+                if isinstance(res, dict):
+                    organiser.write_fiche(res)
+                    db[str(bid)] = res
+                    organiser.save_db(db)
+                    state["a_envoyer"].append(bid)
+                    stats["nouveau"] += 1
+                    log(f"  #{bid} {d.ref} : rangé dans {res['categorie']} › {res['nature']}")
+                else:
+                    stats["filtré"] += 1
+                    log(f"  #{bid} {d.ref} : {res}")
             state["seen"].append(bid)
-            save_state(state)  # sauvegarde après chaque avis : rien n'est envoyé deux fois
+            save_state(state)  # sauvegarde après chaque avis : rien n'est traité deux fois
         except Exception as e:
             stats["erreur"] += 1
             fails = state.setdefault("echecs", {})
@@ -602,6 +635,29 @@ def main():
                 fails.pop(str(bid))
             save_state(state)
         time.sleep(0.4)
+
+    removed = organiser.cleanup(db, cfg["jours_avant_suppression"])
+    if removed:
+        log(f"{removed} vieilles fiches supprimées")
+    organiser.rebuild_indexes(db)
+    organiser.save_db(db)
+
+    pending = [db[str(i)] for i in dict.fromkeys(state["a_envoyer"]) if str(i) in db]
+    if pending and not cfg["messages_detailles"]:
+        send_report(sender, pending)
+        log(f"Rapport envoyé : {len(pending)} avis")
+    elif not pending and stats["nouveau"] == 0 and cfg["message_si_rien"]:
+        en_cours = sum(1 for r in db.values() if (organiser.parse_dt(r["date_limite"]) or started) >= started)
+        msg = (f"✅ <b>Aucun nouveau bon de commande</b>\n<i>{started.strftime('%d/%m/%Y %H:%M')}</i>\n\n"
+               f"{len(cards)} avis vérifiés sur le portail"
+               + (f", dont {stats['filtré']} écartés par vos filtres" if stats["filtré"] else "") + ".\n"
+               f"📂 {en_cours} avis encore en cours dans vos dossiers.")
+        tree = organiser.github_tree_url()
+        if tree:
+            msg += f'\n<a href="{tree}">Voir les dossiers par domaine</a>'
+        sender.text(msg, "rien")
+        log("Aucun nouvel avis : message envoyé")
+    state["a_envoyer"] = []
 
     rest = len(new_cards) - checked
     log(f"Terminé : {stats}" + (f", {rest} restent pour la prochaine exécution" if rest else ""))
