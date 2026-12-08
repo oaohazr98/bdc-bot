@@ -7,7 +7,8 @@
   "messages_detailles": false,
   "envoyer_pdf": false,
   "message_si_rien": true,
-  "max_par_execution": 120,
+  "max_par_execution": 0,
+  "minutes_max": 120,
   "jours_avant_suppression": 60,
   "heures_premier_lancement": 24
 }
