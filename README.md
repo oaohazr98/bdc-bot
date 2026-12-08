@@ -90,7 +90,8 @@ Bddel `config.json` mn GitHub (clicki 3lih → ✏️ → Commit):
   "messages_detailles": false,
   "envoyer_pdf": false,
   "message_si_rien": true,
-  "max_par_execution": 120,
+  "max_par_execution": 0,
+  "minutes_max": 120,
   "jours_avant_suppression": 60,
   "heures_premier_lancement": 24
 }
@@ -106,7 +107,8 @@ Bddel `config.json` mn GitHub (clicki 3lih → ✏️ → Commit):
 | `messages_detailles` | `true` = message l kol BC (l-mode l-9dim), f blast résumé + rapport. |
 | `envoyer_pdf` | Ghir m3a `messages_detailles: true`: `true` = ysifet l-PDF m3a kol message. |
 | `message_si_rien` | `true` = ysifet message ila ma l9a walo (wla ila l-portail msdoud). `false` = ma ysifet walo. |
-| `max_par_execution` | Max dyal les BC f kol execution (l-ba9i kaytsaft f l-execution jaya). |
+| `max_par_execution` | Max dyal les BC f kol execution. `0` = kolchi (default). |
+| `minutes_max` | Max dyal d9aye9 f kol execution (default 120). L-ba9i kayt3alej f l-execution jaya. |
 | `jours_avant_suppression` | Ch7al mn jour mn ba3d date limite 3ad tms7 l-fiche (default 60). |
 
 Les majuscules w les accents ma kaythsbouch (`Fès` = `fes`).
