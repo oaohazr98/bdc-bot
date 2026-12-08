@@ -539,13 +539,13 @@ def process(http: Http, sender: Sender, d: Detail, cfg: dict) -> dict | str:
     return organiser.make_record(d, conditions, used_ocr, errors)
 
 
-def send_report(sender: Sender, records: list[dict]):
+def send_report(sender: Sender, records: list[dict], db: dict):
     """Un résumé + un rapport HTML pour toute l'exécution."""
     now = datetime.now(MAROC_TZ)
     sender.text(organiser.build_summary(records), "resume")
-    report = organiser.build_report_html(records).encode("utf-8")
+    report = organiser.build_report_html(records, db).encode("utf-8")
     name = f"bons_de_commande_{now.strftime('%Y-%m-%d_%Hh%M')}.html"
-    sender.document(name, report, f"📊 {len(records)} nouveau(x) bon(s) de commande, classés par domaine", "rapport")
+    sender.document(name, report, f"📊 Rapport interactif : {len(records)} nouveau(x) + tous les avis en cours. Ouvrez-le dans le navigateur.", "rapport")
 
 
 def main():
@@ -648,7 +648,7 @@ def main():
 
     pending = [db[str(i)] for i in dict.fromkeys(state["a_envoyer"]) if str(i) in db]
     if pending and not cfg["messages_detailles"]:
-        send_report(sender, pending)
+        send_report(sender, pending, db)
         log(f"Rapport envoyé : {len(pending)} avis")
     elif not pending and stats["nouveau"] == 0 and cfg["message_si_rien"]:
         en_cours = sum(1 for r in db.values() if (organiser.parse_dt(r["date_limite"]) or started) >= started)
