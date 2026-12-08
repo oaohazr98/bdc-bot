@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bons de commande</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f4f5f7; --surface: #ffffff; --surface-2: #f8f9fa; --ink: #191919; --ink-2: #666666;
+  --line: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10); --accent: #257de0; --accent-wash: rgba(37,125,224,0.10);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s0: #9a9a9a;
+  --critical: #dc3c3d; --critical-wash: rgba(220,60,61,0.10); --good-ink: #006c10;
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 1px 3px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --surface-2: #202020; --ink: #efefef; --ink-2: #9c9c9c;
+    --line: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10); --accent: #338ced; --accent-wash: rgba(51,140,237,0.16);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s0: #6f6f6f;
+    --critical: #dc3c3d; --critical-wash: rgba(220,60,61,0.18); --good-ink: #53c556; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --surface-2: #202020; --ink: #efefef; --ink-2: #9c9c9c;
+  --line: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10); --accent: #338ced; --accent-wash: rgba(51,140,237,0.16);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s0: #6f6f6f;
+  --critical: #dc3c3d; --critical-wash: rgba(220,60,61,0.18); --good-ink: #53c556; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+
+/* ---------- header */
+.top { background: var(--surface); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; min-width: 0; }
+.logo { width: 34px; height: 34px; border-radius: 9px; background: var(--accent); display: grid; place-items: center; flex: none; }
+.logo svg { width: 18px; height: 18px; }
+.brand h1 { margin: 0; font-size: 16px; font-weight: 650; letter-spacing: -.01em; }
+.brand p { margin: 0; font-size: 12px; color: var(--ink-2); }
+.btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); cursor: pointer; font-size: 13px; font-weight: 550; white-space: nowrap; }
+.btn:hover { background: var(--surface-2); }
+.btn:focus-visible, .chip:focus-visible, select:focus-visible, input:focus-visible, .bar-row:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn svg { width: 15px; height: 15px; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { filter: brightness(1.06); }
+
+/* ---------- filters */
+.filters { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--page) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(8px); -webkit-backdrop-filter: saturate(1.4) blur(8px); border-bottom: 1px solid var(--line); }
+.filters .wrap { display: flex; gap: 8px; align-items: center; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; scrollbar-width: none; }
+.filters .wrap::-webkit-scrollbar { display: none; }
+.search { position: relative; flex: 1 0 220px; max-width: 340px; }
+.search svg { position: absolute; left: 10px; top: 50%; translate: 0 -50%; width: 15px; height: 15px; color: var(--ink-2); pointer-events: none; }
+.search input { width: 100%; height: 34px; padding: 0 10px 0 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); }
+.search input::placeholder { color: var(--ink-2); }
+select { height: 34px; padding: 0 28px 0 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface);
+  appearance: none; -webkit-appearance: none; cursor: pointer; max-width: 210px; flex: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 10px center; }
+select.on, .chip.on { border-color: var(--accent); background-color: var(--accent-wash); color: var(--ink); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 2px; flex: none; }
+.seg button { border: 0; background: none; height: 28px; padding: 0 10px; border-radius: 6px; cursor: pointer; font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+.seg button[aria-pressed="true"] { background: var(--accent-wash); color: var(--ink); font-weight: 600; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--surface); cursor: pointer; font-size: 13px; white-space: nowrap; flex: none; }
+.chip .x { font-size: 15px; line-height: 1; color: var(--ink-2); }
+.sep { width: 1px; height: 22px; background: var(--line); flex: none; }
+.reset { border: 0; background: none; color: var(--accent); cursor: pointer; font-size: 13px; font-weight: 550; white-space: nowrap; padding: 0 4px; flex: none; }
+
+/* ---------- KPIs */
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 12px; }
+.kpi { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+.kpi .label { font-size: 12.5px; color: var(--ink-2); display: flex; align-items: center; gap: 6px; }
+.kpi .value { font-size: 28px; font-weight: 650; letter-spacing: -.02em; margin-top: 2px; }
+.kpi .sub { font-size: 12px; color: var(--ink-2); }
+.kpi.alert .label { color: var(--critical); font-weight: 600; }
+.split { display: flex; height: 8px; gap: 2px; margin-top: 10px; }
+.split span { border-radius: 4px; min-width: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink-2); margin-top: 8px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* ---------- charts */
+.charts { display: grid; grid-template-columns: 1.15fr 1fr; gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 16px; box-shadow: var(--shadow); min-width: 0; }
+.card.wide { grid-column: 1 / -1; }
+.card-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.card h2 { margin: 0; font-size: 14px; font-weight: 650; }
+.card .hint { font-size: 12px; color: var(--ink-2); }
+.bars { display: grid; gap: 2px; }
+.bar-row { display: grid; grid-template-columns: minmax(0, 44%) 1fr; gap: 10px; align-items: center; padding: 4px 6px; margin: 0 -6px;
+  border-radius: 6px; cursor: pointer; border: 0; background: none; text-align: left; width: calc(100% + 12px); }
+.bar-row:hover { background: var(--surface-2); }
+.bar-row .lab { font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink); }
+.bar-row .track { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.bar-row .bar { height: 14px; border-radius: 0 4px 4px 0; background: var(--s1); flex: none; min-width: 3px; transition: width .25s ease, opacity .2s; }
+.bar-row .val { font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.bars.has-sel .bar-row:not(.sel) .bar { opacity: .3; }
+.bar-row.sel .lab { font-weight: 650; }
+.empty-chart { color: var(--ink-2); font-size: 13px; padding: 18px 0; }
+.colchart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.colchart .hit { fill: transparent; cursor: pointer; }
+.colchart .col:hover rect.seg-r, .colchart .col:focus rect.seg-r { filter: brightness(1.12); }
+.colchart .col:focus { outline: none; }
+.colchart .col:focus .hit { stroke: var(--accent); stroke-width: 2; }
+.colchart.has-sel .col:not(.sel) rect.seg-r { opacity: .3; }
+.colchart text { font-size: 11px; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+details.data { margin-top: 10px; font-size: 12.5px; }
+details.data summary { cursor: pointer; color: var(--ink-2); }
+details.data table { margin-top: 6px; }
+
+/* ---------- tooltip */
+.tip { position: fixed; z-index: 50; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--ring);
+  border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 6px 20px rgba(0,0,0,.14); max-width: 280px; opacity: 0; transition: opacity .12s; }
+.tip.on { opacity: 1; }
+.tip .t-title { color: var(--ink-2); margin-bottom: 4px; }
+.tip .t-row { display: flex; align-items: center; gap: 8px; }
+.tip .t-row b { font-variant-numeric: tabular-nums; min-width: 18px; }
+.tip .key { width: 12px; height: 2px; border-radius: 1px; flex: none; }
+
+/* ---------- results */
+.results-h { display: flex; align-items: center; gap: 10px; margin: 22px 0 10px; flex-wrap: wrap; }
+.results-h h2 { margin: 0 auto 0 0; font-size: 16px; font-weight: 650; }
+.results-h .count { color: var(--ink-2); font-weight: 500; }
+.list { display: grid; gap: 10px; }
+.offer { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+.offer.annule { opacity: .72; }
+.offer > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 4px 1fr auto; gap: 14px; padding: 14px 16px 14px 0; }
+.offer > summary::-webkit-details-marker { display: none; }
+.offer .stripe { border-radius: 0 3px 3px 0; }
+.offer .main { min-width: 0; }
+.offer .tags { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 12px; color: var(--ink-2); }
+.offer .ref { font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 11.5px; }
+.badge { display: inline-flex; align-items: center; gap: 4px; height: 20px; padding: 0 7px; border-radius: 5px; font-size: 11.5px; font-weight: 600; }
+.badge.new { background: var(--accent-wash); color: var(--accent); }
+.badge.cancel { background: var(--critical-wash); color: var(--critical); }
+.offer h3 { margin: 4px 0 4px; font-size: 15px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.offer .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--ink-2); }
+.offer .meta span { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+.offer .meta svg { width: 13px; height: 13px; flex: none; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.due { text-align: right; white-space: nowrap; }
+.due .d { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.due .r { font-size: 12px; color: var(--ink-2); }
+.due.urgent .r { color: var(--critical); font-weight: 600; }
+.chev { width: 16px; height: 16px; color: var(--ink-2); margin-top: 8px; transition: rotate .2s; }
+.offer[open] .chev { rotate: 180deg; }
+.body { border-top: 1px solid var(--line); padding: 14px 16px 16px 18px; display: grid; gap: 16px; }
+.body h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); font-weight: 600; }
+.body ul { margin: 0; padding-left: 18px; } .body li { margin: 3px 0; }
+.body .note { font-size: 12px; color: var(--ink-2); margin: 0 0 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.links a { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 7px; border: 1px solid var(--line); font-size: 12.5px; font-weight: 550; color: var(--ink); max-width: 100%; }
+.links a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.links a:hover { background: var(--surface-2); text-decoration: none; }
+.links svg { width: 14px; height: 14px; flex: none; color: var(--ink-2); }
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--ring); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; color: var(--ink-2); font-weight: 600; white-space: nowrap; background: var(--surface-2); }
+th button { border: 0; background: none; padding: 0; cursor: pointer; font-weight: 600; color: inherit; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: 0; }
+.body table { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.more { display: flex; justify-content: center; margin: 14px 0 8px; }
+.empty { text-align: center; padding: 40px 16px; color: var(--ink-2); background: var(--surface); border: 1px dashed var(--line); border-radius: 12px; }
+.empty b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 4px; }
+footer { color: var(--ink-2); font-size: 12px; padding: 26px 0 40px; text-align: center; }
+
+@media (min-width: 861px) {
+  .filters .wrap { flex-wrap: wrap; overflow: visible; }
+}
+@media (max-width: 860px) {
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .charts { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .wrap { padding: 0 12px; }
+  .kpi .value { font-size: 24px; }
+  .offer > summary { grid-template-columns: 4px 1fr; }
+  .offer .due { grid-column: 2; text-align: left; display: flex; gap: 8px; align-items: baseline; }
+  .chev { display: none; }
+  .brand p { display: none; }
+}
+@media print { .filters, .top .btn, .more { display: none; } .offer { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 2h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h3z"/><path d="M8 11h8M8 15h5"/></svg></div>
+      <div><h1>Bons de commande en cours</h1><p id="generated"></p></div>
+    </div>
+    <a class="btn" id="repo" hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Dossiers</a>
+    <button class="btn" id="csv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Exporter</button>
+    <button class="btn" id="theme" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+
+<nav class="filters" aria-label="Filtres">
+  <div class="wrap">
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Objet, acheteur, article, condition…" aria-label="Rechercher"></label>
+    <div class="seg" id="due" role="group" aria-label="Date limite">
+      <button data-v="all" aria-pressed="true">Toutes</button><button data-v="2">&lt; 48 h</button><button data-v="7">7 jours</button><button data-v="15">15 jours</button>
+    </div>
+    <select id="cat" aria-label="Catégorie"><option value="">Catégorie</option></select>
+    <select id="dom" aria-label="Domaine"><option value="">Domaine</option></select>
+    <select id="ville" aria-label="Ville"><option value="">Ville</option></select>
+    <button class="chip" id="onlyNew" aria-pressed="false">Nouveaux</button>
+    <button class="chip" id="hideCancel" aria-pressed="false">Sans annulations</button>
+    <span id="dayChip"></span>
+    <span class="sep"></span>
+    <select id="sort" aria-label="Trier par">
+      <option value="due">Clôture la plus proche</option>
+      <option value="pub">Plus récents</option>
+      <option value="art">Plus d'articles</option>
+      <option value="buyer">Acheteur (A→Z)</option>
+    </select>
+    <button class="reset" id="reset" hidden>Réinitialiser</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="kpis" aria-label="Chiffres clés">
+    <div class="kpi"><div class="label">Avis affichés</div><div class="value" id="k-total">0</div>
+      <div class="split" id="k-split" aria-hidden="true"></div><div class="legend" id="k-legend"></div></div>
+    <div class="kpi"><div class="label">Nouveaux dans ce rapport</div><div class="value" id="k-new">0</div><div class="sub" id="k-new-sub"></div></div>
+    <div class="kpi" id="k-urgent-card"><div class="label"><span aria-hidden="true">⏰</span>Clôture sous 48 h</div><div class="value" id="k-urgent">0</div><div class="sub">à traiter en priorité</div></div>
+    <div class="kpi"><div class="label">Acheteurs publics</div><div class="value" id="k-buyers">0</div><div class="sub" id="k-cities"></div></div>
+  </section>
+
+  <section class="charts">
+    <div class="card"><div class="card-h"><h2>Avis par domaine</h2><span class="hint">Touchez une barre pour filtrer</span></div>
+      <div class="bars" id="c-dom"></div><details class="data"><summary>Voir les données</summary><div id="t-dom"></div></details></div>
+    <div class="card"><div class="card-h"><h2>Avis par ville</h2><span class="hint">10 premières</span></div>
+      <div class="bars" id="c-ville"></div><details class="data"><summary>Voir les données</summary><div id="t-ville"></div></details></div>
+    <div class="card wide"><div class="card-h"><h2>Clôtures des 14 prochains jours</h2><span class="hint">Par catégorie · touchez un jour pour filtrer</span></div>
+      <div class="legend" id="c-days-legend" style="margin:0 0 8px"></div>
+      <div class="colchart" id="c-days"></div><details class="data"><summary>Voir les données</summary><div id="t-days"></div></details></div>
+  </section>
+
+  <div class="results-h">
+    <h2>Avis <span class="count" id="r-count"></span></h2>
+    <div class="seg" id="view" role="group" aria-label="Affichage"><button data-v="cards" aria-pressed="true">Cartes</button><button data-v="table">Tableau</button></div>
+  </div>
+  <div id="results"></div>
+  <div class="more"><button class="btn" id="more" hidden>Afficher plus</button></div>
+</main>
+<footer id="foot"></footer>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script type="application/json" id="data">/*__DATA__*/</script>
+<script>
+(() => {
+"use strict";
+const DATA = JSON.parse(document.getElementById("data").textContent);
+const NOW = Date.now(), DAY = 864e5;
+const CATS = ["Fournitures", "Services", "Travaux"];
+const catVar = c => { const i = CATS.indexOf(c); return i < 0 ? "var(--s0)" : `var(--s${i + 1})`; };
+const plain = s => (s || "").toString().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const fmtN = n => n.toLocaleString("fr-FR");
+const titleCase = s => s.toLowerCase().replace(/(^|[\s'’-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
+
+// ---------- helpers: DOM built with textContent only (data comes from a public website)
+function h(tag, props, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k === "style") el.style.cssText = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat()) if (c != null && c !== false) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return el;
+}
+const svgNS = "http://www.w3.org/2000/svg";
+function s(tag, attrs) { const el = document.createElementNS(svgNS, tag); for (const [k, v] of Object.entries(attrs || {})) el.setAttribute(k, v); return el; }
+const ICON = {
+  buyer: '<path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5"/>',
+  pin: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  box: '<path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8"/>',
+  ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+  pdf: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>',
+  file: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  chev: '<path d="M6 9l6 6 6-6"/>',
+};
+function icon(name, cls) {
+  const el = document.createElementNS(svgNS, "svg");
+  el.setAttribute("viewBox", "0 0 24 24"); el.setAttribute("fill", "none"); el.setAttribute("stroke", "currentColor");
+  el.setAttribute("stroke-width", "2"); el.setAttribute("stroke-linecap", "round"); el.setAttribute("stroke-linejoin", "round");
+  el.setAttribute("aria-hidden", "true"); if (cls) el.setAttribute("class", cls);
+  el.innerHTML = ICON[name]; // constant markup above, never data
+  return el;
+}
+
+// ---------- data prep
+const offers = DATA.offres.map(o => {
+  const villes = (o.lieu || "").split(/[,;\/]/).map(v => v.trim()).filter(Boolean).map(titleCase);
+  return { ...o, villes: villes.length ? villes : ["Non précisé"],
+    hay: plain([o.ref, o.objet, o.acheteur, o.lieu, o.cat, o.nature, ...(o.conditions || []),
+      ...(o.articles || []).map(a => `${a.d} ${a.s || ""}`)].join(" ")) };
+});
+const dayKey = ts => { const d = new Date(ts); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
+const startOfToday = new Date(new Date(NOW).setHours(0, 0, 0, 0)).getTime();
+
+const state = { q: "", due: "all", cat: "", dom: "", ville: "", day: "", onlyNew: false, hideCancel: false, sort: "due", view: "cards", shown: 30, tsort: null };
+
+function passes(o, skip) {
+  if (o.dl_ts && o.dl_ts < NOW) return false;
+  if (state.q && !state.q.split(/\s+/).every(w => o.hay.includes(w))) return false;
+  if (state.due !== "all" && !(o.dl_ts && o.dl_ts - NOW <= +state.due * DAY)) return false;
+  if (skip !== "cat" && state.cat && o.cat !== state.cat) return false;
+  if (skip !== "dom" && state.dom && o.nature !== state.dom) return false;
+  if (skip !== "ville" && state.ville && !o.villes.includes(state.ville)) return false;
+  if (skip !== "day" && state.day && (!o.dl_ts || dayKey(o.dl_ts) !== state.day)) return false;
+  if (state.onlyNew && !o.nouveau) return false;
+  if (state.hideCancel && o.annule) return false;
+  return true;
+}
+const countBy = (arr, fn) => { const m = new Map(); for (const o of arr) for (const k of [].concat(fn(o))) m.set(k, (m.get(k) || 0) + 1); return m; };
+
+// ---------- tooltip
+const tip = document.getElementById("tip");
+function showTip(evt, title, rows) {
+  tip.replaceChildren(h("div", { class: "t-title" }, title),
+    ...rows.map(r => h("div", { class: "t-row" }, r.color ? h("span", { class: "key", style: `background:${r.color}` }) : null, h("b", {}, fmtN(r.value)), h("span", {}, r.label))));
+  tip.classList.add("on");
+  const rect = evt.currentTarget && evt.type === "focus" ? evt.currentTarget.getBoundingClientRect() : null;
+  const x = rect ? rect.left + rect.width / 2 : evt.clientX, y = rect ? rect.top : evt.clientY;
+  const w = tip.offsetWidth, hh = tip.offsetHeight;
+  tip.style.left = Math.min(Math.max(8, x - w / 2), innerWidth - w - 8) + "px";
+  tip.style.top = (y - hh - 12 < 8 ? y + 18 : y - hh - 12) + "px";
+}
+const hideTip = () => tip.classList.remove("on");
+
+// ---------- charts
+function dataTable(target, head, rows) {
+  target.replaceChildren(h("table", {}, h("thead", {}, h("tr", {}, head.map((c, i) => h("th", { class: i ? "num" : "" }, c)))),
+    h("tbody", {}, rows.map(r => h("tr", {}, r.map((c, i) => h("td", { class: i ? "num" : "" }, i ? fmtN(c) : c)))))));
+}
+function barChart(id, tableId, map, selected, onPick, label) {
+  const el = document.getElementById(id);
+  const items = [...map.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const top = items.slice(0, 10), max = top.length ? top[0][1] : 1;
+  el.classList.toggle("has-sel", !!selected);
+  if (!top.length) { el.replaceChildren(h("div", { class: "empty-chart" }, "Aucune donnée pour ces filtres")); }
+  else el.replaceChildren(...top.map(([k, v]) => {
+    const row = h("button", { class: "bar-row" + (k === selected ? " sel" : ""), "aria-pressed": String(k === selected), "aria-label": `${k} : ${v} avis`,
+      onclick: () => onPick(k === selected ? "" : k),
+      onpointermove: e => showTip(e, label, [{ label: k, value: v, color: "var(--s1)" }]), onpointerleave: hideTip,
+      onfocus: e => showTip(e, label, [{ label: k, value: v, color: "var(--s1)" }]), onblur: hideTip },
+      h("span", { class: "lab" }, k),
+      h("span", { class: "track" }, h("span", { class: "bar", style: `width:calc(${(v / max) * 100}% - 34px)` }), h("span", { class: "val" }, fmtN(v))));
+    return row;
+  }));
+  dataTable(document.getElementById(tableId), [label, "Avis"], items.map(([k, v]) => [k, v]));
+}
+function dayChart(list) {
+  const el = document.getElementById("c-days");
+  const days = Array.from({ length: 14 }, (_, i) => startOfToday + i * DAY);
+  const byDay = days.map(d => { const k = dayKey(d); const per = {}; CATS.forEach(c => per[c] = 0); let other = 0;
+    for (const o of list) if (o.dl_ts && dayKey(o.dl_ts) === k) { if (o.cat in per) per[o.cat]++; else other++; }
+    return { ts: d, key: k, per, other, total: CATS.reduce((a, c) => a + per[c], 0) + other }; });
+  const max = Math.max(1, ...byDay.map(d => d.total));
+  const step = max <= 5 ? 1 : max <= 10 ? 2 : max <= 25 ? 5 : max <= 50 ? 10 : max <= 100 ? 20 : Math.ceil(max / 5 / 50) * 50;
+  const yMax = Math.ceil(max / step) * step;
+  const W = Math.max(300, el.clientWidth || 760), H = 230, L = 30, R = 6, T = 14, B = 34, pw = W - L - R, ph = H - T - B, band = pw / 14, cw = Math.min(24, band * 0.56);
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: "img", "aria-label": "Nombre d'avis par date limite sur 14 jours, par catégorie" });
+  for (let v = 0; v <= yMax; v += step) {
+    const y = T + ph - (v / yMax) * ph;
+    svg.append(s("line", { x1: L, x2: W - R, y1: y, y2: y, stroke: v ? "var(--line)" : "var(--axis)", "stroke-width": 1 }));
+    const t = s("text", { x: L - 6, y: y + 3.5, "text-anchor": "end" }); t.textContent = v; svg.append(t);
+  }
+  const fmtDay = new Intl.DateTimeFormat("fr-FR", { weekday: "short", day: "numeric" });
+  const fmtLong = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  el.classList.toggle("has-sel", !!state.day);
+  byDay.forEach((d, i) => {
+    const x = L + i * band + (band - cw) / 2;
+    const g = s("g", { class: "col" + (d.key === state.day ? " sel" : ""), tabindex: 0, role: "button",
+      "aria-label": `${fmtLong.format(d.ts)} : ${d.total} avis` });
+    g.append(s("rect", { class: "hit", x: L + i * band + 1, y: T, width: band - 2, height: ph + B - 4, rx: 6 }));
+    let y = T + ph;
+    const segs = [...CATS.map(c => [c, d.per[c], catVar(c)]), ["Autres", d.other, "var(--s0)"]].filter(x => x[1] > 0);
+    segs.forEach(([c, n, col], j) => {
+      const hgt = (n / yMax) * ph, isTop = j === segs.length - 1, gap = j ? 2 : 0;
+      const yy = y - hgt;
+      const top = isTop ? Math.min(4, hgt - gap) : 0;
+      // rectangle with 4px rounded data-end only on the top segment, square at the baseline
+      const p = `M${x},${y - gap} V${yy + top} ${top ? `Q${x},${yy} ${x + top},${yy} H${x + cw - top} Q${x + cw},${yy} ${x + cw},${yy + top}` : `H${x + cw}`} V${y - gap} Z`;
+      if (hgt - gap > 0.5) g.append(s("path", { d: p, fill: col, class: "seg-r" }));
+      y = yy;
+    });
+    if (d.total) { const t = s("text", { x: x + cw / 2, y: T + ph - (d.total / yMax) * ph - 5, "text-anchor": "middle", style: "fill:var(--ink);font-weight:600" }); t.textContent = d.total; g.append(t); }
+    const lab = s("text", { x: L + i * band + band / 2, y: H - 12, "text-anchor": "middle" });
+    const short = band < 38; // écran étroit : seulement le numéro du jour
+    lab.textContent = i === 0 ? (short ? "Auj" : "Auj.") : short ? String(new Date(d.ts).getDate()) : fmtDay.format(d.ts).replace(".", ""); g.append(lab);
+    const rows = () => [...CATS.map(c => ({ label: c, value: d.per[c], color: catVar(c) })), ...(d.other ? [{ label: "Autres", value: d.other, color: "var(--s0)" }] : [])];
+    g.addEventListener("pointermove", e => showTip(e, `${fmtLong.format(d.ts)} · ${d.total} avis`, rows()));
+    g.addEventListener("pointerleave", hideTip);
+    g.addEventListener("focus", e => showTip(e, `${fmtLong.format(d.ts)} · ${d.total} avis`, rows()));
+    g.addEventListener("blur", hideTip);
+    const pick = () => { state.day = state.day === d.key ? "" : d.key; state.dayLabel = fmtLong.format(d.ts); state.shown = 30; render(); };
+    g.addEventListener("click", pick);
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+    svg.append(g);
+  });
+  el.replaceChildren(svg);
+  dataTable(document.getElementById("t-days"), ["Jour", ...CATS, "Total"], byDay.map(d => [fmtLong.format(d.ts), ...CATS.map(c => d.per[c]), d.total]));
+}
+document.getElementById("c-days-legend").replaceChildren(...CATS.map(c => h("span", {}, h("i", { style: `background:${catVar(c)}` }), c)));
+
+// ---------- KPIs
+function kpis(list) {
+  document.getElementById("k-total").textContent = fmtN(list.length);
+  const per = countBy(list, o => o.cat);
+  const split = document.getElementById("k-split");
+  split.replaceChildren(...CATS.filter(c => per.get(c)).map(c => h("span", { style: `flex:${per.get(c)};background:${catVar(c)}`, title: `${c} : ${per.get(c)}` })));
+  document.getElementById("k-legend").replaceChildren(...CATS.filter(c => per.get(c)).map(c => h("span", {}, h("i", { style: `background:${catVar(c)}` }), `${c} ${fmtN(per.get(c))}`)));
+  const nNew = list.filter(o => o.nouveau).length;
+  document.getElementById("k-new").textContent = fmtN(nNew);
+  document.getElementById("k-new-sub").textContent = `depuis le dernier envoi`;
+  const urg = list.filter(o => o.dl_ts && o.dl_ts - NOW <= 2 * DAY).length;
+  document.getElementById("k-urgent").textContent = fmtN(urg);
+  document.getElementById("k-urgent-card").classList.toggle("alert", urg > 0);
+  document.getElementById("k-buyers").textContent = fmtN(new Set(list.map(o => o.acheteur)).size);
+  document.getElementById("k-cities").textContent = `dans ${fmtN(new Set(list.flatMap(o => o.villes)).size)} villes`;
+}
+
+// ---------- results
+const fmtDue = new Intl.DateTimeFormat("fr-FR", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+function relDue(ts) {
+  if (!ts) return "date inconnue";
+  const d = ts - NOW;
+  if (d < 0) return "clôturé";
+  if (d < 3600e3) return `dans ${Math.max(1, Math.round(d / 60e3))} min`;
+  if (d < DAY) return `dans ${Math.round(d / 3600e3)} h`;
+  const j = Math.round(d / DAY); return `dans ${j} jour${j > 1 ? "s" : ""}`;
+}
+function offerCard(o) {
+  const urgent = o.dl_ts && o.dl_ts - NOW <= 2 * DAY;
+  const arts = o.articles || [];
+  const body = h("div", { class: "body" });
+  const det = h("details", { class: "offer" + (o.annule ? " annule" : "") },
+    h("summary", {},
+      h("span", { class: "stripe", style: `background:${catVar(o.cat)}` }),
+      h("div", { class: "main" },
+        h("div", { class: "tags" }, h("span", { class: "ref" }, `#${o.ref}`),
+          o.nouveau ? h("span", { class: "badge new" }, "Nouveau") : null,
+          o.annule ? h("span", { class: "badge cancel" }, "Annulé") : null),
+        h("h3", {}, o.objet),
+        h("div", { class: "meta" },
+          h("span", {}, icon("buyer"), o.acheteur),
+          h("span", {}, icon("pin"), o.villes.join(", ")),
+          h("span", {}, h("span", { class: "dot", style: `background:${catVar(o.cat)}` }), `${o.cat} › ${o.nature}`),
+          arts.length ? h("span", {}, icon("box"), `${arts.length} article${arts.length > 1 ? "s" : ""}`) : null)),
+      h("div", { class: "due" + (urgent ? " urgent" : "") },
+        h("div", { class: "d" }, o.dl_ts ? fmtDue.format(o.dl_ts) : o.dl),
+        h("div", { class: "r" }, urgent ? "⏰ " : "", relDue(o.dl_ts)),
+        icon("chev", "chev"))),
+    body);
+  det.addEventListener("toggle", () => {
+    if (!det.open || body.childElementCount) return;
+    if (arts.length) body.append(h("section", {}, h("h4", {}, `Articles (${arts.length})`),
+      h("div", { style: "overflow-x:auto" }, h("table", {},
+        h("thead", {}, h("tr", {}, h("th", {}, "N°"), h("th", {}, "Désignation"), h("th", { class: "num" }, "Qté"), h("th", {}, "Unité"), h("th", {}, "Spécifications"), h("th", {}, "Garantie"))),
+        h("tbody", {}, arts.map(a => h("tr", {}, h("td", {}, a.n), h("td", {}, a.d), h("td", { class: "num" }, a.q), h("td", {}, a.u), h("td", {}, a.s), h("td", {}, a.g))))))));
+    const c = o.conditions || [];
+    body.append(h("section", {}, h("h4", {}, "Conditions trouvées dans les pièces jointes"),
+      c.length ? [o.ocr ? h("p", { class: "note" }, "Lu automatiquement (OCR) : vérifiez toujours sur le PDF.") : null, h("ul", {}, c.map(x => h("li", {}, x)))]
+               : h("p", { class: "note" }, "Aucune condition détectée automatiquement : lisez le PDF.")));
+    body.append(h("section", {}, h("h4", {}, "Liens"), h("div", { class: "links" },
+      h("a", { href: o.url, target: "_blank", rel: "noopener" }, icon("ext"), h("span", {}, "Voir sur le portail")),
+      (o.pieces || []).map(p => h("a", { href: p.url, target: "_blank", rel: "noopener" }, icon("pdf"), h("span", {}, p.nom))),
+      o.fiche ? h("a", { href: o.fiche, target: "_blank", rel: "noopener" }, icon("file"), h("span", {}, "Fiche GitHub")) : null)));
+  });
+  return det;
+}
+const SORTS = {
+  due: (a, b) => (a.dl_ts || 9e15) - (b.dl_ts || 9e15),
+  pub: (a, b) => (b.pub_ts || 0) - (a.pub_ts || 0),
+  art: (a, b) => (b.articles || []).length - (a.articles || []).length,
+  buyer: (a, b) => a.acheteur.localeCompare(b.acheteur, "fr"),
+};
+const COLS = [
+  ["Date limite", o => o.dl_ts || 9e15, o => o.dl_ts ? fmtDue.format(o.dl_ts) : o.dl],
+  ["Réf.", o => o.ref, o => o.ref],
+  ["Objet", o => o.objet, o => o.objet],
+  ["Domaine", o => o.nature, o => o.nature],
+  ["Acheteur", o => o.acheteur, o => o.acheteur],
+  ["Ville", o => o.villes.join(", "), o => o.villes.join(", ")],
+  ["Articles", o => (o.articles || []).length, o => (o.articles || []).length],
+];
+function tableView(list) {
+  const rows = list.slice(0, state.shown);
+  return h("div", { class: "tbl-wrap" }, h("table", {},
+    h("thead", {}, h("tr", {}, COLS.map(([name], i) => h("th", { class: i === 6 ? "num" : "", "aria-sort": state.tsort && state.tsort[0] === i ? (state.tsort[1] > 0 ? "ascending" : "descending") : null },
+      h("button", { onclick: () => { state.tsort = state.tsort && state.tsort[0] === i ? [i, -state.tsort[1]] : [i, 1]; render(); } },
+        name, state.tsort && state.tsort[0] === i ? (state.tsort[1] > 0 ? " ↑" : " ↓") : ""))))),
+    h("tbody", {}, rows.map(o => h("tr", {}, COLS.map(([, , show], i) => i === 2
+      ? h("td", {}, o.nouveau ? h("span", { class: "badge new", style: "margin-right:6px" }, "Nouveau") : null, h("a", { href: o.url, target: "_blank", rel: "noopener" }, show(o)))
+      : h("td", { class: i === 6 ? "num" : "", style: i === 0 && o.dl_ts && o.dl_ts - NOW <= 2 * DAY ? "color:var(--critical);font-weight:600;white-space:nowrap" : i === 0 ? "white-space:nowrap" : "" }, show(o))))))));
+}
+
+// ---------- filters UI
+function fillSelect(id, values, current, label) {
+  const sel = document.getElementById(id);
+  sel.replaceChildren(h("option", { value: "" }, label), ...values.map(([v, n]) => h("option", { value: v }, `${v} (${n})`)));
+  if (current && !values.some(([v]) => v === current)) sel.append(h("option", { value: current }, `${current} (0)`));
+  sel.value = current; sel.classList.toggle("on", !!current);
+}
+const sortedEntries = m => [...m.entries()].sort((a, b) => a[0].localeCompare(b[0], "fr"));
+
+let current = [];
+function render() {
+  const list = offers.filter(o => passes(o));
+  current = state.tsort
+    ? list.slice().sort((a, b) => { const f = COLS[state.tsort[0]][1]; const x = f(a), y = f(b); return (x > y ? 1 : x < y ? -1 : 0) * state.tsort[1]; })
+    : list.slice().sort(SORTS[state.sort]);
+  kpis(list);
+  barChart("c-dom", "t-dom", countBy(offers.filter(o => passes(o, "dom")), o => o.nature), state.dom, v => { state.dom = v; state.shown = 30; render(); }, "Domaine");
+  barChart("c-ville", "t-ville", countBy(offers.filter(o => passes(o, "ville")), o => o.villes), state.ville, v => { state.ville = v; state.shown = 30; render(); }, "Ville");
+  dayChart(offers.filter(o => passes(o, "day")));
+  fillSelect("cat", sortedEntries(countBy(offers.filter(o => passes(o, "cat")), o => o.cat)), state.cat, "Catégorie");
+  fillSelect("dom", sortedEntries(countBy(offers.filter(o => passes(o, "dom")), o => o.nature)), state.dom, "Domaine");
+  fillSelect("ville", sortedEntries(countBy(offers.filter(o => passes(o, "ville")), o => o.villes)), state.ville, "Ville");
+  const dc = document.getElementById("dayChip");
+  dc.replaceChildren(state.day ? h("button", { class: "chip on", onclick: () => { state.day = ""; render(); }, "aria-label": "Retirer le filtre du jour" }, `Clôture le ${state.dayLabel}`, h("span", { class: "x" }, "×")) : "");
+  for (const b of document.querySelectorAll("#due button")) b.setAttribute("aria-pressed", String(b.dataset.v === state.due));
+  for (const b of document.querySelectorAll("#view button")) b.setAttribute("aria-pressed", String(b.dataset.v === state.view));
+  for (const [id, k] of [["onlyNew", "onlyNew"], ["hideCancel", "hideCancel"]]) { const b = document.getElementById(id); b.classList.toggle("on", state[k]); b.setAttribute("aria-pressed", String(state[k])); }
+  const active = state.q || state.due !== "all" || state.cat || state.dom || state.ville || state.day || state.onlyNew || state.hideCancel;
+  document.getElementById("reset").hidden = !active;
+  document.getElementById("r-count").textContent = `· ${fmtN(current.length)} résultat${current.length > 1 ? "s" : ""}`;
+  const res = document.getElementById("results");
+  if (!current.length) res.replaceChildren(h("div", { class: "empty" }, h("b", {}, "Aucun avis ne correspond à vos filtres"), "Élargissez la recherche ou ", h("a", { href: "#", onclick: e => { e.preventDefault(); resetAll(); } }, "réinitialisez les filtres"), "."));
+  else res.replaceChildren(state.view === "table" ? tableView(current) : h("div", { class: "list" }, current.slice(0, state.shown).map(offerCard)));
+  const more = document.getElementById("more");
+  more.hidden = current.length <= state.shown;
+  more.textContent = `Afficher plus (${fmtN(current.length - state.shown)} restants)`;
+}
+function resetAll() { Object.assign(state, { q: "", due: "all", cat: "", dom: "", ville: "", day: "", onlyNew: false, hideCancel: false, shown: 30, tsort: null }); document.getElementById("q").value = ""; render(); }
+
+let qTimer;
+document.getElementById("q").addEventListener("input", e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = plain(e.target.value.trim()); state.shown = 30; render(); }, 150); });
+document.getElementById("due").addEventListener("click", e => { const v = e.target.dataset && e.target.dataset.v; if (v) { state.due = v; state.shown = 30; render(); } });
+document.getElementById("view").addEventListener("click", e => { const v = e.target.dataset && e.target.dataset.v; if (v) { state.view = v; render(); } });
+for (const id of ["cat", "dom", "ville"]) document.getElementById(id).addEventListener("change", e => { state[id] = e.target.value; state.shown = 30; render(); });
+document.getElementById("sort").addEventListener("change", e => { state.sort = e.target.value; state.tsort = null; render(); });
+document.getElementById("onlyNew").addEventListener("click", () => { state.onlyNew = !state.onlyNew; state.shown = 30; render(); });
+document.getElementById("hideCancel").addEventListener("click", () => { state.hideCancel = !state.hideCancel; state.shown = 30; render(); });
+document.getElementById("reset").addEventListener("click", resetAll);
+document.getElementById("more").addEventListener("click", () => { state.shown += 30; render(); });
+document.getElementById("theme").addEventListener("click", () => {
+  const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = dark ? "light" : "dark";
+});
+document.getElementById("csv").addEventListener("click", () => {
+  const cell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const head = ["Référence", "Objet", "Catégorie", "Domaine", "Acheteur", "Lieu", "Mise en ligne", "Date limite", "Nouveau", "Annulé", "Nb articles", "Articles", "Conditions", "Lien portail"];
+  const lines = current.map(o => [o.ref, o.objet, o.cat, o.nature, o.acheteur, o.lieu, o.pub, o.dl, o.nouveau ? "oui" : "", o.annule ? "oui" : "",
+    (o.articles || []).length, (o.articles || []).map(a => `${a.d} (${a.q} ${a.u})`).join(" | "), (o.conditions || []).join(" | "), o.url].map(cell).join(";"));
+  const blob = new Blob(["﻿" + [head.map(cell).join(";"), ...lines].join("\r\n")], { type: "text/csv;charset=utf-8" });
+  const a = h("a", { href: URL.createObjectURL(blob), download: `bons_de_commande_${new Date().toISOString().slice(0, 10)}.csv` });
+  document.body.append(a); a.click(); a.remove();
+});
+if (DATA.repo) { const r = document.getElementById("repo"); r.href = DATA.repo; r.hidden = false; }
+document.getElementById("generated").textContent = `Rapport du ${DATA.genere} · ${fmtN(DATA.nouveaux)} nouveau${DATA.nouveaux > 1 ? "x" : ""}`;
+document.getElementById("foot").textContent = `Source : Portail marocain des marchés publics (marchespublics.gov.ma). Conditions extraites automatiquement des pièces jointes : vérifiez toujours le PDF avant de soumettre un devis.`;
+render();
+let rsz, lastW = innerWidth;
+addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(() => { if (innerWidth !== lastW) { lastW = innerWidth; dayChart(offers.filter(o => passes(o, "day"))); } }, 150); });
+})();
+</script>
+</body>
+</html>
