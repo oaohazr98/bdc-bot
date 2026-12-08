@@ -43,6 +43,15 @@ def md(s) -> str:
     return re.sub(r"\s+", " ", str(s or "")).replace("|", "\\|").strip()
 
 
+XML_TAG = re.compile(r"</?[A-Za-z]+:[A-Za-z][^<>]*>")
+
+
+def no_xml(lines: list[str]) -> list[str]:
+    """Enlève les restes de balises Word (<w:tab …/>) des anciennes extractions."""
+    out = [re.sub(r"\s+", " ", XML_TAG.sub(" ", s)).strip() for s in lines or []]
+    return [s for s in out if s]
+
+
 def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
 
@@ -85,7 +94,7 @@ def make_record(d, conditions: list[str], used_ocr: bool, errors: list[str]) -> 
         "id": d.id, "ref": d.ref, "objet": d.objet, "acheteur": d.acheteur, "lieu": d.lieu,
         "categorie": cat, "nature": nature, "mise_en_ligne": d.mise_en_ligne,
         "date_limite": d.date_limite, "annule": d.annule, "url": d.url,
-        "articles": d.articles, "conditions": conditions, "ocr": used_ocr, "erreurs": errors,
+        "articles": d.articles, "conditions": no_xml(conditions), "ocr": used_ocr, "erreurs": errors,
         "pieces": [{"nom": n, "url": u} for n, u in d.pieces],
         "fiche": rel, "ajoute_le": datetime.now(MAROC_TZ).strftime("%d/%m/%Y %H:%M"),
     }
@@ -121,7 +130,7 @@ def write_fiche(rec: dict):
     if rec["conditions"]:
         if rec["ocr"]:
             L += ["_Lu par OCR : vérifiez toujours sur le PDF._", ""]
-        L += [f"- {c}" for c in rec["conditions"]]
+        L += [f"- {c}" for c in no_xml(rec["conditions"])]
     else:
         L.append("_Aucune condition détectée automatiquement : lisez le PDF._")
     L.append("")
@@ -253,7 +262,7 @@ def build_report_html(new_records: list[dict], db: dict) -> str:
             "cat": r["categorie"], "nature": r["nature"], "pub": r["mise_en_ligne"], "dl": r["date_limite"],
             "pub_ts": _ts(r["mise_en_ligne"]), "dl_ts": _ts(r["date_limite"]),
             "annule": r["annule"], "nouveau": r["id"] in new_ids, "url": r["url"], "ocr": r["ocr"],
-            "conditions": r["conditions"][:25],
+            "conditions": no_xml(r["conditions"])[:25],
             "articles": [{"n": a.get("num", ""), "d": a.get("designation", ""), "q": a.get("Quantité", ""),
                           "u": a.get("Unité de mesure", ""), "s": (a.get("specs") or "")[:500],
                           "g": "" if a.get("Garanties exigées") in (None, "-") else a.get("Garanties exigées")}
