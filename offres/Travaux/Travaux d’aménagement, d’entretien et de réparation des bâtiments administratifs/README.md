@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,36 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/12/2026 10:30 | 14/2026 | [Aménagement des bâtiments administratifs des services relevant de la Direction Régionale de la Direction Régionale de l’](2026-12-11_14-2026_425274.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
 | 11/12/2026 11:00 | 20/BP/2026 | [Travaux d'aménagement et d'entretien du siège du Conseil Provincial de Tétouan.](2026-12-11_20-BP-2026_425277.md) | Province de TETOUAN | TETOUAN |
 | 11/12/2026 13:00 | 44/2026 | [Travaux d’aménagement de la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de la direction ré](2026-12-11_44-2026_425322.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
+| 11/12/2026 14:00 | 48/2026/BG | [TRAVAUX D'AMENAGEMENT DES POSTE DE COMMANDEMENT A INEZGANE, AIT MELLOUL ET LQLIAA RELEVANT DE LA PREFECTURE INEZGANE AIT](2026-12-11_48-2026-BG_426124.md) | GOUVERNEUR DE LA PREFECTURE D'INEZGANE-AIT-MELLOUL | INEZGANE-AIT MELLOUL |
+| 11/12/2026 14:30 | 32/LH/2026 | [entretien courant de bâtiments administratifs.](2026-12-11_32-LH-2026_426114.md) | Commune rurale de LAHOUAZA | SETTAT |
+| 11/12/2026 14:45 | 34/PT/BG/2026 | [TRAVAUX D’ENTRETIEN DE LOGEMENT DE FONCTION A LA PROVINCE DE TAN-TAN](2026-12-11_34-PT-BG-2026_426106.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
 | 11/12/2026 15:00 | 085/2026/9310 | [Travaux de dépose, de modification et de pose de cloisons en aluminium à double vitrage, ainsi que la fourniture et la p](2026-12-11_085-2026-9310_425229.md) | CNSS DIRECTION REGIONALE SETTAT | SETTAT |
+| 11/12/2026 15:00 | 11/2026/CRMEFCS | [Travaux d'aménagement de vestiaire pour Centre Régional des Métiers de l'Éducation et de la Formation Casablanca-Settat ](2026-12-11_11-2026-CRMEFCS_426231.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
+| 11/12/2026 15:00 | 40/2026/DRCTTH | [ENTRETIEN ET REPARATION DU CENTRE CULTUREL LIXUS DE LARACHE.](2026-12-11_40-2026-DRCTTH_426178.md) | DIRECTEUR REGIONAL DE LA CULTURE TANGER-TETOUAN-AL HOCEIMA | LARACHE |
+| 11/12/2026 15:00 | 248/2026/DMSPSNADOR | [TRAVAUX D’AMÉNAGEMENT DES INSTALLATIONS DE PLOMBERIE AU PROFIT DES ÉTABLISSEMENTS DE SANTÉ RELEVANT DE LA DMSPS NADOR.](2026-12-11_248-2026-DMSPSNADOR_426151.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
+| 11/12/2026 15:30 | 15/2026 | [Travaux d’entretien des établissements de la Jeunesse relevant de la Direction Provinciale de Settat.](2026-12-11_15-2026_426294.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SETTAT | SETTAT |
+| 11/12/2026 16:00 | 63/2026 | [Pose et installation de luminaires LED aux tribunaux de la circonscription judicaire](2026-12-11_63-2026_426396.md) | DIRECTION PROVINCIALE DE LA JUSTICE SETTAT | BERRECHID, SETTAT |
+| 11/12/2026 16:00 | 58/2026 | [Entretien des bâtiments administratifs à la commune El Guerdane province de Taroudant.](2026-12-11_58-2026_426191.md) | Commune urbaine de EL GUERDANE | TAROUDANNT |
+| 11/12/2026 16:10 | 143/2026 | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION AU NIVEAU DU LOGEMENT DE FONCTION DE MR LE GOUVERNEUR DE LA PROVINCE DE BENSLIMA](2026-12-11_143-2026_426409.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 11/12/2026 16:30 | 123/2026 | [Travaux d’entretien de réparation et de remise en état du local des compresseurs d’air](2026-12-11_123-2026_426492.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 11/12/2026 16:30 | 55-2026 | [Travaux d’entretien et de peintures des locaux de siège de la direction provinciale de la culture de Kenitra](2026-12-11_55-2026_426479.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
+| 11/12/2026 16:30 | 54-2026 | [Travaux d’entretien et de peintures des locaux de conservatoire de musique de KENITRA](2026-12-11_54-2026_426469.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
+| 11/12/2026 16:30 | 53-2026 | [Travaux d’entretien et de peintures des locaux de conservatoire de musique de sidi kacem](2026-12-11_53-2026_426461.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
+| 11/12/2026 16:30 | 202/2026 | [Travaux d’entretien et de réparation des bâtiments au profit de l'ENSA de Safi](2026-12-11_202-2026_426324.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 11/12/2026 17:00 | 201/2026 | [Travaux de réaménagement du terrain multisport au profit de l'ENSA de Safi](2026-12-11_201-2026_426159.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 11/12/2026 17:45 | 61/2026 | [Travaux d’aménagement de la maison des jeunes El Massira Bensouda province de Fès](2026-12-11_61-2026_426598.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 11/12/2026 17:55 | 51-2026 | [Travaux de réparation des canalisations et de remise en état des installations sanitaires et des toilettes au profit du ](2026-12-11_51-2026_426607.md) | DOMAINE DE LA COMMUNICATION | RABAT |
+| 11/12/2026 18:00 | 41/2026/DRCTTH | [ENTRETIEN ET REPARATION DU CENTRE CULTUREL BNI MAKADA A TANGER.](2026-12-11_41-2026-DRCTTH_426570.md) | DIRECTEUR REGIONAL DE LA CULTURE TANGER-TETOUAN-AL HOCEIMA | TANGER-ASSILAH |
+| 11/12/2026 18:00 | 31/2026/DRARSK/DIAEA | [Travaux d’entretien et de réparation au niveau du siège de la DRA à Kénitra.](2026-12-11_31-2026-DRARSK-DIAEA_426566.md) | Direction Régionale de l'Agriculture de Rabat - Sale - Kenitra | KENITRA |
+| 11/12/2026 18:00 | 15/DPA/2026 | [: Travaux d'aménagement et de réfection des installations de plomberie de l'Institut Spécialisé des Arts Traditionnels d](2026-12-11_15-DPA-2026_426540.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT TETOUAN | TETOUAN |
+| 11/12/2026 18:00 | 17/2026 | [Achat et travaux d'installation de climatiseurs pour la Direction Régionale de la Météorologie du Nord-ouest](2026-12-11_17-2026_426518.md) | DIRECTION REGIONALE DE LA METEOROLOGIE DU NORD-OUEST | RABAT |
+| 11/12/2026 18:00 | 30/2026/DRARSK/DIAEA | [Travaux de réhabilitation de l’étanchéité de l’espace de vente des produits de terroir à Mechraa Belksiri, province de S](2026-12-11_30-2026-DRARSK-DIAEA_426477.md) | Direction Régionale de l'Agriculture de Rabat - Sale - Kenitra | SIDI KACEM |
+| 11/12/2026 19:00 | 09/2026 | [Travaux d'aménagement (clôture, étanchéité et revêtement) à la Direction Régionale de l'Énergie et des Mines d'Errachidi](2026-12-11_09-2026_426634.md) | DIRECTION REGIONALE DE LA TRANSITION ENERGETIQUE ERRACHIDIA | ERRACHIDIA |
+| 11/12/2026 20:00 | 09/2026/LAB | [Travaux d’aménagement des classes et internat au Lycée Agricole de Berkane](2026-12-11_09-2026-LAB_426646.md) | DIRECTEUR DU LYCEE AGRICOLE DE BERKANE-TAOURIRTE | BERKANE |
+| 13/12/2026 16:00 | 161/2026/IAV | [Entretien des bâtiments pédagogiques et administratifs](2026-12-13_161-2026-IAV_426359.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 14/12/2026 10:00 | 87/2026/INRH/CRT | [Fourniture et pose de Robinet Mitigeur pour LP-CR-TANGER](2026-12-14_87-2026-INRH-CRT_426593.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 14/12/2026 14:00 | 23/ENCGM/2026 | [Agencement, aménagement et installation à l'ENCG Marrakech d'un espace administratif modulaire de 6x6m comprenant un bur](2026-12-14_23-ENCGM-2026_425288.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 14/12/2026 14:00 | 07/2026 | [Travaux d’entretien, de réparation et de remise en état des sanitaires réservés aux formatrices et au personnel administ](2026-12-14_07-2026_426121.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
+| 15/12/2026 14:00 | 02/2026 | [Aménagement du réseau des agences ANAPEC de la région Rabat-Salé-Kénitra](2026-12-15_02-2026_426626.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE RABAT SALE KENITRA | RABAT, KENITRA, KHEMISSET, SIDI KACEM |
+| 16/12/2026 12:00 | 10/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS RELEVANT DE LA DRCA TTH (CENTRES DU CONSEIL AGRICOLE MOKRISSATE ET D](2026-12-16_10-FONC-DRCATTH-2026_426221.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | TETOUAN, OUEZZANE |
 | 17/12/2026 12:00 | 40/2026 | [TRAVAUX D’AMENAGEMENT DES ABRIES DES VOYAGEURS A LA COMMUNE D’ER-RTEB PROVINCE D'ERRACHIDIA](2026-12-17_40-2026_425265.md) | Commune rurale de ER-RTEB | ERRACHIDIA |

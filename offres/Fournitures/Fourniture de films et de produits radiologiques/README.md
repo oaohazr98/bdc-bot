@@ -1,0 +1,10 @@
+# Fourniture de films et de produits radiologiques
+
+Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
+
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 15:20 | 15/PT/INDH/2026 | [Réalisation et production d'un film documentaire institutionnel et de trois (03) capsules audiovisuelles sur les program](2026-12-11_15-PT-INDH-2026_426199.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
+| 11/12/2026 16:30 | 102/2026/CHR/BM | [ACHAT DES FILMS NUMERIQUE DE RADIOLOGIE POUR L'HOPITAL DE PROXIMITE MY ISMAIL DE KASBA TADLA](2026-12-11_102-2026-CHR-BM_426495.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
