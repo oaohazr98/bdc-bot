@@ -2,9 +2,10 @@ name: Bons de commande
 
 on:
   schedule:
-    # Heures en UTC. Maroc = UTC+1 -> 8h, 12h, 16h et 20h au Maroc
+    # Heures en UTC. Maroc = UTC+1 -> 8h17, 12h17, 16h17 et 20h17 au Maroc
     # (le portail est ouvert de 7h30 à minuit).
-    - cron: "0 7,11,15,19 * * *"
+    # Minute 17 et pas 0 : GitHub retarde ou saute souvent les tâches lancées à l'heure pile.
+    - cron: "17 7,11,15,19 * * *"
   workflow_dispatch: {}   # bouton "Run workflow" pour lancer à la main
 
 permissions:
