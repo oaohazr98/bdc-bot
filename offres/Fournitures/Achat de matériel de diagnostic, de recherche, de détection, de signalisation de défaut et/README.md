@@ -1,0 +1,19 @@
+# Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et
+
+Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
+
+## ⏳ En cours (11)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 23:30 | 66/2026 | [Fourniture des panneaux de signalisation verticales destinés à l’entretien du réseau routier de la DPETL de Sidi ifni à ](2026-12-11_66-2026_426717.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
+| 12/12/2026 10:10 | 45/FPK/2026 | [Achat de matériel scientifique.](2026-12-12_45-FPK-2026_426746.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 12/12/2026 16:30 | BC-221-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-12_BC-221-ISSS-2026_426494.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 12/12/2026 16:30 | BC-218-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet « Conception d’un système embarqué intelligent pour ](2026-12-12_BC-218-ISSS-2026_425973.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 14/12/2026 09:30 | 57/2026 | [Fourniture et pose de panneaux de signalisation sur le réseau routier de la DPETL de Meknès -Préfecture de Meknès-](2026-12-14_57-2026_426812.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
+| 14/12/2026 10:00 | 161/2026 | [Achat d’un 'Échographe vétérinaire et sonde micro-convex dans le cadre du projet de recherche de la valorisation des pla](2026-12-14_161-2026_427438.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 14/12/2026 10:00 | 159/2026 | [Achat d’une balance de précision MPB destinée aux travaux pratiques de chimie thérapeutique I et II de la Faculté de Méd](2026-12-14_159-2026_427409.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 14/12/2026 10:00 | 06/12/fnc/2026 | [achat de matériel scientifique pour LISTI de l’ENSAA 2026.](2026-12-14_06-12-fnc-2026_427083.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 13:00 | 212/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-14_212-2026_427081.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 14/12/2026 13:30 | 89/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-14_89-2026-CRRATNG_427321.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |

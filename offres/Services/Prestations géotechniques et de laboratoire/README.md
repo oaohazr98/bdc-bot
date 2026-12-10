@@ -2,8 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 15:15 | 29/TA/BC/2026 | [REALISATION DES ESSAIS DE CONTROLE ET SUIVI DE LA QUALITE DES TRAVAUX D’ÉLARGISSEMENT ET RENFORCEMENT DE LA ROUTE RELIAN](2026-12-11_29-TA-BC-2026_425923.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 11/12/2026 21:00 | 25/2026/AZ | [Programme Prioritaire de Connectivité Intercommunale : Réalisation des essais de contrôle et suivi de la qualité des tra](2026-12-11_25-2026-AZ_426677.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
+| 11/12/2026 22:00 | 26/2026/AZ | [DC 2026 : Réalisation des essais de contrôle et suivi de la qualité des travaux de réparation des dégâts de crues de la ](2026-12-11_26-2026-AZ_426686.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
+| 12/12/2026 16:00 | BCE/INFRA/64/2026 | [ETUDE GEOTECHNIQUE DE RENFORCEMENT DES SECTIONS DE LA RN 7 DU PK 86+620 AU PK 90+000. PREFECTURE DE MARRAKECH.](2026-12-12_BCE-INFRA-64-2026_427571.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 14/12/2026 09:30 | 54/BC/2026 | [Etudes géotechnique des sols pour le remplacement des salles en préfabriqué à l’ancienne école AL FADILA situé à la comm](2026-12-14_54-BC-2026_427005.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 14/12/2026 10:00 | 27/2026 | [Contrôle de qualité des travaux de Fourniture et pose des panneaux de signalisation verticale et équipements de sécurité](2026-12-14_27-2026_427508.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MOHAMMADIA | MAROC, MOHAMMADIA |
+| 14/12/2026 10:00 | 17/2026 | [Etude géotechnique concernant les travaux de construction et revêtement de la route reliant la mosquée Mohammadia et la ](2026-12-14_17-2026_426719.md) | COMMUNE AGHBALOU AQORAR | SEFROU |
+| 14/12/2026 11:00 | 22/2026 | [ETUDE GEOTECHNIQUE](2026-12-14_22-2026_427123.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHEFCHAOUEN | CHEFCHAOUEN |

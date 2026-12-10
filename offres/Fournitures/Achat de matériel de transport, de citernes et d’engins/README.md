@@ -2,13 +2,23 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 15:00 | 28/2026/INDH | [Acquisition d’un cyclomoteur de type C50 NEW RIM, de marque DOCKER ou similaire, au profit de la Division de l’Action So](2026-12-11_28-2026-INDH_425984.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 15:30 | 44/2026 | [ACHAT DE CITERNES](2026-12-11_44-2026_426130.md) | Commune LABRIKIYNE | REHAMNA |
 | 11/12/2026 16:00 | 76/2026/SAD/GSTTTA | [Achat de véhicule de fonction pour les besoins du Groupement Sanitaire Territorial Tanger – Tétouan – Al Hoceima.](2026-12-11_76-2026-SAD-GSTTTA_426325.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 11/12/2026 16:30 | 26/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_26-2026_426486.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 11/12/2026 16:30 | 25/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_25-2026_426445.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 14/12/2026 09:00 | 28/2026 | [Acquisition de Véhicule de service](2026-12-14_28-2026_427589.md) | Commune rurale de OULAD BOUGHADI | KHOURIBGA |
+| 14/12/2026 10:00 | 27/0.M/2026 | [ACQUISITION D'UNE AMBULANCE POUR LA COMMUNE OULED M’RAH](2026-12-14_27-0-M-2026_427761.md) | Commune urbaine de OULAD M'RAH | SETTAT |
+| 14/12/2026 10:00 | 11/CPTT/2026 | [Achat de voiture de service au profit de la perception communal à Tan-Tan.](2026-12-14_11-CPTT-2026_427183.md) | Province de TAN-TAN | TAN-TAN |
+| 14/12/2026 10:00 | 27/2026 | [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-14_27-2026_426530.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 14/12/2026 12:00 | 14/2026 | [ACQUISITION D’UNE MOTO ELECTRIQUE AU PROFIT DE LA COMMUNE OULAD CHRIF](2026-12-14_14-2026_426120.md) | COMMUNE OULAD CHRIF | TAZA |
+| 15/12/2026 09:00 | 03/2026 | [Achat d’un fourgon mortuaire pour le compte de groupement des collectivités territoriales de sidi kacem](2026-12-15_03-2026_427763.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 15/12/2026 10:00 | 80/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-15_80-2026-INRH-SIEGE-CASABLANCA_426198.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 15/12/2026 12:00 | 09/2026/INRH/CRN | [Acquisition d'une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière du centre](2026-12-15_09-2026-INRH-CRN_427440.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
+| 15/12/2026 12:00 | 21/2026 | [ACHAT D’UN CAMION](2026-12-15_21-2026_427066.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 15/12/2026 14:00 | 44-2026 | [ACHAT DE MOTOS DE SERVICE POUR LA COMMUNE D’EL –OUATIA PROVINCE DE TAN-TAN.](2026-12-15_44-2026_427362.md) | Commune urbaine de EL OUATIA | TAN-TAN |
+| 16/12/2026 14:00 | 36/2026/ABHT | [Acquisition de deux véhicules utilitaires neufs.](2026-12-16_36-2026-ABHT_425951.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |

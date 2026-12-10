@@ -2,10 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 15:00 | 18/BC/OA/2026 | [PRESTATIONS DE TRI, DE CLASSEMENT, D’INVENTAIRE, DE CONDITIONNEMENT ET DE NUMÉRISATION DES DOSSIERS DES APPELS D’OFFRES,](2026-12-11_18-BC-OA-2026_425789.md) | SOCIETE DE DEVELOPPEMENT LOCAL OUARZAZATE AMENAGEMENT | OUARZAZATE |
 | 11/12/2026 16:30 | 49/PB/DE/INDH/2026 | [Le suivi d’exécution des travaux d’aménagement du : -Centre de l’association Anoujoud à la commune de Tissaf ; -Centre d](2026-12-11_49-PB-DE-INDH-2026_426210.md) | GOUVERNEUR DE BOULMANE | BOULEMANE |
+| 14/12/2026 10:00 | 32/TIG/2026. | [ASSISTANCE TECHNIQUE ET SUIVI POUR TRAVAUX D'AMÉNAGEMENT DES PISTES EN DALLAGE AUX DOUAR EMERGIN, TISSAL, TAZLOMT, AMEND](2026-12-14_32-TIG-2026_427277.md) | C.T. de TIGOUGA | TAROUDANNT |
+| 14/12/2026 10:30 | 33/TIG/2026. | [ASSISTANCE TECHNIQUE ET SUIVI POUR TRAVAUX DE CONSTRUCTION D’UN OUVRAGE D’ART AUX DOUAR ADKI, COMMUNE DE TIGOUGA, PROVIN](2026-12-14_33-TIG-2026_427291.md) | C.T. de TIGOUGA | TAROUDANNT |
 | 14/12/2026 11:00 | 26/2026 | [Assistance technique pour le suivi d'exécution des travaux d'aménagement des pistes sur une longueur de 32,36 km relevan](2026-12-14_26-2026_426360.md) | Commune rurale de BOULAOUANE | EL JADIDA |
+| 14/12/2026 11:00 | 58/ONSSA/DR-RSK/2026 | [Assistance de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra pour le maintien de son système de management de l](2026-12-14_58-ONSSA-DR-RSK-2026_427492.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 14/12/2026 12:00 | 92/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-14_92-12-FNC-2026_426099.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 15/12/2026 09:00 | 98/2026 | [Assistance technique pour le suivi et la réception des travaux de réalisation de terrains de proximité en gazon synthéti](2026-12-15_98-2026_426752.md) | Commune de AOURIR | AGADIR IDA OU TANANE |

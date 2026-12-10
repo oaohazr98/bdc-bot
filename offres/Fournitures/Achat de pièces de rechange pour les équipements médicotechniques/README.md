@@ -2,8 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 16:10 | 236/2026/CHPG | [ACHAT DES ACCESSOIRES DE RESPIRATEURS POUR CHP GUERCIF.](2026-12-11_236-2026-CHPG_426344.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 12/12/2026 16:30 | 31/2026/CHPESS | [l’Achat de pièces de rechanges pour équipement médicaux techniques du Centre Hospitalier Provincial d'Essaouira (Hôpital](2026-12-12_31-2026-CHPESS_426778.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 12/12/2026 17:30 | 51/2026 | [Achat de pièces de rechange pour les équipements médicotechniques](2026-12-12_51-2026_427707.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
+| 12/12/2026 19:00 | 99/2026 | [ACHAT DE MATERIEL MEDICO-TECHNIQUE AU PROFIT DES ETABLISSEMENTS DE SANTE RELEVANT DE LA DELEGATION DU MINISTERE DE LA SA](2026-12-12_99-2026_426042.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |

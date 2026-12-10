@@ -2,10 +2,28 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 13:00 | BC/TE/34/2026 | [Contrôle Topographique des Travaux de traitement des points d’instabilité des RP4702, RP4708 et RP4706– Province de Této](2026-12-11_BC-TE-34-2026_425861.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
+| 11/12/2026 14:30 | 34/2026 | [Contrôle topographique des carrières situées dans la Province de Rhamna – PROVINCE DE RHAMNA –](2026-12-11_34-2026_426016.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
+| 12/12/2026 15:00 | 26/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_26-2026_427375.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
+| 12/12/2026 15:15 | 27/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_27-2026_427366.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
+| 12/12/2026 15:30 | 28/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_28-2026_427391.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
+| 12/12/2026 15:45 | 29/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_29-2026_427404.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
+| 12/12/2026 16:00 | 30/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_30-2026_427414.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
+| 12/12/2026 16:30 | 115/2026 | [Etude topographique des chevauchements entre le Domaine Public Maritime et le Domaine Public Forestier au niveau des com](2026-12-12_115-2026_427457.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A EL JADIDA | EL JADIDA |
+| 12/12/2026 19:15 | BCN35/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-12_BCN35-2026_427764.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
+| 14/12/2026 09:00 | 53/BC/2026 | [Etudes topographiques pour le remplacement des salles en préfabriqué à l’ancienne école AL FADILA situé à la commune d’I](2026-12-14_53-BC-2026_426996.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 14/12/2026 09:00 | BC/41/2026 | [Réalisation des prestations topographiques relatives à l’assiette foncière du lotissement des fonctionnaires (EL WIFAQ) ](2026-12-14_BC-41-2026_426908.md) | COMMUNE DE TINGHIR | TINGHIR |
+| 14/12/2026 09:00 | 48/2026 | [Réalisation de prises de vue aériennes par drone du Phare Nador et du domaine public maritime relevant de la Direction P](2026-12-14_48-2026_426828.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU LOGISTIQUE DE LARACHE | LARACHE |
+| 14/12/2026 10:00 | 40/2026 | [Etude topographique de l’école Zohayr Ibn Abi Salma à la commune de Sidi Ahmed Benaissa Province de Sidi Kacem.](2026-12-14_40-2026_426979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
+| 14/12/2026 10:30 | 18/2026 | [Etude topographique concernant les travaux de construction et revêtement de la route reliant la mosquée Mohammadia et la](2026-12-14_18-2026_426721.md) | COMMUNE AGHBALOU AQORAR | SEFROU |
+| 14/12/2026 11:00 | 17/2026 | [ETUDE TOPOGRAPHIQUE POUR CARRIÈRES RELEVANTS DE LA COMMUNE DE SIDI LAMINE.](2026-12-14_17-2026_427450.md) | Commune de SIDI LAMINE | KHENIFRA |
+| 14/12/2026 11:00 | 32/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-14_32-2026_427263.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 14/12/2026 12:00 | 22/2026 | [Prestations d’études topographiques relatives aux projets de création de 6 lycées qualifiants relevant de l’AREF Marrake](2026-12-14_22-2026_426246.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 14/12/2026 12:00 | 21/2026 | [Prestations d’études topographiques relatives aux projets de création de 5 collèges relevant de l’AREF Marrakech Safi.](2026-12-14_21-2026_426238.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, AL HAOUZ |
 | 14/12/2026 12:00 | 20/2026 | [Prestations d’études topographiques relatives aux projets de création de 4 écoles relevant de l’AREF Marrakech Safi.](2026-12-14_20-2026_426216.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ |
+| 14/12/2026 12:00 | 35/DTZ/INV/2026 | [LA RÉALISATION DES PRESTATIONS TOPOGRAPHIQUES DES TERRAINS RESERVES A LA CONSTRUCTION DE L’ECOLE COMMUNAUTAIRE BOUHADLI ](2026-12-14_35-DTZ-INV-2026_426500.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 15/12/2026 16:00 | 68/2026/AUTTT | [Levé topographique par drone et établissement de plans planimétriques et altimétriques, et d’orthophotos plans à l’échel](2026-12-15_68-2026-AUTTT_426696.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT, TIZNIT |

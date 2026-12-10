@@ -2,11 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:05 | 22/2026 | [Achat de Pecticides et Insecticides](2026-12-11_22-2026_425817.md) | Commune urbaine de ZAG | ASSA-ZAG |
+| 11/12/2026 13:00 | 229/26 | [ACHAT DE DETERGENT PRE-DESINFECTANT POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_229-26_425872.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 14:30 | 72/2026 | [Achat de produits des insecticides pour désinfecter les espaces- environnement relevant de la Province d Assa Zag](2026-12-11_72-2026_426188.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 11/12/2026 16:30 | 15/2026 | [ACHAT DE PRODUITS CHIMIQUES AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-11_15-2026_426498.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 11/12/2026 18:30 | 88/DMSPSG/2026 | [ACHAT DE PRODUIT CHIMIQUES DE LABORATOIRE D’HYGIENE DU MILIEU RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA](2026-12-11_88-DMSPSG-2026_426621.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
+| 12/12/2026 12:00 | 81/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-12_81-2026_426763.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 12/12/2026 16:30 | BC-219-ISSS-2026 | [Achat de consommables de laboratoire dans le cadre du projet « Conception d’un système embarqué intelligent pour la clas](2026-12-12_BC-219-ISSS-2026_426034.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 10:00 | 32/2026 | [Achat de produits d'hygiène pour le Bureau communal d'hygiène](2026-12-14_32-2026_426222.md) | Commune urbaine de EL MARSA | LAAYOUNE |
+| 14/12/2026 10:00 | 96/12/FNC/2026 | [Achat de Produits chimiques](2026-12-14_96-12-FNC-2026_427151.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 14/12/2026 10:30 | 83/2026/CRRATNG | [Acquisition de produits chimiques et réactifs de laboratoire pour projet MCRDV](2026-12-14_83-2026-CRRATNG_427196.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 11:00 | 39-2026 | [Achat de fournitures de désinfections](2026-12-14_39-2026_427134.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 11:00 | 12/2026DRANEF-SM | [Achat de produits chimiques pour les besoins de la Réserve de Chasse Royale d’Agadir.](2026-12-14_12-2026DRANEF-SM_426957.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 14/12/2026 11:00 | 01-26-BF-MO-LABORATOIRE-CMC | [Achat de produits chimiques et de laboratoire, pesticides et insecticides: Achat de la matière d’œuvre destinée à la for](2026-12-14_01-26-BF-MO-LABORATOIRE-CMC_426804.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 14/12/2026 12:00 | 89/2026/INRH/CRT | [Achat de produits chimiques pour LSSMM-CR-TANGER](2026-12-14_89-2026-INRH-CRT_426754.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
+| 14/12/2026 12:00 | BC-237-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-237-ISSS-2026_425726.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 14/12/2026 12:00 | BC-236-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-236-ISSS-2026_425705.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 15/12/2026 12:00 | BC-222-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-222-ISSS-2026_427144.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 15/12/2026 14:00 | 24/2026 | [achat de produits désinfectants](2026-12-15_24-2026_427166.md) | Commune rurale de BITIT | EL-HAJEB |
+| 16/12/2026 12:00 | 45/ESEFO/2026 | [ACHAT DE PRODUIT DE LABORATOIRE - PHYSIQUE INDUSTRIELLE](2026-12-16_45-ESEFO-2026_427463.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
+| 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |

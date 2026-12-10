@@ -2,12 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 10/12/2026 19:00 | 14/2026 | [ACHAT DE MATERIEL ET D'ACCESSOIRES MEDICO-TECHNIQUE AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-10_14-2026_425363.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 11/12/2026 10:30 | 59/2026 | [Achat d’équipement médicaux technique : Cystoscope rigide complet pour le centre hospitalier provincial de SAFI](2026-12-11_59-2026_425346.md) | CENTRE HOSPITALIER PROVINCIAL DE SAFI | SAFI |
+| 11/12/2026 13:30 | 53/2026/DMSPSPOA | [Achat de chariots brancards destinés à la Délégation du ministère de la santé et de la protection sociale à la Préfectur](2026-12-11_53-2026-DMSPSPOA_425990.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
 | 11/12/2026 13:45 | 92/2026/DMSPST/ANNULATION | [Achat et pose du matériel médico technique pour ESSP relevant de la délégation du ministère de la santé et de la protect](2026-12-11_92-2026-DMSPST-ANNULATION_426100.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 11/12/2026 14:20 | 123/CHPZ/2026 | [ACHAT D’UNE ARMOIRE FRIGORIFIQUE DESTINEE AU STOCKAGE DES PRODUITS CHIMIQUES DE LABORATOIRE AU SEIN DU CENTRE HOSPITALIE](2026-12-11_123-CHPZ-2026_426169.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 11/12/2026 15:30 | 250/2026/DMSPSNADOR | [Achat d’un incubateur néonatal.](2026-12-11_250-2026-DMSPSNADOR_426339.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
@@ -20,3 +20,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 17:00 | 69/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE DE CHICHAOUA](2026-12-11_69-2026_426538.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | CHICHAOUA |
 | 11/12/2026 17:15 | 97/2026/DMSPST | [L’acquisition d’un moniteur fœtal et un doppler fœtal au profit des ESSP relevant de la délégation de ministère de la Sa](2026-12-11_97-2026-DMSPST_426561.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 11/12/2026 17:45 | 71/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE D’ALHOCEIMA](2026-12-11_71-2026_426581.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | AL HOCEIMA |
+| 11/12/2026 22:20 | 82/CHPT/2026 | [Achat De Matériel Médicaux Technique Destiné pour le Centre Hospitalier Provincial de Taourirt](2026-12-11_82-CHPT-2026_426706.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 23:00 | 84/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_84-chpt-2026_426728.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 23:00 | 83/chpt/2026 | [Achat De Matériel Médicaux Technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_83-chpt-2026_426724.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 23:47 | 85/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_85-chpt-2026_426742.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 12/12/2026 00:00 | 86/chpt/2026 | [Achat de Matériel Médicaux Technique destine au service d’hospitalisation pour le Centre Hospitalier Provincial de Taour](2026-12-12_86-chpt-2026_426748.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 12/12/2026 12:00 | 101/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_101-2026_426786.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
+| 12/12/2026 15:00 | 48/2026/CHP/FBS | [Achat des pièces de rechanges pour matériel médicotechnique pour le CHP FBS](2026-12-12_48-2026-CHP-FBS_427269.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
+| 12/12/2026 16:30 | 103/2026 | [d’assurer l’achat des matériels médico techniques pour les ESSP relevant de la Délégation du Ministère de la Santé et de](2026-12-12_103-2026_427617.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BERKANE | BERKANE |
+| 12/12/2026 16:30 | 30/2026/CHPESS | [l’Achat de Matériel medico technique pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdella](2026-12-12_30-2026-CHPESS_426741.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 12/12/2026 17:00 | 50/2026 | [ACHAT DES ACCESSOIRES DE L’EEG DE LA MARQUE NEUROSOFT ET DE MODELE NEURON-SPECTUM-4/EPM/S](2026-12-12_50-2026_427661.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
+| 14/12/2026 09:00 | 59-2026 | [Achat de matériel médico technique](2026-12-14_59-2026_427491.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
+| 15/12/2026 11:00 | HMAS/5/2026 | [Achat d'un appareil échocardiogramme 12 pistes](2026-12-15_HMAS-5-2026_426928.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+
+## Clôturés (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 10/12/2026 19:00 | 14/2026 | [ACHAT DE MATERIEL ET D'ACCESSOIRES MEDICO-TECHNIQUE AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-10_14-2026_425363.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |

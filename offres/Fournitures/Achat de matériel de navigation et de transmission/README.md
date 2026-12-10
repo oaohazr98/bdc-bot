@@ -2,8 +2,9 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 17:20 | 41/2026/KH | [Achat et installation du Matériel téléphonique de la Direction Provinciale de l'Equipement du Transport de Khemisset.](2026-12-11_41-2026-KH_426547.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
+| 12/12/2026 11:10 | 19/BG/2026 | [ACQUISITION ET INSTALLATION D'UN TERMINAL DE COMMUNICATION SATELLITAIRE MARITIME AU PROFIT DU NAVIRE AIT BAAMRAN DE LA D](2026-12-12_19-BG-2026_426681.md) | DELEGUE PROVINCIAL DES AFFAIRES MARITIMES SIDI IFNI | SIDI IFNI |

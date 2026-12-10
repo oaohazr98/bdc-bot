@@ -2,8 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 13:30 | 37-2026 | [TRAVAUX D’ELECTRIFICATION BT DE LOGEMENTS AU DOUARS AIT TIBBOUCHE, AIT BOUZAOUIT, BOUFRERNANE, AIT IHYI, MAZARII AGHBAL ](2026-12-11_37-2026_425787.md) | Commune de OUM RABIA | KHENIFRA |
 | 11/12/2026 16:16 | 28/2026 | [Entretien et réparation courants de réseaux et installation d'électricité.](2026-12-11_28-2026_426366.md) | Commune urbaine de IFRANE | IFRANE |
+| 14/12/2026 10:00 | 13-2026 | [Installation de poteaux et cablages pour électrification en 1ére catégorie De deux classes Préscolaire CHARIKA DAHRAOUIA](2026-12-14_13-2026_425816.md) | COMMUNE SIDI HAMMADI | FQUIH BEN SALAH |
+| 14/12/2026 12:00 | 30/2026 | [Déplacement poteaux BT situé au centre Loudaya Hay Mohammadi 2](2026-12-14_30-2026_426047.md) | Commune LOUDAYA | MARRAKECH |
+| 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
