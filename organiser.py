@@ -62,7 +62,7 @@ def github_url(rel_path: str) -> str | None:
     if not repo:
         return None
     server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
-    branch = os.environ.get("GITHUB_REF_NAME", "main")
+    branch = os.environ.get("BDC_BRANCH") or os.environ.get("GITHUB_REF_NAME", "main")
     return f"{server}/{repo}/blob/{branch}/" + "/".join(quote(p) for p in rel_path.split("/"))
 
 
