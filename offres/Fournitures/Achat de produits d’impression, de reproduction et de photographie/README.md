@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,15 +10,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 13:30 | 29/2026 | [Achat Des Toners pour la cité Universitaire de Fès .](2026-12-13_29-2026_428266.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 13/12/2026 16:00 | 129/FSJESO/2026 | [Acquisition de produits d’impression (encre risographe et master Riso) au profit de la FSJESO.](2026-12-13_129-FSJESO-2026_428648.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 13/12/2026 16:30 | 67/2026 | [Confection et impression des cachets au profit de la DPETL de Sidi Ifni.](2026-12-13_67-2026_428767.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
+| 13/12/2026 21:05 | avis18/2026/GU/REG | [Achat de fourniture informatique](2026-12-13_avis18-2026-GU-REG_428919.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE GUELMIM OUED NOUN | GUELMIM |
+| 14/12/2026 08:00 | 046/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-14_046-2026_428879.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 09:20 | 60/DRAIRSK/2026/BG | [Achat de produits d’impression pour le compte de la délégation régionale et les délégations provinciales des affaires is](2026-12-14_60-DRAIRSK-2026-BG_427862.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
 | 14/12/2026 10:00 | 22.FLAM.2026 | [Prestation d'impression au profit de la Faculté de Langue Arabe Marrakech ( Edition des ouvrages) Veuillez lire attentiv](2026-12-14_22-FLAM-2026_426406.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:00 | 27/2027 | [fourniture pour materiel informatique](2026-12-14_27-2027_426644.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 14/12/2026 10:00 | 13/2026 | [Fournitures de produits d'impression de reproduction et de photographie pour le compte de l'Agence Urbaine de Larache-Ou](2026-12-14_13-2026_428124.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 14/12/2026 10:30 | 25/2026/DPJM | [Achat de produits d'impression Au Profit De La Circonscription Judiciaire De Marrakech.](2026-12-14_25-2026-DPJM_426808.md) | Sous Direction Régionale auprès de la Cour d'Appel Marrakech | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 14/12/2026 10:30 | 38/BC/2026 | [Achat des produits d’impression pour le compte des tribunaux de la circonscription judiciaire de la cour d’appel de Safi](2026-12-14_38-BC-2026_428831.md) | SOUS DIRECTEUR REGIONAL AUPRES DE LA COURS D'APPEL DE SAFI | SAFI |
+| 14/12/2026 10:30 | 39/SO2026 | [Achat de produits d’impression au profit de la Direction des Ressources et Systèmes d’Information](2026-12-14_39-SO2026_429050.md) | DIRECTION DES RESSOURCES ET DES SYSTEMES D'INFORMATION | RABAT |
 | 14/12/2026 11:00 | 23.FLAM.2026 | [Prestation d’impression au profit de la Faculté de Langue Arabe de Marrakech . ( Feuilles d'examens ) Veuillez lire atte](2026-12-14_23-FLAM-2026_426514.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 14/12/2026 11:30 | 0030-2026 | [Achat fourniture et produits d’impression](2026-12-14_0030-2026_427889.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 14/12/2026 12:00 | 12/2026 | [IMPRESSION ET FOURNITURE DE BÂCHES PORTANT DES DOCUMENTS ET SYMBOLES NATIONAUX AU PROFIT DU CONSEIL PROVINCIAL DE YOUSSO](2026-12-14_12-2026_427355.md) | Province de Youssoufia | YOUSSOUFIA |
+| 14/12/2026 12:00 | 14/2026/drfpm | [Achat de fournitures pour matériel technique et informatique pour la Délégation Régionale de la Formation Professionnell](2026-12-14_14-2026-drfpm_428855.md) | DELEGUE REGIONAL DE LA FORMATION PROFESSIONNELLE DU CENTRE SUD MEKNES | MEKNES |
 | 14/12/2026 12:30 | 42/2026 | [Achat de fourniture informatique](2026-12-14_42-2026_428306.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:35 | 20-INDH-2026 | [Achat de fournitures et supports de communication au profit de la division de l’action sociale relevant de la préfecture](2026-12-14_20-INDH-2026_428307.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
 | 14/12/2026 14:00 | 56/2026 | [Achat de papier pour les établissements scolaires primaires et collégiaux relevant de la direction provinciale de l’Acad](2026-12-14_56-2026_428078.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |

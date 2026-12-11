@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,12 +19,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:30 | 80/2026 | [Maintenance des postes électriques de la Cité Universitaire Amérchiche et son annexe. - NB : Le bon de commande n’est at](2026-12-12_80-2026_427561.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 12/12/2026 22:00 | 102/2026 | [Maintenance et remise en état de fonctionnement du groupe électrogène de 20 kVA.](2026-12-12_102-2026_427803.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 13/12/2026 13:00 | 84/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-13_84-2026_428255.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 13/12/2026 17:00 | 04/2026BF | [Prestation d'entretien, réparation et maintenance des équipements et matériels au profit du Complexe de Formation Profes](2026-12-13_04-2026BF_428899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MIRLEFT | SIDI IFNI |
 | 14/12/2026 08:00 | 60/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU GROUPE ÉLECTROGÈNE DE LA PRISON LOCALE DE TIFLET 02](2026-12-14_60-PLT02-2026_426755.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 14/12/2026 08:00 | 36/2026/INRH/CRDAKHLA | [Entretien et nettoyage de la bouée océanographique installée dans la baie de Dakhla avant son transfert à la ferme pisci](2026-12-14_36-2026-INRH-CRDAKHLA_428220.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
 | 14/12/2026 09:00 | 25/2026 | [Entretien et réparation du respirateur installé au bloc opératoire de l’hôpital Ben m’sick relevant du district sanitair](2026-12-14_25-2026_427481.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 14/12/2026 09:00 | 50/2026 | [Service de maintenance et de réparation De matériel audiovisuel au profit de la chambre d’artisanat région guelmim oued-](2026-12-14_50-2026_427371.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |
 | 14/12/2026 09:00 | 20/2026 | [Prestations de maintenance des infrastructures et des équipements scolaires pour Les Etablissemts scolaires relevant à l](2026-12-14_20-2026_427282.md) | DELEGATION DU MINISTERE DE L'EDUCATION NATIONALE D'AOUSSERD | AOUSSERD |
+| 14/12/2026 09:00 | 53/DPJELJADIDA/2026 | [REPARATION, ENTRETIEN ET REMPLACEMENT DES PIECES DEFECTUEUSES DES PHOTOCOPIEURS ET DES FAX POUR LE COMPTE DE LA CIRCONSC](2026-12-14_53-DPJELJADIDA-2026_428840.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'EL JADIDA | EL JADIDA, SIDI BENNOUR |
 | 14/12/2026 09:15 | 83/2026/BG | [Entretien et réparation ascenseur au siège de la province de Tiznit.](2026-12-14_83-2026-BG_427029.md) | GOUVERNEUR DE LA PROVINCE DE TIZNIT | TIZNIT |
+| 14/12/2026 09:30 | 18/2026/LAAJAJRA | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](2026-12-14_18-2026-LAAJAJRA_429073.md) | Commune LAAJAJRA | MOULAY-YACOUB |
 | 14/12/2026 10:00 | 18/2026 | [Réparation et entretien de photocopieurs](2026-12-14_18-2026_427161.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
 | 14/12/2026 10:00 | 149/2026 | [Entretien, maintenance et réparation du matériels et équipements de bureau.](2026-12-14_149-2026_426903.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 14/12/2026 10:00 | OFPPT/DRBK/CFPGA/10/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-14_OFPPT-DRBK-CFPGA-10-2026_426713.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
@@ -32,9 +35,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 01ERMO/2026 | [Entretien et Réparation du matériel et outillage de l’Internat de l’ISTA Tiznit relevant du Complexe de Formation Profes](2026-12-14_01ERMO-2026_425492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 14/12/2026 10:00 | 32/2026CMC | [Prestation de Maintenance de l’onduleur Eaton 93E triphasé de 30 kVA, installé au Datacenter de la cité des métiers et d](2026-12-14_32-2026CMC_423970.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | SKHIRATE-TEMARA |
 | 14/12/2026 10:10 | 46-2026 | [Entretien et réparation du groupe électrogène relatif à l’hôpital provincial de Boujdour.](2026-12-14_46-2026_427557.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
+| 14/12/2026 10:30 | 10/2026 | [Entretien et Réparation du Matériels informatique au profit de la Direction Provinciale de l'Agriculture d'El Jadida](2026-12-14_10-2026_428088.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
 | 14/12/2026 11:00 | 50/2026 | [Fourniture, remplacement et maintenance des composants électroniques pour écran LED publicitaire de la CCIS-SM](2026-12-14_50-2026_427063.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 11:00 | 26/2026-BC-AUAH | [Entretien et rechargement des extincteurs pour le compte de l’Agence Urbaine d’Al Hoceima.](2026-12-14_26-2026-BC-AUAH_425733.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 14/12/2026 11:00 | 54/2026 | [Entretien, réparation et remplacement des pièces défectueuses des photocopieurs et fax pour le compte de l'ensemble des ](2026-12-14_54-2026_428609.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE NADOR | NADOR, DRIOUCH |
+| 14/12/2026 11:00 | 63/2026/SGG/IO | [Interventions préventives et curatives sur les machines d'impression numérique](2026-12-14_63-2026-SGG-IO_428570.md) | L'IMPRIMERIE OFFICIELLE | MAROC, RABAT |
 | 14/12/2026 11:15 | 20/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE](2026-12-14_20-2026_427057.md) | commune rurale de Amouguer | MIDELT |
 | 14/12/2026 12:00 | 14/2026/AUBB | [Entretien, réparation, maintenance et mise en marche des climatiseurs installés au siège de l’Agence Urbaine de Berrechi](2026-12-14_14-2026-AUBB_425289.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
 | 14/12/2026 12:00 | 30CT.SB/2026 | [Entretien courant de matériel technique (CLIMATISEURS) au profit de la commune territoriale Bidi Bourja.](2026-12-14_30CT-SB-2026_427739.md) | C.T. SIDI BORJA | TAROUDANNT |

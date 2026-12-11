@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (54)
+## ⏳ En cours (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 20:00 | 37/2026 | [Achat des smartphones pour la délégation des Pêches maritimes de m'diq](2026-12-11_37-2026_426635.md) | DELEGATION DES PECHES MARITIMES DE M'DIQ | MDIQ-FNIDEQ |
 | 11/12/2026 22:30 | 44/DRC/2026 | [ACHAT DE MATERIEL AUDIOVISUEL AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA ET DES ETABLISSEMENTS](2026-12-11_44-DRC-2026_426701.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KHEMISSET |
 | 12/12/2026 09:00 | 90/2026 | [ACHAT DE MATERIEL AUDIO POUR SALLE DE REUNION ISPITS MARRAKECH](2026-12-12_90-2026_426726.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
 | 12/12/2026 09:00 | 65/2026 | [Achat d'Équipements Audiovisuels, Scéniques et Prise de Vue pour les maisons des jeunes BOUZNIKA ET BENSLIMANE relevant ](2026-12-12_65-2026_426689.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
@@ -36,8 +35,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 14:45 | 22-2026 | [ACHAT DE MATEIEL AUIDIO VISUEL POUR LES ETABLISSENETS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE DE LA JEUNESS](2026-12-13_22-2026_428359.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 15:30 | 66/2026 | [Achat de matériel didactique, pédagogique et audio-visuel au profit des maisons des jeunes à Fès relevant de la Directio](2026-12-13_66-2026_428564.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 13/12/2026 16:00 | 37/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat;](2026-12-13_37-2026_418561.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 13/12/2026 16:00 | 20-2026 | [Achat de materiels audio visuels pour les maisons des jeunes relevant de la direction préfectorale de la jeunesse Ain Se](2026-12-13_20-2026_428209.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
+| 13/12/2026 20:00 | 21/DPAK/2026 | [Achat TV smart au profit de l'annexe de la direction provinciale de l'artisanat de khémisset](2026-12-13_21-DPAK-2026_429078.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
 | 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 14/12/2026 09:00 | 102/2026 | [Acquisition de matériel audio-visuel](2026-12-14_102-2026_428647.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 14/12/2026 09:00 | 46/2026 | [Acquisition de kits de visioconférence pour le compte du Ministère de l’Intelligence artificielle, de la Transformation ](2026-12-14_46-2026_428142.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
 | 14/12/2026 09:30 | 25/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_25-DPJK-2026_426925.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
 | 14/12/2026 09:30 | 26/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_26-DPJK-2026_428572.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
 | 14/12/2026 10:00 | 32/FLSHT/2026 | [Fourniture et pose d’un vidéoprojecteur dans les amphithéâtres de la FLSHT](2026-12-14_32-FLSHT-2026_427009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
@@ -61,10 +64,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (15)
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 20:00 | 37/2026 | [Achat des smartphones pour la délégation des Pêches maritimes de m'diq](2026-12-11_37-2026_426635.md) | DELEGATION DES PECHES MARITIMES DE M'DIQ | MDIQ-FNIDEQ |
 | 11/12/2026 17:45 | 10/2026 | [Achat des enceintes audio Bluetooth portables pour le Complexe intégré de l’artisanat de Nador](2026-12-11_10-2026_426600.md) | Directeur de l'Artisanat de Nador | NADOR |
 | 11/12/2026 17:00 | 5/12/FNC/2026 | [Achat microphones pour l'ENCG Agadir](2026-12-11_5-12-FNC-2026_426465.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 11/12/2026 16:15 | 58/2026 | [Objet de la prestation pour Achat de matériel didactique, pédagogique et audio-visuel pour la direction régionale du min](2026-12-11_58-2026_426358.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |

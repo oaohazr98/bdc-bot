@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 14:15 | 23/2026 | [Achat de petit outillage](2026-12-12_23-2026_426670.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 12/12/2026 16:30 | BC-220-ISSS-2026 | [Achat de petit outillage technique dans le cadre du projet « Conception d’un système embarqué intelligent pour la classi](2026-12-12_BC-220-ISSS-2026_426513.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 13/12/2026 14:00 | 83/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-13_83-2026_428459.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 13/12/2026 18:30 | 06/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière de Restauration destiné à la formation au profit de](2026-12-13_06-2026-BF_424963.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 14/12/2026 08:30 | 66/2026/INRH/CSVTPM | [Achat de petit outillage pour LCQ-Qualipole Drarga/INRH/Agadir](2026-12-14_66-2026-INRH-CSVTPM_427370.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
 | 14/12/2026 08:30 | 67/2026/INRH/CSVTPM | [Achat de consommable et de petit outillage pour LCQ-Qualipole Drarga/INRH/Agadir](2026-12-14_67-2026-INRH-CSVTPM_427418.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
 | 14/12/2026 09:00 | 46/FPK/2026 | [Achat de Petit outillage.](2026-12-14_46-FPK-2026_427833.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
@@ -22,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:15 | 66/BA/IAV/2026 | [Achat d’outillage de laboratoire dans le cadre du Projet 1408](2026-12-14_66-BA-IAV-2026_419591.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 14/12/2026 12:00 | 42/2026/INRH/CRC | [Achat de petits matériels (Flacons en verre).](2026-12-14_42-2026-INRH-CRC_425849.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 14/12/2026 12:00 | 03/12/fnc/2026 | [Achat de fourniture de verrerie, petit matériel et outillage de laboratoire](2026-12-14_03-12-fnc-2026_425626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 215/2026 | [ACHAT DE PETIT OUTILLAGE ET AUTRE MATERIEL POUR GE](2026-12-14_215-2026_428203.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 15/12/2026 09:30 | 94/2026/LOARC | [ACHAT DE VERRERIE DE LABORATOIRE (Fioles et pipettes)](2026-12-15_94-2026-LOARC_427642.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 09:50 | 98/2026/LOARC | [: Achat de verrerie de laboratoire (kit myco7 54 biochip pour analyse rapide des mycotoxines dans les aliments).](2026-12-15_98-2026-LOARC_427534.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:00 | 95/2026/LOARC | [Achat de verrerie de laboratoire (Accessoires et verrerie de laboratoire)](2026-12-15_95-2026-LOARC_427681.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |

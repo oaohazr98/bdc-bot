@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 16:30 | 18/2026 | [Achat de carburant pour des engins de groupement des communes 'ATTAAOUEN' destinés à Collectivité territoriale Bni bouzr](2026-12-13_18-2026_428707.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 14/12/2026 08:30 | 26/PMMP/21/BIS | [Achat de Carburant et lubrifiants au profit de la commune sidi boubker. (Les échantillons doivent être déposés au siège ](2026-12-14_26-PMMP-21-BIS_412803.md) | Commune SIDI BOUBKER | REHAMNA |
 | 14/12/2026 09:00 | 27/2026/CO/PAZ | [ACHAT DE GASOIL.](2026-12-14_27-2026-CO-PAZ_426929.md) | Commune rurale de OUAOULA | AZILAL |
+| 14/12/2026 09:00 | 76/2026/DRSPS-DT | [ACHAT DE GASOIL ET DE LIQUIDE DE REFROIDISSEMENT POUR LES BESOINS DE FONCTIONNEMENT DU GROUPE ÉLECTROGÈNE AU NIVEAU DE L](2026-12-14_76-2026-DRSPS-DT_428263.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 10:00 | 44/ISPM/2026 | [Achat de gasoil et lubrifiants pour le navire-école ARRACHID III](2026-12-14_44-ISPM-2026_391140.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 10:30 | 25/2026 | [ACHAT DE CARBURANTS AU PROFIT DU COMMUNE KHOUZAMA](2026-12-14_25-2026_428344.md) | Commune rurale de KHOUZAMA | OUARZAZATE |
 | 14/12/2026 11:00 | 71/2026 | [Achat de carburant pour le fonctionnement du Parc Auto de la Province de Taroudannt](2026-12-14_71-2026_426955.md) | GOUVERNEUR DE LA PROVINCE DE TAROUDANNT | TAROUDANNT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,8 +25,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | BC31/2026 | [ACHAT FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_BC31-2026_427847.md) | Gouverneur de la Province de Youssoufia | YOUSSOUFIA |
 | 14/12/2026 10:00 | 63/2026/DPETLOA | [Achat de fournitures informatique pour le service du transport routier relevant de la Direction Provinciale de l'Equipem](2026-12-14_63-2026-DPETLOA_427506.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
 | 14/12/2026 10:00 | 14/2026 | [ACHAT DE FOURNITURES POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE POUR LES BESOINS DE LA COMMUNE D'AIT OUAFQA, PROVINCE DE TI](2026-12-14_14-2026_427458.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 27/2026 | [Achat des pièces de rechange pour matériel technique et informatique](2026-12-14_27-2026_428242.md) | Commune SAADA | MARRAKECH |
+| 14/12/2026 11:00 | BC/53/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-53-KE-2026_428634.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
 | 14/12/2026 11:15 | BC/54/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-54-KE-2026_428645.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
 | 14/12/2026 12:00 | 32/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-14_32-2026_427636.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 14/12/2026 12:00 | 21/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza](2026-12-14_21-2026_428479.md) | Directeur provincial de la culture de Taza | TAZA |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |

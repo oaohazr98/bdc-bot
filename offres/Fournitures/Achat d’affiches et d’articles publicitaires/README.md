@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 13/12/2026 13:00 | 14/2026 | [Impression de support publicitaires au profit de la direction régionale de l’artisanat Laâyoune](2026-12-13_14-2026_428091.md) | DELEGUE DE L'ARTISANAT ET L'ECONOMIE SOCIALE LAAYOUNE | LAAYOUNE |
+| 13/12/2026 17:00 | 68/2026 | [ACHAT DE BANDEROLE PUBLICITAIRE POUR LE PROGRAMME PASSE JEUNE ORGANISE PAR LA DIRECTION PROVINCIALE DU MINISTERE DE LA J](2026-12-13_68-2026_428925.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 14/12/2026 10:00 | 43/2026 | [Achat d’affiches et de supports d’affichage destinés à l’IFMS Casablanca et à l’IFMGD Casablanca relevant de la Directio](2026-12-14_43-2026_426799.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
 | 14/12/2026 13:00 | 10-INDH-2026 | [Achat d'affiches et imprimés et outils de communication pour recouvrement des évènements organisés dans le cadre de l’IN](2026-12-14_10-INDH-2026_425522.md) | GOUVERNEUR DE LA PROVINCE D'EL HAJEB | EL-HAJEB |
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,9 +12,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:00 | 36/2026 | [Achat d’Engrais pour plantes d’intérieur](2026-12-12_36-2026_427543.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
 | 13/12/2026 16:30 | 15/BG/2026 | [Fourniture et pose de fleurs de plantation pour la province de Khémisset](2026-12-13_15-BG-2026_427004.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 13/12/2026 16:30 | 58/2026 | [Achat des plantes et semences au profit de la pépinière Préfectorale sise au quartier ziaten à Tanger.](2026-12-13_58-2026_428790.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |
+| 14/12/2026 09:00 | 19/2026/SLMO | [Aménagement et entretien des cours et des jardins du Service Logistique et Matériel Oujda](2026-12-14_19-2026-SLMO_429041.md) | SERVICE DE LOGISTIQUE ET DU MATERIEL OUJDA | MAROC, OUJDA-ANGAD |
 | 14/12/2026 10:00 | 83/2026 | [Achat des plants et des plantes pour la commune de Rislane.](2026-12-14_83-2026_426956.md) | COMMUNE DE RISLANE | BERKANE |
 | 14/12/2026 10:00 | BC63-2026 | [Achat d'engrais pour la parcelle agricole de l'etablissement](2026-12-14_BC63-2026_428598.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 14/12/2026 10:00 | BC62-2026 | [Achat de blé tendre pour la parcelle agricole de l'établissement](2026-12-14_BC62-2026_428590.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
+| 14/12/2026 10:00 | 109/2026/BG | [Achat des plantes et des produits de jardinage](2026-12-14_109-2026-BG_428895.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
 | 14/12/2026 11:30 | 85/2026/CRRATNG | [Acquisition de plants et semences pour projet MCRDV](2026-12-14_85-2026-CRRATNG_427208.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:00 | 36/2026 | [Achat des plantes et des arbres](2026-12-14_36-2026_419059.md) | Commune urbaine de IMINTANOUTE | CHICHAOUA |
 | 14/12/2026 13:00 | 19/2026 | [Achat d’arbres et de plantes.](2026-12-14_19-2026_427562.md) | Commune de SIDI LAMINE | KHENIFRA |

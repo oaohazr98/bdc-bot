@@ -2,13 +2,14 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 14/12/2026 09:20 | 44/2026/PB/BG/DFM | [TRAVAUX DE RENFORCEMENT ET D'EXTENSION DE RÉSEAU D'ELECTRICITE AU NIVEAU DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVI](2026-12-14_44-2026-PB-BG-DFM_427797.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
 | 14/12/2026 10:00 | 13-2026 | [Installation de poteaux et cablages pour électrification en 1ére catégorie De deux classes Préscolaire CHARIKA DAHRAOUIA](2026-12-14_13-2026_425816.md) | COMMUNE SIDI HAMMADI | FQUIH BEN SALAH |
 | 14/12/2026 12:00 | 30/2026 | [Déplacement poteaux BT situé au centre Loudaya Hay Mohammadi 2](2026-12-14_30-2026_426047.md) | Commune LOUDAYA | MARRAKECH |
+| 14/12/2026 12:00 | 68/2026/ENAAGADIR | [TRAVAUX D’ENTRETIEN ET MAINTENANCE DU RESEAU ET DES TABLEAUX ELECTRIQUE DE TOUS LES ATELIERS DE L'ECOLE NATIONALE D'ARCH](2026-12-14_68-2026-ENAAGADIR_428828.md) | ECOLE NATIONALE D'ARCHITECTURE D'AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 
 ## Clôturés (2)

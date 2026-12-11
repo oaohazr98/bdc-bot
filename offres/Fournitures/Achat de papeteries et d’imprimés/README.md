@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,11 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 17:30 | 19/2026 | [Achat de fourniture de bureau, papeterie et imprimé](2026-12-12_19-2026_427696.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL,DE L'URBANISME ,DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A TATA | TATA |
 | 13/12/2026 14:40 | 17/2026 | [Achat de rame de papier au profit de la C.T. Bni Bouzra au titre de l'Exercice 2026](2026-12-13_17-2026_428474.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 13/12/2026 17:00 | 106/2026 | [Achat fourniture des papeterie](2026-12-13_106-2026_428651.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
+| 13/12/2026 17:40 | 20/2026 | [Achat de fourniture de bureau, papeterie.](2026-12-13_20-2026_428984.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL,DE L'URBANISME ,DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A TATA | TATA |
+| 14/12/2026 08:00 | 045/2026 | [Achat de papeterie au profit de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-14_045-2026_428849.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 09:00 | 71/2026 | [Achat des imprimés et documents au profit de la prison locale Bourkaiz](2026-12-14_71-2026_427221.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 14/12/2026 09:00 | 49/2026 | [Achat de fiches de suivi de prise en charge psychomotrice et orthophonique destinées à l’Hôpital des Spécialités Bougafe](2026-12-14_49-2026_427186.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 14/12/2026 09:00 | BCDSR/14/2026 | [Achat des imprimés techniques.](2026-12-14_BCDSR-14-2026_428451.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 14/12/2026 09:25 | 31/2026 | [Impression et tirage de plans profit de la Commune d'Amskroud.](2026-12-14_31-2026_426180.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 | 14/12/2026 09:30 | 009/2026 | [ACHAT DES IMPRIMES](2026-12-14_009-2026_427835.md) | Commune LOUADAINE | MOULAY-YACOUB |
+| 14/12/2026 09:30 | 13/2026 | [ACHAT D IMPRIMÉES AVEC LOGO DE GST CASA-SETTAT POUR LE DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_13-2026_428139.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 10:00 | 48-2026 | [Impression de dossier administratif, releve des congés et des permissions, correspondances ou affaires confidentielles e](2026-12-14_48-2026_427592.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 10:00 | 102/ISITT/2026 | [achat d’imprimés pour le compte de l’ISITT](2026-12-14_102-ISITT-2026_428475.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 10:00 | 57-BG-2026 | [Achat de papeterie et imprimés pour le compte de la Préfecture de Mohammedia](2026-12-14_57-BG-2026_428089.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |

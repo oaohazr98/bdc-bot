@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 14/2026 | [FOURNITURE ET POSE DE TUYAUX EN POLYETHYLENE AUX DOUARS : * RGUIBAT HMIRI * LAMHAFDA RELEVANT LA COMMUNE DE BOUCHANE.](2026-12-14_14-2026_427275.md) | Commune BOUCHANE | REHAMNA |
 | 14/12/2026 12:30 | 9/2026 | [Réalisation de borne de fontaine au douar Msarniya commune Gdana – Province de Settat](2026-12-14_9-2026_428597.md) | Commune rurale de GDANA | SETTAT |
 | 14/12/2026 13:00 | 40/2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-14_40-2026_428130.md) | Commune RAS EL AIN | YOUSSOUFIA |
+| 14/12/2026 13:00 | 23/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN](2026-12-14_23-BP-2026_428773.md) | Province de TETOUAN | TETOUAN |
 | 15/12/2026 10:00 | 34/2026/BP/PFG | [Travaux de branchement du réseau d'électricité au siège de Dar Alaman à Bouarfa.](2026-12-15_34-2026-BP-PFG_427003.md) | Province de FIGUIG | MAROC, FIGUIG |
 | 15/12/2026 11:00 | 22/2026 | [Fourniture et pose de conduites de distribution d’eau avec accessoires pour douar Ait Brahim et Chaibate à la commune Me](2026-12-15_22-2026_425543.md) | Commune MEJJI | ESSAOUIRA |
 | 15/12/2026 15:30 | 31-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-15_31-2026_428027.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |

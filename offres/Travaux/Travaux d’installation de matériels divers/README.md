@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 19:00 | 68/PLT/2026 | [Fourniture , installation complète et mise en service de ventilateur mural (Inox) avec télécommande au profit de la pris](2026-12-11_68-PLT-2026_426627.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
-| 11/12/2026 19:20 | 15/2026 | ❌ [Travaux d'entretien électrique, fourniture et pose d'équipements sanitaires et de quincaillerie.](2026-12-11_15-2026_426652.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
-| 11/12/2026 20:45 | 16/2025 | [TRAVAUX D'ENTRETIEN ÉLECTRIQUE, FOURNITURE ET POSE D'ÉQUIPEMENTS SANITAIRES ET DE QUINCAILLERIE.](2026-12-11_16-2025_426676.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
 | 12/12/2026 10:00 | 42/2026 | [Clôture en grillage des décharges dans douars tizouad,tamlakoute,tizgzaouine,tazoult,taouzout et nkob de la commune Siro](2026-12-12_42-2026_426622.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 12/12/2026 10:00 | 26/2026/CQATIZ | [Installation de matériel au niveau du Centre de Qualification Agricole de Tiznit.](2026-12-12_26-2026-CQATIZ_426586.md) | DIRECTEUR DU CENTRE DE QUALIFICATION AGRICOLE TIZNIT | TIZNIT |
 | 12/12/2026 10:00 | 113/BG/2026 | [Travaux d’installation de matériels divers dans les postes de commandement relevant de la Province de Nador](2026-12-12_113-BG-2026_426740.md) | GOUVERNEUR DE NADOR | NADOR |
@@ -23,8 +20,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |
 | 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
+| 14/12/2026 08:30 | BCE/GEP/67/2026 | [Fourniture et pose de climatiseur pour le compte de la Direction Provinciale de l’Équipement du Transport et de la Logis](2026-12-14_BCE-GEP-67-2026_428963.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 14/12/2026 08:30 | BCE/GEP/66/2026 | [Travaux d'installation d'un chauffe-eau électrique supplémentaire au siège de la Direction Provinciale de l'Équipement, ](2026-12-14_BCE-GEP-66-2026_428932.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 37/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-14_37-2026_428606.md) | Commune rurale de BNI SAID | TETOUAN |
 | 14/12/2026 09:00 | 29/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE.](2026-12-14_29-2026_428367.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
+| 14/12/2026 09:00 | 54/2026 | [installation de climatiseur au siège de la Direction Régionale de l’Equipement du Transport Et de la Logistique de Beni ](2026-12-14_54-2026_428776.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
+| 14/12/2026 09:00 | 28/2026 | ❌ [ANNULATION DU BON DE COMMANDE AYANT POUR OBJET ACHAT DES CAMERAS DE SURVEILLANCE.](2026-12-14_28-2026_428298.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
 | 14/12/2026 10:00 | 82/2026/CRRATNG | [Fourniture et installation de matériel de climatisation pour projet CRP](2026-12-14_82-2026-CRRATNG_427184.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 10:00 | 05/12/fnc/2026 | [Fourniture et installation de matériels divers pour l’ENSA -Agadir 2026.](2026-12-14_05-12-fnc-2026_427048.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 46/2026 | [achat et installation d’une pompe immergée avec accessoires au puits sis au douar ouled arrech..](2026-12-14_46-2026_427928.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
@@ -33,6 +34,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 38/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-14_38-2026-SRERRACHIDIA-SAR-SI_428398.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 10:00 | 59/2026 | [TRAVAUX D’INSTALLATION DE DEUX CLIMATISEURS POUR LE SERVICE DU TRANSPORT ROUTIER RELEVANT DE LA DPETL D’EL KELAA DES SRA](2026-12-14_59-2026_427955.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 10:00 | 39/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU A LA S](2026-12-14_39-2026-SRERRACHIDIA-SAR-SI_427510.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 14/12/2026 10:30 | AA_BC_61_2026SPORT | [ACHAT DE FOURNITURES ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION REL](2026-12-14_AA_BC_61_2026SPORT_428309.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 11:00 | 05/12/PUCD/2026 | [Fourniture et installation d'un système de vidéosurveillance au profit de la Présidence de l’Université Chouaib Doukkali](2026-12-14_05-12-PUCD-2026_426512.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 14/12/2026 11:00 | 19/2026 | [ACQUISITION ET POSE DE CAMERA DE SURVEILLANCE POUR LA COMMUNE FOUM JEMAA.](2026-12-14_19-2026_426758.md) | Commune rurale de FOUM JEMAA | AZILAL |
 | 14/12/2026 11:00 | 11/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-14_11-2026_425947.md) | Commune rurale de BENI GUIL | FIGUIG |
@@ -48,10 +50,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
 
-## Clôturés (14)
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 20:45 | 16/2025 | [TRAVAUX D'ENTRETIEN ÉLECTRIQUE, FOURNITURE ET POSE D'ÉQUIPEMENTS SANITAIRES ET DE QUINCAILLERIE.](2026-12-11_16-2025_426676.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
+| 11/12/2026 19:20 | 15/2026 | ❌ [Travaux d'entretien électrique, fourniture et pose d'équipements sanitaires et de quincaillerie.](2026-12-11_15-2026_426652.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
+| 11/12/2026 19:00 | 68/PLT/2026 | [Fourniture , installation complète et mise en service de ventilateur mural (Inox) avec télécommande au profit de la pris](2026-12-11_68-PLT-2026_426627.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 11/12/2026 16:30 | 79/2026/INRH/SIEGE/CASABLANCA | [Conception, fabrication, aménagement et équipement du stand de l’Institut National de Recherche Halieutique(Clé en main)](2026-12-11_79-2026-INRH-SIEGE-CASABLANCA_425902.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 11/12/2026 16:20 | 31/TIG/2026. | [CLOTURE GRILLAGEE DE LA CIMETIERE AU DOUAR AIT SLIMANE ET GHERDAIT ET AMENDAR DE LA COMMUNE DE TIGOUGA PROVINCE DE TAROU](2026-12-11_31-TIG-2026_426460.md) | C.T. de TIGOUGA | TAROUDANNT |
 | 11/12/2026 16:15 | 68/AGM/2026 | [ACHAT ET POSE DE TYAUX ET SES ACCESSOIRES AU PROFIT DE LA CT AGADIR MELLOUL PROVINCE DE TAROUDANT](2026-12-11_68-AGM-2026_426024.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |

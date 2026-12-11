@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 13:55 | 36/2026 | [ACHAT DE PECTICIES ET INSECTICIDES](2026-12-13_36-2026_428442.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 14/12/2026 09:00 | 68/2026/INH | [Achat de produits Biologiques](2026-12-14_68-2026-INH_426923.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 67/2026/INH | [Achat de produits biologiques](2026-12-14_67-2026-INH_426920.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
+| 14/12/2026 09:00 | 45/2026 | [Achat d’Insecticide](2026-12-14_45-2026_428327.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
 | 14/12/2026 10:00 | 32/2026 | [Achat de produits d'hygiène pour le Bureau communal d'hygiène](2026-12-14_32-2026_426222.md) | Commune urbaine de EL MARSA | LAAYOUNE |
 | 14/12/2026 10:00 | 96/12/FNC/2026 | [Achat de Produits chimiques](2026-12-14_96-12-FNC-2026_427151.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 14/12/2026 10:00 | 155/2026 | [Achat de réactifs pour les travaux pratiques de la filière pharmacie de la Faculté de Médecine et de Pharmacie de Casabl](2026-12-14_155-2026_424075.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
@@ -22,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 39-2026 | [Achat de fournitures de désinfections](2026-12-14_39-2026_427134.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 12/2026DRANEF-SM | [Achat de produits chimiques pour les besoins de la Réserve de Chasse Royale d’Agadir.](2026-12-14_12-2026DRANEF-SM_426957.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 11:00 | 01-26-BF-MO-LABORATOIRE-CMC | [Achat de produits chimiques et de laboratoire, pesticides et insecticides: Achat de la matière d’œuvre destinée à la for](2026-12-14_01-26-BF-MO-LABORATOIRE-CMC_426804.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 14/12/2026 11:00 | 43/2026 | [ACHAT DE REACTIFS ET FONGIBLES POUR LE SERVICE DE LABORATOIRE POUR CHP AL HAOUZ](2026-12-14_43-2026_428269.md) | CENTRE HOSPITALIER PROVINCIAL D'EL HAOUZ | AL HAOUZ |
 | 14/12/2026 12:00 | 89/2026/INRH/CRT | [Achat de produits chimiques pour LSSMM-CR-TANGER](2026-12-14_89-2026-INRH-CRT_426754.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 14/12/2026 12:00 | BC-237-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-237-ISSS-2026_425726.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 12:00 | BC-236-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-236-ISSS-2026_425705.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |

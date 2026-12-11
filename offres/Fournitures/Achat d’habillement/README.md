@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 19:00 | 03/PN/PA/2026.. | [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-11_03-PN-PA-2026_426618.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
-| 11/12/2026 19:00 | 97/2026 | [ACHAT DES PYJAMA CONFORT POUR LES PROFESSIONNELLES DE SANTE AU PROFIT DU CHP GUERCIF RELEVANT DE LA DELEGATION PROVINCIA](2026-12-11_97-2026_425863.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 12:00 | Annulation/19/2026 | ❌ [DECISION D’ANNULATION DU BON DE COMMANDE N°19/2026 RELATIF A L’ACHAT DES HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-12_Annulation-19-2026_426813.md) | Commune rurale de BEN TAIEB | DRIOUCH |
 | 12/12/2026 12:00 | 76/2026/MIC | [Achat d'habillement pour les chauffeurs et les chaouchs du Ministère de l'Industrie, du Commerce, de l'Investissement et](2026-12-12_76-2026-MIC_426654.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 12/12/2026 14:00 | 41/2026 | [ACHAT DES TENUES D'HABILLEMENT DES OUVRIERS de la Délégation Préfectorale de la Promotion Nationale de Rabat](2026-12-12_41-2026_424926.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
@@ -21,7 +19,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:25 | 72/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_72-2026_428217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 13:00 | 61-2026 | [achat d’habillement](2026-12-13_61-2026_428317.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
 | 13/12/2026 14:00 | 50/BCE/2026 | [ACHAT DE BLOUSES ET TOQUES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELLES DES CFA RELEVANT DE LA REGION MARRAKECH SAFI.](2026-12-13_50-BCE-2026_428394.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
+| 13/12/2026 18:35 | 87/2026 | [Achat d’articles d’habillement au profit de la délégation de santé et de protection sociale Marrakech.](2026-12-13_87-2026_429034.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 14/12/2026 09:00 | BC/TE/38/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-14_BC-TE-38-2026_428839.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 14/12/2026 09:35 | 15/2026 | [Habillement Des Agents Y Ayant Droit](2026-12-14_15-2026_427765.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 | 14/12/2026 09:45 | 58/2026 | [Achat de l’habillement pour les agents de la Direction Provinciale de l’Equipement du Transport et de la Logistique de M](2026-12-14_58-2026_426896.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 10:00 | 44/2026/KH | [Achat de l’habillement pour les agents de la Direction Provinciale de l’Equipement, du Transport et de la Logistique de ](2026-12-14_44-2026-KH_427809.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
@@ -29,12 +29,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 25/DBM/2026 | [Achat d Habillement des agents de service mokhazenis chioukhs et moqademine urbains de la Province Nouaceur.](2026-12-14_25-DBM-2026_426970.md) | GOUVERNEUR DE LA PROVINCE DE NOUACEUR | NOUACEUR |
 | 14/12/2026 10:00 | 43/2026 | [Fourniture d’habillements de travail pour le personnel de l’Institut de Technologie des Pêches Maritimes de Tan-Tan](2026-12-14_43-2026_425619.md) | INSTITUT DE TECHNOLOGIE DES PECHES MARITIMES TAN TAN | TAN-TAN |
 | 14/12/2026 10:00 | 17/2026 | [ACHAT D'HABILLEMENT EN FAVEUR DES AGENTS DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_17-2026_427501.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 18-2026DMSPAZ | [ACHAT D HABILLEMENT POUR LE PERSONNEL DE LA DMSPS D ASSA ZAG](2026-12-14_18-2026DMSPAZ_428935.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |
+| 14/12/2026 10:00 | 03/2026/SEGMA | [Achat de vêtement de travail pour le personnel du du Service de Gestion des Chantiers](2026-12-14_03-2026-SEGMA_428915.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 14/12/2026 12:00 | 31/2026 | [ACHAT D HABILLEMENT POUR DES AGENTS AYANT DROIT](2026-12-14_31-2026_427595.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 14/12/2026 12:00 | 30/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-14_30-2026_428652.md) | Commune SAADA | MARRAKECH |
 | 14/12/2026 14:00 | 256/2026 | [Achat de costumes complets au profit des chauffeurs de la fondation nationale des musées](2026-12-14_256-2026_427973.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 14/12/2026 15:00 | 03/PN/PA/2026. | ❌ [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-14_03-PN-PA-2026_426604.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
+| 14/12/2026 15:15 | 31/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima Partie 2.](2026-12-14_31-2026_429010.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
 | 14/12/2026 16:00 | 20/2026/BG | [Achat d’habillement pour les chauffeurs et les ouvriers travaillant au sein de la Province de Khénifra.](2026-12-14_20-2026-BG_427654.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | KHENIFRA |
+| 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |
 | 15/12/2026 10:00 | CMC-FM50/2026 | [Achat des blouses pour les stagiaires de la Cité des Métiers et des Compétences Fès-Meknès.](2026-12-15_CMC-FM50-2026_428753.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 15/12/2026 10:00 | 14/2026 | [Achat de tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane](2026-12-15_14-2026_428676.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 15/12/2026 10:45 | 753/CAL/2026 | [habillement des agents y ayant droit](2026-12-15_753-CAL-2026_428793.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 74/2026 | [Achat d'habillement des agents](2026-12-15_74-2026_428010.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 16/12/2026 09:00 | 25/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-16_25-2026_427649.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
@@ -42,10 +47,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (23)
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 19:00 | 03/PN/PA/2026.. | [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-11_03-PN-PA-2026_426618.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
+| 11/12/2026 19:00 | 97/2026 | [ACHAT DES PYJAMA CONFORT POUR LES PROFESSIONNELLES DE SANTE AU PROFIT DU CHP GUERCIF RELEVANT DE LA DELEGATION PROVINCIA](2026-12-11_97-2026_425863.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 11/12/2026 17:00 | BC25/2026 | [Achat des effets d’habillement au profit du personnel du service eau de la DPETL de Figuig (Province de Figuig).](2026-12-11_BC25-2026_426525.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
 | 11/12/2026 16:10 | 03-2026 | [Achat de vêtement de travail pour le personnel du du Service de Gestion des Chantiers](2026-12-11_03-2026_426438.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 11/12/2026 16:00 | 50/2026/BC/AMSSNuR | [Achat d'habillement de travail au profit de l'AMSSNuR](2026-12-11_50-2026-BC-AMSSNuR_426415.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |

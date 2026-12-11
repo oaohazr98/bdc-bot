@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,14 +19,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 20:10 | 1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-12-12-INV-2026_427800.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 13/12/2026 09:00 | 48/2026/CRODT | [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE PAR CŒUR DU SAINT CORAN ORGANI](2026-12-13_48-2026-CRODT_427837.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 13/12/2026 16:15 | 62/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels des centres de formation par apprentissag](2026-12-13_62-2026_428799.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
+| 13/12/2026 18:30 | 08/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière éducation spécialisé en petite enfance destiné à la](2026-12-13_08-2026-BF_426059.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 14/12/2026 09:00 | 47/2026/CRODT | ❌ [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE ORGANISÉS PAR CŒUR DU SAINT CO](2026-12-14_47-2026-CRODT_426913.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 09:00 | 29/EXP/Z/2026 | [Achat de matières et fournitures d’enseignement pour les établissements scolaires relevant de la Direction Provinciale d](2026-12-14_29-EXP-Z-2026_421539.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 14/12/2026 09:00 | 31/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-14_31-2026-BC-DCQANSK_429007.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
+| 14/12/2026 09:00 | 44/EXP/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-14_44-EXP-2026_428797.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 14/12/2026 09:30 | 24/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-14_24-SB-BC-2026_427227.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 14/12/2026 12:00 | 26/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BiotecV](2026-12-14_26-12-FNC-2026_427475.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 25/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo GEG](2026-12-14_25-12-FNC-2026_427454.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 24/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BFE](2026-12-14_24-12-FNC-2026_427436.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 23/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo AQUAMAR](2026-12-14_23-12-FNC-2026_427416.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | BC-07-CNMAC-2026 | [ACHAT DE MATÉRIEL D ENSEIGNEMENT ARTISTIQUE AU PROFIT DE CONSERVATOIRE NATIONAL DE MUSIQUE ET D ART CHORÉGRAPHIQUE DE RA](2026-12-14_BC-07-CNMAC-2026_427876.md) | CONSERVATOIRE NATIONAL DE MUSIQUE ET D'ART CHOREGRAPHIQUE DE RABAT | RABAT |
+| 14/12/2026 12:00 | 01FBPLLOUDAYA/BF/2026 | [Achat de fourniture de bureau pour le centre de formation au sein de la PL Loudaya relevant du Complexe de Formation Pro](2026-12-14_01FBPLLOUDAYA-BF-2026_427927.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |

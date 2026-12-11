@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,12 +18,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 19/2026/CB | [FOURNITURE ET LIVRAISON D’UN MOTEUR ÉLECTRIQUE TRIPHASÉ POUR POMPE IMMERGÉE, D’UNE PUISSANCE DE 7,5 KW (10 HP), AU PROFI](2026-12-14_19-2026-CB_427091.md) | Commune rurale de BOURD | TAZA |
 | 14/12/2026 10:00 | 18/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-14_18-2026-CB_427059.md) | Commune rurale de BOURD | TAZA |
 | 14/12/2026 10:00 | 47/2026 | [Achat de matériaux électriques pour le service de la commune d'Idmine](2026-12-14_47-2026_427886.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
+| 14/12/2026 10:00 | 15/2026 | [FOURNITURE DES MATERIELS ELECTRIQUES](2026-12-14_15-2026_427064.md) | Commune rurale de RIAH | MAROC, BERRECHID |
 | 14/12/2026 10:05 | 47-2026 | [Fourniture et pose des pompes d'eau pour l'hémodialyse relatif à l’hôpital provincial de Boujdour](2026-12-14_47-2026_427574.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 11:00 | 38/2026 | [Achat de petit matériel électrique.](2026-12-14_38-2026_425814.md) | Commune rurale de AQUOUASS BRIRCH | TANGER-ASSILAH |
 | 14/12/2026 12:00 | 29/2026 | [fourniture et installation d'une Pompe Immergée au profit de la commune d Asni.](2026-12-14_29-2026_427281.md) | Commune ASNI | AL HAOUZ |
 | 14/12/2026 12:00 | 23/2026 | [Achat d’un onduleur.](2026-12-14_23-2026_426941.md) | Collectivité Territoriale de ZOUADA | LARACHE |
 | 14/12/2026 12:00 | 70/2026 | [Achat de matériel et d’équipements hydrauliques pour la station de pompage et de chloration des forages et puits de l’IT](2026-12-14_70-2026_428703.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE SPECIALISE D'AGRICULTURE BEN KARRICH- TETOUAN | TETOUAN |
 | 14/12/2026 13:30 | 118/PUCA/2026 | [Acquisition, installation et mise en service des onduleurs professionnels nécessaires au fonctionnement des équipements ](2026-12-14_118-PUCA-2026_424051.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
+| 15/12/2026 10:00 | 11/2026 | ❌ [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_11-2026_428977.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
 
 ## Clôturés (3)

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,8 +12,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:30 | 32/2026/CHPESS | [l’Achat de fongibles médicaux chirurgicaux pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abde](2026-12-12_32-2026-CHPESS_426791.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 13/12/2026 13:00 | 68/26 | [Achat de fongibles médicaux pour DMSPS Rhamna.](2026-12-13_68-26_428340.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 13/12/2026 14:00 | 79/DMSPSJ/2026 | [Achat de consommables médicaux et de fils chirurgicaux destinés au centre dentaire relevant de la DMSPSJ.](2026-12-13_79-DMSPSJ-2026_428399.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PROVINCE JERRADA | JERADA |
+| 14/12/2026 09:00 | 32/2026/CHPT | [Achat de fongibles médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-14_32-2026-CHPT_428833.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 14/12/2026 10:00 | 58/2026/CHR-Marr | [ACHAT DE CONSOMMABLES D’ECHOGRAPHIE, DE CARDIOTOCOGRAPHIE ET ECG AU PROFIT DES ETABLISSEMENTS DU CENTRE HOSPITALIER REGI](2026-12-14_58-2026-CHR-Marr_427779.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:30 | HER/22/2026 | [ACHAT DE FONGIBLES MEDICAUX ET IMPLANTS](2026-12-14_HER-22-2026_427896.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 14/12/2026 11:00 | 238/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE DU CHP JERADA](2026-12-14_238-26_428692.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 12:00 | 56/2026/CHR-Marr | [Achat de fongibles pour les laboratoires des hôpitaux relevant du Centre Hospitalier Régional de Marrakech](2026-12-14_56-2026-CHR-Marr_427338.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
 | 14/12/2026 12:00 | 107/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2026-12-14_107-2026_428713.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 14/12/2026 12:05 | 239/26 | [FOURNITURE DE Drain de Jackson Pratt POUR LE BLOC OPERATOIRE](2026-12-14_239-26_428701.md) | Centre Hospitalier Provincial de Jerada | JERADA |

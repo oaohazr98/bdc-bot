@@ -2,13 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 13/12/2026 16:00 | 150FCT-FSAC/2026 | [Achat de Matières premières pour (Département Chimie-FSAC)](2026-12-13_150FCT-FSAC-2026_428507.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 14/12/2026 09:00 | 101/2026 | [Acquisition de matières premières](2026-12-14_101-2026_428604.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 14/12/2026 09:00 | 47/FPK/2026 | [Achat de Matières premières.](2026-12-14_47-FPK-2026_427838.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 14/12/2026 09:30 | 45/EXP/2026 | [Achat de matières premières pour laboratoire et enseignement au profit des collèges pionniers relevant de la direction p](2026-12-14_45-EXP-2026_428947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 14/12/2026 10:00 | BC83/BIS/ESTBM/26 | [Achat de matières premières pour Laboratoire d'Ingénierie et Technologie Appliqué au compte d'ESTBM](2026-12-14_BC83-BIS-ESTBM-26_427714.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 10:00 | 133/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - L2BD](2026-12-14_133-2026-FSO_425561.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 14/12/2026 10:00 | 45/ISPM/2026 | [Achat de fuelsave diesel 60](2026-12-14_45-ISPM-2026_392583.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
