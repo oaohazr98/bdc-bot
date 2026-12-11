@@ -2,13 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 13/12/2026 12:00 | 98/2026/PAG-OUTITA2 | [Achat des Extincteurs au profit du pénitencier agricole outita II](2026-12-13_98-2026-PAG-OUTITA2_427948.md) | DIRECTEUR DU PENITENCIER AGROCOLE DE L'OUTITA -II- | SIDI KACEM |
+| 13/12/2026 12:50 | BC/TA40/2026 | [Achat d’extincteurs au CO₂ de 5 kg pour la DPETL de Taroudant.](2026-12-13_BC-TA40-2026_428305.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
+| 14/12/2026 08:55 | 77/2026 | [Achat de matériel d extincteurs pour les batiments adm de la province d'assa zag](2026-12-14_77-2026_428761.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 09:15 | 25/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_25-2026-ANRAC_428080.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | RABAT |
 | 14/12/2026 09:30 | 26/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_26-2026-ANRAC_428103.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | CHEFCHAOUEN |
+| 14/12/2026 09:30 | 05/26 | [RECHARGE DES EXTINCTEURS DU CNRP](2026-12-14_05-26_428629.md) | DIRECTEUR DU CENTRE NATIONAL DE RADIOPROTECTION SALE | MAROC, SALE |
+| 14/12/2026 09:30 | 77/2026/DRSPS-DT | [ACHAT DE FOURNITURES ET DE MATERIEL DE LUTTE CONTRE L’INCENDIE (extincteurs portatifs au CO₂ de 5 kg avec supports murau](2026-12-14_77-2026-DRSPS-DT_428289.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 09:45 | 27/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_27-2026-ANRAC_428111.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | TAOUNATE |
 | 14/12/2026 10:00 | 28/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_28-2026-ANRAC_428123.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | AL HOCEIMA |
 | 14/12/2026 12:00 | 25/2026CNSSDRANFA | [Remplacement, fourniture, installation, configuration et mise en service d'une centrale de détection et d'alarme incendi](2026-12-14_25-2026CNSSDRANFA_426094.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |

@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 12/12/2026 14:30 | 65/CAO/2026 | [Prestations de location du matériel et des accessoires nécessaires à l’accueil des invités pendant toute la durée de la ](2026-12-12_65-CAO-2026_427159.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
 | 12/12/2026 16:00 | 20/2026 | [location de matériel des fêtes.](2026-12-12_20-2026_427441.md) | Commune Rurale de M'Talssa | DRIOUCH |
+| 15/12/2026 10:00 | 67/CAO/2026 | [Prestations de location du matériel et des accessoires nécessaires à l’accueil des invités pendant toute la durée de la ](2026-12-15_67-CAO-2026_428620.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
+| 16/12/2026 15:00 | 12/2026/ABHL. | [LA LOCATION, L’AMENAGEMENT ET L’EQUIPEMENT DE CHAPITEAU ET PRESTATIONS LOGISTIQUES DU SALON REGIONAL DE L’EAU DE L’AGENC](2026-12-16_12-2026-ABHL_428835.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |

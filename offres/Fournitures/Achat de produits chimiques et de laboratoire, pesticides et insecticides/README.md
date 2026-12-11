@@ -2,19 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 14:30 | 72/2026 | [Achat de produits des insecticides pour désinfecter les espaces- environnement relevant de la Province d Assa Zag](2026-12-11_72-2026_426188.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-| 11/12/2026 16:00 | 65/2026/INH | [Achat de produits de Laboratoire](2026-12-11_65-2026-INH_425737.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
-| 11/12/2026 16:30 | 15/2026 | [ACHAT DE PRODUITS CHIMIQUES AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-11_15-2026_426498.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
-| 11/12/2026 18:30 | 88/DMSPSG/2026 | [ACHAT DE PRODUIT CHIMIQUES DE LABORATOIRE D’HYGIENE DU MILIEU RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA](2026-12-11_88-DMSPSG-2026_426621.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 12/12/2026 12:00 | 81/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-12_81-2026_426763.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 12/12/2026 12:00 | 03/PR/IS/2026 | [Achat de fournitures et produit de laboratoire pour le compte de l’Institut Scientifique, UM5, Avenue Ibn Battouta, Raba](2026-12-12_03-PR-IS-2026_426971.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 12/12/2026 12:00 | 55/WRLSH/PT/CPT/BC/2026 | [Achat de pesticide et insecticide au profit de conseil provincial de Tarfaya](2026-12-12_55-WRLSH-PT-CPT-BC-2026_426876.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 16:30 | BC-219-ISSS-2026 | [Achat de consommables de laboratoire dans le cadre du projet « Conception d’un système embarqué intelligent pour la clas](2026-12-12_BC-219-ISSS-2026_426034.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 12/12/2026 16:30 | 29/2026 | [achat de produit raticides](2026-12-12_29-2026_425299.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 13/12/2026 13:55 | 36/2026 | [ACHAT DE PECTICIES ET INSECTICIDES](2026-12-13_36-2026_428442.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 14/12/2026 09:00 | 68/2026/INH | [Achat de produits Biologiques](2026-12-14_68-2026-INH_426923.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 67/2026/INH | [Achat de produits biologiques](2026-12-14_67-2026-INH_426920.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 10:00 | 32/2026 | [Achat de produits d'hygiène pour le Bureau communal d'hygiène](2026-12-14_32-2026_426222.md) | Commune urbaine de EL MARSA | LAAYOUNE |
@@ -34,10 +31,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 45/ESEFO/2026 | [ACHAT DE PRODUIT DE LABORATOIRE - PHYSIQUE INDUSTRIELLE](2026-12-16_45-ESEFO-2026_427463.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (4)
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 18:30 | 88/DMSPSG/2026 | [ACHAT DE PRODUIT CHIMIQUES DE LABORATOIRE D’HYGIENE DU MILIEU RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA](2026-12-11_88-DMSPSG-2026_426621.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
+| 11/12/2026 16:30 | 15/2026 | [ACHAT DE PRODUITS CHIMIQUES AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-11_15-2026_426498.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
+| 11/12/2026 16:00 | 65/2026/INH | [Achat de produits de Laboratoire](2026-12-11_65-2026-INH_425737.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
+| 11/12/2026 14:30 | 72/2026 | [Achat de produits des insecticides pour désinfecter les espaces- environnement relevant de la Province d Assa Zag](2026-12-11_72-2026_426188.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 11/12/2026 13:00 | 229/26 | [ACHAT DE DETERGENT PRE-DESINFECTANT POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_229-26_425872.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 13:00 | 227/26 | [FOURNITURE DE GEL HYDROALCOOLIQUE DESINFECTANT POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_227-26_425658.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 12:05 | 22/2026 | [Achat de Pecticides et Insecticides](2026-12-11_22-2026_425817.md) | Commune urbaine de ZAG | ASSA-ZAG |

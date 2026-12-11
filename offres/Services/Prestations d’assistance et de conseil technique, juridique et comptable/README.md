@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 15:00 | 18/BC/OA/2026 | [PRESTATIONS DE TRI, DE CLASSEMENT, D’INVENTAIRE, DE CONDITIONNEMENT ET DE NUMÉRISATION DES DOSSIERS DES APPELS D’OFFRES,](2026-12-11_18-BC-OA-2026_425789.md) | SOCIETE DE DEVELOPPEMENT LOCAL OUARZAZATE AMENAGEMENT | OUARZAZATE |
-| 11/12/2026 16:00 | 17/ON/2026 | [SUIVI ET ASSISTANCE TECHNIQUE DES TRAVAUX D'AMÉNAGEMENT D'UN TERRAIN EN TOUT-VENANT, DE CLÔTURE PÉRIPHÉRIQUE ET DE RÉALI](2026-12-11_17-ON-2026_425916.md) | C.T. de OUNEINE | MAROC, TAROUDANNT |
-| 11/12/2026 16:30 | 49/PB/DE/INDH/2026 | [Le suivi d’exécution des travaux d’aménagement du : -Centre de l’association Anoujoud à la commune de Tissaf ; -Centre d](2026-12-11_49-PB-DE-INDH-2026_426210.md) | GOUVERNEUR DE BOULMANE | BOULEMANE |
 | 14/12/2026 10:00 | 32/TIG/2026. | [ASSISTANCE TECHNIQUE ET SUIVI POUR TRAVAUX D'AMÉNAGEMENT DES PISTES EN DALLAGE AUX DOUAR EMERGIN, TISSAL, TAZLOMT, AMEND](2026-12-14_32-TIG-2026_427277.md) | C.T. de TIGOUGA | TAROUDANNT |
 | 14/12/2026 10:00 | 48/2026 | [La tenue de la comptabilité générale de l’Agence Urbaine d’El Jadida-Sidi Bennour de l’exercice 2026 et l’assistance com](2026-12-14_48-2026_428033.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 14/12/2026 10:30 | 33/TIG/2026. | [ASSISTANCE TECHNIQUE ET SUIVI POUR TRAVAUX DE CONSTRUCTION D’UN OUVRAGE D’ART AUX DOUAR ADKI, COMMUNE DE TIGOUGA, PROVIN](2026-12-14_33-TIG-2026_427291.md) | C.T. de TIGOUGA | TAROUDANNT |
@@ -20,3 +17,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:20 | 16/2026/CAICG | [Mise à jour du système de management des risques au sein de l’ORMVA de la Moulouya.](2026-12-15_16-2026-CAICG_428069.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
+
+## Clôturés (3)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 16:30 | 49/PB/DE/INDH/2026 | [Le suivi d’exécution des travaux d’aménagement du : -Centre de l’association Anoujoud à la commune de Tissaf ; -Centre d](2026-12-11_49-PB-DE-INDH-2026_426210.md) | GOUVERNEUR DE BOULMANE | BOULEMANE |
+| 11/12/2026 16:00 | 17/ON/2026 | [SUIVI ET ASSISTANCE TECHNIQUE DES TRAVAUX D'AMÉNAGEMENT D'UN TERRAIN EN TOUT-VENANT, DE CLÔTURE PÉRIPHÉRIQUE ET DE RÉALI](2026-12-11_17-ON-2026_425916.md) | C.T. de OUNEINE | MAROC, TAROUDANNT |
+| 11/12/2026 15:00 | 18/BC/OA/2026 | [PRESTATIONS DE TRI, DE CLASSEMENT, D’INVENTAIRE, DE CONDITIONNEMENT ET DE NUMÉRISATION DES DOSSIERS DES APPELS D’OFFRES,](2026-12-11_18-BC-OA-2026_425789.md) | SOCIETE DE DEVELOPPEMENT LOCAL OUARZAZATE AMENAGEMENT | OUARZAZATE |

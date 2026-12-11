@@ -6,17 +6,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 15:00 | 28/2026/INDH | [Acquisition d’un cyclomoteur de type C50 NEW RIM, de marque DOCKER ou similaire, au profit de la Division de l’Action So](2026-12-11_28-2026-INDH_425984.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
-| 11/12/2026 15:30 | 44/2026 | [ACHAT DE CITERNES](2026-12-11_44-2026_426130.md) | Commune LABRIKIYNE | REHAMNA |
-| 11/12/2026 16:00 | 76/2026/SAD/GSTTTA | [Achat de véhicule de fonction pour les besoins du Groupement Sanitaire Territorial Tanger – Tétouan – Al Hoceima.](2026-12-11_76-2026-SAD-GSTTTA_426325.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 11/12/2026 16:30 | 26/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_26-2026_426486.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 11/12/2026 16:30 | 25/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_25-2026_426445.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 12/12/2026 14:00 | 43/2026 | [Achat de Balayeuse Autoportée, destinée à la Délégation Préfectorale de la Promotion Nationale de Rabat;](2026-12-12_43-2026_424946.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 13/12/2026 12:30 | 38/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Pôle transport et logistique) au profit de la Cité des Métiers et des comp](2026-12-13_38-2026-CMCDAK_428199.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 14/12/2026 09:00 | 28/2026 | [Acquisition de Véhicule de service](2026-12-14_28-2026_427589.md) | Commune rurale de OULAD BOUGHADI | KHOURIBGA |
+| 14/12/2026 09:00 | 12/2026 | [ACHAT DE VÉHICULES , MOTOCYCLES ,CYCLES ET ENGINS ** Acquisition d'un fourgon mortuaire pour les services de la commune ](2026-12-14_12-2026_427622.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 | 14/12/2026 10:00 | 27/0.M/2026 | [ACQUISITION D'UNE AMBULANCE POUR LA COMMUNE OULED M’RAH](2026-12-14_27-0-M-2026_427761.md) | Commune urbaine de OULAD M'RAH | SETTAT |
 | 14/12/2026 10:00 | 11/CPTT/2026 | [Achat de voiture de service au profit de la perception communal à Tan-Tan.](2026-12-14_11-CPTT-2026_427183.md) | Province de TAN-TAN | TAN-TAN |
 | 14/12/2026 10:00 | 27/2026 | [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-14_27-2026_426530.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 14/12/2026 10:00 | 27/2026 | [ACQUISITIONS DES MOTOCYCLES POUR LE COMPTE DE LA COMMUNE TERRITORIALE BEN KHLIL - PROVINCE DE TANTAN ».](2026-12-14_27-2026_428265.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 14/12/2026 11:00 | 54/2026 | [Achat panneaux de signalisation](2026-12-14_54-2026_427890.md) | Commune rurale de GUETTAYA | MAROC, BENI MELLAL |
 | 14/12/2026 12:00 | 14/2026 | [ACQUISITION D’UNE MOTO ELECTRIQUE AU PROFIT DE LA COMMUNE OULAD CHRIF](2026-12-14_14-2026_426120.md) | COMMUNE OULAD CHRIF | TAZA |
 | 15/12/2026 09:00 | 03/2026 | [Achat d’un fourgon mortuaire pour le compte de groupement des collectivités territoriales de sidi kacem](2026-12-15_03-2026_427763.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
@@ -24,6 +21,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 26/2026 | [Acquisition d'une ambulance pour la Commune de marchouch](2026-12-15_26-2026_427367.md) | Commune rurale de MARCHOUCH | KHEMISSET |
 | 15/12/2026 12:00 | 09/2026/INRH/CRN | [Acquisition d'une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière du centre](2026-12-15_09-2026-INRH-CRN_427440.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
 | 15/12/2026 12:00 | 21/2026 | [ACHAT D’UN CAMION](2026-12-15_21-2026_427066.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 15/12/2026 12:00 | BC-141-PR-2026 | [Acquisition d’un Véhicule utilitaire neuf au profit des établissements relevant de l’Université Hassan Premier de Settat](2026-12-15_BC-141-PR-2026_428273.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | BERRECHID, SETTAT |
 | 15/12/2026 14:00 | 44-2026 | [ACHAT DE MOTOS DE SERVICE POUR LA COMMUNE D’EL –OUATIA PROVINCE DE TAN-TAN.](2026-12-15_44-2026_427362.md) | Commune urbaine de EL OUATIA | TAN-TAN |
 | 15/12/2026 15:30 | 31/26 | [Achat de deux véhicules de tourisme neufs au profit de l’agence urbaine de Fès, et ce, conformément aux termes de référe](2026-12-15_31-26_427897.md) | AGENCE URBAINE DE FES | FES |
+| 15/12/2026 16:30 | 07/AUDOE/2026 | [Acquisition de Deux Véhicules Utilitaires pour le compte de l’Agence Urbaine de Dakhla Oued Eddahab.](2026-12-15_07-AUDOE-2026_428782.md) | AGENCE URBAINE DE DAKHLA - OUED ED-DAHAB | MAROC, DAKHLA |
+| 15/12/2026 16:30 | 06/AUDOE/2026 | [Acquisition d´un véhicule de tourisme pour le compte de l’Agence Urbaine de Dakhla Oued Eddahab.](2026-12-15_06-AUDOE-2026_428770.md) | AGENCE URBAINE DE DAKHLA - OUED ED-DAHAB | MAROC, DAKHLA |
 | 16/12/2026 14:00 | 36/2026/ABHT | [Acquisition de deux véhicules utilitaires neufs.](2026-12-16_36-2026-ABHT_425951.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
+
+## Clôturés (5)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 16:30 | 26/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_26-2026_426486.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 11/12/2026 16:30 | 25/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_25-2026_426445.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 11/12/2026 16:00 | 76/2026/SAD/GSTTTA | [Achat de véhicule de fonction pour les besoins du Groupement Sanitaire Territorial Tanger – Tétouan – Al Hoceima.](2026-12-11_76-2026-SAD-GSTTTA_426325.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 11/12/2026 15:30 | 44/2026 | [ACHAT DE CITERNES](2026-12-11_44-2026_426130.md) | Commune LABRIKIYNE | REHAMNA |
+| 11/12/2026 15:00 | 28/2026/INDH | [Acquisition d’un cyclomoteur de type C50 NEW RIM, de marque DOCKER ou similaire, au profit de la Division de l’Action So](2026-12-11_28-2026-INDH_425984.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |

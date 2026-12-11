@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 15:00 | 05/CEA-EBA/2026 | [Prestation de Nettoyage du site du Conservatoire de Casablanca](2026-12-11_05-CEA-EBA-2026_426247.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 11/12/2026 15:00 | 04/CEA-EBA/2026 | [Prestation de gardiennage du site du Conservatoire de Casablanca](2026-12-11_04-CEA-EBA-2026_426200.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 11/12/2026 15:10 | 06/CEA-EBA/2026 | [Prestation de gardiennage du site du Ecole supérieure des beaux-arts.](2026-12-11_06-CEA-EBA-2026_426292.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 11/12/2026 15:30 | 07/CEA-EBA/2026 | [Prestation de Nettoyage du site de l’Ecole supérieure des beaux-Arts](2026-12-11_07-CEA-EBA-2026_426331.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 11/12/2026 16:00 | 17/2026 | [Prestations de gardiennage des bâtiments abritant le Centre d’accompagnement pour la protection de l’enfance relevant de](2026-12-11_17-2026_426190.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 12/12/2026 14:30 | 61/CAO/2026 | [Gardiennage, et sécurité de la foire d’Artisanat organisée à la province de Taourirt à partir du 16/10/2026.](2026-12-12_61-CAO-2026_427024.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
 | 12/12/2026 14:45 | 66/CAO/2026 | [Exécution des travaux de nettoyage au profit de la foire régionale de l’artisanat organisée à Taourirt, à compter du 16/](2026-12-12_66-CAO-2026_427346.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
 | 12/12/2026 16:00 | 08/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-12_08-CEA-2026_427425.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
@@ -19,19 +14,28 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 109/2026/81000 | [Nettoyage approfondi et nettoyage de finition du bâtiment après achèvement des travaux d’aménagement](2026-12-14_109-2026-81000_427600.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 14/12/2026 10:00 | 151/2026 | [Prestations de nettoyage du salon permanant de l’artisanat à Kenitra.](2026-12-14_151-2026_426933.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
 | 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
+| 14/12/2026 11:30 | AA_BC_63_2026SPORT | [FRAIS DE SECURITE ET DE GARDIENNAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INF](2026-12-14_AA_BC_63_2026SPORT_428419.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
 | 14/12/2026 12:00 | 109/2026 | [Prestation de service de surveillance, gardiennage et jardinage de la polyclinique CNSS Sidi Bernoussi de la période all](2026-12-14_109-2026_428169.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 14/12/2026 12:00 | 76/2026 | [Collecte et évacuation des déchets ménagers et assimilés y compris les déchets verts, gravats et encombrants des voies p](2026-12-14_76-2026_428497.md) | commune de shoul | SALE |
+| 14/12/2026 12:00 | AA_BC_64_2026SPORT | ❌ [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_64_2026SPORT_428429.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (4)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 16:00 | 17/2026 | [Prestations de gardiennage des bâtiments abritant le Centre d’accompagnement pour la protection de l’enfance relevant de](2026-12-11_17-2026_426190.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
+| 11/12/2026 15:30 | 07/CEA-EBA/2026 | [Prestation de Nettoyage du site de l’Ecole supérieure des beaux-Arts](2026-12-11_07-CEA-EBA-2026_426331.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 11/12/2026 15:10 | 06/CEA-EBA/2026 | [Prestation de gardiennage du site du Ecole supérieure des beaux-arts.](2026-12-11_06-CEA-EBA-2026_426292.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 11/12/2026 15:00 | 05/CEA-EBA/2026 | [Prestation de Nettoyage du site du Conservatoire de Casablanca](2026-12-11_05-CEA-EBA-2026_426247.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 11/12/2026 15:00 | 04/CEA-EBA/2026 | [Prestation de gardiennage du site du Conservatoire de Casablanca](2026-12-11_04-CEA-EBA-2026_426200.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 11/12/2026 14:00 | 110/2026 | [la prestation de service de nettoyage, propreté, hygiène, désinsectisation des locaux de la polyclinique CNSS Sidi Berno](2026-12-11_110-2026_425939.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 11/12/2026 14:00 | 50/2026/ISPITSRABAT | [Prestations de jardinage et d’entretien des espaces verts de l’ISPITS Rabat et Son annexe de Kenitra.](2026-12-11_50-2026-ISPITSRABAT_424387.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 10/12/2026 16:45 | 54/2026 | [Entretien et nettoyage des bâtiments administratifs relevant de la Préfecture de Tanger-Assilah.](2026-12-10_54-2026_425279.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |

@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 14:30 | Consultation-105/2026 | [Entretien et réparation des imprimantes et photocopieurs pour le compte de l’Ecole Nationale des Sciences Appliquées de ](2026-12-11_Consultation-105-2026_426149.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
-| 11/12/2026 15:00 | 36/PT/BG/2026 | [Entretien et réparation matériel informatique au siège de la province de Tan-Tan](2026-12-11_36-PT-BG-2026_426245.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
-| 11/12/2026 15:00 | 19/CONSULTATION/2026/DRA-DT | [REPARATION ET INSTALATION DE MACHINE IMPRIMENTE HP LASER,](2026-12-11_19-CONSULTATION-2026-DRA-DT_426223.md) | DIRECTION REGIONALE DE L’AGRICULTURE DRAA - TAFILALET | ERRACHIDIA |
-| 11/12/2026 15:30 | 66/ONSSA/DRFM/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l’Office National de Sécurité Sanitaire de](2026-12-11_66-ONSSA-DRFM-2026_426351.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
-| 11/12/2026 16:00 | 16/2026 | [Entretien et Réparation du matériel informatique relevant de la Direction Préfectorale de l’Habitat et de la Politique d](2026-12-11_16-2026_426348.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
-| 11/12/2026 16:10 | 38/2026/KH | [Réparation et Maintenance du Matériel Informatique de la Direction Provinciale de l'Equipement du Transport de Khemisset](2026-12-11_38-2026-KH_426362.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 11/12/2026 17:00 | 60/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-11_60-2026_426535.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 12/12/2026 12:00 | 22/2026 | [Maintenance du matériel informatique pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-12_22-2026_426497.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
 | 12/12/2026 12:00 | 025/2026/art/Larache | [ENTRETIEN ET RÉPARATION DE MATÉRIEL INFORMATIQUE](2026-12-12_025-2026-art-Larache_426679.md) | DELEGUE DE L'ARTISANAT DE LARACHE | LARACHE |
 | 14/12/2026 09:00 | 31CT.SB/2026 | [Entretien et réparation courant de matériel informatique, PC portable et imprimante au profit de la commune territoriale](2026-12-14_31CT-SB-2026_427754.md) | C.T. SIDI BORJA | TAROUDANNT |
@@ -22,15 +15,24 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 51/2026 | [Entretien et Réparation du Matériels Informatiques (Téléphonie ip) pour les services de la Cour d’Appel d’Oujda et les T](2026-12-14_51-2026_427044.md) | DIRECTION PROVINCIALE DE LA JUSTICE A OUJDA | OUJDA-ANGAD |
 | 14/12/2026 10:00 | 43.2026 | [ENTRETIEN COURANT ET REPARATION DE MATERIEL INFORMATIQUE.](2026-12-14_43-2026_427324.md) | Commune de TANGARFA | SIDI IFNI |
 | 14/12/2026 10:00 | 12/CPTT/2026 | [ENTRETIEN ET REPARATION DU MATERIEL INFORMATIQUE AU PROFIT DU CONSEIL PROVINCIAL DE TAN-TAN.](2026-12-14_12-CPTT-2026_427214.md) | Province de TAN-TAN | TAN-TAN |
+| 14/12/2026 10:00 | 12/2026 | [ENTRETIEN ET REPARATION COURANT DE MATERIEL INFORMATIQUE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_12-2026_427361.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 14/12/2026 11:00 | 07/CTB/2026 | [Entretien et hébergement du logiciel SIBEC version 2026 pour la gestion des bureaux d’état civil de la commune Bouguergo](2026-12-14_07-CTB-2026_427300.md) | Commune de BOUGUARGOUH | SETTAT |
 | 14/12/2026 12:00 | 30/2026 | [Entretien et réparation du matériel informatique pour le compte de la direction provinciale de la justice de Guelmim. (E](2026-12-14_30-2026_427287.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM |
+| 14/12/2026 12:00 | 05/2026 | [Maintenance des imprimantes et du réseau informatique au profit de la Direction Provinciale de l'Agriculture de Berrechi](2026-12-14_05-2026_428393.md) | DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID | BERRECHID |
 | 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 
-## Clôturés (5)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 17:00 | 60/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-11_60-2026_426535.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
+| 11/12/2026 16:10 | 38/2026/KH | [Réparation et Maintenance du Matériel Informatique de la Direction Provinciale de l'Equipement du Transport de Khemisset](2026-12-11_38-2026-KH_426362.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
+| 11/12/2026 16:00 | 16/2026 | [Entretien et Réparation du matériel informatique relevant de la Direction Préfectorale de l’Habitat et de la Politique d](2026-12-11_16-2026_426348.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
+| 11/12/2026 15:30 | 66/ONSSA/DRFM/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l’Office National de Sécurité Sanitaire de](2026-12-11_66-ONSSA-DRFM-2026_426351.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
+| 11/12/2026 15:00 | 36/PT/BG/2026 | [Entretien et réparation matériel informatique au siège de la province de Tan-Tan](2026-12-11_36-PT-BG-2026_426245.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
+| 11/12/2026 15:00 | 19/CONSULTATION/2026/DRA-DT | [REPARATION ET INSTALATION DE MACHINE IMPRIMENTE HP LASER,](2026-12-11_19-CONSULTATION-2026-DRA-DT_426223.md) | DIRECTION REGIONALE DE L’AGRICULTURE DRAA - TAFILALET | ERRACHIDIA |
+| 11/12/2026 14:30 | Consultation-105/2026 | [Entretien et réparation des imprimantes et photocopieurs pour le compte de l’Ecole Nationale des Sciences Appliquées de ](2026-12-11_Consultation-105-2026_426149.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
 | 11/12/2026 14:00 | 39/2026/DRCTTH | [ENTRETIEN ET MAINTENANCE INFORMATIQUE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE REGION TANGER TETOUAN AL HOCEIMA](2026-12-11_39-2026-DRCTTH_426107.md) | DIRECTEUR REGIONAL DE LA CULTURE TANGER-TETOUAN-AL HOCEIMA | TANGER-ASSILAH |
 | 11/12/2026 14:00 | 45-2026 | [Maintenance et réparation de photocopieurs multifonctions au profit de l'ENAM.](2026-12-11_45-2026_426078.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 14:00 | 16/2026 | [ENTRETIEN ET REPARATION DU MATERIEL INFORMATIQUE](2026-12-11_16-2026_425845.md) | DELEGATION DES PECHES MARITIMES TANTAN | TAN-TAN |

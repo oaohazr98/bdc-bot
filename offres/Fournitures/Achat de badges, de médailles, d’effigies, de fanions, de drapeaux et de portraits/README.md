@@ -6,13 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 15:00 | 01-26-BF-FD-CMC | [Achat de drapeaux, médailles et trophées pour le tournoi sportif des stagiaires de la CMC Marrakech-Safi.](2026-12-11_01-26-BF-FD-CMC_425167.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 11/12/2026 16:00 | 06bis/2026/CT/Ti | [Achat de petit matériel fongible de décoration et de pavoisement (drapeaux et portraits) pour la CT de Tiffert n’Ait Ham](2026-12-11_06bis-2026-CT-Ti_426131.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
-| 11/12/2026 16:00 | 234/26 | [ACHAT DE TROPHEES PERSONALISE EN BOIS](2026-12-11_234-26_426392.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 11/12/2026 16:00 | 14/2026 | [ACHAT DE PORTRAIT DE SA MAJESTE](2026-12-11_14-2026_426419.md) | Commune rurale de S. MOUSSA EL MAJDOUB | MOHAMMADIA |
-| 11/12/2026 16:00 | 19/DGAC/2026 | [Achat des drapeaux pour les besoins de la Direction Générale de l’Aviation Civile](2026-12-11_19-DGAC-2026_426128.md) | DIRECTION GENERALE DE L'AVIATION CIVILE | RABAT |
-| 11/12/2026 18:00 | 36/ENCGF/2026 | ❌ [Achat de fournitures électriques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426603.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
-| 11/12/2026 18:15 | 36-ENCGF-2026 | [Achat des drapeaux au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426629.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 11/12/2026 21:50 | 17/2026 | [ACQUISITION ET POSE DE PORTRAITS OFFICIELS DE SA MAJESTE LE ROI ET DE DRAPEAUX NATIONAUX HAUTE GAMME POUR LA SALLE DE RE](2026-12-11_17-2026_426700.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
 | 12/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATÉRIEL POUR PAVOISEMENT](2026-12-12_24-2026_426729.md) | Commune OULAD CHERKI | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:00 | 45/2026 | ❌ [Achat de cadeaux, trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_45-2026_427116.md) | Commune MESKALA | ESSAOUIRA |
@@ -22,14 +15,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 17:00 | 78/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-12_78-2026_427667.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 17:00 | 146FCT-FSAC/2026 | [Achat de trophées pour Cérémonie de retraités (Administration-FSAC)](2026-12-12_146FCT-FSAC-2026_427635.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 13/12/2026 12:15 | 70/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-13_70-2026_428175.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
+| 13/12/2026 13:50 | 71/26 | [Achat de drapeaux destinés à la DMSPS RHAMNA.](2026-12-13_71-26_428424.md) | Délégation Provinciale de RHAMNA | REHAMNA |
+| 13/12/2026 15:00 | 09/2026 | [Achat d'objets d'art ou cadeaux remis en prix ou cadeaux remis aux délégations étrangères](2026-12-13_09-2026_425456.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 14/12/2026 09:00 | 22/CTM/2026 | [Achat de Matériel de fête et de pavoisement](2026-12-14_22-CTM-2026_427471.md) | Commune rurale de M'SSICI | TINGHIR |
 | 14/12/2026 09:00 | 66/2026/INRA | [Achat de drapeaux](2026-12-14_66-2026-INRA_405214.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
+| 14/12/2026 09:00 | BC/TE/36/2026 | [ACHAT DE Portrait Sa Majesté le Roi Mohammed VI ET DRAPEAUX POUR LA DPETL DE TETOUAN](2026-12-14_BC-TE-36-2026_428711.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
+| 14/12/2026 09:00 | 26-2026 | [Achat des Drapeaux et Portraits pour le compte de l’ECI « AL ASSIMA »](2026-12-14_26-2026_427427.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL ASSIMA | RABAT |
 | 14/12/2026 10:00 | 39/2026 | [Achat des mats des drapeau](2026-12-14_39-2026_427775.md) | Commune rurale de ALNIF | TINGHIR |
 | 14/12/2026 10:00 | 31/E/2026 | [Achat de drapeaux officiels et banderoles de pavoisement du Royaume du Maroc pour le compte de la Direction Provinciale ](2026-12-14_31-E-2026_427014.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 14/12/2026 10:00 | 48/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-14_48-2026_426948.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 14/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-14_14-2026_426035.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
 | 14/12/2026 10:00 | 28/2026 | [Achat de drapeaux officiels et de banderoles](2026-12-14_28-2026_425634.md) | Commune rurale de AIN LEHJER | TAOURIRT |
 | 14/12/2026 10:00 | 19/2026/CCISDT | [Achats des Drapeaux et Portraits](2026-12-14_19-2026-CCISDT_425546.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE DRAA - TAFILALTE | OUARZAZATE |
+| 14/12/2026 10:00 | 19/2026 | [ACHAT DE PETIT MATERIEL DE PAVOISEMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_19-2026_427547.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 59/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-14_59-2026_426924.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 12:00 | 20/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET PAVOISEMENT Commune Sidi Hcine](2026-12-14_20-2026_426545.md) | Commune de SIDI HCINE | KHENIFRA |
 | 14/12/2026 12:00 | 29/2026 | [Acquisition de trophées et de diplômes avec porte-documents.](2026-12-14_29-2026_426963.md) | COMMUNE HAD BOUMOUSSA | FQUIH BEN SALAH |
 | 14/12/2026 13:00 | 40/36 | [Achat des tapis rouges](2026-12-14_40-36_427122.md) | Commune de M'RIZIG | SETTAT |
@@ -37,13 +36,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 13/2026 | [achat de petit matériel fongible de décoration et de pavoisement pour l'année 2026](2026-12-15_13-2026_428122.md) | Commune OUED NAANAA | SETTAT |
 | 15/12/2026 12:00 | 17/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-15_17-2026_426965.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 12:00 | 13/26 | [Achat de drapeaux marocains du bureau](2026-12-15_13-26_428077.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
+| 16/12/2026 11:00 | 12/2026 | [ACQUISITION DE DALOTS ET DES CAHPITAEAUX POUR LES FETES NATIONALES](2026-12-16_12-2026_428691.md) | Commune urbaine de BIOUGRA | CHTOUKA-AIT BAHA |
 | 16/12/2026 12:00 | 19/2026 | [Achat des Drapeaux](2026-12-16_19-2026_426944.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (8)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 18:15 | 36-ENCGF-2026 | [Achat des drapeaux au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426629.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
+| 11/12/2026 18:00 | 36/ENCGF/2026 | ❌ [Achat de fournitures électriques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426603.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
+| 11/12/2026 16:00 | 06bis/2026/CT/Ti | [Achat de petit matériel fongible de décoration et de pavoisement (drapeaux et portraits) pour la CT de Tiffert n’Ait Ham](2026-12-11_06bis-2026-CT-Ti_426131.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
+| 11/12/2026 16:00 | 234/26 | [ACHAT DE TROPHEES PERSONALISE EN BOIS](2026-12-11_234-26_426392.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 11/12/2026 16:00 | 14/2026 | [ACHAT DE PORTRAIT DE SA MAJESTE](2026-12-11_14-2026_426419.md) | Commune rurale de S. MOUSSA EL MAJDOUB | MOHAMMADIA |
+| 11/12/2026 16:00 | 19/DGAC/2026 | [Achat des drapeaux pour les besoins de la Direction Générale de l’Aviation Civile](2026-12-11_19-DGAC-2026_426128.md) | DIRECTION GENERALE DE L'AVIATION CIVILE | RABAT |
+| 11/12/2026 15:00 | 01-26-BF-FD-CMC | [Achat de drapeaux, médailles et trophées pour le tournoi sportif des stagiaires de la CMC Marrakech-Safi.](2026-12-11_01-26-BF-FD-CMC_425167.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 14:00 | 57/ENCG-UMI/2026 | [Achat de trophée a l'occasion de la conférence internationale "PENSER AUJOURD'HUI L'ENTREPRISE DE DEMAIN ( HORIZON 2050 ](2026-12-11_57-ENCG-UMI-2026_425666.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MAROC, MEKNES |
 | 11/12/2026 13:00 | 23/2026 | [Achat de drapeaux pour La Direction Régionale de l'habitat et de la politique de la ville de Casablanca Settat.](2026-12-11_23-2026_425891.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION DE CASABLANCA SETTAT | CASABLANCA |
 | 11/12/2026 13:00 | 22/2026 | [achat de petit matériel fongible de décoration et de pavoisement](2026-12-11_22-2026_425757.md) | Commune rurale de OUTERBAT | MIDELT |

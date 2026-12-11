@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 14:30 | 34/2026 | [Contrôle topographique des carrières situées dans la Province de Rhamna – PROVINCE DE RHAMNA –](2026-12-11_34-2026_426016.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
 | 12/12/2026 15:00 | 26/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_26-2026_427375.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
 | 12/12/2026 15:15 | 27/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_27-2026_427366.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
 | 12/12/2026 15:30 | 28/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_28-2026_427391.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
@@ -27,14 +26,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 20/2026 | [Prestations d’études topographiques relatives aux projets de création de 4 écoles relevant de l’AREF Marrakech Safi.](2026-12-14_20-2026_426216.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ |
 | 14/12/2026 12:00 | 35/DTZ/INV/2026 | [LA RÉALISATION DES PRESTATIONS TOPOGRAPHIQUES DES TERRAINS RESERVES A LA CONSTRUCTION DE L’ECOLE COMMUNAUTAIRE BOUHADLI ](2026-12-14_35-DTZ-INV-2026_426500.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 14/12/2026 12:00 | 118/2026 | [Etude topographique pour l’immatriculation et l' établissement des dossiers techniques des parcelles expropriées du doma](2026-12-14_118-2026_428021.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A EL JADIDA | EL JADIDA |
+| 15/12/2026 10:00 | 19/2026/CK | [Réalisation des études Topographiques pour les terrains suivants : Logements fonctionnels et l’ancien siège de la commun](2026-12-15_19-2026-CK_428608.md) | Commune territoriale de KRIDID | SIDI BENNOUR |
 | 15/12/2026 12:00 | DMBAT/BC17/2026 | [Etudes topographiques à l'ISHR Laayoune](2026-12-15_DMBAT-BC17-2026_427915.md) | OFPPT - DIRECTION DU PATRIMOINE | LAAYOUNE |
 | 15/12/2026 12:00 | DMBAT/BC16/2026 | [Etudes topographiques de l’ISTA INTER-ENTREPRISES – Casablanca](2026-12-15_DMBAT-BC16-2026_427902.md) | OFPPT - DIRECTION DU PATRIMOINE | CASABLANCA |
 | 15/12/2026 12:00 | DMBAT/BC15/2026 | [Etudes topographiques de l’Institut Spécialisé De Génie Thermique & Du Froid ISGTF - Casablanca.](2026-12-15_DMBAT-BC15-2026_427888.md) | OFPPT - DIRECTION DU PATRIMOINE | CASABLANCA |
+| 15/12/2026 12:00 | 20/2026/CK | [Prestations topographiques pour établissement du dossier technique cadastral de morcellement et mise en concordance d’un](2026-12-15_20-2026-CK_428627.md) | Commune territoriale de KRIDID | SIDI BENNOUR |
+| 15/12/2026 14:00 | 60/2026 | [levé topographique du réseau électrique Basse Tension (BT) existant et des foyers à alimenter au niveau des douars de la](2026-12-15_60-2026_409743.md) | Commune AL HAOUAFATE | SIDI KACEM |
 | 15/12/2026 16:00 | 68/2026/AUTTT | [Levé topographique par drone et établissement de plans planimétriques et altimétriques, et d’orthophotos plans à l’échel](2026-12-15_68-2026-AUTTT_426696.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT, TIZNIT |
 | 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
+| 18/12/2026 10:00 | 34/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Douars situés à la commune de Majmaa Tolb](2026-12-18_34-2026-AUKH_428710.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
+| 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 
-## Clôturés (1)
+## Clôturés (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 14:30 | 34/2026 | [Contrôle topographique des carrières situées dans la Province de Rhamna – PROVINCE DE RHAMNA –](2026-12-11_34-2026_426016.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
 | 11/12/2026 13:00 | BC/TE/34/2026 | [Contrôle Topographique des Travaux de traitement des points d’instabilité des RP4702, RP4708 et RP4706– Province de Této](2026-12-11_BC-TE-34-2026_425861.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |

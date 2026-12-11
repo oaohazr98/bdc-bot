@@ -2,30 +2,32 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 14:30 | 43-2026 | [Travaux d'aménagement des espaces verts au profit de l'ENAM.](2026-12-11_43-2026_425710.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
-| 11/12/2026 15:00 | 46BG2026 | [Plantation et aménagement des espaces verts au siège de la Préfecture d'Agadir Ida Outanane.](2026-12-11_46BG2026_426234.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
-| 11/12/2026 15:00 | 28/2026 | [TRAVAUX D'AMÉNAGEMENT DE LA PLACE OUTROFELLAH COMMUNE SIDI AHMED OU MBAREK](2026-12-11_28-2026_425938.md) | Commune rurale de S. HMAD OU M'BAREK | MAROC |
-| 11/12/2026 15:00 | 44/2026/CUK1 | [Travaux d’aménagement et de nettoyage des espaces verts à la Cité Universitaire de Kénitra.](2026-12-11_44-2026-CUK1_426177.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
-| 11/12/2026 16:15 | 20/2026 | [TRAVAUX D’AMENAGEMENT DES ESPACES VERTS A LA COMMUNE LAHRAOUINE](2026-12-11_20-2026_426464.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 11/12/2026 22:30 | 42/26 | [Travaux d'aménagement des espaces verts avec fournitures de plantes](2026-12-11_42-26_426711.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE SOUIHLA MARRAKECH | MARRAKECH |
 | 12/12/2026 14:00 | 88/2026/BG | [Travaux d’aménagement des espaces verts (installation d’un réseau d’arrosage et renouvellement de la colonne de refoulem](2026-12-12_88-2026-BG_426932.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 15:00 | 39/2026 | [travaux d’aménagement des espaces verts de la colonie de vacance oudzagh relevant de la direction provinciale-secteur je](2026-12-12_39-2026_427235.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 12/12/2026 15:00 | 38/2026 | [travaux d’aménagement d’entretien et réparation des ouvrages voies et réseau au colonie de vacance ouadzagh relevant de ](2026-12-12_38-2026_427189.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 13/12/2026 12:00 | 17/CQAOB/2026 | [Travaux d'aménagement d'espace vert au CQA OULED BOUGRINE](2026-12-13_17-CQAOB-2026_427884.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 13/12/2026 15:30 | 166/2026 | [Entretien des espaces verts de l’institut Supérieur des Professions Infirmières et Techniques de Santé Guelmim.](2026-12-13_166-2026_428484.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 14/12/2026 08:30 | 56-2026 | [Travaux d’entretien et d’aménagement d’espace vert au profit du centre d’interprétation du patrimoine du gherb à KENITRA](2026-12-14_56-2026_427712.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
 | 14/12/2026 10:00 | 32/2026 | [Aménagement d’un espace vert au centre de tizounine](2026-12-14_32-2026_427480.md) | Commune territorial Tizounine | TATA |
 | 14/12/2026 10:00 | 27/2026/CT | [Fourniture et pose de gazon naturel en Rouleaux à La Place " AIN CHAHBA" commune de Tahla](2026-12-14_27-2026-CT_425867.md) | Commune urbaine de TAHLA | MAROC, TAZA |
+| 14/12/2026 10:00 | BDC29/2026/CAM | [ENTRETIEN COURANT DE L'ESPACE VERT SIS AU QUARTIER ATLANTIK BANK](2026-12-14_BDC29-2026-CAM_428282.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
 | 14/12/2026 12:00 | 60/ONSSA/DR-RSK/2026 | [Travaux d’aménagement et d’entretien des espaces verts du siège de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénit](2026-12-14_60-ONSSA-DR-RSK-2026_427523.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
 
-## Clôturés (6)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 16:15 | 20/2026 | [TRAVAUX D’AMENAGEMENT DES ESPACES VERTS A LA COMMUNE LAHRAOUINE](2026-12-11_20-2026_426464.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 11/12/2026 15:00 | 46BG2026 | [Plantation et aménagement des espaces verts au siège de la Préfecture d'Agadir Ida Outanane.](2026-12-11_46BG2026_426234.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
+| 11/12/2026 15:00 | 28/2026 | [TRAVAUX D'AMÉNAGEMENT DE LA PLACE OUTROFELLAH COMMUNE SIDI AHMED OU MBAREK](2026-12-11_28-2026_425938.md) | Commune rurale de S. HMAD OU M'BAREK | MAROC |
+| 11/12/2026 15:00 | 44/2026/CUK1 | [Travaux d’aménagement et de nettoyage des espaces verts à la Cité Universitaire de Kénitra.](2026-12-11_44-2026-CUK1_426177.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
+| 11/12/2026 14:30 | 43-2026 | [Travaux d'aménagement des espaces verts au profit de l'ENAM.](2026-12-11_43-2026_425710.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 13:00 | 142/2026 | [Achat et pose de matériels d’espace de jeu](2026-12-11_142-2026_425875.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 11/12/2026 13:00 | 552026 | [AMENAGEMENT DE L’ESPACE VERT DU CENTRE D’ACCUEIL DE GUELMIM](2026-12-11_552026_425775.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 11/12/2026 12:30 | 07/2026DRDEMA | [Prestations d'entretien et maintenance des espaces verts et des plantes d'intérieur de la Direction Régionale l'Energie ](2026-12-11_07-2026DRDEMA_425783.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES AGADIR | AGADIR IDA OU TANANE |

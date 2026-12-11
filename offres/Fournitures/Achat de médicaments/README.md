@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 14:30 | 63/2026 | [Achat de PRODUIT DE CONTRASTE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-11_63-2026_426043.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 11/12/2026 14:30 | 62/2026 | [Achat de PARACETAMOL injectable pour l'Hôpital Azzamouri de de Kenitra.](2026-12-11_62-2026_426037.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 11/12/2026 14:50 | 232/26 | [ACHAT DE MEDICAMENET POUR SERVICE D'OPHTALMOLOGIE DU CHP DE JERADA](2026-12-11_232-26_426228.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 11/12/2026 15:00 | 120/2026/ISTAHTT | [Achat de produits pharmaceutiques et de consommables médicaux pour le compte de l’Institut Spécialisée de Technologie Ap](2026-12-11_120-2026-ISTAHTT_426241.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
-| 11/12/2026 15:30 | 31/2026/CHPT | [Achat de médicaments au profit du centre hospitalier provincial de Tinghir](2026-12-11_31-2026-CHPT_426307.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 11/12/2026 22:00 | 95/2026/BG/PACA | [Achat de produits pharmaceutiques au profit du Commandement Régional de la Protection Civile Casablanca-Settat](2026-12-11_95-2026-BG-PACA_426683.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 12/12/2026 09:00 | 38/2026/ITAT/BA | [Achat de médicaments pharmaceutique pour les stagiaires de l'ITA de Tiflet](2026-12-12_38-2026-ITAT-BA_426664.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 12/12/2026 10:00 | 75/2026/DRSPS-DT | [ACHAT DE SERUM ANTI VIPERIN](2026-12-12_75-2026-DRSPS-DT_426625.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
@@ -20,13 +15,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 18:30 | 70/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ DU CHP HASSAN II -- BOUARFA.](2026-12-12_70-2026_427747.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 12/12/2026 18:35 | 71/2026 | [ACHAT DES MÉDICAMENTS POUR LES DIFFÉRENTS SERVICES DU CHP -- BOUARFA.](2026-12-12_71-2026_427758.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 13/12/2026 12:00 | 98/2026/GST | [Achat De Médicaments Pour Le District Sanitaire De Ouazzane.](2026-12-13_98-2026-GST_427887.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
+| 13/12/2026 15:00 | 24/2026 | [Achat de médicaments pour le Centre de sauvegarde de l’enfance à Témara relevant de la Direction Préfectorale de SKHIRAT](2026-12-13_24-2026_428467.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
+| 13/12/2026 15:30 | 47/2026/CHRG | [Achat de médicaments au profil du CHR Guelmim](2026-12-13_47-2026-CHRG_428301.md) | Centre Hospitalier Régional de Guelmim | MAROC |
+| 14/12/2026 09:00 | 124/2026/PSSINARA | [Achat de médicaments au profit de la Polyclinique CNSS INARA](2026-12-14_124-2026-PSSINARA_428610.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 14/12/2026 10:00 | 104/2026 | [Achat de produits pharmaceutiques au profit de la polyclinique CNSS KENITRA](2026-12-14_104-2026_427042.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 14/12/2026 10:00 | 69/2026 | [Achat de METRONIDAZOL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_69-2026_428554.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 14/12/2026 10:00 | 68/2026 | [Achat de PHENOBARBITAL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_68-2026_428546.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 14/12/2026 10:00 | 66/2026 | [Achat d’ENOXAPARINE Anti-Xa injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_66-2026_428535.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 14/12/2026 10:00 | -55/2026/DPLA | ❌ [decision d'annulation de bon de commande n 55/2026/DPLA relatif Achat de médicament au profit de détenus malade de priso](2026-12-14_55-2026-DPLA_428443.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
+| 14/12/2026 13:00 | 48/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-14_48-2026_428408.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (7)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 15:30 | 31/2026/CHPT | [Achat de médicaments au profit du centre hospitalier provincial de Tinghir](2026-12-11_31-2026-CHPT_426307.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
+| 11/12/2026 15:00 | 120/2026/ISTAHTT | [Achat de produits pharmaceutiques et de consommables médicaux pour le compte de l’Institut Spécialisée de Technologie Ap](2026-12-11_120-2026-ISTAHTT_426241.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
+| 11/12/2026 14:50 | 232/26 | [ACHAT DE MEDICAMENET POUR SERVICE D'OPHTALMOLOGIE DU CHP DE JERADA](2026-12-11_232-26_426228.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 11/12/2026 14:30 | 63/2026 | [Achat de PRODUIT DE CONTRASTE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-11_63-2026_426043.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 11/12/2026 14:30 | 62/2026 | [Achat de PARACETAMOL injectable pour l'Hôpital Azzamouri de de Kenitra.](2026-12-11_62-2026_426037.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 11/12/2026 14:00 | 230/26 | [ACHAT DE GENTAMICINE 80MG/2ML INJECTABLE POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_230-26_425890.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 14:00 | 39/2026/CQA-SAT | [Produits pharmaceutiques et vétérinaires.](2026-12-11_39-2026-CQA-SAT_425763.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 11/12/2026 13:00 | 98-2026 | [Achat de médicaments pour les détenus de la Prison Locale de Benslimane](2026-12-11_98-2026_425880.md) | DIRECTEUR DE LA PRISON DE BEN SLIMANE | MAROC, BENSLIMANE |

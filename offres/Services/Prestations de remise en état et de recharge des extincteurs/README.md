@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 15:30 | 15/IRFC/2026 | [Recharge des extincteurs de l’Institut Royal de Formation des Cadres de la jeunesse et des sports.](2026-12-11_15-IRFC-2026_425715.md) | INSTITUT ROYAL DE FORMATION DES CADRES DE LA JEUNESSE ET DES SPORTS | SALE |
 | 12/12/2026 21:00 | 15/2026/ITSAT | [ENTRETIEN ET RECHARGE DES EXTINCTEURS DE L’INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE TAROUDANT](2026-12-12_15-2026-ITSAT_427798.md) | INSTITUT TECHNIQUE AGRICOLE DE TAROUDANT | TAROUDANNT |
 | 13/12/2026 12:00 | 48/2026 | [Recharge des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Cas](2026-12-13_48-2026_428042.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 13/12/2026 13:00 | 60/2026 | [Recharge des Extincteurs installés au niveau des formations sanitaires relevant de la délégation du ministère de la sant](2026-12-13_60-2026_428158.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
@@ -14,11 +13,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | consultation54/2026 | [Entretien et recharge des extincteurs pour les besoins de la Présidence de l’Université Moulay Ismail Meknès.](2026-12-14_consultation54-2026_426795.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 14/12/2026 11:00 | 23/2026 | [Recharge des extincteurs destinés pour les établissements de jeunesse et foyer féminin suivant : - Maison de jeunes ATTA](2026-12-14_23-2026_427879.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
 | 14/12/2026 11:30 | 40/2026 | [Recharge des extincteurs](2026-12-14_40-2026_428183.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 13:00 | 23/2026 | [Entretien et Recharge complète des extincteurs au niveau des établissements de formation OFPPT /CFP EL JADIDA](2026-12-14_23-2026_428438.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL JADIDA | EL JADIDA |
 | 14/12/2026 14:00 | 06/2026 | [Entretien et recharge des extincteurs au niveau du COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI CASABLANC](2026-12-14_06-2026_426105.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
 
-## Clôturés (2)
+## Clôturés (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 15:30 | 15/IRFC/2026 | [Recharge des extincteurs de l’Institut Royal de Formation des Cadres de la jeunesse et des sports.](2026-12-11_15-IRFC-2026_425715.md) | INSTITUT ROYAL DE FORMATION DES CADRES DE LA JEUNESSE ET DES SPORTS | SALE |
 | 11/12/2026 12:00 | 26/2026/CND | [Prestations de remise en état et de recharge des extincteurs au Centre National de Documentation et de sa Division Centr](2026-12-11_26-2026-CND_425622.md) | CENTRE NATIONAL DE DOCUMENTATION | RABAT |
 | 10/12/2026 21:00 | 19-2026 | [RECHARGE ET VERIFICATION DES EXTINCTEURS POUR LES ETABLISSEMENTS RELEVANT DE LA DIRECTION PREFECTORALE DE LA JEUNESSE AI](2026-12-10_19-2026_425361.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
