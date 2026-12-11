@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:00 | 23/2026 | [Pièces de rechange et pneumatique pour les véhicules et engins](2026-12-11_23-2026_425703.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
 | 11/12/2026 14:30 | 73/2026 | [ACHAT DE PNEUX POUR VEHICULES DE LA COMMUNE](2026-12-11_73-2026_426127.md) | Commune urbaine de BOUIZAKARNE | GUELMIM |
 | 11/12/2026 16:30 | 46/2026 | [Réparation des motocycles](2026-12-11_46-2026_426298.md) | Commune LABRIKIYNE | REHAMNA |
 | 12/12/2026 09:00 | 49/2026 | [Achat de pièces de rechange et de pneumatiques pour le compte de la DPETL de Boujdour – Province de Boujdour.](2026-12-12_49-2026_426739.md) | Direction Provinciale de l'Equipement du Transport de la Logistique et de l'Eau Boujdour | BOUJDOUR |
@@ -16,3 +15,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 29/2026 | [Achat des pneus pour les vehicules de service de la commune](2026-12-14_29-2026_425605.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 14/12/2026 11:00 | 01-26-BF-MO-AUTO-CMC | [Achat de pièces de rechange et pneumatiques pour véhicules et engins : Achat de la matière d’œuvre destinée à la formati](2026-12-14_01-26-BF-MO-AUTO-CMC_426637.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 15/12/2026 11:00 | 81/2026/CRRAR | [Achat de pièces de rechange pour les domaines expérimentaux relevant du Centre Régional de la Recherche Agronomique de R](2026-12-15_81-2026-CRRAR_425119.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
+
+## Clôturés (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 12:00 | 23/2026 | [Pièces de rechange et pneumatique pour les véhicules et engins](2026-12-11_23-2026_425703.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |

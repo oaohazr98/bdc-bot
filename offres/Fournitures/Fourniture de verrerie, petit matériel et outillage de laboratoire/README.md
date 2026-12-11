@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:00 | 35/2026 | [Acquisition d’outillage et de petit matériel destinés à l’équipement de l’atelier d’élevage de l’Institut Technique Agri](2026-12-11_35-2026_425699.md) | CENTRE DE QUALIFICATION AGRICOLE DE TANANTE | AZILAL |
-| 11/12/2026 12:00 | BC67/ESTBM/26 | [Achat de petite outillage pour Laboratoire d'Ingénierie et Technologie Appliqué LITA au compte d'ESTBM](2026-12-11_BC67-ESTBM-26_410429.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
-| 11/12/2026 12:30 | 103/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-11_103-FSTE-2026_425894.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 11/12/2026 12:30 | 102/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-11_102-FSTE-2026_425833.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 11/12/2026 12:30 | 98/2026 | [Acquisition d'outillage et petit matériel](2026-12-11_98-2026_425826.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 11/12/2026 14:00 | 63/2026 | [Achat des petit outillage et des verreries pour le déroulement des travaux de recherches du Projet : PRIMA MAEWA.](2026-12-11_63-2026_426081.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
-| 11/12/2026 14:00 | 34/2026 | [Acquisition d’outillage et petit matériel destinés à l’équipement de l’atelier agricole de l’Institut Technique Agricole](2026-12-11_34-2026_425657.md) | CENTRE DE QUALIFICATION AGRICOLE DE TANANTE | AZILAL |
 | 11/12/2026 14:30 | 40/2026/CQA-SAT | [Fournitures de matériel technique et de laboratoire.](2026-12-11_40-2026-CQA-SAT_425800.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 11/12/2026 16:00 | 48-2026-ISATM | [Achat de petits outillages, au profit de l’ISAT de Meknès](2026-12-11_48-2026-ISATM_426182.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
 | 12/12/2026 14:00 | 13/fsan/26BF | [Achat de Petit Outillage et Petit Equipement pour le compte de la faculté des sciences appliquées de Nador.](2026-12-12_13-fsan-26BF_424842.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
@@ -34,3 +27,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 95/2026/LOARC | [Achat de verrerie de laboratoire (Accessoires et verrerie de laboratoire)](2026-12-15_95-2026-LOARC_427681.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:15 | 96/2026/LOARC | [Achat de verrerie de laboratoire (Montage dithiocarbamates).](2026-12-15_96-2026-LOARC_427564.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:30 | 97/2026/LOARC | [Achat de verrerie de laboratoire (Lampes pour détecteurs et spectromètre UV-VIS)](2026-12-15_97-2026-LOARC_427695.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
+
+## Clôturés (7)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 14:00 | 63/2026 | [Achat des petit outillage et des verreries pour le déroulement des travaux de recherches du Projet : PRIMA MAEWA.](2026-12-11_63-2026_426081.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
+| 11/12/2026 14:00 | 34/2026 | [Acquisition d’outillage et petit matériel destinés à l’équipement de l’atelier agricole de l’Institut Technique Agricole](2026-12-11_34-2026_425657.md) | CENTRE DE QUALIFICATION AGRICOLE DE TANANTE | AZILAL |
+| 11/12/2026 12:30 | 103/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-11_103-FSTE-2026_425894.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 11/12/2026 12:30 | 102/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-11_102-FSTE-2026_425833.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 11/12/2026 12:30 | 98/2026 | [Acquisition d'outillage et petit matériel](2026-12-11_98-2026_425826.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 11/12/2026 12:00 | 35/2026 | [Acquisition d’outillage et de petit matériel destinés à l’équipement de l’atelier d’élevage de l’Institut Technique Agri](2026-12-11_35-2026_425699.md) | CENTRE DE QUALIFICATION AGRICOLE DE TANANTE | AZILAL |
+| 11/12/2026 12:00 | BC67/ESTBM/26 | [Achat de petite outillage pour Laboratoire d'Ingénierie et Technologie Appliqué LITA au compte d'ESTBM](2026-12-11_BC67-ESTBM-26_410429.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |

@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:00 | 43/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-11_43-2026_425307.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
-| 11/12/2026 12:00 | 21/2026 | [Achat de matériel audiovisuel pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-11_21-2026_425675.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
-| 11/12/2026 12:00 | 23/2026 | [achat de matériels Audiovisuel et sonorisation pour les établissements de la jeunesse relevant de la direction provincia](2026-12-11_23-2026_425592.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
-| 11/12/2026 12:00 | 33/2026 | [ACHAT ET INSTALLATION D’ECRAN INTERACTIF 75 POUCES AU PROFIT DE DE LA DPM DE SAFI](2026-12-11_33-2026_425461.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
-| 11/12/2026 12:00 | 037ARM/2026 | [Achat de matériel audio-visuel pour la Direction Provinciale de l’artisanat à Mohammedia](2026-12-11_037ARM-2026_425401.md) | DELEGUE DE L'ARTISANAT ET DE L'ECONOMIE SOCIALE MOHAMMADIA | MOHAMMADIA |
-| 11/12/2026 13:00 | 51-CADOE-2026 | [Achat Matériel Audiovisuel](2026-12-11_51-CADOE-2026_425930.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 11/12/2026 14:30 | 80/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-11_80-BG-2026_426117.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
 | 11/12/2026 15:00 | 36/2026 | [Fourniture et installation des caméras et accessoires de surveillance au siège de la commune de Ghassat](2026-12-11_36-2026_426075.md) | Commune rurale de GHASSATE | OUARZAZATE |
 | 11/12/2026 15:45 | 67/ONSSA/DRFM/2026 | [Achat de Matériel Audiovisuel destiné à la Direction régionale de l’ONSSA de Fès-Meknès.](2026-12-11_67-ONSSA-DRFM-2026_426364.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
@@ -50,16 +44,29 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 42/2026/KH | [Installation du Système audio visuel de la Salle de Réunion de la Direction Provinciale de l'Equipement du Transport de ](2026-12-14_42-2026-KH_426921.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 14/12/2026 10:00 | 86/2026/AREF-BK | [Achat de Caméras et HUB d’écran au profit de l’AREF région Béni Mellal-Khenifra.](2026-12-14_86-2026-AREF-BK_425755.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
 | 14/12/2026 10:00 | 29/26 | [: Achat de matériel audiovisuel pour l’équipement des établissements de jeunes relevant de la direction provinciale du m](2026-12-14_29-26_427869.md) | DIRECTION PROVINCIALE DE LA JEUNESSE TANTAN | TAN-TAN |
+| 14/12/2026 10:00 | 29/2026 | [Fourniture, installation et mise en service des équipements de sonorisation et de projection audiovisuelle de la salle d](2026-12-14_29-2026_425692.md) | Commune rurale de AIN LEHJER | TAOURIRT |
 | 14/12/2026 10:20 | 52/2026/PB/DFM/INDH | [Equipement des bibliothèques et des salles d’activités parascolaires en matériel de projection.](2026-12-14_52-2026-PB-DFM-INDH_427231.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
 | 14/12/2026 11:00 | 24.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe de Marrakech . La présentation du catalogue est ob](2026-12-14_24-FLAM-2026_426815.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 14/12/2026 11:00 | 19/2026 | [Fourniture, installation, raccordement et mise en service de projecteurs d’éclairage scénique professionnel et accessoir](2026-12-14_19-2026_428172.md) | Directeur provincial de la culture de Taza | TAZA |
+| 14/12/2026 11:00 | BC81/ESTBM/26 | [Fourniture et installation d’un système de video surveillance au compte d'ESTBM](2026-12-14_BC81-ESTBM-26_427442.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 12:00 | 22/BC-BG2/2026 | [Achat de matériel de sonorisation pour le compte de la province de Guelmim](2026-12-14_22-BC-BG2-2026_426554.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
+| 14/12/2026 12:00 | 86/2026/CRRATNG | [Acquisition de fournitures informatiques pour projet MCRDV](2026-12-14_86-2026-CRRATNG_427240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 15:00 | 19/AUD-VIS/2026 | [Achat de matériel audio-visuel pour le compte de l’administration centrale du Ministère de l’Education Nationale, du Pré](2026-12-14_19-AUD-VIS-2026_427952.md) | Ministère de l’Education Nationale du Préscolaire et des Sports | RABAT |
 | 14/12/2026 16:30 | 45/2026/INRH/CRC | [Fourniture et installation de SMART-TV pour un usage professionnel efficace et durable : Salle de réunion du CR de l’INR](2026-12-14_45-2026-INRH-CRC_427568.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 15/12/2026 09:00 | 342FSTM/2026 | [Achat de matériel audiovisuel](2026-12-15_342FSTM-2026_428074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 15/12/2026 10:00 | 15/2026/SVOP | [Fourniture, installation et mise en service des équipements en matériel audio-visuel pour la salle de réunions de siège ](2026-12-15_15-2026-SVOP_428028.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (2)
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 13:00 | 51-CADOE-2026 | [Achat Matériel Audiovisuel](2026-12-11_51-CADOE-2026_425930.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
+| 11/12/2026 12:00 | 43/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-11_43-2026_425307.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
+| 11/12/2026 12:00 | 21/2026 | [Achat de matériel audiovisuel pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-11_21-2026_425675.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
+| 11/12/2026 12:00 | 23/2026 | [achat de matériels Audiovisuel et sonorisation pour les établissements de la jeunesse relevant de la direction provincia](2026-12-11_23-2026_425592.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
+| 11/12/2026 12:00 | 33/2026 | [ACHAT ET INSTALLATION D’ECRAN INTERACTIF 75 POUCES AU PROFIT DE DE LA DPM DE SAFI](2026-12-11_33-2026_425461.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
+| 11/12/2026 12:00 | 037ARM/2026 | [Achat de matériel audio-visuel pour la Direction Provinciale de l’artisanat à Mohammedia](2026-12-11_037ARM-2026_425401.md) | DELEGUE DE L'ARTISANAT ET DE L'ECONOMIE SOCIALE MOHAMMADIA | MOHAMMADIA |
 | 10/12/2026 16:50 | 16/2026 | [Achat de matériel audiovisuel](2026-12-10_16-2026_425284.md) | CHAMBRE DES PECHES MARITIMES DE L'ATLANTIQUE SUD | DAKHLA |
 | 10/12/2026 16:30 | 139/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-10_139-ESTS-2026_425259.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |

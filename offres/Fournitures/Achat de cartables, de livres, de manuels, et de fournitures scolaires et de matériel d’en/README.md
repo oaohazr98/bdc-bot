@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:00 | 23/2026/COPE | [Achat d'ouvrages pour la bibliothèque du centre d'orientation et de planification de l’éducation Rabat](2026-12-11_23-2026-COPE_425215.md) | DIRECTEUR DU CENTRE ORIENTATION ET PLANIFICATION PEDAGOGIQUE RABAT | RABAT |
 | 11/12/2026 14:30 | 69/2026 | [ACHAT DE FOURNITURES SCOLAIRES ET PÉDAGOGIQUES POUR L'ITSA DE TOTOUAN BEN KARRICH](2026-12-11_69-2026_426160.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE SPECIALISE D'AGRICULTURE BEN KARRICH- TETOUAN | TETOUAN |
 | 11/12/2026 17:10 | 70/2026 | [ACQUISITION DE JOUETS ÉDUCATIFS AU PROFIT DES ENFANTS ACCOMPAGNANT LEURS MÈRES À LA CRÈCHE DES PRISONS LOCALES DE CHICHA](2026-12-11_70-2026_426569.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | AL HOCEIMA, CHICHAOUA |
 | 12/12/2026 12:00 | 46/DRC/2026 | [ACHAT DE MATERIEL ET DE FOURNITURE SCOLAIRE AU PROFIT DU CONSERVATOIRE DE MUSIQUE ET D’ART CHOREGRAPHIQUE DE Moulay Rach](2026-12-12_46-DRC-2026_426946.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
@@ -28,13 +27,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 25/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo GEG](2026-12-14_25-12-FNC-2026_427454.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 24/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BFE](2026-12-14_24-12-FNC-2026_427436.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 23/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo AQUAMAR](2026-12-14_23-12-FNC-2026_427416.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | BC-07-CNMAC-2026 | [ACHAT DE MATÉRIEL D ENSEIGNEMENT ARTISTIQUE AU PROFIT DE CONSERVATOIRE NATIONAL DE MUSIQUE ET D ART CHORÉGRAPHIQUE DE RA](2026-12-14_BC-07-CNMAC-2026_427876.md) | CONSERVATOIRE NATIONAL DE MUSIQUE ET D'ART CHOREGRAPHIQUE DE RABAT | RABAT |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (1)
+## Clôturés (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 23/2026/COPE | [Achat d'ouvrages pour la bibliothèque du centre d'orientation et de planification de l’éducation Rabat](2026-12-11_23-2026-COPE_425215.md) | DIRECTEUR DU CENTRE ORIENTATION ET PLANIFICATION PEDAGOGIQUE RABAT | RABAT |
 | 11/12/2026 09:30 | 57/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées au profit de la d](2026-12-11_57-2026-DRAIRSK-BG_425481.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |

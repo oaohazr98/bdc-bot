@@ -6,15 +6,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:00 | 77/2026 | [Location de moyen de transport (autocar ou minibus) avec carburant et chauffeur pour les sorties de terrain de l'ENSM (A](2026-12-11_77-2026_425501.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 11/12/2026 14:35 | 79/2026 | [Location de moyen de transport (autocar ou minibus) avec carburant et chauffeur pour les sorties de terrain de l'ENSM (A](2026-12-11_79-2026_426219.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 12/12/2026 16:00 | 144FCT-FSAC/2026 | [location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-12_144FCT-FSAC-2026_427176.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 14/12/2026 08:30 | 95-CRORCS-2026 | [LOCATION DE MOYENS DE TRANSPORT DES PERSONNES AU PROFIT DE CONSEIL REGIONAL ET DES CONSEILS LOCAUX DES OULEMA DE LA REGI](2026-12-14_95-CRORCS-2026_426835.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION CASBLANCA SETTAT | CASABLANCA, BERRECHID |
 | 14/12/2026 09:00 | 472/ENA/2026 | [Location de quatorze (14) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 d](2026-12-14_472-ENA-2026_427222.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 14/12/2026 11:00 | 35/2026/CAGBMK | [Transport des membres relevant de la province de Khénifra et cadres de la CAG BMK participant au voyage d’étude à la rég](2026-12-14_35-2026-CAGBMK_427097.md) | CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, CHEFCHAOUEN, KHENIFRA |
+| 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 
-## Clôturés (1)
+## Clôturés (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 77/2026 | [Location de moyen de transport (autocar ou minibus) avec carburant et chauffeur pour les sorties de terrain de l'ENSM (A](2026-12-11_77-2026_425501.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 10/12/2026 18:40 | 50-2026 | [Location de huit (8) minibus de 20 places avec carburant inclus, au profit du Département de la Communication, pour assu](2026-12-10_50-2026_425356.md) | DOMAINE DE LA COMMUNICATION | RABAT, CASABLANCA |

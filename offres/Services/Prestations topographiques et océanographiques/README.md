@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 13:00 | BC/TE/34/2026 | [Contrôle Topographique des Travaux de traitement des points d’instabilité des RP4702, RP4708 et RP4706– Province de Této](2026-12-11_BC-TE-34-2026_425861.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 11/12/2026 14:30 | 34/2026 | [Contrôle topographique des carrières situées dans la Province de Rhamna – PROVINCE DE RHAMNA –](2026-12-11_34-2026_426016.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
 | 12/12/2026 15:00 | 26/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_26-2026_427375.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
 | 12/12/2026 15:15 | 27/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_27-2026_427366.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
@@ -22,8 +21,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:30 | 18/2026 | [Etude topographique concernant les travaux de construction et revêtement de la route reliant la mosquée Mohammadia et la](2026-12-14_18-2026_426721.md) | COMMUNE AGHBALOU AQORAR | SEFROU |
 | 14/12/2026 11:00 | 17/2026 | [ETUDE TOPOGRAPHIQUE POUR CARRIÈRES RELEVANTS DE LA COMMUNE DE SIDI LAMINE.](2026-12-14_17-2026_427450.md) | Commune de SIDI LAMINE | KHENIFRA |
 | 14/12/2026 11:00 | 32/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-14_32-2026_427263.md) | Commune SOUIHLA | MAROC, MARRAKECH |
+| 14/12/2026 11:00 | 117/PUCA/2026 | [Réalisation du dossier technique de morcellement et mise en concordance en vue de l’extraction d’une parcelle de 14Ha73A](2026-12-14_117-PUCA-2026_423593.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 14/12/2026 12:00 | 22/2026 | [Prestations d’études topographiques relatives aux projets de création de 6 lycées qualifiants relevant de l’AREF Marrake](2026-12-14_22-2026_426246.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 14/12/2026 12:00 | 21/2026 | [Prestations d’études topographiques relatives aux projets de création de 5 collèges relevant de l’AREF Marrakech Safi.](2026-12-14_21-2026_426238.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, AL HAOUZ |
 | 14/12/2026 12:00 | 20/2026 | [Prestations d’études topographiques relatives aux projets de création de 4 écoles relevant de l’AREF Marrakech Safi.](2026-12-14_20-2026_426216.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ |
 | 14/12/2026 12:00 | 35/DTZ/INV/2026 | [LA RÉALISATION DES PRESTATIONS TOPOGRAPHIQUES DES TERRAINS RESERVES A LA CONSTRUCTION DE L’ECOLE COMMUNAUTAIRE BOUHADLI ](2026-12-14_35-DTZ-INV-2026_426500.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 14/12/2026 12:00 | 118/2026 | [Etude topographique pour l’immatriculation et l' établissement des dossiers techniques des parcelles expropriées du doma](2026-12-14_118-2026_428021.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A EL JADIDA | EL JADIDA |
+| 15/12/2026 12:00 | DMBAT/BC17/2026 | [Etudes topographiques à l'ISHR Laayoune](2026-12-15_DMBAT-BC17-2026_427915.md) | OFPPT - DIRECTION DU PATRIMOINE | LAAYOUNE |
+| 15/12/2026 12:00 | DMBAT/BC16/2026 | [Etudes topographiques de l’ISTA INTER-ENTREPRISES – Casablanca](2026-12-15_DMBAT-BC16-2026_427902.md) | OFPPT - DIRECTION DU PATRIMOINE | CASABLANCA |
+| 15/12/2026 12:00 | DMBAT/BC15/2026 | [Etudes topographiques de l’Institut Spécialisé De Génie Thermique & Du Froid ISGTF - Casablanca.](2026-12-15_DMBAT-BC15-2026_427888.md) | OFPPT - DIRECTION DU PATRIMOINE | CASABLANCA |
 | 15/12/2026 16:00 | 68/2026/AUTTT | [Levé topographique par drone et établissement de plans planimétriques et altimétriques, et d’orthophotos plans à l’échel](2026-12-15_68-2026-AUTTT_426696.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT, TIZNIT |
+| 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
+
+## Clôturés (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 13:00 | BC/TE/34/2026 | [Contrôle Topographique des Travaux de traitement des points d’instabilité des RP4702, RP4708 et RP4706– Province de Této](2026-12-11_BC-TE-34-2026_425861.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |

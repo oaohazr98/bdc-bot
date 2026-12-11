@@ -2,14 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 23:30 | 66/2026 | [Fourniture des panneaux de signalisation verticales destinés à l’entretien du réseau routier de la DPETL de Sidi ifni à ](2026-12-11_66-2026_426717.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
 | 12/12/2026 10:10 | 45/FPK/2026 | [Achat de matériel scientifique.](2026-12-12_45-FPK-2026_426746.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 12/12/2026 12:00 | 28/2026 | [Achat de panneaux de signalisation temporaire au profit de la brigade de désensablement de la DPETL de Tarfaya.](2026-12-12_28-2026_426846.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TARFAYA | TARFAYA |
 | 12/12/2026 16:30 | BC-221-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-12_BC-221-ISSS-2026_426494.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 12/12/2026 16:30 | BC-218-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet « Conception d’un système embarqué intelligent pour ](2026-12-12_BC-218-ISSS-2026_425973.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 13/12/2026 12:00 | 67/2026 | [Fourniture de panneaux et des équipements de signalisation routière pour la DPETL de Meknès -Préfecture de Meknès-](2026-12-13_67-2026_427919.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 09:30 | 57/2026 | [Fourniture et pose de panneaux de signalisation sur le réseau routier de la DPETL de Meknès -Préfecture de Meknès-](2026-12-14_57-2026_426812.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 10:00 | 161/2026 | [Achat d’un 'Échographe vétérinaire et sonde micro-convex dans le cadre du projet de recherche de la valorisation des pla](2026-12-14_161-2026_427438.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 14/12/2026 10:00 | 159/2026 | [Achat d’une balance de précision MPB destinée aux travaux pratiques de chimie thérapeutique I et II de la Faculté de Méd](2026-12-14_159-2026_427409.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |

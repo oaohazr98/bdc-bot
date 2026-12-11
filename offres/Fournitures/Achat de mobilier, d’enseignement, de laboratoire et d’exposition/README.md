@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,3 +12,4 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:45 | 142/2026 | [Achat de mobilier scolaire, pour l’Institut des Techniciens Spécialisés en Mécanique Agricole et Equipement Rural de Bou](2026-12-12_142-2026_427663.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
 | 14/12/2026 09:00 | 340FSTM/2026 | [Achat de mobilier d’enseignement](2026-12-14_340FSTM-2026_426259.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 14/12/2026 13:00 | 39/ENCGF/2026 | [Achat de mobilier d’enseignement au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_39-ENCGF-2026_427051.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
+| 16/12/2026 09:00 | 35/CAN/2026 | [Achat de mobilier de bureauau profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_35-CAN-2026_428051.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |

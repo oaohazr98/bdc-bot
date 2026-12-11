@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:45 | 24/2026 | [Achat des fournitures informatiques pour le fonctionnement du service de l'Equipement, du Transport et de la Logistique ](2026-12-11_24-2026_425910.md) | SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI SLIMANE | SIDI SLIMANE |
-| 11/12/2026 13:00 | 05/2026 | ❌ [Acquisition de toners pour imprimantes et photocopieur pour le compte du service de la Formation Professionnelle de Této](2026-12-11_05-2026_425769.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
-| 11/12/2026 13:00 | 061/2026 | [Achat Matériel technique Informatique à la Prison Locale de Safi.](2026-12-11_061-2026_425728.md) | DIRECTEUR DE LA PRISON DE SAFI | SAFI |
 | 11/12/2026 15:00 | 233/26 | [ACHAT DE TONNER POUR SERVICE D'OPHTALMOLOGIE CHP JERADA](2026-12-11_233-26_426265.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 15:00 | 10/2026 | [ACHAT DES TONERS](2026-12-11_10-2026_426010.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
 | 11/12/2026 15:10 | 55/2026/DRSPSRO | [Achat de DRUM destiné a DRSPSRO](2026-12-11_55-2026-DRSPSRO_426273.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
@@ -26,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:10 | 20/BC/2026 | [ACHAT DE PIECES DE RECHANGES AU PROFIT DE LA COMMUNE TIOUT](2026-12-12_20-BC-2026_427415.md) | C.T. TIOUT | MAROC, TAROUDANNT |
 | 12/12/2026 16:30 | 08/FEGN/2026bis | [Achat de fournitures informatiques pour administration](2026-12-12_08-FEGN-2026bis_427343.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 13/12/2026 12:00 | 51/2026 | [Fourniture pour matérielle technique et informatique](2026-12-13_51-2026_427095.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION TANGER | TANGER-ASSILAH |
+| 13/12/2026 12:00 | 46/2026 | [Achat de toner pour le service Transport routier de la DPETL de Benslimane](2026-12-13_46-2026_427898.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
 | 14/12/2026 09:00 | 238/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_238-2026_426845.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 10:00 | 50/CNESTEN/2026 | [Acquisition de 06 capteurs d'oxygène atmosphériques de type fermé GGO 370 pour afficheurs de type OXY 360 MP (y compris ](2026-12-14_50-CNESTEN-2026_426276.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 14/12/2026 10:00 | 35/2026 | [Achat de fourniture pour matériel informatique.](2026-12-14_35-2026_426329.md) | Commune territorial AGUINANE | TATA |
@@ -38,3 +36,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
 | 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
+
+## Clôturés (3)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 13:00 | 05/2026 | ❌ [Acquisition de toners pour imprimantes et photocopieur pour le compte du service de la Formation Professionnelle de Této](2026-12-11_05-2026_425769.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
+| 11/12/2026 13:00 | 061/2026 | [Achat Matériel technique Informatique à la Prison Locale de Safi.](2026-12-11_061-2026_425728.md) | DIRECTEUR DE LA PRISON DE SAFI | SAFI |
+| 11/12/2026 12:45 | 24/2026 | [Achat des fournitures informatiques pour le fonctionnement du service de l'Equipement, du Transport et de la Logistique ](2026-12-11_24-2026_425910.md) | SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI SLIMANE | SIDI SLIMANE |

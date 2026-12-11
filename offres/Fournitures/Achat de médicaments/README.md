@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 12:00 | 93/2026 | [Achat de médicaments et de produits pharmaceutiques pour les centres de protection d’enfance garçons et filles relevant ](2026-12-11_93-2026_425725.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION SOUSS - MASSA | AGADIR IDA OU TANANE |
-| 11/12/2026 12:00 | 44/2026 | [Achat de produits Pharmaceutiques](2026-12-11_44-2026_425693.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
-| 11/12/2026 12:00 | 73/PLTA/BC/26 | [Achat des médicaments au compte de La Prison Locale de Taounate](2026-12-11_73-PLTA-BC-26_425332.md) | DIRECTEUR DE LA PRISON LOCALE DE TAOUNATE | TAOUNATE |
-| 11/12/2026 13:00 | 98-2026 | [Achat de médicaments pour les détenus de la Prison Locale de Benslimane](2026-12-11_98-2026_425880.md) | DIRECTEUR DE LA PRISON DE BEN SLIMANE | MAROC, BENSLIMANE |
-| 11/12/2026 13:00 | 53/LNESP/2026 | [Achat de fournitures médicales et paramédicales](2026-12-11_53-LNESP-2026_425859.md) | LABORATOIRE NATIONAL DES ETUDES ET DE SURVEILLANCE DE LA POLUTION | RABAT |
-| 11/12/2026 14:00 | 230/26 | [ACHAT DE GENTAMICINE 80MG/2ML INJECTABLE POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_230-26_425890.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 11/12/2026 14:00 | 39/2026/CQA-SAT | [Produits pharmaceutiques et vétérinaires.](2026-12-11_39-2026-CQA-SAT_425763.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 11/12/2026 14:30 | 63/2026 | [Achat de PRODUIT DE CONTRASTE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-11_63-2026_426043.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 11/12/2026 14:30 | 62/2026 | [Achat de PARACETAMOL injectable pour l'Hôpital Azzamouri de de Kenitra.](2026-12-11_62-2026_426037.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 11/12/2026 14:50 | 232/26 | [ACHAT DE MEDICAMENET POUR SERVICE D'OPHTALMOLOGIE DU CHP DE JERADA](2026-12-11_232-26_426228.md) | Centre Hospitalier Provincial de Jerada | JERADA |
@@ -26,5 +19,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 18:00 | 132/CHPZ/2026 | [ACHAT DE MEDICAMENTS AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-12_132-CHPZ-2026_427709.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 12/12/2026 18:30 | 70/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ DU CHP HASSAN II -- BOUARFA.](2026-12-12_70-2026_427747.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 12/12/2026 18:35 | 71/2026 | [ACHAT DES MÉDICAMENTS POUR LES DIFFÉRENTS SERVICES DU CHP -- BOUARFA.](2026-12-12_71-2026_427758.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 13/12/2026 12:00 | 98/2026/GST | [Achat De Médicaments Pour Le District Sanitaire De Ouazzane.](2026-12-13_98-2026-GST_427887.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 14/12/2026 10:00 | 104/2026 | [Achat de produits pharmaceutiques au profit de la polyclinique CNSS KENITRA](2026-12-14_104-2026_427042.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
+
+## Clôturés (7)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 14:00 | 230/26 | [ACHAT DE GENTAMICINE 80MG/2ML INJECTABLE POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_230-26_425890.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 11/12/2026 14:00 | 39/2026/CQA-SAT | [Produits pharmaceutiques et vétérinaires.](2026-12-11_39-2026-CQA-SAT_425763.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
+| 11/12/2026 13:00 | 98-2026 | [Achat de médicaments pour les détenus de la Prison Locale de Benslimane](2026-12-11_98-2026_425880.md) | DIRECTEUR DE LA PRISON DE BEN SLIMANE | MAROC, BENSLIMANE |
+| 11/12/2026 13:00 | 53/LNESP/2026 | [Achat de fournitures médicales et paramédicales](2026-12-11_53-LNESP-2026_425859.md) | LABORATOIRE NATIONAL DES ETUDES ET DE SURVEILLANCE DE LA POLUTION | RABAT |
+| 11/12/2026 12:00 | 93/2026 | [Achat de médicaments et de produits pharmaceutiques pour les centres de protection d’enfance garçons et filles relevant ](2026-12-11_93-2026_425725.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION SOUSS - MASSA | AGADIR IDA OU TANANE |
+| 11/12/2026 12:00 | 44/2026 | [Achat de produits Pharmaceutiques](2026-12-11_44-2026_425693.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
+| 11/12/2026 12:00 | 73/PLTA/BC/26 | [Achat des médicaments au compte de La Prison Locale de Taounate](2026-12-11_73-PLTA-BC-26_425332.md) | DIRECTEUR DE LA PRISON LOCALE DE TAOUNATE | TAOUNATE |

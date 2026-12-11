@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 13:00 | 09/2026/DPANEF-CH | [Fourniture et livraison de cinq mille (5000) plants fruitiers (olivier, amandier et figuier) au profit de la Direction P](2026-12-11_09-2026-DPANEF-CH_425608.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | CHEFCHAOUEN |
-| 11/12/2026 14:00 | 51/2026 | [Fourniture des pots décoratifs avec accessoires au profit de l'Institut Supérieur des Professions Infirmières et Techniq](2026-12-11_51-2026_425997.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
-| 11/12/2026 14:00 | 44/2026 | [Achat d'arbres, pour le compte de la commune d'Outat El haj.](2026-12-11_44-2026_425914.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
 | 11/12/2026 15:30 | 42/2026/CQA-SAT | [Achat de plants et semences.](2026-12-11_42-2026-CQA-SAT_425909.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 11/12/2026 16:00 | 45/2026 | [Achat de Fleurs de Plantation](2026-12-11_45-2026_426174.md) | Commune LABRIKIYNE | REHAMNA |
 | 11/12/2026 16:00 | 66/2026/TDL | [Achat de semences.](2026-12-11_66-2026-TDL_426142.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -19,5 +16,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 16:30 | 15/BG/2026 | [Fourniture et pose de fleurs de plantation pour la province de Khémisset](2026-12-13_15-BG-2026_427004.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 14/12/2026 10:00 | 83/2026 | [Achat des plants et des plantes pour la commune de Rislane.](2026-12-14_83-2026_426956.md) | COMMUNE DE RISLANE | BERKANE |
 | 14/12/2026 11:30 | 85/2026/CRRATNG | [Acquisition de plants et semences pour projet MCRDV](2026-12-14_85-2026-CRRATNG_427208.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 12:00 | 36/2026 | [Achat des plantes et des arbres](2026-12-14_36-2026_419059.md) | Commune urbaine de IMINTANOUTE | CHICHAOUA |
 | 14/12/2026 13:00 | 19/2026 | [Achat d’arbres et de plantes.](2026-12-14_19-2026_427562.md) | Commune de SIDI LAMINE | KHENIFRA |
+| 15/12/2026 10:00 | 30/2026 | [ACHAT D'ARBRES ET PLANTES.](2026-12-15_30-2026_428126.md) | Commune urbaine de TAOURIRT | TAOURIRT |
 | 15/12/2026 12:00 | 19/2026 | [Fourniture des plants certifiés](2026-12-15_19-2026_427000.md) | Commune rurale de MELAAB | ERRACHIDIA |
+
+## Clôturés (3)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 11/12/2026 14:00 | 51/2026 | [Fourniture des pots décoratifs avec accessoires au profit de l'Institut Supérieur des Professions Infirmières et Techniq](2026-12-11_51-2026_425997.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
+| 11/12/2026 14:00 | 44/2026 | [Achat d'arbres, pour le compte de la commune d'Outat El haj.](2026-12-11_44-2026_425914.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
+| 11/12/2026 13:00 | 09/2026/DPANEF-CH | [Fourniture et livraison de cinq mille (5000) plants fruitiers (olivier, amandier et figuier) au profit de la Direction P](2026-12-11_09-2026-DPANEF-CH_425608.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | CHEFCHAOUEN |

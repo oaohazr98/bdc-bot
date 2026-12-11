@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 11:00 | 29/2026 | [Achat de ciment](2026-12-11_29-2026_425418.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
-| 11/12/2026 11:00 | 28/2026 | [Achat de bois](2026-12-11_28-2026_425412.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
-| 11/12/2026 12:00 | 29/2026 | [achat de peinture](2026-12-11_29-2026_425767.md) | COMMUNE OUED JDIDA | MEKNES |
-| 11/12/2026 12:00 | 11/2026/PC | [ACHAT DE MATERIAUX DE CONSTRUCTION (PEINTURE) POUR ENTRETIEN ET RÉPARATION DE SIEGE DE LA PROTECTION CIVILE A DRIOUCH](2026-12-11_11-2026-PC_425754.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
-| 11/12/2026 12:10 | 50/BC/BG/2026 | [L’achat de matériaux de construction au profit du logement administratif au siège de la Province de Zagora.](2026-12-11_50-BC-BG-2026_425565.md) | GOUVERNEUR DE ZAGOURA | ZAGORA |
-| 11/12/2026 13:00 | 24/2026 | [Achat de Produit de feronerie , regard et buses](2026-12-11_24-2026_425965.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 11/12/2026 14:00 | 18/2026 | [Achat de ciment.](2026-12-11_18-2026_425971.md) | Commune rurale de SIDI MOKHFI | TAOUNATE |
-| 11/12/2026 14:00 | 56/2026 | ❌ [PLAN DE CAMPAGNE 2026 : ACHAT DE MATERIEL ET OUTILLAGE POUR LES BESOINS DE L’ENTRETIEN DU RESEAU ROUTIER DE LA DPETL D'E](2026-12-11_56-2026_425874.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |
 | 11/12/2026 15:00 | 35/2026 | [Achat de Ciment](2026-12-11_35-2026_426252.md) | Collectivité Territoriale de AYACHA | LARACHE |
 | 11/12/2026 15:00 | 16/2026 | [Achat de produits bruts des carrières pour le renforcement des pistes de la commune](2026-12-11_16-2026_426229.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
 | 11/12/2026 15:00 | BC45-2026 | [ACHAT ET FOURNITURE DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA DPETL DE TAZA,](2026-12-11_BC45-2026_426217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TAZA | TAZA |
@@ -36,25 +28,39 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
 | 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
+| 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
 | 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 14/12/2026 10:00 | 39/2026 | [Achat de peinture pour la commune de Sidi Slimane Ech-cheraa.](2026-12-14_39-2026_426858.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 14/12/2026 10:10 | 46/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-14_46-2026-KH_427814.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 14/12/2026 11:00 | 07/2026 | [ACHAT DE PEINTURE](2026-12-14_07-2026_426161.md) | Commune rurale de TABANT | AZILAL |
 | 14/12/2026 11:00 | 18/2026 | [Fourniture de matériaux de construction, de fournitures électriques et d’articles de plomberie et de quincaillerie pour ](2026-12-14_18-2026_426732.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 14/12/2026 11:00 | 15/2026 | [ACHAT DE CIMENTS 45° ET DE BORDURES DE TROTTOIR TYPE T3 Y COMPRIS TRANSPORT AU CHEF LIEU DE LA COMMUNE](2026-12-14_15-2026_426181.md) | COMMUNE OULAD CHRIF | TAZA |
+| 14/12/2026 11:00 | 13/2026 | [achat de ciment](2026-12-14_13-2026_427962.md) | Arrondissement SIDI YOUSSEF BEN ALI | MARRAKECH |
 | 14/12/2026 11:10 | 36/2026/CMB | [ACHAT DE BUSES](2026-12-14_36-2026-CMB_427255.md) | Commune rurale de MOULAY BOUCHTA | MAROC, TAOUNATE |
 | 14/12/2026 11:30 | 24/2026 | [Achat de peinture pour la commune de Tainaste-province de Taza.](2026-12-14_24-2026_426911.md) | COMMUNE TAINASTE | TAZA |
+| 14/12/2026 11:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-14_21-2026_427154.md) | commune rurale de Amouguer | MIDELT |
 | 14/12/2026 12:00 | 15/2026 | [Achat de produits de ferronneries, regards et buses](2026-12-14_15-2026_427182.md) | Commune SEFSAF | SIDI KACEM |
 | 14/12/2026 12:00 | 26/2026 | [Achat de produits bruts des carrières pour la commune d’Ifrane.](2026-12-14_26-2026_426299.md) | Commune urbaine de IFRANE | IFRANE |
 | 14/12/2026 12:10 | 27/2026 | [Achat de ciment pour la commune d’Ifrane.](2026-12-14_27-2026_426306.md) | Commune urbaine de IFRANE | IFRANE |
 | 14/12/2026 12:15 | 21/2026 | [ACHAT DE PRODUIT BRUT DE CARRIERES COMMUNE SIDI HCINE](2026-12-14_21-2026_426575.md) | Commune de SIDI HCINE | KHENIFRA |
 | 14/12/2026 13:00 | 18/2026 | [Achat de peinture](2026-12-14_18-2026_426961.md) | Commune rurale de JAHJOUH | EL-HAJEB |
+| 14/12/2026 13:30 | 41/2026 | [achat des briques](2026-12-14_41-2026_428247.md) | Commune de Krifate | FQUIH BEN SALAH |
 | 14/12/2026 15:00 | 33/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA COMMUNE ASNI](2026-12-14_33-2026_427434.md) | Commune ASNI | AL HAOUZ |
+| 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 15/12/2026 11:00 | 22/2026 | [Achat de la peinture, commune de Bitit.](2026-12-15_22-2026_426841.md) | Commune rurale de BITIT | EL-HAJEB |
+| 15/12/2026 11:00 | 52/2026/BG | [Achat de matériaux de constructions destinées à l’entretien et à la réparation des logements administratifs.](2026-12-15_52-2026-BG_427913.md) | GOUVERNEUR DE JERADA | JERADA |
 
-## Clôturés (2)
+## Clôturés (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 14:00 | 18/2026 | [Achat de ciment.](2026-12-11_18-2026_425971.md) | Commune rurale de SIDI MOKHFI | TAOUNATE |
+| 11/12/2026 14:00 | 56/2026 | ❌ [PLAN DE CAMPAGNE 2026 : ACHAT DE MATERIEL ET OUTILLAGE POUR LES BESOINS DE L’ENTRETIEN DU RESEAU ROUTIER DE LA DPETL D'E](2026-12-11_56-2026_425874.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |
+| 11/12/2026 13:00 | 24/2026 | [Achat de Produit de feronerie , regard et buses](2026-12-11_24-2026_425965.md) | Commune urbaine de ZAG | ASSA-ZAG |
+| 11/12/2026 12:10 | 50/BC/BG/2026 | [L’achat de matériaux de construction au profit du logement administratif au siège de la Province de Zagora.](2026-12-11_50-BC-BG-2026_425565.md) | GOUVERNEUR DE ZAGOURA | ZAGORA |
+| 11/12/2026 12:00 | 29/2026 | [achat de peinture](2026-12-11_29-2026_425767.md) | COMMUNE OUED JDIDA | MEKNES |
+| 11/12/2026 12:00 | 11/2026/PC | [ACHAT DE MATERIAUX DE CONSTRUCTION (PEINTURE) POUR ENTRETIEN ET RÉPARATION DE SIEGE DE LA PROTECTION CIVILE A DRIOUCH](2026-12-11_11-2026-PC_425754.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
+| 11/12/2026 11:00 | 29/2026 | [Achat de ciment](2026-12-11_29-2026_425418.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
+| 11/12/2026 11:00 | 28/2026 | [Achat de bois](2026-12-11_28-2026_425412.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
 | 11/12/2026 09:00 | 65/CUT/2026 | [Achat des peinture pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-11_65-CUT-2026_425283.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 10/12/2026 20:00 | 28/2026 | [ACHAT DE PEINTURE](2026-12-10_28-2026_425362.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |
