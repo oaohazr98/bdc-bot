@@ -2,10 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 14:00 | 110/2026 | [la prestation de service de nettoyage, propreté, hygiène, désinsectisation des locaux de la polyclinique CNSS Sidi Berno](2026-12-11_110-2026_425939.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 11/12/2026 14:00 | 50/2026/ISPITSRABAT | [Prestations de jardinage et d’entretien des espaces verts de l’ISPITS Rabat et Son annexe de Kenitra.](2026-12-11_50-2026-ISPITSRABAT_424387.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 11/12/2026 15:00 | 05/CEA-EBA/2026 | [Prestation de Nettoyage du site du Conservatoire de Casablanca](2026-12-11_05-CEA-EBA-2026_426247.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 11/12/2026 15:00 | 04/CEA-EBA/2026 | [Prestation de gardiennage du site du Conservatoire de Casablanca](2026-12-11_04-CEA-EBA-2026_426200.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 11/12/2026 15:10 | 06/CEA-EBA/2026 | [Prestation de gardiennage du site du Ecole supérieure des beaux-arts.](2026-12-11_06-CEA-EBA-2026_426292.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
@@ -20,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
 | 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
+| 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |

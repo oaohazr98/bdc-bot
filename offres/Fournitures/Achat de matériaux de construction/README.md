@@ -2,15 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 09:00 | 65/CUT/2026 | [Achat des peinture pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-11_65-CUT-2026_425283.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 11/12/2026 11:00 | 29/2026 | [Achat de ciment](2026-12-11_29-2026_425418.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
+| 11/12/2026 11:00 | 28/2026 | [Achat de bois](2026-12-11_28-2026_425412.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
 | 11/12/2026 12:00 | 29/2026 | [achat de peinture](2026-12-11_29-2026_425767.md) | COMMUNE OUED JDIDA | MEKNES |
 | 11/12/2026 12:00 | 11/2026/PC | [ACHAT DE MATERIAUX DE CONSTRUCTION (PEINTURE) POUR ENTRETIEN ET RÉPARATION DE SIEGE DE LA PROTECTION CIVILE A DRIOUCH](2026-12-11_11-2026-PC_425754.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
+| 11/12/2026 12:10 | 50/BC/BG/2026 | [L’achat de matériaux de construction au profit du logement administratif au siège de la Province de Zagora.](2026-12-11_50-BC-BG-2026_425565.md) | GOUVERNEUR DE ZAGOURA | ZAGORA |
 | 11/12/2026 13:00 | 24/2026 | [Achat de Produit de feronerie , regard et buses](2026-12-11_24-2026_425965.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 11/12/2026 14:00 | 18/2026 | [Achat de ciment.](2026-12-11_18-2026_425971.md) | Commune rurale de SIDI MOKHFI | TAOUNATE |
+| 11/12/2026 14:00 | 56/2026 | ❌ [PLAN DE CAMPAGNE 2026 : ACHAT DE MATERIEL ET OUTILLAGE POUR LES BESOINS DE L’ENTRETIEN DU RESEAU ROUTIER DE LA DPETL D'E](2026-12-11_56-2026_425874.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |
 | 11/12/2026 15:00 | 35/2026 | [Achat de Ciment](2026-12-11_35-2026_426252.md) | Collectivité Territoriale de AYACHA | LARACHE |
 | 11/12/2026 15:00 | 16/2026 | [Achat de produits bruts des carrières pour le renforcement des pistes de la commune](2026-12-11_16-2026_426229.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
 | 11/12/2026 15:00 | BC45-2026 | [ACHAT ET FOURNITURE DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA DPETL DE TAZA,](2026-12-11_BC45-2026_426217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TAZA | TAZA |
@@ -23,6 +26,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 18:00 | 57/IM/2026 | [ACHAT DES SACS DE CIMENT CPJ45 AU PROFIT DE LA COMMUNE D’IMOULASS PROVINCE TAROUDANT](2026-12-11_57-IM-2026_426562.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
 | 12/12/2026 09:00 | 32/TA/BC/2026 | [Achat de matériaux de construction pour l’entretien du réseau routier relevant de la DPETL de Taourirt (Province de Taou](2026-12-12_32-TA-BC-2026_426697.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 12/12/2026 12:00 | 57/WRLSH/PT/CPT/BC/2026 | [Fourniture des sachets de chaux pour le compte de conseil provincial de Tarfaya](2026-12-12_57-WRLSH-PT-CPT-BC-2026_426930.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 12/12/2026 12:00 | 54/WRLSH/PT/CPT/BC/2026 | [Achat d’enduit et de peinture au profit de conseil provincial de Tarfaya](2026-12-12_54-WRLSH-PT-CPT-BC-2026_426860.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 15:00 | 18/BC/2026 | [achat de ciment](2026-12-12_18-BC-2026_427364.md) | C.T. TIOUT | MAROC, TAROUDANNT |
 | 12/12/2026 15:00 | 77/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION POUR LA CLÔTURE DU CIMETIÈRE DE TIZZA .](2026-12-12_77-2026_427210.md) | Commune territorial ISSAFEN | TATA |
 | 12/12/2026 15:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-12_21-2026_427476.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
@@ -31,7 +35,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:55 | 22/2026 | [ACHAT DE CHAUX](2026-12-12_22-2026_427493.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
 | 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
 | 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
+| 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
+| 14/12/2026 10:00 | 39/2026 | [Achat de peinture pour la commune de Sidi Slimane Ech-cheraa.](2026-12-14_39-2026_426858.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 14/12/2026 10:10 | 46/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-14_46-2026-KH_427814.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 14/12/2026 11:00 | 07/2026 | [ACHAT DE PEINTURE](2026-12-14_07-2026_426161.md) | Commune rurale de TABANT | AZILAL |
 | 14/12/2026 11:00 | 18/2026 | [Fourniture de matériaux de construction, de fournitures électriques et d’articles de plomberie et de quincaillerie pour ](2026-12-14_18-2026_426732.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
@@ -46,8 +52,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:00 | 33/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA COMMUNE ASNI](2026-12-14_33-2026_427434.md) | Commune ASNI | AL HAOUZ |
 | 15/12/2026 11:00 | 22/2026 | [Achat de la peinture, commune de Bitit.](2026-12-15_22-2026_426841.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (1)
+## Clôturés (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 09:00 | 65/CUT/2026 | [Achat des peinture pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-11_65-CUT-2026_425283.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 10/12/2026 20:00 | 28/2026 | [ACHAT DE PEINTURE](2026-12-10_28-2026_425362.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |

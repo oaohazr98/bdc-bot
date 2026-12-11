@@ -2,10 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 27/2026 | [Poteau et câblage : Achat des lampadaires complets](2026-12-11_27-2026_425512.md) | Commune rurale de AIT OUM EL BEKHT | MAROC, BENI MELLAL |
+| 11/12/2026 12:00 | 42/2026 | [Achat de matériel électrique pour l’entretien du réseau d’éclairage public.](2026-12-11_42-2026_425474.md) | Commune rurale de ECHCHALLALATE | MOHAMMADIA |
 | 11/12/2026 13:45 | 19/ZSBH/2026 | [Achat de luminaires de matériels électriques pour éclairage public a la commune Zaouiat Sidi Benhamdoune province Berrec](2026-12-11_19-ZSBH-2026_426070.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
 | 11/12/2026 14:30 | 07/2026/BCT | [Fourniture et pose des équipements solaires pour les puits des douars Ahmed Belghalia, Chnanna et Si Boubker , dans la C](2026-12-11_07-2026-BCT_425931.md) | Commune rurale de TAMDA | SIDI BENNOUR |
 | 11/12/2026 15:00 | 36/2026 | [Fourniture éclairage Public](2026-12-11_36-2026_426279.md) | Collectivité Territoriale de AYACHA | LARACHE |
@@ -14,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 10:00 | 12/2026/CT/Ti | [Achat des lampes complètes pour maintenance et conservation de réseau de l’éclairage public pour la CT de Tiffert n’Ait ](2026-12-12_12-2026-CT-Ti_426631.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 12/12/2026 13:00 | 31/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-12_31-2026_426949.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:00 | BC64/2026/CTAS | [Achat de matériel d'entretien (éclairage public)](2026-12-12_BC64-2026-CTAS_426968.md) | Commune rurale de AIN SBIT | KHEMISSET |
+| 12/12/2026 16:00 | 25/2026 | [Achat de matériels d’entretien d’éclairage public](2026-12-12_25-2026_427372.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 13/12/2026 15:00 | 49/2026 | [Achat de fourniture pour l'entretien d'éclairage public dans tous les douars de la commune.](2026-12-13_49-2026_427808.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 14/12/2026 09:00 | 46/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-14_46-2026_427815.md) | Commune MESKALA | ESSAOUIRA |
 | 14/12/2026 09:00 | ASS22/2026 | [Achat de matériel d’entretien](2026-12-14_ASS22-2026_427535.md) | C.T. d'ASSADS | TAROUDANNT |
@@ -28,7 +31,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 18/2026 | [Achat de matériel d’entretien pour l’éclairage public.](2026-12-14_18-2026_427468.md) | Commune de SIDI LAMINE | KHENIFRA |
 | 14/12/2026 12:30 | 17/2026 | [ENTRETIEN ET REPARATION D'INSTALLATION D'ECLAIRAGE PUBLIC](2026-12-14_17-2026_426485.md) | COMMUNE OULAD CHRIF | TAZA |
 | 14/12/2026 13:00 | 31/2026 | [Achat de Fournitures de matériels d’entretien d’ouvrages d’électricité publique au profit de la Commune Asni](2026-12-14_31-2026_427331.md) | Commune ASNI | AL HAOUZ |
+| 14/12/2026 13:00 | 12/2026 | [FOURNITURE POUR L’ENTRETIEN D’ECLAIRAGE PUBLIC](2026-12-14_12-2026_427307.md) | Commune rurale de FDALATE | BENSLIMANE |
 | 14/12/2026 13:30 | 31/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-14_31-2026_426665.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 14/12/2026 15:00 | 09/2026 | [Achat de matériel d’entretien d’eclairage public](2026-12-14_09-2026_415965.md) | C.T. D'AHL TIFNOUTE | MAROC, TAROUDANNT |
 | 15/12/2026 11:30 | 18/2026 | [Achat fournitures électrique pour éclairage public .](2026-12-15_18-2026_426532.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 15/12/2026 12:00 | 20/2026 | [Achat de Matériel d’éclairage public pour entretien courant d’ouvrage d’électricité](2026-12-15_20-2026_427047.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 12:00 | 41/CCH/2026 | [Achat de néons LED flexibles décoratifs pour l’éclairage public au profit de la Commune de Chbanate.](2026-12-15_41-CCH-2026_426088.md) | COMMUNE CHBANATE | SIDI KACEM |

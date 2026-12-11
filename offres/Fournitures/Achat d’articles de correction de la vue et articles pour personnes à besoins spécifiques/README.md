@@ -2,10 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 52/2026/DMSPSPOA | [Achat de Fauteuils roulants adultes pour personnes à besoins spécifiques destinés à la Délégation du ministère de la san](2026-12-11_52-2026-DMSPSPOA_425612.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
+| 11/12/2026 14:00 | 63/2026 | [ACHAT DE PROTHESES AUDITIVES POUR LES PERSONNES A BESOIN SPECIFIQUES RELEVANT DE LA DELEGATION DU MINISTERE DE LA SANTE ](2026-12-11_63-2026_425537.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 11/12/2026 16:00 | 57-2026 | [ACQUISITION DE LUNETTES DE CORRECTION DE VUE POUR LES PERSONNES MALVOYANTS DE LA PROVINCE CHICHAOUA.](2026-12-11_57-2026_426417.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
 | 12/12/2026 12:00 | 27/DMSPS.AOUSS/2026 | [Acquisition de lunettes correctrices destinées aux enfants malvoyants souffrant d’un handicap visuel, relevant de la Dél](2026-12-12_27-DMSPS-AOUSS-2026_426798.md) | DELEGUE PROVINCIAL DE LA SANTE ET DE LA PROTECTION SOCIALE D'AOUSSERD | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 12/12/2026 12:30 | 28/DMSPS.AOUSS/2026 | [Achat de prothèses auditives pour handicapés, relevant de la Délégation provinciale du Ministère de la Santé et de la Pr](2026-12-12_28-DMSPS-AOUSS-2026_426805.md) | DELEGUE PROVINCIAL DE LA SANTE ET DE LA PROTECTION SOCIALE D'AOUSSERD | OUED ED DAHAB, AOUSSERD, DAKHLA |

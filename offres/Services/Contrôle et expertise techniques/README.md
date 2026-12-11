@@ -2,12 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 11:00 | 27/2026/INDH | [Contrôle de la qualité des travaux des construction des pistes desservant les douars situés aux communes Mnabha, Ouled D](2026-12-11_27-2026-INDH_425315.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
+| 11/12/2026 12:00 | ACH26-0040 | [Consultation pour le choix d'un expert chargé d'évaluer la conformité des fiches techniques du matériel du système de su](2026-12-11_ACH26-0040_425562.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 11/12/2026 13:30 | BC/19/2026 | [Étude géotechnique d’élargissement et de renforcement de : - La RR 321 du PK 23+400 au PK 34+300 - La RP 3336 du PK 28+0](2026-12-11_BC-19-2026_425993.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE BERRECHID | BERRECHID |
+| 11/12/2026 13:45 | 24/BG/2026 | [CONTROLE ET OPTIMISTATION DES ETUDES TECHNIQUES ET CONTROLE DES TRAVAUX DE DEMOLITION ET RECONSTRUCTION DU PACHALIK M’DI](2026-12-11_24-BG-2026_425152.md) | GOUVERNEUR DE LA PREFECTUREDE M'DIQ-FNIDEQ | MAROC, MDIQ-FNIDEQ |
 | 11/12/2026 14:00 | 02RGON/2026 | [Etude, suivi et réception des travaux d’aménagement de l’Agence Régionale de Guelmim-Oued Noun.  Description du local :](2026-12-11_02RGON-2026_426079.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | GUELMIM |
 | 11/12/2026 16:30 | AA/10/2026/ANEPRR | [EXPERTISE TECHNIQUE DE LA STRUCTURE RELATIVE AUX TRAVAUX D'AMENAGEMENT D'UN BATIMENT ADMINISTRATIF AU SIEGE D'UNE ANNEXE](2026-12-11_AA-10-2026-ANEPRR_426434.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DE RABAT -SALE - KENITRA | RABAT |
 | 11/12/2026 17:00 | 58/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux de confection, mise en place, peinture et écriture](2026-12-11_58-2026_426426.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |

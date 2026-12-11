@@ -2,16 +2,22 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 34/SO2026 | [Organisation de journée séminaires scientifique intitulé : « Bilan-Diagnostic-projet » de la stratégie de la MDA au prof](2026-12-11_34-SO2026_425604.md) | DIRECTION DES RESSOURCES ET DES SYSTEMES D'INFORMATION | RABAT |
+| 11/12/2026 12:00 | 16/BC/2026 | [Prestation d’animation, de sonorisation, d’audiovisuel et d’accueil à l’occasion de l’organisation du 1er Congrès provin](2026-12-11_16-BC-2026_425452.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 11/12/2026 12:10 | 35/SO2026 | [Organisation de journée séminaires scientifique intitulé : convention de partenariat avec l’Agence « Bayt Mal Al Qods » ](2026-12-11_35-SO2026_425623.md) | DIRECTION DES RESSOURCES ET DES SYSTEMES D'INFORMATION | RABAT |
 | 11/12/2026 13:00 | 11/FEGN/2026 | [Frais d'organisation à l’occasion de:6e Conférence internationale d’économétrie de l’environnement CE2 2026](2026-12-11_11-FEGN-2026_425968.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 11/12/2026 13:00 | 15/12/FNC/2026 | [Frais de pause-café et de repas (sandwichs) au profit du laboratoire GEG, à l’occasion du congrès international sur les ](2026-12-11_15-12-FNC-2026_425961.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 11/12/2026 14:00 | 04/12/fnc/2026 | [restauration pour l’organisation des manifestations scientifiques pour l’ENSA-Agadir 2026.](2026-12-11_04-12-fnc-2026_426055.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 11/12/2026 14:00 | 23/206 | [PRESTATION DE RESTAURATION COLLECTIF DESTINEE AU PROGRAMME ASSASS ET A L’ADMINISRATION ASSOCIATIVE AU SEIN DES ETABLISSE](2026-12-11_23-206_425716.md) | DELEGUE PROVINCIAL JEUNESSE ET SPORT D’ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 11/12/2026 15:00 | Consultation133-2026ENSAM | [Prestations de réception et restauration pour laboratoires MSI le 16 /12/2026 au profit de L'ENSAM DE Meknès](2026-12-11_Consultation133-2026ENSAM_426214.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 11/12/2026 15:30 | 71/DPJ-R/2026 | [Pause-café pour la direction provincial de justice de Rabat](2026-12-11_71-DPJ-R-2026_425873.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE RABAT | RABAT, SALE, SKHIRATE-TEMARA, KHEMISSET |
 | 11/12/2026 16:00 | 61/2026/DPETLOA | [Organisation de sessions de formation au profit du personnel de la Provinciale de l’Équipement, du Transport et de la Lo](2026-12-11_61-2026-DPETLOA_426376.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
 | 12/12/2026 12:00 | 70/2026 | [organisation de divers manifestations culturelles et sportives aux profit des étudiants de la Cité Universitaire et ses ](2026-12-12_70-2026_426663.md) | CITE UNIVERSITAIRE BENI MELLAL | MAROC, BENI MELLAL |
 | 12/12/2026 12:30 | 10/12/FNC/2026 | [Frais de réception relatifs au Forum d'entreprises (15 et 16 décembre 2026) et au Hackathon (18 et 19 décembre 2026) org](2026-12-12_10-12-FNC-2026_427052.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 12/12/2026 22:00 | 46-2026 | [Organisation d’une manifestation culturelle dédiée à la valorisation du patrimoine et du savoir-faire artisanal en marge](2026-12-12_46-2026_427827.md) | CHAMBRE DE L'ARTISANAT DE LA REGION MARRAKECH SAFI | MAROC, MARRAKECH |
 | 15/12/2026 08:30 | 96/2026/CRRATNG | [Achat de prestation de service de réception relative à l’organisation d’une journée de formation pratique des coopérativ](2026-12-15_96-2026-CRRATNG_427487.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |

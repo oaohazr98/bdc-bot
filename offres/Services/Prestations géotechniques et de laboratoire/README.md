@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 15:15 | 29/TA/BC/2026 | [REALISATION DES ESSAIS DE CONTROLE ET SUIVI DE LA QUALITE DES TRAVAUX D’ÉLARGISSEMENT ET RENFORCEMENT DE LA ROUTE RELIAN](2026-12-11_29-TA-BC-2026_425923.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
+| 11/12/2026 16:00 | 30/TA/BC/2026 | [REALISATION DES ESSAIS DE CONTROLE ET SUIVI DE LA QUALITE DES TRAVAUX D'ÉLARGISSEMENT ET DE RENFORCEMENT DE LA RP6005 DU](2026-12-11_30-TA-BC-2026_426408.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 11/12/2026 21:00 | 25/2026/AZ | [Programme Prioritaire de Connectivité Intercommunale : Réalisation des essais de contrôle et suivi de la qualité des tra](2026-12-11_25-2026-AZ_426677.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
 | 11/12/2026 22:00 | 26/2026/AZ | [DC 2026 : Réalisation des essais de contrôle et suivi de la qualité des travaux de réparation des dégâts de crues de la ](2026-12-11_26-2026-AZ_426686.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
 | 12/12/2026 16:00 | BCE/INFRA/64/2026 | [ETUDE GEOTECHNIQUE DE RENFORCEMENT DES SECTIONS DE LA RN 7 DU PK 86+620 AU PK 90+000. PREFECTURE DE MARRAKECH.](2026-12-12_BCE-INFRA-64-2026_427571.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |

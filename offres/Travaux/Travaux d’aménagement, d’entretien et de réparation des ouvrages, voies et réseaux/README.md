@@ -2,26 +2,32 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 12:00 | 46/2026 | [-Aménagement d’une piste au douar Anamrane sur une longeur de 95 ml - Aménagement d’une piste au douar Taguadirt sur une](2026-12-11_46-2026_425714.md) | Commune ADASSIL | CHICHAOUA |
+| 11/12/2026 12:25 | 20/2026 | [Travaux de creusement d'un forage d'eau par méthode rotative au DOUAR AIT BEN AHMED, MYGOU KEROUAL ET AIT SLIMANE](2026-12-11_20-2026_423355.md) | Commune rurale de AIT MAJDEN | AZILAL |
 | 11/12/2026 13:00 | 55/2026 | ❌ [ACHAT DES PRODUIS BRUTE DES CARRIERES (TOUT-VENANT :GNF2 (0/40) POUR ENTRETIE DES PISTES DE LA COMMUNE JAIDATE.](2026-12-11_55-2026_425948.md) | Commune JAIDATE | REHAMNA |
 | 11/12/2026 13:00 | 33/2026 | [travaux d’aménagement de la piste de douar AIT SIYAS a la commune territoriale Ida Ou Moumen.](2026-12-11_33-2026_425907.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
+| 11/12/2026 13:25 | 43/2026 | [Equipement d'un puit à la commune d'outat el haj, Province de Boulemane.](2026-12-11_43-2026_423426.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
 | 11/12/2026 13:30 | 74/2026/MIC | [Travaux d’entretien et réparation des canalisations d’eaux pluviales, des vannes et des réseaux d’assainissement au sein](2026-12-11_74-2026-MIC_425980.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 11/12/2026 14:00 | 72/2026 | [Travaux d’entretien à la commune de Bouizakarne](2026-12-11_72-2026_426040.md) | Commune urbaine de BOUIZAKARNE | GUELMIM |
 | 11/12/2026 14:00 | 30/2026 | [Aménagement fossé bétonné aux differents douar au commune de bab tiouka](2026-12-11_30-2026_425974.md) | COMMUNE BAB TIOUKA | SIDI KACEM |
 | 11/12/2026 14:00 | 34/2026 | [travaux d’aménagement de la piste reliant AIT BEN BIHI et TOUMZGHAL a la commune territoriale Ida Ou Moumen](2026-12-11_34-2026_425937.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
 | 11/12/2026 14:00 | 28/2026 | [travaux d’aménagement de la piste lakouamla commune choara](2026-12-11_28-2026_425804.md) | Commune CHOARA | EL KELAA DES SRAGHNA |
+| 11/12/2026 14:00 | 54/2026 | [TRAVAUX D’INSTALATION DU MATERIEL DE SIGNALISATION ROUTIERE (RALENTISSEUR).](2026-12-11_54-2026_425650.md) | Commune urbaine de ZAIO | NADOR |
 | 11/12/2026 15:00 | 44/2026 | [Travaux de réparation des dégradations aux niveau du radier Amzaourou a la commune Tnine Aglou.](2026-12-11_44-2026_425784.md) | Collectivité territoriale de TNINE AGLOU | TIZNIT |
+| 11/12/2026 15:00 | 32/2026 | [AMENAGEMENT DE LA LR MENANT ENTRE LA ROUTE PRINCIPALE ET AIT BIJAOUANE AU DOUAR TADART PAR DALLAGE SUR UNE SUPERFICIE TO](2026-12-11_32-2026_425507.md) | C.T. TAFRAOUTEN | TAROUDANNT |
 | 11/12/2026 16:00 | 04/2026 | [DALLAGE DE LA PISTE DU DOUAR AGHERD N’TGHZOUT DE LA COMMUNE DE TABIA PROVINCE DE TAROUDANT.](2026-12-11_04-2026_426141.md) | Commune rurale de TABIA | TAROUDANNT |
 | 11/12/2026 16:00 | 09bis/2026/CT/Ti | [Travaux d’aménagement d’un bassin à ciel ouvert ‘’Matfia’’ à Iminwakka, sise à la CT de Tiffert n’Ait Hamza, Province d’](2026-12-11_09bis-2026-CT-Ti_426039.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
+| 11/12/2026 16:00 | 48/2026 | [ACHAT ET POSE D’UNE POMPE IMMERGEE AVEC EQUIPEMENTS DE COMMANDE, DE MESURE ET DE PROTECTION POUR LE REFOULEMENT DE L’EAU](2026-12-11_48-2026_425720.md) | Commune KECHOULA | ESSAOUIRA |
 | 11/12/2026 18:00 | 57/2026 | [ACHAT DES PRODUIS BRUTE DES CARRIERES (TOUT-VENANT :GNF2 (0/40) POUR ENTRETIE DES PISTES DE LA COMMUNE JAIDATE.](2026-12-11_57-2026_426606.md) | Commune JAIDATE | REHAMNA |
 | 12/12/2026 12:00 | 21BC2026/2 | [Entretien d'installations d'eau publique](2026-12-12_21BC2026-2_426976.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 12/12/2026 12:00 | 48/2026 | [APPROFONDISSEMENT DE DEUX PUITS CLASSIQUE CREUSES MANUELLEMENT AU DOUAR TAGANT CT TISRASSE GESTION 2026](2026-12-12_48-2026_426975.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
 | 12/12/2026 12:00 | 59/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-12_59-WRLSH-PT-CPT-BC-2026_426972.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 12:00 | 20/2026 | [Aménagement piste Sahel Chamali](2026-12-12_20-2026_426871.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
+| 12/12/2026 12:00 | BCN53/2026 | [TRAVAUX DE CLÔTURE EN GRILLAGE SIMPLE TORSION GALVANISÉ POUR BASSINS D’EAU AUX DOUARS ZENTOU ET IRS Y COMPRIS FOURNITURE](2026-12-12_BCN53-2026_426743.md) | Commune de TADRART | AGADIR IDA OU TANANE |
 | 12/12/2026 12:10 | 27/2026 | [ENTRETIEN COURANT DE RESEAUX TELEPHONIQUES ELECTRIQUES ET D'EAU](2026-12-12_27-2026_427035.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 12/12/2026 14:00 | 10/26 | [TRAVAUX DE REFECTION MUR DE CLOTURE DE 1,40 M DE HAUTEUR EN ENDUIT ET PEINTURE DE LA FAÇADE EXTERIEURE POUR CIMETIERE NK](2026-12-12_10-26_426895.md) | Commune DAR SI AISSA | SAFI |
 | 14/12/2026 09:00 | 34/2026 | [Travaux d'entretien de cimetière Igourare au douar igouraren ET cimetière sidi mohamed echerif au centre de la Commune A](2026-12-14_34-2026_426685.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
@@ -31,6 +37,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 33/2026 | [Acquisition et installation des projecteurs à panneaux solaires au douar Tazount.](2026-12-14_33-2026_426296.md) | Commune territorial AGUINANE | TATA |
 | 14/12/2026 10:00 | 41.2026 | [Achat de matériel et de fournitures pour l’entretien et la maintenance des points d’eau.](2026-12-14_41-2026_425847.md) | Commune de TANGARFA | SIDI IFNI |
 | 14/12/2026 10:05 | 45/2026/KH | [Travaux de curage des ouvrages d'assainissement dans le réseau routier de la DPETL de Khémisset.](2026-12-14_45-2026-KH_427812.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
+| 14/12/2026 10:15 | BCCAC25/2026 | [Réalisation des ralentisseurs de vitesse (dos d’âne) au centre Ain Cheggag](2026-12-14_BCCAC25-2026_425598.md) | COMMUNE AIN CHEGGAG | SEFROU |
 | 14/12/2026 10:20 | BCCAC26/2026 | [Réfection du réseau d’assainissement](2026-12-14_BCCAC26-2026_426787.md) | COMMUNE AIN CHEGGAG | SEFROU |
 | 14/12/2026 10:30 | 51/2026 | [Travaux De Renforcement de la piste par un mur de soutènement au Douar ASSKAR à la commune Ait M’Zal](2026-12-14_51-2026_427203.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
 | 14/12/2026 11:30 | 31/2026 | [Travaux de maintenance des canalisation des douars bhalil – ait ishak almakina copp lmserj et douar ouled ali à la commu](2026-12-14_31-2026_427050.md) | Commune rurale de OUED ROMMANE | MEKNES |

@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 12/12/2026 16:30 | 25/2026 | [: Location de matériel et mobilier à l'occasion d’organisation d'une manifestation agricole à l’Institut Royal des Techn](2026-12-12_25-2026_427342.md) | DIRECTEUR DE L'INSTITUT ROYAL DES TECHNICIENS SPECIALISES DES EAUX ET FORETS DE SALE | SALE |
 | 14/12/2026 09:30 | 43/CCISTTA/2026 | [Location du matériel et de mobilier de bureau à l'occasion de : Forum régional du transport -Fniedq-M'dieq- le 23-24 Déc](2026-12-14_43-CCISTTA-2026_426592.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | MDIQ-FNIDEQ |
 | 15/12/2026 10:00 | 102/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra](2026-12-15_102-2026_426096.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 16/12/2026 12:00 | 87/2026 | [Location de photocopieurs et imprimantes pour la polyclinique CNSS Oujda (du 01/01/2027 au 31/12/2027)](2026-12-16_87-2026_425893.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |

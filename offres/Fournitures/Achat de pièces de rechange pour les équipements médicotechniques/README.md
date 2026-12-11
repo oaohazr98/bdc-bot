@@ -2,11 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 93/2026 | [Achat de matériel médico-technique au profit des établissements de santé relevant de la Délégation du Ministère de la Sa](2026-12-11_93-2026_424831.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 11/12/2026 16:10 | 236/2026/CHPG | [ACHAT DES ACCESSOIRES DE RESPIRATEURS POUR CHP GUERCIF.](2026-12-11_236-2026-CHPG_426344.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 12/12/2026 15:00 | 72/2026 | [ACHAT DES PIECES DE RECHANGES POUR LES AUTOMATES MINDRAY INSTALLEES AU NIVEAU DU CENTRE HOSPITALIER REGIONAL MOULAY ALI ](2026-12-12_72-2026_424667.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 12/12/2026 16:30 | 31/2026/CHPESS | [l’Achat de pièces de rechanges pour équipement médicaux techniques du Centre Hospitalier Provincial d'Essaouira (Hôpital](2026-12-12_31-2026-CHPESS_426778.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 12/12/2026 17:30 | 51/2026 | [Achat de pièces de rechange pour les équipements médicotechniques](2026-12-12_51-2026_427707.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 12/12/2026 19:00 | 99/2026 | [ACHAT DE MATERIEL MEDICO-TECHNIQUE AU PROFIT DES ETABLISSEMENTS DE SANTE RELEVANT DE LA DELEGATION DU MINISTERE DE LA SA](2026-12-12_99-2026_426042.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
+| 14/12/2026 09:00 | 69/2026/INH | [Achat de pièces de rechange pour matériel médico-Technique](2026-12-14_69-2026-INH_427177.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |

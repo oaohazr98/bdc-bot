@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,9 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 10/2026 | [ACHAT DES TONERS](2026-12-11_10-2026_426010.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
 | 11/12/2026 15:10 | 55/2026/DRSPSRO | [Achat de DRUM destiné a DRSPSRO](2026-12-11_55-2026-DRSPSRO_426273.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 11/12/2026 16:00 | 11/2026 | [l’achat de fournitures pour matériels informatique et technique .](2026-12-11_11-2026_426256.md) | Commune rurale de SIDI HAJ M'HAMED | TAOUNATE |
+| 11/12/2026 16:00 | CMC-FM43/2026 | [Achat de pièces de rechange pour matériel technique pour le Pôle Industriel de la CMC Fès-Meknès](2026-12-11_CMC-FM43-2026_424559.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 11/12/2026 16:30 | 10/2026/CT/Ti | [Achat de fourniture pour matériel informatique pour la CT de Tiffert n’Ait Hamza](2026-12-11_10-2026-CT-Ti_426361.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 11/12/2026 18:00 | 35INV/2026/KH | [Fourniture de lampes pour les vidéoprojecteurs des salles de classe des établissements scolaires dans le cadre du progra](2026-12-11_35INV-2026-KH_425300.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHOURIBGA | KHOURIBGA |
 | 11/12/2026 18:00 | 6/12/FNC/2026 | [Achat Toner pour l’ENCG Agadir.](2026-12-11_6-12-FNC-2026_426587.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
+| 11/12/2026 18:00 | 110/2026/BG | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ( TRANSMISSION ) AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN](2026-12-11_110-2026-BG_425662.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 11/12/2026 23:00 | 16/2026 | [ACHAT DE TONERS POUR IMPRIMANTE COULEUR, NOIR ET BLANC](2026-12-11_16-2026_426727.md) | Commune SIDI CHIKER | YOUSSOUFIA |
 | 12/12/2026 13:00 | 57/2026/DPLA | [Achat de pièces de rechange pour matériel informatique](2026-12-12_57-2026-DPLA_426998.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
 | 12/12/2026 14:00 | 23/2026 | [Achat d’un ordinateur portable pour l’Ecole des Sciences de l’Information](2026-12-12_23-2026_425983.md) | ECOLE DES SCIENCES DE L'INFORMATION (ESI) | RABAT |
@@ -24,11 +26,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:10 | 20/BC/2026 | [ACHAT DE PIECES DE RECHANGES AU PROFIT DE LA COMMUNE TIOUT](2026-12-12_20-BC-2026_427415.md) | C.T. TIOUT | MAROC, TAROUDANNT |
 | 12/12/2026 16:30 | 08/FEGN/2026bis | [Achat de fournitures informatiques pour administration](2026-12-12_08-FEGN-2026bis_427343.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 13/12/2026 12:00 | 51/2026 | [Fourniture pour matérielle technique et informatique](2026-12-13_51-2026_427095.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION TANGER | TANGER-ASSILAH |
+| 14/12/2026 09:00 | 238/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_238-2026_426845.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 10:00 | 50/CNESTEN/2026 | [Acquisition de 06 capteurs d'oxygène atmosphériques de type fermé GGO 370 pour afficheurs de type OXY 360 MP (y compris ](2026-12-14_50-CNESTEN-2026_426276.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 14/12/2026 10:00 | 35/2026 | [Achat de fourniture pour matériel informatique.](2026-12-14_35-2026_426329.md) | Commune territorial AGUINANE | TATA |
+| 14/12/2026 10:00 | BC31/2026 | [ACHAT FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_BC31-2026_427847.md) | Gouverneur de la Province de Youssoufia | YOUSSOUFIA |
+| 14/12/2026 10:00 | 63/2026/DPETLOA | [Achat de fournitures informatique pour le service du transport routier relevant de la Direction Provinciale de l'Equipem](2026-12-14_63-2026-DPETLOA_427506.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
 | 14/12/2026 12:00 | 32/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-14_32-2026_427636.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
+| 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
 | 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |

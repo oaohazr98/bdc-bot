@@ -2,10 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 15/BC/2026 | [Conception, impression et fourniture de supports de communication et d’imprimés nécessaires à l’organisation du 1er Cong](2026-12-11_15-BC-2026_425448.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 11/12/2026 13:00 | 13/2026/drfpm | [Achat de fournitures pour matériel technique et informatique pour la Délégation Régionale de la Formation Professionnell](2026-12-11_13-2026-drfpm_425915.md) | DELEGUE REGIONAL DE LA FORMATION PROFESSIONNELLE DU CENTRE SUD MEKNES | MEKNES |
 | 11/12/2026 14:00 | 57/2026 | [FOURNITURE ET IMPRESSION DE BANDEROLES POUR LA DIRECTION REGIONALE GUELMIME OUED NOUN](2026-12-11_57-2026_426002.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 11/12/2026 14:30 | 43/EXP/2026 | [Achat des toners pour le siège de la direction provinciale et les établissements scolaires relevant de la direction prov](2026-12-11_43-EXP-2026_426207.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
@@ -19,5 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 18:00 | 14/DPA/20216 | [Prestations d’Impression destiné à l’Institut Spécialisé des Arts Traditionnels relevant de la Direction Provinciale de ](2026-12-11_14-DPA-20216_426534.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT TETOUAN | TETOUAN |
 | 12/12/2026 19:10 | 82/2026 | [Impression des Supports d'Information et des Supports de Gestion des Activités des Programmes Sanitaires au Profit des E](2026-12-12_82-2026_427774.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:00 | 22.FLAM.2026 | [Prestation d'impression au profit de la Faculté de Langue Arabe Marrakech ( Edition des ouvrages) Veuillez lire attentiv](2026-12-14_22-FLAM-2026_426406.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 14/12/2026 10:00 | 27/2027 | [fourniture pour materiel informatique](2026-12-14_27-2027_426644.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 14/12/2026 10:30 | 25/2026/DPJM | [Achat de produits d'impression Au Profit De La Circonscription Judiciaire De Marrakech.](2026-12-14_25-2026-DPJM_426808.md) | Sous Direction Régionale auprès de la Cour d'Appel Marrakech | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 14/12/2026 11:00 | 23.FLAM.2026 | [Prestation d’impression au profit de la Faculté de Langue Arabe de Marrakech . ( Feuilles d'examens ) Veuillez lire atte](2026-12-14_23-FLAM-2026_426514.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 14/12/2026 12:00 | 12/2026 | [IMPRESSION ET FOURNITURE DE BÂCHES PORTANT DES DOCUMENTS ET SYMBOLES NATIONAUX AU PROFIT DU CONSEIL PROVINCIAL DE YOUSSO](2026-12-14_12-2026_427355.md) | Province de Youssoufia | YOUSSOUFIA |

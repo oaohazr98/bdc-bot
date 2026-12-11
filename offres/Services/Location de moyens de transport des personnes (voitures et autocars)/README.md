@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 12:00 | 77/2026 | [Location de moyen de transport (autocar ou minibus) avec carburant et chauffeur pour les sorties de terrain de l'ENSM (A](2026-12-11_77-2026_425501.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 11/12/2026 14:35 | 79/2026 | [Location de moyen de transport (autocar ou minibus) avec carburant et chauffeur pour les sorties de terrain de l'ENSM (A](2026-12-11_79-2026_426219.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 12/12/2026 16:00 | 144FCT-FSAC/2026 | [location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-12_144FCT-FSAC-2026_427176.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 14/12/2026 08:30 | 95-CRORCS-2026 | [LOCATION DE MOYENS DE TRANSPORT DES PERSONNES AU PROFIT DE CONSEIL REGIONAL ET DES CONSEILS LOCAUX DES OULEMA DE LA REGI](2026-12-14_95-CRORCS-2026_426835.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION CASBLANCA SETTAT | CASABLANCA, BERRECHID |

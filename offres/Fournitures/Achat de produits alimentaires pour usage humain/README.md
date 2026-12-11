@@ -2,14 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 11/12/2026 10:30 | 29/2026 | [Achat des produits alimentaires pour les besoins de la direction provinciale de l’équipement, du transport et de logisti](2026-12-11_29-2026_425350.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
+| 11/12/2026 12:00 | 26/2026/bg | [Achat de produits alimentaires](2026-12-11_26-2026-bg_425603.md) | GOUVERNEUR DE LA PROVINCE DE LARACHE | LARACHE |
+| 11/12/2026 12:00 | 118/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-11_118-2026-ISTAHTT_425556.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
+| 11/12/2026 12:00 | 117/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-11_117-2026-ISTAHTT_425539.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
+| 11/12/2026 12:00 | 116/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-11_116-2026-ISTAHTT_425513.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
+| 11/12/2026 12:00 | 101/2026/PFG/BG | [Achat des denrées alimentaires à usage humain au profit des indigents de la province de Figuig](2026-12-11_101-2026-PFG-BG_425473.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
+| 11/12/2026 12:00 | 27/2026 | [Achat de produits alimentaires pour usage humain](2026-12-11_27-2026_425394.md) | Commune de TIMOULAY | GUELMIM |
 | 11/12/2026 12:40 | 6/2026 | [ACHAT DE PRODUIT ALIMENTAIRE AU PROFIT DE LA DIRECTION DU LIVRE DES BIBLIOTHEQUES ET DES ARCHIVES](2026-12-11_6-2026_425917.md) | DIRECTEUR DU LIVRE , DES BIBLIOTHEQUES ET DES ARCHIVES | MAROC, RABAT |
 | 11/12/2026 14:30 | BC23/2026 | [Achat des produits d'alimentation pour le personnel de l'entretien et déneigement du réseau routier relevant de la DPETL](2026-12-11_BC23-2026_425870.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
 | 11/12/2026 15:00 | BC24/2026 | ❌ [Achat des produits d'alimentation pour le personnel du service eau de la DPETL de Figuig (Province de Figuig).](2026-12-11_BC24-2026_425972.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
+| 11/12/2026 15:00 | 128/FSJESO/2026 | [Achat de produits alimentaires au profit de la FSJESO.](2026-12-11_128-FSJESO-2026_425677.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
+| 11/12/2026 16:00 | 42/2026 | [Achat de produits alimentaires et de boissons au profit de l’Institut National de l’Action Sociale de Tanger](2026-12-11_42-2026_425232.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
 | 11/12/2026 16:30 | 35/2026 | [Achat des produits d’alimentation pour le personnel du SETL de Rhamna 2ème tranche au titre de l’année 2026](2026-12-11_35-2026_426476.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
 | 11/12/2026 17:00 | 38/DRFM/2026 | [EAU, CAFE, THE, ET SUCRE DESTINES AUX RECEPTIONS DE LA DIRECTION REGIONALE DE FES MEKNES](2026-12-11_38-DRFM-2026_426499.md) | DIRECTEUR REGIONAL DES DOUANES DE FES MEKNES | FES |
 | 11/12/2026 19:30 | 69/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-11_69-PLT-2026_426636.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
@@ -25,6 +33,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 45/CRIMS/2026 | [Achat de produits alimentaires pour usage humains pour le Centre Régional d'Investissement Marrakech - Safi](2026-12-14_45-CRIMS-2026_426546.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH |
 | 14/12/2026 12:00 | 30/DTR/2026 | [l’achat de produits alimentaires destinés aux réceptions organisées par la DTR](2026-12-14_30-DTR-2026_427099.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 14/12/2026 12:00 | CMC-FM46/2026 | [Achat d’épicerie destinés à la formation pour la CMC Fès-Meknès](2026-12-14_CMC-FM46-2026_426673.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 14/12/2026 12:00 | 29/2026 | [Achat d'articles de réception pour la FSJES Salé](2026-12-14_29-2026_385993.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES DE SALE | SALE |
 | 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 
 ## Clôturés (1)

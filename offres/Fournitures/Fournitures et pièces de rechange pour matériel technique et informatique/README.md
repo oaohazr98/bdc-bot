@@ -2,15 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (64)
+## ⏳ En cours (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 10:00 | 37/2026 | [Achat des fournitures pour matériels informatique et techniques pour le compte de la délégation régionale des affaires i](2026-12-11_37-2026_425331.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION LAYOUNE-SAKIA A LHAMRA | LAAYOUNE |
-| 11/12/2026 10:00 | 19/2026/DGR | [Achat de fournitures informatiques pour le compte de la Direction Générale des Routes.](2026-12-11_19-2026-DGR_425266.md) | Direction Générale des Routes | RABAT |
-| 11/12/2026 10:00 | 36/2026 | [Achat de fournitures pour matériel informatique pour le compte de l’Arrondissement Hassan](2026-12-11_36-2026_425263.md) | Arrondissement de HASSAN | RABAT |
 | 11/12/2026 12:00 | 101/FSTE-2026 | [Achat de Fourniture Informatique au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachi](2026-12-11_101-FSTE-2026_425798.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 11/12/2026 12:00 | 52-2026 | [Achat de fournitures pour matériel informatique au profit des conservatoires de musique de kenitra et de sidi kacem](2026-12-11_52-2026_425708.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
+| 11/12/2026 12:00 | BC/40/2026 | [Achat de toner pour imprimante multifonction laser monochrome au profit de la Commune de TINGHIR - Province de TINGHIR](2026-12-11_BC-40-2026_425590.md) | COMMUNE DE TINGHIR | TINGHIR |
+| 11/12/2026 12:00 | 30/2026/DRMC | [Fourniture pour l’exploitation des systèmes informatiques pour les Centres provinciaux de la Direction Régionale de la M](2026-12-11_30-2026-DRMC_425525.md) | DIRECTEUR REGIONAL DE LA METEOROLOGIE DU CENTRE AGADIR | AGADIR IDA OU TANANE |
+| 11/12/2026 12:00 | 70-DPJ-R-2026 | [Achat de fourniture informatique pour le compte de la circonscription judiciaire de rabat](2026-12-11_70-DPJ-R-2026_425510.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE RABAT | RABAT, SALE, SKHIRATE-TEMARA, KHEMISSET |
+| 11/12/2026 12:00 | 84/2026 | [Acquisition des toners d'origine](2026-12-11_84-2026_415374.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 11/12/2026 13:15 | 05-2026 | [Acquisition de toners pour imprimantes et photocopieur pour le compte du Service de la Formation Professionnelle de Této](2026-12-11_05-2026_426009.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 11/12/2026 13:30 | 13/2026/DRALSH | [Achat de fournitures pour le matériel informatique de la Direction Régionale de l’Agriculture de Laâyoune Sakia El Hamra](2026-12-11_13-2026-DRALSH_426064.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION LAAYOUNE-SAKYA AL HAMRA | LAAYOUNE, BOUJDOUR, ES-SEMARA |
 | 11/12/2026 14:40 | 28/2026 | [achat de fournitures et pièces de rechange pour matériel technique et informatique au profit de la commune d’Ourtzarh](2026-12-11_28-2026_426224.md) | Commune rurale de OURTZARH | TAOUNATE |
@@ -20,15 +21,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:00 | 29/2026 | [Achat des fournitures pour matériel informatique destiné à la Délégation Préfectorale du Haut Commissariat aux Anciens R](2026-12-11_29-2026_426424.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION CASA | CASABLANCA |
 | 11/12/2026 16:00 | DRFPC/18/2026 | [Achat de fournitures pour matériel technique et informatique pour la Délégation Régionale de la Formation Professionnell](2026-12-11_DRFPC-18-2026_426402.md) | DELEGUE REGIONAL DE LA FORMMATION PROFESSIONNELLE REGION CENTRALE CASA | CASABLANCA |
 | 11/12/2026 16:00 | 62/2026/SGG/IO | [Achat de fourniture pour matériel informatique](2026-12-11_62-2026-SGG-IO_426393.md) | L'IMPRIMERIE OFFICIELLE | MAROC, RABAT |
+| 11/12/2026 16:00 | 17/2026 | [FOURNITURES POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-11_17-2026_426272.md) | Commune rurale de TIZI N'TAKOUCHT | CHTOUKA-AIT BAHA |
 | 11/12/2026 16:20 | 74/2026 | [Achat de Fourniture pour Matériel Informatique pour les tribunaux de la Circonscription Judiciaire de Casablanca.](2026-12-11_74-2026_426452.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA |
 | 11/12/2026 16:45 | PMP-TG-59/2026 | [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-11_PMP-TG-59-2026_426501.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 11/12/2026 17:00 | BC-FIDRR-2026 | [Bon de Commande relatif à l’achat de Fourniture informatique au profit de la direction regionale de l artisanat de Rabat](2026-12-11_BC-FIDRR-2026_426529.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | RABAT |
 | 11/12/2026 17:25 | 21/2026 | [Entretien et réparation du matériel informatique](2026-12-11_21-2026_426580.md) | Directeur Régional de l'Emploi et des Affaires Sociales casa anfa | MAROC, CASABLANCA |
 | 11/12/2026 18:00 | 37/ENCGF/2026 | [Achat de fournitures informatiques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_37-ENCGF-2026_426610.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 11/12/2026 18:00 | CBC/DPMESSA/23-26 | [Achat de fournitures pour le matériel informatique](2026-12-11_CBC-DPMESSA-23-26_426000.md) | DELEGUE DES PECHES MARITIMES D'ESSAOUIRA | ESSAOUIRA |
+| 11/12/2026 18:00 | 109/2026/BG | [ACHAT DE FOURNITURE TELECOMMUNICATION AU PROFIT DU SECRÉTARIAT GÉNÉRAL DE LA PROVINCE DE CHEFCHAOUEN](2026-12-11_109-2026-BG_425354.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 11/12/2026 18:10 | 25/2026 | [Fourniture pour matériel technique et informatique](2026-12-11_25-2026_426624.md) | INSPECTEUR REGIONAL D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 12/12/2026 09:00 | 6/2026 | [Achat de fournitures pour matériel informatique au profit de la Direction Provinciale de l'Emploi et du Dialogue Social ](2026-12-12_6-2026_426590.md) | DIRECTEUR PROVINCIAL DE L'INCLUSION ECONOMIQUE DE LA PETITE ENTREPRISE DE L'EMPLOI ET DES COMPETENCES DE SKHIRAT-TEMARA | SKHIRATE-TEMARA |
 | 12/12/2026 12:00 | 26/2026 | [Achat de fourniture informatique au profit du Service de Transport Routier.](2026-12-12_26-2026_426985.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
+| 12/12/2026 12:00 | 25/2026 | [Achat de fourniture informatique pour la DPETL de Guelmim](2026-12-12_25-2026_426973.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
 | 12/12/2026 12:30 | 16/2026/LAOT | [Achat de fournitures pour l’exploitation pédagogique relevant du Lycée Agricole d’Ouled Teima](2026-12-12_16-2026-LAOT_427025.md) | DIRECTEUR CHARGE DE LA GESTION DES AFFAIRES DU LYCEE AGRICOLE D'OULED TEIMA | TAROUDANNT |
 | 12/12/2026 13:00 | 80/2026 | [Acquisition de fourniture informatique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-12_80-2026_427101.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 12/12/2026 13:20 | 50-2026 | [Achat de fournitures pour le matériel technique et informatique - Préfecture d’Oujda Angad.](2026-12-12_50-2026_427169.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
@@ -42,6 +46,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:00 | 49/2026/CHP/FBS | [Achat de fournitures informatiques.](2026-12-12_49-2026-CHP-FBS_427424.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
 | 12/12/2026 16:30 | 81/2026 | [Achat de diverses fournitures informatiques au profit de l’administration de la Cité Universitaire Marrakech.](2026-12-12_81-2026_427575.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 12/12/2026 17:30 | 46/2026 | [Achat de toners pour imprimantes pour le compte de l’ISMAC](2026-12-12_46-2026_427286.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
+| 12/12/2026 17:30 | 45/2026 | [Achat de fournitures pour matériel technique au profit de l'ISMAC Rabat](2026-12-12_45-2026_386979.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 12/12/2026 18:00 | 52-PT-BG-2026 | [Achat de fourniture informatique pour le compte de la Province de Taounate](2026-12-12_52-PT-BG-2026_427725.md) | GOUVERNEUR DE TAOUNATE | TAOUNATE |
 | 12/12/2026 18:10 | 81/2026 | [Achat de fournitures informatiques au profit de la délégation préfectorale de la santé et de la protection sociale de Ma](2026-12-12_81-2026_427734.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 20:30 | 44/2026 | [ACHAT DE FOURNITURE INFORMATIQUE POUR LA DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE D'AGADI](2026-12-12_44-2026_427805.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
@@ -57,11 +62,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 26/2026 | [Achat de fourniture pour matériel informatiques au profit de la Direction Provinciale de l’Habitat et de la Politique à ](2026-12-14_26-2026_427319.md) | DELEGUE PROVINCIAL DE L'HABITAT-KHENIFRA | KHENIFRA |
 | 14/12/2026 10:00 | 03/2026 | [Fourniture pour matériel technique et informatique.](2026-12-14_03-2026_427061.md) | Commune rurale de ANERGUI | MAROC, AZILAL |
 | 14/12/2026 10:00 | 51/BG/2026 | [Achat de fournitures pour le matériel informatique de la Province d’Al-Hoceima.](2026-12-14_51-BG-2026_426891.md) | GOUVERNEUR DE LA PROVINCE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 14/12/2026 10:00 | 32/2026/AZ | [Achat de fourniture informatique pour le fonctionnement des services de la direction provinciale de l'équipement du tran](2026-12-14_32-2026-AZ_427846.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
 | 14/12/2026 11:00 | 19/2026 | [Achat de toner pour le besoin de la commune Aghbalou Aqorar](2026-12-14_19-2026_427363.md) | COMMUNE AGHBALOU AQORAR | SEFROU |
 | 14/12/2026 11:00 | 70/CCISRSK/2026 | [Achat de fourniture pour le matériel informatique au profit de la Chambre de Commerce d'Industrie et de Services de la R](2026-12-14_70-CCISRSK-2026_427271.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 14/12/2026 12:00 | OFP/DAL/DAG/20/2026 | [Acquisition des fournitures et pièces de rechange pour matériel informatique au profit du siège de l’O.F.P.P.T.](2026-12-14_OFP-DAL-DAG-20-2026_427693.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 14/12/2026 12:00 | 40/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-14_40-2026-CL_427289.md) | Commune urbaine de LARACHE | LARACHE |
 | 14/12/2026 12:00 | BC51DPE/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE DESTINEE A LA DELEGATION DE MINISTERE DE LA SANTE ET PROTECTION SOCIALE ](2026-12-14_BC51DPE-2026_427107.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
+| 14/12/2026 12:00 | 114/2026 | [achat d’écran interactif pour le Centre Hospitalier provincial de Khenifra.](2026-12-14_114-2026_427620.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 | 14/12/2026 13:00 | 27/2026 | [Achat de fournitures Informatiques au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Administration](2026-12-14_27-2026_426784.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 14/12/2026 14:00 | 13/2026 | [Achat de petits outillages et matière d’œuvre de dessin assisté par ordinateur (DAO), destinés à la formation au Complex](2026-12-14_13-2026_427650.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
 | 14/12/2026 14:00 | 18/2026 | [ACHAT DE TONNER POUR MATERIEL INFORMATIQUE RELEVANT DE LA DIRECTION PREFECTORALE DE L HABITAT ET DE LA POLITIQUE DE LA V](2026-12-14_18-2026_427643.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
@@ -71,10 +78,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:30 | 04/CRMS/2026 | [Achat de toners pour la coordination régionale de Marrakech et son annexe de Safi](2026-12-17_04-CRMS-2026_426066.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH |
 | 17/12/2026 11:00 | BCHREY/11/2026 | [ACHATS DE FONGIBLE INFORMATIQUE](2026-12-17_BCHREY-11-2026_427439.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (3)
+## Clôturés (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 10:00 | 37/2026 | [Achat des fournitures pour matériels informatique et techniques pour le compte de la délégation régionale des affaires i](2026-12-11_37-2026_425331.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION LAYOUNE-SAKIA A LHAMRA | LAAYOUNE |
+| 11/12/2026 10:00 | 19/2026/DGR | [Achat de fournitures informatiques pour le compte de la Direction Générale des Routes.](2026-12-11_19-2026-DGR_425266.md) | Direction Générale des Routes | RABAT |
+| 11/12/2026 10:00 | 36/2026 | [Achat de fournitures pour matériel informatique pour le compte de l’Arrondissement Hassan](2026-12-11_36-2026_425263.md) | Arrondissement de HASSAN | RABAT |
 | 10/12/2026 19:00 | 04/2026 | [Achat de Fournitures informatiques (TONER) pour La Conservation Régionale du Patrimoine Culturel de la Région de Rabat S](2026-12-10_04-2026_425338.md) | CONSERVATION REGIONALE DU PATRIMOINE CULTUREL REGION RABAT- SALE-KENITRA | RABAT |
 | 10/12/2026 19:00 | 17/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-10_17-2026_425328.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 10/12/2026 19:00 | 06-2026-SLMC | [Achat de fournitures pour le matériel informatique pour le Service de Logistique et de Matériel de Casablanca.](2026-12-10_06-2026-SLMC_425320.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL CASABLANCA | CASABLANCA |

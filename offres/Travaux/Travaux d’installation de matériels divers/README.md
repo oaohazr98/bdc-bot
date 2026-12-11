@@ -2,12 +2,15 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 09:00 | 64/CUT/2026 | [Travaux d’aménagement et installation des fenêtres et portes en aluminium de la Cité Universitaire de Tétouan.](2026-12-11_64-CUT-2026_425273.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 11/12/2026 12:00 | 29/2026/DRARSK/DIAEA | [TRAVAUX DE FOURNITURE ET D’INSTALLATION D’UN RÉSERVOIR AU NIVEAU DE LA STATION DE DEMINERALISATION PEDAGOGIQUE A L’INSTI](2026-12-11_29-2026-DRARSK-DIAEA_425577.md) | Direction Régionale de l'Agriculture de Rabat - Sale - Kenitra | SALE |
+| 11/12/2026 12:05 | 45/2026/INDH | [FOURNITURE ET POSE DE PROJECTEURS SOLAIRES AU PROFIT DE SIX (06) ETABLISSEMENTS SCOLAIRES EN MILIEU RURAL RELEVANT DES C](2026-12-11_45-2026-INDH_421785.md) | GOUVERNEUR DE LA PREFECTURE D'INEZGANE-AIT-MELLOUL | INEZGANE-AIT MELLOUL |
+| 11/12/2026 12:30 | 108/BG/2026 | ❌ [Travaux de fourniture et d’installation de climatiseurs au niveau des postes de commandement relevant de la Province de ](2026-12-11_108-BG-2026_425651.md) | GOUVERNEUR DE NADOR | NADOR |
 | 11/12/2026 13:00 | 228/26 | [FOURNITURE ET POSE DES CHAUFFE-EAU ELECTRIQUE AUX SERVICES DU CHP DE JERADA](2026-12-11_228-26_425785.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 11/12/2026 14:00 | 62/2026/DPETLOA | [Fourniture et installation d’un fax Brother et un switch pour le standard téléphonique IP et le réseau local du bâtiment](2026-12-11_62-2026-DPETLOA_425712.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
 | 11/12/2026 15:30 | 23/2026 | [Installation d’une enseigne bilingue.](2026-12-11_23-2026_426250.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 15:30 | 19/2026 | [entretien d’éclairages publics.](2026-12-11_19-2026_426133.md) | Commune AIT AADEL | AL HAOUZ |
 | 11/12/2026 16:00 | AA_BC_60_2026ACAD | [INSTALLATION DES PLAQUES SOLAIRES POUR L’UNITE SCOLAIRTE OULED KARI SECTEUR SCOLAIRE OULED MAAMAR COMMUNE TIOULI RELEVAN](2026-12-11_AA_BC_60_2026ACAD_426237.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
@@ -24,6 +27,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 12/12/2026 14:00 | 16-2026 | [Travaux d'installations des panneaux signalétiques aux établissements relevant de la direction de la jeunesse et de la c](2026-12-12_16-2026_427141.md) | DELEGUE PREFECTORAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS- PREFECTURE D'ALFIDA-MERS SULTAN | CASABLANCA |
 | 12/12/2026 15:00 | 69/2026 | [FOURNITURE, INSTALLATION ET MISE EN SERVICE DES CLIMATISEURS AU PROFILS DES MAISONS DES JEUNES (Bouznika/Benslimane) rel](2026-12-12_69-2026_427388.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 12/12/2026 15:00 | 106/2026/INDH/PFG | [Travaux de Fourniture et pose d'un grillage de protection aux différents points d'eau à la province de Figuig.](2026-12-12_106-2026-INDH-PFG_427172.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
+| 12/12/2026 16:00 | 35/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETLE de TAOURIRT (PROVINCE DE TAOURIRT)](2026-12-12_35-TA-BC-2026_427297.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 12/12/2026 19:00 | 63/2026 | [Fourniture et pose des climatiseurs et des caméras de vidéosurveillance pour les établissements de la jeunesse à Fès rel](2026-12-12_63-2026_427745.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
 | 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
@@ -37,10 +41,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
 
-## Clôturés (1)
+## Clôturés (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 10:00 | 64/2026 | [Travaux d’installation de matériel pour pose et renforcement des balises de signalisation des virages pour les routes su](2026-12-11_64-2026_425476.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
+| 11/12/2026 09:00 | 64/CUT/2026 | [Travaux d’aménagement et installation des fenêtres et portes en aluminium de la Cité Universitaire de Tétouan.](2026-12-11_64-CUT-2026_425273.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 10/12/2026 16:35 | 20/2026 | [Acquisition, installation et mise en service d’un système de vidéo sur veillance pour la délégation des pêches maritime ](2026-12-10_20-2026_425269.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |

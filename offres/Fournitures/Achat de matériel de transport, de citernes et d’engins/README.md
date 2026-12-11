@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:00 | 76/2026/SAD/GSTTTA | [Achat de véhicule de fonction pour les besoins du Groupement Sanitaire Territorial Tanger – Tétouan – Al Hoceima.](2026-12-11_76-2026-SAD-GSTTTA_426325.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 11/12/2026 16:30 | 26/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_26-2026_426486.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 11/12/2026 16:30 | 25/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_25-2026_426445.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 12/12/2026 14:00 | 43/2026 | [Achat de Balayeuse Autoportée, destinée à la Délégation Préfectorale de la Promotion Nationale de Rabat;](2026-12-12_43-2026_424946.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 14/12/2026 09:00 | 28/2026 | [Acquisition de Véhicule de service](2026-12-14_28-2026_427589.md) | Commune rurale de OULAD BOUGHADI | KHOURIBGA |
 | 14/12/2026 10:00 | 27/0.M/2026 | [ACQUISITION D'UNE AMBULANCE POUR LA COMMUNE OULED M’RAH](2026-12-14_27-0-M-2026_427761.md) | Commune urbaine de OULAD M'RAH | SETTAT |
 | 14/12/2026 10:00 | 11/CPTT/2026 | [Achat de voiture de service au profit de la perception communal à Tan-Tan.](2026-12-14_11-CPTT-2026_427183.md) | Province de TAN-TAN | TAN-TAN |
