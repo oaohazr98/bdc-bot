@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -50,8 +50,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:30 | 45/2026/INRH/CRC | [Fourniture et installation de SMART-TV pour un usage professionnel efficace et durable : Salle de réunion du CR de l’INR](2026-12-14_45-2026-INRH-CRC_427568.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 14/12/2026 18:30 | 79/2026/MIC | [Achat de matériel audiovisuel](2026-12-14_79-2026-MIC_429514.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 14/12/2026 18:30 | 70/2026 | [ACHAT DE MATERIEL DE MUSIC AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-14_70-2026_429512.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 14/12/2026 21:00 | 4/2026 | [Achat d'un téléviseur au profit de la direction régionale de l’énergie et des mines de tanger](2026-12-14_4-2026_429551.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH |
 | 15/12/2026 08:30 | BC-FC-03-ISSS-2026 | [Achat de matériel audiovisuel pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-03-ISSS-2026_429396.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 09:00 | 342FSTM/2026 | [Achat de matériel audiovisuel](2026-12-15_342FSTM-2026_428074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 15/12/2026 09:00 | 31/2026 | [Achat des projecteurs solaires pour siège de la Direction provinciale de la jeunesse de Berrechid](2026-12-15_31-2026_429595.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 10:00 | 15/2026/SVOP | [Fourniture, installation et mise en service des équipements en matériel audio-visuel pour la salle de réunions de siège ](2026-12-15_15-2026-SVOP_428028.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 10:00 | 59/2026 | [ÉQUIPEMENT DES VOIES PUBLIQUES ET BATIMENTS ADMINISTRATIFS COMMUNALE PAR DES CAMERAS DE SURVEILLANCE A LA COMMUNE EL GUE](2026-12-15_59-2026_427087.md) | Commune urbaine de EL GUERDANE | TAROUDANNT |
 | 15/12/2026 10:00 | 38-2026 | [Achat de materiel audio visuel pour l’equipement des etablissements de la jeunesse relevant de la Direction Provinciale ](2026-12-15_38-2026_429457.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |

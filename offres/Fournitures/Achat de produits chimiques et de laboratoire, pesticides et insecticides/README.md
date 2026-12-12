@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -32,7 +32,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 20/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-14_20-FONC-2026-ENSC_427455.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
 | 14/12/2026 12:00 | 13/2026 | [Achats des pesticides et insecticides](2026-12-14_13-2026_429236.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
 | 14/12/2026 14:00 | BC-243-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-243-ISSS-2026_428241.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 14/12/2026 14:00 | BC-240-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-240-ISSS-2026_428184.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 14/12/2026 14:00 | BC-239-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-239-ISSS-2026_428171.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 16:00 | 70/2026 | [ACHAT DE RATICIDES DESTINE AU SERVICE DE SANTE ET ENVIRONNEMENT RELEVANT DE LA DELEGATION DE SANTE ET DE LA PROTECTION S](2026-12-14_70-2026_429431.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
+| 14/12/2026 22:00 | 61/2026 | [Achat de de produits chimiques pour le fonctionnement du laboratoire de simulation et les salles des travaux pratiques r](2026-12-14_61-2026_429580.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | MEKNES |
 | 15/12/2026 10:00 | 045/2026 | [Achat de produits chimiques de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l](2026-12-15_045-2026_429463.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 12:00 | BC-222-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-222-ISSS-2026_427144.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 12:00 | BC-238-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-238-ISSS-2026_427194.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |

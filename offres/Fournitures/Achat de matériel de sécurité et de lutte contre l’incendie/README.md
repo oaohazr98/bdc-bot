@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:00 | 24/2026 | [Achat de petit matériel.](2026-12-14_24-2026_426960.md) | Collectivité Territoriale de ZOUADA | LARACHE |
 | 14/12/2026 14:00 | 48/be/2026 | [ACHAT DE PETIT MATÉRIEL DE LUTTE CONTRE L'INCENDIE AU PROFIT DE LA COMMUNE TAKATE.](2026-12-14_48-be-2026_424782.md) | Commune TAKATE | ESSAOUIRA |
 | 14/12/2026 19:00 | 107/2026/BG/PACA | [Achat d'extincteurs](2026-12-14_107-2026-BG-PACA_429494.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 14/12/2026 23:00 | 103/2026 | [ENTRETIEN ET LA REPARATION DES INSTALLATIONS DU SYSTEME DE PROTECTION CONTRE L''INCENDIE AU NIVEAU DES DIVERSES FORMATIO](2026-12-14_103-2026_429548.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 15/12/2026 13:30 | 30-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-15_30-2026_427941.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 
 ## Clôturés (1)

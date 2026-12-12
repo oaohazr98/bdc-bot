@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -40,7 +40,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |
 | 14/12/2026 16:00 | 56/2026/ISPITSRABAT | [Achat d’articles de sport au profit des membres de l’association des étudiants de l’ISPITS Rabat.](2026-12-14_56-2026-ISPITSRABAT_429329.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 14/12/2026 19:30 | 25/2026 | [Achat d'habillement pour les agents de la commune](2026-12-14_25-2026_419826.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |
+| 14/12/2026 20:35 | 10/2026 | [Achat d’ habillements au profit des agents y ayant droit de la commune](2026-12-14_10-2026_429547.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 14/12/2026 21:00 | 44/CRO-DOE/202 | [Achat de packs de naissance au profit des bénéficiaires d'une action sociale organisée par les Conseils des Oulémas de l](2026-12-14_44-CRO-DOE-202_429542.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 22:00 | 05/ABTOM/2026 | [Achat des habillements aux profits des personnels du barrage Targa ou Madi dans la province de Guercif.](2026-12-14_05-ABTOM-2026_429560.md) | Chef d'Aménagement du Barrage Targa Oumadi | GUERCIF |
 | 15/12/2026 08:00 | DA38/CRO-DOE/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° 38/CRO-DOE/2026 relatif à l’Achat de packs de naissance a](2026-12-15_DA38-CRO-DOE-2026_429537.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 15/12/2026 10:00 | CMC-FM50/2026 | [Achat des blouses pour les stagiaires de la Cité des Métiers et des Compétences Fès-Meknès.](2026-12-15_CMC-FM50-2026_428753.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 15/12/2026 10:00 | 14/2026 | [Achat de tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane](2026-12-15_14-2026_428676.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |

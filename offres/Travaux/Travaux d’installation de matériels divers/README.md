@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -44,6 +44,9 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 14/12/2026 16:00 | 20/2026 | [Travaux d’installation de matériels divers ( matériel technique des ateliers de l’ISAT de Dakhla ,matériel et équipement](2026-12-14_20-2026_427781.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 20:00 | 255/2026DMSPSNADOR | [Travaux d’installation d'un système de distribution des tickets numérotés.](2026-12-14_255-2026DMSPSNADOR_429529.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
+| 14/12/2026 21:00 | 5/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-14_5-2026_429557.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
+| 14/12/2026 22:40 | 108/2026/PFG/BG | [Acquisition et installation des climatiseur au seing du siege de la province de figuig à bouarfa](2026-12-14_108-2026-PFG-BG_429594.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
+| 15/12/2026 09:30 | 45/FES/2026 | [Travaux de fourniture et de pose de la signalétique « Ministère de l’Équipement, de l’Eau et des Forêts en arabe et en f](2026-12-15_45-FES-2026_429583.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES | FES |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 05/2026 | [Maintenance des imprimantes et du réseau informatique au profit de la Direction Provinciale de l'Agriculture de Berrechi](2026-12-14_05-2026_428393.md) | DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID | BERRECHID |
 | 14/12/2026 12:00 | 18/12/FOC/26 | [Achat de l'entretien du matériel informatique](2026-12-14_18-12-FOC-26_429238.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 15/12/2026 10:00 | 21/2026 | [Entretien et réparation du matériel informatique pour le Service de la Formation Professionnelle de Khouribga.](2026-12-15_21-2026_429154.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
+| 15/12/2026 10:00 | 33/2026 | [ENTRETIEN DES MATERIEL TECHNIQUES ET INFORMATIQUE DES SERVICES DE LA COMMUNE SIDI GHANEM](2026-12-15_33-2026_429553.md) | Commune rurale de SIDI GHANEM | REHAMNA |
+| 15/12/2026 11:30 | 12INV2026 | [Maintenance préventive et corrective des dispositifs de vidéo projection des établissements scolaires pionniers relevant](2026-12-15_12INV2026_428465.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |

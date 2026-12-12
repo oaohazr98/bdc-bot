@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (326)
+## ⏳ En cours (328)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 23:30 | 44/2026/CQA-SAT | [Achat de matériel informatique et de logiciels.](2026-12-12_44-2026-CQA-SAT_427853.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, 900 m route vers Souk El Had Ouled Jelloul, Sidi Allal Tazi, Kénitra (livraison franco au centre) |
-| 12/12/2026 23:55 | 2-1/2/12/INV/2026 | [Achat de matériel informatique dans la cadre de Encouragement de la recherche scientifique et de l'Innovation-Edition 20](2026-12-12_2-1-2-12-INV-2026_427875.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 13/12/2026 12:00 | 043/2026 | [Acquisition d’un logiciel de contrôle d’accès pour les tourniquets de la Bibliothèque universitaire Mohammed Sekkat.](2026-12-13_043-2026_427821.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 13/12/2026 12:00 | 15/DRFPO/2026 | [Achat de matériel informatique pour la Délégation Régionale de la Formation Professionnelle de la Région de l'Oriental d](2026-12-13_15-DRFPO-2026_428170.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
 | 13/12/2026 12:00 | 07/2026/BG/PACA | [Achat de matériel informatique dans le cadre des dépenses afférentes à la mise en oeuvre de l’INDH, axe relatif à la con](2026-12-13_07-2026-BG-PACA_428146.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
@@ -286,6 +284,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:30 | 54/DRC/2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DE L’INSTITUT NATIONAL DES BEAUX-ARTS ANNEXE DE RABAT RELEVANT DE LA DIRECTION ](2026-12-14_54-DRC-2026_429437.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 14/12/2026 16:30 | 104/2026/BG/PACA | [Achat d’imprimante multifonction au profit des Postes de Commandement de la Préfecture d’Arrondissements de Casablanca-A](2026-12-14_104-2026-BG-PACA_429421.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 14/12/2026 20:15 | 9/2026 | [Achat de matériel informatique au profit de l’Administration de la commune](2026-12-14_9-2026_429539.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
+| 14/12/2026 21:30 | 18/2026 | [Achat de matériel informatique pour les établissements de la jeunesse relevant de la direction de la jeunesse et de la c](2026-12-14_18-2026_429552.md) | DELEGUE PREFECTORAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS- PREFECTURE D'ALFIDA-MERS SULTAN | CASABLANCA |
+| 14/12/2026 23:00 | 67/2026 | [Achat de télécopieurs Fax et d’une imprimante au profit de la Délégation Provinciale du Ministère de la Santé et de la P](2026-12-14_67-2026_429597.md) | DELEGATION PROVINCIALE DU MINISTERE DE LA SANTE DE YOUSSOUFIA | YOUSSOUFIA |
+| 14/12/2026 23:05 | SO/BDC_25/2026 | [ACHAT DE BUSES EN PVC. POUR RENFORCEMENT RESEAUX D’EAUX, AU DOUAR AIT WACHAOU, COMMUNE DE SIDI OUAAZIZ..](2026-12-14_SO-BDC_25-2026_429599.md) | Commune rurale de SIDI OUAZIZ | TAROUDANNT |
 | 15/12/2026 09:00 | 97/2026/CRRATNG | [Acquisition de matériel informatique pour projet AIEA Irradiation](2026-12-15_97-2026-CRRATNG_427495.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 09:00 | 156/2026 | [Achat de matériels informatiques pour les porteurs de projet (SMART EDU+ AgriVision) • Le BC ne sera attribué au prestat](2026-12-15_156-2026_429281.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
 | 15/12/2026 10:00 | 34/2026/BC | [ACHAT DES BACS À ORDURES AU PROFIT DE LA COMMUNE DE MIRLEFT, PROVINCE DE SIDI IFNI.](2026-12-15_34-2026-BC_427591.md) | Commune de MIRLEFT | SIDI IFNI |
@@ -300,6 +301,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 21/2026 | [Acquisition du matériel technique pour collecte et ramassage des chiens errants](2026-12-15_21-2026_426633.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 15/12/2026 10:00 | 12/2026 | [Fourniture et livraison de citernes en acier inoxydable de 2 000 L et de 3 000 L destinées au stockage de l’huile d’oliv](2026-12-15_12-2026_428999.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 15/12/2026 10:00 | 02/2026 | [Achat de deux PC portables avec cartables et souris.](2026-12-15_02-2026_429472.md) | Arrondissement SIDI MOUMEN | CASABLANCA |
+| 15/12/2026 10:00 | 11INV2026 | [Achat de matériel informatique au profit de la direction provinciale et les établissements scolaires relevant de la dire](2026-12-15_11INV2026_428440.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 15/12/2026 10:30 | 70/ONSSA/DRFM/2026 | [Acquisition de cachets techniques d’estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-15_70-ONSSA-DRFM-2026_428594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 15/12/2026 11:00 | 62/2026/CM | [Achat de Matériels techniques à la Commune de Missour.](2026-12-15_62-2026-CM_427947.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 15/12/2026 11:00 | 16/2026 | [Achat de matériel informatique pour le compte de la Direction Régionale de l'Agriculture de Casablanca Settat](2026-12-15_16-2026_427257.md) | DIRECTION REGIONALE D'AGRICULTURE DE LA REGION CASABLANCA-SETTAT | EL JADIDA |
@@ -333,10 +335,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 32/2026 | [Fournitures pour matériel technique et informatique](2026-12-18_32-2026_427997.md) | Commune rurale de BITIT | EL-HAJEB |
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
 
-## Clôturés (213)
+## Clôturés (215)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 23:55 | 2-1/2/12/INV/2026 | [Achat de matériel informatique dans la cadre de Encouragement de la recherche scientifique et de l'Innovation-Edition 20](2026-12-12_2-1-2-12-INV-2026_427875.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 12/12/2026 23:30 | 44/2026/CQA-SAT | [Achat de matériel informatique et de logiciels.](2026-12-12_44-2026-CQA-SAT_427853.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, 900 m route vers Souk El Had Ouled Jelloul, Sidi Allal Tazi, Kénitra (livraison franco au centre) |
 | 12/12/2026 21:00 | 27/2026 | [Achat de matériel informatique pour le compte de la Délégation des Pêches Maritime de Laâyoune.](2026-12-12_27-2026_427802.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 21:00 | 44/2026 | [Acquisition d’ordinateurs de montage au profit de l'ISMAC](2026-12-12_44-2026_386842.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 12/12/2026 20:00 | PMP-TG-62/2026 | [Acquisition des équipements techniques de la police des carrières de la DPETL de Tanger.](2026-12-12_PMP-TG-62-2026_427785.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
@@ -435,5 +439,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:30 | 41/2026/DGH | [Acquisition de licences des logiciels Adobe d’une durée d’exploitation de 12 mois au profit de la Direction Générale de ](2026-12-11_41-2026-DGH_426502.md) | DIRECTION GENERALE DE L'HYDRAULIQUE | RABAT |
 | 11/12/2026 16:30 | 145/2026 | [Achat de matériel informatique pour les besoins de la division de l’action sociale de la province de Benslimane.](2026-12-11_145-2026_426496.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 11/12/2026 16:30 | 99/ISITT/2026 | [Achat de matériel informatique pour le compte de l’ISITT.](2026-12-11_99-ISITT-2026_426488.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
-| 11/12/2026 16:30 | BC22/2026/DPA/IFRANE | [ACHAT ET FOURNITURE DU MATERIEL DE LABORATOIRE AU PROFIT DE LA COOPERATIVE AL BARAKA, DANS LE CADRE DU PROGRAMME DE REVI](2026-12-11_BC22-2026-DPA-IFRANE_426487.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE IFRANE | IFRANE |
-| 11/12/2026 16:30 | 67/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE AU PROFIT DE LA DIRECTION REGIONALE DE L 'ARTISANAT A AGADIR](2026-12-11_67-2026_426473.md) | DELEGUE DE L'ARTISANAT AGADIR-IDA OU TANANE | AGADIR IDA OU TANANE |

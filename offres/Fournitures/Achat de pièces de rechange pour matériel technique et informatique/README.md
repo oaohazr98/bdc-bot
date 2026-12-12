@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:00 | 20/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_20-2026_429118.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 14/12/2026 15:00 | 31/FNC/2026 | [Achat de fournitures informatique pour le compte de l' ENCG- DAKHLA](2026-12-14_31-FNC-2026_429389.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 14/12/2026 17:30 | 25/2026 | [Achat de fourniture informatique](2026-12-14_25-2026_429489.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
+| 14/12/2026 20:55 | 11/2026 | [Fourniture pour matériel technique et informatique](2026-12-14_11-2026_429556.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |

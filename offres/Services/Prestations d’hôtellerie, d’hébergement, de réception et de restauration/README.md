@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (108)
+## ⏳ En cours (113)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 22:45 | 08/DPDJY/2026 | [COMPLÉMENT DE RESTAURATION COLLECTIVE POUR L’ORGANISATION DE LA FORMATION « ADMINISTRATION ASSOCIATIVE » AUX PROFITS DES](2026-12-12_08-DPDJY-2026_427842.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 13/12/2026 12:00 | 17/2026/DPJK | [frais de restauration collective de la journée d’evaluation déstiné aux encadreurs du programme assass et l’administrati](2026-12-13_17-2026-DPJK_427267.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A KHOURIBGA | MAROC, KHOURIBGA |
 | 13/12/2026 12:00 | 4/FNC/2026 | [Frais de restauration des invités de la faculté des Sciences Humaines et Sociales de Taroudant.](2026-12-13_4-FNC-2026_428205.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 13/12/2026 12:00 | 169/2026 | [Frais de restauration des jurys dans le cadre du concours de recrutement des maîtres de conférences le 14/12/2026 à la F](2026-12-13_169-2026_427969.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
@@ -103,6 +102,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 17:40 | 50/2026 | [Réalisation des prestations de restauration collective au profit des nouvelles arrivées au centre de protection de l’enf](2026-12-14_50-2026_429495.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 14/12/2026 18:30 | 46/2026 | [La préparation et la distribution des repas aux malades et au personnel de garde du Centre Hospitalier Régional Oued Edd](2026-12-14_46-2026_429502.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 19:00 | 26/2026 | [Prestation de Restauration collective destinée au programme ASSASE aux seins des établissements de la jeunesse relevant ](2026-12-14_26-2026_429516.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
+| 14/12/2026 21:00 | 46/CRO-DOE/2026 | [La réalisation des prestations de restauration et de réception en l'honneur des participants et invités aux colloques sc](2026-12-14_46-CRO-DOE-2026_429559.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 21:00 | 26/2026 | [Prestation de réception à l'occasion de la célébration de la cérémonie de mémoire d’inauguration de l’école Royale Fores](2026-12-14_26-2026_429549.md) | DIRECTEUR DE L'INSTITUT ROYAL DES TECHNICIENS SPECIALISES DES EAUX ET FORETS DE SALE | SALE |
+| 14/12/2026 22:00 | 50/CRO-DOE/2026 | [Prestations de services relatives à l'hébergement, la restauration des participants aux colloques scientifiques organisé](2026-12-14_50-CRO-DOE-2026_429582.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 22:00 | 49/CRO-DOE/2026 | [La réalisation des prestations de réception en l'honneur des encadrants et participant aux actions sociales organiser pa](2026-12-14_49-CRO-DOE-2026_429576.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 23:00 | 71/2026 | [Prestation de restauration collective pour L’organisation de la formation ASAS aux profits des 10 maisons de jeunes rele](2026-12-14_71-2026_429532.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
+| 15/12/2026 08:30 | 22/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION](2026-12-15_22-2026_429564.md) | Commune de ECHATEA EL ABIED | GUELMIM |
 | 15/12/2026 10:00 | 68/2026/DPETLOA | [Organisation d’une réception à l’occasion des sessions de formation au profit du personnel de la DPETLE d’Oujda-Angad](2026-12-15_68-2026-DPETLOA_429062.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
 | 15/12/2026 10:00 | 68/LAB/2025 | [Prestation de restauration pour le colloque du 19/12/2026](2026-12-15_68-LAB-2025_429205.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 15/12/2026 10:00 | 158/2026 | [Prestation de restauration Pause-café (matin ; après-midi) et déjeuner avec service à l’occasion de l’organisation par l](2026-12-15_158-2026_429536.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
@@ -115,10 +120,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 141/2026/FSO | [Réservation de chambres singles pour la Faculté des Sciences d'Oujda](2026-12-16_141-2026-FSO_428061.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 11:00 | 25/2026 | [Restauration et réception à la commune de Bitit .](2026-12-16_25-2026_427268.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (78)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 22:45 | 08/DPDJY/2026 | [COMPLÉMENT DE RESTAURATION COLLECTIVE POUR L’ORGANISATION DE LA FORMATION « ADMINISTRATION ASSOCIATIVE » AUX PROFITS DES](2026-12-12_08-DPDJY-2026_427842.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 12/12/2026 20:00 | 112-2026-BG | [FRAIS DE RECEPTION POUR L’ORGANISATION DE SESSIONS DE FORMATION CONTINUE AU PROFIT DU PERSONNEL DE LA PROVINCE DE CHEFCH](2026-12-12_112-2026-BG_427689.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 18:30 | 98/FSTM/2026 | [Restauration dans le cadre de l’organisation de séminaires dans le cadre du Projet STELLAR (VLIR-UOS) 1ère tranche](2026-12-12_98-FSTM-2026_427736.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 12/12/2026 18:00 | 17/2026 | [Prestations de restauration collective destinée au programme de formation ASSASS et l’Administration Associative au sein](2026-12-12_17-2026_427678.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SETTAT | SETTAT |

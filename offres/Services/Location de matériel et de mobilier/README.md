@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 45/2026 | [LOCATION D’ENGINS](2026-12-14_45-2026_428412.md) | C.T. LAMNIZLA | TAROUDANNT |
 | 14/12/2026 15:00 | 47/2026 | [Location du matériel informatique et logiciel pour le compte du Ministère de l’Intelligence Artificielle, de la Transfor](2026-12-14_47-2026_429376.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
 | 14/12/2026 21:15 | 02/12/FNC/2026 | [Location de Matériels et de mobilier dans le cadre du FORUM ENSIASD-Entreprise prévue le 18-12-2026 au profit de l’ENSIA](2026-12-14_02-12-FNC-2026_429128.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 14/12/2026 21:30 | 27/2026 | [Location de matériel et mobilier à l'occasion d’organisation d'une manifestation agricole à l’Institut Royal des Technic](2026-12-14_27-2026_429563.md) | DIRECTEUR DE L'INSTITUT ROYAL DES TECHNICIENS SPECIALISES DES EAUX ET FORETS DE SALE | SALE |
 | 15/12/2026 10:00 | 102/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra](2026-12-15_102-2026_426096.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 16/12/2026 12:00 | 87/2026 | [Location de photocopieurs et imprimantes pour la polyclinique CNSS Oujda (du 01/01/2027 au 31/12/2027)](2026-12-16_87-2026_425893.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 

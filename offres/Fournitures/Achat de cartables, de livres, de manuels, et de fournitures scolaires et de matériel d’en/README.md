@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 23/DPJT/2026 | [Achat de fournitures scolaires destinées aux ateliers éducatifs de la direction provinciale du ministère délégué auprès ](2026-12-14_23-DPJT-2026_428806.md) | DIRECETEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS A TARFAYA | TARFAYA |
 | 14/12/2026 12:15 | 135/2026 | [projet centre d’enseignement de la langue anglaise au profit de l’Auto Entrepreneur AQERTIT ADIL.](2026-12-14_135-2026_429279.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 15:00 | CRE05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Coiffure Destin](2026-12-14_CRE05-2026_429185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 14/12/2026 21:00 | 45/CRO-DOE/2026 | [Achat de livres au profit des participants et invités au colloque scientifique organisées par Conseil Local des Oulémas ](2026-12-14_45-CRO-DOE-2026_429546.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 21:25 | 2-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-14_2-1-12-12-INV-2026_429567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |

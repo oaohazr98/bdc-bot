@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 66/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-14_66-2026_428431.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 14/12/2026 12:00 | OFPPT/DRFM/CFPRI/N10/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-14_OFPPT-DRFM-CFPRI-N10-2026_428310.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
 | 15/12/2026 12:00 | CMC-FM47/2026 | [Achat de matières premières pour laboratoire et enseignement pour le Pôle Artisanat de la CMC Fès-Meknès](2026-12-15_CMC-FM47-2026_427041.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 

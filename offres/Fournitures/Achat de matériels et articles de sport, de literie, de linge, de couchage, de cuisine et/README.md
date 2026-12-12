@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (56)
+## ⏳ En cours (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -56,11 +56,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:30 | BC/59/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-14_BC-59-2026-CH_429465.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 15/12/2026 09:00 | 22/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation professionnelle indus](2026-12-15_22-2026_428056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 15/12/2026 09:00 | 30/2026 | [ACHAT DE MACHINE A LAVER POUR LE FOYER FEMININ BERRCHIDE RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE BERRCHID](2026-12-15_30-2026_429587.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 10:00 | 40/2026/ITA-MBK | [ACHAT DE MATERIEL DE CUISINE](2026-12-15_40-2026-ITA-MBK_429534.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |
 | 15/12/2026 10:00 | 24/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-15_24-2026_429530.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
 | 15/12/2026 12:00 | AVISN46/2026 | [achat de matériel de cuisine au compte de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.](2026-12-15_AVISN46-2026_428291.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 15:25 | 84/DPB/2026 | [Achat de mobilier d'internat au profit des internes des écoles communautaires et des établissements collégiaux relevant ](2026-12-15_84-DPB-2026_429538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
+| 15/12/2026 15:30 | 86/DPB/2026 | [Achat de deux (02) réfrigérateurs double porte grand volume (500 à 550 Litres) au profit des cantines scolaires des étab](2026-12-15_86-DPB-2026_429555.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
 ## Clôturés (43)

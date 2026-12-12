@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (132)
+## ⏳ En cours (135)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 22:00 | BC168/2026ISADAC | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire au profit de l’I](2026-12-12_BC168-2026ISADAC_427828.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 13/12/2026 10:00 | 47/2026/CQA-SAT | [Achat de diverses fournitures de quincaillerie, de droguerie, de boiserie et d'électricité.](2026-12-13_47-2026-CQA-SAT_427872.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, 900 m route vers Souk El Had Ouled Jelloul, Sidi Allal Tazi, Kénitra (livraison et pose au centre) |
 | 13/12/2026 12:00 | 37/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AFOULKI DOUAR TAMALOUKT](2026-12-13_37-2026_427871.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 13/12/2026 12:00 | 214/2026 | [Fournitures Eléctriques](2026-12-13_214-2026_428102.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
@@ -116,6 +115,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:30 | 43/2026 | [ACHAT DE PLOMBERIE SANITAIRE.](2026-12-14_43-2026_429352.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:00 | 44/2026 | [Achat de fournitures électriques, électroniques et techniques](2026-12-14_44-2026_429358.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:35 | 63/2026/BG | [Achat de petits outillages au profit de la délégation de la Promotion Nationale de la Préfecture de Casablanca](2026-12-14_63-2026-BG_429490.md) | WALI DE LA REGION DU GRAND CASABLANCA ET GOUVERNEUR DE LA PREFECTURE CASA ANFA | CASABLANCA |
+| 15/12/2026 08:00 | 16/2026 | [Achat de petit outillage et petit matériel au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_16-2026_429590.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 15/12/2026 08:00 | 15/2026 | [Achat de fournitures de plomberie et articles sanitaires au profit de l'École Supérieure de Technologie de Tétouan (ESTT](2026-12-15_15-2026_429586.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 15/12/2026 08:00 | 14/2026 | [Achat de fournitures électriques au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_14-2026_429585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 15/12/2026 09:00 | 08/2026-CFP-MOHAMMEDIA1 | [Achat de matière d’œuvre, petit outillage et didactique, pour les filières du secteur génie électrique destinés à la For](2026-12-15_08-2026-CFP-MOHAMMEDIA1_426857.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 1 | MAROC, MOHAMMADIA |
 | 15/12/2026 09:30 | 98/2026/CRRATNG | [Acquisition de fournitures diverses pour projet AIEA Irradiation](2026-12-15_98-2026-CRRATNG_427496.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 251/2026 | [Achat et livraison du matériel de quincaillerie et d’outillage technique pour les besoins du service informatique](2026-12-15_251-2026_425519.md) | FONDATION NATIONALE DES MUSEES | RABAT, SALE, CASABLANCA, MARRAKECH |
@@ -129,6 +131,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 19/2026 | [ACHAT DES POUBELLES A DECHETS DE 360L AU PROFIT DE LA COMMUNE AIT OURIBEL](2026-12-15_19-2026_427102.md) | Commune rurale de AIT OURIBEL | MAROC, KHEMISSET |
 | 15/12/2026 12:00 | 21/2026 | [ACHAT DE PEINTURE POUR LA COMMUNE MZOUDA.](2026-12-15_21-2026_429013.md) | Commune M'ZOUDA | CHICHAOUA |
 | 15/12/2026 12:00 | 64/2026/CM | [Achat de petit outillages destinés pour peinture à la Commune de Missour Province de Boulemane.](2026-12-15_64-2026-CM_429414.md) | Commune urbaine de MISSOUR | BOULEMANE |
+| 15/12/2026 13:00 | 048/2026 | [Achat d’articles de quincaillerie et de droguerie pour les travaux d’atelier au profit de la Cité de l’Innovation et du ](2026-12-15_048-2026_429558.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 14:00 | 27/2026 | [ACHAT DU MATERIEL D'ENTRETIEN DES POINTS D'EAU.](2026-12-15_27-2026_429155.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 16/12/2026 11:30 | 26JZN0079 | [ACHAT DE FOURNITURES ELECTRIQUES](2026-12-16_26JZN0079_428816.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 16/12/2026 12:00 | 91/FE/2026 | [Fourniture et pose de projecteurs solaires LED au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-](2026-12-16_91-FE-2026_428642.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
@@ -139,10 +142,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 07/2026 | [Achat de tube U-PVC et de moteurs des pompes immergées pour l'entretien des points d'eau.](2026-12-17_07-2026_429165.md) | Commune ERRAFIAYA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
 
-## Clôturés (74)
+## Clôturés (75)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 22:00 | BC168/2026ISADAC | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire au profit de l’I](2026-12-12_BC168-2026ISADAC_427828.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 12/12/2026 20:30 | PMP-TG-63/2026 | [Complément de la Fourniture d'outillage nécessaire pour l'entretien du réseau routier de la Direction Provinciale de l’E](2026-12-12_PMP-TG-63-2026_427801.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 12/12/2026 20:00 | BC166/2026ISADAC | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire au profit de l’I](2026-12-12_BC166-2026ISADAC_427766.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 12/12/2026 18:00 | 43/2026 | [ACHAT DE FOURNITURE ÉLECTRIQUE DESTINÉE A L’ENTRETIEN COURANT DU RÉSEAU ÉLECTRIQUE ( LES TRAVAUX SERONT RÉALISES PAR L’É](2026-12-12_43-2026_426848.md) | C.T. LAMNIZLA | TAROUDANNT |

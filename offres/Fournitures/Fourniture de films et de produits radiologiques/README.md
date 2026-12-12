@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 13/12/2026 14:00 | 99/2026/GST | [Achat de films destiné au service de radiologie de l'Hôpital Abou Kacem Zahraoui, relevant du District Sanitaire de Ouaz](2026-12-13_99-2026-GST_428313.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 14/12/2026 09:20 | 108/2026/CHR/BM | [ACHAT DES FILMS NUMERIQUES POUR LE SERVICE DE RADIOLOGIE DU CENTRE HOSPITALIER REGIONAL DE BENI MELLLAL](2026-12-14_108-2026-CHR-BM_428688.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
+| 14/12/2026 10:00 | 35/2026/CHPT | [Achat de supports d’impression pour la reproduction des images issues des équipements d’imagerie médicale au profit du C](2026-12-14_35-2026-CHPT_429190.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 
 ## Clôturés (3)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 44/2026 | [ACHAT DE CARBURANT](2026-12-14_44-2026_428690.md) | Commune LAATAMNA | BERKANE |
 | 14/12/2026 12:00 | BC122/2026/PN/PT | [Achat de carburant pour les véhicules de la délégation de la promotion nationale Province de Taza.](2026-12-14_BC122-2026-PN-PT_428646.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 14/12/2026 12:10 | 29-2026 | [ACHAT DE CARBURANTS ET LUBRIFIANTS](2026-12-14_29-2026_427502.md) | Commune LABKHATI | SAFI |
+| 15/12/2026 08:30 | 76/2026 | [Achat de carburant.](2026-12-15_76-2026_429212.md) | Commune de BOUMIA | MIDELT |
 | 15/12/2026 11:00 | 31/2026 | [Achat Du Gasoil De Bonne Qualité](2026-12-15_31-2026_425831.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 15/12/2026 11:00 | 71/CTAMRI/2026 | [Achat de carburant et lubrifiant pour le fonctionnement du parc auto de la commune Tamri](2026-12-15_71-CTAMRI-2026_425193.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 15/12/2026 12:00 | 16/2026 | [ACHAT DE CARBURANT.](2026-12-15_16-2026_426943.md) | Commune rurale de MELAAB | ERRACHIDIA |

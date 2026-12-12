@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 17:30 | 95/2026/DMSPSD | [Achat mobilier hospitalier destinés à la Délégation du ministère de la Santé et de la Protection Sociale de la Province ](2026-12-14_95-2026-DMSPSD_429491.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 14/12/2026 18:45 | 134/CHPZ/2026 | [ACHAT D’UNE ARMOIRE FRIGORIFIQUE DESTINEE AU STOCKAGE DES PRODUITS CHIMIQUES DE LABORATOIRE AU SEIN DU CENTRE HOSPITALIE](2026-12-14_134-CHPZ-2026_429517.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 14/12/2026 20:15 | 96/2026/DMSPSD | [Achat matériels médicaux technique destinées aux SRES relevant de la Délégation du Ministère de la Santé et de la Protec](2026-12-14_96-2026-DMSPSD_429524.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 14/12/2026 20:30 | 97/2026/DMSPSD | [Achat d’accessoires médicaux technique destinés à la Délégation du Ministère de la Santé et de la Protection Sociale à l](2026-12-14_97-2026-DMSPSD_429545.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 15/12/2026 09:00 | 72/2026/INH | [Acquisition et l’Installation de matériel de Laboratoire](2026-12-15_72-2026-INH_429247.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 15/12/2026 09:00 | 71/2026/INH | [L'acquisition et l’Installation de matériel de Laboratoire](2026-12-15_71-2026-INH_429245.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 15/12/2026 11:00 | HMAS/5/2026 | [Achat d'un appareil échocardiogramme 12 pistes](2026-12-15_HMAS-5-2026_426928.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,10 +22,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 39/2026 | [Achat de médicaments au profit de la Commune de Témara.](2026-12-14_39-2026_426869.md) | Commune urbaine de TEMARA | SKHIRATE-TEMARA |
 | 14/12/2026 12:00 | 17-2026DMSPSAZ | [ACHAT D OXYGENE MEDICAL POUR DMSPS ASSA ZAG](2026-12-14_17-2026DMSPSAZ_428838.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |
 | 14/12/2026 12:00 | 108/2026 | [Achat de produits pharmaceutiques.](2026-12-14_108-2026_429127.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
+| 14/12/2026 22:20 | 09/2026 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-14_09-2026_429588.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 15/12/2026 09:00 | 72/26 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-15_72-26_429430.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 15/12/2026 10:00 | 06/2026 | [Achat de petit matériel pour le bureau municipal d’hygiène de la commune de Souk Sebt Ouled Nemma](2026-12-15_06-2026_426443.md) | COMMUNE SOUK SEBT OULED NEMMA | FQUIH BEN SALAH |
 | 15/12/2026 10:00 | 88/2026 | [Achat de produits pharmaceutiques](2026-12-15_88-2026_428725.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 15/12/2026 10:00 | CMC-FM48/2026 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de laboratoires pour le pôle santé d](2026-12-15_CMC-FM48-2026_427406.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 15/12/2026 10:00 | 044/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-15_044-2026_429362.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |
 | 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 

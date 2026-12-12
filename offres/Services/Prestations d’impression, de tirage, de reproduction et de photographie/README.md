@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 23:00 | 48/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-12_48-DRC-2026_427841.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 13/12/2026 12:00 | 11/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-13_11-2026_427873.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 13/12/2026 12:00 | 17/DPAS/2026 | [Conception et impression des calendriers au profit de la Direction Provinciale de l’artisanat de Sale](2026-12-13_17-DPAS-2026_427857.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 13/12/2026 12:30 | 37/2026/CMCDAK | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-13_37-2026-CMCDAK_427330.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
@@ -34,6 +33,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 08/12/FNC/2026 | [Prestation d’impression au profit de la Faculté Polydisciplinaire Sidi Bennour à l’occasion de « la 2ème édition du CIMP](2026-12-14_08-12-FNC-2026_428377.md) | FACULTE POLYDISCIPLINAIRE SIDI BENNOUR | EL JADIDA |
 | 14/12/2026 10:00 | 23/BC-E/2026 | [Impression des portraits officiels de Sa Majesté le Roi Mohammed VI pour les salles de classe des établissements scolair](2026-12-14_23-BC-E-2026_425329.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE NOUASSER | NOUACEUR |
 | 14/12/2026 10:00 | 22/2026 | [Prestation d’impression pour le compte du Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – Kh](2026-12-14_22-2026_428912.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 14/12/2026 10:00 | BC33/2026 | ❌ [Conception et impression des supports de communication et d'information du projet PADERMO pour la DRAO à Oujda.](2026-12-14_BC33-2026_429104.md) | M4 / CDRAOO - DIRECTION REGIONALE D'AGRICULTURE DE LA REGION ORIENTAL | OUJDA-ANGAD |
 | 14/12/2026 10:10 | 37/2026 | [Impression de banderoles pour la célébration des fêtes nationales au profit de la Direction Provinciale de l’Équipement,](2026-12-14_37-2026_426659.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
 | 14/12/2026 10:10 | 50/2026/INDH | [Conception et impression des dossiers de Formation Soft Skills dans le cadre de la mise en œuvre de l'INDH (60 bénéficia](2026-12-14_50-2026-INDH_426771.md) | GOUVERNEUR DE JERADA | JERADA |
 | 14/12/2026 10:30 | 54/2026 | [PRESTATION DE CONCEPTION ET D'IMPRESSION AU PROFIT DE LA CARAVANE COMMUNAUTAIRE DE SOUTIEN DE LA SCOLARISATION « DE L’EN](2026-12-14_54-2026_427433.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
@@ -73,10 +73,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (34)
+## Clôturés (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 23:00 | 48/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-12_48-DRC-2026_427841.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 12/12/2026 20:00 | BC109/2026/CROGON | [Frais d'impression au profit des conseils des ouléma de la région guelmim oued à l'occasion de mise en œuvre du plan TAS](2026-12-12_BC109-2026-CROGON_427612.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 12/12/2026 16:30 | 14/2026/DRMS | [Impression des rapports du Recensement Général de la Population et de l'Habitat (RGPH) 2024 pour les besoins de la Direc](2026-12-12_14-2026-DRMS_427607.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN A MARRAKECH | MARRAKECH |
 | 12/12/2026 16:00 | Consultation136-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-12_Consultation136-2026ENSAM_426967.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 16/2026/bc | ❌ [location de Matériel de Transport et engins pour évacuation des déchets ménagères et assimilées dans la Commune Had Soua](2026-12-14_16-2026-bc_426951.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
 | 14/12/2026 12:00 | 31/2026BC.CT.BINELOUIDANE | [LOCATION DE MATERIEL DE TRANSPORT ET ENGIN](2026-12-14_31-2026BC-CT-BINELOUIDANE_428904.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
 | 14/12/2026 13:00 | 30/2026 | [location d'engins au profit de la commune de maaziz](2026-12-14_30-2026_426662.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 15/12/2026 08:30 | 75/2026 | [Location matériel et engins](2026-12-15_75-2026_429210.md) | Commune de BOUMIA | MIDELT |
 | 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
 | 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |

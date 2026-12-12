@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 22:00 | BC169/2026ISADAC | [Alimentation humaine pour l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle – Rabat](2026-12-12_BC169-2026ISADAC_427830.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 13/12/2026 14:20 | 75/2026 | [Achat de produits d'alimentation pour le compte de la DPEE de Meknès](2026-12-13_75-2026_428488.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 17:10 | BC/TA42/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1.](2026-12-13_BC-TA42-2026_428908.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 09:00 | 162/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR USAGE HUMAIN](2026-12-14_162-2026-BG_428165.md) | GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA | FAHS-ANJRA |
@@ -31,13 +30,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:40 | 163/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_163-2026_429426.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 15:45 | BC/TA52/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1](2026-12-14_BC-TA52-2026_429405.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 16:45 | BCE/GEP/85/2026 | [Achat de Produits alimentaires pour le fonctionnement de la DPETL de Marrakech (3ème tranche).](2026-12-14_BCE-GEP-85-2026_429479.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (20)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 22:00 | BC169/2026ISADAC | [Alimentation humaine pour l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle – Rabat](2026-12-12_BC169-2026ISADAC_427830.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 12/12/2026 20:50 | PMP-TG-64/2026 | [Fourniture d'alimentation pour les agents de l'entretien routier de la DPETLE de Tanger-PC 2026-](2026-12-12_PMP-TG-64-2026_427816.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 12/12/2026 20:00 | 115-2026-BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES INVITÉS DE LA PROVINCE DE CHEFCHAOUEN](2026-12-12_115-2026-BG_427711.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 14:00 | 123/BG/2026 | [Achat de produits alimentaires pour usage humain au profit de la province Settat.](2026-12-12_123-BG-2026_427252.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
