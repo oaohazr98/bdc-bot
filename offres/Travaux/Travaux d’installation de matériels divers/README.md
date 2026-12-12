@@ -2,16 +2,14 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 19:00 | 63/2026 | [Fourniture et pose des climatiseurs et des caméras de vidéosurveillance pour les établissements de la jeunesse à Fès rel](2026-12-12_63-2026_427745.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
-| 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
-| 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |
 | 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
+| 13/12/2026 23:00 | 54/2026/DPJJ | [Travaux d’installation des caméras de surveillance aux établissements relevant de la D.P de la Jeunesse d’EI-Jadida (y c](2026-12-13_54-2026-DPJJ_429058.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
 | 14/12/2026 08:30 | BCE/GEP/67/2026 | [Fourniture et pose de climatiseur pour le compte de la Direction Provinciale de l’Équipement du Transport et de la Logis](2026-12-14_BCE-GEP-67-2026_428963.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 08:30 | BCE/GEP/66/2026 | [Travaux d'installation d'un chauffe-eau électrique supplémentaire au siège de la Direction Provinciale de l'Équipement, ](2026-12-14_BCE-GEP-66-2026_428932.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 37/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-14_37-2026_428606.md) | Commune rurale de BNI SAID | TETOUAN |
@@ -42,20 +40,28 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:00 | 42/ENCGF/2026 | [Travaux d’installation du matériel audio-visuel au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_42-ENCGF-2026_427128.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 14/12/2026 13:00 | AA_BC_67_2026SPORT | [TRAVAUX D’INSTALLATION ET ENTRETIEN DES ARTICLES PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIF](2026-12-14_AA_BC_67_2026SPORT_429275.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 14:00 | 62/2026 | [TRAVAUX D’INSTALLATION D’UN SYSTEME DE VIDEOSURVEILLANCE AUX LOCAUX RELEVANT DE LA DIRECTION PROVINCIALE DE L'EQUIPEMENT](2026-12-14_62-2026_429251.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 14/12/2026 15:00 | 35/2026/DPJT | [Fourniture et installation des moniteurs de visualisation au profit des Tribunaux de la Circonscription Judicaire de Tan](2026-12-14_35-2026-DPJT_429333.md) | DIRECTION PROVINCIALE DE LA JUSTICE A TANGER | TANGER-ASSILAH |
 | 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 14/12/2026 16:00 | 20/2026 | [Travaux d’installation de matériels divers ( matériel technique des ateliers de l’ISAT de Dakhla ,matériel et équipement](2026-12-14_20-2026_427781.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
+| 14/12/2026 20:00 | 255/2026DMSPSNADOR | [Travaux d’installation d'un système de distribution des tickets numérotés.](2026-12-14_255-2026DMSPSNADOR_429529.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
+| 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 16/12/2026 10:00 | consultation107/2026 | [INSTALLATION DE STORES](2026-12-16_consultation107-2026_428700.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
+| 16/12/2026 10:00 | consultation106/2026 | [INSTALLATION DE CLIMATISEURS](2026-12-16_consultation106-2026_428684.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
 | 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (25)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
+| 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
+| 12/12/2026 19:00 | 63/2026 | [Fourniture et pose des climatiseurs et des caméras de vidéosurveillance pour les établissements de la jeunesse à Fès rel](2026-12-12_63-2026_427745.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 12/12/2026 16:00 | 35/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETLE de TAOURIRT (PROVINCE DE TAOURIRT)](2026-12-12_35-TA-BC-2026_427297.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 12/12/2026 15:00 | 69/2026 | [FOURNITURE, INSTALLATION ET MISE EN SERVICE DES CLIMATISEURS AU PROFILS DES MAISONS DES JEUNES (Bouznika/Benslimane) rel](2026-12-12_69-2026_427388.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 12/12/2026 15:00 | 106/2026/INDH/PFG | [Travaux de Fourniture et pose d'un grillage de protection aux différents points d'eau à la province de Figuig.](2026-12-12_106-2026-INDH-PFG_427172.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |

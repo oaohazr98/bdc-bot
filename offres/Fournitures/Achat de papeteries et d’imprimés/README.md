@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 30-2026 | [Achat des imprimes pour la prison locale Berrechid](2026-12-14_30-2026_427638.md) | DIRECTEUR DE LA PRISON LOCALE DE BERRCHID | BERRECHID |
 | 14/12/2026 13:00 | 41/2026/CL | [Achat de papeterie](2026-12-14_41-2026-CL_428180.md) | Commune urbaine de LARACHE | LARACHE |
 | 14/12/2026 15:30 | 162/2026 | [ACHAT DE PAPETRIES ET D’IMPRIMES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_162-2026_429423.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 14/12/2026 17:30 | 46/2026 | [Achat de papeterie destinée aux services de la préfecture de Rabat](2026-12-14_46-2026_429478.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 14/12/2026 18:30 | 24/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-14_24-2026_429508.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |
+| 14/12/2026 19:00 | 35/2026 | ❌ [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_35-2026_429503.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
+| 14/12/2026 20:00 | 36/2026 | [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_36-2026_429518.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
 | 15/12/2026 13:00 | 255/2026 | [Fourniture et livraison des billets thermiques pour le musée Mohammed VI d'Art Moderne et Contemporain](2026-12-15_255-2026_426780.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |

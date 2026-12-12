@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 68/2026/INH | [Achat de produits Biologiques](2026-12-14_68-2026-INH_426923.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 67/2026/INH | [Achat de produits biologiques](2026-12-14_67-2026-INH_426920.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 45/2026 | [Achat d’Insecticide](2026-12-14_45-2026_428327.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
+| 14/12/2026 09:00 | 72/2026 | [Achat des produits chimiques destinés au laboratoire LSP-SE relevant de la Direction régionale de la santé et de la prot](2026-12-14_72-2026_429027.md) | Directeur Régional de la Santé, région Marrakech Safi | MARRAKECH |
+| 14/12/2026 09:30 | 167/2026 | [Achat des produits chimique pour l’Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM](2026-12-14_167-2026_429188.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 14/12/2026 10:00 | 32/2026 | [Achat de produits d'hygiène pour le Bureau communal d'hygiène](2026-12-14_32-2026_426222.md) | Commune urbaine de EL MARSA | LAAYOUNE |
 | 14/12/2026 10:00 | 96/12/FNC/2026 | [Achat de Produits chimiques](2026-12-14_96-12-FNC-2026_427151.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 14/12/2026 10:00 | 155/2026 | [Achat de réactifs pour les travaux pratiques de la filière pharmacie de la Faculté de Médecine et de Pharmacie de Casabl](2026-12-14_155-2026_424075.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
@@ -28,8 +30,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | BC-237-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-237-ISSS-2026_425726.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 12:00 | BC-236-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-236-ISSS-2026_425705.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 12:00 | 20/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-14_20-FONC-2026-ENSC_427455.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
+| 14/12/2026 12:00 | 13/2026 | [Achats des pesticides et insecticides](2026-12-14_13-2026_429236.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
 | 14/12/2026 14:00 | BC-243-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-243-ISSS-2026_428241.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 16:00 | 70/2026 | [ACHAT DE RATICIDES DESTINE AU SERVICE DE SANTE ET ENVIRONNEMENT RELEVANT DE LA DELEGATION DE SANTE ET DE LA PROTECTION S](2026-12-14_70-2026_429431.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
+| 15/12/2026 10:00 | 045/2026 | [Achat de produits chimiques de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l](2026-12-15_045-2026_429463.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 12:00 | BC-222-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-222-ISSS-2026_427144.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 12:00 | BC-238-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-238-ISSS-2026_427194.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 14:00 | 24/2026 | [achat de produits désinfectants](2026-12-15_24-2026_427166.md) | Commune rurale de BITIT | EL-HAJEB |

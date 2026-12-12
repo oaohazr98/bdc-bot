@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (78)
+## ⏳ En cours (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 20:00 | 13/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE CONSTRUCTION DU MUR DE CLÔTURE MACONNERIER EN AGGLOS DE DAR TALIB AU CENTRE DE L](2026-12-12_13-2026_427743.md) | Commune rurale de FIFI | CHEFCHAOUEN |
-| 12/12/2026 20:00 | 12/2026 | [ÉTUDE ET ASSISTANCE TECHNIQUE RELATIVES AUX PROJETS D’AMAE’NAGEMENT DE LA ROUTE Y COPMRIS STATION POUR GRANDS TAX AU CEN](2026-12-12_12-2026_427732.md) | Commune rurale de FIFI | CHEFCHAOUEN |
-| 12/12/2026 20:30 | 05/2026/INDH/PACA | [Formation et renforcement des capacités au profit des membres des Comités Locaux (CLDH) pour le Développement Humain , d](2026-12-12_05-2026-INDH-PACA_427789.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-| 12/12/2026 21:30 | 06/2026/INDH/PACA | [Formation et renforcement des capacités au profit des coopératives dans le cadre des dépenses afférentes à la mise en oe](2026-12-12_06-2026-INDH-PACA_427825.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 13/12/2026 09:00 | 45/2026 | [SUIVI ET CONTRÔLE TECHNIQUE DES TRAVAUX DE PROTECTION CONTRE LES INONDATIONS DES SITES SIS AUX DOUARS TIZOUAD ET TAZOULT](2026-12-13_45-2026_427688.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 10:00 | 46/2026 | [RÉALISATION DES ÉTUDES TECHNIQUES DE PROTECTION CONTRE LES INONDATIONS DES SITES SIS AUX DOUARS ANZAL, TAMLAKOUTE, TIZGZ](2026-12-13_46-2026_427702.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 14:00 | 27/2026/CND | [Formation de 2 jours sur l’intelligence artificielle appliquée aux métiers de la documentation, au profit de 20 cadres d](2026-12-13_27-2026-CND_428229.md) | CENTRE NATIONAL DE DOCUMENTATION | RABAT |
@@ -85,10 +81,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 02/INV/2026/DRCADT | [ASSISTANCE TECHNIQUE, ENCADREMENT ET ACCOMPAGNEMENT PAR LE CONSEIL AGRICOLE PRIVE DES AGRICULTEURS BENEFICIAIRES DES PRO](2026-12-16_02-INV-2026-DRCADT_427854.md) | ONCA-Direction Regionale de l'Office National du Conseil Agricole Region de Draa-Tafilalet | TINGHIR |
 | 17/12/2026 12:00 | 55/2026 | [REALISATION DE PRESTATIONS DE FORMATION AU PROFIT DU PERSONNEL DE L’AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE](2026-12-17_55-2026_428280.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (34)
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 21:30 | 06/2026/INDH/PACA | [Formation et renforcement des capacités au profit des coopératives dans le cadre des dépenses afférentes à la mise en oe](2026-12-12_06-2026-INDH-PACA_427825.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 12/12/2026 20:30 | 05/2026/INDH/PACA | [Formation et renforcement des capacités au profit des membres des Comités Locaux (CLDH) pour le Développement Humain , d](2026-12-12_05-2026-INDH-PACA_427789.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 12/12/2026 20:00 | 13/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE CONSTRUCTION DU MUR DE CLÔTURE MACONNERIER EN AGGLOS DE DAR TALIB AU CENTRE DE L](2026-12-12_13-2026_427743.md) | Commune rurale de FIFI | CHEFCHAOUEN |
+| 12/12/2026 20:00 | 12/2026 | [ÉTUDE ET ASSISTANCE TECHNIQUE RELATIVES AUX PROJETS D’AMAE’NAGEMENT DE LA ROUTE Y COPMRIS STATION POUR GRANDS TAX AU CEN](2026-12-12_12-2026_427732.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 12/12/2026 16:00 | 11/2026 | ❌ [ETUDE ET SUIVI DES TRAVAUX DE CONSTRUCTION DU MUR DE CLOTURE MACONNERIER EN AGGLOS DE DAR TALIB AU CENTRE DE LA COMMUNE ](2026-12-12_11-2026_427419.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 12/12/2026 15:45 | 101/2026 | [Etude d'expertise technique des Bâtiments abritant le parc auto provinciale relevant de la delegation provinciale de la ](2026-12-12_101-2026_427478.md) | Délegation du Ministere de la Santé de Midelt | MIDELT |
 | 12/12/2026 15:00 | 39/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-12_39-jeunesse-2026_427250.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |

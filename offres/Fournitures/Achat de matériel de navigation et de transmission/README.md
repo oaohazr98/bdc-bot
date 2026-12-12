@@ -2,10 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 22/CQPMD/26 | [Achat de matériel didactique pour salle de navigation maritime du CQPM de Dakhla.](2026-12-14_22-CQPMD-26_429201.md) | DIRECTEUR DU CENTRE DE QUALIFICATION MARITIME A DAKHLA | DAKHLA |
 | 14/12/2026 15:00 | 216/2026 | [ACHAT D'UN GPS](2026-12-14_216-2026_428204.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 
 ## Clôturés (2)

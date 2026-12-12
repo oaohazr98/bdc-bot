@@ -6,8 +6,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 20:00 | 47/2026 | [Entretien des espaces verts pour le compte de l’ISMAC à Rabat par 4 agents de jardinage pour une période de deux (02) mo](2026-12-12_47-2026_427525.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 13/12/2026 12:00 | 48/2026 | [Prestations de nettoyage des locaux de l’annexe Dakhla par 02 femmes de ménages pour une période de Trois (03) mois.](2026-12-13_48-2026_427540.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
+| 13/12/2026 20:30 | 1/13/12/FNC/2026 | [Prestations de maintenance de propreté des locaux de L’Ecole Supérieure de Technologie Laâyoune du 01/01/2027 au 31/12/2](2026-12-13_1-13-12-FNC-2026_429098.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 14/12/2026 10:00 | 109/2026/81000 | [Nettoyage approfondi et nettoyage de finition du bâtiment après achèvement des travaux d’aménagement](2026-12-14_109-2026-81000_427600.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 14/12/2026 10:00 | 151/2026 | [Prestations de nettoyage du salon permanant de l’artisanat à Kenitra.](2026-12-14_151-2026_426933.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
 | 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
@@ -29,10 +29,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 15:00 | 14/2026 | [Prestations de nettoyage et de désinfection des différents locaux et services hospitaliers de l’Hôpital Mohamed BAOUAFI ](2026-12-15_14-2026_428997.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 
-## Clôturés (12)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 20:00 | 47/2026 | [Entretien des espaces verts pour le compte de l’ISMAC à Rabat par 4 agents de jardinage pour une période de deux (02) mo](2026-12-12_47-2026_427525.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 12/12/2026 16:00 | 08/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-12_08-CEA-2026_427425.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 12/12/2026 14:45 | 66/CAO/2026 | [Exécution des travaux de nettoyage au profit de la foire régionale de l’artisanat organisée à Taourirt, à compter du 16/](2026-12-12_66-CAO-2026_427346.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
 | 12/12/2026 14:30 | 61/CAO/2026 | [Gardiennage, et sécurité de la foire d’Artisanat organisée à la province de Taourirt à partir du 16/10/2026.](2026-12-12_61-CAO-2026_427024.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |

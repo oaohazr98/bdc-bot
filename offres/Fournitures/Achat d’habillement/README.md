@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 18:35 | 87/2026 | [Achat d’articles d’habillement au profit de la délégation de santé et de protection sociale Marrakech.](2026-12-13_87-2026_429034.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 14/12/2026 09:00 | BC/TE/38/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-14_BC-TE-38-2026_428839.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
+| 14/12/2026 09:30 | 05/2026 | [ACHAT DE VETEMENTS DE TRAVAIL POUR LES PERSONNELS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-14_05-2026_416527.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 09:35 | 15/2026 | [Habillement Des Agents Y Ayant Droit](2026-12-14_15-2026_427765.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 | 14/12/2026 09:45 | 58/2026 | [Achat de l’habillement pour les agents de la Direction Provinciale de l’Equipement du Transport et de la Logistique de M](2026-12-14_58-2026_426896.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 10:00 | 44/2026/KH | [Achat de l’habillement pour les agents de la Direction Provinciale de l’Equipement, du Transport et de la Logistique de ](2026-12-14_44-2026-KH_427809.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
@@ -37,6 +38,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:15 | 135/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-14_135-BG-2026_429410.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
 | 14/12/2026 16:00 | 20/2026/BG | [Achat d’habillement pour les chauffeurs et les ouvriers travaillant au sein de la Province de Khénifra.](2026-12-14_20-2026-BG_427654.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | KHENIFRA |
 | 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |
+| 14/12/2026 16:00 | 56/2026/ISPITSRABAT | [Achat d’articles de sport au profit des membres de l’association des étudiants de l’ISPITS Rabat.](2026-12-14_56-2026-ISPITSRABAT_429329.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 14/12/2026 19:30 | 25/2026 | [Achat d'habillement pour les agents de la commune](2026-12-14_25-2026_419826.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |
+| 14/12/2026 21:00 | 44/CRO-DOE/202 | [Achat de packs de naissance au profit des bénéficiaires d'une action sociale organisée par les Conseils des Oulémas de l](2026-12-14_44-CRO-DOE-202_429542.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 15/12/2026 08:00 | DA38/CRO-DOE/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° 38/CRO-DOE/2026 relatif à l’Achat de packs de naissance a](2026-12-15_DA38-CRO-DOE-2026_429537.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 15/12/2026 10:00 | CMC-FM50/2026 | [Achat des blouses pour les stagiaires de la Cité des Métiers et des Compétences Fès-Meknès.](2026-12-15_CMC-FM50-2026_428753.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 15/12/2026 10:00 | 14/2026 | [Achat de tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane](2026-12-15_14-2026_428676.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 15/12/2026 10:45 | 753/CAL/2026 | [habillement des agents y ayant droit](2026-12-15_753-CAL-2026_428793.md) | CT AIN LOUH | IFRANE |

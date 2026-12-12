@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 12/12/2026 21:30 | 98/2026/BG/PACA | [Achat de boites d’emballage pour archivage documents administratifs.](2026-12-12_98-2026-BG-PACA_427811.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-
-## Clôturés (3)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 11/12/2026 15:40 | 60/2026/BG | [Achat de fourniture d'emballage pour la Plateforme régionale de réserves de première nécessité de la Région Casablanca S](2026-12-11_60-2026-BG_426007.md) | WALI DE LA REGION DU GRAND CASABLANCA ET GOUVERNEUR DE LA PREFECTURE CASA ANFA | CASABLANCA |
 | 11/12/2026 15:00 | 64/ONSSA/DRFM/2026 | [Achat de sacherie et de produits d’emballages au profit des services relevant de la direction régionale de l’ONSSA – Rég](2026-12-11_64-ONSSA-DRFM-2026_425985.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 11/12/2026 15:00 | 01-26-BF-MO-PEM-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-MO-PEM-CMC_425194.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |

@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 22:30 | 51/DRC/2026 | [LOCATION ET INSTALLATION D'UN STAND ÉQUIPÉ POUR L'ORGANISATION D’UNE MANIFISTATION CULTURELLE AU PROFIT DE LA DIRECTION ](2026-12-13_51-DRC-2026_429173.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | KHEMISSET |
 | 14/12/2026 12:00 | DRETLO.BC.30/2026 | [Location d'une salle de séminaire équipée dans le cadre de l'organisation d'un séminaire d'une journée au profit de la D](2026-12-14_DRETLO-BC-30-2026_428877.md) | DIRECTION REGIONALE DE L'EQUIPEMENT ET DES TRANSPORTS DE L'ORIENTAL | OUJDA-ANGAD |
 | 14/12/2026 12:00 | 52/DRC/2026 | [LOCATION ET INSTALLATION D'UN STAND ÉQUIPÉ POUR L'ORGANISATION D’UNE MANIFISTATION CULTURELLE A RABAT.](2026-12-14_52-DRC-2026_429284.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 15/12/2026 10:00 | 67/CAO/2026 | [Prestations de location du matériel et des accessoires nécessaires à l’accueil des invités pendant toute la durée de la ](2026-12-15_67-CAO-2026_428620.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |

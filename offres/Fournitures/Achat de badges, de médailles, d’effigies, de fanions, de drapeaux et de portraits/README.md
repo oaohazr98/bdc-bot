@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | BC.NU.12.NKOB.2026 | [ACQUISITION DE MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-14_BC-NU-12-NKOB-2026_429093.md) | Commune rurale de N'KOB | ZAGORA |
 | 14/12/2026 15:00 | 37/2026 | [Achat des drapeaux Nationaux pour La Faculté d’Economie et de Gestion de Béni Mellall](2026-12-14_37-2026_427606.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 14/12/2026 16:00 | 24/2026 | [Achat de prix et récompenses](2026-12-14_24-2026_429427.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
+| 14/12/2026 17:45 | 88/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-14_88-2026_429497.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 15/12/2026 11:00 | 13/2026 | [achat de petit matériel fongible de décoration et de pavoisement pour l'année 2026](2026-12-15_13-2026_428122.md) | Commune OUED NAANAA | SETTAT |
 | 15/12/2026 11:30 | 754/CAL/2026 | [achat de matériel fongible de décoration et de pavoisement](2026-12-15_754-CAL-2026_428951.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 17/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-15_17-2026_426965.md) | Commune rurale de MELAAB | ERRACHIDIA |

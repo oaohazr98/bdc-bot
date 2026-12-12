@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (53)
+## ⏳ En cours (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
 | 13/12/2026 13:00 | 23/2026 | [ACHAT ET LIVRAISON DE PEINTURE](2026-12-13_23-2026_427011.md) | Commune rurale de OUTERBAT | MIDELT |
 | 13/12/2026 16:30 | BC/58/2026/CH | [Acquisition de la chaux et du plâtre nécessaires à l'entretien routier du réseau relevant de la DPETL de Chefchaouen, Pr](2026-12-13_BC-58-2026-CH_428860.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
@@ -17,6 +15,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 08:30 | 75/2026 | [Achat des produits des carrières destinés à l’aménagement des différentes pistes dans les Communes suivantes : -Pistes T](2026-12-14_75-2026_428871.md) | Province de SEFROU | SEFROU |
 | 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
+| 14/12/2026 09:00 | 42/2026 | [ACHAT DE PEINTURE](2026-12-14_42-2026_429131.md) | Commune territorial TISSINT | TATA |
+| 14/12/2026 09:00 | 12/2026/BC | [ACHAT DE PEINTURE](2026-12-14_12-2026-BC_429028.md) | Commune de ANFEG | SIDI IFNI |
 | 14/12/2026 09:30 | 29/2026 | [Achat de produits bruts des carrières.](2026-12-14_29-2026_428501.md) | Commune rurale de ASJEN | OUEZZANE |
 | 14/12/2026 10:00 | 39/2026 | [Achat de peinture pour la commune de Sidi Slimane Ech-cheraa.](2026-12-14_39-2026_426858.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 14/12/2026 10:00 | 49-2026 | [Fourniture et Transport des matériaux de construction pour l'entretien du réseau routier de la DPETL D'ES-Semara.](2026-12-14_49-2026_428324.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT,DU TRANSPORT,DE LA LOGISTIQUE ET DE L'EAU DE SMARA | ES-SEMARA |
@@ -50,20 +50,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:30 | 14/2026 | [Achat de peinture](2026-12-14_14-2026_428874.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
 | 14/12/2026 15:30 | 112/PMMP/PLA2/2026 | [Achat des articles de Ferronnerie au profit de la prison locale El Arjat 2](2026-12-14_112-PMMP-PLA2-2026_429400.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 2 | SALE |
 | 14/12/2026 16:00 | 47/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-14_47-2026_428624.md) | Commune MESKALA | ESSAOUIRA |
+| 14/12/2026 16:00 | 18/WRLSH/PT/CRT/2026 | [Achat de peinture pour le compte de la commune de TAH.](2026-12-14_18-WRLSH-PT-CRT-2026_429385.md) | Commune rurale de TAH | TARFAYA |
 | 15/12/2026 10:15 | 751/CAL/2026 | [achat de produits bruts des carrières](2026-12-15_751-CAL-2026_428616.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 15/12/2026 11:00 | 22/2026 | [Achat de la peinture, commune de Bitit.](2026-12-15_22-2026_426841.md) | Commune rurale de BITIT | EL-HAJEB |
 | 15/12/2026 11:00 | 52/2026/BG | [Achat de matériaux de constructions destinées à l’entretien et à la réparation des logements administratifs.](2026-12-15_52-2026-BG_427913.md) | GOUVERNEUR DE JERADA | JERADA |
 | 15/12/2026 11:45 | 755/CAL/2026 | [Achat des matériaux de construction](2026-12-15_755-CAL-2026_428972.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 23/CI/2026 | [Achat des buses](2026-12-15_23-CI-2026_428388.md) | Commune rurale de IRHAZRANE | SEFROU |
+| 15/12/2026 12:00 | 36/2026 | [achat de produit de construction](2026-12-15_36-2026_429507.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
 | 15/12/2026 13:00 | 752/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-15_752-CAL-2026_428685.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 
-## Clôturés (30)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
+| 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
 | 12/12/2026 15:55 | 22/2026 | [ACHAT DE CHAUX](2026-12-12_22-2026_427493.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
 | 12/12/2026 15:45 | 19/2026 | [ACHAT DE CIMENT](2026-12-12_19-2026_427405.md) | Commune rurale de JEMAA EL OUED | TETOUAN |

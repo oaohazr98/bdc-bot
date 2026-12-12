@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 19:10 | 82/2026 | [Impression des Supports d'Information et des Supports de Gestion des Activités des Programmes Sanitaires au Profit des E](2026-12-12_82-2026_427774.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 13/12/2026 13:30 | 29/2026 | [Achat Des Toners pour la cité Universitaire de Fès .](2026-12-13_29-2026_428266.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 13/12/2026 16:00 | 129/FSJESO/2026 | [Acquisition de produits d’impression (encre risographe et master Riso) au profit de la FSJESO.](2026-12-13_129-FSJESO-2026_428648.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 13/12/2026 16:30 | 67/2026 | [Confection et impression des cachets au profit de la DPETL de Sidi Ifni.](2026-12-13_67-2026_428767.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
@@ -32,10 +31,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 17/2026 | [Achat de fournitures de produits d’impression de reproduction et de photographie pour le compte de l’AUEKS-R.](2026-12-16_17-2026_427992.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 90/TN/2026 | [Acquisition de consommables pour photocopieurs et duplicopieurs au profit de la Faculté des Sciences Juridiques, Économi](2026-12-16_90-TN-2026_428626.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (12)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 19:10 | 82/2026 | [Impression des Supports d'Information et des Supports de Gestion des Activités des Programmes Sanitaires au Profit des E](2026-12-12_82-2026_427774.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 18:00 | 14/DPA/20216 | [Prestations d’Impression destiné à l’Institut Spécialisé des Arts Traditionnels relevant de la Direction Provinciale de ](2026-12-11_14-DPA-20216_426534.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT TETOUAN | TETOUAN |
 | 11/12/2026 17:30 | 17/2026 | [Achat de produits d'impression pour le compte des tribunaux relevant de la circonscription judiciaire d’Agadir.](2026-12-11_17-2026_426558.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA |
 | 11/12/2026 16:30 | 33BG/2026 | [Travaux d'impression pour besoin de service au profit de la province de Tétouan](2026-12-11_33BG-2026_426457.md) | WALI DE TETOUAN ET GOUVERNEUR DE LA PROVINCE DE TETOUAN | MAROC, TETOUAN |

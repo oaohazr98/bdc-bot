@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (62)
+## ⏳ En cours (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 20:00 | BC109/2026/CROGON | [Frais d'impression au profit des conseils des ouléma de la région guelmim oued à l'occasion de mise en œuvre du plan TAS](2026-12-12_BC109-2026-CROGON_427612.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 12/12/2026 23:00 | 48/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-12_48-DRC-2026_427841.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 13/12/2026 12:00 | 11/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-13_11-2026_427873.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 13/12/2026 12:00 | 17/DPAS/2026 | [Conception et impression des calendriers au profit de la Direction Provinciale de l’artisanat de Sale](2026-12-13_17-DPAS-2026_427857.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
@@ -26,8 +25,10 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 81/2026 | [Impression des Cachets et Panneaux de dénomination de la direction.](2026-12-14_81-2026_428201.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
 | 14/12/2026 09:00 | 73/2026 | [Travaux d’impression au profit de l’Instituts de Formation Professionnelle au domaine de Santé relevant de la Direction ](2026-12-14_73-2026_428998.md) | Directeur Régional de la Santé, région Marrakech Safi | MARRAKECH |
 | 14/12/2026 09:00 | 14/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-14_14-FSJPKS-2026_428518.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 14/12/2026 09:00 | 11/2026 | [IMPRESSION,REALISATION ET POSE D'UNE ENSEIGNE GRAND FORMA EN TROIS LIGNES POUR LA DELEGATION REGIONALE DE LA FORMATION P](2026-12-14_11-2026_428902.md) | DELEGUE REGIONAL DE LA FORMATION PROFESSIONNELLE REGION CENTRAL-NORD FES | FES |
 | 14/12/2026 09:30 | 84/2026/BG | [Impression des documents pour la Province de Tiznit.](2026-12-14_84-2026-BG_427046.md) | GOUVERNEUR DE LA PROVINCE DE TIZNIT | TIZNIT |
 | 14/12/2026 09:30 | 75/2026 | [prestations d'impression dans le cadre de INDH Province d'assa zag.](2026-12-14_75-2026_428239.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 09:30 | 11/2026 | [Prestation d’impression au profit du PNPR d’Agadir](2026-12-14_11-2026_429217.md) | PARC NATIONAL DU PATRIMOINE RUPESTRE A AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 100/2026 | [IMPRESSION DE DOCUMENT ET BANDEROLES AU PROFIT DES FOYERS FEMININES RELEVANT DE LA DIRECTION REGIONALE DU DEPARTEMENT DE](2026-12-14_100-2026_428150.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION SOUSS - MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 65/2026 | [L’impression des supports de communication pour le compte de la Maison de l’Artisan.](2026-12-14_65-2026_428581.md) | MAISON DE L’ARTISAN | RABAT |
 | 14/12/2026 10:00 | 08/12/FNC/2026 | [Prestation d’impression au profit de la Faculté Polydisciplinaire Sidi Bennour à l’occasion de « la 2ème édition du CIMP](2026-12-14_08-12-FNC-2026_428377.md) | FACULTE POLYDISCIPLINAIRE SIDI BENNOUR | EL JADIDA |
@@ -46,6 +47,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | BC36/2026 | [Conception et impression des supports de communication et d'information du projet PADERMO pour la DRAO à Oujda](2026-12-14_BC36-2026_429274.md) | M4 / CDRAOO - DIRECTION REGIONALE D'AGRICULTURE DE LA REGION ORIENTAL | OUJDA-ANGAD |
 | 14/12/2026 12:00 | 16/12/FOC/26 | [Achat d'impression pour la FLASH AM](2026-12-14_16-12-FOC-26_429232.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 12:00 | 50/2026 | [Fournitures de produits d’impression au profit de l’ISMAC à l'occasion de la cérémonie de remise des diplômes le 28 déce](2026-12-14_50-2026_429249.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
+| 14/12/2026 12:00 | 56/BG/2026 | [Prestation d’impression pour la Préfecture de Fès](2026-12-14_56-BG-2026_429305.md) | WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH | MAROC, FES |
+| 14/12/2026 12:00 | 17/12/FOC/26 | [Achat d'impression pour la FLASH AM](2026-12-14_17-12-FOC-26_429233.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 13:00 | 34/2026/NARSAFM | [Impression des imprimés divers de la Direction Régionale de l’Agence Nationale de la Sécurité Routière de Fès Meknès.](2026-12-14_34-2026-NARSAFM_427022.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE FES-MEKNES | FES |
 | 14/12/2026 13:00 | 51/2026 | [Prestations d'impressions diverses au profit de l'ISMAC DAKHLA](2026-12-14_51-2026_429252.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
 | 14/12/2026 14:00 | 40/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-14_40-BC-2026_425694.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
@@ -59,6 +62,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 03/12/FNC/2026 | [Prestations d’Impression au profit de l’ENSIASD Taroudant](2026-12-14_03-12-FNC-2026_429214.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 14/12/2026 16:00 | 53/2026/ISPITSRABAT | [Services d’impression au profit de l’ISPITS Rabat.](2026-12-14_53-2026-ISPITSRABAT_429187.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 15/12/2026 09:00 | 165/2026 | [PRESTATION D’IMPRESSION POUR LES BESOINS DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-15_165-2026_429540.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 15/12/2026 10:00 | 18/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-15_18-2026-AUT_428237.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 11:00 | 10/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-15_10-2026_428696.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
@@ -69,10 +73,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (33)
+## Clôturés (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 20:00 | BC109/2026/CROGON | [Frais d'impression au profit des conseils des ouléma de la région guelmim oued à l'occasion de mise en œuvre du plan TAS](2026-12-12_BC109-2026-CROGON_427612.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 12/12/2026 16:30 | 14/2026/DRMS | [Impression des rapports du Recensement Général de la Population et de l'Habitat (RGPH) 2024 pour les besoins de la Direc](2026-12-12_14-2026-DRMS_427607.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN A MARRAKECH | MARRAKECH |
 | 12/12/2026 16:00 | Consultation136-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-12_Consultation136-2026ENSAM_426967.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 12/12/2026 15:00 | 33/2026 | [Edition et Impression au Profit de la Direction Régionale de l’Habitat et de la Politique de la Ville de Fès-Meknès.](2026-12-12_33-2026_427345.md) | Direction Régionnale du Ministère de l'Habitat et de la Pilitique de la Ville - Région Fès Boulemane | FES |

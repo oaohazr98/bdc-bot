@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 19:15 | BCN35/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-12_BCN35-2026_427764.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 09:00 | 53/BC/2026 | [Etudes topographiques pour le remplacement des salles en préfabriqué à l’ancienne école AL FADILA situé à la commune d’I](2026-12-14_53-BC-2026_426996.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 09:00 | BC/41/2026 | [Réalisation des prestations topographiques relatives à l’assiette foncière du lotissement des fonctionnaires (EL WIFAQ) ](2026-12-14_BC-41-2026_426908.md) | COMMUNE DE TINGHIR | TINGHIR |
 | 14/12/2026 09:00 | 48/2026 | [Réalisation de prises de vue aériennes par drone du Phare Nador et du domaine public maritime relevant de la Direction P](2026-12-14_48-2026_426828.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU LOGISTIQUE DE LARACHE | LARACHE |
@@ -32,10 +31,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 34/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Douars situés à la commune de Majmaa Tolb](2026-12-18_34-2026-AUKH_428710.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 
-## Clôturés (8)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 19:15 | BCN35/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-12_BCN35-2026_427764.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
 | 12/12/2026 16:30 | 115/2026 | [Etude topographique des chevauchements entre le Domaine Public Maritime et le Domaine Public Forestier au niveau des com](2026-12-12_115-2026_427457.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A EL JADIDA | EL JADIDA |
 | 12/12/2026 16:00 | 30/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_30-2026_427414.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |
 | 12/12/2026 15:45 | 29/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le Sud-Est du Royaume: CONTROLE EXTERIEUR TOPO](2026-12-12_29-2026_427404.md) | DIRECTEUR PROVINCIAL DE L'ÉQUIPEMENT,DU TRANSPORT ,DE LA LOGISTIQUE ET DE L'EAU DE TATA | TATA |

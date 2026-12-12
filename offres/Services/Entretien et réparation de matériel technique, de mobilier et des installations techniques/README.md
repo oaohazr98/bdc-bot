@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -43,6 +43,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 94/2026/CRRATNG | [Réparation et mise en service des appareils de distillation](2026-12-14_94-2026-CRRATNG_427423.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 52/2026/CHRG | [Maintenance préventive et corrective d’unité de traitement et de distribution d’eau pour centre d’hémodialyse.](2026-12-14_52-2026-CHRG_429435.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
 | 14/12/2026 16:00 | 68/2026 | [Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.](2026-12-14_68-2026_429370.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
+| 14/12/2026 16:58 | 60/BG/2026 | [Entretien et fonctionnement du réseau de transmission déjà existant de type Simens Hicom 352](2026-12-14_60-BG-2026_429483.md) | WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH | MAROC, FES |
+| 14/12/2026 19:30 | 135/CHPZ/2026 | [REPARATION ET A LA REMISE EN ETAT DE FONCTIONNEMENT D'UN EQUIPEMENT MEDICOTECHNIQUE DE RADIOLOGIE INSTALLE AU CENTRE HOS](2026-12-14_135-CHPZ-2026_429520.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
+| 14/12/2026 20:15 | 07/2026 | [Entretien et réparation du matériel de bureau pour le compte du service de la formation professionnelle de Tétouan.](2026-12-14_07-2026_429541.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 15/12/2026 10:00 | 69/ONSSA/DRFM/2026 | [Entretien, maintenance et mise en service des caméras de surveillance des entités relevant de la direction régionale de ](2026-12-15_69-ONSSA-DRFM-2026_427323.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES |
 | 15/12/2026 12:00 | 59/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .](2026-12-15_59-2026_411921.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 13:00 | 113/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-15_113-2026_428454.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |

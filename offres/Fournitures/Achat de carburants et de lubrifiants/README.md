@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 18:05 | 24BC2026 | [Achat de lubrifiants et AdBlue](2026-12-12_24BC2026_427735.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 13/12/2026 12:00 | 32/2026 | [Achat du Carburant et lubrifiants](2026-12-13_32-2026_428082.md) | Commune rurale de BOUZEMMOUR | ESSAOUIRA |
 | 13/12/2026 16:30 | 18/2026 | [Achat de carburant pour des engins de groupement des communes 'ATTAAOUEN' destinés à Collectivité territoriale Bni bouzr](2026-12-13_18-2026_428707.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 14/12/2026 08:30 | 26/PMMP/21/BIS | [Achat de Carburant et lubrifiants au profit de la commune sidi boubker. (Les échantillons doivent être déposés au siège ](2026-12-14_26-PMMP-21-BIS_412803.md) | Commune SIDI BOUBKER | REHAMNA |
@@ -28,10 +27,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
-## Clôturés (10)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 18:05 | 24BC2026 | [Achat de lubrifiants et AdBlue](2026-12-12_24BC2026_427735.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 12/12/2026 16:15 | 00035/2026 | [ACHAT DU GASOIL POUR VÉHICULES ET ENGINS .](2026-12-12_00035-2026_427579.md) | Commune rurale de TAOUNZA | AZILAL |
 | 12/12/2026 14:30 | 36/2026 | [Achat de Carburant pour la DRETL de Laâyoune Sakia EL Hamra](2026-12-12_36-2026_427302.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE ET DE L EAU LAAYOUNE | LAAYOUNE |
 | 12/12/2026 14:00 | 33/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-12_33-TA-BC-2026_427179.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |

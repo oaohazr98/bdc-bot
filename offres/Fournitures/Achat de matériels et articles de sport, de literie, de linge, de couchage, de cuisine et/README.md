@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (53)
+## ⏳ En cours (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 20:00 | 11-2026 | [ACHAT D’ÉQUIPEMENTS INDIVIDUELS DES SPORTIFS AU PROFIT DES ÉTABLISSEMENTS DE JEUNESSE RELEVANT DE LA DIRECTION PROVINCIA](2026-12-12_11-2026_427782.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
-| 12/12/2026 20:30 | 47/2026 | [Achat de matériel de sport pour le centre sociosportif de proximité LALLA MERIAM relevant de la direction préfectorale d](2026-12-12_47-2026_427806.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 13/12/2026 10:00 | 48-2026 | [ACQUISITION ET INSTALLATION DES EQUIPEMENTS SPORTIFS EXTERIEURS AU CENTRE SOCIO-SPORTIF DE PROXIMITE ZOUHOUR RELEVANT DE](2026-12-13_48-2026_427715.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 13/12/2026 12:00 | 59/2026 | [Achat des Réchauds et bouilloires électriques au profit de la Prison Locale Tanger 2.](2026-12-13_59-2026_428173.md) | DIRECTEUR DE LA PRISON LOCALE DE TANGER 2 | TANGER-ASSILAH |
 | 13/12/2026 12:00 | 48/BCE/2026 | [ACHAT DE FOUR À PÂTISSERIE AU PROFIT DU CENTRE DE QUALIFICATION PROFESSIONNELLE AZLI À MARRAKECH](2026-12-13_48-BCE-2026_428005.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
@@ -55,15 +53,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 06/2026/INDH | [Equipement d'atelier de cuisine du centre UNFM Ouislane Préfecture de Meknès](2026-12-14_06-2026-INDH_428749.md) | GOUVERNEUR DE LA PREFECTURE DE MEKNES | MEKNES |
 | 14/12/2026 16:15 | 24.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-14_24-2026-DPSI_429451.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
 | 14/12/2026 16:30 | 10/2026 | [ACHAT DE MATERIEL DE SPORTS POUR LES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE A JERADA](2026-12-14_10-2026_429464.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
+| 14/12/2026 16:30 | BC/59/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-14_BC-59-2026-CH_429465.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |
+| 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 15/12/2026 09:00 | 22/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation professionnelle indus](2026-12-15_22-2026_428056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 15/12/2026 10:00 | 40/2026/ITA-MBK | [ACHAT DE MATERIEL DE CUISINE](2026-12-15_40-2026-ITA-MBK_429534.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |
+| 15/12/2026 10:00 | 24/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-15_24-2026_429530.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
 | 15/12/2026 12:00 | AVISN46/2026 | [achat de matériel de cuisine au compte de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.](2026-12-15_AVISN46-2026_428291.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 15/12/2026 15:25 | 84/DPB/2026 | [Achat de mobilier d'internat au profit des internes des écoles communautaires et des établissements collégiaux relevant ](2026-12-15_84-DPB-2026_429538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (41)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 20:30 | 47/2026 | [Achat de matériel de sport pour le centre sociosportif de proximité LALLA MERIAM relevant de la direction préfectorale d](2026-12-12_47-2026_427806.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 12/12/2026 20:00 | 11-2026 | [ACHAT D’ÉQUIPEMENTS INDIVIDUELS DES SPORTIFS AU PROFIT DES ÉTABLISSEMENTS DE JEUNESSE RELEVANT DE LA DIRECTION PROVINCIA](2026-12-12_11-2026_427782.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
 | 12/12/2026 16:45 | 90/DMSPSG/2026 | [ACHAT DES REFRIGERATEUS DE LA DELEGATION DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE GUELMIM.](2026-12-12_90-DMSPSG-2026_427655.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 12/12/2026 15:30 | 90/2026/GST | [Achat de caisses isothermes au profit du District Sanitaire de Ouazzane](2026-12-12_90-2026-GST_407138.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 12/12/2026 15:20 | 61/2026 | [Achat de matériel de cuisine au profit des établissements relevant de la direction régionale de la jeunesse - Région de ](2026-12-12_61-2026_427402.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |

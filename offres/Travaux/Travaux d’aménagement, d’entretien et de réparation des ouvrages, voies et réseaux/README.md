@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (57)
+## ⏳ En cours (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:20 | 46/2026 | [Travaux de bétonnage des rues et ruelles du centre Ain Kadi.](2026-12-14_46-2026_428097.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
 | 14/12/2026 09:30 | 36/2026 | [TRAVAUX D'AMENAGEMENT ET DE CONSTRUCTION DES VOIES AU CENTRE IGHREM LAALAM ( IGHREM LAALAM ET DOUAR TISSI N'AIT IKKOU ) ](2026-12-14_36-2026_427132.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
 | 14/12/2026 09:30 | 15/IDA/2026 | [TRAVAUX D'AMENAGEMENT DES PLACES PUBLIQUES AU PROFIT DOUAR BOUERGH A LA CT IDAOUGMAD PROVINCE DE TAROUDANT](2026-12-14_15-IDA-2026_428586.md) | C.T. de IDA OUGOUMMAD | MAROC, TAROUDANNT |
+| 14/12/2026 09:30 | 17/2026/INDH | [Travaux de réalisation de la piste menant vers l'école Zaouïat Oued Ifrane sur 1 km– Province d'Ifrane](2026-12-14_17-2026-INDH_428885.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 10:00 | BC26/2026 | [Entretien des ouvrages d'art et d'assainissement sur la RR708 et la RN4 relevant de la DPETL de Figuig (province de Figu](2026-12-14_BC26-2026_427149.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
 | 14/12/2026 10:00 | 50/2026 | [Travaux d’élargissement de la piste menant au douar IMIOUAOUL à la commune AIT M’ZAL](2026-12-14_50-2026_427113.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
 | 14/12/2026 10:00 | 33/2026 | [Acquisition et installation des projecteurs à panneaux solaires au douar Tazount.](2026-12-14_33-2026_426296.md) | Commune territorial AGUINANE | TATA |

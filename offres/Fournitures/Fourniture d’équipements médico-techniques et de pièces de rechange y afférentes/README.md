@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 36/2026/DRSPS | [ACHAT MATERIEL PSYCHOMOTEURS ET ORTHOPHONIQUES DESTINÉS AUX ENFANTS (AIDE SOCIALE A L'ENFANCE ) DESTINÉS À LA DISPOSITIO](2026-12-14_36-2026-DRSPS_427674.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
 | 14/12/2026 12:00 | 111/2026 | [Achat de fournitures techniques de prélèvements](2026-12-14_111-2026_428032.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 14/12/2026 13:15 | 156/2026 | [ACHAT DE MATERIEL MEDICAL POUR LE MEDECIN DE LA PROVINCE DE BENSLIMANE](2026-12-14_156-2026_428760.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 14/12/2026 17:30 | 95/2026/DMSPSD | [Achat mobilier hospitalier destinés à la Délégation du ministère de la Santé et de la Protection Sociale de la Province ](2026-12-14_95-2026-DMSPSD_429491.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 14/12/2026 18:45 | 134/CHPZ/2026 | [ACHAT D’UNE ARMOIRE FRIGORIFIQUE DESTINEE AU STOCKAGE DES PRODUITS CHIMIQUES DE LABORATOIRE AU SEIN DU CENTRE HOSPITALIE](2026-12-14_134-CHPZ-2026_429517.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
+| 14/12/2026 20:15 | 96/2026/DMSPSD | [Achat matériels médicaux technique destinées aux SRES relevant de la Délégation du Ministère de la Santé et de la Protec](2026-12-14_96-2026-DMSPSD_429524.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 15/12/2026 09:00 | 72/2026/INH | [Acquisition et l’Installation de matériel de Laboratoire](2026-12-15_72-2026-INH_429247.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 15/12/2026 09:00 | 71/2026/INH | [L'acquisition et l’Installation de matériel de Laboratoire](2026-12-15_71-2026-INH_429245.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 15/12/2026 11:00 | HMAS/5/2026 | [Achat d'un appareil échocardiogramme 12 pistes](2026-12-15_HMAS-5-2026_426928.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |

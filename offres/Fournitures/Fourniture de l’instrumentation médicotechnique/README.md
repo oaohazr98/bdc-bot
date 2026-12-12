@@ -2,15 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 13/12/2026 13:10 | 66/26 | [Achat des équipements médicotechniques de kinésithérapie pour CHP RHAMNA.](2026-12-13_66-26_428221.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 13/12/2026 15:30 | 241/2026/CHPG | [Fourniture de cinq 05 supports muraux complets pour moniteurs a instrumentation multiparamétriques médicotechniques (sco](2026-12-13_241-2026-CHPG_428527.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 13/12/2026 16:00 | 240/2026/CHPG | [Fourniture de quatre (04) supports muraux complets pour moniteurs a instrumentation multiparamétriques médicotechniques ](2026-12-13_240-2026-CHPG_428517.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 14/12/2026 09:00 | 36/2026 | [Fourniture de l'instrumentation médicotechnique pour le soin des détenus](2026-12-14_36-2026_428671.md) | DIRECTEUR DE LA PRISON DE OUARZAZATE | OUARZAZATE |
 | 14/12/2026 10:00 | HER/21/2026 | [FOURNITURE D'INSTRUMENTATION MEDICO-TECHNIQUE](2026-12-14_HER-21-2026_425611.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 14/12/2026 15:00 | 32/SM/2026 | [Achat de petit matériel de vaccination au profit du de la commune de tarmigt province d’ouarzazate.](2026-12-14_32-SM-2026_428062.md) | Commune rurale de TARMIGT | OUARZAZATE |
+| 14/12/2026 16:25 | 75/26 | [ACHAT DE TENSIOMETRE ELECTRIQUE POUR LES DIFFERENTS CENTRE DE SANTE DELEGATION RHAMNA.](2026-12-14_75-26_429468.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 15/12/2026 10:00 | 64/2026 | [: ACHAT DES INSTRUMENTATIONS MEDICAL POUR LE CENTRE HOSPITALIER PROVINCIAL DE SAFI](2026-12-15_64-2026_429029.md) | CENTRE HOSPITALIER PROVINCIAL DE SAFI | SAFI |
 | 15/12/2026 12:00 | 118/2026 | [achat des kits de valise de contention destiné au service psychiatrie pour le centre hospitalier provincial de khenifra](2026-12-15_118-2026_428558.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 | 17/12/2026 11:00 | R1/BCHSR/49/2026 | [Achat d'instrumentation médico-technique.](2026-12-17_R1-BCHSR-49-2026_426888.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |

@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 18:00 | 49/ITSAOA/2026 | [ACHAT DE FOURNITURE SCOLAIRE POUR LES STAGIARES](2026-12-12_49-ITSAOA-2026_427666.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
-| 12/12/2026 20:00 | BC167/2026ISADAC | [Achat de matériel et de fourniture scolaire au profit de l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle](2026-12-12_BC167-2026ISADAC_427788.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
-| 12/12/2026 20:10 | 1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-12-12-INV-2026_427800.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 13/12/2026 09:00 | 48/2026/CRODT | [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE PAR CŒUR DU SAINT CORAN ORGANI](2026-12-13_48-2026-CRODT_427837.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 13/12/2026 16:15 | 62/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels des centres de formation par apprentissag](2026-12-13_62-2026_428799.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 13/12/2026 18:30 | 08/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière éducation spécialisé en petite enfance destiné à la](2026-12-13_08-2026-BF_426059.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
@@ -34,10 +31,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (12)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 20:10 | 1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-12-12-INV-2026_427800.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 12/12/2026 20:00 | BC167/2026ISADAC | [Achat de matériel et de fourniture scolaire au profit de l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle](2026-12-12_BC167-2026ISADAC_427788.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
+| 12/12/2026 18:00 | 49/ITSAOA/2026 | [ACHAT DE FOURNITURE SCOLAIRE POUR LES STAGIARES](2026-12-12_49-ITSAOA-2026_427666.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 16:00 | 44/2026 | [Achat de livre pour le compte de l'INAS](2026-12-12_44-2026_427326.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
 | 12/12/2026 16:00 | 30/2026 | [Achat des livres pour la remise en prix](2026-12-12_30-2026_427274.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 12/12/2026 15:00 | 49-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_49-2026_426878.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |

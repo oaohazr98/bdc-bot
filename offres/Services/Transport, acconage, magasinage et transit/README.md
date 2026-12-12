@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 13/12/2026 16:00 | 50/CRO-MS/2026 | [frais de transport du mobilier et du matériel.](2026-12-13_50-CRO-MS-2026_428729.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION MARRAKECH SAFI | AL HAOUZ |
 | 13/12/2026 16:00 | 49/CRO-MS/2026 | [frais de transport du mobilier et du matériel.](2026-12-13_49-CRO-MS-2026_428708.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION MARRAKECH SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
+| 13/12/2026 21:00 | 71/2026 | [frais de transport de divers matériels (la mise en œuvre de ces prestations est liée aux demandes et aux besoins de l'ad](2026-12-13_71-2026_429108.md) | CITE UNIVERSITAIRE BENI MELLAL | MAROC, BENI MELLAL |
 | 14/12/2026 08:00 | 37/2026/INRH/CRDAKHLA | [Remorquage de la bouée océanographique de la baie de Dakhla vers le port de pêche de Dakhla pour son transfert à la ferm](2026-12-14_37-2026-INRH-CRDAKHLA_428279.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
 | 14/12/2026 11:00 | 89-BC-ENSA-2026 | [Location d'un Minibus de 50 places (Chauffeur et carburant compris) Trajet : Départ de Berrechid (Ecole Nationale des Sc](2026-12-14_89-BC-ENSA-2026_426354.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 14/12/2026 13:00 | 88/2026/CRRATNG | [Prestations de transport aérien à l’étranger pour projet CRP](2026-12-14_88-2026-CRRATNG_427276.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
