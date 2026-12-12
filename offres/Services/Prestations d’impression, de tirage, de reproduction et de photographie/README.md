@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (61)
+## ⏳ En cours (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:15 | 35/2026 | [Impression des documents élaborés par l’Inspection Régionale l'Urbanisme de l’Architecture et de l’Aménagement Territoir](2026-12-12_35-2026_427264.md) | INSPECTEUR REGIONAL D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE RABAT-SALE-ZEMOR-ZAER | RABAT |
-| 12/12/2026 14:15 | 64/CAO/2026 | [Prestation d’impression et conception à l’occasion d’organisation de la foire regionale d’Artisanat à Taourirt.](2026-12-12_64-CAO-2026_427109.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
-| 12/12/2026 15:00 | 33/2026 | [Edition et Impression au Profit de la Direction Régionale de l’Habitat et de la Politique de la Ville de Fès-Meknès.](2026-12-12_33-2026_427345.md) | Direction Régionnale du Ministère de l'Habitat et de la Pilitique de la Ville - Région Fès Boulemane | FES |
-| 12/12/2026 16:00 | Consultation136-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-12_Consultation136-2026ENSAM_426967.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 12/12/2026 16:30 | 14/2026/DRMS | [Impression des rapports du Recensement Général de la Population et de l'Habitat (RGPH) 2024 pour les besoins de la Direc](2026-12-12_14-2026-DRMS_427607.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN A MARRAKECH | MARRAKECH |
 | 12/12/2026 20:00 | BC109/2026/CROGON | [Frais d'impression au profit des conseils des ouléma de la région guelmim oued à l'occasion de mise en œuvre du plan TAS](2026-12-12_BC109-2026-CROGON_427612.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 12/12/2026 23:00 | 48/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-12_48-DRC-2026_427841.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 13/12/2026 12:00 | 11/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-13_11-2026_427873.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
@@ -50,14 +45,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 43/2026 | [Prestation d'impression au profit de la Bibliothèque Nationale du Royaume du Maroc](2026-12-14_43-2026_428896.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
 | 14/12/2026 12:00 | BC36/2026 | [Conception et impression des supports de communication et d'information du projet PADERMO pour la DRAO à Oujda](2026-12-14_BC36-2026_429274.md) | M4 / CDRAOO - DIRECTION REGIONALE D'AGRICULTURE DE LA REGION ORIENTAL | OUJDA-ANGAD |
 | 14/12/2026 12:00 | 16/12/FOC/26 | [Achat d'impression pour la FLASH AM](2026-12-14_16-12-FOC-26_429232.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 14/12/2026 12:00 | 50/2026 | [Fournitures de produits d’impression au profit de l’ISMAC à l'occasion de la cérémonie de remise des diplômes le 28 déce](2026-12-14_50-2026_429249.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 14/12/2026 13:00 | 34/2026/NARSAFM | [Impression des imprimés divers de la Direction Régionale de l’Agence Nationale de la Sécurité Routière de Fès Meknès.](2026-12-14_34-2026-NARSAFM_427022.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE FES-MEKNES | FES |
+| 14/12/2026 13:00 | 51/2026 | [Prestations d'impressions diverses au profit de l'ISMAC DAKHLA](2026-12-14_51-2026_429252.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
 | 14/12/2026 14:00 | 40/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-14_40-BC-2026_425694.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 14/12/2026 14:00 | 21/FECAM/2026 | [Impression d’entête et d’enveloppe avec logo pour le compte de la Fédération des chambres d’agriculture.](2026-12-14_21-FECAM-2026_428504.md) | Fédération des Chambres d'Agriculture du Maroc | RABAT |
 | 14/12/2026 14:00 | 54-2026 | [Impression au profit de l'ENAM.](2026-12-14_54-2026_429066.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
+| 14/12/2026 14:15 | BC/TA45/2026 | [IMPRESSION DE DOCUMENTS POUR LE FONCTIONNEMENT DE LA DPETL DE TAROUDANT](2026-12-14_BC-TA45-2026_429364.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 14:30 | 89/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-14_89-2026ESTF_428668.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 14/12/2026 15:00 | 06/12/PUCD/2026 | [Prestation d’impression au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida dans le cadre de la Conf](2026-12-14_06-12-PUCD-2026_428012.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 14/12/2026 15:00 | 32/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_32-FNC-2026_429399.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
+| 14/12/2026 15:00 | 30/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_30-FNC-2026_429386.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 03/12/FNC/2026 | [Prestations d’Impression au profit de l’ENSIASD Taroudant](2026-12-14_03-12-FNC-2026_429214.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 14/12/2026 16:00 | 53/2026/ISPITSRABAT | [Services d’impression au profit de l’ISPITS Rabat.](2026-12-14_53-2026-ISPITSRABAT_429187.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 15/12/2026 10:00 | 18/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-15_18-2026-AUT_428237.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 11:00 | 10/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-15_10-2026_428696.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
@@ -68,10 +69,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (28)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:30 | 14/2026/DRMS | [Impression des rapports du Recensement Général de la Population et de l'Habitat (RGPH) 2024 pour les besoins de la Direc](2026-12-12_14-2026-DRMS_427607.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN A MARRAKECH | MARRAKECH |
+| 12/12/2026 16:00 | Consultation136-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-12_Consultation136-2026ENSAM_426967.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 12/12/2026 15:00 | 33/2026 | [Edition et Impression au Profit de la Direction Régionale de l’Habitat et de la Politique de la Ville de Fès-Meknès.](2026-12-12_33-2026_427345.md) | Direction Régionnale du Ministère de l'Habitat et de la Pilitique de la Ville - Région Fès Boulemane | FES |
+| 12/12/2026 14:15 | 35/2026 | [Impression des documents élaborés par l’Inspection Régionale l'Urbanisme de l’Architecture et de l’Aménagement Territoir](2026-12-12_35-2026_427264.md) | INSPECTEUR REGIONAL D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE RABAT-SALE-ZEMOR-ZAER | RABAT |
+| 12/12/2026 14:15 | 64/CAO/2026 | [Prestation d’impression et conception à l’occasion d’organisation de la foire regionale d’Artisanat à Taourirt.](2026-12-12_64-CAO-2026_427109.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
 | 12/12/2026 12:00 | 27/2026/art/larache | [conception et impression de documents](2026-12-12_27-2026-art-larache_426894.md) | DELEGUE DE L'ARTISANAT DE LARACHE | LARACHE |
 | 12/12/2026 12:00 | 80/FLSHM-MOH/2026 | [Impression de 2 ouvrages](2026-12-12_80-FLSHM-MOH-2026_425777.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 12/12/2026 12:00 | 19/DRFPM/2026 | [Impression de ROLL-UP au profit de la délégation régionale de la formation professionnelle de Marrakech.](2026-12-12_19-DRFPM-2026_426810.md) | DELEGUE REGIONAL DE LA FORMMATION PROFESSIONNELLE MARRAKECH | MARRAKECH |

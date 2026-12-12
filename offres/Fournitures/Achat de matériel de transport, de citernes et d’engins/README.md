@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 43/2026 | [Achat de Balayeuse Autoportée, destinée à la Délégation Préfectorale de la Promotion Nationale de Rabat;](2026-12-12_43-2026_424946.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 13/12/2026 12:30 | 38/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Pôle transport et logistique) au profit de la Cité des Métiers et des comp](2026-12-13_38-2026-CMCDAK_428199.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 14/12/2026 09:00 | 28/2026 | [Acquisition de Véhicule de service](2026-12-14_28-2026_427589.md) | Commune rurale de OULAD BOUGHADI | KHOURIBGA |
 | 14/12/2026 09:00 | 12/2026 | [ACHAT DE VÉHICULES , MOTOCYCLES ,CYCLES ET ENGINS ** Acquisition d'un fourgon mortuaire pour les services de la commune ](2026-12-14_12-2026_427622.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
@@ -33,10 +32,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 32/2026/AUKH | [Véhicule de Tourisme Neuf](2026-12-16_32-2026-AUKH_428016.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 16/12/2026 14:00 | 36/2026/ABHT | [Acquisition de deux véhicules utilitaires neufs.](2026-12-16_36-2026-ABHT_425951.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 
-## Clôturés (5)
+## Clôturés (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 14:00 | 43/2026 | [Achat de Balayeuse Autoportée, destinée à la Délégation Préfectorale de la Promotion Nationale de Rabat;](2026-12-12_43-2026_424946.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 11/12/2026 16:30 | 26/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_26-2026_426486.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 11/12/2026 16:30 | 25/2026 | ❌ [ACQUISITION D UN MOTEUR DE TRA9AGE ROUTIER](2026-12-11_25-2026_426445.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 11/12/2026 16:00 | 76/2026/SAD/GSTTTA | [Achat de véhicule de fonction pour les besoins du Groupement Sanitaire Territorial Tanger – Tétouan – Al Hoceima.](2026-12-11_76-2026-SAD-GSTTTA_426325.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |

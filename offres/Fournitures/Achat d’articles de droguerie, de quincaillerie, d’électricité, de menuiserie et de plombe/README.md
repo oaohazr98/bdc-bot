@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (129)
+## ⏳ En cours (130)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 89/2026/BG | [Acquisition des articles de droguerie pour entretien des bâtiments administratifs au siège de la Préfecture de Marrakech](2026-12-12_89-2026-BG_426993.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
-| 12/12/2026 14:40 | 07/2026 | [ACHAT DE DIVERSES FOURNITURES DE QUINCAILLERIE ET DROGUERIE AU PROFIT DE LA DIRECTION DU LIVRE DES BIBLIOTHEQUES ET DES ](2026-12-12_07-2026_427349.md) | DIRECTEUR DU LIVRE , DES BIBLIOTHEQUES ET DES ARCHIVES | MAROC, RABAT |
-| 12/12/2026 15:40 | 58/2026 | [Fourniture des articles d’électricité au Profit de la Prison Locale de Tanger 2](2026-12-12_58-2026_427084.md) | DIRECTEUR DE LA PRISON LOCALE DE TANGER 2 | TANGER-ASSILAH |
-| 12/12/2026 16:00 | 43/2026 | [Achat de diverses fournitures pour l’entretien des bâtiments de la cité universitaire Safi.](2026-12-12_43-2026_427453.md) | CITE UNIVERSITAIRE SAFI | SAFI |
-| 12/12/2026 16:30 | 100/2026/DMSPST | [ACHAT DES ARTICLES DE QUINCAILLERIE, ÉLECTRICITÉ ET DE PLOMBERIE AU PROFIT DE LA DELEGATION DE MINISTERE DE LA SANTE ET ](2026-12-12_100-2026-DMSPST_427628.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 12/12/2026 16:30 | 82/2026 | [Approvisionnement en divers articles de droguerie pour l’entretien des bâtiments administratifs de la Cité Universitaire](2026-12-12_82-2026_427593.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 12/12/2026 16:30 | 31/2026 | [FOURNITURE ET TRANSPORT POLYTHELYINE PEHD POUR L’ADDUCTION D’EAU POTABLE A CT LAMHADI](2026-12-12_31-2026_427570.md) | C.T. LAMHADI | TAROUDANNT |
-| 12/12/2026 17:00 | 52-2026 | [Achat de fournitures sanitaires pour l'entretien du bâtiment abritant le siège de la Préfecture d'Oujda Angad](2026-12-12_52-2026_427664.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
-| 12/12/2026 17:00 | 67-2026PLAM1 | [Achat des articles de plomberie au profit de la prison locale Ait Melloul 1.](2026-12-12_67-2026PLAM1_427584.md) | DIRECTEUR DE LA PRISON LOCALE D'AIT MELLOUL. | INEZGANE-AIT MELLOUL |
 | 12/12/2026 18:00 | 43/2026 | [ACHAT DE FOURNITURE ÉLECTRIQUE DESTINÉE A L’ENTRETIEN COURANT DU RÉSEAU ÉLECTRIQUE ( LES TRAVAUX SERONT RÉALISES PAR L’É](2026-12-12_43-2026_426848.md) | C.T. LAMNIZLA | TAROUDANNT |
 | 12/12/2026 20:00 | BC166/2026ISADAC | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire au profit de l’I](2026-12-12_BC166-2026ISADAC_427766.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 12/12/2026 20:30 | PMP-TG-63/2026 | [Complément de la Fourniture d'outillage nécessaire pour l'entretien du réseau routier de la Direction Provinciale de l’E](2026-12-12_PMP-TG-63-2026_427801.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
@@ -111,11 +102,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 31/2026 | [Achat de la matière d’œuvre et petit outillage « ELECTRICITE BATIMENT » pour le centre de Formation Prison Locale Berkan](2026-12-14_31-2026_428182.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 14/12/2026 14:00 | 30/2026 | [Achat de la matière d’œuvre et petit outillage « PEINTURE » pour le centre de Formation Prison Locale Berkane.](2026-12-14_30-2026_428168.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 14/12/2026 14:00 | 28/2026 | [Achat de fournitures électrique pour entretien réseau Eclairage Public](2026-12-14_28-2026_428567.md) | Commune de IMOUZZER | AGADIR IDA OU TANANE |
+| 14/12/2026 14:00 | 242/2026/CHPG | [fourniture d'articles de droguerie pour CHP GUERCIF](2026-12-14_242-2026-CHPG_429357.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 14/12/2026 15:00 | 02/PN/PA/2026. | ❌ [ACHAT DIVERS ARTICLES D’OUTILLAGE POUR LE COMPTE DE LA DÉLÉGATION PROVINCIALE DE LA PROMOTION NATIONALE.](2026-12-14_02-PN-PA-2026_426597.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
 | 14/12/2026 15:00 | CRE04-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Carrosserie Pei](2026-12-14_CRE04-2026_429170.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 14/12/2026 15:00 | CRE06-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la peintre vitrier Destiné](2026-12-14_CRE06-2026_429208.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 14/12/2026 15:20 | 79/2026 | [Achat de fourniture extinceurs pour l entretien des batiments administratifs de la province d'assa zag.](2026-12-14_79-2026_429390.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 15:50 | 147/2026 | [Achat de Contreplaqué et Bois rouge, pour l’Institut des Techniciens Spécialisés en Mécanique Agricole et Equipement Rur](2026-12-14_147-2026_429438.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
 | 14/12/2026 16:00 | BC118/2026/BG/PT | [Achat de peinture pour l'entretien des bâtiments administratifs de la Province de Taza.](2026-12-14_BC118-2026-BG-PT_427191.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 14/12/2026 16:00 | 08/2026/DPN/PG | [Achat de petit outillage destiné à la DPN](2026-12-14_08-2026-DPN-PG_428224.md) | Province de Guercif | GUERCIF |
+| 14/12/2026 16:00 | 42/2026 | [ACHAT D’OUTILLAGE ET QUINCAILLERIE](2026-12-14_42-2026_429345.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
+| 14/12/2026 16:10 | 60/2026 | [achat d'un Chauffe Eau électrique au profit de l'ISPITS de Fès](2026-12-14_60-2026_429449.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 14/12/2026 16:15 | 41/DRFM/2026 | [ACHAT DE PETIT OUTILLAGE POUR LE COMPTE DE LA DIRECTION REGIONALE DES DOUANES DE FES MEKNES](2026-12-14_41-DRFM-2026_428805.md) | DIRECTEUR REGIONAL DES DOUANES DE FES MEKNES | FES |
+| 14/12/2026 16:30 | 43/2026 | [ACHAT DE PLOMBERIE SANITAIRE.](2026-12-14_43-2026_429352.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
+| 14/12/2026 17:00 | 44/2026 | [Achat de fournitures électriques, électroniques et techniques](2026-12-14_44-2026_429358.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 15/12/2026 09:00 | 08/2026-CFP-MOHAMMEDIA1 | [Achat de matière d’œuvre, petit outillage et didactique, pour les filières du secteur génie électrique destinés à la For](2026-12-15_08-2026-CFP-MOHAMMEDIA1_426857.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 1 | MAROC, MOHAMMADIA |
 | 15/12/2026 09:30 | 98/2026/CRRATNG | [Acquisition de fournitures diverses pour projet AIEA Irradiation](2026-12-15_98-2026-CRRATNG_427496.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 251/2026 | [Achat et livraison du matériel de quincaillerie et d’outillage technique pour les besoins du service informatique](2026-12-15_251-2026_425519.md) | FONDATION NATIONALE DES MUSEES | RABAT, SALE, CASABLANCA, MARRAKECH |
@@ -124,9 +123,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 14/2026 | [ACHAT DE FOURNITURE ELECTRIQUE AU PROFIT DE LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI](2026-12-15_14-2026_427717.md) | Commune AYIR | SAFI |
 | 15/12/2026 10:00 | 750/CAL/2026 | [Achat de petit matériel](2026-12-15_750-CAL-2026_428592.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 10:00 | 32/26 | [Fourniture et pose d'articles d'électricité au profit de l'Agence Urbaine de Fès](2026-12-15_32-26_428857.md) | AGENCE URBAINE DE FES | FES |
+| 15/12/2026 10:00 | 8/2026 | [ACHAT DE PETIT OUTILLAGE ET FOURNITURES DE QUINCAILLERIE POUR LE CENTRE CULTUREL SALA AL JADIDA](2026-12-15_8-2026_429388.md) | CENTRE CULTUREL SALA AL JADIDA | SALE |
 | 15/12/2026 11:30 | 63/2026/CM | [Achat de peinture à la Commune de Missour Province de Boulemane.](2026-12-15_63-2026-CM_429005.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 15/12/2026 12:00 | 19/2026 | [ACHAT DES POUBELLES A DECHETS DE 360L AU PROFIT DE LA COMMUNE AIT OURIBEL](2026-12-15_19-2026_427102.md) | Commune rurale de AIT OURIBEL | MAROC, KHEMISSET |
 | 15/12/2026 12:00 | 21/2026 | [ACHAT DE PEINTURE POUR LA COMMUNE MZOUDA.](2026-12-15_21-2026_429013.md) | Commune M'ZOUDA | CHICHAOUA |
+| 15/12/2026 12:00 | 64/2026/CM | [Achat de petit outillages destinés pour peinture à la Commune de Missour Province de Boulemane.](2026-12-15_64-2026-CM_429414.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 15/12/2026 14:00 | 27/2026 | [ACHAT DU MATERIEL D'ENTRETIEN DES POINTS D'EAU.](2026-12-15_27-2026_429155.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 16/12/2026 11:30 | 26JZN0079 | [ACHAT DE FOURNITURES ELECTRIQUES](2026-12-16_26JZN0079_428816.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 16/12/2026 12:00 | 91/FE/2026 | [Fourniture et pose de projecteurs solaires LED au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-](2026-12-16_91-FE-2026_428642.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
@@ -136,10 +137,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 07/2026 | [Achat de tube U-PVC et de moteurs des pompes immergées pour l'entretien des points d'eau.](2026-12-17_07-2026_429165.md) | Commune ERRAFIAYA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
 
-## Clôturés (62)
+## Clôturés (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 17:00 | 52-2026 | [Achat de fournitures sanitaires pour l'entretien du bâtiment abritant le siège de la Préfecture d'Oujda Angad](2026-12-12_52-2026_427664.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
+| 12/12/2026 17:00 | 67-2026PLAM1 | [Achat des articles de plomberie au profit de la prison locale Ait Melloul 1.](2026-12-12_67-2026PLAM1_427584.md) | DIRECTEUR DE LA PRISON LOCALE D'AIT MELLOUL. | INEZGANE-AIT MELLOUL |
+| 12/12/2026 16:30 | 100/2026/DMSPST | [ACHAT DES ARTICLES DE QUINCAILLERIE, ÉLECTRICITÉ ET DE PLOMBERIE AU PROFIT DE LA DELEGATION DE MINISTERE DE LA SANTE ET ](2026-12-12_100-2026-DMSPST_427628.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
+| 12/12/2026 16:30 | 82/2026 | [Approvisionnement en divers articles de droguerie pour l’entretien des bâtiments administratifs de la Cité Universitaire](2026-12-12_82-2026_427593.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 12/12/2026 16:30 | 31/2026 | [FOURNITURE ET TRANSPORT POLYTHELYINE PEHD POUR L’ADDUCTION D’EAU POTABLE A CT LAMHADI](2026-12-12_31-2026_427570.md) | C.T. LAMHADI | TAROUDANNT |
+| 12/12/2026 16:00 | 43/2026 | [Achat de diverses fournitures pour l’entretien des bâtiments de la cité universitaire Safi.](2026-12-12_43-2026_427453.md) | CITE UNIVERSITAIRE SAFI | SAFI |
+| 12/12/2026 15:40 | 58/2026 | [Fourniture des articles d’électricité au Profit de la Prison Locale de Tanger 2](2026-12-12_58-2026_427084.md) | DIRECTEUR DE LA PRISON LOCALE DE TANGER 2 | TANGER-ASSILAH |
+| 12/12/2026 14:40 | 07/2026 | [ACHAT DE DIVERSES FOURNITURES DE QUINCAILLERIE ET DROGUERIE AU PROFIT DE LA DIRECTION DU LIVRE DES BIBLIOTHEQUES ET DES ](2026-12-12_07-2026_427349.md) | DIRECTEUR DU LIVRE , DES BIBLIOTHEQUES ET DES ARCHIVES | MAROC, RABAT |
+| 12/12/2026 14:00 | 89/2026/BG | [Acquisition des articles de droguerie pour entretien des bâtiments administratifs au siège de la Préfecture de Marrakech](2026-12-12_89-2026-BG_426993.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 13:10 | 49-2026 | [Achat de Fourniture de droguerie, d'électricité pour l’entretien des locaux de la Préfecture d’Oujda Angad](2026-12-12_49-2026_427146.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
 | 12/12/2026 13:10 | 005.2026BF | [Achat de Matière d’Œuvre et Petit Outillage destinée à la formation pour la filière (FROIT ET GENIE THERMIQUE) au profit](2026-12-12_005-2026BF_426918.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE EL WAHDA TARFAYA | LAAYOUNE |
 | 12/12/2026 13:00 | 35/2026/CMCLSH | [Achat de fourniture diverses destinée à la formation au profit de la Cité des Métiers et des compétences (CMC LAAYOUNE) ](2026-12-12_35-2026-CMCLSH_427045.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |

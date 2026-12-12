@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | BC52DPE/2026 | [ACHAT D’ARTICLES POUR HANDICAPES DESTINES A DE DELEGATION DE LA SANTE ET DE PROTECTION SOCIALE ERRACHIDIA.](2026-12-14_BC52DPE-2026_427174.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 12:00 | 61-2026 | [ACHAT ET POSE DES PROTHESES AUDITIVES DESTINEES AUX PERSONNES EN SITUATION DE HANDICAP AUDITIF RELEVANT DE LA DELEGATION](2026-12-14_61-2026_429298.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE SAFI | SAFI |
 | 14/12/2026 12:15 | BC54DPE/2026 | [ACHAT D’ARTICLES POUR HANDICAPES DESTINES A DE DELEGATION DE LA SANTE ET DE PROTECTION SOCIALE ERRACHIDIA](2026-12-14_BC54DPE-2026_428803.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
+| 14/12/2026 13:00 | 82/DMSPSJ/2026 | [Achat d'article de correction de vue destinées aux handicapés visuels au profit de la délégation du ministère de la sant](2026-12-14_82-DMSPSJ-2026_429302.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PROVINCE JERRADA | JERADA |
 | 14/12/2026 16:00 | 47/2026 | [achat d’appareils et d’outilles de rééducation destinés au centre de rééducation physique d’orthophonie et d’orthoptie à](2026-12-14_47-2026_427445.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 16:00 | 43/2026 | [achat de matériel de rééducation destinés au centre de rééducation physique d’orthophonie et d’orthoptie à la Province E](2026-12-14_43-2026_427386.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 

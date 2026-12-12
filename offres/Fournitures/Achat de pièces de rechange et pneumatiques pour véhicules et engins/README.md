@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 01-26-BF-MO-AUTO-CMC | [Achat de pièces de rechange et pneumatiques pour véhicules et engins : Achat de la matière d’œuvre destinée à la formati](2026-12-14_01-26-BF-MO-AUTO-CMC_426637.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 14/12/2026 12:00 | 47/2026 | [Achat de pièces de rechange et pneumatiques pour véhicules et engins pour le compte de la commune d'Outat El haj.](2026-12-14_47-2026_428218.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
 | 14/12/2026 12:15 | 41/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES COMMUNALE](2026-12-14_41-2026_428873.md) | Commune de AIT MILK | CHTOUKA-AIT BAHA |
+| 14/12/2026 14:15 | 26/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR VEHICULES ET ENGINS](2026-12-14_26-2026_429365.md) | Commune rurale de OUTERBAT | MIDELT |
+| 14/12/2026 15:00 | 25/2026 | [Entretien et Réparation des véhicules et engins](2026-12-14_25-2026_429382.md) | Commune de JDIRIYA | ES-SEMARA |
+| 15/12/2026 10:00 | 34/2026 | [Achat de pièces de rechange et pneumatiques pour les véhicules et engins](2026-12-15_34-2026_429398.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 11:00 | 81/2026/CRRAR | [Achat de pièces de rechange pour les domaines expérimentaux relevant du Centre Régional de la Recherche Agronomique de R](2026-12-15_81-2026-CRRAR_425119.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 
 ## Clôturés (6)

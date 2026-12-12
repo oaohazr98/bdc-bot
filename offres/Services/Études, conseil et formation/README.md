@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 45/2026 | [Etude technique ayant pour but l’exécution des travaux d’assainissement liquide aux quartiers suivants : Al Amal 1 et 2 ](2026-12-12_45-2026_427115.md) | Commune urbaine de MY DRISS ZERHOUN | MEKNES |
-| 12/12/2026 15:00 | 39/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-12_39-jeunesse-2026_427250.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 12/12/2026 15:00 | 2026/DP/12 | [PRESTATIONS D’ASSISTANCE, D’ÉTUDE ET DE SUIVI DE CONFORMITÉ DES TRAVAUX D’AMENAGEMENT ET D’INSTALLATION D’UN SYSTÈME DE ](2026-12-12_2026-DP-12_427243.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 12/12/2026 15:45 | 101/2026 | [Etude d'expertise technique des Bâtiments abritant le parc auto provinciale relevant de la delegation provinciale de la ](2026-12-12_101-2026_427478.md) | Délegation du Ministere de la Santé de Midelt | MIDELT |
-| 12/12/2026 16:00 | 11/2026 | ❌ [ETUDE ET SUIVI DES TRAVAUX DE CONSTRUCTION DU MUR DE CLOTURE MACONNERIER EN AGGLOS DE DAR TALIB AU CENTRE DE LA COMMUNE ](2026-12-12_11-2026_427419.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 12/12/2026 20:00 | 13/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE CONSTRUCTION DU MUR DE CLÔTURE MACONNERIER EN AGGLOS DE DAR TALIB AU CENTRE DE L](2026-12-12_13-2026_427743.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 12/12/2026 20:00 | 12/2026 | [ÉTUDE ET ASSISTANCE TECHNIQUE RELATIVES AUX PROJETS D’AMAE’NAGEMENT DE LA ROUTE Y COPMRIS STATION POUR GRANDS TAX AU CEN](2026-12-12_12-2026_427732.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 12/12/2026 20:30 | 05/2026/INDH/PACA | [Formation et renforcement des capacités au profit des membres des Comités Locaux (CLDH) pour le Développement Humain , d](2026-12-12_05-2026-INDH-PACA_427789.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
@@ -52,6 +47,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 18/2026 | [Décision de retrait d'attribution et de déclaration d'infructuosité de l'avis d'achat par bon de commande N° 17/2026.](2026-12-14_18-2026_428789.md) | Commune rurale de TIDDAS | KHEMISSET |
 | 14/12/2026 12:00 | 35/2026 | [ÉTUDES TECHNIQUES ET SUIVI DE LA PISTE AIT BEN BIHI ET AIT SIYAS LA COMMUNE TERRITORIALE IDA OU MOUMEN.](2026-12-14_35-2026_428275.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
 | 14/12/2026 12:00 | 16/2026 | [Prestation de formation pratique d’une journée sur le Portail Marocain des Marchés Publics](2026-12-14_16-2026_429273.md) | DIRECTION REGIONAL DE L'EMPLOI DE RABAT | RABAT |
+| 14/12/2026 12:00 | 108/ISITT/2026 | [Étude technique et suivi des travaux de réalisation d’un réseau informatique, téléphonique et d’un système de vidéosurve](2026-12-14_108-ISITT-2026_429288.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:30 | 25/2026 | [Formation.](2026-12-14_25-2026_428118.md) | CHAMBRE DES PECHES MARITIMES DE LA MEDITERRANNEE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:30 | 12/INDH/2026 | [ÉTUDE TECHNIQUE ET SUIVI DU PROJET DE CONSTRUCTION DE QUATRE (04) UNITÉS PRÉSCOLAIRES DANS LA PROVINCE DE KHEMISSET.](2026-12-14_12-INDH-2026_428705.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 14/12/2026 13:00 | 05/2026/DPA/48/SAHA | [CONTROLE ET OPTIMISATION DES ETUDES TECHNIQUES ET CONTROLE DES TRAVAUX D’AMENAGEMENT ET DE REHABILITATION DU SOUK HEBDOM](2026-12-14_05-2026-DPA-48-SAHA_426420.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
@@ -59,6 +55,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 062026/DPA/48/SAHA | [ETUDE ET SUIVI DES TRAVAUX D’AMENAGEMENT DES UNITES DE VALORISATION DANS LES COMMUNES TERRITORIALES SERGHINA ET TALZEMT,](2026-12-14_062026-DPA-48-SAHA_428718.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 14/12/2026 14:00 | 13/2026 | [Etude de Conception, développement et mise en œuvre d’une base de données et d’un système d’information (archivage élect](2026-12-14_13-2026_428059.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
 | 14/12/2026 14:30 | BCCAC28/2026 | [Etude pour la mise en place d’un système d’adressage pour la commune Ain Cheggag.](2026-12-14_BCCAC28-2026_428973.md) | COMMUNE AIN CHEGGAG | SEFROU |
+| 14/12/2026 14:30 | 55/CASL/2026 | [Étude technique relative au projet d'extension du réseau d'eau potable au douar Aïn Jerrah – Commune Ait Sebaa Lajrouf.](2026-12-14_55-CASL-2026_429374.md) | COMMUNE AIT SEBAA LAJROUF | SEFROU |
 | 14/12/2026 15:00 | 17/NARSA-DT/2026 | [ORGANISATION D’UNE FORMATION AU PROFIT DU PERSONNEL DE LA DIRECTION REGIONALE DE LA NARSA DRAA TAFILALET](2026-12-14_17-NARSA-DT-2026_427639.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIOANLE DE LA SECUTITE ROUTIERE DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 15:00 | 14/2026 | [La réalisation d'étude technique des travaux de construction en bicouche des pistes Consistance de la prestation](2026-12-14_14-2026_428109.md) | Commune rurale de AIT AMMAR | KHOURIBGA |
 | 14/12/2026 15:00 | 59/2026 | [Etude et conception de l’aménagement de l’espace touristique Boudilite](2026-12-14_59-2026_428405.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
@@ -88,10 +85,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 02/INV/2026/DRCADT | [ASSISTANCE TECHNIQUE, ENCADREMENT ET ACCOMPAGNEMENT PAR LE CONSEIL AGRICOLE PRIVE DES AGRICULTEURS BENEFICIAIRES DES PRO](2026-12-16_02-INV-2026-DRCADT_427854.md) | ONCA-Direction Regionale de l'Office National du Conseil Agricole Region de Draa-Tafilalet | TINGHIR |
 | 17/12/2026 12:00 | 55/2026 | [REALISATION DE PRESTATIONS DE FORMATION AU PROFIT DU PERSONNEL DE L’AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE](2026-12-17_55-2026_428280.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (29)
+## Clôturés (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:00 | 11/2026 | ❌ [ETUDE ET SUIVI DES TRAVAUX DE CONSTRUCTION DU MUR DE CLOTURE MACONNERIER EN AGGLOS DE DAR TALIB AU CENTRE DE LA COMMUNE ](2026-12-12_11-2026_427419.md) | Commune rurale de FIFI | CHEFCHAOUEN |
+| 12/12/2026 15:45 | 101/2026 | [Etude d'expertise technique des Bâtiments abritant le parc auto provinciale relevant de la delegation provinciale de la ](2026-12-12_101-2026_427478.md) | Délegation du Ministere de la Santé de Midelt | MIDELT |
+| 12/12/2026 15:00 | 39/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-12_39-jeunesse-2026_427250.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
+| 12/12/2026 15:00 | 2026/DP/12 | [PRESTATIONS D’ASSISTANCE, D’ÉTUDE ET DE SUIVI DE CONFORMITÉ DES TRAVAUX D’AMENAGEMENT ET D’INSTALLATION D’UN SYSTÈME DE ](2026-12-12_2026-DP-12_427243.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 12/12/2026 14:00 | 45/2026 | [Etude technique ayant pour but l’exécution des travaux d’assainissement liquide aux quartiers suivants : Al Amal 1 et 2 ](2026-12-12_45-2026_427115.md) | Commune urbaine de MY DRISS ZERHOUN | MEKNES |
 | 12/12/2026 13:00 | 39/2026 | [Étude hydrologique et hydraulique de trente (30) zones de franchissement et points de coupure situés sur la RN5 entre le](2026-12-12_39-2026_426176.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 13:00 | 08/2026/CTBM | [ELABORATION D’UNE ETUDE TECHNIQUE ET SUIVI DES TRAVAUX D’AMENAGEMENT D’UN PONT SUR OUED BOUNDA A DOUAR TRIFA_COMMUNE BNI](2026-12-12_08-2026-CTBM_426080.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
 | 12/12/2026 12:00 | 15/2026 | ❌ [Décision d’annulation d’avis d’achat sur bon de commande N° : 13/2026](2026-12-12_15-2026_426583.md) | Commune de TIGHIRT | SIDI IFNI |

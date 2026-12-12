@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | BC-MDISATT-2026 | [: Bon de Commande relatif à l achat de matériel didactique au profit de l institut spécialise des arts traditionnel de T](2026-12-12_BC-MDISATT-2026_427078.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | KHEMISSET |
-| 12/12/2026 15:00 | 49-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_49-2026_426878.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
-| 12/12/2026 16:00 | 44/2026 | [Achat de livre pour le compte de l'INAS](2026-12-12_44-2026_427326.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
-| 12/12/2026 16:00 | 30/2026 | [Achat des livres pour la remise en prix](2026-12-12_30-2026_427274.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 12/12/2026 18:00 | 49/ITSAOA/2026 | [ACHAT DE FOURNITURE SCOLAIRE POUR LES STAGIARES](2026-12-12_49-ITSAOA-2026_427666.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 20:00 | BC167/2026ISADAC | [Achat de matériel et de fourniture scolaire au profit de l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle](2026-12-12_BC167-2026ISADAC_427788.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 12/12/2026 20:10 | 1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-12-12-INV-2026_427800.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
@@ -31,16 +27,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 01FBPLLOUDAYA/BF/2026 | [Achat de fourniture de bureau pour le centre de formation au sein de la PL Loudaya relevant du Complexe de Formation Pro](2026-12-14_01FBPLLOUDAYA-BF-2026_427927.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 14/12/2026 12:00 | 23/DPJT/2026 | [Achat de fournitures scolaires destinées aux ateliers éducatifs de la direction provinciale du ministère délégué auprès ](2026-12-14_23-DPJT-2026_428806.md) | DIRECETEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS A TARFAYA | TARFAYA |
 | 14/12/2026 12:15 | 135/2026 | [projet centre d’enseignement de la langue anglaise au profit de l’Auto Entrepreneur AQERTIT ADIL.](2026-12-14_135-2026_429279.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
+| 14/12/2026 15:00 | CRE05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Coiffure Destin](2026-12-14_CRE05-2026_429185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (8)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:00 | 44/2026 | [Achat de livre pour le compte de l'INAS](2026-12-12_44-2026_427326.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
+| 12/12/2026 16:00 | 30/2026 | [Achat des livres pour la remise en prix](2026-12-12_30-2026_427274.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 12/12/2026 15:00 | 49-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_49-2026_426878.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
+| 12/12/2026 14:00 | BC-MDISATT-2026 | [: Bon de Commande relatif à l achat de matériel didactique au profit de l institut spécialise des arts traditionnel de T](2026-12-12_BC-MDISATT-2026_427078.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | KHEMISSET |
 | 12/12/2026 12:45 | 10/12/FNC/2026 | [Achat de vidéoprojecteurs pour le compte Faculté des Sciences et Techniques Guelmim relevant de l’Université Ibn Zohr.](2026-12-12_10-12-FNC-2026_426817.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | GUELMIM |
 | 12/12/2026 12:00 | 46/DRC/2026 | [ACHAT DE MATERIEL ET DE FOURNITURE SCOLAIRE AU PROFIT DU CONSERVATOIRE DE MUSIQUE ET D’ART CHOREGRAPHIQUE DE Moulay Rach](2026-12-12_46-DRC-2026_426946.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 12/12/2026 12:00 | 50-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_50-2026_426885.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |

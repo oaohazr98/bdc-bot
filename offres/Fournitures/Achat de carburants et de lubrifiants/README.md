@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 33/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-12_33-TA-BC-2026_427179.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
-| 12/12/2026 14:30 | 36/2026 | [Achat de Carburant pour la DRETL de Laâyoune Sakia EL Hamra](2026-12-12_36-2026_427302.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE ET DE L EAU LAAYOUNE | LAAYOUNE |
-| 12/12/2026 16:15 | 00035/2026 | [ACHAT DU GASOIL POUR VÉHICULES ET ENGINS .](2026-12-12_00035-2026_427579.md) | Commune rurale de TAOUNZA | AZILAL |
 | 12/12/2026 18:05 | 24BC2026 | [Achat de lubrifiants et AdBlue](2026-12-12_24BC2026_427735.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 13/12/2026 12:00 | 32/2026 | [Achat du Carburant et lubrifiants](2026-12-13_32-2026_428082.md) | Commune rurale de BOUZEMMOUR | ESSAOUIRA |
 | 13/12/2026 16:30 | 18/2026 | [Achat de carburant pour des engins de groupement des communes 'ATTAAOUEN' destinés à Collectivité territoriale Bni bouzr](2026-12-13_18-2026_428707.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
@@ -16,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 27/2026/CO/PAZ | [ACHAT DE GASOIL.](2026-12-14_27-2026-CO-PAZ_426929.md) | Commune rurale de OUAOULA | AZILAL |
 | 14/12/2026 09:00 | 76/2026/DRSPS-DT | [ACHAT DE GASOIL ET DE LIQUIDE DE REFROIDISSEMENT POUR LES BESOINS DE FONCTIONNEMENT DU GROUPE ÉLECTROGÈNE AU NIVEAU DE L](2026-12-14_76-2026-DRSPS-DT_428263.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 10:00 | 44/ISPM/2026 | [Achat de gasoil et lubrifiants pour le navire-école ARRACHID III](2026-12-14_44-ISPM-2026_391140.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 10:00 | 06/DBM/INDH/2026 | [Achat du carburant destiné aux véhicules mobilisés pour le transport des comités provinciaux et cadres techniques et org](2026-12-14_06-DBM-INDH-2026_427892.md) | GOUVERNEUR DE TAOURIRTE | TAOURIRT |
 | 14/12/2026 10:30 | 25/2026 | [ACHAT DE CARBURANTS AU PROFIT DU COMMUNE KHOUZAMA](2026-12-14_25-2026_428344.md) | Commune rurale de KHOUZAMA | OUARZAZATE |
 | 14/12/2026 11:00 | 71/2026 | [Achat de carburant pour le fonctionnement du Parc Auto de la Province de Taroudannt](2026-12-14_71-2026_426955.md) | GOUVERNEUR DE LA PROVINCE DE TAROUDANNT | TAROUDANNT |
 | 14/12/2026 12:00 | 57/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-14_57-2026-DRKK_425819.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
@@ -30,10 +28,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
-## Clôturés (7)
+## Clôturés (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:15 | 00035/2026 | [ACHAT DU GASOIL POUR VÉHICULES ET ENGINS .](2026-12-12_00035-2026_427579.md) | Commune rurale de TAOUNZA | AZILAL |
+| 12/12/2026 14:30 | 36/2026 | [Achat de Carburant pour la DRETL de Laâyoune Sakia EL Hamra](2026-12-12_36-2026_427302.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE ET DE L EAU LAAYOUNE | LAAYOUNE |
+| 12/12/2026 14:00 | 33/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-12_33-TA-BC-2026_427179.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 11/12/2026 16:00 | 02/2026 | [achat de carburants.](2026-12-11_02-2026_426262.md) | Commune rurale de ANERGUI | MAROC, AZILAL |
 | 11/12/2026 16:00 | 01-26-BF-CARBURANT-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-CARBURANT-CMC_426290.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 16:00 | 160/2026/IAV | [Achat de gasoil dans le cadre du projet MCRDV 2025](2026-12-11_160-2026-IAV_425928.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |

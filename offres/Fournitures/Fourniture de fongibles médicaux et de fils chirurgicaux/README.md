@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 16:30 | 93/2026/DMSPSD | [Achat de consommable médicaux destinés à l'Hôpital Provincial de Driouch.](2026-12-12_93-2026-DMSPSD_427631.md) | Délégation Provinciale de Driouch | DRIOUCH |
-| 12/12/2026 16:30 | 32/2026/CHPESS | [l’Achat de fongibles médicaux chirurgicaux pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abde](2026-12-12_32-2026-CHPESS_426791.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 13/12/2026 13:00 | 68/26 | [Achat de fongibles médicaux pour DMSPS Rhamna.](2026-12-13_68-26_428340.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 13/12/2026 14:00 | 79/DMSPSJ/2026 | [Achat de consommables médicaux et de fils chirurgicaux destinés au centre dentaire relevant de la DMSPSJ.](2026-12-13_79-DMSPSJ-2026_428399.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PROVINCE JERRADA | JERADA |
 | 14/12/2026 09:00 | 32/2026/CHPT | [Achat de fongibles médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-14_32-2026-CHPT_428833.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
@@ -26,10 +24,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (9)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:30 | 93/2026/DMSPSD | [Achat de consommable médicaux destinés à l'Hôpital Provincial de Driouch.](2026-12-12_93-2026-DMSPSD_427631.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 12/12/2026 16:30 | 32/2026/CHPESS | [l’Achat de fongibles médicaux chirurgicaux pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abde](2026-12-12_32-2026-CHPESS_426791.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 12/12/2026 12:00 | 41/2026 | [ACHAT DE FONGIBLES MEDICAUX CHIRURGICAUX](2026-12-12_41-2026_426678.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 12/12/2026 12:00 | R1/BCHMSRO/6/2026 | [Achat de fongibles médicaux](2026-12-12_R1-BCHMSRO-6-2026_426862.md) | GST - HOPITAL MATERNITE ET SANTE REPRODUCTRICE LES ORANGES | RABAT |
 | 11/12/2026 16:00 | 96/2026/GST | [Achat de fongibles médicaux Pour le District Sanitaire De Ouazzane.](2026-12-11_96-2026-GST_425846.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |

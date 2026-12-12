@@ -2,20 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (79)
+## ⏳ En cours (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 13:30 | 87/CHPT/2026 | [Achat des produits d'hygiène destinés au service d’hospitalisation au Centre Hospitalier Provincial de Taourirt](2026-12-12_87-CHPT-2026_427156.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 12/12/2026 14:00 | 37/jeunesse/2026 | [Achat de détergents et produits de nettoyage pour les établissements relevant de la Direction Provinciale du département](2026-12-12_37-jeunesse-2026_427106.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 12/12/2026 14:30 | 88/CHPT/2026 | [Achat de produits d’hygiène destinés au service radiologie au Centre Hospitalier Provincial De Taourirt .](2026-12-12_88-CHPT-2026_427226.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 12/12/2026 15:00 | 90/CHPT/2026 | [Achat de produits d’hygiène destinés au service maternité pour CHP TAOURIRT](2026-12-12_90-CHPT-2026_427385.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 12/12/2026 15:15 | 77/2026 | [Achat de produits d’hygiène au profit de la délégation préfectorale de la santé et de la protection sociale de Marrakech](2026-12-12_77-2026_427408.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 12/12/2026 15:30 | 18/2026 | [ACHAT DE PRODUIT MENAGER](2026-12-12_18-2026_427383.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 12/12/2026 15:30 | 89/CHPT/2026 | [Achat des produits de décontaminations et de stérilisations Destiné au service bloc opératoire pour le Centre Hospitalie](2026-12-12_89-CHPT-2026_427357.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 12/12/2026 15:30 | 127/CHPZ/2026 | [ACHAT DE PRODUITS DE DESINFECTION DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_127-CHPZ-2026_427114.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 12/12/2026 15:40 | 20/2026 | [ACHAT DE PRODUIT DES INFECTANTS](2026-12-12_20-2026_427435.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 12/12/2026 16:00 | 108/2026 | [Achat de détergents et produits de nettoyage pour le service des recherches atmosphériques et Programme Al Ghaït.](2026-12-12_108-2026_426398.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | CASABLANCA |
 | 12/12/2026 18:00 | 23BC2026 | [Fournitures et produits d'entretien et de nettoyage](2026-12-12_23BC2026_427716.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 12/12/2026 18:00 | 30/2026 | [Achat des produits de nettoyage pour la direction provinciale de la jeunesse de la culture et des sports département de ](2026-12-12_30-2026_427451.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 12/12/2026 20:00 | 114-2026-BG | [ACHAT DE PRODUITS DE NETTOYAGE AU PROFIT DES LOGEMENTS ADMINISTRATIFS DE LA PROVINCE DE CHEFCHAOUEN](2026-12-12_114-2026-BG_427708.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -70,10 +60,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 26/2026 | [ACHAT DU PRODUIT DE MENAGE POUR LE COMPTE DU CONSEIL PROVINCIAL DE MEDIOUNA](2026-12-14_26-2026_428017.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
 | 14/12/2026 12:30 | 29/2026 | [Achat de produits d’entretien ménager.](2026-12-14_29-2026_426988.md) | Commune urbaine de IFRANE | IFRANE |
 | 14/12/2026 12:30 | 11/2026 | [ACHAT DE PRODUITS DE DÉSINFECTION POUR LE SERVICE DE LA PHARMACIE DU DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_11-2026_427820.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
+| 14/12/2026 12:45 | 48/2026 | [ACHAT DE FOURNITURES ET PRODUITS DE NETTOYAGE DESTINES A LA DIRECTION PROVINCIALE DE BOUJDOUR](2026-12-14_48-2026_429331.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOUJDOUR | MAROC |
 | 14/12/2026 13:00 | 49/2026 | [Fournitures et produits d'entretien et de nettoyage au profit de la cite universitaire sais 1 Fès](2026-12-14_49-2026_428943.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 14/12/2026 13:00 | 26/2026 | [ACHAT DE PRODUITS D'ENTRETIEN ET DE NETTOYAGE POUR LES ETABLISSEMENT DE LA JEUNESSE REVANT DE LA DIRECTION PROVINCIALE D](2026-12-14_26-2026_429309.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
+| 14/12/2026 13:00 | 10/2026 | [Achat de produits d’entretien destinés aux établissements de la jeunesse relevant de la direction provinciale du ministè](2026-12-14_10-2026_417108.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
 | 14/12/2026 14:00 | 24/2026/CB | [ACHAT DE PRODUITS D’ENTRETIEN MENAGERS POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA PROVINCE DE TA](2026-12-14_24-2026-CB_428390.md) | Commune Rurale de BOUCHFAA | TAZA |
 | 14/12/2026 15:00 | 72/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-14_72-2026_427080.md) | Direction Provinciale du MEN FES | FES |
+| 14/12/2026 15:10 | 49/2026 | [Achat de fournitures et produits d'entretien pour le centre de sauvegarde Abdesalam Benani relevant de la directrice pré](2026-12-14_49-2026_429369.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 14/12/2026 15:30 | 08/2026 | [ACHAT DES PRODUITS D’ENTRETIEN](2026-12-14_08-2026_429392.md) | Direction Provinciale du Ministere de Jeunesse et Sport Province AOUSSERD | MAROC, AOUSSERD |
+| 14/12/2026 15:33 | BCE/GEP/72/2026 | [Achat d’articles nécessaire pour le nettoyage du siège de la Direction Provinciale de l’Équipement du Transport et de la](2026-12-14_BCE-GEP-72-2026_429425.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 14/12/2026 15:55 | 41/2026 | [achat de produits d'entretien et de nettoyage pour la direction provinciale-secteur jeunesse-de taounate](2026-12-14_41-2026_429441.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 14/12/2026 16:00 | 33/2026 | [ACHAT DE PRODUITS D ENTRETIEN MENAGER](2026-12-14_33-2026_428795.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 14/12/2026 18:00 | 45/2026 | [ACHAT DE PRODUITS DE NETTOYAGE](2026-12-14_45-2026_429393.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 15/12/2026 10:00 | 30/2026 | [Achat de produits d’entretien ménagers de la commune de Ben Khlil](2026-12-15_30-2026_425696.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 15/12/2026 10:00 | 51/2026/EXP | [ACHATS DE MATIERES ET FOURNITURES D'HYGIENE ET DE SANTE DESTINEES AUX ETABLISSEMENTS DE L’ENSEIGNEMENT PRIMAIRES ET COLL](2026-12-15_51-2026-EXP_426969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
 | 15/12/2026 10:00 | 54/2026 | [Entretien Courant de Cimetière ERRATAHA à la Commune d’Azrou](2026-12-15_54-2026_428939.md) | Commune urbaine de AZROU | IFRANE |
@@ -86,10 +84,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (33)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:00 | 108/2026 | [Achat de détergents et produits de nettoyage pour le service des recherches atmosphériques et Programme Al Ghaït.](2026-12-12_108-2026_426398.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | CASABLANCA |
+| 12/12/2026 15:40 | 20/2026 | [ACHAT DE PRODUIT DES INFECTANTS](2026-12-12_20-2026_427435.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 12/12/2026 15:30 | 18/2026 | [ACHAT DE PRODUIT MENAGER](2026-12-12_18-2026_427383.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 12/12/2026 15:30 | 89/CHPT/2026 | [Achat des produits de décontaminations et de stérilisations Destiné au service bloc opératoire pour le Centre Hospitalie](2026-12-12_89-CHPT-2026_427357.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 12/12/2026 15:30 | 127/CHPZ/2026 | [ACHAT DE PRODUITS DE DESINFECTION DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_127-CHPZ-2026_427114.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
+| 12/12/2026 15:15 | 77/2026 | [Achat de produits d’hygiène au profit de la délégation préfectorale de la santé et de la protection sociale de Marrakech](2026-12-12_77-2026_427408.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
+| 12/12/2026 15:00 | 90/CHPT/2026 | [Achat de produits d’hygiène destinés au service maternité pour CHP TAOURIRT](2026-12-12_90-CHPT-2026_427385.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 12/12/2026 14:30 | 88/CHPT/2026 | [Achat de produits d’hygiène destinés au service radiologie au Centre Hospitalier Provincial De Taourirt .](2026-12-12_88-CHPT-2026_427226.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 12/12/2026 14:00 | 37/jeunesse/2026 | [Achat de détergents et produits de nettoyage pour les établissements relevant de la Direction Provinciale du département](2026-12-12_37-jeunesse-2026_427106.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
+| 12/12/2026 13:30 | 87/CHPT/2026 | [Achat des produits d'hygiène destinés au service d’hospitalisation au Centre Hospitalier Provincial de Taourirt](2026-12-12_87-CHPT-2026_427156.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 12/12/2026 12:30 | 28/2026 | [Achat de Produits Désinfectants](2026-12-12_28-2026_427055.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 12/12/2026 12:00 | 164/2026 | [Achat des produits d’hygiène pour l’institut Supérieur des Professions Infirmières et Techniques de Santé d’Agadir annex](2026-12-12_164-2026_426613.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | TIZNIT |
 | 12/12/2026 12:00 | 116/BC/CNDP/2026 | [Achat de fournitures et produits d’entretien et de nettoyage pour le compte de la CNDP](2026-12-12_116-BC-CNDP-2026_425967.md) | COMMISSION NATIONALE DE CONTROLE DE LA PROTECTION DES DONNEES A CARACTERE PERSONNEL | RABAT |

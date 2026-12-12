@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-12_14-fsan-26BF_425217.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 12/12/2026 15:00 | 62/2026 | [Recharge et entretien des extincteurs aux bâtiments](2026-12-12_62-2026_427248.md) | CITE UNIVERSITAIRE TAZA | TAZA |
-| 12/12/2026 15:10 | 104/2026/CHR/BM | [maintenance préventive et corrective des générateurs d’hémodialyse marque BIOLIGHT installés au centre régional de dialy](2026-12-12_104-2026-CHR-BM_427403.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
-| 12/12/2026 15:15 | 22/12/FNC/2026 | [Entretien et réparation d'un Spectrophotomètre Pour LMER](2026-12-12_22-12-FNC-2026_427382.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 12/12/2026 16:00 | 55/2026 | [Entretien et installation d'un réseau informatique au profit de l'ISPITS de Fès](2026-12-12_55-2026_427224.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
-| 12/12/2026 16:00 | 62/2026 | [: Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.(autoclave)](2026-12-12_62-2026_426022.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
-| 12/12/2026 16:30 | 80/2026 | [Maintenance des postes électriques de la Cité Universitaire Amérchiche et son annexe. - NB : Le bon de commande n’est at](2026-12-12_80-2026_427561.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 12/12/2026 22:00 | 102/2026 | [Maintenance et remise en état de fonctionnement du groupe électrogène de 20 kVA.](2026-12-12_102-2026_427803.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 13/12/2026 13:00 | 84/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-13_84-2026_428255.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 13/12/2026 17:00 | 04/2026BF | [Prestation d'entretien, réparation et maintenance des équipements et matériels au profit du Complexe de Formation Profes](2026-12-13_04-2026BF_428899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MIRLEFT | SIDI IFNI |
@@ -43,10 +36,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 15/2026DRANEF-SM/SAF | [Entretien et réparation du mobilier et du matériel de Bureau au profit de la Direction Régionale de l’Agence Nationale d](2026-12-14_15-2026DRANEF-SM-SAF_427118.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
 | 14/12/2026 12:00 | 44/2026 | [ENTRETIEN ET RÉPARATION COURANT DE DEUX (02) PHOTOCOPIEUSES](2026-12-14_44-2026_428060.md) | C.T. LAMNIZLA | TAROUDANNT |
 | 14/12/2026 12:00 | 105/ISITT/2026 | [ENTRETIEN CLIMATISEURS AU NIVEAU DE L'ISITT](2026-12-14_105-ISITT-2026_429258.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 12:00 | 19/12/FOC/26 | [Achat en entretien de mobilier du bureau](2026-12-14_19-12-FOC-26_429234.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
 | 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 94/2026/CRRATNG | [Réparation et mise en service des appareils de distillation](2026-12-14_94-2026-CRRATNG_427423.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
+| 14/12/2026 16:00 | 52/2026/CHRG | [Maintenance préventive et corrective d’unité de traitement et de distribution d’eau pour centre d’hémodialyse.](2026-12-14_52-2026-CHRG_429435.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
+| 14/12/2026 16:00 | 68/2026 | [Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.](2026-12-14_68-2026_429370.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
 | 15/12/2026 10:00 | 69/ONSSA/DRFM/2026 | [Entretien, maintenance et mise en service des caméras de surveillance des entités relevant de la direction régionale de ](2026-12-15_69-ONSSA-DRFM-2026_427323.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES |
 | 15/12/2026 12:00 | 59/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .](2026-12-15_59-2026_411921.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 13:00 | 113/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-15_113-2026_428454.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
@@ -58,10 +54,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 
-## Clôturés (22)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:30 | 80/2026 | [Maintenance des postes électriques de la Cité Universitaire Amérchiche et son annexe. - NB : Le bon de commande n’est at](2026-12-12_80-2026_427561.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 12/12/2026 16:00 | 55/2026 | [Entretien et installation d'un réseau informatique au profit de l'ISPITS de Fès](2026-12-12_55-2026_427224.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
+| 12/12/2026 16:00 | 62/2026 | [: Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.(autoclave)](2026-12-12_62-2026_426022.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
+| 12/12/2026 15:15 | 22/12/FNC/2026 | [Entretien et réparation d'un Spectrophotomètre Pour LMER](2026-12-12_22-12-FNC-2026_427382.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 12/12/2026 15:10 | 104/2026/CHR/BM | [maintenance préventive et corrective des générateurs d’hémodialyse marque BIOLIGHT installés au centre régional de dialy](2026-12-12_104-2026-CHR-BM_427403.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
+| 12/12/2026 15:00 | 62/2026 | [Recharge et entretien des extincteurs aux bâtiments](2026-12-12_62-2026_427248.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 12/12/2026 14:00 | 14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-12_14-fsan-26BF_425217.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 12/12/2026 13:15 | 66/2026 | [ENTRETIEN ET REPARATION DES EQUIPEMENTS DE CUISINE ET BUANDERIE du centre d'estivage Bouznika plage relevant de la direc](2026-12-12_66-2026_427153.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 12/12/2026 12:30 | 07_2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de SFP kénitra](2026-12-12_07_2026_426917.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE KENITRA | KENITRA |
 | 12/12/2026 12:00 | 26/2026 | [Entretien courant de Matériel et Mobilier de Bureau](2026-12-12_26-2026_427015.md) | Commune urbaine de ZAG | ASSA-ZAG |

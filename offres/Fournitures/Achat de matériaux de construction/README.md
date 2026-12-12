@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 15:00 | 18/BC/2026 | [achat de ciment](2026-12-12_18-BC-2026_427364.md) | C.T. TIOUT | MAROC, TAROUDANNT |
-| 12/12/2026 15:00 | 77/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION POUR LA CLÔTURE DU CIMETIÈRE DE TIZZA .](2026-12-12_77-2026_427210.md) | Commune territorial ISSAFEN | TATA |
-| 12/12/2026 15:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-12_21-2026_427476.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 12/12/2026 15:30 | 21/BC/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE TIOUT](2026-12-12_21-BC-2026_427459.md) | C.T. TIOUT | MAROC, TAROUDANNT |
-| 12/12/2026 15:45 | 19/2026 | [ACHAT DE CIMENT](2026-12-12_19-2026_427405.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 12/12/2026 15:55 | 22/2026 | [ACHAT DE CHAUX](2026-12-12_22-2026_427493.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
 | 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
@@ -30,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 47/2026 | [Achat de matériaux de construction au profit de la cite universitaire sais 1 Fès.](2026-12-14_47-2026_428136.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 14/12/2026 10:00 | 16/2026 | [ACHAT DE CIMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_16-2026_427488.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 14/12/2026 10:00 | 11/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_11-2026_427347.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 46/2026 | [Achat de peinture et produits nécessaires pour peindre les bureaux de la commune d'Idmine](2026-12-14_46-2026_427882.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
 | 14/12/2026 10:10 | 46/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-14_46-2026-KH_427814.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 14/12/2026 11:00 | 07/2026 | [ACHAT DE PEINTURE](2026-12-14_07-2026_426161.md) | Commune rurale de TABANT | AZILAL |
 | 14/12/2026 11:00 | 18/2026 | [Fourniture de matériaux de construction, de fournitures électriques et d’articles de plomberie et de quincaillerie pour ](2026-12-14_18-2026_426732.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
@@ -47,10 +41,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:45 | 155/2026 | [ACHAT DE PEINTURE POUR L’ENTRETIEN DES LOCAUX DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE .](2026-12-14_155-2026_428638.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 13:00 | 18/2026 | [Achat de peinture](2026-12-14_18-2026_426961.md) | Commune rurale de JAHJOUH | EL-HAJEB |
 | 14/12/2026 13:00 | 39/2026 | [Achat de matériaux de construction pour la Direction Provinciale de l’Équipement, du Transport et de la Logistique d’Oua](2026-12-14_39-2026_429071.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
+| 14/12/2026 13:00 | 41/BC/DRAC/2026 | [Achat de matière première en Bois pour les Etablissements de la Formation Professionnelle relavant de la Direction Régio](2026-12-14_41-BC-DRAC-2026_429330.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
 | 14/12/2026 13:30 | 41/2026 | [achat des briques](2026-12-14_41-2026_428247.md) | Commune de Krifate | FQUIH BEN SALAH |
+| 14/12/2026 14:30 | BC/TA46/2026 | [Fourniture des matériaux de construction pour l’entretien du réseau routier de la Direction Provinciale de l’Equipement,](2026-12-14_BC-TA46-2026_429368.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 15:00 | 33/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA COMMUNE ASNI](2026-12-14_33-2026_427434.md) | Commune ASNI | AL HAOUZ |
 | 14/12/2026 15:00 | 160/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR L’ENTRETIEN ET REPARATION DU LOGEMENT ADMINISTRTIF DU GOUVERNEUR DE LA PROVINCE ](2026-12-14_160-2026_428931.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 14/12/2026 15:25 | 161/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR LA CONFECTION DES CERCUEILS DANS LE CADRE DE LUTTE CONTRE LES CATASTROPHES NATUR](2026-12-14_161-2026_429419.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 15:30 | 14/2026 | [Achat de peinture](2026-12-14_14-2026_428874.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
+| 14/12/2026 15:30 | 112/PMMP/PLA2/2026 | [Achat des articles de Ferronnerie au profit de la prison locale El Arjat 2](2026-12-14_112-PMMP-PLA2-2026_429400.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 2 | SALE |
 | 14/12/2026 16:00 | 47/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-14_47-2026_428624.md) | Commune MESKALA | ESSAOUIRA |
 | 15/12/2026 10:15 | 751/CAL/2026 | [achat de produits bruts des carrières](2026-12-15_751-CAL-2026_428616.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
@@ -62,10 +60,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 
-## Clôturés (23)
+## Clôturés (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
+| 12/12/2026 15:55 | 22/2026 | [ACHAT DE CHAUX](2026-12-12_22-2026_427493.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 12/12/2026 15:45 | 19/2026 | [ACHAT DE CIMENT](2026-12-12_19-2026_427405.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 12/12/2026 15:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-12_21-2026_427476.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 12/12/2026 15:30 | 21/BC/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE TIOUT](2026-12-12_21-BC-2026_427459.md) | C.T. TIOUT | MAROC, TAROUDANNT |
+| 12/12/2026 15:00 | 18/BC/2026 | [achat de ciment](2026-12-12_18-BC-2026_427364.md) | C.T. TIOUT | MAROC, TAROUDANNT |
+| 12/12/2026 15:00 | 77/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION POUR LA CLÔTURE DU CIMETIÈRE DE TIZZA .](2026-12-12_77-2026_427210.md) | Commune territorial ISSAFEN | TATA |
 | 12/12/2026 12:00 | 57/WRLSH/PT/CPT/BC/2026 | [Fourniture des sachets de chaux pour le compte de conseil provincial de Tarfaya](2026-12-12_57-WRLSH-PT-CPT-BC-2026_426930.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 12:00 | 54/WRLSH/PT/CPT/BC/2026 | [Achat d’enduit et de peinture au profit de conseil provincial de Tarfaya](2026-12-12_54-WRLSH-PT-CPT-BC-2026_426860.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 09:00 | 32/TA/BC/2026 | [Achat de matériaux de construction pour l’entretien du réseau routier relevant de la DPETL de Taourirt (Province de Taou](2026-12-12_32-TA-BC-2026_426697.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |

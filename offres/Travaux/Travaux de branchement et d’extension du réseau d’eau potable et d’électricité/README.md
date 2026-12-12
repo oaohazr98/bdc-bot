@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 16:30 | 114/INDH/2026 | [Travaux de renforcement de l’alimentation en eau potable par l’exploitation d’un forage dans la commune de Bni Chiker da](2026-12-12_114-INDH-2026_426800.md) | GOUVERNEUR DE NADOR | NADOR |
-| 12/12/2026 17:00 | 116/INDH/2026 | [Travaux de branchement et d’extension du réseau d’alimentation en eau potable, y compris l’équipement hydraulique et éle](2026-12-12_116-INDH-2026_427673.md) | GOUVERNEUR DE NADOR | NADOR |
 | 13/12/2026 12:00 | 52/2026 | [Entretien de l'installation d'eau publique](2026-12-13_52-2026_427079.md) | Commune rurale de OUED MALHA | CHEFCHAOUEN |
 | 13/12/2026 12:00 | 36/2026 | [: ÉQUIPEMENT D'UN FORAGE AU DOUAR TIZGUI CT TAMALOUKT](2026-12-13_36-2026_427856.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 13/12/2026 12:30 | 56/2026/DRSPSRO | [Travaux de branchement au réseau d’électricité de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-13_56-2026-DRSPSRO_428231.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
@@ -24,10 +22,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (6)
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 17:00 | 116/INDH/2026 | [Travaux de branchement et d’extension du réseau d’alimentation en eau potable, y compris l’équipement hydraulique et éle](2026-12-12_116-INDH-2026_427673.md) | GOUVERNEUR DE NADOR | NADOR |
+| 12/12/2026 16:30 | 114/INDH/2026 | [Travaux de renforcement de l’alimentation en eau potable par l’exploitation d’un forage dans la commune de Bni Chiker da](2026-12-12_114-INDH-2026_426800.md) | GOUVERNEUR DE NADOR | NADOR |
 | 12/12/2026 12:00 | 19/2026 | [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](2026-12-12_19-2026_426849.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
 | 12/12/2026 12:00 | 21/2026 | [TRAVAUX D’AMENAGEMENT DES POINTS D’EAU . AU DOUARS : KALLAL , RHOUNA,HASNAWA,BNI MALEK,ET BNI MESLEM CT SAHEL CHAMALI](2026-12-12_21-2026_426950.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
 | 12/12/2026 07:00 | 45/2026 | [Achat des citernes d'eau en plastique](2026-12-12_45-2026_426735.md) | Commune rurale de ASSAIS | ESSAOUIRA |

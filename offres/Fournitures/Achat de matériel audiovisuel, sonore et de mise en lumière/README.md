@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 13:40 | 44/BCE/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DE DEUX CENTRES D'ORIENTATION ET D'ACCOMPAGNEMENT PSYCHOLOGIQUE DES JEUNES AUX ](2026-12-12_44-BCE-2026_427220.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | CHICHAOUA, AL HAOUZ |
-| 12/12/2026 14:00 | 35-2026 | [Acquisition d'un téléviseur intelligent (Smart TV) 4K de 60 pouces (de type SAMSUNG ou équivalent) au profit de la Délég](2026-12-12_35-2026_427148.md) | Délégation Interministérielle aux Droits de l’Homme | RABAT |
-| 12/12/2026 15:00 | 68/2026 | [achat D’APPAREILS PHOTOS et DE CAMÉRAS VIDÉO PROFESSIONNELLES au profil des maisons des jeunes (Bouznika/Benslimane) rel](2026-12-12_68-2026_427365.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
-| 12/12/2026 15:00 | 13/DRAESL/2026 | [Achat de Mobilier de bureau pour la Direction Régionale de l'Artisanat et de l'Economie Solidaire Laayoune.](2026-12-12_13-DRAESL-2026_423084.md) | DELEGUE DE L'ARTISANAT ET L'ECONOMIE SOCIALE LAAYOUNE | LAAYOUNE, TARFAYA |
-| 12/12/2026 15:50 | 125/INDH/2026 | [Achat d’imprimante au profit de la province de Settat.](2026-12-12_125-INDH-2026_427505.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 16:00 | 127/BG/2026 | [Achat de matériels photographique et audiovisuel au profit de la Province de Settat.](2026-12-12_127-BG-2026_427546.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 16:10 | 128/INDH/2026 | [Achat des vidéoprojecteurs professionnels au profit de la province de Settat](2026-12-12_128-INDH-2026_427582.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 16:30 | 77/2026/MIC | [Achat de matériel audiovisuel](2026-12-12_77-2026-MIC_427614.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
-| 12/12/2026 16:30 | 81/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-12_81-BG-2026_427344.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
 | 12/12/2026 18:00 | 122/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-12_122-2026-ENSAO_427644.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 12/12/2026 18:15 | 71/2026 | [Fourniture et installation de materiel audiovisuel pour la salle de conférence de la direction régionale de l'artisanat ](2026-12-12_71-2026_427726.md) | DELEGUE DE L'ARTISANAT AGADIR-IDA OU TANANE | AGADIR IDA OU TANANE |
 | 12/12/2026 19:00 | 1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL](2026-12-12_1-9-12-INV-2026_427762.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
@@ -52,20 +43,33 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 8/2026 | [Achat de matériel audiovisuel pour le compte du Département du Développement Durable.](2026-12-14_8-2026_428335.md) | DIRECTION DE LA COOPERATION DU PARTENARIAT ET DE LA COMMUNICATION | RABAT |
 | 14/12/2026 12:00 | 20/DPAS/2026 | [Achat télévision smart au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_20-DPAS-2026_429294.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 12:00 | 134/2026 | [projet STUDIO TIMIZAR au profit de l’autoentrepreneur MOHAMED ELGHAZI.](2026-12-14_134-2026_429271.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
+| 14/12/2026 12:00 | 118/INDH/2026 | [Équipement de l’École 2SCoding de Selouane en matériel audiovisuel, dans le cadre de l’INDH – Province de Nador.](2026-12-14_118-INDH-2026_428975.md) | GOUVERNEUR DE NADOR | NADOR |
+| 14/12/2026 13:30 | 21/DPAS/2026 | [Achat des caméras de surveillance wifi au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_21-DPAS-2026_429340.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 14:30 | 158/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_158-2026_428785.md) | GOUVERNEUR DE BENSLIMANE | MAROC, CASABLANCA |
 | 14/12/2026 15:00 | 19/AUD-VIS/2026 | [Achat de matériel audio-visuel pour le compte de l’administration centrale du Ministère de l’Education Nationale, du Pré](2026-12-14_19-AUD-VIS-2026_427952.md) | Ministère de l’Education Nationale du Préscolaire et des Sports | RABAT |
 | 14/12/2026 15:00 | 72/2026 | [Achat de matériel audiovisuel destiné à la Direction régionale du Département de la Jeunesse de la région Béni Mellal-Kh](2026-12-14_72-2026_429109.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
 | 14/12/2026 16:30 | 45/2026/INRH/CRC | [Fourniture et installation de SMART-TV pour un usage professionnel efficace et durable : Salle de réunion du CR de l’INR](2026-12-14_45-2026-INRH-CRC_427568.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 15/12/2026 08:30 | BC-FC-03-ISSS-2026 | [Achat de matériel audiovisuel pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-03-ISSS-2026_429396.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 09:00 | 342FSTM/2026 | [Achat de matériel audiovisuel](2026-12-15_342FSTM-2026_428074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 15/12/2026 10:00 | 15/2026/SVOP | [Fourniture, installation et mise en service des équipements en matériel audio-visuel pour la salle de réunions de siège ](2026-12-15_15-2026-SVOP_428028.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 10:00 | 59/2026 | [ÉQUIPEMENT DES VOIES PUBLIQUES ET BATIMENTS ADMINISTRATIFS COMMUNALE PAR DES CAMERAS DE SURVEILLANCE A LA COMMUNE EL GUE](2026-12-15_59-2026_427087.md) | Commune urbaine de EL GUERDANE | TAROUDANNT |
+| 15/12/2026 11:00 | 56/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-15_56-2026_429412.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (24)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:30 | 77/2026/MIC | [Achat de matériel audiovisuel](2026-12-12_77-2026-MIC_427614.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
+| 12/12/2026 16:30 | 81/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-12_81-BG-2026_427344.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
+| 12/12/2026 16:10 | 128/INDH/2026 | [Achat des vidéoprojecteurs professionnels au profit de la province de Settat](2026-12-12_128-INDH-2026_427582.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
+| 12/12/2026 16:00 | 127/BG/2026 | [Achat de matériels photographique et audiovisuel au profit de la Province de Settat.](2026-12-12_127-BG-2026_427546.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
+| 12/12/2026 15:50 | 125/INDH/2026 | [Achat d’imprimante au profit de la province de Settat.](2026-12-12_125-INDH-2026_427505.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
+| 12/12/2026 15:00 | 68/2026 | [achat D’APPAREILS PHOTOS et DE CAMÉRAS VIDÉO PROFESSIONNELLES au profil des maisons des jeunes (Bouznika/Benslimane) rel](2026-12-12_68-2026_427365.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
+| 12/12/2026 15:00 | 13/DRAESL/2026 | [Achat de Mobilier de bureau pour la Direction Régionale de l'Artisanat et de l'Economie Solidaire Laayoune.](2026-12-12_13-DRAESL-2026_423084.md) | DELEGUE DE L'ARTISANAT ET L'ECONOMIE SOCIALE LAAYOUNE | LAAYOUNE, TARFAYA |
+| 12/12/2026 14:00 | 35-2026 | [Acquisition d'un téléviseur intelligent (Smart TV) 4K de 60 pouces (de type SAMSUNG ou équivalent) au profit de la Délég](2026-12-12_35-2026_427148.md) | Délégation Interministérielle aux Droits de l’Homme | RABAT |
+| 12/12/2026 13:40 | 44/BCE/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DE DEUX CENTRES D'ORIENTATION ET D'ACCOMPAGNEMENT PSYCHOLOGIQUE DES JEUNES AUX ](2026-12-12_44-BCE-2026_427220.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | CHICHAOUA, AL HAOUZ |
 | 12/12/2026 13:05 | 03/INV-FEGA/2026 | [Achat de matériel audiovisuel au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LAREFMO](2026-12-12_03-INV-FEGA-2026_427129.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 12/12/2026 13:00 | 62/2026 | [ACHAT DE MATERIEL DE MUSIC AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-12_62-2026_427023.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 12/12/2026 12:30 | 31CUAR2026 | [Achat de matériel audiovisuel, sonore et de mise en lumière pour la salle de sport de la cité universitaire Agdal](2026-12-12_31CUAR2026_427043.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |

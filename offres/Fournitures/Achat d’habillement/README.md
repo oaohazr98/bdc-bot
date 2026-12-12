@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 41/2026 | [ACHAT DES TENUES D'HABILLEMENT DES OUVRIERS de la Délégation Préfectorale de la Promotion Nationale de Rabat](2026-12-12_41-2026_424926.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 12/12/2026 15:30 | 23/2026 | [Achat d’habillement des jeunes pour le centre de sauvegarde de l’enfance relevant de la Direction Préfectorale de SKHIRA](2026-12-12_23-2026_427313.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
-| 12/12/2026 16:15 | 129/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-12_129-BG-2026_427594.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 16:40 | 0036/2026 | [ACHAT DES HABILLEMENTS AUX AGENTS Y AYANT DROIT.](2026-12-12_0036-2026_427648.md) | Commune rurale de TAOUNZA | AZILAL |
-| 12/12/2026 17:15 | 48/ITSAOA/2026 | [ACHAT D'HABILLEMENT](2026-12-12_48-ITSAOA-2026_427629.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 13/12/2026 12:00 | 62/BG/PSS/2026 | [Achat de gilets, de brassards et de casquettes d’identification destinés aux auxiliaires d’autorité de la Province de Si](2026-12-13_62-BG-PSS-2026_426986.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 13/12/2026 12:00 | 85/ITSAIH/2026 | [Achat d’habillements pour les élèves de l’ITSA d’Izemmouren – Al Hoceima.](2026-12-13_85-ITSAIH-2026_427878.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
 | 13/12/2026 12:20 | 71/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_71-2026_428191.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
@@ -34,9 +29,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 05/2026/ABR | [Achat d’habillement pour le compte de l’Aménagement du barrage Rhiss — Province d’Al Hoceïma](2026-12-14_05-2026-ABR_429124.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
 | 14/12/2026 12:00 | 70/INDH/2026 | [Achat des articles pour hommes sans domicile fixe à l’occasion de l’opération de la lutte contre la vague du froid au ti](2026-12-14_70-INDH-2026_429272.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS AL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 14:00 | 256/2026 | [Achat de costumes complets au profit des chauffeurs de la fondation nationale des musées](2026-12-14_256-2026_427973.md) | FONDATION NATIONALE DES MUSEES | RABAT |
+| 14/12/2026 14:30 | 27/2026 | [ACHAT D’HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-14_27-2026_429375.md) | Commune rurale de OUTERBAT | MIDELT |
 | 14/12/2026 15:00 | 03/PN/PA/2026. | ❌ [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-14_03-PN-PA-2026_426604.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
 | 14/12/2026 15:00 | 30/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima .](2026-12-14_30-2026_429004.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
+| 14/12/2026 15:00 | 17/2026 | [ACHAT D’HABILLEMENT.](2026-12-14_17-2026_429327.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 14/12/2026 15:15 | 31/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima Partie 2.](2026-12-14_31-2026_429010.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
+| 14/12/2026 15:15 | 135/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-14_135-BG-2026_429410.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
 | 14/12/2026 16:00 | 20/2026/BG | [Achat d’habillement pour les chauffeurs et les ouvriers travaillant au sein de la Province de Khénifra.](2026-12-14_20-2026-BG_427654.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | KHENIFRA |
 | 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |
 | 15/12/2026 10:00 | CMC-FM50/2026 | [Achat des blouses pour les stagiaires de la Cité des Métiers et des Compétences Fès-Meknès.](2026-12-15_CMC-FM50-2026_428753.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
@@ -48,10 +46,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (27)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 17:15 | 48/ITSAOA/2026 | [ACHAT D'HABILLEMENT](2026-12-12_48-ITSAOA-2026_427629.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
+| 12/12/2026 16:40 | 0036/2026 | [ACHAT DES HABILLEMENTS AUX AGENTS Y AYANT DROIT.](2026-12-12_0036-2026_427648.md) | Commune rurale de TAOUNZA | AZILAL |
+| 12/12/2026 16:15 | 129/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-12_129-BG-2026_427594.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
+| 12/12/2026 15:30 | 23/2026 | [Achat d’habillement des jeunes pour le centre de sauvegarde de l’enfance relevant de la Direction Préfectorale de SKHIRA](2026-12-12_23-2026_427313.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
+| 12/12/2026 14:00 | 41/2026 | [ACHAT DES TENUES D'HABILLEMENT DES OUVRIERS de la Délégation Préfectorale de la Promotion Nationale de Rabat](2026-12-12_41-2026_424926.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 12/12/2026 12:00 | Annulation/19/2026 | ❌ [DECISION D’ANNULATION DU BON DE COMMANDE N°19/2026 RELATIF A L’ACHAT DES HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-12_Annulation-19-2026_426813.md) | Commune rurale de BEN TAIEB | DRIOUCH |
 | 12/12/2026 12:00 | 76/2026/MIC | [Achat d'habillement pour les chauffeurs et les chaouchs du Ministère de l'Industrie, du Commerce, de l'Investissement et](2026-12-12_76-2026-MIC_426654.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 11/12/2026 19:00 | 03/PN/PA/2026.. | [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-11_03-PN-PA-2026_426618.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |

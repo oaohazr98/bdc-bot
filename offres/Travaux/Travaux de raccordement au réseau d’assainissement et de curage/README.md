@@ -2,9 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 14/12/2026 09:00 | 42/2026/PB/BG/DFM | [Travaux de raccordement et d'extension des réseaux d’assainissement au niveau des logements administratifs relevant de l](2026-12-14_42-2026-PB-BG-DFM_427749.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
 | 14/12/2026 11:00 | 63/2026 | [Réseau d’égouts (CANALISATIONS)](2026-12-14_63-2026_426057.md) | Commune rurale de BOU-JEDYANE | LARACHE |
+| 14/12/2026 14:45 | BC/TA47/2026 | [Travaux de curage des fossés et ouvrages hydrauliques relevant du réseau routier de la DPETL de Taroudannt](2026-12-14_BC-TA47-2026_429371.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |

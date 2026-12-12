@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 14:00 | 13/fsan/26BF | [Achat de Petit Outillage et Petit Equipement pour le compte de la faculté des sciences appliquées de Nador.](2026-12-12_13-fsan-26BF_424842.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 12/12/2026 14:15 | 23/2026 | [Achat de petit outillage](2026-12-12_23-2026_426670.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 12/12/2026 16:30 | BC-220-ISSS-2026 | [Achat de petit outillage technique dans le cadre du projet « Conception d’un système embarqué intelligent pour la classi](2026-12-12_BC-220-ISSS-2026_426513.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 13/12/2026 14:00 | 83/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-13_83-2026_428459.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 13/12/2026 18:30 | 06/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière de Restauration destiné à la formation au profit de](2026-12-13_06-2026-BF_424963.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 14/12/2026 08:30 | 66/2026/INRH/CSVTPM | [Achat de petit outillage pour LCQ-Qualipole Drarga/INRH/Agadir](2026-12-14_66-2026-INRH-CSVTPM_427370.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
@@ -27,16 +24,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 03/12/fnc/2026 | [Achat de fourniture de verrerie, petit matériel et outillage de laboratoire](2026-12-14_03-12-fnc-2026_425626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 215/2026 | [ACHAT DE PETIT OUTILLAGE ET AUTRE MATERIEL POUR GE](2026-12-14_215-2026_428203.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 12:00 | 65/2026 | [Achat des petit outillage et des verreries pour le déroulement des travaux de recherches du Projet : PRIMA Agroforesteam](2026-12-14_65-2026_428358.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
+| 14/12/2026 14:00 | BC-242-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de l](2026-12-14_BC-242-ISSS-2026_428230.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 14/12/2026 14:00 | BC-241-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de l](2026-12-14_BC-241-ISSS-2026_428208.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 09:30 | 94/2026/LOARC | [ACHAT DE VERRERIE DE LABORATOIRE (Fioles et pipettes)](2026-12-15_94-2026-LOARC_427642.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 09:50 | 98/2026/LOARC | [: Achat de verrerie de laboratoire (kit myco7 54 biochip pour analyse rapide des mycotoxines dans les aliments).](2026-12-15_98-2026-LOARC_427534.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:00 | 95/2026/LOARC | [Achat de verrerie de laboratoire (Accessoires et verrerie de laboratoire)](2026-12-15_95-2026-LOARC_427681.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:15 | 96/2026/LOARC | [Achat de verrerie de laboratoire (Montage dithiocarbamates).](2026-12-15_96-2026-LOARC_427564.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:30 | 97/2026/LOARC | [Achat de verrerie de laboratoire (Lampes pour détecteurs et spectromètre UV-VIS)](2026-12-15_97-2026-LOARC_427695.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 
-## Clôturés (9)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:30 | BC-220-ISSS-2026 | [Achat de petit outillage technique dans le cadre du projet « Conception d’un système embarqué intelligent pour la classi](2026-12-12_BC-220-ISSS-2026_426513.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 12/12/2026 14:15 | 23/2026 | [Achat de petit outillage](2026-12-12_23-2026_426670.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
+| 12/12/2026 14:00 | 13/fsan/26BF | [Achat de Petit Outillage et Petit Equipement pour le compte de la faculté des sciences appliquées de Nador.](2026-12-12_13-fsan-26BF_424842.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 11/12/2026 16:00 | 48-2026-ISATM | [Achat de petits outillages, au profit de l’ISAT de Meknès](2026-12-11_48-2026-ISATM_426182.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
 | 11/12/2026 14:30 | 40/2026/CQA-SAT | [Fournitures de matériel technique et de laboratoire.](2026-12-11_40-2026-CQA-SAT_425800.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 11/12/2026 14:00 | 63/2026 | [Achat des petit outillage et des verreries pour le déroulement des travaux de recherches du Projet : PRIMA MAEWA.](2026-12-11_63-2026_426081.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |

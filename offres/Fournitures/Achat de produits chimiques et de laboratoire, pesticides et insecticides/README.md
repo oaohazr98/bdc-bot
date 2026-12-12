@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 16:30 | BC-219-ISSS-2026 | [Achat de consommables de laboratoire dans le cadre du projet « Conception d’un système embarqué intelligent pour la clas](2026-12-12_BC-219-ISSS-2026_426034.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 12/12/2026 16:30 | 29/2026 | [achat de produit raticides](2026-12-12_29-2026_425299.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 13/12/2026 13:55 | 36/2026 | [ACHAT DE PECTICIES ET INSECTICIDES](2026-12-13_36-2026_428442.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 14/12/2026 09:00 | 68/2026/INH | [Achat de produits Biologiques](2026-12-14_68-2026-INH_426923.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 67/2026/INH | [Achat de produits biologiques](2026-12-14_67-2026-INH_426920.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
@@ -17,6 +15,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 155/2026 | [Achat de réactifs pour les travaux pratiques de la filière pharmacie de la Faculté de Médecine et de Pharmacie de Casabl](2026-12-14_155-2026_424075.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 14/12/2026 10:00 | 61/2026 | [ACHAT DE PRODUITS PESTICIDE INSECTICIDE (DESINFECTANT/DESINSECTANT).](2026-12-14_61-2026_423212.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
 | 14/12/2026 10:00 | 144/2026 | ❌ [Achat de Produit chimiques et de traitement, pour le personnels de l’Institut des Techniciens Spécialisés en Mécanique A](2026-12-14_144-2026_428791.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
+| 14/12/2026 10:00 | 145/2026 | [Achat de Produit chimiques et de traitement, pour l’Institut des Techniciens Spécialisés en Mécanique Agricole et Equipe](2026-12-14_145-2026_429153.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
+| 14/12/2026 10:00 | 68/2026/DMS/FBS | [ACHAT DE CASSETTE ADAPTEE AU FONCTIONNEMENT DE L’APPAREIL D’HEMOGLOBINE GLYQUE DE MARCUE HEMOCUE MODEL HBA 1C 501 POUR L](2026-12-14_68-2026-DMS-FBS_428498.md) | DELEGUE PROVINCIAL DE MINISTERE DE LA SANTE PROVINCE DE FKIH BEN SALAH | FQUIH BEN SALAH |
+| 14/12/2026 10:00 | 33/UITSHM/2026 | [Achat de produits de produits chimiques pour l’ITSH de Meknès.](2026-12-14_33-UITSHM-2026_428302.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE D'HORTICULTURE MEKNES | MEKNES |
 | 14/12/2026 10:30 | 83/2026/CRRATNG | [Acquisition de produits chimiques et réactifs de laboratoire pour projet MCRDV](2026-12-14_83-2026-CRRATNG_427196.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 39-2026 | [Achat de fournitures de désinfections](2026-12-14_39-2026_427134.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 12/2026DRANEF-SM | [Achat de produits chimiques pour les besoins de la Réserve de Chasse Royale d’Agadir.](2026-12-14_12-2026DRANEF-SM_426957.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
@@ -27,15 +28,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | BC-237-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-237-ISSS-2026_425726.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 12:00 | BC-236-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4 au profit de l’Institut Supérieur des Sciences de la Santé de ](2026-12-14_BC-236-ISSS-2026_425705.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 12:00 | 20/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-14_20-FONC-2026-ENSC_427455.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
+| 14/12/2026 14:00 | BC-243-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-243-ISSS-2026_428241.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 14/12/2026 16:00 | 70/2026 | [ACHAT DE RATICIDES DESTINE AU SERVICE DE SANTE ET ENVIRONNEMENT RELEVANT DE LA DELEGATION DE SANTE ET DE LA PROTECTION S](2026-12-14_70-2026_429431.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 15/12/2026 12:00 | BC-222-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-222-ISSS-2026_427144.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 15/12/2026 12:00 | BC-238-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-15_BC-238-ISSS-2026_427194.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 14:00 | 24/2026 | [achat de produits désinfectants](2026-12-15_24-2026_427166.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 12:00 | 45/ESEFO/2026 | [ACHAT DE PRODUIT DE LABORATOIRE - PHYSIQUE INDUSTRIELLE](2026-12-16_45-ESEFO-2026_427463.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (11)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 16:30 | BC-219-ISSS-2026 | [Achat de consommables de laboratoire dans le cadre du projet « Conception d’un système embarqué intelligent pour la clas](2026-12-12_BC-219-ISSS-2026_426034.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 12/12/2026 16:30 | 29/2026 | [achat de produit raticides](2026-12-12_29-2026_425299.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 12/12/2026 12:00 | 81/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-12_81-2026_426763.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 12/12/2026 12:00 | 03/PR/IS/2026 | [Achat de fournitures et produit de laboratoire pour le compte de l’Institut Scientifique, UM5, Avenue Ibn Battouta, Raba](2026-12-12_03-PR-IS-2026_426971.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 12/12/2026 12:00 | 55/WRLSH/PT/CPT/BC/2026 | [Achat de pesticide et insecticide au profit de conseil provincial de Tarfaya](2026-12-12_55-WRLSH-PT-CPT-BC-2026_426876.md) | PROVINCE DE TARFAYA | TARFAYA |
