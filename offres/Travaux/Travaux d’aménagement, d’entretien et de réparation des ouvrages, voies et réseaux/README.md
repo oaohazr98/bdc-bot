@@ -2,17 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (62)
+## ⏳ En cours (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 21BC2026/2 | [Entretien d'installations d'eau publique](2026-12-12_21BC2026-2_426976.md) | Commune rurale de TILOUGGUITE | AZILAL |
-| 12/12/2026 12:00 | 48/2026 | [APPROFONDISSEMENT DE DEUX PUITS CLASSIQUE CREUSES MANUELLEMENT AU DOUAR TAGANT CT TISRASSE GESTION 2026](2026-12-12_48-2026_426975.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
-| 12/12/2026 12:00 | 59/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-12_59-WRLSH-PT-CPT-BC-2026_426972.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 12:00 | 20/2026 | [Aménagement piste Sahel Chamali](2026-12-12_20-2026_426871.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
-| 12/12/2026 12:00 | BCN53/2026 | [TRAVAUX DE CLÔTURE EN GRILLAGE SIMPLE TORSION GALVANISÉ POUR BASSINS D’EAU AUX DOUARS ZENTOU ET IRS Y COMPRIS FOURNITURE](2026-12-12_BCN53-2026_426743.md) | Commune de TADRART | AGADIR IDA OU TANANE |
-| 12/12/2026 12:00 | 64/2026 | [Travaux d'entretien et réparation au sein du lycée collégial HASSAN I](2026-12-12_64-2026_423215.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 12/12/2026 12:10 | 27/2026 | [ENTRETIEN COURANT DE RESEAUX TELEPHONIQUES ELECTRIQUES ET D'EAU](2026-12-12_27-2026_427035.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 12/12/2026 14:00 | 10/26 | [TRAVAUX DE REFECTION MUR DE CLOTURE DE 1,40 M DE HAUTEUR EN ENDUIT ET PEINTURE DE LA FAÇADE EXTERIEURE POUR CIMETIERE NK](2026-12-12_10-26_426895.md) | Commune DAR SI AISSA | SAFI |
 | 13/12/2026 12:00 | 29/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-13_29-2026_428121.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 13/12/2026 12:00 | 18/CQAOB/2026 | [Travaux de pavage du CQA Ouled Bougrine](2026-12-13_18-CQAOB-2026_427901.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
@@ -48,6 +41,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 03/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-14_03-2026-ABR_429138.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
 | 14/12/2026 12:30 | 151/2026 | [TRAVAUX DE CABLAGE ELECTRIQUE ET INFORMATIQUE DE LA 3EME ANNEXE ADMINISTRATIVE DE BOUZNIKA RELEVANT DE LA PROVINCE DE BE](2026-12-14_151-2026_428514.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 13:00 | 35/2026 | [Aménagement d’Eclairage public à ksar el baraka](2026-12-14_35-2026_427605.md) | Commune territorial Tizounine | TATA |
+| 14/12/2026 13:00 | 06/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-14_06-2026-ABR_429306.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
 | 14/12/2026 13:40 | 30/2026 | [Entretien courant de voies (Travaux de la signalisation routière horizontale à la ville d'ifrane).](2026-12-14_30-2026_427207.md) | Commune urbaine de IFRANE | IFRANE |
 | 14/12/2026 14:00 | 61/2026 | [Travaux d’aménagement et de décoration d’un rond-point, comprenant la réalisation d’éléments décoratifs et l’installatio](2026-12-14_61-2026_426282.md) | CT TIMAHDITE | MAROC, IFRANE |
 | 14/12/2026 14:00 | BC/14/RDOE/2026 | [Travaux d’entretien et de remise en état de fonctionnement du réseau d’éclairage public de la zone industrielle Essalam ](2026-12-14_BC-14-RDOE-2026_425882.md) | REGION de OUED EDDAHAB | DAKHLA |
@@ -69,10 +63,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (17)
+## Clôturés (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:10 | 27/2026 | [ENTRETIEN COURANT DE RESEAUX TELEPHONIQUES ELECTRIQUES ET D'EAU](2026-12-12_27-2026_427035.md) | Commune urbaine de ZAG | ASSA-ZAG |
+| 12/12/2026 12:00 | 21BC2026/2 | [Entretien d'installations d'eau publique](2026-12-12_21BC2026-2_426976.md) | Commune rurale de TILOUGGUITE | AZILAL |
+| 12/12/2026 12:00 | 48/2026 | [APPROFONDISSEMENT DE DEUX PUITS CLASSIQUE CREUSES MANUELLEMENT AU DOUAR TAGANT CT TISRASSE GESTION 2026](2026-12-12_48-2026_426975.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
+| 12/12/2026 12:00 | 59/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-12_59-WRLSH-PT-CPT-BC-2026_426972.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 12/12/2026 12:00 | 20/2026 | [Aménagement piste Sahel Chamali](2026-12-12_20-2026_426871.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
+| 12/12/2026 12:00 | BCN53/2026 | [TRAVAUX DE CLÔTURE EN GRILLAGE SIMPLE TORSION GALVANISÉ POUR BASSINS D’EAU AUX DOUARS ZENTOU ET IRS Y COMPRIS FOURNITURE](2026-12-12_BCN53-2026_426743.md) | Commune de TADRART | AGADIR IDA OU TANANE |
+| 12/12/2026 12:00 | 64/2026 | [Travaux d'entretien et réparation au sein du lycée collégial HASSAN I](2026-12-12_64-2026_423215.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 11/12/2026 18:00 | 57/2026 | [ACHAT DES PRODUIS BRUTE DES CARRIERES (TOUT-VENANT :GNF2 (0/40) POUR ENTRETIE DES PISTES DE LA COMMUNE JAIDATE.](2026-12-11_57-2026_426606.md) | Commune JAIDATE | REHAMNA |
 | 11/12/2026 16:00 | 04/2026 | [DALLAGE DE LA PISTE DU DOUAR AGHERD N’TGHZOUT DE LA COMMUNE DE TABIA PROVINCE DE TAROUDANT.](2026-12-11_04-2026_426141.md) | Commune rurale de TABIA | TAROUDANNT |
 | 11/12/2026 16:00 | 09bis/2026/CT/Ti | [Travaux d’aménagement d’un bassin à ciel ouvert ‘’Matfia’’ à Iminwakka, sise à la CT de Tiffert n’Ait Hamza, Province d’](2026-12-11_09bis-2026-CT-Ti_426039.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |

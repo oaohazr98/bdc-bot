@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 13:00 | 52/2026 | [achat de matériels électrique](2026-12-12_52-2026_427031.md) | Commune rurale de BRIKCHA | OUEZZANE |
 | 12/12/2026 14:00 | 206/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-12_206-2026_423546.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 13/12/2026 15:00 | 10/2026 | [Achat de petit matériel électrique](2026-12-13_10-2026_425470.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 13/12/2026 16:30 | 52/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-13_52-2026_427861.md) | Commune rurale de SIROUA | OUARZAZATE |
@@ -29,10 +28,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 13/2026 | [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_13-2026_429008.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
 
-## Clôturés (3)
+## Clôturés (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 13:00 | 52/2026 | [achat de matériels électrique](2026-12-12_52-2026_427031.md) | Commune rurale de BRIKCHA | OUEZZANE |
 | 11/12/2026 15:30 | 30/SM/2026 | [Achat des petites matérielles électriques, chauffages électriques soufflant au profit des bureaux de la commune de tarmi](2026-12-11_30-SM-2026_426277.md) | Commune rurale de TARMIGT | OUARZAZATE |
 | 11/12/2026 15:00 | 25-INV-2026 | [Achat de matériel agricole électrique, d’électropompes et de motopompes destiné au polygone pédagogique de l’IPSM de Moh](2026-12-11_25-INV-2026_426175.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 11/12/2026 15:00 | CMC-FM41/2026 | [Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de chantier pour le Pôle Industr](2026-12-11_CMC-FM41-2026_423180.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |

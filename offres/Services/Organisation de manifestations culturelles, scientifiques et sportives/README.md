@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 70/2026 | [organisation de divers manifestations culturelles et sportives aux profit des étudiants de la Cité Universitaire et ses ](2026-12-12_70-2026_426663.md) | CITE UNIVERSITAIRE BENI MELLAL | MAROC, BENI MELLAL |
-| 12/12/2026 12:30 | 10/12/FNC/2026 | [Frais de réception relatifs au Forum d'entreprises (15 et 16 décembre 2026) et au Hackathon (18 et 19 décembre 2026) org](2026-12-12_10-12-FNC-2026_427052.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 12/12/2026 22:00 | 46-2026 | [Organisation d’une manifestation culturelle dédiée à la valorisation du patrimoine et du savoir-faire artisanal en marge](2026-12-12_46-2026_427827.md) | CHAMBRE DE L'ARTISANAT DE LA REGION MARRAKECH SAFI | MAROC, MARRAKECH |
 | 13/12/2026 12:00 | 24/2026 | [Organisation d'une manifestation culturelle et sportive au profit des étudiants de la cité universitaire Moulay Ismail R](2026-12-13_24-2026_427865.md) | CITE UNIVERSITAIRE MOULAY ISMAIL-RABAT | RABAT |
 | 13/12/2026 17:30 | 07/DPES/2026 | [Organisation d’une journée de restitution et de présentation des résultats des journées de sensibilisations autour du Pr](2026-12-13_07-DPES-2026_428949.md) | DIRECTEUR DE LA PROMOTION DE L'ECONOMIE SOCIALE | RABAT |
@@ -21,10 +19,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |
 
-## Clôturés (10)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:30 | 10/12/FNC/2026 | [Frais de réception relatifs au Forum d'entreprises (15 et 16 décembre 2026) et au Hackathon (18 et 19 décembre 2026) org](2026-12-12_10-12-FNC-2026_427052.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 12/12/2026 12:00 | 70/2026 | [organisation de divers manifestations culturelles et sportives aux profit des étudiants de la Cité Universitaire et ses ](2026-12-12_70-2026_426663.md) | CITE UNIVERSITAIRE BENI MELLAL | MAROC, BENI MELLAL |
 | 11/12/2026 16:00 | 61/2026/DPETLOA | [Organisation de sessions de formation au profit du personnel de la Provinciale de l’Équipement, du Transport et de la Lo](2026-12-11_61-2026-DPETLOA_426376.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
 | 11/12/2026 15:30 | 71/DPJ-R/2026 | [Pause-café pour la direction provincial de justice de Rabat](2026-12-11_71-DPJ-R-2026_425873.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE RABAT | RABAT, SALE, SKHIRATE-TEMARA, KHEMISSET |
 | 11/12/2026 15:00 | Consultation133-2026ENSAM | [Prestations de réception et restauration pour laboratoires MSI le 16 /12/2026 au profit de L'ENSAM DE Meknès](2026-12-11_Consultation133-2026ENSAM_426214.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

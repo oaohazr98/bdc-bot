@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 10:00 | 42/2026 | [Clôture en grillage des décharges dans douars tizouad,tamlakoute,tizgzaouine,tazoult,taouzout et nkob de la commune Siro](2026-12-12_42-2026_426622.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 12/12/2026 10:00 | 26/2026/CQATIZ | [Installation de matériel au niveau du Centre de Qualification Agricole de Tiznit.](2026-12-12_26-2026-CQATIZ_426586.md) | DIRECTEUR DU CENTRE DE QUALIFICATION AGRICOLE TIZNIT | TIZNIT |
-| 12/12/2026 10:00 | 113/BG/2026 | [Travaux d’installation de matériels divers dans les postes de commandement relevant de la Province de Nador](2026-12-12_113-BG-2026_426740.md) | GOUVERNEUR DE NADOR | NADOR |
-| 12/12/2026 12:30 | 48/2026 | [Fourniture, installation et mise en service de climatiseurs destinés au Secrétariat Général de la Préfecture d’Arrondiss](2026-12-12_48-2026_427070.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT BEN MSIK | CASABLANCA |
 | 12/12/2026 14:00 | 16-2026 | [Travaux d'installations des panneaux signalétiques aux établissements relevant de la direction de la jeunesse et de la c](2026-12-12_16-2026_427141.md) | DELEGUE PREFECTORAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS- PREFECTURE D'ALFIDA-MERS SULTAN | CASABLANCA |
 | 12/12/2026 15:00 | 69/2026 | [FOURNITURE, INSTALLATION ET MISE EN SERVICE DES CLIMATISEURS AU PROFILS DES MAISONS DES JEUNES (Bouznika/Benslimane) rel](2026-12-12_69-2026_427388.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 12/12/2026 15:00 | 106/2026/INDH/PFG | [Travaux de Fourniture et pose d'un grillage de protection aux différents points d'eau à la province de Figuig.](2026-12-12_106-2026-INDH-PFG_427172.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
@@ -44,7 +40,10 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | BC15/2026/DPAK | [ACQUISITION ET INSTALLATION D’UN CHAUFFE-EAU ÉLECTRIQUE AU PROFIT DES SERVICES DE LA DIRECTION PROVINCIALE DE L’AGRICULT](2026-12-14_BC15-2026-DPAK_427539.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHENIFRA | KHENIFRA |
 | 14/12/2026 12:00 | 237/26 | [FOURNITURE ET POSE DES CHAUFFE-EAU ELECTRIQUE AUX SERVICES DU CHP DE JERADA](2026-12-14_237-26_428675.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 12:00 | 32/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-14_32-2026_420012.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 14/12/2026 12:00 | 106/ISITT/2026 | [Travaux d'installation de climatiseurs réversibles au profit de l'Institut Supérieur International du Tourisme de Tanger](2026-12-14_106-ISITT-2026_429260.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 12:30 | AA_BC_66_2026SPORT | [TRAVAUX D’INSTALLATION ET ENTRETIEN ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADM](2026-12-14_AA_BC_66_2026SPORT_429270.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 13:00 | 42/ENCGF/2026 | [Travaux d’installation du matériel audio-visuel au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_42-ENCGF-2026_427128.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
+| 14/12/2026 13:00 | AA_BC_67_2026SPORT | [TRAVAUX D’INSTALLATION ET ENTRETIEN DES ARTICLES PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIF](2026-12-14_AA_BC_67_2026SPORT_429275.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 14/12/2026 16:00 | 20/2026 | [Travaux d’installation de matériels divers ( matériel technique des ateliers de l’ISAT de Dakhla ,matériel et équipement](2026-12-14_20-2026_427781.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
@@ -54,10 +53,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (17)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:30 | 48/2026 | [Fourniture, installation et mise en service de climatiseurs destinés au Secrétariat Général de la Préfecture d’Arrondiss](2026-12-12_48-2026_427070.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT BEN MSIK | CASABLANCA |
+| 12/12/2026 10:00 | 42/2026 | [Clôture en grillage des décharges dans douars tizouad,tamlakoute,tizgzaouine,tazoult,taouzout et nkob de la commune Siro](2026-12-12_42-2026_426622.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 12/12/2026 10:00 | 26/2026/CQATIZ | [Installation de matériel au niveau du Centre de Qualification Agricole de Tiznit.](2026-12-12_26-2026-CQATIZ_426586.md) | DIRECTEUR DU CENTRE DE QUALIFICATION AGRICOLE TIZNIT | TIZNIT |
+| 12/12/2026 10:00 | 113/BG/2026 | [Travaux d’installation de matériels divers dans les postes de commandement relevant de la Province de Nador](2026-12-12_113-BG-2026_426740.md) | GOUVERNEUR DE NADOR | NADOR |
 | 11/12/2026 20:45 | 16/2025 | [TRAVAUX D'ENTRETIEN ÉLECTRIQUE, FOURNITURE ET POSE D'ÉQUIPEMENTS SANITAIRES ET DE QUINCAILLERIE.](2026-12-11_16-2025_426676.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
 | 11/12/2026 19:20 | 15/2026 | ❌ [Travaux d'entretien électrique, fourniture et pose d'équipements sanitaires et de quincaillerie.](2026-12-11_15-2026_426652.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
 | 11/12/2026 19:00 | 68/PLT/2026 | [Fourniture , installation complète et mise en service de ventilateur mural (Inox) avec télécommande au profit de la pris](2026-12-11_68-PLT-2026_426627.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |

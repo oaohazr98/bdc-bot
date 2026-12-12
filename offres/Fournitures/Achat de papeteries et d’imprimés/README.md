@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 58/WRLSH/PT/CPT/BC/2026 | [fourniture des imprimés pour les fêtes nationales au profit du conseil provincial de Tarfaya.](2026-12-12_58-WRLSH-PT-CPT-BC-2026_426937.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 12:00 | 18/2026/DPJCSB | [Achat de fournitures de bureau papeterie et imprimés pour le fonctionnement administratif relevant de la Direction Provi](2026-12-12_18-2026-DPJCSB_426884.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE DE BOULMANE | BOULEMANE |
 | 12/12/2026 14:00 | 32/2026 | [Achat des imprimés pour la commune OULED EL GARNE](2026-12-12_32-2026_427218.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:30 | 34/BG-F/2026 | [Achat de papeteries destinées au multiservice de la Préfecture M'diq-Fnideq.](2026-12-12_34-BG-F-2026_427299.md) | GOUVERNEUR DE LA PREFECTUREDE M'DIQ-FNIDEQ | MAROC, MDIQ-FNIDEQ |
 | 12/12/2026 16:15 | 129/CHPZ/2026 | ❌ [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_129-CHPZ-2026_427422.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
@@ -42,10 +40,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 
-## Clôturés (10)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 58/WRLSH/PT/CPT/BC/2026 | [fourniture des imprimés pour les fêtes nationales au profit du conseil provincial de Tarfaya.](2026-12-12_58-WRLSH-PT-CPT-BC-2026_426937.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 12/12/2026 12:00 | 18/2026/DPJCSB | [Achat de fournitures de bureau papeterie et imprimés pour le fonctionnement administratif relevant de la Direction Provi](2026-12-12_18-2026-DPJCSB_426884.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE DE BOULMANE | BOULEMANE |
 | 11/12/2026 16:25 | 73/2026 | [Achat des imprimés pour le compte de circonscription judiciaire de Casablanca.](2026-12-11_73-2026_426493.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA |
 | 11/12/2026 16:00 | 87/2026 | [Achat de Rame de papier A4 - 80 g au profit de la Prison Locale de Tétouan](2026-12-11_87-2026_426333.md) | DIRECTEUR DE LA PRISON CIVILE DE TETOUAN | TETOUAN |
 | 11/12/2026 16:00 | 144/2026 | [ACHAT DES AGENDAS ET COFFRETS POUR LES FONCTIONNAIRES ET AGENTS RELEVANT DE LA PROVINCE DE BENSLIMANE.](2026-12-11_144-2026_426421.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |

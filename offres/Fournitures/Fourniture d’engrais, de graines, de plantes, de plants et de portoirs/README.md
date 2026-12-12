@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:30 | 17-2026 | [Achat de gazon](2026-12-12_17-2026_426991.md) | CHARGE DE LA GESTION DES AFFAIRES DE L'INSTITUT TECHNIQUE AGRICOLE DE JAMAA SHIM SAFI | SAFI |
 | 12/12/2026 15:15 | 60/2026 | [Achat de fournitures de jardinage pour le centre de protection de l’enfance d’Oujda, relevant de la direction régionale ](2026-12-12_60-2026_427352.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 12/12/2026 16:00 | 36/2026 | [Achat d’Engrais pour plantes d’intérieur](2026-12-12_36-2026_427543.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
 | 13/12/2026 16:30 | 15/BG/2026 | [Fourniture et pose de fleurs de plantation pour la province de Khémisset](2026-12-13_15-BG-2026_427004.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
@@ -24,10 +23,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | BC31/2026 | [Achat de plants d’olivier au profit des agriculteurs relevant de la zone d’action de la Direction Provinciale de l’Agric](2026-12-15_BC31-2026_428740.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 19/2026 | [Fourniture des plants certifiés](2026-12-15_19-2026_427000.md) | Commune rurale de MELAAB | ERRACHIDIA |
 
-## Clôturés (7)
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:30 | 17-2026 | [Achat de gazon](2026-12-12_17-2026_426991.md) | CHARGE DE LA GESTION DES AFFAIRES DE L'INSTITUT TECHNIQUE AGRICOLE DE JAMAA SHIM SAFI | SAFI |
 | 12/12/2026 08:35 | 47/ITSAOA/2026 | [ACHAT SZ SEMANCES POUR L'ITSA D'OUED AMLIL](2026-12-12_47-ITSAOA-2026_426750.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 11/12/2026 16:00 | 45/2026 | [Achat de Fleurs de Plantation](2026-12-11_45-2026_426174.md) | Commune LABRIKIYNE | REHAMNA |
 | 11/12/2026 16:00 | 66/2026/TDL | [Achat de semences.](2026-12-11_66-2026-TDL_426142.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |

@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:15 | 81/2026 | [Travaux d'aménagement des espaces verts de la résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_81-2026_429196.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 11:40 | 78/2026 | [Le Gouverneur de la Province d’Assa-Zag  Vu le Décret n° 2-22-431 du 15 chaabane 1444 (8 mars 2023) relatif aux marchés](2026-12-14_78-2026_429089.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 12:00 | 60/ONSSA/DR-RSK/2026 | [Travaux d’aménagement et d’entretien des espaces verts du siège de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénit](2026-12-14_60-ONSSA-DR-RSK-2026_427523.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
+| 14/12/2026 12:00 | 63/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-14_63-BG-PSS-2026_428176.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 10:10 | 45/FPK/2026 | [Achat de matériel scientifique.](2026-12-12_45-FPK-2026_426746.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
-| 12/12/2026 12:00 | 28/2026 | [Achat de panneaux de signalisation temporaire au profit de la brigade de désensablement de la DPETL de Tarfaya.](2026-12-12_28-2026_426846.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TARFAYA | TARFAYA |
 | 12/12/2026 16:30 | BC-221-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-12_BC-221-ISSS-2026_426494.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 12/12/2026 16:30 | BC-218-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet « Conception d’un système embarqué intelligent pour ](2026-12-12_BC-218-ISSS-2026_425973.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 13/12/2026 12:00 | 67/2026 | [Fourniture de panneaux et des équipements de signalisation routière pour la DPETL de Meknès -Préfecture de Meknès-](2026-12-13_67-2026_427919.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
@@ -22,8 +20,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 91/2026/INRH/CRT | [Achat de Matériels pour LC-CR-TANGER (envoi des fiches techniques avants la date d’ouverture à SEDDIK@INRH.ma)](2026-12-15_91-2026-INRH-CRT_428653.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 
-## Clôturés (1)
+## Clôturés (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 28/2026 | [Achat de panneaux de signalisation temporaire au profit de la brigade de désensablement de la DPETL de Tarfaya.](2026-12-12_28-2026_426846.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TARFAYA | TARFAYA |
+| 12/12/2026 10:10 | 45/FPK/2026 | [Achat de matériel scientifique.](2026-12-12_45-FPK-2026_426746.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 11/12/2026 23:30 | 66/2026 | [Fourniture des panneaux de signalisation verticales destinés à l’entretien du réseau routier de la DPETL de Sidi ifni à ](2026-12-11_66-2026_426717.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |

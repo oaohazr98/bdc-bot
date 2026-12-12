@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 101/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_101-2026_426786.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
-| 12/12/2026 12:00 | 100/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_100-2026_426772.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 15:00 | 48/2026/CHP/FBS | [Achat des pièces de rechanges pour matériel médicotechnique pour le CHP FBS](2026-12-12_48-2026-CHP-FBS_427269.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
 | 12/12/2026 16:00 | 89/DPSPSG/2026 | [ACHAT DE FOURNITURE MEDICO - TECHNIQUES DE THERAPIE ET REEDUCATION FONCTIONNELLE POUR LE CENTRE INTEGRE REGIONAL D’APPAR](2026-12-12_89-DPSPSG-2026_424284.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 12/12/2026 16:30 | 103/2026 | [d’assurer l’achat des matériels médico techniques pour les ESSP relevant de la Délégation du Ministère de la Santé et de](2026-12-12_103-2026_427617.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BERKANE | BERKANE |
@@ -26,10 +24,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 112/2026 | [Acquisition de cachets techniques d'estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-15_112-2026_428450.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 15/12/2026 12:00 | 36/2026/CHPESS | [l’Achat de Matériel d’Urologie pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_36-2026-CHPESS_428926.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 
-## Clôturés (22)
+## Clôturés (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 101/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_101-2026_426786.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
+| 12/12/2026 12:00 | 100/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_100-2026_426772.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 00:00 | 86/chpt/2026 | [Achat de Matériel Médicaux Technique destine au service d’hospitalisation pour le Centre Hospitalier Provincial de Taour](2026-12-12_86-chpt-2026_426748.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 11/12/2026 23:47 | 85/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_85-chpt-2026_426742.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 11/12/2026 23:00 | 84/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_84-chpt-2026_426728.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |

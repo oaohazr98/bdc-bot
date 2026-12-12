@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 118/DAT/2026 | [Élaboration des études techniques et suivi des travaux de démolition total de la mosquée Salama à Hay Salama1 bloc 2 rue](2026-12-14_118-DAT-2026_426994.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT MY RCHID | CASABLANCA |
 | 14/12/2026 10:00 | 17/ZSBH/2026 | [SUIVIE ET L'ASSIATANCE TECHNIQUE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAO](2026-12-14_17-ZSBH-2026_425801.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
 | 14/12/2026 10:00 | 66/2026/DPETLOA | [Plan de campagne 2026 :Réalisation des essais de contrôle et suivi de la qualité de Travaux de traitement de l’environne](2026-12-14_66-2026-DPETLOA_427598.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | JERADA |
+| 14/12/2026 10:00 | 133/2026 | [Expertise technique du Minaret de la mosquée RAHALA à la Commune Kasbat Sidi Abdelah Ben Mbarek](2026-12-14_133-2026_426453.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 10:30 | 18/ZSBH/2026 | [CONTROLE DE QUALITE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAOUIAT SIDI BEN](2026-12-14_18-ZSBH-2026_425840.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
 | 14/12/2026 12:00 | 53/2026 | [ETUDES TECHNIQUES ET SUIVI DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE A LA COMMUNE TERRITORIALE BOUTFERDA, -PROV](2026-12-14_53-2026_427791.md) | Commune rurale de BOUTFERDA | BENI MELLAL |
 | 14/12/2026 12:00 | 115/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d’aménagement d’un circuit pédestre et d’](2026-12-14_115-2026-DRANEF-MS_428262.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | REHAMNA |

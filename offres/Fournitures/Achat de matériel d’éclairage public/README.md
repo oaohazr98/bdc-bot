@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 10:00 | 12/2026/CT/Ti | [Achat des lampes complètes pour maintenance et conservation de réseau de l’éclairage public pour la CT de Tiffert n’Ait ](2026-12-12_12-2026-CT-Ti_426631.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
-| 12/12/2026 13:00 | 31/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-12_31-2026_426949.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:00 | BC64/2026/CTAS | [Achat de matériel d'entretien (éclairage public)](2026-12-12_BC64-2026-CTAS_426968.md) | Commune rurale de AIN SBIT | KHEMISSET |
 | 12/12/2026 16:00 | 25/2026 | [Achat de matériels d’entretien d’éclairage public](2026-12-12_25-2026_427372.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 13/12/2026 13:00 | 34/2026 | [Achat de matériel d'entretien d'ouvrage d’éclairage public](2026-12-13_34-2026_428338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
@@ -48,13 +46,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 18/2026 | [achat de projecteurs led au profit des douars de la commune.](2026-12-15_18-2026_428214.md) | Commune M'NABHA | MARRAKECH |
 | 15/12/2026 14:00 | 49/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-15_49-2026_428446.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 15/12/2026 14:00 | 61/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC](2026-12-15_61-2026_417664.md) | Commune AL HAOUAFATE | SIDI KACEM |
+| 16/12/2026 11:00 | 26/2026 | [Achat de matériel d'entretien de l’éclairage public](2026-12-16_26-2026_429255.md) | Collectivité territoriale de SIDI ALLAL TAZI | KENITRA |
 | 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (7)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 13:00 | 31/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-12_31-2026_426949.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
+| 12/12/2026 10:00 | 12/2026/CT/Ti | [Achat des lampes complètes pour maintenance et conservation de réseau de l’éclairage public pour la CT de Tiffert n’Ait ](2026-12-12_12-2026-CT-Ti_426631.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 11/12/2026 16:00 | 24/2026 | [ACHAT DE PETIT MATERIEL D ENTRETIEN](2026-12-11_24-2026_426332.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 11/12/2026 15:30 | 14/2026 | [ACHAT DE MATERIELS D’ENTRETIEN POUR L’ECLAIRAGE PUBLIQUE](2026-12-11_14-2026_426330.md) | Commune DZOUZ | EL KELAA DES SRAGHNA |
 | 11/12/2026 15:00 | 36/2026 | [Fourniture éclairage Public](2026-12-11_36-2026_426279.md) | Collectivité Territoriale de AYACHA | LARACHE |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 41/2026 | [ACHAT DE FONGIBLES MEDICAUX CHIRURGICAUX](2026-12-12_41-2026_426678.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
-| 12/12/2026 12:00 | R1/BCHMSRO/6/2026 | [Achat de fongibles médicaux](2026-12-12_R1-BCHMSRO-6-2026_426862.md) | GST - HOPITAL MATERNITE ET SANTE REPRODUCTRICE LES ORANGES | RABAT |
 | 12/12/2026 16:30 | 93/2026/DMSPSD | [Achat de consommable médicaux destinés à l'Hôpital Provincial de Driouch.](2026-12-12_93-2026-DMSPSD_427631.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 12/12/2026 16:30 | 32/2026/CHPESS | [l’Achat de fongibles médicaux chirurgicaux pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abde](2026-12-12_32-2026-CHPESS_426791.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 13/12/2026 13:00 | 68/26 | [Achat de fongibles médicaux pour DMSPS Rhamna.](2026-12-13_68-26_428340.md) | Délégation Provinciale de RHAMNA | REHAMNA |
@@ -18,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 238/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE DU CHP JERADA](2026-12-14_238-26_428692.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 12:00 | 56/2026/CHR-Marr | [Achat de fongibles pour les laboratoires des hôpitaux relevant du Centre Hospitalier Régional de Marrakech](2026-12-14_56-2026-CHR-Marr_427338.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
 | 14/12/2026 12:00 | 107/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2026-12-14_107-2026_428713.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 14/12/2026 12:00 | 168/2026 | [Achat des Fongibles Médicaux pour l'Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM.](2026-12-14_168-2026_429206.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 14/12/2026 12:05 | 239/26 | [FOURNITURE DE Drain de Jackson Pratt POUR LE BLOC OPERATOIRE](2026-12-14_239-26_428701.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 13:00 | 240/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE](2026-12-14_240-26_428715.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 14:00 | 29/2026 | [Achat de la matière d’œuvre et de fourniture de fongibles médicaux et de fils chirurgicaux au profit du Complexe de Form](2026-12-14_29-2026_428006.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
@@ -27,10 +26,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (7)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 41/2026 | [ACHAT DE FONGIBLES MEDICAUX CHIRURGICAUX](2026-12-12_41-2026_426678.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
+| 12/12/2026 12:00 | R1/BCHMSRO/6/2026 | [Achat de fongibles médicaux](2026-12-12_R1-BCHMSRO-6-2026_426862.md) | GST - HOPITAL MATERNITE ET SANTE REPRODUCTRICE LES ORANGES | RABAT |
 | 11/12/2026 16:00 | 96/2026/GST | [Achat de fongibles médicaux Pour le District Sanitaire De Ouazzane.](2026-12-11_96-2026-GST_425846.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 11/12/2026 16:00 | 66/2026/INH | [Achat de Consommables médicaux](2026-12-11_66-2026-INH_425808.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 11/12/2026 14:30 | 231/26 | [ACHAT DE CONSOMABLES POUR SERVICE D'OPHTALMOLOGIE](2026-12-11_231-26_426184.md) | Centre Hospitalier Provincial de Jerada | JERADA |

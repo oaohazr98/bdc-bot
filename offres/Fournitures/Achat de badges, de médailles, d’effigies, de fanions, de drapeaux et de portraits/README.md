@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATÉRIEL POUR PAVOISEMENT](2026-12-12_24-2026_426729.md) | Commune OULAD CHERKI | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:00 | 45/2026 | ❌ [Achat de cadeaux, trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_45-2026_427116.md) | Commune MESKALA | ESSAOUIRA |
 | 12/12/2026 14:45 | 32/2026 | [ACHAT DE PETITS MATERIELS FONGIBLES DE PAVOISEMENT](2026-12-12_32-2026_427325.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 12/12/2026 15:00 | 045/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_045-2026_427164.md) | Commune MESKALA | ESSAOUIRA |
@@ -31,6 +30,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 20/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET PAVOISEMENT Commune Sidi Hcine](2026-12-14_20-2026_426545.md) | Commune de SIDI HCINE | KHENIFRA |
 | 14/12/2026 12:00 | 29/2026 | [Acquisition de trophées et de diplômes avec porte-documents.](2026-12-14_29-2026_426963.md) | COMMUNE HAD BOUMOUSSA | FQUIH BEN SALAH |
 | 14/12/2026 12:00 | 28/2026 | [Achat petit matériel fongible de décoration et de pavoisement](2026-12-14_28-2026_428603.md) | Commune rurale de AL MAJJATIA OULED TALEB | MEDIOUNA |
+| 14/12/2026 12:00 | 14/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-14_14-12-FOC-26_429228.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 13:00 | 40/36 | [Achat des tapis rouges](2026-12-14_40-36_427122.md) | Commune de M'RIZIG | SETTAT |
 | 14/12/2026 14:00 | BC.NU.12.NKOB.2026 | [ACQUISITION DE MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-14_BC-NU-12-NKOB-2026_429093.md) | Commune rurale de N'KOB | ZAGORA |
 | 14/12/2026 15:00 | 37/2026 | [Achat des drapeaux Nationaux pour La Faculté d’Economie et de Gestion de Béni Mellall](2026-12-14_37-2026_427606.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
@@ -43,10 +43,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 88/PO/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI](2026-12-16_88-PO-2026_428582.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (16)
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATÉRIEL POUR PAVOISEMENT](2026-12-12_24-2026_426729.md) | Commune OULAD CHERKI | EL KELAA DES SRAGHNA |
 | 11/12/2026 21:50 | 17/2026 | [ACQUISITION ET POSE DE PORTRAITS OFFICIELS DE SA MAJESTE LE ROI ET DE DRAPEAUX NATIONAUX HAUTE GAMME POUR LA SALLE DE RE](2026-12-11_17-2026_426700.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
 | 11/12/2026 18:15 | 36-ENCGF-2026 | [Achat des drapeaux au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426629.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 11/12/2026 18:00 | 36/ENCGF/2026 | ❌ [Achat de fournitures électriques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426603.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |

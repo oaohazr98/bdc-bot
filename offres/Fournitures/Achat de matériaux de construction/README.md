@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (56)
+## ⏳ En cours (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 57/WRLSH/PT/CPT/BC/2026 | [Fourniture des sachets de chaux pour le compte de conseil provincial de Tarfaya](2026-12-12_57-WRLSH-PT-CPT-BC-2026_426930.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 12:00 | 54/WRLSH/PT/CPT/BC/2026 | [Achat d’enduit et de peinture au profit de conseil provincial de Tarfaya](2026-12-12_54-WRLSH-PT-CPT-BC-2026_426860.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 15:00 | 18/BC/2026 | [achat de ciment](2026-12-12_18-BC-2026_427364.md) | C.T. TIOUT | MAROC, TAROUDANNT |
 | 12/12/2026 15:00 | 77/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION POUR LA CLÔTURE DU CIMETIÈRE DE TIZZA .](2026-12-12_77-2026_427210.md) | Commune territorial ISSAFEN | TATA |
 | 12/12/2026 15:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-12_21-2026_427476.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
@@ -42,6 +40,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-14_21-2026_427154.md) | commune rurale de Amouguer | MIDELT |
 | 14/12/2026 12:00 | 15/2026 | [Achat de produits de ferronneries, regards et buses](2026-12-14_15-2026_427182.md) | Commune SEFSAF | SIDI KACEM |
 | 14/12/2026 12:00 | 26/2026 | [Achat de produits bruts des carrières pour la commune d’Ifrane.](2026-12-14_26-2026_426299.md) | Commune urbaine de IFRANE | IFRANE |
+| 14/12/2026 12:00 | 45/2026 | [Achat de matériaux de construction](2026-12-14_45-2026_429296.md) | Commune rurale de LAAOUINATE | JERADA |
 | 14/12/2026 12:10 | 27/2026 | [Achat de ciment pour la commune d’Ifrane.](2026-12-14_27-2026_426306.md) | Commune urbaine de IFRANE | IFRANE |
 | 14/12/2026 12:15 | 21/2026 | [ACHAT DE PRODUIT BRUT DE CARRIERES COMMUNE SIDI HCINE](2026-12-14_21-2026_426575.md) | Commune de SIDI HCINE | KHENIFRA |
 | 14/12/2026 12:30 | 22/BP/2026 | [Achat de Peinture au profil du Conseil Provincial de Tétouan](2026-12-14_22-BP-2026_428687.md) | Province de TETOUAN | TETOUAN |
@@ -63,10 +62,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 
-## Clôturés (21)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 57/WRLSH/PT/CPT/BC/2026 | [Fourniture des sachets de chaux pour le compte de conseil provincial de Tarfaya](2026-12-12_57-WRLSH-PT-CPT-BC-2026_426930.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 12/12/2026 12:00 | 54/WRLSH/PT/CPT/BC/2026 | [Achat d’enduit et de peinture au profit de conseil provincial de Tarfaya](2026-12-12_54-WRLSH-PT-CPT-BC-2026_426860.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 12/12/2026 09:00 | 32/TA/BC/2026 | [Achat de matériaux de construction pour l’entretien du réseau routier relevant de la DPETL de Taourirt (Province de Taou](2026-12-12_32-TA-BC-2026_426697.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 11/12/2026 18:00 | 59/IM/2026 | [Achat de fil pour gabions au profit de la Commune Territoriale d’Imoulass, Province de Taroudant](2026-12-11_59-IM-2026_426565.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
 | 11/12/2026 18:00 | 58/IM/2026 | [ACHAT DE PRODUITS BRUTS DES CARRIERES AU PROFIT DE LA COMMUNE D’IMOULASS PROVINCE TAROUDANT](2026-12-11_58-IM-2026_426564.md) | C.T. IMOULASS | MAROC, TAROUDANNT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 47/2026/INRH/CSZIAM | [Achat de consommable et matériel fongible pour la Station conchylicole-Amsa](2026-12-14_47-2026-INRH-CSZIAM_421129.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TETOUAN |
 | 14/12/2026 10:00 | 16/2026 | [Achat De Petit Materiel](2026-12-14_16-2026_427784.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 | 14/12/2026 10:00 | 104/FSSM/2026 | [Achat de petits outillages au profit de la Faculté des Sciences Semlalia .](2026-12-14_104-FSSM-2026_429148.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 14/12/2026 10:00 | 103/FSSM/2026 | [Achat de petits outillages au profit de la Faculté des Sciences Semlalia MARRAKECH](2026-12-14_103-FSSM-2026_429182.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 14/12/2026 10:05 | 97/12/FNC/2026 | [Achat Petit outillage et autre matériel](2026-12-14_97-12-FNC-2026_427356.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 14/12/2026 10:15 | 66/BA/IAV/2026 | [Achat d’outillage de laboratoire dans le cadre du Projet 1408](2026-12-14_66-BA-IAV-2026_419591.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 14/12/2026 12:00 | 42/2026/INRH/CRC | [Achat de petits matériels (Flacons en verre).](2026-12-14_42-2026-INRH-CRC_425849.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |

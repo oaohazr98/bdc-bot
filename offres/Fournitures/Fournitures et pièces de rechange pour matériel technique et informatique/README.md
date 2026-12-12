@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (94)
+## ⏳ En cours (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 26/2026 | [Achat de fourniture informatique au profit du Service de Transport Routier.](2026-12-12_26-2026_426985.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
-| 12/12/2026 12:00 | 25/2026 | [Achat de fourniture informatique pour la DPETL de Guelmim](2026-12-12_25-2026_426973.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
-| 12/12/2026 12:30 | 16/2026/LAOT | [Achat de fournitures pour l’exploitation pédagogique relevant du Lycée Agricole d’Ouled Teima](2026-12-12_16-2026-LAOT_427025.md) | DIRECTEUR CHARGE DE LA GESTION DES AFFAIRES DU LYCEE AGRICOLE D'OULED TEIMA | TAROUDANNT |
-| 12/12/2026 13:00 | 80/2026 | [Acquisition de fourniture informatique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-12_80-2026_427101.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 12/12/2026 13:20 | 50-2026 | [Achat de fournitures pour le matériel technique et informatique - Préfecture d’Oujda Angad.](2026-12-12_50-2026_427169.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
 | 12/12/2026 14:00 | 23/2026 | [ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DE L'ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN.](2026-12-12_23-2026_427020.md) | ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN | TETOUAN |
 | 12/12/2026 14:30 | 53/2026 | [Achat de fourniture informatique pour le fonctionnement des services de la Direction Régionale de l’Equipement du Transp](2026-12-12_53-2026_427303.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
 | 12/12/2026 14:30 | 15/2026 | [achat de fournitures pour matériel technique et informatique](2026-12-12_15-2026_427301.md) | DELEGUE PROVINCIAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A MOHAMMADIA | MOHAMMADIA |
@@ -84,6 +79,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 66/flb/2026 | [Achat des clés USB d'une capacité de 8 Go, 16 Go, 32 Go et 64 Go au profit de la faculté des lettres et des sciences hum](2026-12-14_66-flb-2026_428682.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 14/12/2026 14:00 | 32/DTR/2026 | [l'achat de fournitures et consommables informatiques](2026-12-14_32-DTR-2026_428385.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 14/12/2026 14:00 | 58/2026 | [Achat de toner](2026-12-14_58-2026_424960.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
+| 14/12/2026 14:00 | 64/2026/FSTBM | [Achat de fournitures et accessoires informatiques pour divers départements de la Faculté des Sciences et Techniques Béni](2026-12-14_64-2026-FSTBM_424403.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 14/12/2026 15:00 | 19/2026 | [Achat de fournitures informatiques (clé USB) pour LA DIRECTION PREFECTORALE DE L HABITAT ET DE LA POLITIQUE DE LA VILLE ](2026-12-14_19-2026_428913.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
 | 14/12/2026 15:00 | 217/2026 | [ACHAT DE FOURNITURE INFORMATIQUE N.B : Le concurrent ayant présenté l’offre la moins disante doit déposer un échantillon](2026-12-14_217-2026_428661.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 15:00 | 16/2026 | [achat de Fourniture informatiques pour la Direction d’Approvisionnement en Médicaments et Produits de Santé.](2026-12-14_16-2026_428557.md) | DIRECTION DE L'APPROVISIONNEMENT EN MEDICAMENTS ET PRODUITS DE SANTE | RABAT |
@@ -101,10 +97,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:30 | 04/CRMS/2026 | [Achat de toners pour la coordination régionale de Marrakech et son annexe de Safi](2026-12-17_04-CRMS-2026_426066.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH |
 | 17/12/2026 11:00 | BCHREY/11/2026 | [ACHATS DE FONGIBLE INFORMATIQUE](2026-12-17_BCHREY-11-2026_427439.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (31)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 13:20 | 50-2026 | [Achat de fournitures pour le matériel technique et informatique - Préfecture d’Oujda Angad.](2026-12-12_50-2026_427169.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
+| 12/12/2026 13:00 | 80/2026 | [Acquisition de fourniture informatique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-12_80-2026_427101.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 12/12/2026 12:30 | 16/2026/LAOT | [Achat de fournitures pour l’exploitation pédagogique relevant du Lycée Agricole d’Ouled Teima](2026-12-12_16-2026-LAOT_427025.md) | DIRECTEUR CHARGE DE LA GESTION DES AFFAIRES DU LYCEE AGRICOLE D'OULED TEIMA | TAROUDANNT |
+| 12/12/2026 12:00 | 26/2026 | [Achat de fourniture informatique au profit du Service de Transport Routier.](2026-12-12_26-2026_426985.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
+| 12/12/2026 12:00 | 25/2026 | [Achat de fourniture informatique pour la DPETL de Guelmim](2026-12-12_25-2026_426973.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
 | 12/12/2026 09:00 | 6/2026 | [Achat de fournitures pour matériel informatique au profit de la Direction Provinciale de l'Emploi et du Dialogue Social ](2026-12-12_6-2026_426590.md) | DIRECTEUR PROVINCIAL DE L'INCLUSION ECONOMIQUE DE LA PETITE ENTREPRISE DE L'EMPLOI ET DES COMPETENCES DE SKHIRAT-TEMARA | SKHIRATE-TEMARA |
 | 11/12/2026 18:10 | 25/2026 | [Fourniture pour matériel technique et informatique](2026-12-11_25-2026_426624.md) | INSPECTEUR REGIONAL D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 11/12/2026 18:00 | 37/ENCGF/2026 | [Achat de fournitures informatiques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_37-ENCGF-2026_426610.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |

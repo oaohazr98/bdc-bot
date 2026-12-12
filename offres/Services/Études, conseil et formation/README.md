@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (84)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 15/2026 | ❌ [Décision d’annulation d’avis d’achat sur bon de commande N° : 13/2026](2026-12-12_15-2026_426583.md) | Commune de TIGHIRT | SIDI IFNI |
-| 12/12/2026 12:00 | 75/2026/MIC | [Organisation de sessions de formation au profit du personnel du Ministère dans les domaines du leadership et de la gouve](2026-12-12_75-2026-MIC_426651.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
-| 12/12/2026 13:00 | 39/2026 | [Étude hydrologique et hydraulique de trente (30) zones de franchissement et points de coupure situés sur la RN5 entre le](2026-12-12_39-2026_426176.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
-| 12/12/2026 13:00 | 08/2026/CTBM | [ELABORATION D’UNE ETUDE TECHNIQUE ET SUIVI DES TRAVAUX D’AMENAGEMENT D’UN PONT SUR OUED BOUNDA A DOUAR TRIFA_COMMUNE BNI](2026-12-12_08-2026-CTBM_426080.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
 | 12/12/2026 14:00 | 45/2026 | [Etude technique ayant pour but l’exécution des travaux d’assainissement liquide aux quartiers suivants : Al Amal 1 et 2 ](2026-12-12_45-2026_427115.md) | Commune urbaine de MY DRISS ZERHOUN | MEKNES |
 | 12/12/2026 15:00 | 39/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-12_39-jeunesse-2026_427250.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 12/12/2026 15:00 | 2026/DP/12 | [PRESTATIONS D’ASSISTANCE, D’ÉTUDE ET DE SUIVI DE CONFORMITÉ DES TRAVAUX D’AMENAGEMENT ET D’INSTALLATION D’UN SYSTÈME DE ](2026-12-12_2026-DP-12_427243.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
@@ -55,6 +51,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 21/2006 | [ETUDE DES DIVERS PROJETS DE LA COMMUNE SIDI AHMED OU HAMED](2026-12-14_21-2006_427836.md) | Commune SIDI H'MAD OU HAMED | ESSAOUIRA |
 | 14/12/2026 12:00 | 18/2026 | [Décision de retrait d'attribution et de déclaration d'infructuosité de l'avis d'achat par bon de commande N° 17/2026.](2026-12-14_18-2026_428789.md) | Commune rurale de TIDDAS | KHEMISSET |
 | 14/12/2026 12:00 | 35/2026 | [ÉTUDES TECHNIQUES ET SUIVI DE LA PISTE AIT BEN BIHI ET AIT SIYAS LA COMMUNE TERRITORIALE IDA OU MOUMEN.](2026-12-14_35-2026_428275.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
+| 14/12/2026 12:00 | 16/2026 | [Prestation de formation pratique d’une journée sur le Portail Marocain des Marchés Publics](2026-12-14_16-2026_429273.md) | DIRECTION REGIONAL DE L'EMPLOI DE RABAT | RABAT |
 | 14/12/2026 12:30 | 25/2026 | [Formation.](2026-12-14_25-2026_428118.md) | CHAMBRE DES PECHES MARITIMES DE LA MEDITERRANNEE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:30 | 12/INDH/2026 | [ÉTUDE TECHNIQUE ET SUIVI DU PROJET DE CONSTRUCTION DE QUATRE (04) UNITÉS PRÉSCOLAIRES DANS LA PROVINCE DE KHEMISSET.](2026-12-14_12-INDH-2026_428705.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 14/12/2026 13:00 | 05/2026/DPA/48/SAHA | [CONTROLE ET OPTIMISATION DES ETUDES TECHNIQUES ET CONTROLE DES TRAVAUX D’AMENAGEMENT ET DE REHABILITATION DU SOUK HEBDOM](2026-12-14_05-2026-DPA-48-SAHA_426420.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
@@ -91,10 +88,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 02/INV/2026/DRCADT | [ASSISTANCE TECHNIQUE, ENCADREMENT ET ACCOMPAGNEMENT PAR LE CONSEIL AGRICOLE PRIVE DES AGRICULTEURS BENEFICIAIRES DES PRO](2026-12-16_02-INV-2026-DRCADT_427854.md) | ONCA-Direction Regionale de l'Office National du Conseil Agricole Region de Draa-Tafilalet | TINGHIR |
 | 17/12/2026 12:00 | 55/2026 | [REALISATION DE PRESTATIONS DE FORMATION AU PROFIT DU PERSONNEL DE L’AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE](2026-12-17_55-2026_428280.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (25)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 13:00 | 39/2026 | [Étude hydrologique et hydraulique de trente (30) zones de franchissement et points de coupure situés sur la RN5 entre le](2026-12-12_39-2026_426176.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
+| 12/12/2026 13:00 | 08/2026/CTBM | [ELABORATION D’UNE ETUDE TECHNIQUE ET SUIVI DES TRAVAUX D’AMENAGEMENT D’UN PONT SUR OUED BOUNDA A DOUAR TRIFA_COMMUNE BNI](2026-12-12_08-2026-CTBM_426080.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
+| 12/12/2026 12:00 | 15/2026 | ❌ [Décision d’annulation d’avis d’achat sur bon de commande N° : 13/2026](2026-12-12_15-2026_426583.md) | Commune de TIGHIRT | SIDI IFNI |
+| 12/12/2026 12:00 | 75/2026/MIC | [Organisation de sessions de formation au profit du personnel du Ministère dans les domaines du leadership et de la gouve](2026-12-12_75-2026-MIC_426651.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 12/12/2026 09:00 | 45/2026 | [Etude Technique d’aménagement des quartier aux douar anfoud à la commune de Tnine Aglou province de Tiznit.](2026-12-12_45-2026_425922.md) | Collectivité territoriale de TNINE AGLOU | TIZNIT |
 | 11/12/2026 18:00 | 33/2026/DRANEF-CS | [Étude hydrogéologique et suivi des travaux de création et d'aménagement d’un forage et d’un réservoir d’eau dans la forê](2026-12-11_33-2026-DRANEF-CS_426157.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR |
 | 11/12/2026 17:10 | 37/CQAB/2026 | [Etude technique des travaux d’aménagement et d’entretien des bâtiments administratifs du Centre de Qualification Agricol](2026-12-11_37-CQAB-2026_426374.md) | CENTRE DE QUALIFICATION AGRICOLE BOUCHTAT OUJDA | OUJDA-ANGAD |

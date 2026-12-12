@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (53)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 26/2026 | [Entretien courant de Matériel et Mobilier de Bureau](2026-12-12_26-2026_427015.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 12/12/2026 12:00 | 17/2026 | [Entretien et réparation du mobilier et du matériel de bureau du Service de la Formation Professionnelle de Béni Mellal](2026-12-12_17-2026_426788.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
-| 12/12/2026 12:30 | 07_2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de SFP kénitra](2026-12-12_07_2026_426917.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE KENITRA | KENITRA |
-| 12/12/2026 13:15 | 66/2026 | [ENTRETIEN ET REPARATION DES EQUIPEMENTS DE CUISINE ET BUANDERIE du centre d'estivage Bouznika plage relevant de la direc](2026-12-12_66-2026_427153.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 12/12/2026 14:00 | 14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-12_14-fsan-26BF_425217.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 12/12/2026 15:00 | 62/2026 | [Recharge et entretien des extincteurs aux bâtiments](2026-12-12_62-2026_427248.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 12/12/2026 15:10 | 104/2026/CHR/BM | [maintenance préventive et corrective des générateurs d’hémodialyse marque BIOLIGHT installés au centre régional de dialy](2026-12-12_104-2026-CHR-BM_427403.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
@@ -46,7 +42,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 30CT.SB/2026 | [Entretien courant de matériel technique (CLIMATISEURS) au profit de la commune territoriale Bidi Bourja.](2026-12-14_30CT-SB-2026_427739.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 14/12/2026 12:00 | 15/2026DRANEF-SM/SAF | [Entretien et réparation du mobilier et du matériel de Bureau au profit de la Direction Régionale de l’Agence Nationale d](2026-12-14_15-2026DRANEF-SM-SAF_427118.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
 | 14/12/2026 12:00 | 44/2026 | [ENTRETIEN ET RÉPARATION COURANT DE DEUX (02) PHOTOCOPIEUSES](2026-12-14_44-2026_428060.md) | C.T. LAMNIZLA | TAROUDANNT |
+| 14/12/2026 12:00 | 105/ISITT/2026 | [ENTRETIEN CLIMATISEURS AU NIVEAU DE L'ISITT](2026-12-14_105-ISITT-2026_429258.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
+| 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 94/2026/CRRATNG | [Réparation et mise en service des appareils de distillation](2026-12-14_94-2026-CRRATNG_427423.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 15/12/2026 10:00 | 69/ONSSA/DRFM/2026 | [Entretien, maintenance et mise en service des caméras de surveillance des entités relevant de la direction régionale de ](2026-12-15_69-ONSSA-DRFM-2026_427323.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES |
@@ -60,10 +58,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 
-## Clôturés (18)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 13:15 | 66/2026 | [ENTRETIEN ET REPARATION DES EQUIPEMENTS DE CUISINE ET BUANDERIE du centre d'estivage Bouznika plage relevant de la direc](2026-12-12_66-2026_427153.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
+| 12/12/2026 12:30 | 07_2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de SFP kénitra](2026-12-12_07_2026_426917.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE KENITRA | KENITRA |
+| 12/12/2026 12:00 | 26/2026 | [Entretien courant de Matériel et Mobilier de Bureau](2026-12-12_26-2026_427015.md) | Commune urbaine de ZAG | ASSA-ZAG |
+| 12/12/2026 12:00 | 17/2026 | [Entretien et réparation du mobilier et du matériel de bureau du Service de la Formation Professionnelle de Béni Mellal](2026-12-12_17-2026_426788.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
 | 11/12/2026 18:30 | CBC/DPMESSA/22-26 | [ENTRETIEN ET REPARATION DU MATERIEL TECHNIQUE](2026-12-11_CBC-DPMESSA-22-26_425969.md) | DELEGUE DES PECHES MARITIMES D'ESSAOUIRA | ESSAOUIRA |
 | 11/12/2026 18:00 | 108/2026/BG | [ENTRETIEN DE LA PLATEFORME TELEPHONIQUE ALCATEL LUCENT ET MAIN D’ŒUVRE DE LA PROVINCE](2026-12-11_108-2026-BG_425353.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 11/12/2026 17:00 | 34/2026/DPJT | [Fourniture, remplacement et programmation des composants et accessoires des ascenseurs du Palais de Justice de Tanger](2026-12-11_34-2026-DPJT_426544.md) | DIRECTION PROVINCIALE DE LA JUSTICE A TANGER | TANGER-ASSILAH |

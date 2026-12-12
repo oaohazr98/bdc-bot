@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 12:00 | 22/2026 | [Maintenance du matériel informatique pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-12_22-2026_426497.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
-| 12/12/2026 12:00 | 025/2026/art/Larache | [ENTRETIEN ET RÉPARATION DE MATÉRIEL INFORMATIQUE](2026-12-12_025-2026-art-Larache_426679.md) | DELEGUE DE L'ARTISANAT DE LARACHE | LARACHE |
 | 13/12/2026 17:00 | BC/TA41/2026 | [Maintenance du matériel informatique au profit de la direction provinciale de l’Equipement, du Transport et de la Logist](2026-12-13_BC-TA41-2026_428810.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 09:00 | 31CT.SB/2026 | [Entretien et réparation courant de matériel informatique, PC portable et imprimante au profit de la commune territoriale](2026-12-14_31CT-SB-2026_427754.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 14/12/2026 09:15 | 35/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_35-2026_427089.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
@@ -21,14 +19,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 07/CTB/2026 | [Entretien et hébergement du logiciel SIBEC version 2026 pour la gestion des bureaux d’état civil de la commune Bouguergo](2026-12-14_07-CTB-2026_427300.md) | Commune de BOUGUARGOUH | SETTAT |
 | 14/12/2026 12:00 | 30/2026 | [Entretien et réparation du matériel informatique pour le compte de la direction provinciale de la justice de Guelmim. (E](2026-12-14_30-2026_427287.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM |
 | 14/12/2026 12:00 | 05/2026 | [Maintenance des imprimantes et du réseau informatique au profit de la Direction Provinciale de l'Agriculture de Berrechi](2026-12-14_05-2026_428393.md) | DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID | BERRECHID |
+| 14/12/2026 12:00 | 18/12/FOC/26 | [Achat de l'entretien du matériel informatique](2026-12-14_18-12-FOC-26_429238.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 15/12/2026 10:00 | 21/2026 | [Entretien et réparation du matériel informatique pour le Service de la Formation Professionnelle de Khouribga.](2026-12-15_21-2026_429154.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 
-## Clôturés (12)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 12:00 | 22/2026 | [Maintenance du matériel informatique pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-12_22-2026_426497.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
+| 12/12/2026 12:00 | 025/2026/art/Larache | [ENTRETIEN ET RÉPARATION DE MATÉRIEL INFORMATIQUE](2026-12-12_025-2026-art-Larache_426679.md) | DELEGUE DE L'ARTISANAT DE LARACHE | LARACHE |
 | 11/12/2026 17:00 | 60/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-11_60-2026_426535.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 11/12/2026 16:10 | 38/2026/KH | [Réparation et Maintenance du Matériel Informatique de la Direction Provinciale de l'Equipement du Transport de Khemisset](2026-12-11_38-2026-KH_426362.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 11/12/2026 16:00 | 16/2026 | [Entretien et Réparation du matériel informatique relevant de la Direction Préfectorale de l’Habitat et de la Politique d](2026-12-11_16-2026_426348.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
