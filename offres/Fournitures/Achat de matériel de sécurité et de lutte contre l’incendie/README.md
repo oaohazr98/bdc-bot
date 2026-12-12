@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:45 | 27/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_27-2026-ANRAC_428111.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | TAOUNATE |
 | 14/12/2026 10:00 | 28/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_28-2026-ANRAC_428123.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | AL HOCEIMA |
 | 14/12/2026 12:00 | 25/2026CNSSDRANFA | [Remplacement, fourniture, installation, configuration et mise en service d'une centrale de détection et d'alarme incendi](2026-12-14_25-2026CNSSDRANFA_426094.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
+| 14/12/2026 12:00 | 130/2026 | [ACQUISITION D'EXTINCTEURS AU DIOXYDE DE CARBONE (CO2).](2026-12-14_130-2026_428031.md) | GOUVERNEUR DE SKHIRAT TEMARA | SKHIRATE-TEMARA |
 | 14/12/2026 13:00 | 24/2026 | [Achat de petit matériel.](2026-12-14_24-2026_426960.md) | Collectivité Territoriale de ZOUADA | LARACHE |
 | 14/12/2026 14:00 | 48/be/2026 | [ACHAT DE PETIT MATÉRIEL DE LUTTE CONTRE L'INCENDIE AU PROFIT DE LA COMMUNE TAKATE.](2026-12-14_48-be-2026_424782.md) | Commune TAKATE | ESSAOUIRA |
 | 15/12/2026 13:30 | 30-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-15_30-2026_427941.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (183)
+## ⏳ En cours (192)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 09:00 | 4/12/FNC/2026 | [Réparation et remise en état de l’ascenseur à l'ENCG Agadir](2026-12-12_4-12-FNC-2026_425701.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 12/12/2026 12:00 | 37/2026 | [travaux d’entretien et d’aménagement de colonie de vacance oudzagh relevant de la direction provinciale-secteur jeunesse](2026-12-12_37-2026_426966.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 12/12/2026 12:00 | 76/2026 | [Fourniture et pose des poteaux d'incendie en compte de la Prison Locale d’Azrou](2026-12-12_76-2026_426902.md) | DIRECTEUR DE LA PRISON LOCALE AZROU | IFRANE |
 | 12/12/2026 12:00 | 09/2026 | [TRAVAUX D'AMÉNAGEMENT DE LA MAISON DE JEUNES D'ASSA, AU PROFIT DE LA DIRECTION PROVINCIALE D'ASSA-ZAG — DÉPARTEMENT DE L](2026-12-12_09-2026_426856.md) | DIRECETEUR PROVINCIAL JEUNESSE ET SPORT D'ASSA-ZAG | ASSA-ZAG |
@@ -104,6 +103,9 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 23/2026/DPA/46 | [Travaux d’aménagement du siège de la DPA de Tanger](2026-12-14_23-2026-DPA-46_428948.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 10:00 | 02/2026/DERRO | [TRAVAUX D AMENAGEMENT AU SEIN DU SIEGE DE LA PROVINCE DE DRIOUCH](2026-12-14_02-2026-DERRO_428862.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
 | 14/12/2026 10:00 | 58-INDH-2026 | [TRAVAUX D AMENAGEMENT DE BOOK CLUB A LA COMMUNE DE BENI YAKHLEF A LA PREFECTURE DE MOHAMMEDIA](2026-12-14_58-INDH-2026_428619.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |
+| 14/12/2026 10:00 | 49-2026 | [TRAVAUX D’AMENAGEMENT DU CENTRE DE COLONIES DE VACANCES BEDOUZA RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE S](2026-12-14_49-2026_429192.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
+| 14/12/2026 10:00 | 119/DAT/2026 | [Travaux d’aménagement et d’entretien au niveau du siège du district urbain Lalla Meriem sis boulevard Mohamed Bouziane à](2026-12-14_119-DAT-2026_428333.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT MY RCHID | CASABLANCA |
+| 14/12/2026 10:00 | 24/2026 | [Aménagement des logements de fonction au centre de la CT khouzama province de Ouarzazate.](2026-12-14_24-2026_428278.md) | Commune rurale de KHOUZAMA | OUARZAZATE |
 | 14/12/2026 10:15 | 62/2026 | [TRAVAUX D’AMÉNAGEMENT ET ENTRETIEN DES BÂTIMENTS ADMINISTRATIFS DE L’I.S.A.T INEZGANE](2026-12-14_62-2026_427866.md) | CENTRE DE QUALIFICATION PROFESSIONELLE DES ARTS TRADITIONNELS INZEGANE | INEZGANE-AIT MELLOUL |
 | 14/12/2026 10:30 | 47/2026 | [Travaux d’aménagement du parc matériel relevant de la DPETL de Tiznit.](2026-12-14_47-2026_426825.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TIZNIT | TIZNIT |
 | 14/12/2026 10:30 | 37/2026 | [TRAVAUX D'AMENAGEMENT DE LYCEE COLLEGIAL MOULAY DRISS ALAZHAR - COMMUNE MEDIOUNA - PROVINCE MEDIOUNA](2026-12-14_37-2026_427911.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA | MEDIOUNA |
@@ -112,6 +114,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 35/DRHAG/2026 | [Travaux d’aménagement au sein du villa domaniale n° 03/81772 sise Rue Mohamed El-Jazouli Haut-Agdal Rabat, relevant du H](2026-12-14_35-DRHAG-2026_426014.md) | HAUT COMMISSARIAT AU PLAN | RABAT |
 | 14/12/2026 11:00 | 62/2026 | [Aménagement de fourrières de la commune Boujedyane .](2026-12-14_62-2026_425966.md) | Commune rurale de BOU-JEDYANE | LARACHE |
 | 14/12/2026 11:00 | 127/2026 | [Travaux de détection, localisation et réparation des fuites d'eau du réseau d'alimentation en eau de la Faculté de Médec](2026-12-14_127-2026_427217.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 11:00 | 18/2026 | ❌ [Entretien et réparation du bâtiment administratif du Service de la Formation Professionnelle](2026-12-14_18-2026_428954.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 14/12/2026 12:00 | 39-2026 | [travaux de réfection d'étanchéité des bâtiments administratifs de la commune ras el Ain PROVINCE de Youssoufia](2026-12-14_39-2026_427395.md) | Commune RAS EL AIN | YOUSSOUFIA |
 | 14/12/2026 12:00 | 69/SIA/2026 | [Fourniture, pose, raccordement et mise en service du totem nominatif extérieur lumineux installé au siège de l’arrondiss](2026-12-14_69-SIA-2026_425959.md) | CHEF DE LA SURETE NATIONALE A FES | FES |
 | 14/12/2026 12:00 | 48/ESEFO/2026 | [FRAIS D'ENTRETIEN DE BÂTIMENT :](2026-12-14_48-ESEFO-2026_427632.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
@@ -125,6 +128,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 37/2026/DRSPS | [TRAVAUX D’ENTRETIEN ET DE RÉPARATION DES LOGEMENTS DE FONCTION RELEVANT DE LA DÉLÉGATION DE LA SANTÉ DE BÉNI MELLAL, SIT](2026-12-14_37-2026-DRSPS_428296.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
 | 14/12/2026 12:00 | 40/2026 | ❌ [Travaux d'aménagement des maisons des jeunes relevant de la Direction Régionale du Département de la Jeunesse de Casabla](2026-12-14_40-2026_428288.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 14/12/2026 12:00 | 25/2026 | [Entretien et réparation du local destiné à la buvette de l’Ecole des Sciences de l’Information.](2026-12-14_25-2026_428778.md) | ECOLE DES SCIENCES DE L'INFORMATION (ESI) | RABAT |
+| 14/12/2026 12:00 | 04/2026/ABR | [Aménagement de la cité administrative du barrage Rhiss – Qaida Béni Abdellah - Province d’Al Hoceïma](2026-12-14_04-2026-ABR_429134.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
 | 14/12/2026 12:20 | 64/2026 | [Aménagement du siège de la commune de boujedyane (peinture du siège communal).](2026-12-14_64-2026_427058.md) | Commune rurale de BOU-JEDYANE | LARACHE |
 | 14/12/2026 12:30 | 54/2026 | [ENTRETIEN DU CIMETIERE AKJAI ET SIDI MOUSSA ELHARATI A LA COMMUNE TERRITORIALE EL GANZRA PROVINCE DE KHEMISSET](2026-12-14_54-2026_428400.md) | Commune rurale de EL GANZRA | KHEMISSET |
 | 14/12/2026 12:30 | 13/2026 | [TRAVAUX D ENTRETIEN POUR LA MAISON DES JEUNES AJIAL RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE A MEDIOUNA.](2026-12-14_13-2026_428274.md) | Délégation provinciale de la jeunesse et des sports de Médiouna | MEDIOUNA |
@@ -145,16 +149,19 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:00 | 53/2026 | [Travaux de fourniture et de pose de grillage métallique de protection à barreaudage galvanisée sur le mur de clôture du ](2026-12-14_53-2026_428781.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 14/12/2026 15:00 | 138/2026 | ❌ [Fourniture et pose de grilles métalliques de protection pour fenêtres à motif rayonnant en éventail.](2026-12-14_138-2026_428259.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 14/12/2026 15:00 | 139/2026 | [Fourniture et pose de grilles métalliques de protection pour fenêtres à motif rayonnant en éventail.](2026-12-14_139-2026_428499.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
+| 14/12/2026 15:00 | 71/2026 | [Travaux d’aménagement et d’installation de la Maison des Jeunes « Al Maghreb Al Arabi » relevant du siège de la Directio](2026-12-14_71-2026_428672.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
 | 14/12/2026 16:00 | 05/2026/ANLCA | [Travaux d’aménagement des Locaux de l’Agence Nationale de Lutte Contre l’Analphabétisme – Délégation Provinciale d’AZILA](2026-12-14_05-2026-ANLCA_427309.md) | AGENCE NATIONALE DE LUTTE CONTRE L'ANALPHABETISME | BENI MELLAL, AZILAL |
 | 14/12/2026 16:00 | 74/2026 | [Fourniture et Pose d’équipements d’aménagement et de contrôle d’accès au profit de la direction provinciale de l’AREF FM](2026-12-14_74-2026_428179.md) | Direction Provinciale du MEN FES | FES |
 | 14/12/2026 16:00 | 23/2026 | [Travaux d’entretien et de réparation des bâtiments administratifs relevant de la Direction régionale à Dakhla](2026-12-14_23-2026_428752.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 16:15 | 39/DRFM/2026 | [Travaux d’installation de climatiseur (fourniture et pose) aux locaux de service relevant de la Direction Régionale de F](2026-12-14_39-DRFM-2026_428750.md) | DIRECTEUR REGIONAL DES DOUANES DE FES MEKNES | FES |
 | 14/12/2026 16:30 | 06/2026/ANLCA | [Travaux d’aménagement des Locaux de l’Agence Nationale de Lutte Contre l’Analphabétisme – Délégation Provinciale de KHOU](2026-12-14_06-2026-ANLCA_427351.md) | AGENCE NATIONALE DE LUTTE CONTRE L'ANALPHABETISME | KHOURIBGA |
 | 14/12/2026 16:30 | 100/2026/PAG-OUTITA2 | [Fourniture et pose de grillage galvanise de protection pour aménagement les fenetres des chambres des detenus relevant d](2026-12-14_100-2026-PAG-OUTITA2_428113.md) | DIRECTEUR DU PENITENCIER AGROCOLE DE L'OUTITA -II- | SIDI KACEM |
+| 14/12/2026 19:00 | 32/2026 | [Travaux d’Aménagement De La Colonie De Vacances El Ouatia, Relevant De La Direction Provinciale De Tan-Tan Du Ministère ](2026-12-14_32-2026_429231.md) | DIRECTION PROVINCIALE DE LA JEUNESSE TANTAN | TAN-TAN |
 | 15/12/2026 09:00 | 18/2026-CFP-MOHAMMEDIA2 | [Entretien et réparation du système de pompage des eaux du puits de l'ISTA Mohammedia au Complexe de Formation Profession](2026-12-15_18-2026-CFP-MOHAMMEDIA2_427413.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 2 | MAROC, MOHAMMADIA |
 | 15/12/2026 09:00 | 343FSTM/2026 | [Aménagement du Laboratoire MSPASI](2026-12-15_343FSTM-2026_428426.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 15/12/2026 09:00 | 21/2026 | [L’Aménagement des Bâtiments Administratifs au Siège de la Commune Ighrem N'ougdal](2026-12-15_21-2026_425750.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
 | 15/12/2026 10:00 | 99/2026/CRRATNG | [Prestations d’agencement, d’aménagement et d’installation dans les bâtiments du CRRA de Tanger et de l’UR Al Hoceima - I](2026-12-15_99-2026-CRRATNG_427504.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
+| 15/12/2026 10:00 | 19/2026 | [Entretien et réparation du bâtiment administratif du Service de la Formation Professionnelle de Khouribga.](2026-12-15_19-2026_428983.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 15/12/2026 11:00 | 47/2026 | [Travaux d'aménagement Fosse à ordure](2026-12-15_47-2026_427426.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 15/12/2026 12:00 | 18/2026 | [Travaux d’aménagement et d’entretien d’un café et d’une boutique au profit de la commune Ait Ouribel](2026-12-15_18-2026_426321.md) | Commune rurale de AIT OURIBEL | MAROC, KHEMISSET |
 | 15/12/2026 12:00 | 75/2026 | [TRAVAUX D’AMENAGEMENT ET REHABILITATION DU CENTRE D'EDUCATION NON FORMELLE RELEVANT DE LA DIRECTION PROVINCIALE DE L’ARE](2026-12-15_75-2026_428552.md) | Direction Provinciale du MEN FES | FES |
@@ -180,6 +187,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 11:00 | 29/2026 | [achèvement de toiture de la fourrière communale.](2026-12-16_29-2026_426990.md) | Commune LAMAACHATE | SAFI |
 | 16/12/2026 11:00 | 57/2026/CM | [Travaux de revêtement des sol extérieure de la Commune de Maghraoua à la Province de Taza .](2026-12-16_57-2026-CM_428057.md) | COMMUNE MAGHRAOUA | MAROC, TAZA |
 | 16/12/2026 12:00 | 10/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS RELEVANT DE LA DRCA TTH (CENTRES DU CONSEIL AGRICOLE MOKRISSATE ET D](2026-12-16_10-FONC-DRCATTH-2026_426221.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | TETOUAN, OUEZZANE |
+| 16/12/2026 12:00 | 89/POR/2026 | [Fourniture et pose d’une porte métallique avec vitrage armé](2026-12-16_89-POR-2026_428596.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 12:00 | 85/PAR/2026 | [Travaux d’aménagement portant sur la fourniture et la pose de parquet semi-massif en bois de chêne](2026-12-16_85-PAR-2026_428536.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:30 | 17/2026 | [Travaux d'aménagement des logements fonctionnaires de la commune DAR JAMAA](2026-12-16_17-2026_425497.md) | Commune DAR JAMAA | AL HAOUZ |
 | 16/12/2026 14:00 | AV10/2026/AMDL | [Les travaux d’aménagement du rez-de-chaussée du bâtiment administratif de l’AMDL : démolition et dépose, traitement des ](2026-12-16_AV10-2026-AMDL_427698.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
 | 16/12/2026 14:00 | 10/2026 | [Travaux de maintenance au niveau des établissements du complexe de formation professionnelle Tertiaire Ain Sebaa Hay Moh](2026-12-16_10-2026_426773.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
@@ -190,10 +199,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 134/2026 | [La réparation, la maintenance et l’entretien du climatiseur installé à la salle de commandement et de coordination relev](2026-12-17_134-2026_426915.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | KENITRA |
 | 17/12/2026 12:00 | 25/2026/ADA | [Entretien, maintenance et réparation des installations et des équipements au siège de l’Agence pour le Développement Agr](2026-12-17_25-2026-ADA_428628.md) | AGENCE POUR LE DEVELOPPEMENT AGRICOLE | RABAT |
 
-## Clôturés (83)
+## Clôturés (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 09:00 | 4/12/FNC/2026 | [Réparation et remise en état de l’ascenseur à l'ENCG Agadir](2026-12-12_4-12-FNC-2026_425701.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 11/12/2026 20:00 | 09/2026/LAB | [Travaux d’aménagement des classes et internat au Lycée Agricole de Berkane](2026-12-11_09-2026-LAB_426646.md) | DIRECTEUR DU LYCEE AGRICOLE DE BERKANE-TAOURIRTE | BERKANE |
 | 11/12/2026 19:00 | 09/2026 | [Travaux d'aménagement (clôture, étanchéité et revêtement) à la Direction Régionale de l'Énergie et des Mines d'Errachidi](2026-12-11_09-2026_426634.md) | DIRECTION REGIONALE DE LA TRANSITION ENERGETIQUE ERRACHIDIA | ERRACHIDIA |
 | 11/12/2026 19:00 | 52/2026 | [Fourniture et installation et mise en marche des climatiseurs ET stores d'intérieur pour fenêtres des bureaux au profit ](2026-12-11_52-2026_426023.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |

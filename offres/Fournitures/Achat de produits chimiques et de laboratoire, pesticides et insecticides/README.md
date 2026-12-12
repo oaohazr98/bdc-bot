@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 96/12/FNC/2026 | [Achat de Produits chimiques](2026-12-14_96-12-FNC-2026_427151.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 14/12/2026 10:00 | 155/2026 | [Achat de réactifs pour les travaux pratiques de la filière pharmacie de la Faculté de Médecine et de Pharmacie de Casabl](2026-12-14_155-2026_424075.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 14/12/2026 10:00 | 61/2026 | [ACHAT DE PRODUITS PESTICIDE INSECTICIDE (DESINFECTANT/DESINSECTANT).](2026-12-14_61-2026_423212.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
+| 14/12/2026 10:00 | 144/2026 | ❌ [Achat de Produit chimiques et de traitement, pour le personnels de l’Institut des Techniciens Spécialisés en Mécanique A](2026-12-14_144-2026_428791.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
 | 14/12/2026 10:30 | 83/2026/CRRATNG | [Acquisition de produits chimiques et réactifs de laboratoire pour projet MCRDV](2026-12-14_83-2026-CRRATNG_427196.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 39-2026 | [Achat de fournitures de désinfections](2026-12-14_39-2026_427134.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 12/2026DRANEF-SM | [Achat de produits chimiques pour les besoins de la Réserve de Chasse Royale d’Agadir.](2026-12-14_12-2026DRANEF-SM_426957.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 48-2026 | [Impression de dossier administratif, releve des congés et des permissions, correspondances ou affaires confidentielles e](2026-12-14_48-2026_427592.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 10:00 | 102/ISITT/2026 | [achat d’imprimés pour le compte de l’ISITT](2026-12-14_102-ISITT-2026_428475.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 10:00 | 57-BG-2026 | [Achat de papeterie et imprimés pour le compte de la Préfecture de Mohammedia](2026-12-14_57-BG-2026_428089.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |
+| 14/12/2026 10:00 | 34/2026/CHPT | [Achat des imprimés au profit du centre hospitalier provincial de Tinghir](2026-12-14_34-2026-CHPT_429178.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
+| 14/12/2026 10:00 | 107/2026/BG | [Achat de papeterie](2026-12-14_107-2026-BG_428864.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
 | 14/12/2026 11:00 | 221/26 | [FOURNITURE DE CARNET DE GASOIL POUR LE PARC AUTO DU CHP DE JERADA](2026-12-14_221-26_425432.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 12:00 | HMAS/4/2026 | [Achat de papeterie](2026-12-14_HMAS-4-2026_426202.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 14/12/2026 12:00 | 113/2026/DRANEF-MS | [Prestation d’impression et d’édition du rapport IFN 2026 au profit de la Direction Régionale de l’Agence Nationale des E](2026-12-14_113-2026-DRANEF-MS_426821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
@@ -36,6 +38,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 30-2026 | [Achat des imprimes pour la prison locale Berrechid](2026-12-14_30-2026_427638.md) | DIRECTEUR DE LA PRISON LOCALE DE BERRCHID | BERRECHID |
 | 14/12/2026 13:00 | 41/2026/CL | [Achat de papeterie](2026-12-14_41-2026-CL_428180.md) | Commune urbaine de LARACHE | LARACHE |
 | 15/12/2026 13:00 | 255/2026 | [Fourniture et livraison des billets thermiques pour le musée Mohammed VI d'Art Moderne et Contemporain](2026-12-15_255-2026_426780.md) | FONDATION NATIONALE DES MUSEES | RABAT |
+| 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 

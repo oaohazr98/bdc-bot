@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,9 +17,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 43.2026 | [ENTRETIEN COURANT ET REPARATION DE MATERIEL INFORMATIQUE.](2026-12-14_43-2026_427324.md) | Commune de TANGARFA | SIDI IFNI |
 | 14/12/2026 10:00 | 12/CPTT/2026 | [ENTRETIEN ET REPARATION DU MATERIEL INFORMATIQUE AU PROFIT DU CONSEIL PROVINCIAL DE TAN-TAN.](2026-12-14_12-CPTT-2026_427214.md) | Province de TAN-TAN | TAN-TAN |
 | 14/12/2026 10:00 | 12/2026 | [ENTRETIEN ET REPARATION COURANT DE MATERIEL INFORMATIQUE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_12-2026_427361.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 78/2026 | [Entretien et Maintenance des salles informatiques du tribunal premier instance pénal (ancien bâtiment) de Casablanca ; c](2026-12-14_78-2026_428942.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
 | 14/12/2026 11:00 | 07/CTB/2026 | [Entretien et hébergement du logiciel SIBEC version 2026 pour la gestion des bureaux d’état civil de la commune Bouguergo](2026-12-14_07-CTB-2026_427300.md) | Commune de BOUGUARGOUH | SETTAT |
 | 14/12/2026 12:00 | 30/2026 | [Entretien et réparation du matériel informatique pour le compte de la direction provinciale de la justice de Guelmim. (E](2026-12-14_30-2026_427287.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM |
 | 14/12/2026 12:00 | 05/2026 | [Maintenance des imprimantes et du réseau informatique au profit de la Direction Provinciale de l'Agriculture de Berrechi](2026-12-14_05-2026_428393.md) | DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID | BERRECHID |
+| 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 

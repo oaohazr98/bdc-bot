@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 08:35 | 47/ITSAOA/2026 | [ACHAT SZ SEMANCES POUR L'ITSA D'OUED AMLIL](2026-12-12_47-ITSAOA-2026_426750.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 12:30 | 17-2026 | [Achat de gazon](2026-12-12_17-2026_426991.md) | CHARGE DE LA GESTION DES AFFAIRES DE L'INSTITUT TECHNIQUE AGRICOLE DE JAMAA SHIM SAFI | SAFI |
 | 12/12/2026 15:15 | 60/2026 | [Achat de fournitures de jardinage pour le centre de protection de l’enfance d’Oujda, relevant de la direction régionale ](2026-12-12_60-2026_427352.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 12/12/2026 16:00 | 36/2026 | [Achat d’Engrais pour plantes d’intérieur](2026-12-12_36-2026_427543.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
@@ -17,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | BC63-2026 | [Achat d'engrais pour la parcelle agricole de l'etablissement](2026-12-14_BC63-2026_428598.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 14/12/2026 10:00 | BC62-2026 | [Achat de blé tendre pour la parcelle agricole de l'établissement](2026-12-14_BC62-2026_428590.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 14/12/2026 10:00 | 109/2026/BG | [Achat des plantes et des produits de jardinage](2026-12-14_109-2026-BG_428895.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
+| 14/12/2026 10:00 | 44/2026 | [Achat de plante et arbre](2026-12-14_44-2026_429068.md) | Commune rurale de LAAOUINATE | JERADA |
 | 14/12/2026 11:30 | 85/2026/CRRATNG | [Acquisition de plants et semences pour projet MCRDV](2026-12-14_85-2026-CRRATNG_427208.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:00 | 36/2026 | [Achat des plantes et des arbres](2026-12-14_36-2026_419059.md) | Commune urbaine de IMINTANOUTE | CHICHAOUA |
 | 14/12/2026 13:00 | 19/2026 | [Achat d’arbres et de plantes.](2026-12-14_19-2026_427562.md) | Commune de SIDI LAMINE | KHENIFRA |
@@ -24,10 +24,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | BC31/2026 | [Achat de plants d’olivier au profit des agriculteurs relevant de la zone d’action de la Direction Provinciale de l’Agric](2026-12-15_BC31-2026_428740.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 19/2026 | [Fourniture des plants certifiés](2026-12-15_19-2026_427000.md) | Commune rurale de MELAAB | ERRACHIDIA |
 
-## Clôturés (6)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 08:35 | 47/ITSAOA/2026 | [ACHAT SZ SEMANCES POUR L'ITSA D'OUED AMLIL](2026-12-12_47-ITSAOA-2026_426750.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 11/12/2026 16:00 | 45/2026 | [Achat de Fleurs de Plantation](2026-12-11_45-2026_426174.md) | Commune LABRIKIYNE | REHAMNA |
 | 11/12/2026 16:00 | 66/2026/TDL | [Achat de semences.](2026-12-11_66-2026-TDL_426142.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 11/12/2026 15:30 | 42/2026/CQA-SAT | [Achat de plants et semences.](2026-12-11_42-2026-CQA-SAT_425909.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |

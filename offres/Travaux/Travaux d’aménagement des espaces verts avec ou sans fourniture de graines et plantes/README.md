@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 22:30 | 42/26 | [Travaux d'aménagement des espaces verts avec fournitures de plantes](2026-12-11_42-26_426711.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE SOUIHLA MARRAKECH | MARRAKECH |
 | 12/12/2026 14:00 | 88/2026/BG | [Travaux d’aménagement des espaces verts (installation d’un réseau d’arrosage et renouvellement de la colonne de refoulem](2026-12-12_88-2026-BG_426932.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 15:00 | 39/2026 | [travaux d’aménagement des espaces verts de la colonie de vacance oudzagh relevant de la direction provinciale-secteur je](2026-12-12_39-2026_427235.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 12/12/2026 15:00 | 38/2026 | [travaux d’aménagement d’entretien et réparation des ouvrages voies et réseau au colonie de vacance ouadzagh relevant de ](2026-12-12_38-2026_427189.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
@@ -16,13 +15,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 32/2026 | [Aménagement d’un espace vert au centre de tizounine](2026-12-14_32-2026_427480.md) | Commune territorial Tizounine | TATA |
 | 14/12/2026 10:00 | 27/2026/CT | [Fourniture et pose de gazon naturel en Rouleaux à La Place " AIN CHAHBA" commune de Tahla](2026-12-14_27-2026-CT_425867.md) | Commune urbaine de TAHLA | MAROC, TAZA |
 | 14/12/2026 10:00 | BDC29/2026/CAM | [ENTRETIEN COURANT DE L'ESPACE VERT SIS AU QUARTIER ATLANTIK BANK](2026-12-14_BDC29-2026-CAM_428282.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
+| 14/12/2026 10:15 | 20/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’ Assa Zag](2026-12-14_20-2026-DPA-AZ_429099.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 11:15 | 81/2026 | [Travaux d'aménagement des espaces verts de la résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_81-2026_429196.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 11:40 | 78/2026 | [Le Gouverneur de la Province d’Assa-Zag  Vu le Décret n° 2-22-431 du 15 chaabane 1444 (8 mars 2023) relatif aux marchés](2026-12-14_78-2026_429089.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 12:00 | 60/ONSSA/DR-RSK/2026 | [Travaux d’aménagement et d’entretien des espaces verts du siège de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénit](2026-12-14_60-ONSSA-DR-RSK-2026_427523.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
+| 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (11)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 11/12/2026 22:30 | 42/26 | [Travaux d'aménagement des espaces verts avec fournitures de plantes](2026-12-11_42-26_426711.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE SOUIHLA MARRAKECH | MARRAKECH |
 | 11/12/2026 16:15 | 20/2026 | [TRAVAUX D’AMENAGEMENT DES ESPACES VERTS A LA COMMUNE LAHRAOUINE](2026-12-11_20-2026_426464.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 11/12/2026 15:00 | 46BG2026 | [Plantation et aménagement des espaces verts au siège de la Préfecture d'Agadir Ida Outanane.](2026-12-11_46BG2026_426234.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
 | 11/12/2026 15:00 | 28/2026 | [TRAVAUX D'AMÉNAGEMENT DE LA PLACE OUTROFELLAH COMMUNE SIDI AHMED OU MBAREK](2026-12-11_28-2026_425938.md) | Commune rurale de S. HMAD OU M'BAREK | MAROC |

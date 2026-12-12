@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 22:25 | 15/2026 | [Fourniture et pose des tuyaux en polyéthylène pour l'eau potable](2026-12-11_15-2026_426709.md) | Commune SIDI CHIKER | YOUSSOUFIA |
-| 12/12/2026 07:00 | 45/2026 | [Achat des citernes d'eau en plastique](2026-12-12_45-2026_426735.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 12/12/2026 12:00 | 19/2026 | [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](2026-12-12_19-2026_426849.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
 | 12/12/2026 12:00 | 21/2026 | [TRAVAUX D’AMENAGEMENT DES POINTS D’EAU . AU DOUARS : KALLAL , RHOUNA,HASNAWA,BNI MALEK,ET BNI MESLEM CT SAHEL CHAMALI](2026-12-12_21-2026_426950.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
 | 12/12/2026 16:30 | 114/INDH/2026 | [Travaux de renforcement de l’alimentation en eau potable par l’exploitation d’un forage dans la commune de Bni Chiker da](2026-12-12_114-INDH-2026_426800.md) | GOUVERNEUR DE NADOR | NADOR |
@@ -26,9 +24,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (2)
+## Clôturés (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 07:00 | 45/2026 | [Achat des citernes d'eau en plastique](2026-12-12_45-2026_426735.md) | Commune rurale de ASSAIS | ESSAOUIRA |
+| 11/12/2026 22:25 | 15/2026 | [Fourniture et pose des tuyaux en polyéthylène pour l'eau potable](2026-12-11_15-2026_426709.md) | Commune SIDI CHIKER | YOUSSOUFIA |
 | 11/12/2026 15:30 | 017/2026 | [travaux de branchement et extension du réseau électrique BT pour Electrification en première catégorie des logements au ](2026-12-11_017-2026_426164.md) | Commune urbaine de HATTANE | KHOURIBGA |
 | 11/12/2026 12:30 | 110/INDH/2026 | [Travaux de renforcement de l’alimentation en eau potable par la réalisation d’un forage de reconnaissance à la Commune d](2026-12-11_110-INDH-2026_425682.md) | GOUVERNEUR DE NADOR | NADOR |

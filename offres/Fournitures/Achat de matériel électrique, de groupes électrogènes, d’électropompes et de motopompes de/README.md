@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 70/2026 | [Achat de matériel et d’équipements hydrauliques pour la station de pompage et de chloration des forages et puits de l’IT](2026-12-14_70-2026_428703.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE SPECIALISE D'AGRICULTURE BEN KARRICH- TETOUAN | TETOUAN |
 | 14/12/2026 13:30 | 118/PUCA/2026 | [Acquisition, installation et mise en service des onduleurs professionnels nécessaires au fonctionnement des équipements ](2026-12-14_118-PUCA-2026_424051.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 15/12/2026 10:00 | 11/2026 | ❌ [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_11-2026_428977.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
+| 15/12/2026 10:00 | 13/2026 | [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_13-2026_429008.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
 
 ## Clôturés (3)

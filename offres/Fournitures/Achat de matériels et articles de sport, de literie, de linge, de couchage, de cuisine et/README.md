@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 09:00 | 235/26 | [achat de Réfrigérateur Pharmaceutique Portable 126L](2026-12-12_235-26_426747.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 12/12/2026 10:30 | 34-2026 | [Achat des machines à café pour le compte de la Délégation Interministérielle aux Droits de l'Homme](2026-12-12_34-2026_426680.md) | Délégation Interministérielle aux Droits de l’Homme | RABAT |
 | 12/12/2026 12:30 | 68-2026 | [Achat de matériels de cuisine pour le centre national Abdelkarim Fellous relevant à la Direction préfectorale de la jeun](2026-12-12_68-2026_426855.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
 | 12/12/2026 14:00 | BC/56/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-12_BC-56-2026-CH_427110.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
@@ -46,8 +45,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 42/ESEFO/2026 | [ACHAT DE CAFETIERE POUR LES BESOINS DE L'ECOLE (SALLES DE RÉUNION - BUREAU DU DIRECTEUR & DIRECTEUR ADJOINT)](2026-12-14_42-ESEFO-2026_425646.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 14/12/2026 12:00 | 91/2026/PSSAGADIR | [Achat de couverture pour le milieu hospitalier au profit de la polyclinique CNSS Agadir.](2026-12-14_91-2026-PSSAGADIR_428138.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 28/2026 | [ACHAT DE MATERIEL DE SPORT](2026-12-14_28-2026_426916.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 14/12/2026 12:00 | 15/2026 | [Achat d'articles de sport pour les tournois de football, organisés la commune IDA OU GAILAL EXECICE 2026.](2026-12-14_15-2026_428801.md) | C.T. de IDA OU GAILAL | TAROUDANNT |
+| 14/12/2026 12:00 | 23/BC-BG2/2026 | [Achat de matériel et articles de cuisine](2026-12-14_23-BC-BG2-2026_428365.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
+| 14/12/2026 12:00 | BC78/BIS/ESTBM/26 | [Achat des article de cuisine au compte d'ESTBM](2026-12-14_BC78-BIS-ESTBM-26_424708.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 13:00 | 36/2026 | [Achat de matériel de cuisine](2026-12-14_36-2026_427590.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 14/12/2026 13:00 | 236/26 | [Achat de micro onde pour personnel de garde du CHP de jerada](2026-12-14_236-26_428319.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 14/12/2026 13:00 | 37/2026/CHPESS | [l’Achat de Matériel de buanderie pour le Centre Hospitalier Provincial d'Essaouira](2026-12-14_37-2026-CHPESS_429161.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 14/12/2026 14:00 | 28/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation BERKANE.](2026-12-14_28-2026_427974.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 14/12/2026 14:00 | BC55DPE/2026 | [ACHAT DES MACHINES A LAVER DESTINES A DE DELEGATION DE LA SANTE ET DE PROTECTION SOCIALE ERRACHIDIA.](2026-12-14_BC55DPE-2026_428897.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 16:00 | 73/2026 | [Acquisition du matériel et des équipements de cuisine au profit des établissements de la deuxième chance relevant de la ](2026-12-14_73-2026_428073.md) | Direction Provinciale du MEN FES | FES |
@@ -57,10 +60,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (34)
+## Clôturés (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 09:00 | 235/26 | [achat de Réfrigérateur Pharmaceutique Portable 126L](2026-12-12_235-26_426747.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 18:15 | 22.2026/DPSI | [ACHAT DE MATÉRIEL DE SPORTS AU PROFIT DES C.S.P ALFATH, MIR LEFT ET LAKHSSAS RELEVANT DE LA DIRECTION PROVINCIALE DU MIN](2026-12-11_22-2026-DPSI_426619.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
 | 11/12/2026 18:00 | 28/2026 | [Achat de matériels de sport au profit des établissements relevant de la direction provinciale du ministère délégué auprè](2026-12-11_28-2026_426051.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 11/12/2026 17:15 | 21.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-11_21-2026-DPSI_426560.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |

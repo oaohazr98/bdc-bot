@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 11/12/2026 22:20 | 82/CHPT/2026 | [Achat De Matériel Médicaux Technique Destiné pour le Centre Hospitalier Provincial de Taourirt](2026-12-11_82-CHPT-2026_426706.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 23:00 | 84/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_84-chpt-2026_426728.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 23:00 | 83/chpt/2026 | [Achat De Matériel Médicaux Technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_83-chpt-2026_426724.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 23:47 | 85/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_85-chpt-2026_426742.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 12/12/2026 00:00 | 86/chpt/2026 | [Achat de Matériel Médicaux Technique destine au service d’hospitalisation pour le Centre Hospitalier Provincial de Taour](2026-12-12_86-chpt-2026_426748.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 12/12/2026 12:00 | 101/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_101-2026_426786.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 12:00 | 100/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_100-2026_426772.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 15:00 | 48/2026/CHP/FBS | [Achat des pièces de rechanges pour matériel médicotechnique pour le CHP FBS](2026-12-12_48-2026-CHP-FBS_427269.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
@@ -29,11 +24,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:15 | 156/2026 | [ACHAT DE MATERIEL MEDICAL POUR LE MEDECIN DE LA PROVINCE DE BENSLIMANE](2026-12-14_156-2026_428760.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 11:00 | HMAS/5/2026 | [Achat d'un appareil échocardiogramme 12 pistes](2026-12-15_HMAS-5-2026_426928.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 15/12/2026 12:00 | 112/2026 | [Acquisition de cachets techniques d'estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-15_112-2026_428450.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 15/12/2026 12:00 | 36/2026/CHPESS | [l’Achat de Matériel d’Urologie pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_36-2026-CHPESS_428926.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 
-## Clôturés (17)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 00:00 | 86/chpt/2026 | [Achat de Matériel Médicaux Technique destine au service d’hospitalisation pour le Centre Hospitalier Provincial de Taour](2026-12-12_86-chpt-2026_426748.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 23:47 | 85/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_85-chpt-2026_426742.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 23:00 | 84/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_84-chpt-2026_426728.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 23:00 | 83/chpt/2026 | [Achat De Matériel Médicaux Technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_83-chpt-2026_426724.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 11/12/2026 22:20 | 82/CHPT/2026 | [Achat De Matériel Médicaux Technique Destiné pour le Centre Hospitalier Provincial de Taourirt](2026-12-11_82-CHPT-2026_426706.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 11/12/2026 17:45 | 71/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE D’ALHOCEIMA](2026-12-11_71-2026_426581.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | AL HOCEIMA |
 | 11/12/2026 17:15 | 97/2026/DMSPST | [L’acquisition d’un moniteur fœtal et un doppler fœtal au profit des ESSP relevant de la délégation de ministère de la Sa](2026-12-11_97-2026-DMSPST_426561.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 11/12/2026 17:00 | 69/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE DE CHICHAOUA](2026-12-11_69-2026_426538.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | CHICHAOUA |

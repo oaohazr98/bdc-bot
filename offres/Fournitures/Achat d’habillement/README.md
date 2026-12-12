@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -33,8 +33,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 03/2026/SEGMA | [Achat de vêtement de travail pour le personnel du du Service de Gestion des Chantiers](2026-12-14_03-2026-SEGMA_428915.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 14/12/2026 12:00 | 31/2026 | [ACHAT D HABILLEMENT POUR DES AGENTS AYANT DROIT](2026-12-14_31-2026_427595.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 14/12/2026 12:00 | 30/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-14_30-2026_428652.md) | Commune SAADA | MARRAKECH |
+| 14/12/2026 12:00 | 05/2026/ABR | [Achat d’habillement pour le compte de l’Aménagement du barrage Rhiss — Province d’Al Hoceïma](2026-12-14_05-2026-ABR_429124.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
 | 14/12/2026 14:00 | 256/2026 | [Achat de costumes complets au profit des chauffeurs de la fondation nationale des musées](2026-12-14_256-2026_427973.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 14/12/2026 15:00 | 03/PN/PA/2026. | ❌ [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-14_03-PN-PA-2026_426604.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
+| 14/12/2026 15:00 | 30/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima .](2026-12-14_30-2026_429004.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
 | 14/12/2026 15:15 | 31/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima Partie 2.](2026-12-14_31-2026_429010.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
 | 14/12/2026 16:00 | 20/2026/BG | [Achat d’habillement pour les chauffeurs et les ouvriers travaillant au sein de la Province de Khénifra.](2026-12-14_20-2026-BG_427654.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | KHENIFRA |
 | 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:30 | 59/BC/2026 | [Achat de papier pour les établissements scolaires qualifiants relevant de la direction provinciale de l’Académie Régiona](2026-12-14_59-BC-2026_428094.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 15/12/2026 12:00 | 27/2026 | [ACHAT DE TONER POUR LE COMPTE DE LA PERCEPTION COMMUNAL DE TIT-MELIL](2026-12-15_27-2026_428468.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
 | 16/12/2026 12:00 | 17/2026 | [Achat de fournitures de produits d’impression de reproduction et de photographie pour le compte de l’AUEKS-R.](2026-12-16_17-2026_427992.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 16/12/2026 12:00 | 90/TN/2026 | [Acquisition de consommables pour photocopieurs et duplicopieurs au profit de la Faculté des Sciences Juridiques, Économi](2026-12-16_90-TN-2026_428626.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
 ## Clôturés (12)
 

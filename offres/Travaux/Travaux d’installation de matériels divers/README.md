@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,6 +34,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 38/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-14_38-2026-SRERRACHIDIA-SAR-SI_428398.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 10:00 | 59/2026 | [TRAVAUX D’INSTALLATION DE DEUX CLIMATISEURS POUR LE SERVICE DU TRANSPORT ROUTIER RELEVANT DE LA DPETL D’EL KELAA DES SRA](2026-12-14_59-2026_427955.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 10:00 | 39/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU A LA S](2026-12-14_39-2026-SRERRACHIDIA-SAR-SI_427510.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 14/12/2026 10:00 | BC/32/2026 | [:Fourniture, installation et mise en service d'une armoire de protection et de commande pour la STEP du centre Alnif – P](2026-12-14_BC-32-2026_429086.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | TINGHIR |
+| 14/12/2026 10:00 | 27/CTB/2026 | [Fourniture et Pose des Caméras de Surveillance au Profit de la Commune Bouhouda,Province De Taounate.](2026-12-14_27-CTB-2026_428573.md) | Commune rurale de BOUHOUDA | MAROC, TAOUNATE |
 | 14/12/2026 10:30 | AA_BC_61_2026SPORT | [ACHAT DE FOURNITURES ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION REL](2026-12-14_AA_BC_61_2026SPORT_428309.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 11:00 | 05/12/PUCD/2026 | [Fourniture et installation d'un système de vidéosurveillance au profit de la Présidence de l’Université Chouaib Doukkali](2026-12-14_05-12-PUCD-2026_426512.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 14/12/2026 11:00 | 19/2026 | [ACQUISITION ET POSE DE CAMERA DE SURVEILLANCE POUR LA COMMUNE FOUM JEMAA.](2026-12-14_19-2026_426758.md) | Commune rurale de FOUM JEMAA | AZILAL |
@@ -49,6 +51,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
+| 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
+| 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
 ## Clôturés (17)
 

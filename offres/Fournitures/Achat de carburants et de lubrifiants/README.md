@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,12 +21,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 57/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-14_57-2026-DRKK_425819.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
 | 14/12/2026 12:00 | 36/2026 | [Achat de carburant pour les moteurs de la salle de contrôle machine de L’ISEM.](2026-12-14_36-2026_427610.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ETUDES MARITIMES CASABLANCA | CASABLANCA |
 | 14/12/2026 12:00 | 44/2026 | [ACHAT DE CARBURANT](2026-12-14_44-2026_428690.md) | Commune LAATAMNA | BERKANE |
+| 14/12/2026 12:00 | BC122/2026/PN/PT | [Achat de carburant pour les véhicules de la délégation de la promotion nationale Province de Taza.](2026-12-14_BC122-2026-PN-PT_428646.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 14/12/2026 12:10 | 29-2026 | [ACHAT DE CARBURANTS ET LUBRIFIANTS](2026-12-14_29-2026_427502.md) | Commune LABKHATI | SAFI |
 | 15/12/2026 11:00 | 31/2026 | [Achat Du Gasoil De Bonne Qualité](2026-12-15_31-2026_425831.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 15/12/2026 11:00 | 71/CTAMRI/2026 | [Achat de carburant et lubrifiant pour le fonctionnement du parc auto de la commune Tamri](2026-12-15_71-CTAMRI-2026_425193.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 15/12/2026 12:00 | 16/2026 | [ACHAT DE CARBURANT.](2026-12-15_16-2026_426943.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
+| 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
 ## Clôturés (7)
 

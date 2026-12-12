@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 23/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo AQUAMAR](2026-12-14_23-12-FNC-2026_427416.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | BC-07-CNMAC-2026 | [ACHAT DE MATÉRIEL D ENSEIGNEMENT ARTISTIQUE AU PROFIT DE CONSERVATOIRE NATIONAL DE MUSIQUE ET D ART CHORÉGRAPHIQUE DE RA](2026-12-14_BC-07-CNMAC-2026_427876.md) | CONSERVATOIRE NATIONAL DE MUSIQUE ET D'ART CHOREGRAPHIQUE DE RABAT | RABAT |
 | 14/12/2026 12:00 | 01FBPLLOUDAYA/BF/2026 | [Achat de fourniture de bureau pour le centre de formation au sein de la PL Loudaya relevant du Complexe de Formation Pro](2026-12-14_01FBPLLOUDAYA-BF-2026_427927.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 14/12/2026 12:00 | 23/DPJT/2026 | [Achat de fournitures scolaires destinées aux ateliers éducatifs de la direction provinciale du ministère délégué auprès ](2026-12-14_23-DPJT-2026_428806.md) | DIRECETEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS A TARFAYA | TARFAYA |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |

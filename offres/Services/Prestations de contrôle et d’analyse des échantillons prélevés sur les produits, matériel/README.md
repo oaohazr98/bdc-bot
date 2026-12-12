@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 14/12/2026 10:00 | 32/2026/BP | [Réalisation des essais de contrôle de qualité des travaux de construction du Latrine pour mosquée Iklalen à la commune A](2026-12-14_32-2026-BP_425780.md) | Province de TIZNIT | TIZNIT |
 | 14/12/2026 10:00 | 24/2026 | [Contrôle des études techniques et Suivi et Contrôle des Travaux d’Alimentation en eau Potable des douars Tafraout Ned Ch](2026-12-14_24-2026_426814.md) | Commune de AIT ERKHA | SIDI IFNI |
 | 14/12/2026 12:00 | 29/2026/DPETZAGORA | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume : Contrôle et suivi de l](2026-12-14_29-2026-DPETZAGORA_429047.md) | CHARGE DE LA DIRECTION PROVINCIALE D'EQUIPEMENT DE ZAGORA | ZAGORA |
+| 14/12/2026 12:00 | 64/2026 | [Analyse physico-chimique du sol pour les travaux de recherche du projet : PRIMA : Agroforesteam 1ère tranche à la FST de](2026-12-14_64-2026_428347.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 14/12/2026 13:00 | 20/2026/DRANEF-TTA | [L’étude et le contrôle de la conformité des substrats d’élevage des plants forestiers produits au niveau des pépinières,](2026-12-14_20-2026-DRANEF-TTA_428292.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | TANGER-ASSILAH, LARACHE |
 | 14/12/2026 16:00 | 162/2026/IAV | [Prestation d’analyses de sol dans le cadre du projet MCRDV](2026-12-14_162-2026-IAV_428433.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 

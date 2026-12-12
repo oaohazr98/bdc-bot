@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 14/2026/DRH | [Organisation de deux séminaires au profit des fonctionnaires du Ministère de l’Agriculture, de la Pêche Maritime et de l](2026-12-14_14-2026-DRH_428001.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 14/12/2026 10:00 | 37/BC/2026 | [organisations des manifestations organisées par la circonscription judiciaire de Safi](2026-12-14_37-BC-2026_428496.md) | SOUS DIRECTEUR REGIONAL AUPRES DE LA COURS D'APPEL DE SAFI | MAROC, ESSAOUIRA, SAFI, YOUSSOUFIA |
 | 14/12/2026 12:00 | 08/12/fnc/2026 | [frais d'organisation de colloques et de séminaires pour l’ENSA-Agadir 2026.](2026-12-14_08-12-fnc-2026_428157.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 18/2026/CRRAK | [Conception, impression et production, des supports de communication personnalisés pour l'organisation des manifestations](2026-12-14_18-2026-CRRAK_428035.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 15/12/2026 08:30 | 96/2026/CRRATNG | [Achat de prestation de service de réception relative à l’organisation d’une journée de formation pratique des coopérativ](2026-12-15_96-2026-CRRATNG_427487.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |

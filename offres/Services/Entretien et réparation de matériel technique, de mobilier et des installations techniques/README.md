@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 35/2026/ABHT | [Réparation du mobilier de bureau pour l’ABHT](2026-12-14_35-2026-ABHT_425936.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 14/12/2026 10:00 | 01ERMO/2026 | [Entretien et Réparation du matériel et outillage de l’Internat de l’ISTA Tiznit relevant du Complexe de Formation Profes](2026-12-14_01ERMO-2026_425492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 14/12/2026 10:00 | 32/2026CMC | [Prestation de Maintenance de l’onduleur Eaton 93E triphasé de 30 kVA, installé au Datacenter de la cité des métiers et d](2026-12-14_32-2026CMC_423970.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | SKHIRATE-TEMARA |
+| 14/12/2026 10:00 | 79/2026 | [Maintenance, Réparation et remise en état des systèmes de gestion de file d'attente du tribunal premier instance civil d](2026-12-14_79-2026_428993.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA |
 | 14/12/2026 10:10 | 46-2026 | [Entretien et réparation du groupe électrogène relatif à l’hôpital provincial de Boujdour.](2026-12-14_46-2026_427557.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 10:30 | 10/2026 | [Entretien et Réparation du Matériels informatique au profit de la Direction Provinciale de l'Agriculture d'El Jadida](2026-12-14_10-2026_428088.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
 | 14/12/2026 11:00 | 50/2026 | [Fourniture, remplacement et maintenance des composants électroniques pour écran LED publicitaire de la CCIS-SM](2026-12-14_50-2026_427063.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
@@ -53,6 +54,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 113/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-15_113-2026_428454.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 15/12/2026 14:00 | 67/2026/TDL | [Entretien et réparation du matériel.](2026-12-15_67-2026-TDL_426239.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 16/12/2026 12:00 | AVISN46/202 | [Entretien et réparation des climatiseurs pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digita](2026-12-16_AVISN46-202_428315.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 16/12/2026 12:00 | 86/VE/2026 | [Travaux de vernissage et de peinture du mobilier des amphithéâtres C et D de l’annexe Souissi](2026-12-16_86-VE-2026_428547.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 18:00 | CFAZ20/2026 | [Travaux de Maintenance et de réparation des équipements de l'établissement ISTHT EL HAOUZIA relevant de OFPPT / CFP AZEM](2026-12-16_CFAZ20-2026_426774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 17/12/2026 14:00 | 100/2026/DRANEF-FM | [Entretien et réparation de matériel de bureau relevant la Direction Régionale de l’Agence Nationale des Eaux et Forêts d](2026-12-17_100-2026-DRANEF-FM_428105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |

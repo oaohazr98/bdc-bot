@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 12/12/2026 09:00 | 38/2026/ITAT/BA | [Achat de médicaments pharmaceutique pour les stagiaires de l'ITA de Tiflet](2026-12-12_38-2026-ITAT-BA_426664.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 12/12/2026 10:00 | 75/2026/DRSPS-DT | [ACHAT DE SERUM ANTI VIPERIN](2026-12-12_75-2026-DRSPS-DT_426625.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 12/12/2026 12:00 | BDC94/GISCAE/2026 | [Achat de médicaments au profit du Groupe ISCAE.](2026-12-12_BDC94-GISCAE-2026_424107.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
 | 12/12/2026 16:00 | 128/CHPZ/2026 | [ACHAT DE MEDICAMENT POUR LA PHARMACIE DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_128-CHPZ-2026_427353.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
@@ -29,15 +28,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 70/2026 | [Achat de CIPROFLOXACINE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_70-2026_428748.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 10:00 | 219/26 | [ACHAT DE SERUM ANTI-TETANIQUE 1500UI/ML INJECTABLE POUR LA PHARMACIE DU CHP DE JERADA](2026-12-14_219-26_425422.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 12:00 | 49/2026/CHRG | [Achat des médicaments au profit du CHR Guelmim.](2026-12-14_49-2026-CHRG_428867.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
+| 14/12/2026 12:00 | 33/2026/CHPESS | [l’Achat de Médicaments pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’Essaouira)](2026-12-14_33-2026-CHPESS_428152.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 14/12/2026 13:00 | 48/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-14_48-2026_428408.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (13)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 12/12/2026 09:00 | 38/2026/ITAT/BA | [Achat de médicaments pharmaceutique pour les stagiaires de l'ITA de Tiflet](2026-12-12_38-2026-ITAT-BA_426664.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 11/12/2026 22:00 | 95/2026/BG/PACA | [Achat de produits pharmaceutiques au profit du Commandement Régional de la Protection Civile Casablanca-Settat](2026-12-11_95-2026-BG-PACA_426683.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 11/12/2026 15:30 | 31/2026/CHPT | [Achat de médicaments au profit du centre hospitalier provincial de Tinghir](2026-12-11_31-2026-CHPT_426307.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 11/12/2026 15:00 | 120/2026/ISTAHTT | [Achat de produits pharmaceutiques et de consommables médicaux pour le compte de l’Institut Spécialisée de Technologie Ap](2026-12-11_120-2026-ISTAHTT_426241.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |

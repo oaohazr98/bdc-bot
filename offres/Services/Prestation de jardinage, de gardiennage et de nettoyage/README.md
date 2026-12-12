@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,12 +16,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
 | 14/12/2026 10:00 | 317/2026 | [Prestations de gardiennage et de surveillance des locaux au profit de l'Agence Marocaine du Médicament et des Produits d](2026-12-14_317-2026_428859.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
 | 14/12/2026 10:00 | 316/2026 | [Prestations de nettoyage des locaux au profit de l'Agence Marocaine du Médicament et des Produits de Santé](2026-12-14_316-2026_428845.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
+| 14/12/2026 10:00 | 5/FNC/2026 | [Prestations de gardiennage et de surveillance des locaux de la Faculté des Sciences Humaines et Sociales de Taroudant](2026-12-14_5-FNC-2026_429116.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 14/12/2026 11:30 | AA_BC_63_2026SPORT | [FRAIS DE SECURITE ET DE GARDIENNAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INF](2026-12-14_AA_BC_63_2026SPORT_428419.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
 | 14/12/2026 12:00 | 109/2026 | [Prestation de service de surveillance, gardiennage et jardinage de la polyclinique CNSS Sidi Bernoussi de la période all](2026-12-14_109-2026_428169.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 14/12/2026 12:00 | 76/2026 | [Collecte et évacuation des déchets ménagers et assimilés y compris les déchets verts, gravats et encombrants des voies p](2026-12-14_76-2026_428497.md) | commune de shoul | SALE |
 | 14/12/2026 12:00 | AA_BC_64_2026SPORT | ❌ [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_64_2026SPORT_428429.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 14/12/2026 12:00 | AA_BC_65_2026SPORT | [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_65_2026SPORT_428813.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |

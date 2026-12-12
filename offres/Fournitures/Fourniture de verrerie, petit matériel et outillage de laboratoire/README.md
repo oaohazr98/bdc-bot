@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,11 +19,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 135/2026/FSO | [Achat de petit outillage et petit équipement pour la Faculté des Sciences d’Oujda - Département de Chimie](2026-12-14_135-2026-FSO_426449.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 14/12/2026 10:00 | 47/2026/INRH/CSZIAM | [Achat de consommable et matériel fongible pour la Station conchylicole-Amsa](2026-12-14_47-2026-INRH-CSZIAM_421129.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TETOUAN |
 | 14/12/2026 10:00 | 16/2026 | [Achat De Petit Materiel](2026-12-14_16-2026_427784.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
+| 14/12/2026 10:00 | 104/FSSM/2026 | [Achat de petits outillages au profit de la Faculté des Sciences Semlalia .](2026-12-14_104-FSSM-2026_429148.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 14/12/2026 10:05 | 97/12/FNC/2026 | [Achat Petit outillage et autre matériel](2026-12-14_97-12-FNC-2026_427356.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 14/12/2026 10:15 | 66/BA/IAV/2026 | [Achat d’outillage de laboratoire dans le cadre du Projet 1408](2026-12-14_66-BA-IAV-2026_419591.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 14/12/2026 12:00 | 42/2026/INRH/CRC | [Achat de petits matériels (Flacons en verre).](2026-12-14_42-2026-INRH-CRC_425849.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 14/12/2026 12:00 | 03/12/fnc/2026 | [Achat de fourniture de verrerie, petit matériel et outillage de laboratoire](2026-12-14_03-12-fnc-2026_425626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 215/2026 | [ACHAT DE PETIT OUTILLAGE ET AUTRE MATERIEL POUR GE](2026-12-14_215-2026_428203.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 14/12/2026 12:00 | 65/2026 | [Achat des petit outillage et des verreries pour le déroulement des travaux de recherches du Projet : PRIMA Agroforesteam](2026-12-14_65-2026_428358.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 15/12/2026 09:30 | 94/2026/LOARC | [ACHAT DE VERRERIE DE LABORATOIRE (Fioles et pipettes)](2026-12-15_94-2026-LOARC_427642.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 09:50 | 98/2026/LOARC | [: Achat de verrerie de laboratoire (kit myco7 54 biochip pour analyse rapide des mycotoxines dans les aliments).](2026-12-15_98-2026-LOARC_427534.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:00 | 95/2026/LOARC | [Achat de verrerie de laboratoire (Accessoires et verrerie de laboratoire)](2026-12-15_95-2026-LOARC_427681.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
