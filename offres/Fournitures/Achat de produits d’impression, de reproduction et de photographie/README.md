@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 56/2026 | [Achat de papier pour les établissements scolaires primaires et collégiaux relevant de la direction provinciale de l’Acad](2026-12-14_56-2026_428078.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 14:20 | 20/2026 | [ACHAT DES TONERS POUR PHOTOCOPIEURS POUR LE COMPTE DES TRIBUNAUX RELEVANT DE LA CIRCONSCRIPTION JUDICIAIRE D’AGADIR](2026-12-14_20-2026_429366.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 14:30 | 59/BC/2026 | [Achat de papier pour les établissements scolaires qualifiants relevant de la direction provinciale de l’Académie Régiona](2026-12-14_59-BC-2026_428094.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 15/12/2026 08:00 | 93/2026/ispitsmrk | [achat de produits d'imprission pour ispits marrakech](2026-12-15_93-2026-ispitsmrk_429612.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
 | 15/12/2026 12:00 | 27/2026 | [ACHAT DE TONER POUR LE COMPTE DE LA PERCEPTION COMMUNAL DE TIT-MELIL](2026-12-15_27-2026_428468.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
 | 16/12/2026 12:00 | 17/2026 | [Achat de fournitures de produits d’impression de reproduction et de photographie pour le compte de l’AUEKS-R.](2026-12-16_17-2026_427992.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 90/TN/2026 | [Acquisition de consommables pour photocopieurs et duplicopieurs au profit de la Faculté des Sciences Juridiques, Économi](2026-12-16_90-TN-2026_428626.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |

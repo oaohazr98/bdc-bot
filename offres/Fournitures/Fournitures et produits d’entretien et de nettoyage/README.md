@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (79)
+## ⏳ En cours (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 17/2026/DRANEF-SM/SAF | [Achat de produits d’entretien, et de nettoyage au profit de la Direction Régionale de l’Agence Nationale des Eaux et For](2026-12-15_17-2026-DRANEF-SM-SAF_429125.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 15/12/2026 12:00 | 32/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-15_32-2026_426370.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 15/12/2026 12:00 | 23/2026 | [achat de produits d’entretien ménager](2026-12-15_23-2026_426907.md) | Commune rurale de BITIT | EL-HAJEB |
+| 15/12/2026 12:00 | 71/2026 | [achat des produits de nettoyage pour le centre d estivage bouznika plage relevant de la direction provinciale de departe](2026-12-15_71-2026_429618.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |

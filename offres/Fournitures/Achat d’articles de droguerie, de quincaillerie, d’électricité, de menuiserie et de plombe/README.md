@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (135)
+## ⏳ En cours (136)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -115,6 +115,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:30 | 43/2026 | [ACHAT DE PLOMBERIE SANITAIRE.](2026-12-14_43-2026_429352.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:00 | 44/2026 | [Achat de fournitures électriques, électroniques et techniques](2026-12-14_44-2026_429358.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:35 | 63/2026/BG | [Achat de petits outillages au profit de la délégation de la Promotion Nationale de la Préfecture de Casablanca](2026-12-14_63-2026-BG_429490.md) | WALI DE LA REGION DU GRAND CASABLANCA ET GOUVERNEUR DE LA PREFECTURE CASA ANFA | CASABLANCA |
+| 14/12/2026 23:20 | 47/CUC/2026 | [Fourniture de quincaillerie pour entretien et réparation du bâtiment](2026-12-14_47-CUC-2026_429598.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 15/12/2026 08:00 | 16/2026 | [Achat de petit outillage et petit matériel au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_16-2026_429590.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 15/12/2026 08:00 | 15/2026 | [Achat de fournitures de plomberie et articles sanitaires au profit de l'École Supérieure de Technologie de Tétouan (ESTT](2026-12-15_15-2026_429586.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 15/12/2026 08:00 | 14/2026 | [Achat de fournitures électriques au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_14-2026_429585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |

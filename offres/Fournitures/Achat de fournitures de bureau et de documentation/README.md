@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (178)
+## ⏳ En cours (180)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -160,6 +160,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:30 | 103/2026 | [ACHAT DE PRODUITS ET FOURNITURES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELS DES COLONIES DE VACANCES RELEVANT DE LA D](2026-12-14_103-2026_429407.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION SOUSS - MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 16:00 | 01/2026 | [Achat de fournitures de bureau pour ANAPEC Région Rabat-Salé-Kénitra](2026-12-14_01-2026_426602.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE RABAT SALE KENITRA | RABAT |
 | 14/12/2026 16:00 | 73/26 | [achat de fourniture de bureau pour DMSPS RHAMNA.](2026-12-14_73-26_429446.md) | Délégation Provinciale de RHAMNA | REHAMNA |
+| 14/12/2026 16:00 | 19/WRLSH/PT/CRT/2026 | [Achat de fourniture de bureau au profit de la commune de TAH](2026-12-14_19-WRLSH-PT-CRT-2026_429401.md) | Commune rurale de TAH | TARFAYA |
 | 14/12/2026 16:25 | BCE/GEP/82/2026 | [Fourniture de Bureau pour le fonctionnement de la DPETL de Marrakech (2ème tranche).](2026-12-14_BCE-GEP-82-2026_429466.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:30 | 95/2026/CRRATNG | [Fournitures et accessoires informatiques pour le CRRA de Tanger](2026-12-14_95-2026-CRRATNG_427464.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 08:30 | BC-FC-10-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-10-ISSS-2026_429428.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
@@ -170,6 +171,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 60/2026 | [Achat de fourniture de bureau](2026-12-15_60-2026_428300.md) | SECRETARIAT GENERAL DU GOUVERNEMENT | RABAT |
 | 15/12/2026 10:00 | 55/2026 | [Achat de fournitures de bureau destinés au développement du programme de la formation par apprentissage](2026-12-15_55-2026_429402.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 15/12/2026 10:00 | 38/2026 | [Fourniture de bureau](2026-12-15_38-2026_429562.md) | C.T AIT MAKHLOUF C.T AIT MAKHLOUF C.T AIT MAKHLOUF C.T AIT MAKHLOUF C.T AIT MAKHLOUF | TAROUDANNT |
+| 15/12/2026 10:00 | 16/2026 | [ACHAT DE FOURNITURE DE BUREAU AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVIN](2026-12-15_16-2026_429616.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 11:00 | 08/CC/2026 | [ACQUISITION DE FOURNITURE DE BUREAU](2026-12-15_08-CC-2026_428888.md) | Commune urbaine de CASABLANCA | CASABLANCA |
 | 15/12/2026 12:00 | 187/FONC/2026/UIT | [Achat de papier pour les diplômes sécurisés au profit de la présidence de l’Université Ibn Tofail de Kenitra.](2026-12-15_187-FONC-2026-UIT_428322.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 15/12/2026 13:00 | 63/2026 | [achat de fournitures de bureau au profit du centre des examens](2026-12-15_63-2026_423134.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |

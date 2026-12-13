@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:00 | 48/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-14_48-2026_428408.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 14/12/2026 15:50 | 59/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-14_59-2026_429434.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
+| 15/12/2026 08:45 | 40/2026/ITAT/BA | [Achat de produit et médicament vétérinaire pour les animaux de la ferme d'application](2026-12-15_40-2026-ITAT-BA_429095.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (66)
+## ⏳ En cours (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 03/12/FNC/2026 | [Prestations d’Impression au profit de l’ENSIASD Taroudant](2026-12-14_03-12-FNC-2026_429214.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 14/12/2026 16:00 | 53/2026/ISPITSRABAT | [Services d’impression au profit de l’ISPITS Rabat.](2026-12-14_53-2026-ISPITSRABAT_429187.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 14/12/2026 23:45 | 56/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-14_56-DRC-2026_429605.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 15/12/2026 09:00 | 165/2026 | [PRESTATION D’IMPRESSION POUR LES BESOINS DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-15_165-2026_429540.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 15/12/2026 10:00 | 18/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-15_18-2026-AUT_428237.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |

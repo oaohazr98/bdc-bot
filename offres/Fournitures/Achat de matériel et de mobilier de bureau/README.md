@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (193)
+## ⏳ En cours (194)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -164,6 +164,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 08:30 | BC-FC-06-ISSS-2026 | [Achat de matériel de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-06-ISSS-2026_429411.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 08:30 | BC-FC-05-ISSS-2026 | [Achat de mobilier de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-05-ISSS-2026_429408.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 09:00 | 123/2026/BG | [FOURNITURE ET POSE DES STORES AUX BUREAUX DE LA PLATE FORME RÉGIONALE DE RESERVES DES PRODUITS DE PREMIERE NECESSITE A E](2026-12-15_123-2026-BG_428141.md) | WALI DE LA REGION DRAA - TAFILALET ET GOUVERNEUR DE LA PROVINCE D'ERRACHIDIA | ERRACHIDIA |
+| 15/12/2026 09:15 | 25.2026/DPSI | [ACHAT DE MATÉRIEL ET MOBILIER DE BUREAU POUR L’EQUIPEMENT DES ETABLISSEMENTS DE JEUNES RELEVANT DE LA DIRECTION PROVINCI](2026-12-15_25-2026-DPSI_429603.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
 | 15/12/2026 10:00 | 31/2026/AUKH | [Achat de Mobilier de Bureau.](2026-12-15_31-2026-AUKH_426383.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 15/12/2026 10:00 | 51/2026 | [Installation et mise en service des climatiseurs au profit de la Chambre de Commerce d’Industrie et des Services Souss M](2026-12-15_51-2026_428125.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 15/12/2026 10:00 | 27/2026 | [Achat de matériel de bureau tranche 2 pour le SETL de Sidi Slimane.](2026-12-15_27-2026_427925.md) | SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI SLIMANE | SIDI SLIMANE |

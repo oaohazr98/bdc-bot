@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (328)
+## ⏳ En cours (329)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -289,6 +289,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 23:05 | SO/BDC_25/2026 | [ACHAT DE BUSES EN PVC. POUR RENFORCEMENT RESEAUX D’EAUX, AU DOUAR AIT WACHAOU, COMMUNE DE SIDI OUAAZIZ..](2026-12-14_SO-BDC_25-2026_429599.md) | Commune rurale de SIDI OUAZIZ | TAROUDANNT |
 | 15/12/2026 09:00 | 97/2026/CRRATNG | [Acquisition de matériel informatique pour projet AIEA Irradiation](2026-12-15_97-2026-CRRATNG_427495.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 09:00 | 156/2026 | [Achat de matériels informatiques pour les porteurs de projet (SMART EDU+ AgriVision) • Le BC ne sera attribué au prestat](2026-12-15_156-2026_429281.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
+| 15/12/2026 09:00 | 51/ITSAOA/2026 | [ACHAT D'EQUIPEMENT DE FOURAGE POUR L'INSTITUE DES TECHNICIENS SPECIALISE EN AGRICULTURE D'OUED AMLIL](2026-12-15_51-ITSAOA-2026_429615.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 15/12/2026 10:00 | 34/2026/BC | [ACHAT DES BACS À ORDURES AU PROFIT DE LA COMMUNE DE MIRLEFT, PROVINCE DE SIDI IFNI.](2026-12-15_34-2026-BC_427591.md) | Commune de MIRLEFT | SIDI IFNI |
 | 15/12/2026 10:00 | 18BI/2026/FSO | [Achat de matériel d'enseignement et de laboratoire pour la Faculté des Sciences d'Oujda](2026-12-15_18BI-2026-FSO_427536.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 15/12/2026 10:00 | 96/2026 | [Achat de matériel informatique - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivante ](2026-12-15_96-2026_423456.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (54)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 09:00 | 26/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DU CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TI](2026-12-13_26-2026_427855.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
 | 13/12/2026 12:00 | 45/DRETLFM/2026 | [Achat de matériel audiovisuel nécessaire au fonctionnement de la DRETL de Fes-Meknes.](2026-12-13_45-DRETLFM-2026_427776.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
 | 13/12/2026 12:00 | 22/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-13_22-2026_427870.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 13/12/2026 13:00 | 238/2026/CHPG | [Fourniture de panneaux lumineux LED encastrables pour CHP GUERCIF](2026-12-13_238-2026-CHPG_428326.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
@@ -61,10 +60,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (38)
+## Clôturés (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 09:00 | 26/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DU CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TI](2026-12-13_26-2026_427855.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
 | 12/12/2026 19:55 | 1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-11-12-INV-2026_427786.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 19:15 | 2/2026 | [ACHAT D'UN TELEVISION AU PROFIT DE LA DIRECTION REGIONALE DE L'ENERGIE ET DES MINES DE TANGER.](2026-12-12_2-2026_427744.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH |
 | 12/12/2026 19:00 | 1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL](2026-12-12_1-9-12-INV-2026_427762.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |

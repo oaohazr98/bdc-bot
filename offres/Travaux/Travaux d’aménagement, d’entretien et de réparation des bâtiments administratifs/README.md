@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (197)
+## ⏳ En cours (199)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -157,6 +157,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 20:45 | 93/2026 | ❌ [Travaux d’entretien et réparation du centre de santé MHAMID 10 et du PARC AUTO relevant de la délégation de la santé et ](2026-12-14_93-2026_429550.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 20:50 | 94/2026 | [Travaux d’entretien et réparation du centre de santé MHAMID 10 et du PARC AUTO relevant de la délégation de la santé et ](2026-12-14_94-2026_429554.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 23:00 | 46/CUC/2026 | [Travaux d'aménagement à la cité universitaire casablanca](2026-12-14_46-CUC-2026_429593.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 14/12/2026 23:50 | 13/DPTT/2026 | [Entretien et réparation du siège de la DPT à Tétouan](2026-12-14_13-DPTT-2026_429607.md) | DÉLÉGUÉ PROVINCIAL DU TOURISME DE TÉTOUAN | TETOUAN |
 | 15/12/2026 09:00 | 18/2026-CFP-MOHAMMEDIA2 | [Entretien et réparation du système de pompage des eaux du puits de l'ISTA Mohammedia au Complexe de Formation Profession](2026-12-15_18-2026-CFP-MOHAMMEDIA2_427413.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 2 | MAROC, MOHAMMADIA |
 | 15/12/2026 09:00 | 343FSTM/2026 | [Aménagement du Laboratoire MSPASI](2026-12-15_343FSTM-2026_428426.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 15/12/2026 09:00 | 21/2026 | [L’Aménagement des Bâtiments Administratifs au Siège de la Commune Ighrem N'ougdal](2026-12-15_21-2026_425750.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
@@ -165,6 +166,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 09:00 | 16BC2026 | [TRAVAUX D’AMENAGEMENT DE SIEGE DE LA COMMUNE M’SEMRIR A LA COMMUNE DE M’SEMRIR PROVINCE TINGHIR.](2026-12-15_16BC2026_429506.md) | Commune rurale de MSEMRIR | TINGHIR |
 | 15/12/2026 10:00 | 99/2026/CRRATNG | [Prestations d’agencement, d’aménagement et d’installation dans les bâtiments du CRRA de Tanger et de l’UR Al Hoceima - I](2026-12-15_99-2026-CRRATNG_427504.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 15/12/2026 10:00 | 19/2026 | [Entretien et réparation du bâtiment administratif du Service de la Formation Professionnelle de Khouribga.](2026-12-15_19-2026_428983.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
+| 15/12/2026 10:00 | 26.2026/DPSI | [TRAVAUX D’AMÉNAGEMENT DU RESEAU INTERNE D’ASSAINISSEMENT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROV](2026-12-15_26-2026-DPSI_429611.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
 | 15/12/2026 11:00 | 47/2026 | [Travaux d'aménagement Fosse à ordure](2026-12-15_47-2026_427426.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 15/12/2026 12:00 | 18/2026 | [Travaux d’aménagement et d’entretien d’un café et d’une boutique au profit de la commune Ait Ouribel](2026-12-15_18-2026_426321.md) | Commune rurale de AIT OURIBEL | MAROC, KHEMISSET |
 | 15/12/2026 12:00 | 75/2026 | [TRAVAUX D’AMENAGEMENT ET REHABILITATION DU CENTRE D'EDUCATION NON FORMELLE RELEVANT DE LA DIRECTION PROVINCIALE DE L’ARE](2026-12-15_75-2026_428552.md) | Direction Provinciale du MEN FES | FES |
