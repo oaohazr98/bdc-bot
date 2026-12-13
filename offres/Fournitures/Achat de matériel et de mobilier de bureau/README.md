@@ -2,20 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (194)
+## ⏳ En cours (187)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:00 | 30/2026 | [Achat de mobilier de bureau au profit de la délégation du tourisme Meknes et d’Errachiodia](2026-12-13_30-2026_428024.md) | DELEGUE REGIONAL DE TOURISME MEKNES | MEKNES, ERRACHIDIA |
-| 13/12/2026 14:30 | 253/2026/DMSPSNADOR | [Achat de mobilier de bureau pour le Nouveau CHP Nador.](2026-12-13_253-2026-DMSPSNADOR_428009.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
-| 13/12/2026 14:30 | 92/2026/ISPITS/MRK | [Achat de matériel de bureau au profit de l'ISPITS de Marrakech](2026-12-13_92-2026-ISPITS-MRK_428478.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
-| 13/12/2026 14:30 | 91/CHPT/2026 | [Achat de matériel de bureau pour le Centre Hospitalier Provincial de Taourirt](2026-12-13_91-CHPT-2026_428346.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 13/12/2026 15:00 | 11/DPMNADOR/2026 | [Achat de mobilier de bureau pour la DPM de Nador](2026-12-13_11-DPMNADOR-2026_428452.md) | DELEGUE REGIONAL DES AFFAIRES MARITIMES NADOR | NADOR |
-| 13/12/2026 15:30 | 72/2026 | [ACHAT DE NUMERISATEUR DE PLANS ET DE DOCUMENTS DE BUREAU A HAUT DEBIT AU PROFIT DE LA DELEGATION GENERAL A L’ADMINISTRAT](2026-12-13_72-2026_428644.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
-| 13/12/2026 16:00 | 105/2026 | [Achat par bon de commande de mobilier de bureau pour la Délégation Du Ministère de La Santé Et De La Protection Sociale ](2026-12-13_105-2026_428744.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BERKANE | BERKANE |
-| 13/12/2026 16:00 | 35/2026 | [Achat de mobilier de bureau pour le compte de la préfecture de Rabat;](2026-12-13_35-2026_418542.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 13/12/2026 16:30 | 20/2026 | [ACHAT LIVRAISON ET INSTALLATION DE MOBILIER POUR MAISON DE JEUNES 20 AOUT A KHEMISSET RELEVANT DE LA DIRECTION PROVINCIA](2026-12-13_20-2026_428809.md) | Delegation Provinciale de la Jeunesse et des Sports de khemisset | KHEMISSET |
-| 13/12/2026 16:40 | 17/DRFPO/2026 | [Achat de mobilier de bureau pour la Délégation Régionale de la Formation Professionnelle de la Région de l'Oriental d'Ou](2026-12-13_17-DRFPO-2026_428886.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
 | 13/12/2026 17:30 | 44/2026 | [ACHAT DE MOBILIER DE BUREAU POUR LE COMPTE DE LA PREFECTURE DE RABAT](2026-12-13_44-2026_428927.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 13/12/2026 17:35 | BC/TA44/2026 | [Achat de mobilier de bureau pour le compte de la direction provinciale de l’équipement, du transport et de la logistique](2026-12-13_BC-TA44-2026_428968.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 13/12/2026 18:00 | 39/2026 | [Achat du mobilier de bureau de deux maisons des jeunes relevant du Ministère délégué auprès du ministère de la jeunesse ](2026-12-13_39-2026_428464.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
@@ -180,12 +170,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 13/2026 | [Achat de matériel et mobilier de bureau au profit de la Maison de Jeunes d’El Attaouia. Relevant de la direction provinc](2026-12-15_13-2026_429650.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE et SPORTS A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 15/12/2026 13:00 | 20/2026/DGR | [Achat de matériel et mobilier de bureau pour le compte de la Direction Générale des Routes.](2026-12-15_20-2026-DGR_428293.md) | Direction Générale des Routes | RABAT |
 | 15/12/2026 13:00 | BC-MBDRR-2026 | [Bon de Commande relatif à l achat de mobilier de bureau au profit de la direction régionale de l artisanat de Rabat)](2026-12-15_BC-MBDRR-2026_429663.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | RABAT |
+| 15/12/2026 13:40 | 52/2026 | [Achat des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Casabl](2026-12-15_52-2026_429686.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 15/12/2026 14:00 | 17/2026 | [Achat de mobilier de bureau au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_17-2026_429609.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 15/12/2026 15:00 | C92-2026 | ❌ [MOBILIER DE BUREAU](2026-12-15_C92-2026_426271.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 15/12/2026 15:00 | 10INV2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DES SERVICES DE LA DIRECTION PROVINCIALE DE KHENIFRA.](2026-12-15_10INV2026_428414.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 15/12/2026 15:00 | 81/DPB/2026 | [Achat de deux (02) photocopieurs multifonctions couleur A3 au profit de la Direction Provinciale de Boulemane à Missour.](2026-12-15_81-DPB-2026_429485.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 15:15 | 82/DPB/2026 | [L'ACQUISITION DE MATÉRIEL INFORMATIQUE AU PROFIT DES ETABLISSEMENTS SCOLAIRES COLLEGIAUX RELEVANT LA DIRECTION PROVINCIA](2026-12-15_82-DPB-2026_429523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 15:20 | 83/DPB/2026 | [Acquisition d'imprimantes multifonctions laser monochromes au profit des établissements scolaires collégiaux relevant de](2026-12-15_83-DPB-2026_429527.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 15:40 | 85/DPB/2026 | [Achat de quinze (15) fauteuils président de direction au profit des directeurs des établissements primaires et collégiau](2026-12-15_85-DPB-2026_429544.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
+| 15/12/2026 16:00 | BC.NU.14.NKOB.2026 | [ACQUISITION MATERIEL ET MOBILIER DE BUREAU](2026-12-15_BC-NU-14-NKOB-2026_429704.md) | Commune rurale de N'KOB | ZAGORA |
 | 16/12/2026 09:00 | BC50/2026/91100 | [Acquisition et mise en place des banquettes d’attente à trois places pour la Direction Régionale CNSS Rabat Salé et les ](2026-12-16_BC50-2026-91100_427891.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 16/12/2026 10:00 | 01/ARO/2026 | [Fourniture des Matériels de bureau pour l'Agence Préfectorale ANAPEC d'OUJDA](2026-12-16_01-ARO-2026_427959.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 11:00 | 02/ARO/2026 | [Fourniture des Mobiliers de bureau pour l'Agence Préfectorale ANAPEC d'OUJDA](2026-12-16_02-ARO-2026_427980.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
@@ -201,10 +194,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | C102-2026 | [MOBILIER DE BUREAU](2026-12-17_C102-2026_428072.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (101)
+## Clôturés (111)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:40 | 17/DRFPO/2026 | [Achat de mobilier de bureau pour la Délégation Régionale de la Formation Professionnelle de la Région de l'Oriental d'Ou](2026-12-13_17-DRFPO-2026_428886.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
+| 13/12/2026 16:30 | 20/2026 | [ACHAT LIVRAISON ET INSTALLATION DE MOBILIER POUR MAISON DE JEUNES 20 AOUT A KHEMISSET RELEVANT DE LA DIRECTION PROVINCIA](2026-12-13_20-2026_428809.md) | Delegation Provinciale de la Jeunesse et des Sports de khemisset | KHEMISSET |
+| 13/12/2026 16:00 | 105/2026 | [Achat par bon de commande de mobilier de bureau pour la Délégation Du Ministère de La Santé Et De La Protection Sociale ](2026-12-13_105-2026_428744.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BERKANE | BERKANE |
+| 13/12/2026 16:00 | 35/2026 | [Achat de mobilier de bureau pour le compte de la préfecture de Rabat;](2026-12-13_35-2026_418542.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 13/12/2026 15:30 | 72/2026 | [ACHAT DE NUMERISATEUR DE PLANS ET DE DOCUMENTS DE BUREAU A HAUT DEBIT AU PROFIT DE LA DELEGATION GENERAL A L’ADMINISTRAT](2026-12-13_72-2026_428644.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
+| 13/12/2026 15:00 | 11/DPMNADOR/2026 | [Achat de mobilier de bureau pour la DPM de Nador](2026-12-13_11-DPMNADOR-2026_428452.md) | DELEGUE REGIONAL DES AFFAIRES MARITIMES NADOR | NADOR |
+| 13/12/2026 14:30 | 253/2026/DMSPSNADOR | [Achat de mobilier de bureau pour le Nouveau CHP Nador.](2026-12-13_253-2026-DMSPSNADOR_428009.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
+| 13/12/2026 14:30 | 92/2026/ISPITS/MRK | [Achat de matériel de bureau au profit de l'ISPITS de Marrakech](2026-12-13_92-2026-ISPITS-MRK_428478.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
+| 13/12/2026 14:30 | 91/CHPT/2026 | [Achat de matériel de bureau pour le Centre Hospitalier Provincial de Taourirt](2026-12-13_91-CHPT-2026_428346.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
+| 13/12/2026 14:00 | 30/2026 | [Achat de mobilier de bureau au profit de la délégation du tourisme Meknes et d’Errachiodia](2026-12-13_30-2026_428024.md) | DELEGUE REGIONAL DE TOURISME MEKNES | MEKNES, ERRACHIDIA |
 | 13/12/2026 13:00 | 162/DRCRMS/2026 | [Achat de mobilier de bureau au profit du Complexe Culturel MOHAMED DEMSSIRI IMINTANOUTE](2026-12-13_162-DRCRMS-2026_428271.md) | DIRECTEUR REGIONALE DES AFFAIRES CULTURELLES MARRAKECH SAFI | CHICHAOUA |
 | 13/12/2026 12:00 | 116/2026 | [Achat des photocopieurs pour les Services de La Direction Provinciale de l’Equipement, du Transport et de la Logistique ](2026-12-13_116-2026_427844.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A EL JADIDA | EL JADIDA |
 | 13/12/2026 12:00 | 99/2026/PAG-OUTITA2 | [Achat de photocopieur pour le compte du pénitenciers agricole outita2](2026-12-13_99-2026-PAG-OUTITA2_427968.md) | DIRECTEUR DU PENITENCIER AGROCOLE DE L'OUTITA -II- | KHEMISSET |
@@ -295,13 +298,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 12/2026 | [Achat d’un vidéoprojecteur (data show) de marque Epson CO-W01 (V11HA86040) ou équivalant au profit de la DPA d’Oujda.](2026-12-11_12-2026_425791.md) | DIRECTION PROVINCIALE D'AGRICULTURE OUJDA | OUJDA-ANGAD |
 | 11/12/2026 12:00 | 13/DRMS/2026 | [Achat de mobilier de bureau au profit des services de la Direction Régionale de l’Agence Nationale de la Sécurité Routiè](2026-12-11_13-DRMS-2026_425776.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE MARRAKECH - SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
 | 11/12/2026 12:00 | 25/2026 | [achat de matériel de bureau au profit des établissements relevant de la direction provinciale de la jeunesse de la cultu](2026-12-11_25-2026_425758.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
-| 11/12/2026 12:00 | 24/2026 | [achat de mobilier de bureau au profit des établissements relevant de la direction provinciale de la jeunesse de la cultu](2026-12-11_24-2026_425664.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
-| 11/12/2026 12:00 | 49/BC/BG/2026 | [ACHAT DE MOBILIER DE BUREAU DESTINE AU SIEGE DE LA PROVINCE](2026-12-11_49-BC-BG-2026_425536.md) | GOUVERNEUR DE ZAGOURA | ZAGORA |
-| 11/12/2026 12:00 | 96/2026 | [Achat de fauteuils au profit de la Délégation du Ministère de la Santé et de la Protection Sociale à la Province de Guer](2026-12-11_96-2026_425496.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
-| 11/12/2026 12:00 | 102/2026/PFG/BG | ❌ [Achat de matériel et mobilier de bureau pour secrétariat général et les postes de commandement relevant de la Province d](2026-12-11_102-2026-PFG-BG_425486.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
-| 11/12/2026 12:00 | 65/2026 | [Achat de matériel et de mobilier de bureau.](2026-12-11_65-2026_421951.md) | Commune rurale de MANSOURA | CHEFCHAOUEN |
-| 11/12/2026 10:00 | 41/2026 | [Achat du mobilier de bureau destiné à la maison de jeunes Al marsa la maison de jeunes Moulay Idriss I relavant de la di](2026-12-11_41-2026_425275.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
-| 11/12/2026 09:30 | 15/2026 | [Acquisition d'une photocopieur couleur pour la commune ighrem nougdal](2026-12-11_15-2026_425286.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
-| 11/12/2026 09:00 | 67/CUT/2026 | [Achat des fauteuils en cuir véritable pour la cité universitaire de Tétouan.](2026-12-11_67-CUT-2026_425306.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 11/12/2026 09:00 | 17/2026/ITAT/BC | [Achat de mobilier de bureau pour l'administration](2026-12-11_17-2026-ITAT-BC_425327.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
-| 11/12/2026 08:45 | 18/2026/ITAT/BC | [Achat d'une table de réunion pour l'administration de l'ITA de Tiflet](2026-12-11_18-2026-ITAT-BC_425330.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |

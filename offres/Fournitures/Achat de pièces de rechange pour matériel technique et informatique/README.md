@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 16:30 | 16/DRFPO/2026 | [Achat de fournitures pour matériels informatiques destinées à la Délégation Régionale de la Formation Professionnelle de](2026-12-13_16-DRFPO-2026_428829.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
 | 14/12/2026 08:50 | 66/2026 | [Achat de pièces de rechange de matériel technique et informatique pour l'entretien et mise en service d’un Réseau inform](2026-12-14_66-2026_421933.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 09:00 | 238/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_238-2026_426845.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 09:00 | 240/2026 | [ACHAT DES TONERS POUR IMPRIMANTES POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_240-2026_428188.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -33,14 +32,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
 | 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
+| 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
 | 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (22)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:30 | 16/DRFPO/2026 | [Achat de fournitures pour matériels informatiques destinées à la Délégation Régionale de la Formation Professionnelle de](2026-12-13_16-DRFPO-2026_428829.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
 | 13/12/2026 13:15 | 92/DMSPSG/2026 | [ACHAT DE FOURNITURE INFORMATIQUE POUR LA DELEGATION DE LA SANTE ET DE LA PROTECTION SOCIALE DE GUELMIM.](2026-12-13_92-DMSPSG-2026_428373.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 13/12/2026 12:00 | 51/2026 | [Fourniture pour matérielle technique et informatique](2026-12-13_51-2026_427095.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION TANGER | TANGER-ASSILAH |
 | 13/12/2026 12:00 | 46/2026 | [Achat de toner pour le service Transport routier de la DPETL de Benslimane](2026-12-13_46-2026_427898.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 13:55 | 36/2026 | [ACHAT DE PECTICIES ET INSECTICIDES](2026-12-13_36-2026_428442.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 14/12/2026 09:00 | 68/2026/INH | [Achat de produits Biologiques](2026-12-14_68-2026-INH_426923.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 67/2026/INH | [Achat de produits biologiques](2026-12-14_67-2026-INH_426920.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 45/2026 | [Achat d’Insecticide](2026-12-14_45-2026_428327.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
@@ -43,10 +42,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 45/ESEFO/2026 | [ACHAT DE PRODUIT DE LABORATOIRE - PHYSIQUE INDUSTRIELLE](2026-12-16_45-ESEFO-2026_427463.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (13)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:55 | 36/2026 | [ACHAT DE PECTICIES ET INSECTICIDES](2026-12-13_36-2026_428442.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 12/12/2026 16:30 | BC-219-ISSS-2026 | [Achat de consommables de laboratoire dans le cadre du projet « Conception d’un système embarqué intelligent pour la clas](2026-12-12_BC-219-ISSS-2026_426034.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 12/12/2026 16:30 | 29/2026 | [achat de produit raticides](2026-12-12_29-2026_425299.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 12/12/2026 12:00 | 81/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-12_81-2026_426763.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |

@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 13:30 | 29/2026 | [Achat Des Toners pour la cité Universitaire de Fès .](2026-12-13_29-2026_428266.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
-| 13/12/2026 16:00 | 129/FSJESO/2026 | [Acquisition de produits d’impression (encre risographe et master Riso) au profit de la FSJESO.](2026-12-13_129-FSJESO-2026_428648.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
-| 13/12/2026 16:30 | 67/2026 | [Confection et impression des cachets au profit de la DPETL de Sidi Ifni.](2026-12-13_67-2026_428767.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
 | 13/12/2026 21:05 | avis18/2026/GU/REG | [Achat de fourniture informatique](2026-12-13_avis18-2026-GU-REG_428919.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE GUELMIM OUED NOUN | GUELMIM |
 | 14/12/2026 08:00 | 046/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-14_046-2026_428879.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 09:20 | 60/DRAIRSK/2026/BG | [Achat de produits d’impression pour le compte de la délégation régionale et les délégations provinciales des affaires is](2026-12-14_60-DRAIRSK-2026-BG_427862.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
@@ -29,13 +26,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:30 | 59/BC/2026 | [Achat de papier pour les établissements scolaires qualifiants relevant de la direction provinciale de l’Académie Régiona](2026-12-14_59-BC-2026_428094.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 15/12/2026 08:00 | 93/2026/ispitsmrk | [achat de produits d'imprission pour ispits marrakech](2026-12-15_93-2026-ispitsmrk_429612.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
 | 15/12/2026 12:00 | 27/2026 | [ACHAT DE TONER POUR LE COMPTE DE LA PERCEPTION COMMUNAL DE TIT-MELIL](2026-12-15_27-2026_428468.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
+| 15/12/2026 15:20 | 35/2026 | [Achat de fourniture informatique nécessaire pour le fonctionnement des services de la Direction Régionale de l’Equipemen](2026-12-15_35-2026_429719.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
+| 15/12/2026 16:00 | 36/2026 | [Achat de fourniture informatique nécessaire pour le fonctionnement des services de la Direction Régionale de l’Equipemen](2026-12-15_36-2026_429726.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | 17/2026 | [Achat de fournitures de produits d’impression de reproduction et de photographie pour le compte de l’AUEKS-R.](2026-12-16_17-2026_427992.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 90/TN/2026 | [Acquisition de consommables pour photocopieurs et duplicopieurs au profit de la Faculté des Sciences Juridiques, Économi](2026-12-16_90-TN-2026_428626.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (13)
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:30 | 67/2026 | [Confection et impression des cachets au profit de la DPETL de Sidi Ifni.](2026-12-13_67-2026_428767.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
+| 13/12/2026 16:00 | 129/FSJESO/2026 | [Acquisition de produits d’impression (encre risographe et master Riso) au profit de la FSJESO.](2026-12-13_129-FSJESO-2026_428648.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
+| 13/12/2026 13:30 | 29/2026 | [Achat Des Toners pour la cité Universitaire de Fès .](2026-12-13_29-2026_428266.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 12/12/2026 19:10 | 82/2026 | [Impression des Supports d'Information et des Supports de Gestion des Activités des Programmes Sanitaires au Profit des E](2026-12-12_82-2026_427774.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 18:00 | 14/DPA/20216 | [Prestations d’Impression destiné à l’Institut Spécialisé des Arts Traditionnels relevant de la Direction Provinciale de ](2026-12-11_14-DPA-20216_426534.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT TETOUAN | TETOUAN |
 | 11/12/2026 17:30 | 17/2026 | [Achat de produits d'impression pour le compte des tribunaux relevant de la circonscription judiciaire d’Agadir.](2026-12-11_17-2026_426558.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA |

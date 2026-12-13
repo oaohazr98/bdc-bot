@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (90)
+## ⏳ En cours (85)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 13:40 | 70/26 | [ACHAT DE SOURIS - CALVIER - CLE USB - DISQUE DUR Destinés à la DMSPS RHAMNA](2026-12-13_70-26_428413.md) | Délégation Provinciale de RHAMNA | REHAMNA |
-| 13/12/2026 14:00 | 36/2026 | [Achat de Fournitures pour matériel technique et informatique au Profit de la Direction Régionale de l’Habitat et de la P](2026-12-13_36-2026_428437.md) | Direction Régionnale du Ministère de l'Habitat et de la Pilitique de la Ville - Région Fès Boulemane | FES |
-| 13/12/2026 15:00 | 32/2026 | [Achat de Fourniture pour matériel informatique au profit de la délégation provinciale d’Errachidia](2026-12-13_32-2026_428462.md) | DELEGUE REGIONAL DE TOURISME MEKNES | ERRACHIDIA |
-| 13/12/2026 16:00 | 70/2026/PL-KENITRA | [Achat de disque de stockage informatique au profit de la Prison Locale Kénitra](2026-12-13_70-2026-PL-KENITRA_427984.md) | DIRECTEUR DE LA PRISON LOCALE DE KENITRA | KENITRA |
-| 13/12/2026 16:00 | 30/2026/BC/DCQANSK | [Achat de fournitures pour le matériel technique de l’atelier](2026-12-13_30-2026-BC-DCQANSK_427926.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
-| 13/12/2026 16:00 | 36/2026 | [Achat de fourniture informatique pour divers services relevant de la délégation de la santé et de la protection sociale ](2026-12-13_36-2026_428503.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
-| 13/12/2026 17:00 | BC08-2026-SLMC | [Achat de fournitures pour le matériel informatique pour le Service de Logistique et de Matériel de Casablanca.](2026-12-13_BC08-2026-SLMC_428772.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL CASABLANCA | CASABLANCA |
 | 14/12/2026 08:00 | 66/FNC/2026 | [Achat de fournitures informatiques (Toners)](2026-12-14_66-FNC-2026_427963.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 14/12/2026 08:00 | 048/2026 | [Achat de fournitures informatiques pour de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-14_048-2026_429129.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 08:30 | BCE/GEP/71/2026 | [FOURNITURE DE MATÉRIEL INFORMATIQUE NÉCESSAIRE POUR LE FONCTIONNEMENT DES SERVICES DE LA DPETL DE MARRAKECH (3ème TRANCH](2026-12-14_BCE-GEP-71-2026_428991.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
@@ -89,18 +82,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 58/FNC/ESTSB/26 | [Achat de fourniture informatique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-15_58-FNC-ESTSB-26_427583.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 15/12/2026 12:00 | 59/2026 | [Achat de fourniture pour imprimante ZEBRA](2026-12-15_59-2026_428283.md) | SECRETARIAT GENERAL DU GOUVERNEMENT | RABAT |
 | 15/12/2026 12:00 | 26/2026 | [Achat de fourniture pour matériel informatique pour la Direction Régionale de l'habitat et de la politique de la ville r](2026-12-15_26-2026_429631.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION DE CASABLANCA SETTAT | CASABLANCA |
+| 15/12/2026 13:20 | 19/2026 | [ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA P](2026-12-15_19-2026_429682.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 15:30 | 46/2026 | [Achat de fourniture informatique](2026-12-15_46-2026_429424.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 16:30 | 13/2026 | [Achat de toner et kit drum imprimante pour le compte de l’ONMT.](2026-12-15_13-2026_427465.md) | OFFICE NATIONAL MAROCAIN DU TOURISME | RABAT |
 | 16/12/2026 12:00 | 16/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte de l’AUEKS-R.](2026-12-16_16-2026_427946.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 80/TN/2026 | [Acquisition de fournitures informatiques au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_80-TN-2026_428064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 12:00 | 17/fsan/26BF | ❌ [Achat de fournitures informatiques pour l'enseignement de la faculté des sciences appliquées de Nador.](2026-12-16_17-fsan-26BF_429697.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 16:00 | DP_PNA/018/26 | [Fourniture des consommables pour la maintenance préventive des systèmes d’entraînement d’antenne radar](2026-12-16_DP_PNA-018-26_426077.md) | ONDA - POLE NAVIGATION AERIENNE | NOUACEUR |
 | 17/12/2026 10:30 | 04/CRMS/2026 | [Achat de toners pour la coordination régionale de Marrakech et son annexe de Safi](2026-12-17_04-CRMS-2026_426066.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH |
 | 17/12/2026 11:00 | BCHREY/11/2026 | [ACHATS DE FONGIBLE INFORMATIQUE](2026-12-17_BCHREY-11-2026_427439.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (52)
+## Clôturés (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | BC08-2026-SLMC | [Achat de fournitures pour le matériel informatique pour le Service de Logistique et de Matériel de Casablanca.](2026-12-13_BC08-2026-SLMC_428772.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL CASABLANCA | CASABLANCA |
+| 13/12/2026 16:00 | 70/2026/PL-KENITRA | [Achat de disque de stockage informatique au profit de la Prison Locale Kénitra](2026-12-13_70-2026-PL-KENITRA_427984.md) | DIRECTEUR DE LA PRISON LOCALE DE KENITRA | KENITRA |
+| 13/12/2026 16:00 | 30/2026/BC/DCQANSK | [Achat de fournitures pour le matériel technique de l’atelier](2026-12-13_30-2026-BC-DCQANSK_427926.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
+| 13/12/2026 16:00 | 36/2026 | [Achat de fourniture informatique pour divers services relevant de la délégation de la santé et de la protection sociale ](2026-12-13_36-2026_428503.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 13/12/2026 15:00 | 32/2026 | [Achat de Fourniture pour matériel informatique au profit de la délégation provinciale d’Errachidia](2026-12-13_32-2026_428462.md) | DELEGUE REGIONAL DE TOURISME MEKNES | ERRACHIDIA |
+| 13/12/2026 14:00 | 36/2026 | [Achat de Fournitures pour matériel technique et informatique au Profit de la Direction Régionale de l’Habitat et de la P](2026-12-13_36-2026_428437.md) | Direction Régionnale du Ministère de l'Habitat et de la Pilitique de la Ville - Région Fès Boulemane | FES |
+| 13/12/2026 13:40 | 70/26 | [ACHAT DE SOURIS - CALVIER - CLE USB - DISQUE DUR Destinés à la DMSPS RHAMNA](2026-12-13_70-26_428413.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 13/12/2026 09:00 | 133/bg/2026 | [: Achat de fourniture pour matériel informatique au profit de la province de Settat.](2026-12-13_133-bg-2026_427692.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
 | 12/12/2026 20:35 | 45/2026 | [ACHAT DE FOURNITURE INFORMATIQUE POUR LA DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE D'AGADI](2026-12-12_45-2026_427810.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
 | 12/12/2026 20:30 | 44/2026 | [ACHAT DE FOURNITURE INFORMATIQUE POUR LA DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE D'AGADI](2026-12-12_44-2026_427805.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |

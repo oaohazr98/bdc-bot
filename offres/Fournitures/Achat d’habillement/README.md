@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:00 | 50/BCE/2026 | [ACHAT DE BLOUSES ET TOQUES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELLES DES CFA RELEVANT DE LA REGION MARRAKECH SAFI.](2026-12-13_50-BCE-2026_428394.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
 | 13/12/2026 18:35 | 87/2026 | [Achat d’articles d’habillement au profit de la délégation de santé et de protection sociale Marrakech.](2026-12-13_87-2026_429034.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 14/12/2026 09:00 | BC/TE/38/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-14_BC-TE-38-2026_428839.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
@@ -49,10 +48,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (37)
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 14:00 | 50/BCE/2026 | [ACHAT DE BLOUSES ET TOQUES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELLES DES CFA RELEVANT DE LA REGION MARRAKECH SAFI.](2026-12-13_50-BCE-2026_428394.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
 | 13/12/2026 13:00 | 61-2026 | [achat d’habillement](2026-12-13_61-2026_428317.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
 | 13/12/2026 12:25 | 72/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_72-2026_428217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 12:20 | 71/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_71-2026_428191.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |

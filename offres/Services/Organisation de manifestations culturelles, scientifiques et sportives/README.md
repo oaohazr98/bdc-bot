@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 08:30 | 96/2026/CRRATNG | [Achat de prestation de service de réception relative à l’organisation d’une journée de formation pratique des coopérativ](2026-12-15_96-2026-CRRATNG_427487.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |
+| 15/12/2026 12:45 | 67/2026 | [Organisation d’une journée de sensibilisation au profit des entreprises et des apprentis bénéficiaires du programme de l](2026-12-15_67-2026_429673.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 
 ## Clôturés (14)
 

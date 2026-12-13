@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |
-| 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 13/12/2026 23:00 | 54/2026/DPJJ | [Travaux d’installation des caméras de surveillance aux établissements relevant de la D.P de la Jeunesse d’EI-Jadida (y c](2026-12-13_54-2026-DPJJ_429058.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
 | 14/12/2026 08:30 | BCE/GEP/67/2026 | [Fourniture et pose de climatiseur pour le compte de la Direction Provinciale de l’Équipement du Transport et de la Logis](2026-12-14_BCE-GEP-67-2026_428963.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 08:30 | BCE/GEP/66/2026 | [Travaux d'installation d'un chauffe-eau électrique supplémentaire au siège de la Direction Provinciale de l'Équipement, ](2026-12-14_BCE-GEP-66-2026_428932.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
@@ -59,10 +57,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (29)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
+| 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |
 | 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |

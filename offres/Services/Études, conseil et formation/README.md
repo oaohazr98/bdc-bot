@@ -2,16 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (74)
+## ⏳ En cours (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:00 | 27/2026/CND | [Formation de 2 jours sur l’intelligence artificielle appliquée aux métiers de la documentation, au profit de 20 cadres d](2026-12-13_27-2026-CND_428229.md) | CENTRE NATIONAL DE DOCUMENTATION | RABAT |
-| 13/12/2026 15:30 | 50/2026 | [RÉALISATION DES ÉTUDES TECHNIQUES DE PROTECTION CONTRE LES INONDATIONS DES SITES SIS AUX DOUARS ARG, TINZALINE, ET MOUDA](2026-12-13_50-2026_427813.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 13/12/2026 16:00 | 51/2026 | [Etude de construction d’une passerelle au douars ait ighmour, tizagzaouine ,ait tiga ,tamlakoute et aflaassif à la commu](2026-12-13_51-2026_427829.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 13/12/2026 16:00 | 123/2026/ENSAO | [L’organisation d’une formation en développement avec l’intelligence artificielle en faveur des étudiants ingénieurs de l](2026-12-13_123-2026-ENSAO_428588.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 13/12/2026 16:15 | 68/2026 | [Étude technique et établissement du dossier de consultation pour les travaux d’aménagement du foyer féminin Laksabi et d](2026-12-13_68-2026_428800.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | BOULEMANE |
-| 13/12/2026 17:00 | 59/2026INDH | [Formation au profit de l’écosystème de l’INDH au niveau des provinces et préfectures de la région, dans le cadre du plan](2026-12-13_59-2026INDH_428887.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |
 | 13/12/2026 22:15 | 31/2026 | [Étude Technique et suivi des Travaux de construction des terrains de minifoot en gazon synthétique et de terrain de MOUL](2026-12-13_31-2026_427192.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 14/12/2026 08:00 | 45/2026 | [Travaux topographiques relatifs au morcellement d'une partie d'un terrain immatriculé destinée à l'acquisition par la Co](2026-12-14_45-2026_425942.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
 | 14/12/2026 09:00 | 21/2026 | [Réalisation des études techniques relatives à l'aménagement des voiries, des chemins piétons et de l'entrée du centre de](2026-12-14_21-2026_426753.md) | Collectivité territoriale de TIZOUGHRANE | TIZNIT |
@@ -66,6 +60,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 14/2026 | [RECEPTION DES FONDS DE FOUILLES ET CONTROLE DE QUALITE DES TRAVAUX DE CONSTRUCTION D’UN STADE COMMUNAL DE FOOTBALL DE BN](2026-12-15_14-2026_429159.md) | Commune rurale de BNI ZOLI | ZAGORA |
 | 15/12/2026 12:30 | 41/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-15_41-jeunesse-2026_429654.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 15/12/2026 14:00 | 61/2026 | [• optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_61-2026_429649.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
+| 15/12/2026 14:00 | 42/2026 | [Étude hydrologique et hydraulique de trente (30) zones de franchissement et points de coupure situés sur la RN5 entre le](2026-12-15_42-2026_429678.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 16/12/2026 10:00 | 18/2026 | [Etudes techniques et suivi des travaux d'aménagement du Siégé et Annexe Administratif de la Direction Provinciale de l'E](2026-12-16_18-2026_428766.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | TAROUDANNT |
 | 16/12/2026 10:00 | 19/2026 | [ÉTUDE TECHNIQUE D’ENTRETIEN D’UNE PISTE À LA COMMUNE TERRITORIALE D'AYIR — PROVINCE DE SAFI, RÉGION MARRAKECH-SAFI • Pis](2026-12-16_19-2026_429082.md) | Commune AYIR | SAFI |
 | 16/12/2026 10:00 | 18/2026 | [ÉTUDE TECHNIQUE D’ENTRETIEN D’UNE PISTE À LA COMMUNE TERRITORIALE D'AYIR — PROVINCE DE SAFI, RÉGION MARRAKECH-SAFI • Pis](2026-12-16_18-2026_429076.md) | Commune AYIR | SAFI |
@@ -81,10 +76,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 02/INV/2026/DRCADT | [ASSISTANCE TECHNIQUE, ENCADREMENT ET ACCOMPAGNEMENT PAR LE CONSEIL AGRICOLE PRIVE DES AGRICULTEURS BENEFICIAIRES DES PRO](2026-12-16_02-INV-2026-DRCADT_427854.md) | ONCA-Direction Regionale de l'Office National du Conseil Agricole Region de Draa-Tafilalet | TINGHIR |
 | 17/12/2026 12:00 | 55/2026 | [REALISATION DE PRESTATIONS DE FORMATION AU PROFIT DU PERSONNEL DE L’AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE](2026-12-17_55-2026_428280.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (40)
+## Clôturés (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | 59/2026INDH | [Formation au profit de l’écosystème de l’INDH au niveau des provinces et préfectures de la région, dans le cadre du plan](2026-12-13_59-2026INDH_428887.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |
+| 13/12/2026 16:15 | 68/2026 | [Étude technique et établissement du dossier de consultation pour les travaux d’aménagement du foyer féminin Laksabi et d](2026-12-13_68-2026_428800.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | BOULEMANE |
+| 13/12/2026 16:00 | 51/2026 | [Etude de construction d’une passerelle au douars ait ighmour, tizagzaouine ,ait tiga ,tamlakoute et aflaassif à la commu](2026-12-13_51-2026_427829.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 13/12/2026 16:00 | 123/2026/ENSAO | [L’organisation d’une formation en développement avec l’intelligence artificielle en faveur des étudiants ingénieurs de l](2026-12-13_123-2026-ENSAO_428588.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 13/12/2026 15:30 | 50/2026 | [RÉALISATION DES ÉTUDES TECHNIQUES DE PROTECTION CONTRE LES INONDATIONS DES SITES SIS AUX DOUARS ARG, TINZALINE, ET MOUDA](2026-12-13_50-2026_427813.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 13/12/2026 14:00 | 27/2026/CND | [Formation de 2 jours sur l’intelligence artificielle appliquée aux métiers de la documentation, au profit de 20 cadres d](2026-12-13_27-2026-CND_428229.md) | CENTRE NATIONAL DE DOCUMENTATION | RABAT |
 | 13/12/2026 10:00 | 46/2026 | [RÉALISATION DES ÉTUDES TECHNIQUES DE PROTECTION CONTRE LES INONDATIONS DES SITES SIS AUX DOUARS ANZAL, TAMLAKOUTE, TIZGZ](2026-12-13_46-2026_427702.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 09:00 | 45/2026 | [SUIVI ET CONTRÔLE TECHNIQUE DES TRAVAUX DE PROTECTION CONTRE LES INONDATIONS DES SITES SIS AUX DOUARS TIZOUAD ET TAZOULT](2026-12-13_45-2026_427688.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 12/12/2026 21:30 | 06/2026/INDH/PACA | [Formation et renforcement des capacités au profit des coopératives dans le cadre des dépenses afférentes à la mise en oe](2026-12-12_06-2026-INDH-PACA_427825.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |

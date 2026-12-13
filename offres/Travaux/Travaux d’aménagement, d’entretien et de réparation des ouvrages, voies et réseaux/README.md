@@ -6,7 +6,6 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:00 | 42/2026 | [travaux d' entretien des equippement d' alimentation en eau potable des douars: BOUADOU , TABIA , AIT BOUHYA et AIT LAHC](2026-12-13_42-2026_426350.md) | Commune BOUABOUT | CHICHAOUA |
 | 14/12/2026 09:00 | 34/2026 | [Travaux d'entretien de cimetière Igourare au douar igouraren ET cimetière sidi mohamed echerif au centre de la Commune A](2026-12-14_34-2026_426685.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
 | 14/12/2026 09:00 | 45/2026 | [Travaux de renouvellement et d'entretien du réseau d'assainissement au centre Ain Kadi](2026-12-14_45-2026_428046.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
 | 14/12/2026 09:00 | 35/2026 | [travaux d'aménagement des voies en béton armé et d'une place en pavés autobloquants dans la Commune de Sidi Boutayeb, Pr](2026-12-14_35-2026_428117.md) | Commune rurale de SIDI BOUTAYEB | BOULEMANE |
@@ -59,6 +58,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 33/2026 | [Travaux d’aménagement de la piste avec revêtement en pavé au douar EL HAOUZIA à partir de château d'eau sur une longueur](2026-12-15_33-2026_428410.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 10:15 | 29/2026/DRANEF-DT | [Travaux d’aménagement de la maison forestière du chef de CPF d’Errachidia et de la maison forestière du responsable de l](2026-12-15_29-2026-DRANEF-DT_427294.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
 | 15/12/2026 11:00 | 30/2026 | [voies urbaines : aménagement et signalisation des routes](2026-12-15_30-2026_425885.md) | COMMUNE OULED YAICH | BENI MELLAL |
+| 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
 | 16/12/2026 12:00 | 40/2026 | [ENTRETIEN DES CIMETIERES DE LA COMMUNE ( ANOUAL , LAKSIRAT ET BOUTIJJOUT) ET FOURNITURE DES PIERES TOMBALES](2026-12-16_40-2026_428971.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
@@ -66,10 +66,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (27)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 14:00 | 42/2026 | [travaux d' entretien des equippement d' alimentation en eau potable des douars: BOUADOU , TABIA , AIT BOUHYA et AIT LAHC](2026-12-13_42-2026_426350.md) | Commune BOUABOUT | CHICHAOUA |
 | 13/12/2026 12:00 | 29/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-13_29-2026_428121.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 13/12/2026 12:00 | 18/CQAOB/2026 | [Travaux de pavage du CQA Ouled Bougrine](2026-12-13_18-CQAOB-2026_427901.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:00 | 10/26 | [TRAVAUX DE REFECTION MUR DE CLOTURE DE 1,40 M DE HAUTEUR EN ENDUIT ET PEINTURE DE LA FAÇADE EXTERIEURE POUR CIMETIERE NK](2026-12-12_10-26_426895.md) | Commune DAR SI AISSA | SAFI |

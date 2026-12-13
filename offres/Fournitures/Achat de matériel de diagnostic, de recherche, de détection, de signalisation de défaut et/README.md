@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 16:00 | 149FCT-FSAC/2026 | [Achat de de matériel scientifique pour (Départementt de Géologie-FSAC)](2026-12-13_149FCT-FSAC-2026_428434.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 14/12/2026 09:00 | 100/2026 | [Acquisition de matériel scientifique](2026-12-14_100-2026_428575.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 14/12/2026 09:30 | 57/2026 | [Fourniture et pose de panneaux de signalisation sur le réseau routier de la DPETL de Meknès -Préfecture de Meknès-](2026-12-14_57-2026_426812.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 10:00 | 161/2026 | [Achat d’un 'Échographe vétérinaire et sonde micro-convex dans le cadre du projet de recherche de la valorisation des pla](2026-12-14_161-2026_427438.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
@@ -19,10 +18,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 047/2026 | [Acquisition d’un pH-mètre de paillasse au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Uni](2026-12-15_047-2026_429531.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 
-## Clôturés (6)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:00 | 149FCT-FSAC/2026 | [Achat de de matériel scientifique pour (Départementt de Géologie-FSAC)](2026-12-13_149FCT-FSAC-2026_428434.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 13/12/2026 12:00 | 67/2026 | [Fourniture de panneaux et des équipements de signalisation routière pour la DPETL de Meknès -Préfecture de Meknès-](2026-12-13_67-2026_427919.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 12/12/2026 16:30 | BC-221-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-12_BC-221-ISSS-2026_426494.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 12/12/2026 16:30 | BC-218-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet « Conception d’un système embarqué intelligent pour ](2026-12-12_BC-218-ISSS-2026_425973.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |

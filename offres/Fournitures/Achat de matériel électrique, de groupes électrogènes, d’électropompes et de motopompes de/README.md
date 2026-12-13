@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 15:00 | 10/2026 | [Achat de petit matériel électrique](2026-12-13_10-2026_425470.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
-| 13/12/2026 16:30 | 52/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-13_52-2026_427861.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 22:00 | 30/2026 | [ACHAT DE CAMERA DE SERVEILLANCE](2026-12-13_30-2026_427100.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 14/12/2026 07:00 | 46/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-14_46-2026_429225.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 14/12/2026 09:00 | 35/2026 | [Achat et pose d’un groupe électrogène](2026-12-14_35-2026_427239.md) | Commune rurale de LAGHOUALEM | KHEMISSET |
@@ -28,12 +26,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 11/2026 | ❌ [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_11-2026_428977.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 15/12/2026 10:00 | 13/2026 | [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_13-2026_429008.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
+| 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (5)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:30 | 52/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-13_52-2026_427861.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 13/12/2026 15:00 | 10/2026 | [Achat de petit matériel électrique](2026-12-13_10-2026_425470.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 12/12/2026 14:00 | 206/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-12_206-2026_423546.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 12/12/2026 13:00 | 52/2026 | [achat de matériels électrique](2026-12-12_52-2026_427031.md) | Commune rurale de BRIKCHA | OUEZZANE |
 | 11/12/2026 15:30 | 30/SM/2026 | [Achat des petites matérielles électriques, chauffages électriques soufflant au profit des bureaux de la commune de tarmi](2026-12-11_30-SM-2026_426277.md) | Commune rurale de TARMIGT | OUARZAZATE |

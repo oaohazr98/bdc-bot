@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (58)
+## ⏳ En cours (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:30 | 252/2026/DMSPSNADOR | [Achat des articles de cuisine pour le Nouveau CHP Nador.](2026-12-13_252-2026-DMSPSNADOR_428002.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
-| 13/12/2026 15:15 | 65/2026 | [ACHAT DE MATERIEL DE SPORT AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-13_65-2026_428553.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
-| 13/12/2026 16:00 | 66/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-13_66-2026_428794.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 13/12/2026 18:15 | 25s/2026 | [achat de matériel de sport pour les établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_25s-2026_429012.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
 | 14/12/2026 08:00 | 131/2026 | [Acquisition des équipements pour un projet de Café au profit de l’autoentrepreneur HICHAM BENDAG](2026-12-14_131-2026_426441.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 08:00 | 129/2026 | [Acquisition des équipements pour un projet de boulangerie au profit de l’autoentrepreneur AICHA OUMANSOUR](2026-12-14_129-2026_426410.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
@@ -39,6 +36,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | BC78/BIS/ESTBM/26 | [Achat des article de cuisine au compte d'ESTBM](2026-12-14_BC78-BIS-ESTBM-26_424708.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 12:00 | 102/2026 | [ACHAT DE MACHINE A LAVER AU PROFIT DE COLONIE DE VACANCES TAGHAZOUT RELEVANT DE LA DIRECTION REGIONALE DU DEPARTEMENT DE](2026-12-14_102-2026_429290.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION SOUSS - MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 25/2026 | [Achat d'articles de sports destinés aux établissements sportives relevant de la Direction provinciale de la jeunesse Ber](2026-12-14_25-2026_429055.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE BERKANE | BERKANE |
+| 14/12/2026 12:00 | 254/2026DMSPSNADOR | [Achat des articles de cuisine.](2026-12-14_254-2026DMSPSNADOR_429301.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 14/12/2026 12:30 | 73/2026/BG | [ACHAT D'ARTICLES D'ELECTROMENAGER.](2026-12-14_73-2026-BG_429316.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS AL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 13:00 | 36/2026 | [Achat de matériel de cuisine](2026-12-14_36-2026_427590.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 14/12/2026 13:00 | 236/26 | [Achat de micro onde pour personnel de garde du CHP de jerada](2026-12-14_236-26_428319.md) | Centre Hospitalier Provincial de Jerada | JERADA |
@@ -60,15 +58,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | AVISN46/2026 | [achat de matériel de cuisine au compte de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.](2026-12-15_AVISN46-2026_428291.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 12:30 | 14-2026 | [Achat de matériel de sport au profit du Centre socio-sportif de proximité Lalla Meriem relevant de la Direction provinci](2026-12-15_14-2026_429661.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE et SPORTS A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 15/12/2026 14:30 | 243/2026/CHPG | [Achat de matelas médical hospitalier pour CHP Guercif](2026-12-15_243-2026-CHPG_429706.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 15/12/2026 14:35 | 244/2026/CHPG | [Achat de lits d'Hospitalisations pour CHP Guercif](2026-12-15_244-2026-CHPG_429707.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 15/12/2026 14:45 | 245/2026/CHPG | [achat de berceau médical pour CHP GUERCIF](2026-12-15_245-2026-CHPG_429709.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 15/12/2026 15:25 | 84/DPB/2026 | [Achat de mobilier d'internat au profit des internes des écoles communautaires et des établissements collégiaux relevant ](2026-12-15_84-DPB-2026_429538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 15:30 | 86/DPB/2026 | [Achat de deux (02) réfrigérateurs double porte grand volume (500 à 550 Litres) au profit des cantines scolaires des étab](2026-12-15_86-DPB-2026_429555.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 16:30 | 70/2026/DAAJ | [Achat de matériel de cuisine pour le compte du Ministère de l'Agriculture, de la Pêche Maritime et de la souveraineté al](2026-12-15_70-2026-DAAJ_429164.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (47)
+## Clôturés (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:00 | 66/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-13_66-2026_428794.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
+| 13/12/2026 15:15 | 65/2026 | [ACHAT DE MATERIEL DE SPORT AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-13_65-2026_428553.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 13/12/2026 14:30 | 252/2026/DMSPSNADOR | [Achat des articles de cuisine pour le Nouveau CHP Nador.](2026-12-13_252-2026-DMSPSNADOR_428002.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 13/12/2026 13:00 | 25t/2026 | [achat de matériel de sport pour les établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_25t-2026_428329.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
 | 13/12/2026 12:00 | 59/2026 | [Achat des Réchauds et bouilloires électriques au profit de la Prison Locale Tanger 2.](2026-12-13_59-2026_428173.md) | DIRECTEUR DE LA PRISON LOCALE DE TANGER 2 | TANGER-ASSILAH |
 | 13/12/2026 12:00 | 48/BCE/2026 | [ACHAT DE FOUR À PÂTISSERIE AU PROFIT DU CENTRE DE QUALIFICATION PROFESSIONNELLE AZLI À MARRAKECH](2026-12-13_48-BCE-2026_428005.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |

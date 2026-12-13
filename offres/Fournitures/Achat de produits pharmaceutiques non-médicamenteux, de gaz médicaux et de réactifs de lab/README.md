@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 044/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-15_044-2026_429362.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |
 | 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 15/12/2026 16:30 | 14/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l'internat de l’Institut des Techniciens Spécialisées en Agriculture d’Er-](2026-12-15_14-2026-ITSAE_429688.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 
 ## Clôturés (19)
 

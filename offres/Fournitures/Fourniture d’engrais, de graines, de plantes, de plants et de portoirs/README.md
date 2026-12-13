@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 16:30 | 15/BG/2026 | [Fourniture et pose de fleurs de plantation pour la province de Khémisset](2026-12-13_15-BG-2026_427004.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
-| 13/12/2026 16:30 | 58/2026 | [Achat des plantes et semences au profit de la pépinière Préfectorale sise au quartier ziaten à Tanger.](2026-12-13_58-2026_428790.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |
 | 14/12/2026 09:00 | 19/2026/SLMO | [Aménagement et entretien des cours et des jardins du Service Logistique et Matériel Oujda](2026-12-14_19-2026-SLMO_429041.md) | SERVICE DE LOGISTIQUE ET DU MATERIEL OUJDA | MAROC, OUJDA-ANGAD |
 | 14/12/2026 10:00 | 83/2026 | [Achat des plants et des plantes pour la commune de Rislane.](2026-12-14_83-2026_426956.md) | COMMUNE DE RISLANE | BERKANE |
 | 14/12/2026 10:00 | BC63-2026 | [Achat d'engrais pour la parcelle agricole de l'etablissement](2026-12-14_BC63-2026_428598.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
@@ -22,10 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | BC31/2026 | [Achat de plants d’olivier au profit des agriculteurs relevant de la zone d’action de la Direction Provinciale de l’Agric](2026-12-15_BC31-2026_428740.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 19/2026 | [Fourniture des plants certifiés](2026-12-15_19-2026_427000.md) | Commune rurale de MELAAB | ERRACHIDIA |
 
-## Clôturés (10)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:30 | 15/BG/2026 | [Fourniture et pose de fleurs de plantation pour la province de Khémisset](2026-12-13_15-BG-2026_427004.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
+| 13/12/2026 16:30 | 58/2026 | [Achat des plantes et semences au profit de la pépinière Préfectorale sise au quartier ziaten à Tanger.](2026-12-13_58-2026_428790.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |
 | 12/12/2026 16:00 | 36/2026 | [Achat d’Engrais pour plantes d’intérieur](2026-12-12_36-2026_427543.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
 | 12/12/2026 15:15 | 60/2026 | [Achat de fournitures de jardinage pour le centre de protection de l’enfance d’Oujda, relevant de la direction régionale ](2026-12-12_60-2026_427352.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 12/12/2026 12:30 | 17-2026 | [Achat de gazon](2026-12-12_17-2026_426991.md) | CHARGE DE LA GESTION DES AFFAIRES DE L'INSTITUT TECHNIQUE AGRICOLE DE JAMAA SHIM SAFI | SAFI |

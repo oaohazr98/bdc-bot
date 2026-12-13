@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 16:15 | 62/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels des centres de formation par apprentissag](2026-12-13_62-2026_428799.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 13/12/2026 18:30 | 08/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière éducation spécialisé en petite enfance destiné à la](2026-12-13_08-2026-BF_426059.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 14/12/2026 09:00 | 47/2026/CRODT | ❌ [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE ORGANISÉS PAR CŒUR DU SAINT CO](2026-12-14_47-2026-CRODT_426913.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 09:00 | 29/EXP/Z/2026 | [Achat de matières et fournitures d’enseignement pour les établissements scolaires relevant de la Direction Provinciale d](2026-12-14_29-EXP-Z-2026_421539.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
@@ -28,16 +27,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 21:25 | 2-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-14_2-1-12-12-INV-2026_429567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 15/12/2026 12:00 | 72/2026 | [achat de fourniture des ateliers éducatifs au profil des bénéficiaire de colonies de vacances relevant de la direction p](2026-12-15_72-2026_429620.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
+| 15/12/2026 12:00 | 63/2026 | [Achat de produits et fournitures de coiffure et esthétique pour les ateliers éducatifs et professionnels de la formation](2026-12-15_63-2026_429646.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 15/12/2026 12:20 | 65/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels de la formation par apprentissage « branc](2026-12-15_65-2026_429659.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
+| 15/12/2026 13:35 | 63/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées dans la région de](2026-12-15_63-2026-DRAIRSK-BG_429685.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
+| 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
+| 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (16)
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:15 | 62/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels des centres de formation par apprentissag](2026-12-13_62-2026_428799.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 13/12/2026 09:00 | 48/2026/CRODT | [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE PAR CŒUR DU SAINT CORAN ORGANI](2026-12-13_48-2026-CRODT_427837.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 12/12/2026 20:10 | 1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-12-12-INV-2026_427800.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 20:00 | BC167/2026ISADAC | [Achat de matériel et de fourniture scolaire au profit de l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle](2026-12-12_BC167-2026ISADAC_427788.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |

@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:45 | 22-2026 | [ACHAT DE MATEIEL AUIDIO VISUEL POUR LES ETABLISSENETS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE DE LA JEUNESS](2026-12-13_22-2026_428359.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
-| 13/12/2026 15:30 | 66/2026 | [Achat de matériel didactique, pédagogique et audio-visuel au profit des maisons des jeunes à Fès relevant de la Directio](2026-12-13_66-2026_428564.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
-| 13/12/2026 16:00 | 37/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat;](2026-12-13_37-2026_418561.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 13/12/2026 16:00 | 20-2026 | [Achat de materiels audio visuels pour les maisons des jeunes relevant de la direction préfectorale de la jeunesse Ain Se](2026-12-13_20-2026_428209.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
-| 13/12/2026 16:30 | 82/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-13_82-BG-2026_428854.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
 | 13/12/2026 20:00 | 21/DPAK/2026 | [Achat TV smart au profit de l'annexe de la direction provinciale de l'artisanat de khémisset](2026-12-13_21-DPAK-2026_429078.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
 | 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -38,6 +33,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 20/DPAS/2026 | [Achat télévision smart au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_20-DPAS-2026_429294.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 12:00 | 134/2026 | [projet STUDIO TIMIZAR au profit de l’autoentrepreneur MOHAMED ELGHAZI.](2026-12-14_134-2026_429271.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 12:00 | 118/INDH/2026 | [Équipement de l’École 2SCoding de Selouane en matériel audiovisuel, dans le cadre de l’INDH – Province de Nador.](2026-12-14_118-INDH-2026_428975.md) | GOUVERNEUR DE NADOR | NADOR |
+| 14/12/2026 12:00 | 19/DPAS/2026 | [Achat de télécommande de présentation au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_19-DPAS-2026_429286.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 13:30 | 21/DPAS/2026 | [Achat des caméras de surveillance wifi au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_21-DPAS-2026_429340.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 14:30 | 158/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_158-2026_428785.md) | GOUVERNEUR DE BENSLIMANE | MAROC, CASABLANCA |
 | 14/12/2026 15:00 | 19/AUD-VIS/2026 | [Achat de matériel audio-visuel pour le compte de l’administration centrale du Ministère de l’Education Nationale, du Pré](2026-12-14_19-AUD-VIS-2026_427952.md) | Ministère de l’Education Nationale du Préscolaire et des Sports | RABAT |
@@ -58,10 +54,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:00 | 62/2026 | [Acquisition de matériel audiovisuel au profit de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued No](2026-12-15_62-2026_429662.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (42)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:30 | 82/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-13_82-BG-2026_428854.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
+| 13/12/2026 16:00 | 37/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat;](2026-12-13_37-2026_418561.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 13/12/2026 16:00 | 20-2026 | [Achat de materiels audio visuels pour les maisons des jeunes relevant de la direction préfectorale de la jeunesse Ain Se](2026-12-13_20-2026_428209.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
+| 13/12/2026 15:30 | 66/2026 | [Achat de matériel didactique, pédagogique et audio-visuel au profit des maisons des jeunes à Fès relevant de la Directio](2026-12-13_66-2026_428564.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 13/12/2026 14:45 | 22-2026 | [ACHAT DE MATEIEL AUIDIO VISUEL POUR LES ETABLISSENETS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE DE LA JEUNESS](2026-12-13_22-2026_428359.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 13:00 | 238/2026/CHPG | [Fourniture de panneaux lumineux LED encastrables pour CHP GUERCIF](2026-12-13_238-2026-CHPG_428326.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 13/12/2026 12:00 | 45/DRETLFM/2026 | [Achat de matériel audiovisuel nécessaire au fonctionnement de la DRETL de Fes-Meknes.](2026-12-13_45-DRETLFM-2026_427776.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
 | 13/12/2026 12:00 | 22/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-13_22-2026_427870.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |

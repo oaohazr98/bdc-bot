@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 16:30 | 18/2026 | [Achat de carburant pour des engins de groupement des communes 'ATTAAOUEN' destinés à Collectivité territoriale Bni bouzr](2026-12-13_18-2026_428707.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 14/12/2026 08:30 | 26/PMMP/21/BIS | [Achat de Carburant et lubrifiants au profit de la commune sidi boubker. (Les échantillons doivent être déposés au siège ](2026-12-14_26-PMMP-21-BIS_412803.md) | Commune SIDI BOUBKER | REHAMNA |
 | 14/12/2026 09:00 | 27/2026/CO/PAZ | [ACHAT DE GASOIL.](2026-12-14_27-2026-CO-PAZ_426929.md) | Commune rurale de OUAOULA | AZILAL |
 | 14/12/2026 09:00 | 76/2026/DRSPS-DT | [ACHAT DE GASOIL ET DE LIQUIDE DE REFROIDISSEMENT POUR LES BESOINS DE FONCTIONNEMENT DU GROUPE ÉLECTROGÈNE AU NIVEAU DE L](2026-12-14_76-2026-DRSPS-DT_428263.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
@@ -24,13 +23,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 71/CTAMRI/2026 | [Achat de carburant et lubrifiant pour le fonctionnement du parc auto de la commune Tamri](2026-12-15_71-CTAMRI-2026_425193.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 15/12/2026 12:00 | 16/2026 | [ACHAT DE CARBURANT.](2026-12-15_16-2026_426943.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
+| 15/12/2026 13:30 | 38/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-15_38-TA-BC-2026_429684.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
-## Clôturés (12)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:30 | 18/2026 | [Achat de carburant pour des engins de groupement des communes 'ATTAAOUEN' destinés à Collectivité territoriale Bni bouzr](2026-12-13_18-2026_428707.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 13/12/2026 12:00 | 32/2026 | [Achat du Carburant et lubrifiants](2026-12-13_32-2026_428082.md) | Commune rurale de BOUZEMMOUR | ESSAOUIRA |
 | 12/12/2026 18:05 | 24BC2026 | [Achat de lubrifiants et AdBlue](2026-12-12_24BC2026_427735.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 12/12/2026 16:15 | 00035/2026 | [ACHAT DU GASOIL POUR VÉHICULES ET ENGINS .](2026-12-12_00035-2026_427579.md) | Commune rurale de TAOUNZA | AZILAL |

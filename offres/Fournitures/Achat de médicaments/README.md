@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 15:00 | 24/2026 | [Achat de médicaments pour le Centre de sauvegarde de l’enfance à Témara relevant de la Direction Préfectorale de SKHIRAT](2026-12-13_24-2026_428467.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
-| 13/12/2026 15:30 | 47/2026/CHRG | [Achat de médicaments au profil du CHR Guelmim](2026-12-13_47-2026-CHRG_428301.md) | Centre Hospitalier Régional de Guelmim | MAROC |
-| 13/12/2026 17:00 | 79/2026/drsps-dt | [ACHAT DE SERUM ANTI VIPERIN](2026-12-13_79-2026-drsps-dt_428918.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 06:00 | BC75-2026PLAM2 | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 2](2026-12-14_BC75-2026PLAM2_429051.md) | DIRECTEUR DE LA PRISON LOCALE D'AIT MELLOUL 2 | INEZGANE-AIT MELLOUL |
 | 14/12/2026 07:00 | 03-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_03-2026DRSM_429101.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
 | 14/12/2026 08:00 | 04-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_04-2026DRSM_429141.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
@@ -32,12 +29,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 15/12/2026 08:45 | 40/2026/ITAT/BA | [Achat de produit et médicament vétérinaire pour les animaux de la ferme d'application](2026-12-15_40-2026-ITAT-BA_429095.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
+| 15/12/2026 16:30 | 15/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l’Institut des Techniciens Spécialisées en Agriculture d’Er-Rachidia.](2026-12-15_15-2026-ITSAE_429692.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (21)
+## Clôturés (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | 79/2026/drsps-dt | [ACHAT DE SERUM ANTI VIPERIN](2026-12-13_79-2026-drsps-dt_428918.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
+| 13/12/2026 15:30 | 47/2026/CHRG | [Achat de médicaments au profil du CHR Guelmim](2026-12-13_47-2026-CHRG_428301.md) | Centre Hospitalier Régional de Guelmim | MAROC |
+| 13/12/2026 15:00 | 24/2026 | [Achat de médicaments pour le Centre de sauvegarde de l’enfance à Témara relevant de la Direction Préfectorale de SKHIRAT](2026-12-13_24-2026_428467.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
 | 13/12/2026 12:00 | 98/2026/GST | [Achat De Médicaments Pour Le District Sanitaire De Ouazzane.](2026-12-13_98-2026-GST_427887.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 12/12/2026 18:35 | 71/2026 | [ACHAT DES MÉDICAMENTS POUR LES DIFFÉRENTS SERVICES DU CHP -- BOUARFA.](2026-12-12_71-2026_427758.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 12/12/2026 18:30 | 70/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ DU CHP HASSAN II -- BOUARFA.](2026-12-12_70-2026_427747.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |

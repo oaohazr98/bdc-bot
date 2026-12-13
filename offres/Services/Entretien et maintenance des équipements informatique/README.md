@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 17:00 | BC/TA41/2026 | [Maintenance du matériel informatique au profit de la direction provinciale de l’Equipement, du Transport et de la Logist](2026-12-13_BC-TA41-2026_428810.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 09:00 | 31CT.SB/2026 | [Entretien et réparation courant de matériel informatique, PC portable et imprimante au profit de la commune territoriale](2026-12-14_31CT-SB-2026_427754.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 14/12/2026 09:15 | 35/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_35-2026_427089.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
 | 14/12/2026 10:00 | BC83/2026 | [Entretien et réparation des imprimantes et photocopieurs de la Direction Régionale CNSS Guelmim Oued Noun.](2026-12-14_BC83-2026_425345.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
@@ -27,10 +26,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 
-## Clôturés (14)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | BC/TA41/2026 | [Maintenance du matériel informatique au profit de la direction provinciale de l’Equipement, du Transport et de la Logist](2026-12-13_BC-TA41-2026_428810.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 12/12/2026 12:00 | 22/2026 | [Maintenance du matériel informatique pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-12_22-2026_426497.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
 | 12/12/2026 12:00 | 025/2026/art/Larache | [ENTRETIEN ET RÉPARATION DE MATÉRIEL INFORMATIQUE](2026-12-12_025-2026-art-Larache_426679.md) | DELEGUE DE L'ARTISANAT DE LARACHE | LARACHE |
 | 11/12/2026 17:00 | 60/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-11_60-2026_426535.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (78)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:55 | PMP-TG-66/2026 | [Achat de produit de nettoyage au profit des services de la DPETL de Tanger](2026-12-13_PMP-TG-66-2026_428551.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
-| 13/12/2026 16:00 | 52/206 | [achat de produits d’hygiène destinés aux formations sanitaires La Délégation du Ministère de la Santé et de la Protectio](2026-12-13_52-206_428663.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 13/12/2026 18:30 | 05/2026/BF | [Acquisition de la matière d’œuvre pour les métiers d'employé d'étage et agent de cuisine destiné à la formation au profi](2026-12-13_05-2026-BF_424145.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 13/12/2026 19:00 | 50/2026/PLED2 | [Détergent poudre pour machine à laver marque ARIEL ou équivalent, sac de 5,6,7 kg](2026-12-13_50-2026-PLED2_429022.md) | DIRECTEUR DE LA PRISON LOCALE EDDAKHLA 2 | DAKHLA |
 | 13/12/2026 22:10 | 28/2026 | [Achat de produits d'hygiène et de désinfection pour le compte de la délégation des pêches maritime de Laâyoune.](2026-12-13_28-2026_429145.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
@@ -79,16 +77,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 71/2026 | [achat des produits de nettoyage pour le centre d estivage bouznika plage relevant de la direction provinciale de departe](2026-12-15_71-2026_429618.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 12:00 | 40/jeunesse/2026 | [Achat de détergents et produits de nettoyage pour les établissements relevant de la Direction Provinciale du département](2026-12-15_40-jeunesse-2026_429637.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 15/12/2026 12:30 | 73/2026 | [ACHAT DES PRODUITS D’HYGIENE CORPORELLE POUR LE CENTRE DE SAUVEGARDE DE L'ENFANCE ZIAT RELEVANT DE LA DIRECTION REGIONAL](2026-12-15_73-2026_429622.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 15/12/2026 12:30 | 30/2026 | [ACHAT DE PRODUITS D’ENTRETIEN ET DE NETTOYAGE DESTINES AU PROGRAMME : FORMATION ASSAS ET ADMINISTRATION ASSOCIATIVE ANNÉ](2026-12-15_30-2026_429671.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE BERKANE | BERKANE |
 | 15/12/2026 12:45 | 74/2026 | [ACHAT DE PRODUITS D’ENTRETIEN AU PROFIT DES MAISONS DE JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JE](2026-12-15_74-2026_429624.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 15/12/2026 13:35 | 18/2026 | [ACHAT DE PRODUITS DE NETTOYAGE AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVI](2026-12-15_18-2026_429687.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
+| 15/12/2026 13:50 | 17/2026 | [: ACHAT DE PRODUITS D'HYGIÈNE ET DE DÉSINFECTION AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION ](2026-12-15_17-2026_429691.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
+| 15/12/2026 16:00 | 32/2026 | [Achat de produit D'entretien , de nettoyage et D'hygiène](2026-12-15_32-2026_429725.md) | Commune rurale Sidi Abed | EL JADIDA |
+| 15/12/2026 16:20 | 37/2026 | [Achat de produits nécessaire pour les opérations de nettoyage des locaux de la Direction Régionale de l’Equipement, du T](2026-12-15_37-2026_429737.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
 | 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (54)
+## Clôturés (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 16:00 | 52/206 | [achat de produits d’hygiène destinés aux formations sanitaires La Délégation du Ministère de la Santé et de la Protectio](2026-12-13_52-206_428663.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 13/12/2026 14:55 | PMP-TG-66/2026 | [Achat de produit de nettoyage au profit des services de la DPETL de Tanger](2026-12-13_PMP-TG-66-2026_428551.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 13/12/2026 13:00 | 13/2026 | [Achat de produits d'entretien destinés à la direction provinciale du département de la jeunesse de Taroudant](2026-12-13_13-2026_428162.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS TAROUDANT | TAROUDANNT |
 | 13/12/2026 13:00 | 24/2026 | [achat de produits désinfectants](2026-12-13_24-2026_428314.md) | Commune rurale de OUTERBAT | MIDELT |
 | 13/12/2026 12:00 | 29/2026/AZ | [Achat de produits de nettoyage et d'ygiène pour des Batimants de la Direction Provinciale de l'Équipement, du Transport ](2026-12-13_29-2026-AZ_427780.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |

@@ -2,19 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (110)
+## ⏳ En cours (108)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 14:00 | BC22/IMT/2026 | [Équipe de préparation des repas des élèves de l'Institut des Mines de Touissit](2026-12-13_BC22-IMT-2026_425046.md) | INSTITUT DES MINES DE TOUSSIT | JERADA |
-| 13/12/2026 15:00 | BC-110/2026 | [Réception et restauration au profit de la faculté des sciences juridiques et politiques Béni Mellal](2026-12-13_BC-110-2026_428321.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 13/12/2026 16:00 | 19/2026/DPJCSB | [EVALUATION DES COLONIES DE VACANCES AU NIVEAU DE LA DIRECTION PROVINCIALE DU MINISTERE DELEGUE AUPRES DU MINISTERE DE LA](2026-12-13_19-2026-DPJCSB_428181.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE DE BOULMANE | BOULEMANE |
-| 13/12/2026 16:00 | 50/2026/CHP/FBS | [Frais d’organisation des journées de célébration pour le personnel et les invités du Centre hospitalier provincial Fkih ](2026-12-13_50-2026-CHP-FBS_428737.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
-| 13/12/2026 16:00 | 57/2026/DRSPSRO | [Prestations de restauration de diverses réunions et formation organisées au niveau de la direction régionale de la santé](2026-12-13_57-2026-DRSPSRO_428714.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 13/12/2026 16:00 | 19/2026/INDH | [Restauration et Pause-Café a l’occasion des Réunions des CPDH et CLDH de la Province d’Es-semara.](2026-12-13_19-2026-INDH_428458.md) | GOUVERNEUR DE LA PROVINCE D'ES-SMARA | ES-SEMARA |
-| 13/12/2026 16:00 | DA09/DRSPSRO/2026 | ❌ [Décision d'annulation relative à l'avis d'achat de bon de commande N 53/2026/DRSPSRO ayant pour objet : Prestations de r](2026-12-13_DA09-DRSPSRO-2026_428704.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 13/12/2026 16:30 | BC-112/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-13_BC-112-2026_428738.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 13/12/2026 17:00 | 52/2026/ISPITSRABAT | [Services de restauration pour l’organisation d’une journée de formation prévue le 24 décembre 2026.](2026-12-13_52-2026-ISPITSRABAT_428820.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 13/12/2026 18:00 | 46/2026/DELM/SA/BF | [Restauration des participants au séminaire organisé au profit des participants à la réunion du comité scientifique pour ](2026-12-13_46-2026-DELM-SA-BF_428916.md) | DIRECTEUR DE L'EPIDEMOLOGIE ET DE LUTTE CONTRE LES MALADIES RABAT | MAROC, RABAT |
 | 13/12/2026 18:00 | 67/FNC/2026 | [Hébergement Du 18/12/2026 Au 19/12/2026 de 4 personnes intervenant dans le cadre d'une conférence Hébergement Du 19/12/2](2026-12-13_67-FNC-2026_428281.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 13/12/2026 21:00 | 44/CUC/2026 | [Frais d'organisation pour la participation aux manifestations culturels et sportifs des résidents](2026-12-13_44-CUC-2026_429080.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
@@ -113,14 +104,30 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 33/2026 | [restauration des participants à la rencontre d‘évaluation du programme "vacances et loisirs" 2026 à la maison des jeunes](2026-12-15_33-2026_429630.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 12:00 | 28/2026 | [ORGANISATION D’UNE RECEPTION (PAUSE CAFE - BUFFET -) A L’OCCASION DE LA CLÔTURE DU PROGRAMME : ASSASS ET L’ADMINISTRATIO](2026-12-15_28-2026_429629.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
 | 15/12/2026 12:15 | 08//DPJY/2026 | [COMPLEMENT DE RESTAURATION COLLECTIVE POUR L’ORGANISATION DE LA FORMATION « ADMINISTRATION ASSOCIATIVE » AUX PROFITS DES](2026-12-15_08-DPJY-2026_429665.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
+| 15/12/2026 12:35 | 15-2026 | [Organisation d’une prestation de pause-café à l’occasion d’une rencontre avec les cadres associatifs de la province de K](2026-12-15_15-2026_429672.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE et SPORTS A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 15/12/2026 12:45 | 31/2026 | [Pause café pour les visiteurs et personnels de la Délégation des Pêches Maritimes de Laâyoune.](2026-12-15_31-2026_429674.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 14:00 | 18/EXP/2026 | [PRESTATION DE RESTAURATION AU PROFIT DES PARTICIPANTS ET ENCADRANTS CHARGES DU DEROU-LEMENT DES EXAMENS ORALES DE RECRUT](2026-12-15_18-EXP-2026_429312.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BEN MSIK | CASABLANCA |
+| 15/12/2026 15:00 | BC24/2026 | [L’équipe de préparation des repas des élèves de l'IMT](2026-12-15_BC24-2026_429717.md) | INSTITUT DES MINES DE TOUSSIT | OUJDA-ANGAD |
+| 15/12/2026 15:00 | 34/2026 | [La restauration au profit des participants aux reunions organisees par le Direction Regionale de L equipement du Transpo](2026-12-15_34-2026_429711.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
+| 15/12/2026 15:00 | 49/DPJK/2026 | [Frais d'organisation de séminaires et de manifestations pour le compte de la circonscription judiciaire de la Cour d'App](2026-12-15_49-DPJK-2026_429701.md) | SOUS DIRECTEUR REGIONAL DE LA COURS D'APPEL DE KHOURIBGA | KHOURIBGA |
+| 15/12/2026 15:30 | BC.NU.15.NKOB.2026 | [PRESTATIONS HÉBERGEMENT, RESTAURATION ET DE RÉCEPTION](2026-12-15_BC-NU-15-NKOB-2026_429716.md) | Commune rurale de N'KOB | ZAGORA |
 | 16/12/2026 10:00 | 141/2026/FSO | [Réservation de chambres singles pour la Faculté des Sciences d'Oujda](2026-12-16_141-2026-FSO_428061.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 16/12/2026 10:00 | 11bis/2026/CT/Ti | [Accueil, hébergement et restauration pour la CT Tiffert n'Ait Hamza.](2026-12-16_11bis-2026-CT-Ti_429722.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 16/12/2026 11:00 | 25/2026 | [Restauration et réception à la commune de Bitit .](2026-12-16_25-2026_427268.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (85)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | 52/2026/ISPITSRABAT | [Services de restauration pour l’organisation d’une journée de formation prévue le 24 décembre 2026.](2026-12-13_52-2026-ISPITSRABAT_428820.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 13/12/2026 16:30 | BC-112/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-13_BC-112-2026_428738.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 13/12/2026 16:00 | 19/2026/DPJCSB | [EVALUATION DES COLONIES DE VACANCES AU NIVEAU DE LA DIRECTION PROVINCIALE DU MINISTERE DELEGUE AUPRES DU MINISTERE DE LA](2026-12-13_19-2026-DPJCSB_428181.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE DE BOULMANE | BOULEMANE |
+| 13/12/2026 16:00 | 50/2026/CHP/FBS | [Frais d’organisation des journées de célébration pour le personnel et les invités du Centre hospitalier provincial Fkih ](2026-12-13_50-2026-CHP-FBS_428737.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
+| 13/12/2026 16:00 | 57/2026/DRSPSRO | [Prestations de restauration de diverses réunions et formation organisées au niveau de la direction régionale de la santé](2026-12-13_57-2026-DRSPSRO_428714.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 13/12/2026 16:00 | 19/2026/INDH | [Restauration et Pause-Café a l’occasion des Réunions des CPDH et CLDH de la Province d’Es-semara.](2026-12-13_19-2026-INDH_428458.md) | GOUVERNEUR DE LA PROVINCE D'ES-SMARA | ES-SEMARA |
+| 13/12/2026 16:00 | DA09/DRSPSRO/2026 | ❌ [Décision d'annulation relative à l'avis d'achat de bon de commande N 53/2026/DRSPSRO ayant pour objet : Prestations de r](2026-12-13_DA09-DRSPSRO-2026_428704.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 13/12/2026 15:00 | BC-110/2026 | [Réception et restauration au profit de la faculté des sciences juridiques et politiques Béni Mellal](2026-12-13_BC-110-2026_428321.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 13/12/2026 14:00 | BC22/IMT/2026 | [Équipe de préparation des repas des élèves de l'Institut des Mines de Touissit](2026-12-13_BC22-IMT-2026_425046.md) | INSTITUT DES MINES DE TOUSSIT | JERADA |
 | 13/12/2026 13:00 | 65/2026 | [PRESTATION DE RESTAURATION COLLECTIVE AU SEIN DE PROGRAMME « REFNFORCEMENT DES COMPETENCES » ORGANISE PAR LA DIRECTION D](2026-12-13_65-2026_428312.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 13/12/2026 13:00 | 69/2026 | [HEBERGEMENT ET RESTAURATION DESTINE A L ORGANISATION DES CONFERENCES, DE FORMATION ,DE SUPERVISION ET DES ACTIVITES DU P](2026-12-13_69-2026_428249.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 13/12/2026 13:00 | 67/26 | [Organisation d'une réception à l'occasion de la journée mondiale pour l'élimination de la violence à l'égard des femmes](2026-12-13_67-26_428244.md) | Délégation Provinciale de RHAMNA | REHAMNA |

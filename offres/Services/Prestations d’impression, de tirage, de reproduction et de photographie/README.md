@@ -2,16 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (65)
+## ⏳ En cours (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 13:30 | 82/2026 | [Fourniture et impression d’agendas journalier A5 datés 2027 pour le compte de la Faculté des Sciences de Tétouan.](2026-12-13_82-2026_428357.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 13/12/2026 15:00 | 12/DPMNADOR/2026 | [Impression d'imprimés et documents techniques pour le compte de la Délégation des pêches Maritimes de Nador](2026-12-13_12-DPMNADOR-2026_428544.md) | DELEGUE REGIONAL DES AFFAIRES MARITIMES NADOR | NADOR |
-| 13/12/2026 15:00 | 11/12/FNC/2026 | [frais d'impression pour le compte de la Faculte des sciences agadir ((congrés international sur les géosiences)](2026-12-13_11-12-FNC-2026_428529.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 13/12/2026 17:00 | 06/2026 | [Impression, conception, fourniture et installation d'une enseigne institutionnelle pour le compte du Service de la Forma](2026-12-13_06-2026_428934.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
-| 13/12/2026 17:00 | 18/DRFPO/2026 | [Impression et personnalisation de coffrets et d’agendas pour le compte de la Délégation Régionale de la Formation Profes](2026-12-13_18-DRFPO-2026_428933.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
-| 13/12/2026 17:00 | 20/2026 | [Frais d'impression pour le compte du Service de la Formation Professionnelle de Béni Mellal](2026-12-13_20-2026_428930.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
 | 13/12/2026 20:00 | 93/2026/DMSPSG | [MPRESSION DES IMPRIMES STANDARDS POUR L’APPUI AUX MISSIONS DES PROGRAMMES DE SANTE AU PROFIT DE SRES ET DE LA COMMISSION](2026-12-13_93-2026-DMSPSG_429032.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 14/12/2026 08:00 | 044/2026 | [Prestation d’impression des supports de communication pour différents colloques et séminaires organisés par les départem](2026-12-14_044-2026_428826.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 08:00 | 043/2026 | [Prestation d’impression des feuilles d’examen pour la faculté des lettres et des sciences humaines Ain Chock de Casablan](2026-12-14_043-2026_428757.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
@@ -68,14 +62,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 57/2026 | [Conception et impression d’ouvrages](2026-12-15_57-2026_424937.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 | 15/12/2026 12:00 | 12/2026/DRANEF-BMK | [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-15_12-2026-DRANEF-BMK_428520.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 15/12/2026 12:00 | 12/2026/DRANEFBMK | ❌ [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-15_12-2026-DRANEFBMK_429266.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 15/12/2026 13:30 | 52/CRO-DOE/2026 | [Impression et Conception des ouvrages du projet « TASSDID TABLIGH » au profit des Conseils des oulémas de la région Dakh](2026-12-15_52-CRO-DOE-2026_429602.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 15/12/2026 14:00 | 12/DR-CASABLANCA/2026 | [Impression des diplômes attribués aux lauréats des CEF relevant de la Direction Régionale de l’Entraide Nationale de Cas](2026-12-15_12-DR-CASABLANCA-2026_428453.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (38)
+## Clôturés (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | 06/2026 | [Impression, conception, fourniture et installation d'une enseigne institutionnelle pour le compte du Service de la Forma](2026-12-13_06-2026_428934.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
+| 13/12/2026 17:00 | 18/DRFPO/2026 | [Impression et personnalisation de coffrets et d’agendas pour le compte de la Délégation Régionale de la Formation Profes](2026-12-13_18-DRFPO-2026_428933.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
+| 13/12/2026 17:00 | 20/2026 | [Frais d'impression pour le compte du Service de la Formation Professionnelle de Béni Mellal](2026-12-13_20-2026_428930.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
+| 13/12/2026 15:00 | 12/DPMNADOR/2026 | [Impression d'imprimés et documents techniques pour le compte de la Délégation des pêches Maritimes de Nador](2026-12-13_12-DPMNADOR-2026_428544.md) | DELEGUE REGIONAL DES AFFAIRES MARITIMES NADOR | NADOR |
+| 13/12/2026 15:00 | 11/12/FNC/2026 | [frais d'impression pour le compte de la Faculte des sciences agadir ((congrés international sur les géosiences)](2026-12-13_11-12-FNC-2026_428529.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 13/12/2026 13:30 | 82/2026 | [Fourniture et impression d’agendas journalier A5 datés 2027 pour le compte de la Faculté des Sciences de Tétouan.](2026-12-13_82-2026_428357.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 13/12/2026 12:30 | 37/2026/CMCDAK | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-13_37-2026-CMCDAK_427330.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 13/12/2026 12:00 | 11/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-13_11-2026_427873.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 13/12/2026 12:00 | 17/DPAS/2026 | [Conception et impression des calendriers au profit de la Direction Provinciale de l’artisanat de Sale](2026-12-13_17-DPAS-2026_427857.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |

@@ -6,10 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 15:00 | 48/2026 | [ACHAT DES TUYAUX ET ACCESSOIRES POUR L’ADDUCTION EN EAU POTABLE AU PROFIT DE LA COMMUNE DE SIROUA PROVINCE OUARZAZATE.](2026-12-13_48-2026_427795.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 13/12/2026 15:00 | 239/2026/CHPG | [fourniture de 3 portes en aluminium (menuiserie) pour CHP GUERCIF](2026-12-13_239-2026-CHPG_428416.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 13/12/2026 15:00 | 11/2026 | [Achat d'articles sanitaires et de plomberie](2026-12-13_11-2026_425494.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
-| 13/12/2026 15:30 | 39/2026/CMCDAK | ❌ [Acquisition de MO&PO destinée à la formation (Pôle Pêche ) au profit de la Cité des Métiers et des compétences (CMC DAKH](2026-12-13_39-2026-CMCDAK_428595.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 13/12/2026 18:00 | 77/2026 | [Achat des clés de serrures de prison pour les portes blindées de La Prison Locale d’Azrou](2026-12-13_77-2026_427933.md) | DIRECTEUR DE LA PRISON LOCALE AZROU | IFRANE |
 | 13/12/2026 18:00 | 65/2026 | [Achat des produits d’électricité.](2026-12-13_65-2026_428649.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
 | 13/12/2026 18:00 | 64/2026 | [Achat des produits de peinture.](2026-12-13_64-2026_428599.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
@@ -123,6 +119,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 64/2026/CM | [Achat de petit outillages destinés pour peinture à la Commune de Missour Province de Boulemane.](2026-12-15_64-2026-CM_429414.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 15/12/2026 13:00 | 048/2026 | [Achat d’articles de quincaillerie et de droguerie pour les travaux d’atelier au profit de la Cité de l’Innovation et du ](2026-12-15_048-2026_429558.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 14:00 | 27/2026 | [ACHAT DU MATERIEL D'ENTRETIEN DES POINTS D'EAU.](2026-12-15_27-2026_429155.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
+| 15/12/2026 16:00 | 24/2026/ITAT/EC | [Achat de Fournitures pour les ateliers](2026-12-15_24-2026-ITAT-EC_429699.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
+| 15/12/2026 16:15 | 20/2026 | [ACHAT DE D'OUTILLAGE AU PROFIT L’UNITE DE LA MAINTENANCE BIOMEDICALE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE E](2026-12-15_20-2026_429735.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
+| 15/12/2026 16:30 | 18/2026/ITSAE | [Achat de fourniture de quincaillerie au profit de l’Institut des Techniciens Spécialisées en Agriculture d’Er-Rachidia.](2026-12-15_18-2026-ITSAE_429702.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 16:30 | 12/2026/ITSAE | [Achat d article de plomberie sanitaire pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_12-2026-ITSAE_429676.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 16/12/2026 11:30 | 26JZN0079 | [ACHAT DE FOURNITURES ELECTRIQUES](2026-12-16_26JZN0079_428816.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 16/12/2026 12:00 | 91/FE/2026 | [Fourniture et pose de projecteurs solaires LED au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-](2026-12-16_91-FE-2026_428642.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 83/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-16_83-FE-2026_428477.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
@@ -132,10 +132,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 07/2026 | [Achat de tube U-PVC et de moteurs des pompes immergées pour l'entretien des points d'eau.](2026-12-17_07-2026_429165.md) | Commune ERRAFIAYA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
 
-## Clôturés (86)
+## Clôturés (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 15:30 | 39/2026/CMCDAK | ❌ [Acquisition de MO&PO destinée à la formation (Pôle Pêche ) au profit de la Cité des Métiers et des compétences (CMC DAKH](2026-12-13_39-2026-CMCDAK_428595.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
+| 13/12/2026 15:00 | 48/2026 | [ACHAT DES TUYAUX ET ACCESSOIRES POUR L’ADDUCTION EN EAU POTABLE AU PROFIT DE LA COMMUNE DE SIROUA PROVINCE OUARZAZATE.](2026-12-13_48-2026_427795.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 13/12/2026 15:00 | 239/2026/CHPG | [fourniture de 3 portes en aluminium (menuiserie) pour CHP GUERCIF](2026-12-13_239-2026-CHPG_428416.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 13/12/2026 15:00 | 11/2026 | [Achat d'articles sanitaires et de plomberie](2026-12-13_11-2026_425494.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 13/12/2026 13:00 | 99/2026/IMM | [ACHAT D'ARTICLES DE DROGUERIE POUR L'INSTITUT DES MINES DE MARRAKECH](2026-12-13_99-2026-IMM_428215.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 | 13/12/2026 12:00 | 37/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AFOULKI DOUAR TAMALOUKT](2026-12-13_37-2026_427871.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 13/12/2026 12:00 | 214/2026 | [Fournitures Eléctriques](2026-12-13_214-2026_428102.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |

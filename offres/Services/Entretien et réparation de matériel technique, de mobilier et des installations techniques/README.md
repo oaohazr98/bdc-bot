@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 17:00 | 04/2026BF | [Prestation d'entretien, réparation et maintenance des équipements et matériels au profit du Complexe de Formation Profes](2026-12-13_04-2026BF_428899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MIRLEFT | SIDI IFNI |
 | 14/12/2026 08:00 | 60/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU GROUPE ÉLECTROGÈNE DE LA PRISON LOCALE DE TIFLET 02](2026-12-14_60-PLT02-2026_426755.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 14/12/2026 08:00 | 36/2026/INRH/CRDAKHLA | [Entretien et nettoyage de la bouée océanographique installée dans la baie de Dakhla avant son transfert à la ferme pisci](2026-12-14_36-2026-INRH-CRDAKHLA_428220.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
 | 14/12/2026 09:00 | 25/2026 | [Entretien et réparation du respirateur installé au bloc opératoire de l’hôpital Ben m’sick relevant du district sanitair](2026-12-14_25-2026_427481.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
@@ -55,10 +54,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 
-## Clôturés (31)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:00 | 04/2026BF | [Prestation d'entretien, réparation et maintenance des équipements et matériels au profit du Complexe de Formation Profes](2026-12-13_04-2026BF_428899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MIRLEFT | SIDI IFNI |
 | 13/12/2026 13:00 | 84/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-13_84-2026_428255.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 12/12/2026 22:00 | 102/2026 | [Maintenance et remise en état de fonctionnement du groupe électrogène de 20 kVA.](2026-12-12_102-2026_427803.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 16:30 | 80/2026 | [Maintenance des postes électriques de la Cité Universitaire Amérchiche et son annexe. - NB : Le bon de commande n’est at](2026-12-12_80-2026_427561.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 64/2026 | [Analyse physico-chimique du sol pour les travaux de recherche du projet : PRIMA : Agroforesteam 1ère tranche à la FST de](2026-12-14_64-2026_428347.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 14/12/2026 13:00 | 20/2026/DRANEF-TTA | [L’étude et le contrôle de la conformité des substrats d’élevage des plants forestiers produits au niveau des pépinières,](2026-12-14_20-2026-DRANEF-TTA_428292.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | TANGER-ASSILAH, LARACHE |
 | 14/12/2026 16:00 | 162/2026/IAV | [Prestation d’analyses de sol dans le cadre du projet MCRDV](2026-12-14_162-2026-IAV_428433.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 15/12/2026 13:30 | 41/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux d’entretien par la réalisation d’un revêtement bic](2026-12-15_41-2026_429675.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 
 ## Clôturés (3)
 
