@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (59)
+## ⏳ En cours (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
+| 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 16/12/2026 12:00 | 40/2026 | [ENTRETIEN DES CIMETIERES DE LA COMMUNE ( ANOUAL , LAKSIRAT ET BOUTIJJOUT) ET FOURNITURE DES PIERES TOMBALES](2026-12-16_40-2026_428971.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 16/12/2026 12:15 | 37/26 | [Aménagement et Entretien de route à la commune de Bni Harchen y compris ouvrages d'art](2026-12-16_37-26_426455.md) | Commune rurale de BNI HARCHEN | TETOUAN |
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |

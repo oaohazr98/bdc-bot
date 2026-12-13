@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 18:30 | 06/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière de Restauration destiné à la formation au profit de](2026-12-13_06-2026-BF_424963.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 14/12/2026 08:30 | 66/2026/INRH/CSVTPM | [Achat de petit outillage pour LCQ-Qualipole Drarga/INRH/Agadir](2026-12-14_66-2026-INRH-CSVTPM_427370.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
 | 14/12/2026 08:30 | 67/2026/INRH/CSVTPM | [Achat de consommable et de petit outillage pour LCQ-Qualipole Drarga/INRH/Agadir](2026-12-14_67-2026-INRH-CSVTPM_427418.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
 | 14/12/2026 09:00 | 46/FPK/2026 | [Achat de Petit outillage.](2026-12-14_46-FPK-2026_427833.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
@@ -31,10 +30,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:15 | 96/2026/LOARC | [Achat de verrerie de laboratoire (Montage dithiocarbamates).](2026-12-15_96-2026-LOARC_427564.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 15/12/2026 10:30 | 97/2026/LOARC | [Achat de verrerie de laboratoire (Lampes pour détecteurs et spectromètre UV-VIS)](2026-12-15_97-2026-LOARC_427695.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 
-## Clôturés (13)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 18:30 | 06/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière de Restauration destiné à la formation au profit de](2026-12-13_06-2026-BF_424963.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 13/12/2026 14:00 | 83/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-13_83-2026_428459.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 12/12/2026 16:30 | BC-220-ISSS-2026 | [Achat de petit outillage technique dans le cadre du projet « Conception d’un système embarqué intelligent pour la classi](2026-12-12_BC-220-ISSS-2026_426513.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 12/12/2026 14:15 | 23/2026 | [Achat de petit outillage](2026-12-12_23-2026_426670.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |

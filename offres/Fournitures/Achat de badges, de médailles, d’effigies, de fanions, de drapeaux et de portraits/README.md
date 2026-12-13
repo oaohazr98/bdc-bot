@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 17/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-15_17-2026_426965.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 12:00 | 13/26 | [Achat de drapeaux marocains du bureau](2026-12-15_13-26_428077.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 | 15/12/2026 12:20 | BC/TA53/2026 | [Achat de drapeaux officiels et de banderoles pour la DPETL de Taroudant.](2026-12-15_BC-TA53-2026_429664.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
+| 15/12/2026 18:00 | 23/2026 | [ACHAT MATERIEL DE DECORATION ET DE PAVOISEMENT](2026-12-15_23-2026_429759.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 16/12/2026 11:00 | 12/2026 | [ACQUISITION DE DALOTS ET DES CAHPITAEAUX POUR LES FETES NATIONALES](2026-12-16_12-2026_428691.md) | Commune urbaine de BIOUGRA | CHTOUKA-AIT BAHA |
 | 16/12/2026 12:00 | 19/2026 | [Achat des Drapeaux](2026-12-16_19-2026_426944.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 16/12/2026 12:00 | 88/PO/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI](2026-12-16_88-PO-2026_428582.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |

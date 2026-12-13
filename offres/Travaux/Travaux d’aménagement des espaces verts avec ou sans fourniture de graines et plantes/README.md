@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 23:00 | 60/2026 | [travaux d’aménagement de l’espace vert du Centre d’Accueil de Guelmim, comprenant la fourniture et la plantation de gazo](2026-12-14_60-2026_429596.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 15/12/2026 10:00 | 26/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-15_26-ENSSUP-2026_428579.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 15/12/2026 16:00 | 43/2026 | [travaux d’aménagement et d’entretien des espaces verts de la maison de jeunes Rahal Meskini –province de Kenitra.](2026-12-15_43-2026_429712.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
+| 15/12/2026 18:00 | 43/2026 | [TRAVAUX D’ AMÉNAGEMENT DES ESPACES VERTS DE BÂTIMENTS ADMINISTRATIFS (ANNEXE DE LA COMMUNE ) .A LA COMMUNE D’IOUNANE, PR](2026-12-15_43-2026_429753.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 

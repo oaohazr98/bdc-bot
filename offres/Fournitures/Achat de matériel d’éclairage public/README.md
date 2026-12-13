@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 61/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC](2026-12-15_61-2026_417664.md) | Commune AL HAOUAFATE | SIDI KACEM |
 | 16/12/2026 11:00 | 26/2026 | [Achat de matériel d'entretien de l’éclairage public](2026-12-16_26-2026_429255.md) | Collectivité territoriale de SIDI ALLAL TAZI | KENITRA |
 | 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
+| 16/12/2026 16:00 | 35/2026 | [Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public](2026-12-16_35-2026_429785.md) | Collectivité Territoriale de RISSANA JANOUBIA | LARACHE |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
 
 ## Clôturés (15)

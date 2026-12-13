@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (53)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 17:30 | 80/2026 | [Achat de matériaux de construction pour la DPEE de Meknès](2026-12-13_80-2026_428978.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 13/12/2026 20:30 | 99/2026/BG/PACA | [Achat de matériaux de construction pour entretien bâtiments administratifs.](2026-12-13_99-2026-BG-PACA_429052.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 14/12/2026 08:30 | 75/2026 | [Achat des produits des carrières destinés à l’aménagement des différentes pistes dans les Communes suivantes : -Pistes T](2026-12-14_75-2026_428871.md) | Province de SEFROU | SEFROU |
 | 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
@@ -60,10 +58,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 
-## Clôturés (36)
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 20:30 | 99/2026/BG/PACA | [Achat de matériaux de construction pour entretien bâtiments administratifs.](2026-12-13_99-2026-BG-PACA_429052.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 13/12/2026 17:30 | 80/2026 | [Achat de matériaux de construction pour la DPEE de Meknès](2026-12-13_80-2026_428978.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 16:34 | 107/2026 | [Achat de verre.](2026-12-13_107-2026_426777.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 13/12/2026 16:30 | BC/58/2026/CH | [Acquisition de la chaux et du plâtre nécessaires à l'entretien routier du réseau relevant de la DPETL de Chefchaouen, Pr](2026-12-13_BC-58-2026-CH_428860.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |

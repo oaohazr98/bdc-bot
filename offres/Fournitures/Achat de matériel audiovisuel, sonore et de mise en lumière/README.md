@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 20:00 | 21/DPAK/2026 | [Achat TV smart au profit de l'annexe de la direction provinciale de l'artisanat de khémisset](2026-12-13_21-DPAK-2026_429078.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
 | 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 09:00 | 102/2026 | [Acquisition de matériel audio-visuel](2026-12-14_102-2026_428647.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -52,12 +51,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 56/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-15_56-2026_429412.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 15/12/2026 15:00 | 62/2026 | [Acquisition de matériel audiovisuel au profit de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued No](2026-12-15_62-2026_429662.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
+| 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (47)
+## Clôturés (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 20:00 | 21/DPAK/2026 | [Achat TV smart au profit de l'annexe de la direction provinciale de l'artisanat de khémisset](2026-12-13_21-DPAK-2026_429078.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
 | 13/12/2026 16:30 | 82/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-13_82-BG-2026_428854.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
 | 13/12/2026 16:00 | 37/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat;](2026-12-13_37-2026_418561.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 13/12/2026 16:00 | 20-2026 | [Achat de materiels audio visuels pour les maisons des jeunes relevant de la direction préfectorale de la jeunesse Ain Se](2026-12-13_20-2026_428209.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |

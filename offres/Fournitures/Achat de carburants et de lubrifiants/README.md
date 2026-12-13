@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
 | 15/12/2026 13:30 | 38/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-15_38-TA-BC-2026_429684.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
+| 16/12/2026 16:00 | 80/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-16_80-2026_429723.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
 ## Clôturés (13)

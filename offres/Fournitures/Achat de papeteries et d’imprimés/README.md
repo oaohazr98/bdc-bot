@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 17:40 | 20/2026 | [Achat de fourniture de bureau, papeterie.](2026-12-13_20-2026_428984.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL,DE L'URBANISME ,DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A TATA | TATA |
 | 14/12/2026 08:00 | 045/2026 | [Achat de papeterie au profit de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-14_045-2026_428849.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 09:00 | 71/2026 | [Achat des imprimés et documents au profit de la prison locale Bourkaiz](2026-12-14_71-2026_427221.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 14/12/2026 09:00 | 49/2026 | [Achat de fiches de suivi de prise en charge psychomotrice et orthophonique destinées à l’Hôpital des Spécialités Bougafe](2026-12-14_49-2026_427186.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
@@ -37,10 +36,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 
-## Clôturés (21)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:40 | 20/2026 | [Achat de fourniture de bureau, papeterie.](2026-12-13_20-2026_428984.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL,DE L'URBANISME ,DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A TATA | TATA |
 | 13/12/2026 17:00 | 106/2026 | [Achat fourniture des papeterie](2026-12-13_106-2026_428651.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 13/12/2026 14:40 | 17/2026 | [Achat de rame de papier au profit de la C.T. Bni Bouzra au titre de l'Exercice 2026](2026-12-13_17-2026_428474.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 12/12/2026 17:30 | 19/2026 | [Achat de fourniture de bureau, papeterie et imprimé](2026-12-12_19-2026_427696.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL,DE L'URBANISME ,DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A TATA | TATA |

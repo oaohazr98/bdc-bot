@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
 | 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
+| 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
 
 ## Clôturés (8)
 

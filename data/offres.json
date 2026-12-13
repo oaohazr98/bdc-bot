@@ -455922,5 +455922,2503 @@
   ],
   "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-15_15-fsan-26BF_427387.md",
   "ajoute_le": "13/12/2026 17:24"
+ },
+ "429785": {
+  "id": 429785,
+  "ref": "35/2026",
+  "objet": "Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public",
+  "acheteur": "Collectivité Territoriale de RISSANA JANOUBIA",
+  "lieu": "LARACHE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel d’éclairage public",
+  "mise_en_ligne": "13/12/2026 20:15",
+  "date_limite": "16/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429785",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Fourniture et pose de Luminaires pour poteaux de l’éclairage public au sein des douars de la Commune. LED Street Lamp Technical Data Code LD-150 Tension AC85-265V de 150 Watt y compris accessoires de connexion : Connecteur CPA 70 CBS/C170-(16-70)(4-25), Supports métalliques et accessoires de fixations et câblages",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Fourniture et pose d’un (01) Coffret EP (IP55 minimum, IK08, platine, borniers, porte à clé) équipé de : Contacteur (25, 40, 63 ou 100 A, bobine 230 V, 3P ou 4P), Interrupteur crépusculaire + cellule 230v, Commutateur (Auto-0-Manuel et voyants), Borniers, rail DIN, cables et accessoires. Et ses éléments de protection ; Coupe-circuit à fusible (sectionneur porte-fusible), Fusible cartouche gG, Sectionneur / interrupteur général, Disjoncteur divisionnaire, Disjoncteur ou interrupteur différentiel et Porte-fusible de candélabre.",
+    "specs": "-",
+    "Unité de mesure": "Forfait",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Unite Quantite Garanties No Designation de mesure exigees Fourniture et pose de Luminaires pour poteaux de I'éclairage public au sein des douars de la Commune.",
+   "Lieu d’execution: Douars de la Commune Rissana Janoubia.",
+   "Delai d'execution: 15 jours apres notification du visa dengagement du bon de commande a I'attributaire.",
+   "Les plis des concurrents sont deposes: par voie electronique dans le portail des marches publics accessible a Iadresse:www.marchespublics.goy.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 35.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429785/57517169"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel d’éclairage public/2026-12-16_35-2026_429785.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429784": {
+  "id": 429784,
+  "ref": "25/2026",
+  "objet": "ACHAT D'HABILLEMENTS DESTINES AUX DIFFERENTES FORMATIONS SANITAIRES",
+  "acheteur": "DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB",
+  "categorie": "Fournitures",
+  "nature": "Achat d’habillement",
+  "mise_en_ligne": "13/12/2026 20:11",
+  "date_limite": "15/12/2026 20:20",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429784",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "BLOUSE POUR PERSONNEL SOIGNANT",
+    "specs": "BLOUSE POUR PERSONNEL SOIGNANT AVEC LOGO DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE EN BLEU (Taille :XXL=20+XL=20+M=30+S=30",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delaid’execution:01jour(l'execution dela prestationprendraeffet apresvisaetnotificationduBon decommande) Dateetheurelimitesdereceptiondesdevisdesconcurrents:15/12/2026a20heures20minutes Les plis desconcurrents sont deposesparvoieelectronique dans leportail desmarchespublics accessible a1'adresse:",
+   "Garanties exigees L'attributairedupresentbondecommandeest tenudeproduirelesechantillonsselonlesspecificationsdemandeespour tous lesarticlesaubureaudumaterieldelaDelegationduMinisteredelaSanteetdelaProtectionSocialeOuedEddahaba Dakhla,siseaAvenueElWalaa,B.P294-Dakhla,avantlecommencement delalivraison",
+   "La livraisondevraetreglobale etcomplete,aucunelivraisonpartiellene sera acceptee."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis_BDC_25_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429784/57517029"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’habillement/2026-12-15_25-2026_429784.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429779": {
+  "id": 429779,
+  "ref": "24/2026",
+  "objet": "ACHAT D’APPAREILLAGE POUR L’AIDE SOCIALE A L'ENFANCE",
+  "acheteur": "DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de correction de la vue et articles pour personnes à besoins spécifiques",
+  "mise_en_ligne": "13/12/2026 19:53",
+  "date_limite": "15/12/2026 20:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429779",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "FAUTEUIL ROULANT ENFANT",
+    "specs": "FAUTEUIL ROULANT ENFANT",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "BEQUILLE ENFANT",
+    "specs": "BEQUILLE ENFANT",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "PAIRE DE CANNE ENFANT",
+    "specs": "PAIRE DE CANNE ENFANT",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delai d’execution:01jour(l'executiondelaprestationprendra effet apresvisaet notificationduBonde commande) Date et heurelimites dereception des devis desconcurrents:15/12/2026a20heures00minutes Les plis des concurrents sont deposes par voie electronique dansle portail desmarches publics accessible a 1'adresse:",
+   "Garanties exigees Lattributairedupresentbonde commande est tenudeproduirelesechantillonsselonlesspecificationsdemandeespour tous les articlesaubureaudumateriel delaDelegationduMinisteredelaSanteetdelaProtectionSocialeOuedEddahaba Dakhla,siseaAvenueEIWalaa,B.P294-Dakhla,avantlecommencement delalivraison",
+   "La livraisondevra etreglobale et complete,aucune livraisonpartielleneseraacceptee."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis_BDC_24_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429779/57516206"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de correction de la vue et articles pour personnes à besoins spécifiques/2026-12-15_24-2026_429779.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429778": {
+  "id": 429778,
+  "ref": "2026/DP/13",
+  "objet": "Recharge, Entretien et Vérification des extincteurs",
+  "acheteur": "INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION",
+  "lieu": "RABAT",
+  "categorie": "Services",
+  "nature": "Prestations de remise en état et de recharge des extincteurs",
+  "mise_en_ligne": "13/12/2026 19:51",
+  "date_limite": "15/12/2026 20:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429778",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Recharge, Entretien et Vérification des extincteurs à poudre ABC de type 06 Kg, dans les bâtiments de l'IERA",
+    "specs": "Recharge, Entretien et Vérification des extincteurs à poudre ABC de type 06 Kg, dans les bâtiments de l'IERA",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Recharge, Entretien et Vérification des extincteurs à poudre ABC de type 09 Kg, dans les bâtiments de l'IERA",
+    "specs": "Recharge, Entretien et Vérification des extincteurs à poudre ABC de type 09 Kg, dans les bâtiments de l'IERA",
+    "Unité de mesure": "U",
+    "Quantité": "11",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations de remise en état et de recharge des extincteurs/2026-12-15_2026-DP-13_429778.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429777": {
+  "id": 429777,
+  "ref": "66/2026",
+  "objet": "ACHAT DE MATERIEL INFORMATIQUE POUR LES ÉTABLISSEMENTS DE JEUNESSE RELEVANT DE LA DIRECTION RÉGIONALE DE GUELMIM-OUED NOUN.",
+  "acheteur": "DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN",
+  "lieu": "GUELMIM",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "13/12/2026 19:36",
+  "date_limite": "15/12/2026 20:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429777",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "LENOVO IDEACENTRE AIO 27IRH9",
+    "specs": "• Écran : 27 pouces, technologie IPS, résolution Full HD (1920 × 1080), antireflet, luminosité de 300 cd/m² minimum. • Processeur : Intel Core i5-13420H de 13ème génération ou supérieur, ou équivalent. • Mémoire vive (RAM) : 16 Go DDR5 minimum, extensible jusqu'à 32 Go. • Stockage : SSD NVMe M.2 de 512 Go minimum. • Carte graphique : Intel UHD Graphics intégrée ou équivalent. • Caméra : Webcam intégrée de 5 mégapixels minimum. • Audio : Haut-parleurs stéréo intégrés et microphones intégrés. • Connectivité sans fil : Wi-Fi 6 et Bluetooth. • Connectique : Ports USB-A, USB-C, HDMI entrée/sortie, Ethernet RJ45 et prise audio combinée. • Réseau : Carte réseau Ethernet Gigabit. • Système d'exploitation : Windows 11 Professionnel 64 bits, licence originale. • Accessoires : Clavier et souris fournis avec l'ordinateur. • Alimentation : Adaptateur secteur compatible avec une alimentation 220–240 V, 50/60 Hz. • État : Matériel neuf, livré dans son emballage d'origine avec tous ses accessoires et pilotes. • Garantie : Minimum un an.",
+    "Unité de mesure": "U",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   " État : Matériel neuf, livré dans son emballage d'origine avec tous ses accessoires et pilotes.",
+   " Garantie : Minimum un an.",
+   "Montant total HT Montant TVA Montant Total TTC ",
+   "La date et l'heure limitée de réception des devis des concurrents : 15/12/2026 à 20H00  Lieu de D’exécution : DR GUELMIM OUED NOUN ",
+   "Délai de L’exécution : 07 Jours à Compter du Jour de l’Attribution de ce Bon.",
+   "Les plis des concurrents doivent être déposés par voie électronique dans le portail des marchés publics accessible à l’adresse : www.marchespublics.gov.ma N.B : Dépôt de l’échantillon :",
+   "Le concurrent est tenu de déposer un échantillon de l’article demandé auprès de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued Noun, sise à l’Avenue de France, Oasis Sportif – Guelmim, et ce, au plus tard à la date et à l’heure fixées pour l’ouverture des plis."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis Achat Informatique-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429777/57515244"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-15_66-2026_429777.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429776": {
+  "id": 429776,
+  "ref": "23/2026",
+  "objet": "ACHAT DES ARTICLES CONCERNANT LES PERSONNES A BESOINS SPECIFIQUESES",
+  "acheteur": "DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de correction de la vue et articles pour personnes à besoins spécifiques",
+  "mise_en_ligne": "13/12/2026 19:34",
+  "date_limite": "15/12/2026 19:50",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429776",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "MATELAS ALTERNATIVE",
+    "specs": "MATELAS ALTERNATIVE",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Couches pour adultes, 10 pièces par paquet",
+    "specs": "Couches pour adultes, 10 pièces par paquet",
+    "Unité de mesure": "PAQUET",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "CHAISES ROULANTES SIMPLE POUR ADULTE",
+    "specs": "Poids Maxi Utilisateur 110 Kg. Poids du fauteuil 18.5 Kg. Largeur Assise 45 cm. Profondeur Assise 40 cm. Hauteur Assise/Sol 50 cm. Diamètre Roues Avant 8 Pouce Diamètre Roues Arrière 24 Pouce Repose-pieds amovibles Couleur Garniture Noire Couleur Châssis Coloris Aluminium",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Déambulateur",
+    "specs": "Déambulateur",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "piecesparpaquet paquet 3 CHAISESROULANTES Poids Maxi Utilisateur 110 Kg. U 04 SIMPLEPOURADULTE Poids du fauteuil18.5Kg.",
+   "Delai d’execution:01jour(l'execution de laprestation prendraeffet apresvisaet notification duBon decommande) Date et heurelimites dereception des devisdesconcurrents:15/12/2026a19heures50minutes Les plisdesconcurrents sont deposes parvoie electronique dansleportail desmarches publics accessiblea1'adresse:",
+   "Garanties exigees L'attributaire dupresentbon decommande est tenude produireles echantillonsselonlesspecifications demandeespour tous les articlesaubureaudumateriel delaDelegationduMinisteredelaSanteetdelaProtectionSocialeOuedEddahaba Dakhla,siseaAvenue EIWalaa,B.P294-Dakhla,avantle commencement delalivraison",
+   "La livraisondevraetreglobaleetcomplete,aucunelivraisonpartielleneseraacceptee."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis_BDC_23_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429776/57515193"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de correction de la vue et articles pour personnes à besoins spécifiques/2026-12-15_23-2026_429776.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429775": {
+  "id": 429775,
+  "ref": "41-2026",
+  "objet": "Achat de fourniture de bureau pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur .",
+  "acheteur": "DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "13/12/2026 19:29",
+  "date_limite": "15/12/2026 19:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429775",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ramette de papier fort Laser A4 extra blanc 80g",
+    "specs": "Ramette de papier fort Laser formatA4 ; extra blanc ; grammage80g ; adapté aux impressions laser et photocopieurs ; Ramette de 500 feuilles.",
+    "Unité de mesure": "U",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#2",
+    "designation": "Ramette de chemise bull jaune ,A4 ,1er choix 50g",
+    "specs": "Ramette de chemises bulles de classement– 1er choix :, format : A4, grammage minimum :50 g .",
+    "Unité de mesure": "U",
+    "Quantité": "420",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#3",
+    "designation": "Paquet de chemise cartonnée dim 24/32cm ,1er choix ,",
+    "specs": "Paquet de chemise cartonnée de classement,180 g ; Format 24 × 32 cm – 1er choix ,different couleur",
+    "Unité de mesure": "U",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#4",
+    "designation": "Boite à archive en carton SIGLA GM 160",
+    "specs": "boîte de classement en carton rigide et résistant, grand modèle, dos de 160 mm, montage facile, couvercle rabattable, adaptée au stockage et à l’archivage des dossiers administratifs",
+    "Unité de mesure": "U",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#5",
+    "designation": "Boite à archive en carton SIGLA GM 135",
+    "specs": "boîte de classement en carton rigide et résistant, grand modèle, dos de 135 mm, montage facile, couvercle rabattable, adaptée au stockage et à l’archivage des dossiers administratifs.",
+    "Unité de mesure": "U",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#6",
+    "designation": "Paquet de 10 boite de trombone 32mmx1000",
+    "specs": "Paquet de 10 boite de trombones métalliques de 32 mmx1000pieces, finition galvanisée ou équivalente, résistants à la corrosion et à la déformation, permettant le maintien des feuilles sans les détériorer.",
+    "Unité de mesure": "U",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#7",
+    "designation": "Rouleau de scotch transparent MF",
+    "specs": "Rouleau de scotch adhésif transparent, bonne adhérence sur papier et carton. Largeur indicative 18 à 19 mm, longueur minimale 30 m.",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#8",
+    "designation": "Agrafeuse de bureau",
+    "specs": "Agrafeuse robuste, corps métallique ou structure renforcée, mécanisme de pression fiable, compatible avec les agrafes 24/6, capacité minimale de 20 feuilles",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#9",
+    "designation": "Paquet de 10 boite d’agrafe 24/6",
+    "specs": "Paquet de 10 boite d’agrafes métalliques standard 24/6 x1000 agrafes, finition anticorrosion ou équivalente, compatibles avec les agrafeuses 24/6, bonne pénétration et fermeture régulière",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#10",
+    "designation": "Paquet de 50 stylo bleu",
+    "specs": "Paquet de stylos bleu à bille de qualité supérieure ou équivalente, écriture fluide et régulière, pointe moyenne d’environ 1 mm, corps résistant, boite de 50 unité",
+    "Unité de mesure": "U",
+    "Quantité": "70",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#11",
+    "designation": "Paquet de 50 stylo noir",
+    "specs": "Paquet de stylos noir à bille de qualité supérieure ou équivalente, écriture fluide et régulière, pointe moyenne d’environ 1 mm, corps résistant, boite de 50 unité",
+    "Unité de mesure": "U",
+    "Quantité": "70",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#12",
+    "designation": "Registre courrier Arrivée.",
+    "specs": "Format 320 x 250 mm (ou 210 x 297 mm), 200 pages ; numérotées; papier 80 g/m² réglure réglementaire administrative (N° d'ordre, date, origine/destinataire, objet, suite donnée), reliure cousue renforcée toile, couverture cartonnée rigide 1200 g/m².",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#13",
+    "designation": "Registre courrier Départ.",
+    "specs": "Format 320 x 250 mm (ou 210 x 297 mm), 200 pages ; numérotées en continu, papier 80 g/m² réglure réglementaire administrative (N° d'ordre, date, origine/destinataire, objet, suite donnée), reliure cousue renforcée toile, couverture cartonnée rigide 1200 g/m².",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#14",
+    "designation": "Registre quadrillé 3 mains",
+    "specs": "Registre quadrillé 3 mains de 300 pages Format 210 x 310 mm, papier offset 70 à 80 g/m² quadrillé 5x5 mm, reliure cousue haute résistance, couverture cartonnée rigide pelliculée.",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#15",
+    "designation": "Registre quadrillé 4 mains",
+    "specs": "Registre quadrillé 4 mains de 400 pages Format 210 x 310 mm, papier offset 70 à 80 g/m² quadrillé 5x5 mm, reliure cousue haute résistance, couverture cartonnée rigide pelliculée.",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#16",
+    "designation": "Boite de 12 Crayon HB.",
+    "specs": "Boite de 12 Crayon HP de papier haute qualité à mine résistante, facile à tailler.",
+    "Unité de mesure": "U",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#17",
+    "designation": "Marqueur permanent.",
+    "specs": "Pointe ogive ;tracé 1,5 à 3 mm, encre indélébile à séchage rapide, Marquage permanent sur surfaces lisses ou poreuses, carton, plastique, métal, verre",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#18",
+    "designation": "Marqueur tableau blanc effaçable à sec",
+    "specs": "Pointe ogive ou biseautée, encre pigmentée à faible odeur sans solvant nocif, effaçage à sec sans trace résiduelle sur surface émaillée ou mélaminée.",
+    "Unité de mesure": "U",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#19",
+    "designation": "Correcteur liquide (Blanco) en flacon de 20 ml,",
+    "specs": "Correcteur liquide (Blanco) en flacon doté d'un applicateur pinceau ou embout mousse pour une application précise et homogène sur tous types de papiers et d'encres. Sa formule blanche haute opacité, à séchage rapide et faible odeur avec bille agitateur interne.",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#20",
+    "designation": "Stylo correcteur blanc",
+    "specs": "Stylo correcteur blanc 7ml ; Couvrant parfaitement ; sèche rapidement ; zone de pression super douce ; pointe en métal",
+    "Unité de mesure": "U",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#21",
+    "designation": "Paire de ciseaux de bureau 21cm",
+    "specs": "Paire de ciseaux de bureau 21 cm. Lames en acier inoxydable trempé à bout pointu,Haute technicité de coupe.",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   },
+   {
+    "num": "#22",
+    "designation": "Colle Tube Uhu pommade 35g",
+    "specs": "Colle Tube Uhu pommade 35g",
+    "Unité de mesure": "U",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution bancaire, d’un montant de 2 000,00 DHS (Deux mille dirhams)."
+   }
+  ],
+  "conditions": [
+   "dossiers administratifs.",
+   "rabattable, adaptée au stockage et à l’archivage des dossiers administratifs.",
+   "numérotées; papier 80 g/m² réglure réglementaire administrative (N° d'ordre, date, origine/destinataire, objet, suite donnée), reliure cousue renforcée toile, couverture cartonnée rigide 1200 g/m².",
+   "réglementaire administrative (N° d'ordre, date, origine/destinataire, objet, suite donnée), reliure cousue renforcée toile, couverture cartonnée rigide 1200 g/m².",
+   "Marqueur permanent.",
+   "Marqueur tableau blanc effaçable à sec.",
+   "Total Hors Taxe TVA 20% Total TTC Arrêté le présent bon de commande à la somme de : ………….…………………............TTC",
+   "Date et heure limites de réception des devis des concurrents : 15/12/2026 à 19h30mn Délais d’exécution: Cinq (5) jours, calendaire à compter de la notification du bon de commande.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse www.marchespublics.gov.ma",
+   "Garantie exige :",
+   "Les concurrent sont tenu de constituer une garantie de bonne exécution, sous forme de caution bancaire, d’un montant de 2000,00 dhs (Deux mille dirhams). Cette caution doit être déposé au bureau du maître d’ouvrage a la direction de Ain chock hay hassani nouaceur à l’adresse suivante : 1 avenue daoura -Bd Mohamed VI , Ain chock – Casablanca avant la",
+   "date limite d’ouverture des plis.",
+   "L’offre sera écartée dans le cas de non dépôt."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d achat n 41-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429775/57514987"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-15_41-2026_429775.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429774": {
+  "id": 429774,
+  "ref": "25/2026",
+  "objet": "Travaux d’entretien de réparation et de remise en état des lits de couchage",
+  "acheteur": "DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION TANGER - TETOUAN - AL HOCEIMA",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "13/12/2026 19:25",
+  "date_limite": "15/12/2026 19:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429774",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Réparation et consolidation des structures des lits",
+    "specs": "remise en état des cadres, pieds, traverses et supports des sommiers, reprise des assemblages défectueux, remplacement des éléments de fixation détériorés, collage, vissage et renforcement des parties fragilisées afin d’assurer la stabilité et la solidité des lits.",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Remplacement des lattes et supports de couchage détériorés",
+    "specs": "dépose des éléments endommagés, fourniture et pose de nouvelles pièces en bois rouge massif, de dimensions et de sections adaptées aux structures existantes, y compris découpage, ajustement, assemblage et fixation",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Traitement, ponçage et vernissage des lits",
+    "specs": "Décapage des parties détériorées, rebouchage des fissures et imperfections, ponçage des surfaces, application d’un traitement préventif contre les insectes xylophages et de deux couches de vernis protecteur résistant à l’humidité et à l’usure",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-15_25-2026_429774.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429773": {
+  "id": 429773,
+  "ref": "22/2026",
+  "objet": "Fourniture et installation de mobilier hospitalier destiné aux unités d’hospitalisation et d’ergothérapie du nouveau Service de la santé mentale et des maladies psychiatriques relevant de l’Hôpital Hassan II à DAKHLA",
+  "acheteur": "DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB",
+  "categorie": "Fournitures",
+  "nature": "Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes",
+  "mise_en_ligne": "13/12/2026 19:10",
+  "date_limite": "15/12/2026 19:15",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429773",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et installation de tables de réfectoire à usage hospitalier pour l’unité d’hospitalisation psychiatrique",
+    "specs": "Mobilier collectif renforcé adapté à la prise des repas des patients hospitalisés, de 4 places à structure monobloc sécurisée (anti-vandalisme, sans arêtes vives), avec revêtement lavable et désinfectable résistant aux produits d’entretien hospitaliers, y compris livraison, montage et fixation au sol.",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis d'achat ci-joit"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et installation de banquettes et assises thérapeutiques de repos pour l’espace d’ergothérapie et de vie des patients",
+    "specs": "Mobilier hospitalier d’hébergement et d’accompagnement destiné au service de psychiatrie, conception sécurisée à haute résistance mécanique, matériaux non traumatisants et facilement désinfectables, y compris livraison, mise en place et ancrage de sécurité.",
+    "Unité de mesure": "ML",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis d'achat ci-joit"
+   }
+  ],
+  "conditions": [
+   "Delai d'execution:O5jours(l'executiondelaprestationprendra effet apresvisaetnotificationduBondecommande) Dateet heurelimitesdereceptiondesdevisdesconcurrents:15/12/2026a19heures15minutes Les plis desconcurrents sont deposesparvoieélectronique dansleportail desmarchespublics accessiblea 1'adresse:",
+   "Garanties exigees Toutprestatairedesirantcandidateraupresentavisd'achatdevraobligatoirementdeposeraubureaud'ordredelaDelegation duMinisteredelaSanteetdelaProtectionSocialeOuedEddahabaDakhla,siseaAvenueEIWalaa,B.P294-Dakhla avantladatelimitedereceptiondesdevis,lesdocumentssuivants:",
+   "Conformite aux exigences desecuritepsychiatrique.",
+   "Installationdumateriel VLafabricationcommenceseulement apresvalidationdelaconceptionparlemaitred'ouvrage.",
+   "L'ancrage de tous lesequipements est obligatoire."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis_BDC_22_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429773/57514039"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes/2026-12-15_22-2026_429773.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429772": {
+  "id": 429772,
+  "ref": "25/2026",
+  "objet": "Achat du mobilier et matériel de bureau destiné à l’équipement du centre socio - sportif, relevant de la directeur Provincial du Ministère déléguée chargée de la jeunesse de Boujdur.",
+  "acheteur": "DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR",
+  "lieu": "MAROC, BOUJDOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "13/12/2026 19:09",
+  "date_limite": "16/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429772",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Chaise pliante noire avec une tablette écritoire intégrée (83cm/52.5cm/48.5cm/46cm)",
+    "specs": "Chaise pliante noire avec une tablette écritoire intégrée (83cm/52.5cm/48.5cm/46cm)",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 Chaise pliante noire avec une tablette écritoire intégrée (83cm/52.5cm/48.5cm/46cm)",
+   "Lieu d'exécution : Province de Boujdour",
+   "Délai d'exécution ou date de livraison de la prestation : 7 jours",
+   "Date et heures limites de réception des devis des concurrents : 12/10/2026 à 12 heures Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS SUR B.C 25-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429772/57513888"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-16_25-2026_429772.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429771": {
+  "id": 429771,
+  "ref": "43/2026",
+  "objet": "Achat de materiel audiovisuel.",
+  "acheteur": "DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB, AOUSSERD, DAKHLA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "13/12/2026 19:00",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429771",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture, pose et mise en service d’un écran géant numérique LED Outdoor, neuf, fixe, plein écran couleur RVB.",
+    "specs": "Fourniture, pose et mise en service d’un écran géant numérique LED Outdoor, neuf, fixe, plein écran couleur RVB. Surface active ≥ 3,60 m², format horizontal ; pas de pixel ≤ 4 mm (P4 ou meilleure qualité), densité ≥ 62 500 pixels/m², luminosité ≥ 5 000 nits avec réglage automatique jour/nuit, angle horizontal ≥ 140°, rafraîchissement ≥ 1 920 Hz. Protection IP65 côté exposé et IP65 à l’arrière ou protection équivalente de l’ensemble installé. Résistance au sable, à l’humidité, aux UV et à la corrosion saline. Contrôleur autonome, logiciel et licences nécessaires, pilotage local et à distance, diffusion de textes (arabe/français), images et vidéos, programmation horaire. Structure métallique galvanisée à chaud ou équivalente anticorrosion, dimensionnée au vent du site, ancrages et fixations ; câblage, protections électriques, mise à la terre, transport, montage, raccordement, essais, formation, documentation et tous accessoires nécessaires. Deux modules LED de rechange compatibles et une alimentation de rechange. Garantie 24 mois minimum pièces, main-d’œuvre et déplacements pour les défauts couverts.",
+    "Unité de mesure": "u",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir obligations de l'avis d'achat sur bon de commande n° 43/ 2026"
+   }
+  ],
+  "conditions": [
+   "Structure métallique galvanisée à chaud ou équivalente anti-corrosion, dimensionnée au vent du site, ancrages et fixations ; câblage, protections électriques, mise à la terre, transport, montage, raccordement, essais, formation, documentation et tous accessoires nécessaires.",
+   "Garantie 24 mois minimum pièces, main d’œuvre et déplacements pour les défauts couverts.",
+   "Un échantillon de l’écran doit être déposé 24 Heures après confirmation de l’offre au siège de la direction régionale Dakhla Oued Eddahab Lieu d’exécution : Dakhla.",
+   "Délai d’exécution : 3 jours.",
+   "Date et heure limites de réception des devis des concurrents le : Mercredi 16/12/2026 à 09h00.",
+   "Les plis des concurrents sont déposés par voie électronique sur le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma Obligations :",
+   "Le soumissionnaire du bon de commande est tenu de produire une caution bancaire de 5 000.00dhs et doit être constituée avant l'ouverture de la consultation et envoyer par courrier électronique à l'adresse suivante : (mjcc.dakhla@gmail.com), ou déposé contre récépissé au siège de la direction régionale Dakhla Oued Eddahab avant la date limite de réception des devis des concurrents.",
+   "Le soumissionnaire du bon de commande est tenu de déposé un catalogue signé et cacheté au siège de la direction régionale Dakhla Oued Eddahab ou envoyer par courrier électronique à l'adresse suivante : (mjcc.dakhla@gmail.com) NB : Toute absence des obligations exigées provoque l'écartement de l'offre."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC43_2026 .zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429771/57513659"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-16_43-2026_429771.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429768": {
+  "id": 429768,
+  "ref": "81/2026",
+  "objet": "location des moyens de transports et engins",
+  "acheteur": "Commune rurale de AIT-YAHYA",
+  "lieu": "MIDELT",
+  "categorie": "Services",
+  "nature": "Location d’engins et de moyens de transport de matériels et matériaux et d’engins",
+  "mise_en_ligne": "13/12/2026 18:37",
+  "date_limite": "16/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429768",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Location d’une tractopelle hydraulique",
+    "specs": "Location d’une tractopelle hydraulique NB : Les dates et horaires d’exécution seront fixés selon la demande du maitre d’ouvrage",
+    "Unité de mesure": "Heures",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution avant"
+   }
+  ],
+  "conditions": [
+   "Prixn° Designation Caracteristiques et Unitede Quantité Exigees specification mesure Locationd'une tractopelle hydraulique",
+   "Sur ordre du president le concourant doit deposer une caution de 2%a 3% du montant de devis sousplisferme au bureau d'ordre de la commune ou par email de la commune ctaytyahya@gmail.comavantouverture,a defautlebondecommandeestannule Note :Les dates et horaires d'execution seront fixes selon la demande du maitre d'ouvrage",
+   "Delaid'execution ou datedelivraisondelaprestation:2Mois Date et heure limites deréception des devis des concurrents :16/12/2026 a 16:00 Les plis des concurrents sont deposés par voie électronique dans le portail des marches publics accessible a I'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis 812026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429768/57512882"
+   }
+  ],
+  "fiche": "offres/Services/Location d’engins et de moyens de transport de matériels et matériaux et d’engins/2026-12-16_81-2026_429768.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429764": {
+  "id": 429764,
+  "ref": "02/2026/DRFM",
+  "objet": "Achat de médicaments au profit des détenus des établissements pénitentiaires relevant de la Direction Régionale de Fès Meknès.",
+  "acheteur": "DIRECTION REGIONALE AUPRES DE LA DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION FES-MEKNES",
+  "lieu": "FES",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "13/12/2026 18:03",
+  "date_limite": "15/12/2026 18:05",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429764",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "CO-TAREG 160/25 BOITE DE 28 COMPRIMES",
+    "specs": "CO-TAREG 160/25 BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "EXVALS 5/160 MG BOITE DE 30 COMPRIMES",
+    "specs": "EXVALS 5/160 MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "NOVEX 4000 BOITE DE 6 INJECTIONS",
+    "specs": "NOVEX 4000 BOITE DE 6 INJECTIONS",
+    "Unité de mesure": "UNITE",
+    "Quantité": "60",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "SERTRALINE GT 50MG DE 30 COMPRIMES",
+    "specs": "SERTRALINE GT 50MG DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "14",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "ACFOL 5 MG BOITE DE 28 COMPRIMES",
+    "specs": "ACFOL 5 MG BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "ADO 500 BOITE DE 50 COMPRIMES",
+    "specs": "ADO 500 BOITE DE 50 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "ALDACTON 50 BOITE DE 20 COMPRIMES",
+    "specs": "ALDACTON 50 BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "ALPHAGAN 0,2 COLL FLACON DE 5ML",
+    "specs": "ALPHAGAN 0,2 COLL FLACON DE 5ML",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "APIDRA SOLOSTAR 100 UI/ML BOITE DE 5 STYLO",
+    "specs": "APIDRA SOLOSTAR 100 UI/ML BOITE DE 5 STYLO",
+    "Unité de mesure": "UNITE",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "APPROVASC 300/5 BOITE DE 28 COMPRIMES",
+    "specs": "APPROVASC 300/5 BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "APROVASC 150MG/5MG BOITE DE 28 COMPRIMES",
+    "specs": "APROVASC 150MG/5MG BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "ATHYMIL 30 MG BOITE DE 20 COMPRIMES",
+    "specs": "ATHYMIL 30 MG BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "BISOCARD 5MG BOITE DE 30 COMPRIMES",
+    "specs": "BISOCARD 5MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "BRONCOTEC 12 UG BOITE DE 60 GELULES",
+    "specs": "BRONCOTEC 12 UG BOITE DE 60 GELULES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "CALCIFIX D3 BOITE DE 30 COMPRIMES",
+    "specs": "CALCIFIX D3 BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "CARDENSIEL 2,5 MG BOITE DE 30 COMPRIMES",
+    "specs": "CARDENSIEL 2,5 MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "CARDENSIEL 2,5 MG BOITE DE 30 COMPRIMES",
+    "specs": "CARDENSIEL 2,5 MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "CEDOL 400/20 MG BOITE DE 20 COMPRIMES",
+    "specs": "CEDOL 400/20 MG BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "CEDOL 400/20 MG BOITE DE 20 COMPRIMES",
+    "specs": "CEDOL 400/20 MG BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "CEDOL 400/20 MG BOITE DE 20 COMPRIMES",
+    "specs": "CEDOL 400/20 MG BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "DERMOVAL 0,05% TUBE DE 10G",
+    "specs": "DERMOVAL 0,05% TUBE DE 10G",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "DIAMOX 250 MG BOITE DE 24 COMPRIMES",
+    "specs": "DIAMOX 250 MG BOITE DE 24 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "DI-INDO 50 BOITE DE 15 COMPRIMES",
+    "specs": "DI-INDO 50 BOITE DE 15 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "DIMAZOL 10 MG BOITE DE 50 COMPRIMESV",
+    "specs": "DIMAZOL 10 MG BOITE DE 50 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "DUOXOL 500/2 BOITE DE 20 COMPRIMES",
+    "specs": "DUOXOL 500/2 BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "ECOCLAV 1G BOITE DE 24 SACHET",
+    "specs": "ECOCLAV 1G BOITE DE 24 SACHET",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "ESPERAL 100MG BOITE DE 20 COMPRIMES",
+    "specs": "ESPERAL 100MG BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "35",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "FOSEAL 800 MG BOITE DE 28 COMPRIMES",
+    "specs": "FOSEAL 800 MG BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "GARDENAL 50MG BOITE DE 30 COMPRIMES",
+    "specs": "GARDENAL 50MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "25",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "HUMALOG KWIKPEN 100/3ML BOITE DE 1 STYLO",
+    "specs": "HUMALOG KWIKPEN 100/3ML BOITE DE 1 STYLO",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "JANUMET 50/1000 BOITE DE 56 COMPRIMES",
+    "specs": "JANUMET 50/1000 BOITE DE 56 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "LANTUS SOLOSTAR 100 UI/ML BOITE DE 5 STYLO",
+    "specs": "LANTUS SOLOSTAR 100 UI/ML BOITE DE 5 STYLO",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "LARGACTIL 100MG BOITE DE 30 COMPRIMES",
+    "specs": "LARGACTIL 100MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "LASILIX 40 BOITE DE 20 COMPRIMES",
+    "specs": "LASILIX 40 BOITE DE 20 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "LD-NOR 40MG BOITE DE 30 COMPRIMES",
+    "specs": "LD-NOR 40MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "MEDIZAPIN 10MG BOITE DE 30 COMPRIMES",
+    "specs": "MEDIZAPIN 10MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "NEPZAN 10MG BOITE DE 28 COMPRIMES",
+    "specs": "NEPZAN 10MG BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "48",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "NO-DEP 50MG BOITE DE 30 COMPRIMES",
+    "specs": "NO-DEP 50MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "42",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "PLAQUENIL 200 MG BOITE DE 30 COMPRIMES",
+    "specs": "PLAQUENIL 200 MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "15",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#40",
+    "designation": "PRISDAL 1MG BOITE DE 30 COMPRIMES",
+    "specs": "PRISDAL 1MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#41",
+    "designation": "REXABAN 20 MG BOITE DE 28 COMPRIMES",
+    "specs": "REXABAN 20 MG BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#42",
+    "designation": "ROSUCAL 10MG BOITE DE 28 COMPRIMES",
+    "specs": "ROSUCAL 10MG BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "25",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#43",
+    "designation": "SAFLU 250 FLACON DE 120 DOSES",
+    "specs": "SAFLU 250 FLACON DE 120 DOSES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "160",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#44",
+    "designation": "S-CITAP 10MGBOITE DE 30 COMPRIMES",
+    "specs": "S-CITAP 10MGBOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#45",
+    "designation": "S-CITAP 5MGBOITE DE 30 COMPRIMES)",
+    "specs": "S-CITAP 5MGBOITE DE 30 COMPRIMES)",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#46",
+    "designation": "SKINOSALIC LOTION FLACON DE 30 G",
+    "specs": "SKINOSALIC LOTION FLACON DE 30 G",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#47",
+    "designation": "TARAXET 25MG BOITE DE 30 COMPRIMES",
+    "specs": "TARAXET 25MG BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "350",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#48",
+    "designation": "TAREG 80 BOITE DE 28 COMPRIMES",
+    "specs": "TAREG 80 BOITE DE 28 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#49",
+    "designation": "TOBRADEX 0,1%/0,3% COLLYREFLACON DE 5ML",
+    "specs": "TOBRADEX 0,1%/0,3% COLLYREFLACON DE 5ML",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#50",
+    "designation": "TORVA 10 BOITE DE 30 COMPRIMES",
+    "specs": "TORVA 10 BOITE DE 30 COMPRIMES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#51",
+    "designation": "TOUJEO 300 UNITES /ML BOITE DE 1 STYLO",
+    "specs": "TOUJEO 300 UNITES /ML BOITE DE 1 STYLO",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#52",
+    "designation": "TRESIBA 100/3ML BOITE DE 1 STYLO",
+    "specs": "TRESIBA 100/3ML BOITE DE 1 STYLO",
+    "Unité de mesure": "UNITE",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : La Prison Locale Ras El Ma à Fès",
+   "Délai d’exécutions : 3 mois à partir de la date de notification de la commande ferme.",
+   "cas d’urgence cet engagement doit être mentionner sur le devis des concurrents.",
+   "Les plis des concurrents sont déposés par voie électronique sur le portail des marchés Publics accessible à l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat .zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429764/57511752"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2026-12-15_02-2026-DRFM_429764.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429762": {
+  "id": 429762,
+  "ref": "76/2026",
+  "objet": "Fourniture et installation de fenêtres en aluminium et de portes métalliques au profit de la Maison des Jeunes de Bouznika, relevant de la Direction Provinciale du Ministère délégué chargé de la Jeunesse BENSLIMANE",
+  "acheteur": "DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE",
+  "lieu": "BENSLIMANE",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "13/12/2026 17:39",
+  "date_limite": "15/12/2026 17:40",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429762",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et installation de fenêtres en aluminium de marque PROFILE COMFORT MAROC, de dimensions 1,70 m × 1,30 m, soit une surface de 2,21 m² par fenêtre, réalisées en profilés aluminium de haute qualité, équipées d'un vitrage transparent de 6 mm d'épaisseur. Comprenant la fabrication sur mesure, les cadres et ouvrants, les joints d'étanchéité, les poignées, les systèmes de fermeture, la quincaillerie, les accessoires de fixation, le transport, la pose, le réglage, l'étanchéité au silicone et toutes sujétions de finition pour une installation complète dans les règles de l'art.",
+    "specs": "Fourniture et installation de fenêtres en aluminium de marque PROFILE COMFORT MAROC, de dimensions 1,70 m × 1,30 m, soit une surface de 2,21 m² par fenêtre, réalisées en profilés aluminium de haute qualité, équipées d'un vitrage transparent de 6 mm d'épaisseur. Comprenant la fabrication sur mesure, les cadres et ouvrants, les joints d'étanchéité, les poignées, les systèmes de fermeture, la quincaillerie, les accessoires de fixation, le transport, la pose, le réglage, l'étanchéité au silicone et toutes sujétions de finition pour une installation complète dans les règles de l'art.",
+    "Unité de mesure": "U",
+    "Quantité": "18",
+    "TVA (%)": "20",
+    "Garanties exigées": "2 ANS"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture, fabrication et installation d’une porte métallique en fer de dimensions 470 × 230 cm, réalisée en profilés métalliques , comprenant un cadre périphérique en tubes rectangulaires de section 60 × 40 mm, des montants et traverses de renforcement en tubes carrés de section 40 × 40 mm, avec assemblage par soudure, paumelles renforcées, serrure de sécurité, poignées métalliques, verrous de fixation haut et bas, platines et accessoires nécessaires. L’ensemble sera soigneusement ajusté, traité par une couche de peinture antirouille et deux couches de peinture de finition, y compris transport, pose et toutes sujétions nécessaires à une installation complète dans les règles de l’art.",
+    "specs": "Fourniture, fabrication et installation d’une porte métallique en fer de dimensions 470 × 230 cm, réalisée en profilés métalliques , comprenant un cadre périphérique en tubes rectangulaires de section 60 × 40 mm, des montants et traverses de renforcement en tubes carrés de section 40 × 40 mm, avec assemblage par soudure, paumelles renforcées, serrure de sécurité, poignées métalliques, verrous de fixation haut et bas, platines et accessoires nécessaires. L’ensemble sera soigneusement ajusté, traité par une couche de peinture antirouille et deux couches de peinture de finition, y compris transport, pose et toutes sujétions nécessaires à une installation complète dans les règles de l’art.",
+    "Unité de mesure": "ML",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "5 ANS"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-15_76-2026_429762.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429759": {
+  "id": 429759,
+  "ref": "23/2026",
+  "objet": "ACHAT MATERIEL DE DECORATION ET DE PAVOISEMENT",
+  "acheteur": "GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE",
+  "lieu": "MIDELT",
+  "categorie": "Fournitures",
+  "nature": "Achat de badges, de médailles, d’effigies, de fanions, de drapeaux et de portraits",
+  "mise_en_ligne": "13/12/2026 17:25",
+  "date_limite": "15/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429759",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Drapeau officiel",
+    "specs": "Drapeau officiel de 1m/1.5m en tissu de 1er choix.",
+    "Unité de mesure": "UNITE",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Drapeau géant",
+    "specs": "Drapeau géant démentions 2m/1.5m en tissu de 1er choix",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Tissu vert officiel",
+    "specs": "Tissu vert officiel pour décoration",
+    "Unité de mesure": "ML",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Tissu rouge officiel portant étoile",
+    "specs": "Tissu rouge officiel portant étoile pour décoration",
+    "Unité de mesure": "ML",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Banderole en toile série",
+    "specs": "Banderole en toile série portant slogans des fêtes national et photo de SM LE ROI ET PRINCE HERITIER DE Démentions 4m de long / o.6m de large de marque résistante.",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de badges, de médailles, d’effigies, de fanions, de drapeaux et de portraits/2026-12-15_23-2026_429759.md",
+  "ajoute_le": "13/12/2026 21:19"
+ },
+ "429758": {
+  "id": 429758,
+  "ref": "68/2026",
+  "objet": "ACHAT DE MATERIEL MEDICO TECHNIQUE DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+  "acheteur": "DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA",
+  "lieu": "KHOURIBGA",
+  "categorie": "Fournitures",
+  "nature": "Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes",
+  "mise_en_ligne": "13/12/2026 18:33",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429758",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "TENSIOMETRE ELECTRONIQUE BRASSARD",
+    "specs": "TENSIOMÈTRE ELECTRONIQUE OMRON M6 COMFORT  TENSIOMÈTRE ÉLECTRONIQUE INDIQUE SUR SON ÉCRAN LCD LA MESURE DE LA TENSION ARTÉRIELLE RELEVÉE AU NIVEAU DU BRAS PAR UN BRASSARD DONT LA VITESSE ET LA PRESSION DU GONFLAGE ET DU DÉGONFLAGE SE FONT EN DOUCEUR. CE TENSIOMÈTRE DÉTECTE LES PULSATIONS CARDIAQUES IRRÉGULIÈRES ET CONFIRME LA QUALITÉ DE LA MESURE PAR DOUBLE CAPTEUR. LA MESURE EST PRÉCISE. IL PERMET UNE MÉMORISATION DE 90 MESURES AVEC LA DATE, L'HEURE ET LA MOYENNE. LA VERSION \"M6 COMFORT\" UTILISE UNE TECHNOLOGIE SUPÉRIEURE PERMETTANT UN GONFLAGE INDOLORE ET UN ENROULEMENT FACILE. INFORMATIONS TECHNIQUES : PRÉCISION : PRESSION À +/- 3MMHG, POULS À +/- 5% DE LA LECTURE DE L'AFFICHAGE. PLAGE DE MESURE : PRESSION DE 0 À 299 MMHG,  POULS DE 40 À 180/MIN. ALIMENTATION : 08 PILES AA 1.5V (FOURNIES). POIDS DE LA CONSOLE : 380 À 400G SANS PILES POIDS DU BRASSARD : 120G DIMENSIONS (ENVIRON): 125MM(L) X 85MM(H) X 160MM (L) MATIÈRES DU BRASSARD: NYLON ET POLYESTER OU EN CAOUTCHOUC HAUTE RÉSISTANCE INCLUS: LA MALLETTE DE STOCKAGE, LE BRASSARD (22-32CM ET 22-42CM), LES PILES, LE MODE D'EMPLOI, LA GARANTIE ET UN CARNET DE SUIVI POUR NOTER LES MESURES PRISES.  LIVRE AVEC ADAPTATEUR.",
+    "Unité de mesure": "u",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "LAMPE D’EXAMEN 6 LED",
+    "specs": " BRAS FLEXIBLE,  DOTEE DE 6 LED ET D’UNE TETE D’ECLAIRAGE ALUMINIUM COMPLETE,  LUMIERE PLUS BRILLANTE ET PLUS BLANCHE QUE JAMAIS ET EST PARFAIT POUR LES INTERVENTIONS CHIRURGICALES MINEURES DANS LES HOPITAUX, LES CENTRES DE SOINS AMBULATOIRES, OU LE CABINET DU MEDECIN,  AMPOULE LED, 6 AMPOULES, 6W Ø DE LA TETE DE LAMPE,  Ø DU CHAMP LUMINEUX (30 / 50CM) 80 ET 90 MM ILLUMINATION (30 / 50CM) : 59000LUX / 31000LUX,  EXTENSION DU BRAS FLEXIBLE : 76 CM,  CONTROLE DE LUMINOSITE : CONTROLE DU GRADUATEUR,  MOBILE SUR PIED 5 BRANCHES,  SOURCE DE LUMIERE : LED.",
+    "Unité de mesure": "u",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "LIEU D’EXECUTION : LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+   "Délai d'exécution : 01 jour.",
+   "Date et heure limites de réception des devis des concurrents est le : 16/12/2026 à 09 heures :00 minutes .",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AABC 68-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429758/57512751"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes/2026-12-16_68-2026_429758.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429757": {
+  "id": 429757,
+  "ref": "45/2026",
+  "objet": "Travaux de clôture des cimetières aux douars suivants AOULLASSEN - ICHOUKEN ETTIGHSSAIEN (JAMOUNEN) à la commune d’Iounane, province de Chefchaouen",
+  "acheteur": "Commune rurale de IOUNANE",
+  "lieu": "MAROC, CHEFCHAOUEN",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "13/12/2026 17:20",
+  "date_limite": "15/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429757",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et pose d’une clôture en grillage en acier galvanise de hauteur de 2,50m mailles 70X70mm, sera fixé et tendu par des tendeurs et des fils tendeurs en acier galvanisé diamètre 3,00mm",
+    "specs": "Fourniture et pose d’une clôture en grillage en acier galvanise de hauteur de 2,50m mailles 70X70mm, sera fixé et tendu par des tendeurs et des fils tendeurs en acier galvanisé diamètre 3,00mm",
+    "Unité de mesure": "M2",
+    "Quantité": "2400",
+    "TVA (%)": "20",
+    "Garanties exigées": "LE PRESTATAIRE EST TENU DE PRODUIRE UNE CAUTION BANCAIRE DE 9000,00 CETTE CAUTION DOIT ETRE DEPOSE AU BUREAU DANS LES 24 HEURES QUI SUIVENT L'ACCEPTATION DE L'INVITATION ET AVAVNT LA VALIDATION DU BC+ CERTIFICAT DE CONFORMITE DE GRILLAGE"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et pose des poutrelles IPE en acier de 100mmx55mm-Epaisseur aile :5,7mm-Epaisseur âme :4,10mm -Poids :8,30kg/m – longueur de la Barre :3m (3000mm) y/c semelle en béton armé de D0,40 mx p0,50m des poteaux",
+    "specs": "Fourniture et pose des poutrelles IPE en acier de 100mmx55mm-Epaisseur aile :5,7mm-Epaisseur âme :4,10mm -Poids :8,30kg/m – longueur de la Barre :3m (3000mm) y/c semelle en béton armé de D0,40 m x p0,50m des poteaux",
+    "Unité de mesure": "UNITE",
+    "Quantité": "320",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Fourniture et pose d’une porte d’entrée métallique en fer carré de 12mm corné de 60/4mm de 3m de longueur et de hauteur 1,50m en deux ouvrant fixés sur poteaux en béton armé y/c Peinture antirouille et Peinture laquée, quincaillerie, serrure et toute sujétion",
+    "specs": "Fourniture et pose d’une porte d’entrée métallique en fer carré de 12mm corné de 60/4mm de 3m de longueur et de hauteur 1,50m en deux ouvrant fixés sur poteaux en béton armé y/c Peinture antirouille et Peinture laquée, quincaillerie, serrure et toute sujétion",
+    "Unité de mesure": "UNITE",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-15_45-2026_429757.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429756": {
+  "id": 429756,
+  "ref": "44/2026",
+  "objet": "TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; IOUNANE ; AGHBALOU ET ALOUI )A LA COMMUNE D’IOUNANE, PROVINCE DE CHEFCHAOUEN",
+  "acheteur": "Commune rurale de IOUNANE",
+  "lieu": "MAROC, CHEFCHAOUEN",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux",
+  "mise_en_ligne": "13/12/2026 17:14",
+  "date_limite": "15/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429756",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "EXCAVATION ET TRANSPORT DE MATERIAUX SELECTIONNE LOCAL",
+    "specs": "EXCAVATION ET TRANSPORT DE MATÉRIAUX SÉLECTIONNE LOCAL",
+    "Unité de mesure": "M3",
+    "Quantité": "5625",
+    "TVA (%)": "20",
+    "Garanties exigées": "LE PRESTATAIRE EST TENU DE PRODUIRE UNE CAUTION BANCAIRE DE 9000,00 CETTE CAUTION DOIT ETRE DEPOSE AU BUREAU DANS LES 24 HEURES QUI SUIVENT L'ACCEPTATION DE L'INVITATION ET AVAVNT LA VALIDATION DU BC"
+   },
+   {
+    "num": "#2",
+    "designation": "ÉTALAGE ET PROFILAGE DE LA PISTE PAR MATÉRIAUX SÉLECTIONNES LOCAL",
+    "specs": "ÉTALAGE ET PROFILAGE DE LA PISTE PAR MATÉRIAUX SÉLECTIONNES LOCAL",
+    "Unité de mesure": "M3",
+    "Quantité": "5625",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "RÉGLAGE COMPACTAGE DE LA PLATE FORME DE LA PISTE",
+    "specs": "RÉGLAGE COMPACTAGE DE LA PLATE FORME DE LA PISTE",
+    "Unité de mesure": "M2",
+    "Quantité": "37500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux/2026-12-15_44-2026_429756.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429755": {
+  "id": 429755,
+  "ref": "67/2026",
+  "objet": "ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+  "acheteur": "DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA",
+  "lieu": "KHOURIBGA",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab",
+  "mise_en_ligne": "13/12/2026 18:33",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429755",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "TEST GENEXPERT MTB/RIF ULTRA-10",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "600",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "MONTANT TOTALHT __ MONTANTTVA(0%) MONTANT TOTAL TTC",
+   "LIEU D'EXECUTION : LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+   "Délai d’execution : 01 jour Date et heure limites de réception des devis des concurrents est le : 16/12/2026 à 09 heures :00 minutes",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.sov.ma LE MAITRE D'OUVRAGE Page I sur"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AABC 67-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429755/57512727"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab/2026-12-16_67-2026_429755.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429754": {
+  "id": 429754,
+  "ref": "69/2026/CHP/AZILAL",
+  "objet": "Achat de mobilier de bureau pour le Centre Hospitalier Provincial d’Azilal.",
+  "acheteur": "Centre Hospitalier Provincial d'Azilal",
+  "lieu": "AZILAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "13/12/2026 17:14",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429754",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Vestiaires multi cases 9 cases avec socle",
+    "specs": "• Vestiaire multi cases de 9 cases en métal. - Hauteur: 190 cm - Largeur : 120 cm - Profondeur : 45 cm - Hauteur d'une case : 61 cm - Largeur d'une case : 35 cm - Profondeur d'une case : 42 cm. - Étagères / Tablettes fixes intégrés. - 3 niveaux à 3 casiers par niveaux. - Socle : Hauteur de 100 mm, modèle en acier réglable, - Casier métallique. - Portes verrouillables - Fermeture : serrure à clés (2 clés fournies par porte) - Couleur en bleu ciel",
+    "Unité de mesure": "Unité",
+    "Quantité": "14",
+    "TVA (%)": "20",
+    "Garanties exigées": "3 MOIS"
+   },
+   {
+    "num": "#2",
+    "designation": "Banquette à 3 places",
+    "specs": "Banquette de 3 places iso en plastique COULEUR BLEU",
+    "Unité de mesure": "Unité",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "3MOIS"
+   }
+  ],
+  "conditions": [
+   ">Lieu d'execution:le Centre HospitalierProvincial d'Azilal Date d'execution:troisO3jours apresnotification dubon de commande."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d achat N° 69 ACHAT DE MOBILIER DE BUREAU POUR CHP AZ.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429754/57510219"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-16_69-2026-CHP-AZILAL_429754.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429753": {
+  "id": 429753,
+  "ref": "43/2026",
+  "objet": "TRAVAUX D’ AMÉNAGEMENT DES ESPACES VERTS DE BÂTIMENTS ADMINISTRATIFS (ANNEXE DE LA COMMUNE ) .A LA COMMUNE D’IOUNANE, PROVINCE DE CHEFCHAOUEN",
+  "acheteur": "Commune rurale de IOUNANE",
+  "lieu": "MAROC, CHEFCHAOUEN",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes",
+  "mise_en_ligne": "13/12/2026 17:08",
+  "date_limite": "15/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429753",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et pose du Gazon naturel en rouleau (variété Bermuda (Cynodon dactylon) ou similaire y/c (Nettoyage et désherbage +Travailler et amender le sol + Nivèlement du sol + Fertilisation su sol) et tous sujétions",
+    "specs": "Fourniture et pose du Gazon naturel en rouleau (variété Bermuda (Cynodon dactylon) ou similaire y/c (Nettoyage et désherbage +Travailler et amender le sol + Nivèlement du sol + Fertilisation su sol) et tous sujétions",
+    "Unité de mesure": "M2",
+    "Quantité": "440",
+    "TVA (%)": "20",
+    "Garanties exigées": "LE PRESTATAIRE EST TENU DE PRODUIRE UNE CAUTION BANCAIRE DE 1500,00 ,CETTE CAUTION DOIT ETRE DEPOSE AU BUREAU DANS LES 24 HEURES QUI SUIVENT L'ACCEPTATION DE L'INVITATION ET AVAVNT LA VALIDATION DU BC"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes/2026-12-15_43-2026_429753.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429752": {
+  "id": 429752,
+  "ref": "66/2026",
+  "objet": "ACHAT DE FOURNITURE DE RADIOLOGIE AU PROFIT DE LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+  "acheteur": "DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA",
+  "lieu": "KHOURIBGA",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de films et de produits radiologiques",
+  "mise_en_ligne": "13/12/2026 18:32",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429752",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "FILM DE RADIOLOGIE DE DIMENSION 35 x 43 (14 x 17) EN PAQUETS",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "FILM DE RADIOLOGIE DE DIMENSION 20 x 25 (08 x 10) EN PAQUETS",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "FILM DE REPROGRAPHIE MAMOGRAPHIE 20 * 25 EN PAQUETS",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "FILM DE REPROGRAPHIE MAMOGRAPHIE 26*36 EN PAQUETS",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "MONTANTTOTALHT __ MONTANT TVA (20%)",
+   "Delai d'exécution : 01 jour.",
+   "Date et heure limites de réception des devis des concurrents est le : 16/12/2026 à 09 heures :00 minutes.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.sov.ma Page I sur 1"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AABC 66-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429752/57512688"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de films et de produits radiologiques/2026-12-16_66-2026_429752.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429751": {
+  "id": 429751,
+  "ref": "65/2026",
+  "objet": "ACHAT DE PRODUITS DE DESINFECTION DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+  "acheteur": "DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA",
+  "lieu": "KHOURIBGA",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab",
+  "mise_en_ligne": "13/12/2026 18:31",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429751",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "DETERGEANT STERANIOS 2% EN FLACON DE 5L",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "ANIOS CLEAN EXCEL D 1L ACTIF SUR : BACTERIES, MYCOBACTERIES, LEVURES, VIRUS",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "DESINFECTANT MULTI-USAGE 750ML BAC FLOR",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "GEL HYDROALCOOLIQUE 500ML BIOCIDOSE",
+    "specs": ".",
+    "Unité de mesure": "u",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "\"MONTANTIOTALTIC LIEU D’EXECUTION :",
+   "Delai d'exécution : O1 jour Date et heure limites de réception des devis des",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.sov.ma Page Ï sur 1"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AABC 65-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429751/57512659"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab/2026-12-16_65-2026_429751.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429750": {
+  "id": 429750,
+  "ref": "22/2026",
+  "objet": "Achat produits de nettoyage",
+  "acheteur": "GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE",
+  "lieu": "MIDELT",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et produits d’entretien et de nettoyage",
+  "mise_en_ligne": "13/12/2026 17:02",
+  "date_limite": "15/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429750",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Liquide parfumé nettoyant sol",
+    "specs": "Liquide parfumé nettoyant sol de marque connu de 1 er choix .",
+    "Unité de mesure": "LITRE",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "Livraison au siège du groupement a Rich centre"
+   },
+   {
+    "num": "#2",
+    "designation": "Eau de javel 12°",
+    "specs": "Eau de javel 12° de marque connu de 1 er choix.",
+    "Unité de mesure": "LITRE",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "Livraison au siège du groupement a Rich centre"
+   },
+   {
+    "num": "#3",
+    "designation": "Savon en poudre",
+    "specs": "Savon en poudre de marque certifié de 1 choix",
+    "Unité de mesure": "KG",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "Livraison au siège du groupement a Rich centre"
+   },
+   {
+    "num": "#4",
+    "designation": "Papier hygiénique",
+    "specs": "Papier hygiénique sanitaire double épaisseur unité de 9 pièces de bonne qualité sel pack ou similaire .",
+    "Unité de mesure": "UNITE",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Livraison au siège du groupement a Rich centre"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Fournitures et produits d’entretien et de nettoyage/2026-12-15_22-2026_429750.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429746": {
+  "id": 429746,
+  "ref": "48/CUC/2026",
+  "objet": "Aménagement des pavillons résidentiels des étudiant à CUC",
+  "acheteur": "CITE UNIVERSITAIRE CASABLANCA",
+  "lieu": "CASABLANCA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "13/12/2026 17:00",
+  "date_limite": "15/12/2026 17:10",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429746",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Réparation et réfection des enduits en plâtre détériorés au niveau des plafonds et des murs",
+    "specs": "-Réfection, renouvellement et restauration des parties dégradées en plâtre des plafonds et des murs. -Dépose des parties de plâtre détériorées, reprise des enduits, rebouchage, lissage et finition par peinture. compris la fourniture et pose et toutes sujetions",
+    "Unité de mesure": "M2",
+    "Quantité": "950",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-15_48-CUC-2026_429746.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429745": {
+  "id": 429745,
+  "ref": "29/2026",
+  "objet": "Achat de matériel informatique destiné à la Commune d’Imouzzer.",
+  "acheteur": "Commune de IMOUZZER",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "13/12/2026 16:42",
+  "date_limite": "16/12/2026 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429745",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "ORDINATEUR DE BUREAU PROFESSIONNEL",
+    "specs": "Processeur : Intel® Core™ i5-14500 (jusqu’à 5,0 GHz avec la technologie Intel® Turbo Boost, 24 Mo de mémoire cache L3, 14 coeurs, 20 threads) Mémoire RAM : 8 Go de mémoire DDR5-4800 MT/s Disque dur : SSD PCIe® NVMe™ M.2 512 Go Carte graphique : Intel® UHD 770 Graveur DVD/RW ultra-plat 9,5 mm Réseaux : Carte combinée Realtek RTL8111HSH-CG GbE intégré Connectivité Avant 2 ports USB Type-A à 10Gbps, 3 USB Type-A à 5Gbps, USB Type-C®, combo casque/microphone, Arrière 2 USB 2.0 Type-A, HDMI, DisplayPort™, VGA, RJ-45, connecteur d’alimentation, série, 1 entrée ligne, 1 sortie ligne Système d’exploitation : Windows 11 pro Programme : Microsoft Office 2024 Pro Plus Unité centrale + Écran HP 322pv 21.45 Garantie 1an",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les concurrents sont tenus de joindre les catalogues de l'ensemble des articles proposés, faisant apparaître clairement les références techniques du matériel à fournir. Ces catalogues doivent être transmis, sous format électronique, à l'adresse suivante :"
+   },
+   {
+    "num": "#2",
+    "designation": "PC PORTABLE PROFESSIONNEL",
+    "specs": "Processeur AMD Ryzen™ 7 5825U (8C / 16T, 2.0 / 4.5GHz, 4MB L2 / 16MB L3) Mémoire : 8GB DDR4-3200 soudé Disque dur : 512 Go SSD M.2 2242 PCIe 4.0×4 NVMe® Taille de l’écran : Ecran 15.6″ FHD (1920×1080) TN 250nits Anti-glare, 45% NTSC Carte graphique AMD Radeon™ Graphics Carte Wi-Fi® 6, 802.11ax 2×2 + BT5.2, Ethernet 100/1000M (RJ-45) Connectivité : USB-A (USB 5Gbps / USB 3.2 Gen 1),USB-C (USB 5Gbps / USB 3.2 Gen 1), avec USB 45-65W et DisplayPort™ 1.2®), USB 2.0, HDMI 1.4b, RJ-45, combo casque/micro Audio: Haut-parleurs stéréo, 1,5 W x2 Clavier non Rétro-éclairé, français Système d’exploitation : Windows 11 pro Programme : Microsoft Office 2024 Pro Plus Garantie 1 an",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les concurrents sont tenus de joindre les catalogues de l'ensemble des articles proposés, faisant apparaître clairement les références techniques du matériel à fournir. Ces catalogues doivent être transmis, sous format électronique, à l'adresse suivante :"
+   },
+   {
+    "num": "#3",
+    "designation": "IMPRIMANTE LASER MONOCHROME",
+    "specs": "Vitesse d’impression jusqu’à 29 ppm, 7 s 600 x 600 ppp , 64 Mo, 150 f AirPrint™, USB 2.0 haute vitesse Recto Verso",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-16_29-2026_429745.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429744": {
+  "id": 429744,
+  "ref": "BC/60/2026/CH",
+  "objet": "Acquisition des scies de découpe du bois et des herbes pour l’entretien du réseau routier de la DPETL de Chefchaouen, Province de Chefchaouen",
+  "acheteur": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN",
+  "lieu": "CHEFCHAOUEN",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "13/12/2026 16:39",
+  "date_limite": "15/12/2026 16:45",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429744",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Scie à chaîne à essence, Tronçonneuse de découpe du bois",
+    "specs": "Ce prix rémunère à l’unité la fourniture d’une scie à chaîne à essence de 1ère qualité de marque KENMAX ou équivalent avec les caractéristiques suivantes : - Système Anti-vibration – Pour un contrôle maximal et une utilisation confortable. - Griffe en métal pour une bonne préhension dans le bois et une meilleure stabilité lors de la coupe. - Puissant moteur de 2100W - SCIE À CHAÎNE À ESSENCE - Type de moteur : Refroidi par air, deux temps. - Moteur monocylindre : Cylindrée - Puissance de sortie nominale : 1E45F 52cc 2.1kw/8500rpm Prix payé à l’unité",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Tronçonneuse rechargeable avec 2 batteries",
+    "specs": "Ce prix rémunère à l’unité la fourniture d’une scie à chaîne à essence de 1ère qualité avec les caractéristiques suivantes : - Autonomie prolongée grâce aux 2 batteries rechargeables incluses. - Coupe précise et efficace, idéale pour différents types de branches. - Design compact et portable, facile à transporter et à utiliser. - Prise en main confortable avec sa poignée ergonomique antidérapante. - Polyvalence d’utilisation, adaptée pour le jardinage, l’élagage et les petites tâches agricoles. Prix payé à l’unité",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Ce prix rémunère à l’unité la fourniture d’une scie à chaîne à essence de 1ère qualité de marque KENMAX ou équivalent avec les caractéristiques suivantes :",
+   "Lieu d’exécution : Parc de la DPETL de Chefchaouen - Chefchaouen Délai d’exécution : 7 (Sept) jours à compter de la date d’attribution du BC.",
+   "Date et heure limites de réception des devis : 15/12/2026 à 16h45.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT SUR BON DE COMMANDE SCIE BOIS 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429744/57508972"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-15_BC-60-2026-CH_429744.md",
+  "ajoute_le": "13/12/2026 21:20"
+ },
+ "429743": {
+  "id": 429743,
+  "ref": "29/2026",
+  "objet": "ACHAT D'EQUIPEMENTS INDIVIDUELS DES SPORTIFS POUR LES DEUX CSP : (ITZER ET IMILCHIL) relevant de LA DIRECTION PROVINCIALE AUPRÈS DU MINISTÈRE DE LA JEUNESSE DE LA CULTURE ET DES SPORTS – DÉPARTEMENT DE LA JEUNESSE – PROVINCE DE MIDELT DU MINISTERE DE LA JEUNESSE DE LA CULTURE ET DES SPORTS –DEPARTEMENT DE LA JEUNESSE - PROVINCE DE MLDELT.",
+  "acheteur": "DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT",
+  "lieu": "MAROC, MIDELT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et",
+  "mise_en_ligne": "13/12/2026 16:42",
+  "date_limite": "15/12/2026 17:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429743",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ensemble t-shirt et maillot de sport :",
+    "specs": "Chaque ensemble comprend un T-shirt et un maillot de sport répondant aux caractéristiques suivantes : Confection en tissu polyester ou matière textile équivalente, adaptée à la pratique sportive. Matière légère, respirante et permettant une bonne évacuation de la transpiration. • Manches courtes et coupe adaptée aux mouvements sportifs. • Coutures solides et finitions régulières. • Bonne résistance à l'usure et aux lavages répétés. • Bonne tenue des couleurs. • Tailles disponibles : S, M, L, XL et XXL, selon les besoins des bénéficiaires. • Couleurs et modèles à choisir par le maître d'ouvrage.",
+    "Unité de mesure": "u",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "BALLON DE SPORT :",
+    "specs": "• Ballon neuf destiné à la pratique sportive, présentant les caractéristiques suivantes : • Revêtement extérieur résistant à l'abrasion et à l'utilisation régulière. • Surface assurant une bonne adhérence et une manipulation aisée. • Chambre intérieure assurant une bonne conservation de la pression. • Bonne résistance aux chocs et aux sollicitations répétées. • Forme sphérique régulière et bonne stabilité lors de l'utilisation. • Valve de gonflage adaptée et étanche. • Dimensions, poids et caractéristiques conformes aux exigences de la discipline sportive concernée.",
+    "Unité de mesure": "u",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "SURVÊTEMENT DE SPORT AVEC CHAUSSURES DE SPORT :",
+    "specs": "• Chaque ensemble comprend un survêtement complet et une paire de chaussures de sport. • A. Survêtement : • Ensemble composé d'une veste et d'un pantalon assortis. • Confection en tissu polyester ou matière équivalente, adaptée à la pratique sportive. • Tissu léger, confortable et résistant à l'usure. • Veste munie d'une fermeture à glissière sur toute sa longueur. • Pantalon doté d'une taille élastique assurant un bon maintien. • Présence de poches fonctionnelles. • Coutures renforcées et finitions soignées. • Bonne tenue des couleurs après lavage. • Tailles disponibles : S, M, L, XL et XXL, selon les besoins des bénéficiaires. • B. Chaussures de sport : • Chaussures adaptées aux activités physiques et sportives. • Tige en matière textile respirante ou matière équivalente. • Doublure intérieure assurant le confort du pied. • Fermeture par lacets ou système équivalent garantissant un maintien adapté. • Semelle extérieure souple, résistante à l'usure et offrant une bonne adhérence. • Semelle intérieure confortable. • Pointures adaptées aux bénéficiaires, selon les besoins exprimés par le maître d'ouvrage. • Unité : Ensemble complet (un survêtement et une paire de chaussures).",
+    "Unité de mesure": "u",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Dimensions, poids et caractéristiques conformes aux exigences de la discipline sportive concernée.",
+   "Lieu d'execution : la direction provinciale du MJCS département de la jeunesse province de MIDELT.",
+   "Délai d'execution : 7 jours Date et heure limites de réception des devis des concurrents : 1e 15/12/2026 17h :00 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessibleal'adressewww.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis dachat sur BC n 29-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429743/57509149"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2026-12-15_29-2026_429743.md",
+  "ajoute_le": "13/12/2026 21:21"
+ },
+ "429741": {
+  "id": 429741,
+  "ref": "21/2026",
+  "objet": "ACHAT DE D'OUTILLAGE AU PROFIT L’UNITE DE LA MAINTENANCE BIOMEDICALE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE OUED EDDAHAB",
+  "acheteur": "DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "13/12/2026 16:34",
+  "date_limite": "15/12/2026 16:40",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429741",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Visseuse M18 MILWAUKEE ou équivalent",
+    "specs": "Visseuse M18 MILWAUKEE ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Fer à souder 100 WATT avec support ou équivalent",
+    "specs": "Fer à souder 100 WATT avec support ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Jeu de clés mixtes de 5 à 24 mm FACOM ou équivalent",
+    "specs": "Jeu de clés mixtes de 5 à 24 mm FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Jeu de clés pipe de 5 à 24 mm FACOM ou équivalent",
+    "specs": "Jeu de clés pipe de 5 à 24 mm FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Jeu de clés 6 pans FACOM ou équivalent",
+    "specs": "Jeu de clés 6 pans FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Jeu de tournevis plats isolés de différentes tailles FACOM ou équivalent",
+    "specs": "Jeu de tournevis plats isolés de différentes tailles FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Jeu et modules de tournevis Philips isolées différentes tailles ou équivalent",
+    "specs": "Jeu et modules de tournevis Philips isolées différentes tailles ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Jeu de tournevis torx FACOM ou équivalent",
+    "specs": "Jeu de tournevis torx FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Tournevis mutilâmes FACOM ou équivalent",
+    "specs": "Tournevis mutilâmes FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Coffrets de 8 tournevis micro tech ou équivalent",
+    "specs": "Coffrets de 8 tournevis micro tech ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Pince à bec demi round coudé gainé FACOM ou équivalent",
+    "specs": "Pince à bec demi round coudé gainé FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Pince à dénuder",
+    "specs": "Pince à dénuder",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Pince à sertir +cosses FACOM ou équivalent",
+    "specs": "Pince à sertir +cosses FACOM ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Jeu de brucelles",
+    "specs": "Jeu de brucelles",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Bobine de fil à souder à usage polyvalent",
+    "specs": "Bobine de fil à souder à usage polyvalent",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Ruban ptfe",
+    "specs": "Ruban ptfe",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Pompe à dessouder",
+    "specs": "Pompe à dessouder",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Cordons de raccordement noir et rouge",
+    "specs": "Cordons de raccordement noir et rouge",
+    "Unité de mesure": "boitiers",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Pinceau sois doux + brosse métallique",
+    "specs": "Pinceau sois doux + brosse métallique",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delaid'execution:O1jour(l'executiondelaprestationprendraeffetapresvisaetnotificationduBondecommande) Dateetheurelimitesdereceptiondesdevisdesconcurrents:15/12/2026a16heures40minutes Les plis des concurrents sont deposesparvoieelectronique dans leportail desmarchespublics accessiblea 1'adresse:",
+   "Garanties exigees L'attributairedupresentbon decommandeest tenudeproduirelesechantillonsselonlesspecificationsdemandeespour tous lesarticlesaubureaudumaterieldelaDelegationduMinisteredelaSanteetdelaProtectionSocialeOuedEddahaba Dakhla,siseaAvenueEIWalaa,B.P294-Dakhla,avantlecommencement delalivraison",
+   "La livraisondevraetreglobaleetcomplete,aucunelivraisonpartiellenesera acceptee."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis_BDC_21_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429741/57508841"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-15_21-2026_429741.md",
+  "ajoute_le": "13/12/2026 21:21"
+ },
+ "429739": {
+  "id": 429739,
+  "ref": "64/2026",
+  "objet": "ACHAT DE MATERIEL D'ATELIER DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE KHOURIBGA.",
+  "acheteur": "DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA",
+  "lieu": "KHOURIBGA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "13/12/2026 18:31",
+  "date_limite": "16/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429739",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "CHARIOT DIABLE ; CAPACITÉ : 500 KG POIDS : 16 KG MATIÈRE : MÉTAL ; TUBE : DIAMÈTRE 3 MM ; FER ROND : 30 MM ; PLATEAU : ACIER 3MM ; DIMENSION PLATEAU : 500X260 MM",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "TRANSPALETTE MANUEL ROUE CAOUTCHOUC 2500 KG ; TYPE DE PRODUIT : TRANSPALETTE MANUEL ; CAPACITE DE CHARGE : 2 500 KG (2,5 TONNES) ; HAUTEUR MINIMALE DES FOURCHES : 85 MM ; HAUTEUR MAXIMALE DES FOURCHES : 200 MM ; DIMENSIONS DES FOURCHES : 550 × 1 150 MM ; ROUES DIRECTRICES : 200 × 50 MM ; GALETS DE CHARGE : TANDEM 80 × 70 MM ; MATERIAU DES ROUES : CAOUTCHOUC ; POIGNEE : CAOUTCHOUC ERGONOMIQUE",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "POSTE A SOUDÉ BEST-250A - INTIMAX COMPLET + LUNETTE DE SOUDURE PROTECTION ÉLECTRONIQUE",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "GRUE D’ATELIER DÉMONTABLE MANUELLE 01 TONNE AU MINIMUM",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delai d'exécution : 01 jour Date et heure limites de",
+   "réception des devis des concurrents est le :",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.sov.ma LE MAITRE D'OLHRIGE"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AABC 64-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429739/57512642"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-16_64-2026_429739.md",
+  "ajoute_le": "13/12/2026 21:21"
+ },
+ "429730": {
+  "id": 429730,
+  "ref": "99/FSTM/2026",
+  "objet": "Restauration dans le cadre de l’organisation de séminaires dans le cadre du Projet STELLAR (VLIR-UOS)",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH",
+  "lieu": "MARRAKECH",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "13/12/2026 16:42",
+  "date_limite": "15/12/2026 17:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429730",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "• Dejeuner le 16 decembre 2026 • Assortiments des salades marocaines : Zaalouk, taktouka, legumes marines à la marocaine • Poisson ( ombrine ou pageot ) farçis aux fruits de mer et vermicelle au four • Dessert : Corbeille de fruits varie 5kg Boissons: Eau minerale 2 bouteille de 1,5L,soda 3 bouteilles de 1L.",
+    "specs": "• Dejeuner le 16 decembre 2026 • Assortiments des salades marocaines : Zaalouk, taktouka, legumes marines à la marocaine • Poisson ( ombrine ou pageot ) farçis aux fruits de mer et vermicelle au four • Dessert : Corbeille de fruits varie 5kg Boissons: Eau minerale 2 bouteille de 1,5L,soda 3 bouteilles de 1L.",
+    "Unité de mesure": "Table de 10 personnes",
+    "Quantité": "3",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "• Dejeuner le 17 decembre 2026 • Salade niçoise : Riz, thon, mais, Laitue, pomme de terre, carotte, haricot vert, betterave ,concombre, oeufs, jumbo • Tanjia de jarret veau (4kg) .. • Dessert : Corbeille de fruits varie 5kg Boissons: Eau minerale 2 bouteille de 1,5L, soda 3 bouteilles de 1L.",
+    "specs": "• Dejeuner le 17 decembre 2026 • Salade niçoise : Riz, thon, mais, Laitue, pomme de terre, carotte, haricot vert, betterave ,concombre, oeufs, jumbo • Tanjia de jarret veau (4kg) .. • Dessert : Corbeille de fruits varie 5kg Boissons: Eau minerale 2 bouteille de 1,5L, soda 3 bouteilles de 1L.",
+    "Unité de mesure": "Table de 10 personnes",
+    "Quantité": "3",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "• Dejeuner le 18 decembre 2026 • Salade : variantes de legumes sautes • Poulet au four • Dessert : Corbeille de fruits varie 5kg Boissons: Eau minerale 2 bouteille de 1,5L, soda 3 bouteilles de 1L.",
+    "specs": "• Dejeuner le 18 decembre 2026 • Salade : variantes de legumes sautes • Poulet au four • Dessert : Corbeille de fruits varie 5kg Boissons: Eau minerale 2 bouteille de 1,5L, soda 3 bouteilles de 1L.",
+    "Unité de mesure": "Table de 10 personnes",
+    "Quantité": "3",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : Faculté des Sciences Semlalia Marrakech La mise en place et le service est assuré par le prestataire.",
+   "La date et l’heure limite de réception des devis des concurrents : Le 15/12/2026 à 17h00.",
+   "Les devis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 99-fstm-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429730/57508503"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2026-12-15_99-FSTM-2026_429730.md",
+  "ajoute_le": "13/12/2026 21:21"
+ },
+ "429723": {
+  "id": 429723,
+  "ref": "80/2026",
+  "objet": "Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT",
+  "acheteur": "Commune rurale de AIT-YAHYA",
+  "lieu": "MIDELT",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "13/12/2026 18:20",
+  "date_limite": "16/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429723",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Gasoil",
+    "specs": "NB : LA QUANTITE DE LIVRAISON JOURNALIÈRE DE CETTE PRESTATION SERA SUR COMMANDE SUIVANT LES BESOIN DE LA COMMUNE",
+    "Unité de mesure": "T",
+    "Quantité": "10",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Unite de Garanties N° Designation Caracteristiqueset mesure Quantite Exigees specification NB:LAQUANTITEDE Sur ordre du president chaque concurrent",
+   "JOURNALIEREDE est tenu de fournir,une attestation ou CETTEPRESTATION autorisationofficielle,delivreeparles 1 Gasoil SERASUR T 10 autorites competentes,lui conferant le COMMANDESUIVANT droitd'exercerl'activitede",
+   "Lieu d'execution:communed'AitYahya Delai d'execution ouDate delivraison dela prestation:8mois.",
+   "Sur ordre du president chaque concurrent est tenu de fournir, une attestation ou autorisation officielle, delivree par les autorites competentes, lui conferant le droit d'exercer 'activité de commercialisation des produits petroliers (carburants) et une caution de 3 % dans un delai qui ne concurrent sera ecarte et son offre rejetée comme non conforme.",
+   "Date et heure limites de reception des devis des concurrents : 16/12/2026 a 16 :00 Les plis des concurrents sont deposés par voie electronique dans le portail des marches publics accessible a I'adresse www.marchespublics.gov.ma.",
+   "Sur ordre du président, I'entrepreneur est oblige de presenter une caution de 3% de montant du devis apres sa confirmation dans un delais de 72 h a compter de la date de sa confirmation et ce avant attribution du bon de commande du maitre d'ceuvre ."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis 802026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429723/57512257"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-16_80-2026_429723.md",
+  "ajoute_le": "13/12/2026 21:21"
+ },
+ "429644": {
+  "id": 429644,
+  "ref": "44/2026/CHPESS",
+  "objet": "Travaux peinture des couloirs , services Hospitaliers et murs externes du bâtiment du Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’Essaouira)",
+  "acheteur": "DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "13/12/2026 16:21",
+  "date_limite": "15/12/2026 16:25",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429644",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Peinture vinylique intérieur su plafond y/c grattage de l’ancienne peinture",
+    "specs": "Ce prix comprend la réalisation du revêtement de peinture vinylique sur un support sain. Le présent article concerne le décapage de la peinture existante par grattage, brossage et nettoyage puis application des peintures nouvelles sur support après la préparation : • Application d'une couche diluée au maximum à 5 % de peinture vinylique de meilleure marque. Réf. VINYLASTRAL ou équivalent en qualité et en prix (à exécuter après ordre de service correspondant). • Application à 12 heures d'intervalle de deux couches non diluées de la même peinture. • Nettoyage du chantier : • Évacuation des gravats et déchets générés pendant les travaux. • Nettoyage final de l’ensemble des surfaces. • Y compris toutes les sujétions jusqu’à la mise en état.",
+    "Unité de mesure": "M 2",
+    "Quantité": "4500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Peinture glycérophtalique laquée sur mur intérieur y/c grattage de l’ancienne peinture",
+    "specs": "Le présent article concerne le décapage de la peinture existante par grattage, brossage et nettoyage puis application des peintures nouvelles sur enduit au mortier de ciment ou plâtre. • Égrenage, ponçage et rebouchage éventuel des fissures, trous. • Brossage énergique à la brosse en chiendent des enduits de toutes natures afin d'enlever toutes parties non adhérentes (sablonneuses ou autres), ou grattage des peintures existantes au couteau puis dépoussiérage. • Une couche d’impression. • 2 couches d’enduisage sur nouvel enduit au mortier de ciment. • 1 rebouchage partiel à l’enduit des supports existants. • Ponçage. • 2 couches d’émail à 12 heures d’intervalle pour obtenir un résultat satisfaisant. • La couleur de la peinture doit être réalisée au choix de maître d'ouvrage pour un échantillon doit être approuvé par maître d'ouvrage. • Nettoyage du chantier : - Évacuation des gravats et déchets générés pendant les travaux. - Nettoyage final de l’ensemble des surfaces. • Y compris toutes les sujétions jusqu’à la mise en état.",
+    "Unité de mesure": "M2",
+    "Quantité": "5600",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Peinture vinylique extérieur su mur y/c grattage de l’ancienne peinture",
+    "specs": "Ce prix comprend la réalisation du revêtement de peinture vinylique sur un support sain. Le présent article concerne le décapage de la peinture existante par grattage, brossage et nettoyage puis application des peintures nouvelles sur support après la préparation : • Application d'une couche diluée au maximum à 5 % de peinture vinylique de meilleure marque. Réf. VINYLASTRAL ou équivalent en qualité et en prix (à exécuter après ordre de service correspondant). • Application à 12 heures d'intervalle de deux couches non diluées de la même peinture. • Nettoyage du chantier : • Évacuation des gravats et déchets générés pendant les travaux. • Nettoyage final de l’ensemble des surfaces. • Y compris toutes les sujétions jusqu’à la mise en état.",
+    "Unité de mesure": "M2",
+    "Quantité": "24500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-15_44-2026-CHPESS_429644.md",
+  "ajoute_le": "13/12/2026 21:21"
+ },
+ "429326": {
+  "id": 429326,
+  "ref": "17/2026",
+  "objet": "Réalisation d’une prestation de buffet à l’occasion de la cérémonie de clôture des programmes de formation ASSASS et d’administration associative, au profit des jeunes relevant de la Préfecture de M’diq-Fnideq. Consistance de la prestation : Cérémonie de clôture conjointe des programmes de formation ASSASS (400 jeunes) et d’administration associative (350 jeunes), soit 750 personnes.",
+  "acheteur": "DIRECTEUR PROVINCIAL DE JEUNNES ET SPORT PROVINCE DE MEDIAQ FNIDEQ",
+  "lieu": "MDIQ-FNIDEQ",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "13/12/2026 19:03",
+  "date_limite": "15/12/2026 19:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/429326",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Réalisation d’une prestation de buffet à l’occasion de la cérémonie de clôture des programmes de formation ASSASS et d’administration associative, au profit des jeunes relevant de la Préfecture de M’diq-Fnideq.",
+    "specs": "• 4 pièces salées : 1 mini-quiche, 1 mini-pizza, 1 briouate salée et 1 mini-sandwich. Poids minimal : 25 g par pièce salée. • 3 pièces sucrées : assortiment de pâtisseries marocaines et petits fours, poids minimal : 20 g par pièce. • 1 part de Tarte aux amandes de qualité supérieure, préparée à base d’amandes et d’ingrédients frais, avec une garniture généreuse aux amandes. Présentée entière, découpée en parts régulières de 80 g minimum par personne. • 1 verre de jus de fruits de 20 cl, servi frais. • 1 bouteille d’eau minérale de 33 cl, scellée et de marque autorisée. • Fruits secs : assortiment individuel de 30 g minimum, comprenant au moins trois variétés. • Café et thé servis à volonté pendant la durée du buffet.",
+    "Unité de mesure": "Pers.",
+    "Quantité": "750",
+    "TVA (%)": "10",
+    "Garanties exigées": "7"
+   }
+  ],
+  "conditions": [
+   "de formation ASSAsS et d’administration associative, au profit des jeunes relevant de la Prefecture de M'diq-Fnideq.",
+   "Ceremonie de cloture conjointe des programmes de formation AsSAsS (4o0 jeunes) et d’administration associative(350 jeunes),soit 750 personnes.",
+   "1 · 4 pieces salees : 1 mini-quiche, 1 mini-pizza, 1 briouate salee et 1 mini-sandwich.",
+   "Poids minimal : 25gpar piece salée.",
+   "3 pieces sucrees:assortiment de patisseries marocaines et petits fours, poids minimal : 20 g par piece.",
+   "Lieu d’execution: maison des jeunes (m’diq - martil - aliyine], Prefecture de M'diq-Fnideq.",
+   "Delai d'execution : 1 jours.",
+   "La garantieexigee:caution de70oDH,a deposeraubureau de laDirectionProvinciale duMinistere delaJeunesse,dela Culture et desSports-DepartementdelaJeunesse-M'diq-Fnideq,avant la dated’ouverture desplis Dateetheurelimitesdereceptiondesdevisdesconcurrents:Le14/12/2026a14:00 Lesplisdesconcurrentssontdeposesparvoie electronique dans le portail desmarchespublics accessiblea l'adresse"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "17-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/429326/57513846"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2026-12-15_17-2026_429326.md",
+  "ajoute_le": "13/12/2026 21:22"
+ },
+ "428974": {
+  "id": 428974,
+  "ref": "48/2026/CQA-SAT",
+  "objet": "Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – Décision d'annulation n° 117/2026/CQASAT/D du 11/12/2026",
+  "acheteur": "Centre de Qualification Agricole de Souk Tlet Allal Tazi",
+  "lieu": "Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra",
+  "categorie": "Fournitures",
+  "nature": "Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en",
+  "mise_en_ligne": "13/12/2026 19:30",
+  "date_limite": "16/12/2026 12:00",
+  "annule": true,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/428974",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "ANNULATION",
+    "specs": "Annulation de l'Avis d'achat N° 26/2026/CQA-SAT par la décision n° 117/2026/CQASAT/D du 11/12/2026 : l'avis, son estimation et les devis reçus ont appliqué la TVA au taux de 20 % à des fournitures scolaires exonérées de la taxe sur la valeur ajoutée (article 91 du Code général des impôts, tel que modifié par la loi de finances 2024). Avis d'information : aucun devis n'est sollicité.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "0",
+    "Garanties exigées": "Néant"
+   }
+  ],
+  "conditions": [
+   "Direction de l’Enseignement, de la Formation et de la Recherche Direction Régionale de l’Agriculture de Rabat-Salé-Kenitra Centre de Qualification Agricole de Souk Tlat Allal Tazi Avis d'achat sur Bon de Commande N° 48/2026/CQA-SAT – Annulation de l'Avis N°",
+   "Le Centre de Qualification Agricole de Souk Tlat Allal Tazi, sis à Sidi Allal Tazi, province de Kénitra, porte à la connaissance des concurrents, par le présent avis N° 48/2026/CQA-SAT, que l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT relatif à l'achat de fournitures scolaires et pédagogiques, dont la date limite de réception des devis était fixée au 04/12/2026 à 12h00, est annulé par la décision n° 117/2026/CQASAT/D du 11/12/2026, prise en",
+   "117/2026/CQASAT/D du 11/12/2026 : l'avis, son estimation et les devis reçus ont appliqué la TVA au taux de 20 % à des fournitures scolaires exonérées de la taxe sur la valeur ajoutée (article 91 du Code général des impôts, tel que modifié par la loi de finances 2024). TVA : 0 %.",
+   "3. Lieu : Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra.",
+   "4. Délai : sans objet (avis d’information).",
+   "aucun devis n'est sollicité et aucune suite ne lui sera donnée ;",
+   "Centre de Qualification Agricole de Sidi Allal Tazi N° 117/2026/CQASAT/D Sidi Allal Tazi, le 11/12/2026 DÉCISION D'ANNULATION DE L'AVIS D'ACHAT N° 26/2026/CQA-SAT",
+   "Vu l'arrêté n° 1692-23 du 23 juin 2023 relatif à la dématérialisation des procédures, des documents et des pièces relatifs ✓ aux marchés publics ;",
+   "PÉDAGOGIQUES (chapitre 1212020000, projet 30, ligne 11), avec date limite de réception des devis fixée au 04/12/2026 à 12h00 ;",
+   "Vu le résultat de l'ouverture des devis sur le portail des marchés publics, faisant ressortir ✓ cinq (5) devis reçus, dont le moins-disant, présenté par la société DETER-LAND, s'élève à 6 843,60 DH TTC, soit 5 703,00 DH HT majorés d'une",
+   "Considérant que l'avis d'achat précité et son estimation ont été établis en appliquant la TVA au taux de 20 % à des ✓ fournitures scolaires exonérées de cette taxe, et que les devis reçus, y compris celui du moins-disant, ont été présentés sur cette même base ; que le classement des devis et l'attribution ont ainsi été prononcés sur des montants TTC incluant",
+   "Considérant que l'engagement de la dépense correspondante (dépense n° 20/2026 sur la plateforme GID, d'un montant ✓ de 6 912,03 DH intérêts moratoires compris), en attente de visa, ne peut être visé ni payé sur la base d'un montant comprenant une TVA non exigible ;"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_48-2026_CQA-SAT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/428974/57457983"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en/2026-12-16_48-2026-CQA-SAT_428974.md",
+  "ajoute_le": "13/12/2026 21:22"
  }
 }

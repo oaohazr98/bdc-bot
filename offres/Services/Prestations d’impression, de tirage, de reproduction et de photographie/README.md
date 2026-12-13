@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (60)
+## ⏳ En cours (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 20:00 | 93/2026/DMSPSG | [MPRESSION DES IMPRIMES STANDARDS POUR L’APPUI AUX MISSIONS DES PROGRAMMES DE SANTE AU PROFIT DE SRES ET DE LA COMMISSION](2026-12-13_93-2026-DMSPSG_429032.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 14/12/2026 08:00 | 044/2026 | [Prestation d’impression des supports de communication pour différents colloques et séminaires organisés par les départem](2026-12-14_044-2026_428826.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 08:00 | 043/2026 | [Prestation d’impression des feuilles d’examen pour la faculté des lettres et des sciences humaines Ain Chock de Casablan](2026-12-14_043-2026_428757.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 08:30 | 22/SB-BC/2026 | [IMPRESSION DE DOCUMENTS DESTINEE AUX L’ECOLE LEADER ET CENTRE D'EXAMEN ET AUTRES ACTIVITES DE LA DIRECTION PROVINCIALE D](2026-12-14_22-SB-BC-2026_427193.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
@@ -67,10 +66,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (44)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 20:00 | 93/2026/DMSPSG | [MPRESSION DES IMPRIMES STANDARDS POUR L’APPUI AUX MISSIONS DES PROGRAMMES DE SANTE AU PROFIT DE SRES ET DE LA COMMISSION](2026-12-13_93-2026-DMSPSG_429032.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 13/12/2026 17:00 | 06/2026 | [Impression, conception, fourniture et installation d'une enseigne institutionnelle pour le compte du Service de la Forma](2026-12-13_06-2026_428934.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 13/12/2026 17:00 | 18/DRFPO/2026 | [Impression et personnalisation de coffrets et d’agendas pour le compte de la Délégation Régionale de la Formation Profes](2026-12-13_18-DRFPO-2026_428933.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
 | 13/12/2026 17:00 | 20/2026 | [Frais d'impression pour le compte du Service de la Formation Professionnelle de Béni Mellal](2026-12-13_20-2026_428930.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |

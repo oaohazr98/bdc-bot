@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 18:15 | 25s/2026 | [achat de matériel de sport pour les établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_25s-2026_429012.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
 | 14/12/2026 08:00 | 131/2026 | [Acquisition des équipements pour un projet de Café au profit de l’autoentrepreneur HICHAM BENDAG](2026-12-14_131-2026_426441.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 08:00 | 129/2026 | [Acquisition des équipements pour un projet de boulangerie au profit de l’autoentrepreneur AICHA OUMANSOUR](2026-12-14_129-2026_426410.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 09:00 | 40/2026 | [Achat de matériels et articles de sports pour la commune](2026-12-14_40-2026_426733.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
@@ -64,12 +63,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:25 | 84/DPB/2026 | [Achat de mobilier d'internat au profit des internes des écoles communautaires et des établissements collégiaux relevant ](2026-12-15_84-DPB-2026_429538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 15:30 | 86/DPB/2026 | [Achat de deux (02) réfrigérateurs double porte grand volume (500 à 550 Litres) au profit des cantines scolaires des étab](2026-12-15_86-DPB-2026_429555.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 16:30 | 70/2026/DAAJ | [Achat de matériel de cuisine pour le compte du Ministère de l'Agriculture, de la Pêche Maritime et de la souveraineté al](2026-12-15_70-2026-DAAJ_429164.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
+| 15/12/2026 17:00 | 29/2026 | [ACHAT D'EQUIPEMENTS INDIVIDUELS DES SPORTIFS POUR LES DEUX CSP : (ITZER ET IMILCHIL) relevant de LA DIRECTION PROVINCIAL](2026-12-15_29-2026_429743.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (50)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 18:15 | 25s/2026 | [achat de matériel de sport pour les établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_25s-2026_429012.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
 | 13/12/2026 16:00 | 66/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-13_66-2026_428794.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 13/12/2026 15:15 | 65/2026 | [ACHAT DE MATERIEL DE SPORT AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-13_65-2026_428553.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 13/12/2026 14:30 | 252/2026/DMSPSNADOR | [Achat des articles de cuisine pour le Nouveau CHP Nador.](2026-12-13_252-2026-DMSPSNADOR_428002.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |

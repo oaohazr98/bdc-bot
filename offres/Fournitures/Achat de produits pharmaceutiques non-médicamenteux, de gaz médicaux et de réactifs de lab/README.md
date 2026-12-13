@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |
 | 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 15/12/2026 16:30 | 14/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l'internat de l’Institut des Techniciens Spécialisées en Agriculture d’Er-](2026-12-15_14-2026-ITSAE_429688.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 16/12/2026 09:00 | 67/2026 | [ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA](2026-12-16_67-2026_429755.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
+| 16/12/2026 09:00 | 65/2026 | [ACHAT DE PRODUITS DE DESINFECTION DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROV](2026-12-16_65-2026_429751.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 
 ## Clôturés (19)
 

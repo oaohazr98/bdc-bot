@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 17:30 | 07/DPES/2026 | [Organisation d’une journée de restitution et de présentation des résultats des journées de sensibilisations autour du Pr](2026-12-13_07-DPES-2026_428949.md) | DIRECTEUR DE LA PROMOTION DE L'ECONOMIE SOCIALE | RABAT |
 | 14/12/2026 08:00 | 11/FEGN/2026. | [Frais d'organisation à l’occasion de: "6e Conférence internationale d’économétrie de l’environnement CE2 2026"](2026-12-14_11-FEGN-2026_428380.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 14/12/2026 09:00 | 38/2026 | [prestation d'organisation et animation de la rencontre regionale des foyer féminin relevant de la direction régionale ca](2026-12-14_38-2026_428120.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
 | 14/12/2026 09:00 | 14/2026/DRH | [Organisation de deux séminaires au profit des fonctionnaires du Ministère de l’Agriculture, de la Pêche Maritime et de l](2026-12-14_14-2026-DRH_428001.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
@@ -19,10 +18,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |
 | 15/12/2026 12:45 | 67/2026 | [Organisation d’une journée de sensibilisation au profit des entreprises et des apprentis bénéficiaires du programme de l](2026-12-15_67-2026_429673.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 
-## Clôturés (14)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 17:30 | 07/DPES/2026 | [Organisation d’une journée de restitution et de présentation des résultats des journées de sensibilisations autour du Pr](2026-12-13_07-DPES-2026_428949.md) | DIRECTEUR DE LA PROMOTION DE L'ECONOMIE SOCIALE | RABAT |
 | 13/12/2026 12:00 | 24/2026 | [Organisation d'une manifestation culturelle et sportive au profit des étudiants de la cité universitaire Moulay Ismail R](2026-12-13_24-2026_427865.md) | CITE UNIVERSITAIRE MOULAY ISMAIL-RABAT | RABAT |
 | 12/12/2026 22:00 | 46-2026 | [Organisation d’une manifestation culturelle dédiée à la valorisation du patrimoine et du savoir-faire artisanal en marge](2026-12-12_46-2026_427827.md) | CHAMBRE DE L'ARTISANAT DE LA REGION MARRAKECH SAFI | MAROC, MARRAKECH |
 | 12/12/2026 12:30 | 10/12/FNC/2026 | [Frais de réception relatifs au Forum d'entreprises (15 et 16 décembre 2026) et au Hackathon (18 et 19 décembre 2026) org](2026-12-12_10-12-FNC-2026_427052.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |

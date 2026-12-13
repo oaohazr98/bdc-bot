@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:00 | 23/2026 | [Entretien et Recharge complète des extincteurs au niveau des établissements de formation OFPPT /CFP EL JADIDA](2026-12-14_23-2026_428438.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL JADIDA | EL JADIDA |
 | 14/12/2026 14:00 | 06/2026 | [Entretien et recharge des extincteurs au niveau du COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI CASABLANC](2026-12-14_06-2026_426105.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
 | 15/12/2026 13:45 | 53/2026 | [Recharge des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Cas](2026-12-15_53-2026_429690.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 15/12/2026 20:00 | 2026/DP/13 | [Recharge, Entretien et Vérification des extincteurs](2026-12-15_2026-DP-13_429778.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 
 ## Clôturés (6)
 
