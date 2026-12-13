@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (85)
+## ⏳ En cours (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -85,9 +85,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:20 | 19/2026 | [ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA P](2026-12-15_19-2026_429682.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 15:30 | 46/2026 | [Achat de fourniture informatique](2026-12-15_46-2026_429424.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 16:30 | 13/2026 | [Achat de toner et kit drum imprimante pour le compte de l’ONMT.](2026-12-15_13-2026_427465.md) | OFFICE NATIONAL MAROCAIN DU TOURISME | RABAT |
+| 15/12/2026 20:35 | 121/2026/BG | [ACHAT DE FOURNITURE TELECOMMUNICATION AU PROFIT DU SECRÉTARIAT GÉNÉRAL DE LA PROVINCE DE CHEFCHAOUEN](2026-12-15_121-2026-BG_429786.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 16/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte de l’AUEKS-R.](2026-12-16_16-2026_427946.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 80/TN/2026 | [Acquisition de fournitures informatiques au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_80-TN-2026_428064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 17/fsan/26BF | ❌ [Achat de fournitures informatiques pour l'enseignement de la faculté des sciences appliquées de Nador.](2026-12-16_17-fsan-26BF_429697.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 16/12/2026 12:00 | 20/2026CRIMA | [Achat fourniture pour matériel technique et informatique pour la commune Rima](2026-12-16_20-2026CRIMA_429293.md) | Commune rurale de RIMA | SETTAT |
 | 16/12/2026 16:00 | DP_PNA/018/26 | [Fourniture des consommables pour la maintenance préventive des systèmes d’entraînement d’antenne radar](2026-12-16_DP_PNA-018-26_426077.md) | ONDA - POLE NAVIGATION AERIENNE | NOUACEUR |
 | 17/12/2026 10:30 | 04/CRMS/2026 | [Achat de toners pour la coordination régionale de Marrakech et son annexe de Safi](2026-12-17_04-CRMS-2026_426066.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH |
 | 17/12/2026 11:00 | BCHREY/11/2026 | [ACHATS DE FONGIBLE INFORMATIQUE](2026-12-17_BCHREY-11-2026_427439.md) | HOPITAL AL AYACHI | SALE |

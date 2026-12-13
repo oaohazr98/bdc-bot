@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 23:15 | 23-2026 | [ACHAT DE MATERIEL ET DE MOBILIER DE BUREAU POUR LES ETABLISSEMENTS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE ](2026-12-13_23-2026_429193.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 23:55 | 20/2026 | [Achat de matériel et de mobilier de bureau](2026-12-13_20-2026_429223.md) | DIRECTION PROVINCIALE DE L'ARTISANAT ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 08:00 | BC52.26 | [Achat de Fauteuil de direction professionnel au profit de la prison locale de Bouizakarne.](2026-12-14_BC52-26_428743.md) | DIRECTEUR DE LA PRISON LOCALE DE BOUIZAKARNE | GUELMIM |
 | 14/12/2026 08:00 | 130/2026 | [Acquisition d’équipements pour un projet de production de produits de nettoyage au profit de la société FAGROUCH DETERGE](2026-12-14_130-2026_426423.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
@@ -171,6 +170,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:20 | 83/DPB/2026 | [Acquisition d'imprimantes multifonctions laser monochromes au profit des établissements scolaires collégiaux relevant de](2026-12-15_83-DPB-2026_429527.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 15:40 | 85/DPB/2026 | [Achat de quinze (15) fauteuils président de direction au profit des directeurs des établissements primaires et collégiau](2026-12-15_85-DPB-2026_429544.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 16:00 | BC.NU.14.NKOB.2026 | [ACQUISITION MATERIEL ET MOBILIER DE BUREAU](2026-12-15_BC-NU-14-NKOB-2026_429704.md) | Commune rurale de N'KOB | ZAGORA |
+| 15/12/2026 23:00 | 45/2026 | [Achat du mobilier de bureau de deux maisons des jeunes relevant du Ministère délégué auprès du ministère de la jeunesse ](2026-12-15_45-2026_429804.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 16/12/2026 09:00 | BC50/2026/91100 | [Acquisition et mise en place des banquettes d’attente à trois places pour la Direction Régionale CNSS Rabat Salé et les ](2026-12-16_BC50-2026-91100_427891.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 16/12/2026 09:00 | 69/2026/CHP/AZILAL | [Achat de mobilier de bureau pour le Centre Hospitalier Provincial d’Azilal.](2026-12-16_69-2026-CHP-AZILAL_429754.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
 | 16/12/2026 10:00 | 01/ARO/2026 | [Fourniture des Matériels de bureau pour l'Agence Préfectorale ANAPEC d'OUJDA](2026-12-16_01-ARO-2026_427959.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
@@ -188,10 +188,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | C102-2026 | [MOBILIER DE BUREAU](2026-12-17_C102-2026_428072.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (119)
+## Clôturés (120)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 23:15 | 23-2026 | [ACHAT DE MATERIEL ET DE MOBILIER DE BUREAU POUR LES ETABLISSEMENTS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE ](2026-12-13_23-2026_429193.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 21:00 | 29/FNC/2026 | [Achat de matériel de bureau pour le compte de l'ENCG-DAKHLA](2026-12-13_29-FNC-2026_429088.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 13/12/2026 20:00 | 53/2026/DPJJ | [Achat de matériel de bureau pour les établissements relevant de la direction provinciale de la jeunesse à El-Jadida.](2026-12-13_53-2026-DPJJ_429042.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
 | 13/12/2026 20:00 | 34/DPM-TANGER/2026 | [Achat de mobilier de bureau pour le compte de la délégation des pêches maritimes de Tanger.](2026-12-13_34-DPM-TANGER-2026_429036.md) | DELEGUE DES PECHES MARITIMES DE TANGER | TANGER-ASSILAH |
@@ -291,4 +292,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 13:30 | 35/2026 | [Achat de mobilier et matériel de bureau pour la DRETL de Laâyoune Sakia EL Hamra](2026-12-11_35-2026_426036.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE ET DE L EAU LAAYOUNE | LAAYOUNE |
 | 11/12/2026 13:30 | 120/2026 | [Achat de matériel et mobilier de bureau au profit de la Province de Sidi Ifni](2026-12-11_120-2026_425976.md) | GOUVERNEUR DE LA PROVINCE DE SIDI IFNI | SIDI IFNI |
 | 11/12/2026 13:15 | 82/2026 | [Achat du matériel de bureau pour les maisons de jeunes relevant de la direction régionale Rabat Sale Kenitra](2026-12-11_82-2026_425944.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION RABAT-SALE-KENITRA | RABAT |
-| 11/12/2026 13:00 | 54/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU AU PROFIT DE LA DPETL D’EL KELAA DES SRAGHNA](2026-12-11_54-2026_425842.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |

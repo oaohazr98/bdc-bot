@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (107)
+## ⏳ En cours (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -110,6 +110,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:30 | BC.NU.15.NKOB.2026 | [PRESTATIONS HÉBERGEMENT, RESTAURATION ET DE RÉCEPTION](2026-12-15_BC-NU-15-NKOB-2026_429716.md) | Commune rurale de N'KOB | ZAGORA |
 | 15/12/2026 17:00 | 99/FSTM/2026 | [Restauration dans le cadre de l’organisation de séminaires dans le cadre du Projet STELLAR (VLIR-UOS)](2026-12-15_99-FSTM-2026_429730.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 15/12/2026 19:30 | 17/2026 | [Réalisation d’une prestation de buffet à l’occasion de la cérémonie de clôture des programmes de formation ASSASS et d’a](2026-12-15_17-2026_429326.md) | DIRECTEUR PROVINCIAL DE JEUNNES ET SPORT PROVINCE DE MEDIAQ FNIDEQ | MDIQ-FNIDEQ |
+| 15/12/2026 20:50 | 123-2026-BG | [FRAIS DE RECEPTION POUR L’ORGANISATION DE SESSIONS DE FORMATION CONTINUE AU PROFIT DU PERSONNEL DE LA PROVINCE DE CHEFCH](2026-12-15_123-2026-BG_429790.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
+| 15/12/2026 21:20 | 26/2026 | [Prestation de réception et de restauration des participants aux séminaires et réunions de coordination, au profit du per](2026-12-15_26-2026_429792.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 16/12/2026 10:00 | 141/2026/FSO | [Réservation de chambres singles pour la Faculté des Sciences d'Oujda](2026-12-16_141-2026-FSO_428061.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 11bis/2026/CT/Ti | [Accueil, hébergement et restauration pour la CT Tiffert n'Ait Hamza.](2026-12-16_11bis-2026-CT-Ti_429722.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 16/12/2026 11:00 | 25/2026 | [Restauration et réception à la commune de Bitit .](2026-12-16_25-2026_427268.md) | Commune rurale de BITIT | EL-HAJEB |

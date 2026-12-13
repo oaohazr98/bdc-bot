@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (299)
+## ⏳ En cours (292)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 21:30 | 50/DRC/2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DE L’INSTITUT NATIONAL DES BEAUX-ARTS ANNEXE DE RABAT RELEVANT DE LA DIRECTION ](2026-12-13_50-DRC-2026_429110.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
-| 13/12/2026 22:00 | 95/DMSPSG/2026 | [ACHAT DE MATERIEL INFORMATIQUE POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE GUELMIM](2026-12-13_95-DMSPSG-2026_429152.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
-| 13/12/2026 22:30 | 103/2026/BG/PACA | [Achat d’onduleur compact avec multiprise secourue pour le siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-13_103-2026-BG-PACA_429167.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-| 13/12/2026 22:30 | 102/2026/BG/PACA | [Achat d’onduleurs professionnels pour armoire réseau du siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-13_102-2026-BG-PACA_429162.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-| 13/12/2026 22:30 | 101/2026/BG/PACA | [Achat d'ordinateurs pour équipement siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-13_101-2026-BG-PACA_429160.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-| 13/12/2026 23:00 | BC-CS-38-2026 | [Achat de matériel informatique pour les besoins de l'administration de la Commune de Selfat](2026-12-13_BC-CS-38-2026_428965.md) | COMMUNE SELFAT | SIDI KACEM |
-| 13/12/2026 23:00 | 21/2026 | [Achat de matériel informatique pour le compte du Service de la Formation Professionnelle de Béni Mellal](2026-12-13_21-2026_429176.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
 | 14/12/2026 08:00 | 59/PLT02/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE AU PROFIT PRISON LOCALE DE TIFLET 02](2026-12-14_59-PLT02-2026_426340.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 14/12/2026 08:00 | 48/ONSSA/DR9/2026 | [Achat de matériel technique pour le compte de la Division Vétérinaire relevant de la Direction Régionale de l’ONSSA, rég](2026-12-14_48-ONSSA-DR9-2026_427393.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION BNI MELLAL - KHENIFRA | BENI MELLAL |
 | 14/12/2026 08:00 | 71/2026 | [: Achat des tandouse a cheveux pour le compte de la Prison Locale de Rommani](2026-12-14_71-2026_428924.md) | DIRECTION DE LA PRISON LOCALE DE ROMMANI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
@@ -306,10 +299,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 32/2026 | [Fournitures pour matériel technique et informatique](2026-12-18_32-2026_427997.md) | Commune rurale de BITIT | EL-HAJEB |
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
 
-## Clôturés (268)
+## Clôturés (275)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 23:00 | BC-CS-38-2026 | [Achat de matériel informatique pour les besoins de l'administration de la Commune de Selfat](2026-12-13_BC-CS-38-2026_428965.md) | COMMUNE SELFAT | SIDI KACEM |
+| 13/12/2026 23:00 | 21/2026 | [Achat de matériel informatique pour le compte du Service de la Formation Professionnelle de Béni Mellal](2026-12-13_21-2026_429176.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
+| 13/12/2026 22:30 | 103/2026/BG/PACA | [Achat d’onduleur compact avec multiprise secourue pour le siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-13_103-2026-BG-PACA_429167.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 13/12/2026 22:30 | 102/2026/BG/PACA | [Achat d’onduleurs professionnels pour armoire réseau du siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-13_102-2026-BG-PACA_429162.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 13/12/2026 22:30 | 101/2026/BG/PACA | [Achat d'ordinateurs pour équipement siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-13_101-2026-BG-PACA_429160.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
+| 13/12/2026 22:00 | 95/DMSPSG/2026 | [ACHAT DE MATERIEL INFORMATIQUE POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE GUELMIM](2026-12-13_95-DMSPSG-2026_429152.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
+| 13/12/2026 21:30 | 50/DRC/2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DE L’INSTITUT NATIONAL DES BEAUX-ARTS ANNEXE DE RABAT RELEVANT DE LA DIRECTION ](2026-12-13_50-DRC-2026_429110.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 13/12/2026 21:00 | RAB66/2026 | [Achat de matériel Informatique pour le compte de la DPETL de rabat (Service Transport Routier)](2026-12-13_RAB66-2026_428960.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT DE LA LOGISTIQUE ET DE L'EAU DE RABAT | RABAT |
 | 13/12/2026 20:00 | RAB64/2026 | [Achat de Matériel Informatique pour le compte de la DPETL de rabat](2026-12-13_RAB64-2026_428891.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT DE LA LOGISTIQUE ET DE L'EAU DE RABAT | RABAT |
 | 13/12/2026 19:20 | 29/2026 | [Achat de matériel informatique](2026-12-13_29-2026_429048.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |
@@ -403,10 +403,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 14:00 | 03/12/INV/2026 | [Achat des PC portables au profit du labo LEDEPAR de la Faculté des Sciences Juridiques et Politiques d’Agadir.](2026-12-12_03-12-INV-2026_427073.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 12/12/2026 14:00 | 02/12/INV/2026 | [Achat des PC portables et Tablet au profit du labo LRDS de la Faculté des Sciences Juridiques et Politiques d’Agadir.](2026-12-12_02-12-INV-2026_427071.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 12/12/2026 14:00 | 01/12/INV/2026 | [Achat des PC portables au profit du labo EAPTEG de la Faculté des Sciences Juridiques et Politiques d’Agadir.](2026-12-12_01-12-INV-2026_427065.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
-| 12/12/2026 14:00 | BC/TE/33/2026 | [Achat des équipements techniques pour la police des carrières au titre de l'année 2026.](2026-12-12_BC-TE-33-2026_426987.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
-| 12/12/2026 14:00 | 37/2026 | [Acquisition de matériel agricole destiné au polygone pédagogique de l’Institut Technique Agricole de Tanante.](2026-12-12_37-2026_426886.md) | CENTRE DE QUALIFICATION AGRICOLE DE TANANTE | AZILAL |
-| 12/12/2026 13:45 | 45/BCE/2026 | [ACHAT DE MATERIEL TECHNIQUE ET DIDACTIQUE AU PROFIT DE DEUX CENTRES D'ORIENTATION ET D'ACCOMPAGNEMENT PSYCHOLOGIQUE DES ](2026-12-12_45-BCE-2026_427238.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | CHICHAOUA, AL HAOUZ |
-| 12/12/2026 13:25 | 42/BCE/2026 | [ACHAT DE MATERIELS INFORMATIQUE AU PROFIT DE DEUX CENTRES D'ORIENTATION ET D'ACCOMPAGNEMENT PSYCHOLOGIQUE DES JEUNES AUX](2026-12-12_42-BCE-2026_427185.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | CHICHAOUA, AL HAOUZ |
-| 12/12/2026 13:10 | 05/INV-FEGA/2026 | [Achat de matériel informatique au profit de la faculté d’économie et de gestion d’Agadir « Achat pour L’équipe ERPG ».](2026-12-12_05-INV-FEGA-2026_427147.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
-| 12/12/2026 13:05 | 04/INV-FEGA/2026 | [Achat de matériel informatique au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LERASE](2026-12-12_04-INV-FEGA-2026_427135.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
-| 12/12/2026 13:00 | 81/2026 | [Achat de matériel informatiques pour le compte de la Faculté des Sciences de Tétouan.](2026-12-12_81-2026_427131.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |

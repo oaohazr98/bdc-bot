@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 30/2026 | [ACHAT D'ARBRES ET PLANTES.](2026-12-15_30-2026_428126.md) | Commune urbaine de TAOURIRT | TAOURIRT |
 | 15/12/2026 11:00 | BC31/2026 | [Achat de plants d’olivier au profit des agriculteurs relevant de la zone d’action de la Direction Provinciale de l’Agric](2026-12-15_BC31-2026_428740.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 19/2026 | [Fourniture des plants certifiés](2026-12-15_19-2026_427000.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 15/12/2026 21:45 | 52/ITSAOA/2026 | [ACHAT DE SEMANCES POUR L'INSTITUT DES TRCHNICIENS SPECIALISEE EN AGRICULTURE D'OUED AMLIL](2026-12-15_52-ITSAOA-2026_429793.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 
 ## Clôturés (12)
 

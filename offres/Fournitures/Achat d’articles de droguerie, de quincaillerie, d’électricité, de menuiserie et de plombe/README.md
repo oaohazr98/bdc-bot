@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (116)
+## ⏳ En cours (118)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -112,8 +112,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:15 | 20/2026 | [ACHAT DE D'OUTILLAGE AU PROFIT L’UNITE DE LA MAINTENANCE BIOMEDICALE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE E](2026-12-15_20-2026_429735.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 16:30 | 18/2026/ITSAE | [Achat de fourniture de quincaillerie au profit de l’Institut des Techniciens Spécialisées en Agriculture d’Er-Rachidia.](2026-12-15_18-2026-ITSAE_429702.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 16:30 | 12/2026/ITSAE | [Achat d article de plomberie sanitaire pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_12-2026-ITSAE_429676.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 16:30 | 43/2026/CHPESS | [l’Achat de Fourniture électrique pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’](2026-12-15_43-2026-CHPESS_429643.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 16:40 | 21/2026 | [ACHAT DE D'OUTILLAGE AU PROFIT L’UNITE DE LA MAINTENANCE BIOMEDICALE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE E](2026-12-15_21-2026_429741.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 16:45 | BC/60/2026/CH | [Acquisition des scies de découpe du bois et des herbes pour l’entretien du réseau routier de la DPETL de Chefchaouen, Pr](2026-12-15_BC-60-2026-CH_429744.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |
+| 16/12/2026 10:00 | 38/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AL AMAL CHABAB TAZGLIMT.](2026-12-16_38-2026_429791.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 16/12/2026 11:30 | 26JZN0079 | [ACHAT DE FOURNITURES ELECTRIQUES](2026-12-16_26JZN0079_428816.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 16/12/2026 12:00 | 91/FE/2026 | [Fourniture et pose de projecteurs solaires LED au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-](2026-12-16_91-FE-2026_428642.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 83/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-16_83-FE-2026_428477.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |

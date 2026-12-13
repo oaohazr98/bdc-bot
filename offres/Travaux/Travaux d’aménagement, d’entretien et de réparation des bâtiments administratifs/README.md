@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (193)
+## ⏳ En cours (192)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 22:45 | 69/2026 | [AMENAGEMENT DES ETABLISSEMENTS DES JEUNES ( CENTRE D’ACCEUIL AL BACHIR ET MJ EL ARABI ) RELEVANT DE LA DIRECTION PROVINC](2026-12-13_69-2026_429172.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
-| 13/12/2026 23:00 | 40/2026 | [Travaux d’aménagement des maisons de jeunes Rahal Meskini -province de Kenitra](2026-12-13_40-2026_428987.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
-| 13/12/2026 23:35 | 70/2026 | [ENTRETIEN DU TERRAIN DU SPORT DE LA MAISON DES JEUNES EL ARABI RELEVANT DE LA DIRECTION PROVINCIALE DU MINISTERE DE LA J](2026-12-13_70-2026_429200.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 14/12/2026 08:00 | 050/2026 | [Travaux d'entretien et de réparation de différents bâtiments de la faculté des lettres et des sciences humaines Ain Choc](2026-12-14_050-2026_429163.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 08:00 | 049/2026 | [Travaux d’aménagement des salles de master de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-14_049-2026_429143.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 08:30 | DRAT/22/2026 | [Travaux d’aménagement du bâtiment administratif annexe de la Direction Régionale de l'Artisanat et de l’Économie Solidai](2026-12-14_DRAT-22-2026_429060.md) | DIRECTEUR REGIONAL DE L'ARTISANAT DE TANGER | TANGER-ASSILAH |
@@ -26,6 +23,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 40/2026 | [Réparation des portes au niveau de l’école de l’enseignement traditionnel IMAM CHATIBI à Laâyoune.](2026-12-14_40-2026_428040.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION LAYOUNE-SAKIA A LHAMRA | LAAYOUNE |
 | 14/12/2026 09:00 | 16/2026 | [Travaux d'aménagement des blocs sanitaires au profit du tribunal de première instance de Tiznit: section parquet.](2026-12-14_16-2026_424466.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'AGADIR | TIZNIT |
 | 14/12/2026 09:00 | 72/2026 | [TRAVAUX D’AMÉNAGEMENT ET D'INSTALLATION AU PROFIT DE LA DIRECTION REGIONALE DE L'ARTISANAT A AGADIR](2026-12-14_72-2026_429043.md) | DELEGUE DE L'ARTISANAT AGADIR-IDA OU TANANE | AGADIR IDA OU TANANE |
+| 14/12/2026 09:00 | 57/2026 | [Entretien du bâtiment de l'ISPITS (siège) de Fès](2026-12-14_57-2026_429157.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 14/12/2026 09:10 | 43/2026/PB/BG/DFM | [TRAVAUX D’AMÉNAGEMENT ET D'INSTALLATION AU NIVEAU DU PARC AUTOMOBILE PROVINCIAL DE LA PROVINCE DE BOULEMANE](2026-12-14_43-2026-PB-BG-DFM_427769.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
 | 14/12/2026 09:30 | 120/2026/BG | [FOURNITURE ET POSE DES GUERETTES DE GARDE AU NIVEAU DE LA PLATE FORME RÉGIONALE REGIONALE DE RESERVES DES PRODUITS DE PR](2026-12-14_120-2026-BG_427558.md) | WALI DE LA REGION DRAA - TAFILALET ET GOUVERNEUR DE LA PROVINCE D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 09:30 | 109/2026/CHR/BM | [TRAVAUX D'AMENAGEMENT ET D'INSTALLATION AU NIVEAU DE SERVICE RADIOLOGIE DU CHR DE BENI MELLAL](2026-12-14_109-2026-CHR-BM_428756.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
@@ -170,6 +168,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | 147FCT-FSAC/2026 | [Travaux d’aménagement et d’entretien des salles de Master à la FSAC](2026-12-15_147FCT-FSAC-2026_427843.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 15/12/2026 16:00 | 44/2026 | [Travaux d’aménagement du siège de la direction provinciale de la jeunesse –province de Kenitra](2026-12-15_44-2026_429729.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 15/12/2026 16:25 | 44/2026/CHPESS | [Travaux peinture des couloirs , services Hospitaliers et murs externes du bâtiment du Centre Hospitalier Provincial d'Es](2026-12-15_44-2026-CHPESS_429644.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 15/12/2026 16:30 | 46/2026/CHPESS | [Travaux d’aménagement des services hospitaliers du Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben A](2026-12-15_46-2026-CHPESS_429648.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 17:10 | 48/CUC/2026 | [Aménagement des pavillons résidentiels des étudiant à CUC](2026-12-15_48-CUC-2026_429746.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 15/12/2026 17:15 | 219/2026 | [Travaux et fournitures de peinture pour des locaux pédagogiques de la FST Tanger.](2026-12-15_219-2026_429482.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 15/12/2026 17:40 | 76/2026 | [Fourniture et installation de fenêtres en aluminium et de portes métalliques au profit de la Maison des Jeunes de Bouzni](2026-12-15_76-2026_429762.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
@@ -200,10 +199,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 25/2026/ADA | [Entretien, maintenance et réparation des installations et des équipements au siège de l’Agence pour le Développement Agr](2026-12-17_25-2026-ADA_428628.md) | AGENCE POUR LE DEVELOPPEMENT AGRICOLE | RABAT |
 | 17/12/2026 16:00 | 16/fsan | [Travaux d'aménagement et installation d'une séparation en aluminium](2026-12-17_16-fsan_427482.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 
-## Clôturés (140)
+## Clôturés (143)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 23:35 | 70/2026 | [ENTRETIEN DU TERRAIN DU SPORT DE LA MAISON DES JEUNES EL ARABI RELEVANT DE LA DIRECTION PROVINCIALE DU MINISTERE DE LA J](2026-12-13_70-2026_429200.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
+| 13/12/2026 23:00 | 40/2026 | [Travaux d’aménagement des maisons de jeunes Rahal Meskini -province de Kenitra](2026-12-13_40-2026_428987.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
+| 13/12/2026 22:45 | 69/2026 | [AMENAGEMENT DES ETABLISSEMENTS DES JEUNES ( CENTRE D’ACCEUIL AL BACHIR ET MJ EL ARABI ) RELEVANT DE LA DIRECTION PROVINC](2026-12-13_69-2026_429172.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 13/12/2026 19:00 | 69/2026 | [Fourniture et pose d’une chambre froide pour le compte de la prison locale Ain sebaa 1.](2026-12-13_69-2026_429039.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
 | 13/12/2026 19:00 | 49/2026/PLED2 | [Réparation matériel de cuisine en compte à la Prison Locale Eddakhla2](2026-12-13_49-2026-PLED2_429019.md) | DIRECTEUR DE LA PRISON LOCALE EDDAKHLA 2 | DAKHLA |
 | 13/12/2026 18:40 | 26/2026 | [travaux d’aménagement et entretien des établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_26-2026_429037.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
@@ -301,6 +303,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 32/DRDE/CASABLANCA/2026 | [Travaux d’aménagement et d’entretien du siège de la Direction Régionale des Domaines de l’Etat de Casablanca et les Délé](2026-12-11_32-DRDE-CASABLANCA-2026_426056.md) | DIRECTEUR REGIONAL DES DOMAINES A CASA ANFA | CASABLANCA |
 | 11/12/2026 15:00 | 103/2026/INDH/PFG | [Travaux d'aménagement du complexe socio-éducatif multiservices au Bni Tadjite Province Figuig.](2026-12-11_103-2026-INDH-PFG_425729.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 11/12/2026 15:00 | 20/2026 | [Murs d’enceinte et dépenses au profit des cimetières. Aménagement des cimetières à la Commune d'Ait Ayach](2026-12-11_20-2026_425724.md) | Commune territoriale de AIT AYACH | MIDELT |
-| 11/12/2026 15:00 | 27/ANEF/2026 | [Travaux d’étanchéité des bâtiments administratifs de L’Agence Nationale Des Eaux Et Forêts – Rabat](2026-12-11_27-ANEF-2026_424588.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
-| 11/12/2026 15:00 | 26/ANEF/2026 | [Entretien et réparation des climatiseurs pour le compte de L’Agence Nationale Des Eaux Et Forêts – Rabat](2026-12-11_26-ANEF-2026_424512.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
-| 11/12/2026 14:50 | DRFPC/17/2026 | [Travaux d'entretien dans la Délégation Régionale de la Formation Professionnelle de Casablanca](2026-12-11_DRFPC-17-2026_426092.md) | DELEGUE REGIONAL DE LA FORMMATION PROFESSIONNELLE REGION CENTRALE CASA | CASABLANCA |

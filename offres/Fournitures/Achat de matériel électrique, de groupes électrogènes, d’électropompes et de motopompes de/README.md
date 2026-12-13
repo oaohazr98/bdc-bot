@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 22:00 | 30/2026 | [ACHAT DE CAMERA DE SERVEILLANCE](2026-12-13_30-2026_427100.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 14/12/2026 07:00 | 46/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-14_46-2026_429225.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 14/12/2026 09:00 | 35/2026 | [Achat et pose d’un groupe électrogène](2026-12-14_35-2026_427239.md) | Commune rurale de LAGHOUALEM | KHEMISSET |
 | 14/12/2026 09:00 | 36/2026 | [: Acquisition d’une pompe pour puits alimentant Hammat Moulay Ali Chérif en eau potable.](2026-12-14_36-2026_424307.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
@@ -29,10 +28,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (7)
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 22:00 | 30/2026 | [ACHAT DE CAMERA DE SERVEILLANCE](2026-12-13_30-2026_427100.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 13/12/2026 16:30 | 52/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-13_52-2026_427861.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 15:00 | 10/2026 | [Achat de petit matériel électrique](2026-12-13_10-2026_425470.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 12/12/2026 14:00 | 206/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-12_206-2026_423546.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
