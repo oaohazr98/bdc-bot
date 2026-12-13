@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |
 | 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 13/12/2026 23:00 | 54/2026/DPJJ | [Travaux d’installation des caméras de surveillance aux établissements relevant de la D.P de la Jeunesse d’EI-Jadida (y c](2026-12-13_54-2026-DPJJ_429058.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
@@ -49,6 +48,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 09:30 | 45/FES/2026 | [Travaux de fourniture et de pose de la signalétique « Ministère de l’Équipement, de l’Eau et des Forêts en arabe et en f](2026-12-15_45-FES-2026_429583.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES | FES |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
+| 15/12/2026 12:00 | AA_BC_69_2026SPORT | [ACHAT D’ARTICLES DE PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION RELEV](2026-12-15_AA_BC_69_2026SPORT_429635.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 15/12/2026 12:00 | AA_BC_68_2026SPORT | [ACHAT DE FOURNITURES ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION REL](2026-12-15_AA_BC_68_2026SPORT_429632.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
@@ -58,10 +59,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (28)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
 | 12/12/2026 19:00 | 63/2026 | [Fourniture et pose des climatiseurs et des caméras de vidéosurveillance pour les établissements de la jeunesse à Fès rel](2026-12-12_63-2026_427745.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |

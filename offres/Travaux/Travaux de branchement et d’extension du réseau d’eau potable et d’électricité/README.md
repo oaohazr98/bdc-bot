@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 52/2026 | [Entretien de l'installation d'eau publique](2026-12-13_52-2026_427079.md) | Commune rurale de OUED MALHA | CHEFCHAOUEN |
-| 13/12/2026 12:00 | 36/2026 | [: ÉQUIPEMENT D'UN FORAGE AU DOUAR TIZGUI CT TAMALOUKT](2026-12-13_36-2026_427856.md) | C.T. TAMALOUKT | TAROUDANNT |
-| 13/12/2026 12:30 | 56/2026/DRSPSRO | [Travaux de branchement au réseau d’électricité de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-13_56-2026-DRSPSRO_428231.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 14/12/2026 10:00 | 46/2026 | [Extension des réseaux d'électricité pour branchement des locaux commerciaux sis souk TADDART.](2026-12-14_46-2026_427133.md) | Commune rurale de TADDART | GUERCIF |
 | 14/12/2026 11:00 | 14/2026 | [FOURNITURE ET POSE DE TUYAUX EN POLYETHYLENE AUX DOUARS : * RGUIBAT HMIRI * LAMHAFDA RELEVANT LA COMMUNE DE BOUCHANE.](2026-12-14_14-2026_427275.md) | Commune BOUCHANE | REHAMNA |
 | 14/12/2026 12:00 | 59/2026/DRSPSRO | [Travaux de branchement au réseau d’eau potable de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-14_59-2026-DRSPSRO_428900.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
@@ -22,10 +19,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (8)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:30 | 56/2026/DRSPSRO | [Travaux de branchement au réseau d’électricité de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-13_56-2026-DRSPSRO_428231.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 13/12/2026 12:00 | 52/2026 | [Entretien de l'installation d'eau publique](2026-12-13_52-2026_427079.md) | Commune rurale de OUED MALHA | CHEFCHAOUEN |
+| 13/12/2026 12:00 | 36/2026 | [: ÉQUIPEMENT D'UN FORAGE AU DOUAR TIZGUI CT TAMALOUKT](2026-12-13_36-2026_427856.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 12/12/2026 17:00 | 116/INDH/2026 | [Travaux de branchement et d’extension du réseau d’alimentation en eau potable, y compris l’équipement hydraulique et éle](2026-12-12_116-INDH-2026_427673.md) | GOUVERNEUR DE NADOR | NADOR |
 | 12/12/2026 16:30 | 114/INDH/2026 | [Travaux de renforcement de l’alimentation en eau potable par l’exploitation d’un forage dans la commune de Bni Chiker da](2026-12-12_114-INDH-2026_426800.md) | GOUVERNEUR DE NADOR | NADOR |
 | 12/12/2026 12:00 | 19/2026 | [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](2026-12-12_19-2026_426849.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 17/CQAOB/2026 | [Travaux d'aménagement d'espace vert au CQA OULED BOUGRINE](2026-12-13_17-CQAOB-2026_427884.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 13/12/2026 15:30 | 166/2026 | [Entretien des espaces verts de l’institut Supérieur des Professions Infirmières et Techniques de Santé Guelmim.](2026-12-13_166-2026_428484.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 14/12/2026 08:30 | 56-2026 | [Travaux d’entretien et d’aménagement d’espace vert au profit du centre d’interprétation du patrimoine du gherb à KENITRA](2026-12-14_56-2026_427712.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
 | 14/12/2026 10:00 | 32/2026 | [Aménagement d’un espace vert au centre de tizounine](2026-12-14_32-2026_427480.md) | Commune territorial Tizounine | TATA |
@@ -26,10 +25,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (15)
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:00 | 17/CQAOB/2026 | [Travaux d'aménagement d'espace vert au CQA OULED BOUGRINE](2026-12-13_17-CQAOB-2026_427884.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 12/12/2026 15:00 | 39/2026 | [travaux d’aménagement des espaces verts de la colonie de vacance oudzagh relevant de la direction provinciale-secteur je](2026-12-12_39-2026_427235.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 12/12/2026 15:00 | 38/2026 | [travaux d’aménagement d’entretien et réparation des ouvrages voies et réseau au colonie de vacance ouadzagh relevant de ](2026-12-12_38-2026_427189.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 12/12/2026 14:00 | 88/2026/BG | [Travaux d’aménagement des espaces verts (installation d’un réseau d’arrosage et renouvellement de la colonne de refoulem](2026-12-12_88-2026-BG_426932.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |

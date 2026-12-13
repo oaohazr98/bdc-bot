@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (80)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 11:00 | 47/2026 | [achat de produits de nettoyage](2026-12-13_47-2026_427737.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 13/12/2026 12:00 | 29/2026/AZ | [Achat de produits de nettoyage et d'ygiène pour des Batimants de la Direction Provinciale de l'Équipement, du Transport ](2026-12-13_29-2026-AZ_427780.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
-| 13/12/2026 12:00 | 40.2026 | ❌ [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-13_40-2026_425581.md) | Commune de TANGARFA | SIDI IFNI |
-| 13/12/2026 12:00 | BC/TE/35/2026 | [Achat de produit de nettoyage pour la DPETL de Tétouan](2026-12-13_BC-TE-35-2026_427613.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
-| 13/12/2026 13:00 | 13/2026 | [Achat de produits d'entretien destinés à la direction provinciale du département de la jeunesse de Taroudant](2026-12-13_13-2026_428162.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS TAROUDANT | TAROUDANNT |
-| 13/12/2026 13:00 | 24/2026 | [achat de produits désinfectants](2026-12-13_24-2026_428314.md) | Commune rurale de OUTERBAT | MIDELT |
 | 13/12/2026 14:55 | PMP-TG-66/2026 | [Achat de produit de nettoyage au profit des services de la DPETL de Tanger](2026-12-13_PMP-TG-66-2026_428551.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 13/12/2026 16:00 | 52/206 | [achat de produits d’hygiène destinés aux formations sanitaires La Délégation du Ministère de la Santé et de la Protectio](2026-12-13_52-206_428663.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 13/12/2026 18:30 | 05/2026/BF | [Acquisition de la matière d’œuvre pour les métiers d'employé d'étage et agent de cuisine destiné à la formation au profi](2026-12-13_05-2026-BF_424145.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
@@ -83,14 +77,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 32/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-15_32-2026_426370.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 15/12/2026 12:00 | 23/2026 | [achat de produits d’entretien ménager](2026-12-15_23-2026_426907.md) | Commune rurale de BITIT | EL-HAJEB |
 | 15/12/2026 12:00 | 71/2026 | [achat des produits de nettoyage pour le centre d estivage bouznika plage relevant de la direction provinciale de departe](2026-12-15_71-2026_429618.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
+| 15/12/2026 12:00 | 40/jeunesse/2026 | [Achat de détergents et produits de nettoyage pour les établissements relevant de la Direction Provinciale du département](2026-12-15_40-jeunesse-2026_429637.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
+| 15/12/2026 12:30 | 73/2026 | [ACHAT DES PRODUITS D’HYGIENE CORPORELLE POUR LE CENTRE DE SAUVEGARDE DE L'ENFANCE ZIAT RELEVANT DE LA DIRECTION REGIONAL](2026-12-15_73-2026_429622.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
+| 15/12/2026 12:45 | 74/2026 | [ACHAT DE PRODUITS D’ENTRETIEN AU PROFIT DES MAISONS DE JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JE](2026-12-15_74-2026_429624.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
+| 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (48)
+## Clôturés (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:00 | 13/2026 | [Achat de produits d'entretien destinés à la direction provinciale du département de la jeunesse de Taroudant](2026-12-13_13-2026_428162.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS TAROUDANT | TAROUDANNT |
+| 13/12/2026 13:00 | 24/2026 | [achat de produits désinfectants](2026-12-13_24-2026_428314.md) | Commune rurale de OUTERBAT | MIDELT |
+| 13/12/2026 12:00 | 29/2026/AZ | [Achat de produits de nettoyage et d'ygiène pour des Batimants de la Direction Provinciale de l'Équipement, du Transport ](2026-12-13_29-2026-AZ_427780.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
+| 13/12/2026 12:00 | 40.2026 | ❌ [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-13_40-2026_425581.md) | Commune de TANGARFA | SIDI IFNI |
+| 13/12/2026 12:00 | BC/TE/35/2026 | [Achat de produit de nettoyage pour la DPETL de Tétouan](2026-12-13_BC-TE-35-2026_427613.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
+| 13/12/2026 11:00 | 47/2026 | [achat de produits de nettoyage](2026-12-13_47-2026_427737.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 12/12/2026 23:55 | 46/2026/CQA-SAT | [Achat de produits d'entretien.](2026-12-12_46-2026-CQA-SAT_427867.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, 900 m route vers Souk El Had Ouled Jelloul, Sidi Allal Tazi, Kénitra (livraison franco au magasin du centre) |
 | 12/12/2026 20:10 | 36/CTASRIR/2026 | [ACHAT DES PRODUIT D’HYGIENE](2026-12-12_36-CTASRIR-2026_427794.md) | Commune d' ASRIR | GUELMIM |
 | 12/12/2026 20:00 | 114-2026-BG | [ACHAT DE PRODUITS DE NETTOYAGE AU PROFIT DES LOGEMENTS ADMINISTRATIFS DE LA PROVINCE DE CHEFCHAOUEN](2026-12-12_114-2026-BG_427708.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:30 | 30/2026 | [Pièces de rechange et Pneumatique pour les véhicules et engins](2026-12-13_30-2026_428277.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 13/12/2026 16:00 | 26/CPT/2026 | [Achat des pièces de rechange pneumatique des véhicules au profit de conseil provincial de Tinghir.](2026-12-13_26-CPT-2026_428660.md) | CONSEIL PROVINCIAL DE TINGHIR | TINGHIR |
 | 14/12/2026 10:00 | 37/2026 | [ACHAT DE LA MATIERE D'OEUVRE "PIECES DE RECHANGE" AU PROFIT DE CF TAOURIRT](2026-12-14_37-2026_427062.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 14/12/2026 10:00 | 29/2026 | [Achat des pneus pour les vehicules de service de la commune](2026-12-14_29-2026_425605.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
@@ -19,11 +18,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 34/2026 | [Achat de pièces de rechange et pneumatiques pour les véhicules et engins](2026-12-15_34-2026_429398.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 11:00 | 81/2026/CRRAR | [Achat de pièces de rechange pour les domaines expérimentaux relevant du Centre Régional de la Recherche Agronomique de R](2026-12-15_81-2026-CRRAR_425119.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 | 15/12/2026 12:00 | 35/2026 | [achat des pneus pour chariot de tracteur.](2026-12-15_35-2026_429092.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
+| 15/12/2026 12:00 | 21/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-15_21-2026_429636.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 
-## Clôturés (6)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:30 | 30/2026 | [Pièces de rechange et Pneumatique pour les véhicules et engins](2026-12-13_30-2026_428277.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 12/12/2026 12:00 | 64/2026 | [ACHAT DE PIECE DE RECHANGE ET PNEUMATIQUE POU LA COMMUNE BOUNAAMANE](2026-12-12_64-2026_426893.md) | Collectivité territoriale de BOUNAAMANE | TIZNIT |
 | 12/12/2026 12:00 | 104/2026/PFG/BG | [Achat de pièces de rechange pour le parc auto de la province de Figuig a Bouarfa](2026-12-12_104-2026-PFG-BG_426708.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 12/12/2026 09:00 | 49/2026 | [Achat de pièces de rechange et de pneumatiques pour le compte de la DPETL de Boujdour – Province de Boujdour.](2026-12-12_49-2026_426739.md) | Direction Provinciale de l'Equipement du Transport de la Logistique et de l'Eau Boujdour | BOUJDOUR |

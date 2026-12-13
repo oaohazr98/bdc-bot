@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 98/2026/PAG-OUTITA2 | [Achat des Extincteurs au profit du pénitencier agricole outita II](2026-12-13_98-2026-PAG-OUTITA2_427948.md) | DIRECTEUR DU PENITENCIER AGROCOLE DE L'OUTITA -II- | SIDI KACEM |
-| 13/12/2026 12:50 | BC/TA40/2026 | [Achat d’extincteurs au CO₂ de 5 kg pour la DPETL de Taroudant.](2026-12-13_BC-TA40-2026_428305.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 08:55 | 77/2026 | [Achat de matériel d extincteurs pour les batiments adm de la province d'assa zag](2026-12-14_77-2026_428761.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 09:15 | 25/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_25-2026-ANRAC_428080.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | RABAT |
 | 14/12/2026 09:30 | 26/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_26-2026-ANRAC_428103.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | CHEFCHAOUEN |
@@ -22,9 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 19:00 | 107/2026/BG/PACA | [Achat d'extincteurs](2026-12-14_107-2026-BG-PACA_429494.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 14/12/2026 23:00 | 103/2026 | [ENTRETIEN ET LA REPARATION DES INSTALLATIONS DU SYSTEME DE PROTECTION CONTRE L''INCENDIE AU NIVEAU DES DIVERSES FORMATIO](2026-12-14_103-2026_429548.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 15/12/2026 13:30 | 30-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-15_30-2026_427941.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
+| 16/12/2026 12:30 | 40-2026 | [Recharge des extincteurs pour les etablissements relevant de la direction provinciale de ain chok hay hassani nouaceur.](2026-12-16_40-2026_429642.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 
-## Clôturés (1)
+## Clôturés (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:50 | BC/TA40/2026 | [Achat d’extincteurs au CO₂ de 5 kg pour la DPETL de Taroudant.](2026-12-13_BC-TA40-2026_428305.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
+| 13/12/2026 12:00 | 98/2026/PAG-OUTITA2 | [Achat des Extincteurs au profit du pénitencier agricole outita II](2026-12-13_98-2026-PAG-OUTITA2_427948.md) | DIRECTEUR DU PENITENCIER AGROCOLE DE L'OUTITA -II- | SIDI KACEM |
 | 11/12/2026 12:00 | 49/CSO/2026 | [Achat et fourniture des matériels destiné à faire face aux catastrophes naturelles et aux interventions liées aux inonda](2026-12-11_49-CSO-2026_425680.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |

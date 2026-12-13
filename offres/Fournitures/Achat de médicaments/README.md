@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 98/2026/GST | [Achat De Médicaments Pour Le District Sanitaire De Ouazzane.](2026-12-13_98-2026-GST_427887.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 13/12/2026 15:00 | 24/2026 | [Achat de médicaments pour le Centre de sauvegarde de l’enfance à Témara relevant de la Direction Préfectorale de SKHIRAT](2026-12-13_24-2026_428467.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
 | 13/12/2026 15:30 | 47/2026/CHRG | [Achat de médicaments au profil du CHR Guelmim](2026-12-13_47-2026-CHRG_428301.md) | Centre Hospitalier Régional de Guelmim | MAROC |
 | 13/12/2026 17:00 | 79/2026/drsps-dt | [ACHAT DE SERUM ANTI VIPERIN](2026-12-13_79-2026-drsps-dt_428918.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
@@ -25,6 +24,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 219/26 | [ACHAT DE SERUM ANTI-TETANIQUE 1500UI/ML INJECTABLE POUR LA PHARMACIE DU CHP DE JERADA](2026-12-14_219-26_425422.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 10:00 | 72/2026 | [Achat de SODIUM CHLORURE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_72-2026_428763.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 10:00 | 67/2026 | [Achat de METHYLPREDNISOLONE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_67-2026_428540.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 14/12/2026 10:00 | 73/2026 | [Achat de PHLOROGLUCINOL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_73-2026_428769.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 12:00 | 49/2026/CHRG | [Achat des médicaments au profit du CHR Guelmim.](2026-12-14_49-2026-CHRG_428867.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
 | 14/12/2026 12:00 | 33/2026/CHPESS | [l’Achat de Médicaments pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’Essaouira)](2026-12-14_33-2026-CHPESS_428152.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 14/12/2026 13:00 | 48/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-14_48-2026_428408.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
@@ -34,10 +34,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (20)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:00 | 98/2026/GST | [Achat De Médicaments Pour Le District Sanitaire De Ouazzane.](2026-12-13_98-2026-GST_427887.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 12/12/2026 18:35 | 71/2026 | [ACHAT DES MÉDICAMENTS POUR LES DIFFÉRENTS SERVICES DU CHP -- BOUARFA.](2026-12-12_71-2026_427758.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 12/12/2026 18:30 | 70/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ DU CHP HASSAN II -- BOUARFA.](2026-12-12_70-2026_427747.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 12/12/2026 18:00 | 132/CHPZ/2026 | [ACHAT DE MEDICAMENTS AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-12_132-CHPZ-2026_427709.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |

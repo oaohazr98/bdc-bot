@@ -2,21 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (136)
+## ⏳ En cours (125)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 10:00 | 47/2026/CQA-SAT | [Achat de diverses fournitures de quincaillerie, de droguerie, de boiserie et d'électricité.](2026-12-13_47-2026-CQA-SAT_427872.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, 900 m route vers Souk El Had Ouled Jelloul, Sidi Allal Tazi, Kénitra (livraison et pose au centre) |
-| 13/12/2026 12:00 | 37/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AFOULKI DOUAR TAMALOUKT](2026-12-13_37-2026_427871.md) | C.T. TAMALOUKT | TAROUDANNT |
-| 13/12/2026 12:00 | 214/2026 | [Fournitures Eléctriques](2026-12-13_214-2026_428102.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 13/12/2026 12:00 | 27/2026/bg | [ACHAT DE FOUNTITURES ELECTRIQUES](2026-12-13_27-2026-bg_428067.md) | GOUVERNEUR DE LA PROVINCE DE LARACHE | LARACHE |
-| 13/12/2026 12:00 | 83/2026 | [Achat de fournitures de Quincaillerie au profit de la délégation préfectorale de la santé et de la protection sociale de](2026-12-13_83-2026_428050.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 13/12/2026 12:00 | RAB63/2026 | [Achat de fournitures pour l’exploitation du phare de Rabat (SDPM)](2026-12-13_RAB63-2026_428015.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT DE LA LOGISTIQUE ET DE L'EAU DE RABAT | RABAT |
-| 13/12/2026 12:00 | 006.2026BF | [Achat de Matière d’Œuvre et Petit Outillage destinée à la formation pour la filière (GE Atelier ELECTRICITE) au profit d](2026-12-13_006-2026BF_427985.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE EL WAHDA TARFAYA | LAAYOUNE |
-| 13/12/2026 12:00 | 86/ITSAIH/2026 | [Achat d’articles de plomberie et de quincaillerie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmoure](2026-12-13_86-ITSAIH-2026_427881.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 13/12/2026 12:00 | 49/DRC/2026 | [ACHAT D’ARTICLES DE DROGUERIE, DE QUINCAILLERIE, D'ELECTRICITE,DE MENUISERIE ET DE PLOMBERIE SANITAIRE AU PROFIT DE LA D](2026-12-13_49-DRC-2026_428187.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
-| 13/12/2026 12:00 | BC/57/2026/CH | [Fourniture de petits matériels et outillages nécessaires à l'entretien routier de la DPETL de Chefchaouen – Tranche 2 (P](2026-12-13_BC-57-2026-CH_428131.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
-| 13/12/2026 13:00 | 99/2026/IMM | [ACHAT D'ARTICLES DE DROGUERIE POUR L'INSTITUT DES MINES DE MARRAKECH](2026-12-13_99-2026-IMM_428215.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 | 13/12/2026 15:00 | 48/2026 | [ACHAT DES TUYAUX ET ACCESSOIRES POUR L’ADDUCTION EN EAU POTABLE AU PROFIT DE LA COMMUNE DE SIROUA PROVINCE OUARZAZATE.](2026-12-13_48-2026_427795.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 15:00 | 239/2026/CHPG | [fourniture de 3 portes en aluminium (menuiserie) pour CHP GUERCIF](2026-12-13_239-2026-CHPG_428416.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 13/12/2026 15:00 | 11/2026 | [Achat d'articles sanitaires et de plomberie](2026-12-13_11-2026_425494.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
@@ -143,10 +132,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 07/2026 | [Achat de tube U-PVC et de moteurs des pompes immergées pour l'entretien des points d'eau.](2026-12-17_07-2026_429165.md) | Commune ERRAFIAYA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
 
-## Clôturés (75)
+## Clôturés (86)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:00 | 99/2026/IMM | [ACHAT D'ARTICLES DE DROGUERIE POUR L'INSTITUT DES MINES DE MARRAKECH](2026-12-13_99-2026-IMM_428215.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
+| 13/12/2026 12:00 | 37/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AFOULKI DOUAR TAMALOUKT](2026-12-13_37-2026_427871.md) | C.T. TAMALOUKT | TAROUDANNT |
+| 13/12/2026 12:00 | 214/2026 | [Fournitures Eléctriques](2026-12-13_214-2026_428102.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 13/12/2026 12:00 | 27/2026/bg | [ACHAT DE FOUNTITURES ELECTRIQUES](2026-12-13_27-2026-bg_428067.md) | GOUVERNEUR DE LA PROVINCE DE LARACHE | LARACHE |
+| 13/12/2026 12:00 | 83/2026 | [Achat de fournitures de Quincaillerie au profit de la délégation préfectorale de la santé et de la protection sociale de](2026-12-13_83-2026_428050.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
+| 13/12/2026 12:00 | RAB63/2026 | [Achat de fournitures pour l’exploitation du phare de Rabat (SDPM)](2026-12-13_RAB63-2026_428015.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT DE LA LOGISTIQUE ET DE L'EAU DE RABAT | RABAT |
+| 13/12/2026 12:00 | 006.2026BF | [Achat de Matière d’Œuvre et Petit Outillage destinée à la formation pour la filière (GE Atelier ELECTRICITE) au profit d](2026-12-13_006-2026BF_427985.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE EL WAHDA TARFAYA | LAAYOUNE |
+| 13/12/2026 12:00 | 86/ITSAIH/2026 | [Achat d’articles de plomberie et de quincaillerie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmoure](2026-12-13_86-ITSAIH-2026_427881.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
+| 13/12/2026 12:00 | 49/DRC/2026 | [ACHAT D’ARTICLES DE DROGUERIE, DE QUINCAILLERIE, D'ELECTRICITE,DE MENUISERIE ET DE PLOMBERIE SANITAIRE AU PROFIT DE LA D](2026-12-13_49-DRC-2026_428187.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
+| 13/12/2026 12:00 | BC/57/2026/CH | [Fourniture de petits matériels et outillages nécessaires à l'entretien routier de la DPETL de Chefchaouen – Tranche 2 (P](2026-12-13_BC-57-2026-CH_428131.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
+| 13/12/2026 10:00 | 47/2026/CQA-SAT | [Achat de diverses fournitures de quincaillerie, de droguerie, de boiserie et d'électricité.](2026-12-13_47-2026-CQA-SAT_427872.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, 900 m route vers Souk El Had Ouled Jelloul, Sidi Allal Tazi, Kénitra (livraison et pose au centre) |
 | 12/12/2026 22:00 | BC168/2026ISADAC | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire au profit de l’I](2026-12-12_BC168-2026ISADAC_427828.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
 | 12/12/2026 20:30 | PMP-TG-63/2026 | [Complément de la Fourniture d'outillage nécessaire pour l'entretien du réseau routier de la Direction Provinciale de l’E](2026-12-12_PMP-TG-63-2026_427801.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 12/12/2026 20:00 | BC166/2026ISADAC | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire au profit de l’I](2026-12-12_BC166-2026ISADAC_427766.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |

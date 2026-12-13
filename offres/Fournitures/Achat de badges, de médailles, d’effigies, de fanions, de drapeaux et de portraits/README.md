@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:15 | 70/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-13_70-2026_428175.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 13:50 | 71/26 | [Achat de drapeaux destinés à la DMSPS RHAMNA.](2026-12-13_71-26_428424.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 13/12/2026 15:00 | 09/2026 | [Achat d'objets d'art ou cadeaux remis en prix ou cadeaux remis aux délégations étrangères](2026-12-13_09-2026_425456.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 14/12/2026 09:00 | 22/CTM/2026 | [Achat de Matériel de fête et de pavoisement](2026-12-14_22-CTM-2026_427471.md) | Commune rurale de M'SSICI | TINGHIR |
@@ -36,16 +35,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:30 | 754/CAL/2026 | [achat de matériel fongible de décoration et de pavoisement](2026-12-15_754-CAL-2026_428951.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 17/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-15_17-2026_426965.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 12:00 | 13/26 | [Achat de drapeaux marocains du bureau](2026-12-15_13-26_428077.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
+| 15/12/2026 12:20 | BC/TA53/2026 | [Achat de drapeaux officiels et de banderoles pour la DPETL de Taroudant.](2026-12-15_BC-TA53-2026_429664.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 16/12/2026 11:00 | 12/2026 | [ACQUISITION DE DALOTS ET DES CAHPITAEAUX POUR LES FETES NATIONALES](2026-12-16_12-2026_428691.md) | Commune urbaine de BIOUGRA | CHTOUKA-AIT BAHA |
 | 16/12/2026 12:00 | 19/2026 | [Achat des Drapeaux](2026-12-16_19-2026_426944.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 16/12/2026 12:00 | 88/PO/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI](2026-12-16_88-PO-2026_428582.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (23)
+## Clôturés (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:15 | 70/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-13_70-2026_428175.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 12/12/2026 17:00 | 78/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-12_78-2026_427667.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 17:00 | 146FCT-FSAC/2026 | [Achat de trophées pour Cérémonie de retraités (Administration-FSAC)](2026-12-12_146FCT-FSAC-2026_427635.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 12/12/2026 15:00 | 045/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_045-2026_427164.md) | Commune MESKALA | ESSAOUIRA |

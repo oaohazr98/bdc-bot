@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
-| 13/12/2026 13:00 | 23/2026 | [ACHAT ET LIVRAISON DE PEINTURE](2026-12-13_23-2026_427011.md) | Commune rurale de OUTERBAT | MIDELT |
 | 13/12/2026 16:30 | BC/58/2026/CH | [Acquisition de la chaux et du plâtre nécessaires à l'entretien routier du réseau relevant de la DPETL de Chefchaouen, Pr](2026-12-13_BC-58-2026-CH_428860.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 13/12/2026 16:34 | 107/2026 | [Achat de verre.](2026-12-13_107-2026_426777.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 13/12/2026 17:30 | 80/2026 | [Achat de matériaux de construction pour la DPEE de Meknès](2026-12-13_80-2026_428978.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
@@ -58,14 +56,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:45 | 755/CAL/2026 | [Achat des matériaux de construction](2026-12-15_755-CAL-2026_428972.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 23/CI/2026 | [Achat des buses](2026-12-15_23-CI-2026_428388.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 12:00 | 36/2026 | [achat de produit de construction](2026-12-15_36-2026_429507.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
+| 15/12/2026 12:00 | 32/2026 | [Achat de produit de ferronnerie pour la C.T Bab Marzouka](2026-12-15_32-2026_429640.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
 | 15/12/2026 13:00 | 752/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-15_752-CAL-2026_428685.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 
-## Clôturés (32)
+## Clôturés (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
+| 13/12/2026 13:00 | 23/2026 | [ACHAT ET LIVRAISON DE PEINTURE](2026-12-13_23-2026_427011.md) | Commune rurale de OUTERBAT | MIDELT |
 | 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |

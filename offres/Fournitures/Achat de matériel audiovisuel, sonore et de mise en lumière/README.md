@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (53)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 45/DRETLFM/2026 | [Achat de matériel audiovisuel nécessaire au fonctionnement de la DRETL de Fes-Meknes.](2026-12-13_45-DRETLFM-2026_427776.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
-| 13/12/2026 12:00 | 22/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-13_22-2026_427870.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
-| 13/12/2026 13:00 | 238/2026/CHPG | [Fourniture de panneaux lumineux LED encastrables pour CHP GUERCIF](2026-12-13_238-2026-CHPG_428326.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 13/12/2026 14:45 | 22-2026 | [ACHAT DE MATEIEL AUIDIO VISUEL POUR LES ETABLISSENETS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE DE LA JEUNESS](2026-12-13_22-2026_428359.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 15:30 | 66/2026 | [Achat de matériel didactique, pédagogique et audio-visuel au profit des maisons des jeunes à Fès relevant de la Directio](2026-12-13_66-2026_428564.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 13/12/2026 16:00 | 37/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat;](2026-12-13_37-2026_418561.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
@@ -58,12 +55,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 38-2026 | [Achat de materiel audio visuel pour l’equipement des etablissements de la jeunesse relevant de la Direction Provinciale ](2026-12-15_38-2026_429457.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 15/12/2026 11:00 | 56/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-15_56-2026_429412.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
+| 15/12/2026 15:00 | 62/2026 | [Acquisition de matériel audiovisuel au profit de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued No](2026-12-15_62-2026_429662.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (39)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:00 | 238/2026/CHPG | [Fourniture de panneaux lumineux LED encastrables pour CHP GUERCIF](2026-12-13_238-2026-CHPG_428326.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 13/12/2026 12:00 | 45/DRETLFM/2026 | [Achat de matériel audiovisuel nécessaire au fonctionnement de la DRETL de Fes-Meknes.](2026-12-13_45-DRETLFM-2026_427776.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
+| 13/12/2026 12:00 | 22/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-13_22-2026_427870.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 13/12/2026 09:00 | 26/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DU CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TI](2026-12-13_26-2026_427855.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
 | 12/12/2026 19:55 | 1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-11-12-INV-2026_427786.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 19:15 | 2/2026 | [ACHAT D'UN TELEVISION AU PROFIT DE LA DIRECTION REGIONALE DE L'ENERGIE ET DES MINES DE TANGER.](2026-12-12_2-2026_427744.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH |

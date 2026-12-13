@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 62/BG/PSS/2026 | [Achat de gilets, de brassards et de casquettes d’identification destinés aux auxiliaires d’autorité de la Province de Si](2026-12-13_62-BG-PSS-2026_426986.md) | Province Sidi Slimane | SIDI SLIMANE |
-| 13/12/2026 12:00 | 85/ITSAIH/2026 | [Achat d’habillements pour les élèves de l’ITSA d’Izemmouren – Al Hoceima.](2026-12-13_85-ITSAIH-2026_427878.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 13/12/2026 12:20 | 71/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_71-2026_428191.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 13/12/2026 12:25 | 72/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_72-2026_428217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 13/12/2026 13:00 | 61-2026 | [achat d’habillement](2026-12-13_61-2026_428317.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
 | 13/12/2026 14:00 | 50/BCE/2026 | [ACHAT DE BLOUSES ET TOQUES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELLES DES CFA RELEVANT DE LA REGION MARRAKECH SAFI.](2026-12-13_50-BCE-2026_428394.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
 | 13/12/2026 18:35 | 87/2026 | [Achat d’articles d’habillement au profit de la délégation de santé et de protection sociale Marrakech.](2026-12-13_87-2026_429034.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -48,15 +43,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 14/2026 | [Achat de tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane](2026-12-15_14-2026_428676.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 15/12/2026 10:45 | 753/CAL/2026 | [habillement des agents y ayant droit](2026-12-15_753-CAL-2026_428793.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 74/2026 | [Achat d'habillement des agents](2026-12-15_74-2026_428010.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
+| 15/12/2026 12:00 | 71/2026 | [Achat d'habillement pour les enfants des centres de sauvegarde de l'enfance ZIAT et ABDELAZIZ BEN DRISS à FES](2026-12-15_71-2026_429614.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 16/12/2026 09:00 | 25/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-16_25-2026_427649.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
 | 16/12/2026 10:00 | 36/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_36-CAN-2026_428075.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (32)
+## Clôturés (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:00 | 61-2026 | [achat d’habillement](2026-12-13_61-2026_428317.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
+| 13/12/2026 12:25 | 72/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_72-2026_428217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
+| 13/12/2026 12:20 | 71/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_71-2026_428191.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
+| 13/12/2026 12:00 | 62/BG/PSS/2026 | [Achat de gilets, de brassards et de casquettes d’identification destinés aux auxiliaires d’autorité de la Province de Si](2026-12-13_62-BG-PSS-2026_426986.md) | Province Sidi Slimane | SIDI SLIMANE |
+| 13/12/2026 12:00 | 85/ITSAIH/2026 | [Achat d’habillements pour les élèves de l’ITSA d’Izemmouren – Al Hoceima.](2026-12-13_85-ITSAIH-2026_427878.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
 | 12/12/2026 17:15 | 48/ITSAOA/2026 | [ACHAT D'HABILLEMENT](2026-12-12_48-ITSAOA-2026_427629.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 16:40 | 0036/2026 | [ACHAT DES HABILLEMENTS AUX AGENTS Y AYANT DROIT.](2026-12-12_0036-2026_427648.md) | Commune rurale de TAOUNZA | AZILAL |
 | 12/12/2026 16:15 | 129/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-12_129-BG-2026_427594.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |

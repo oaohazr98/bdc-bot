@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (67)
+## ⏳ En cours (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 11/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-13_11-2026_427873.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
-| 13/12/2026 12:00 | 17/DPAS/2026 | [Conception et impression des calendriers au profit de la Direction Provinciale de l’artisanat de Sale](2026-12-13_17-DPAS-2026_427857.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
-| 13/12/2026 12:30 | 37/2026/CMCDAK | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-13_37-2026-CMCDAK_427330.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 13/12/2026 13:30 | 82/2026 | [Fourniture et impression d’agendas journalier A5 datés 2027 pour le compte de la Faculté des Sciences de Tétouan.](2026-12-13_82-2026_428357.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 13/12/2026 15:00 | 12/DPMNADOR/2026 | [Impression d'imprimés et documents techniques pour le compte de la Délégation des pêches Maritimes de Nador](2026-12-13_12-DPMNADOR-2026_428544.md) | DELEGUE REGIONAL DES AFFAIRES MARITIMES NADOR | NADOR |
 | 13/12/2026 15:00 | 11/12/FNC/2026 | [frais d'impression pour le compte de la Faculte des sciences agadir ((congrés international sur les géosiences)](2026-12-13_11-12-FNC-2026_428529.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -25,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 73/2026 | [Travaux d’impression au profit de l’Instituts de Formation Professionnelle au domaine de Santé relevant de la Direction ](2026-12-14_73-2026_428998.md) | Directeur Régional de la Santé, région Marrakech Safi | MARRAKECH |
 | 14/12/2026 09:00 | 14/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-14_14-FSJPKS-2026_428518.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 09:00 | 11/2026 | [IMPRESSION,REALISATION ET POSE D'UNE ENSEIGNE GRAND FORMA EN TROIS LIGNES POUR LA DELEGATION REGIONALE DE LA FORMATION P](2026-12-14_11-2026_428902.md) | DELEGUE REGIONAL DE LA FORMATION PROFESSIONNELLE REGION CENTRAL-NORD FES | FES |
+| 14/12/2026 09:00 | 36/2026 | [IMPRESSION AU PROFIT l'ISPITS LAAYOUNE](2026-12-14_36-2026_429000.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET DES TECHNIQUES DE SANTE - LAAYOUNE | LAAYOUNE |
 | 14/12/2026 09:30 | 84/2026/BG | [Impression des documents pour la Province de Tiznit.](2026-12-14_84-2026-BG_427046.md) | GOUVERNEUR DE LA PROVINCE DE TIZNIT | TIZNIT |
 | 14/12/2026 09:30 | 75/2026 | [prestations d'impression dans le cadre de INDH Province d'assa zag.](2026-12-14_75-2026_428239.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 09:30 | 11/2026 | [Prestation d’impression au profit du PNPR d’Agadir](2026-12-14_11-2026_429217.md) | PARC NATIONAL DU PATRIMOINE RUPESTRE A AGADIR | AGADIR IDA OU TANANE |
@@ -74,10 +72,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (35)
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:30 | 37/2026/CMCDAK | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-13_37-2026-CMCDAK_427330.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
+| 13/12/2026 12:00 | 11/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-13_11-2026_427873.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
+| 13/12/2026 12:00 | 17/DPAS/2026 | [Conception et impression des calendriers au profit de la Direction Provinciale de l’artisanat de Sale](2026-12-13_17-DPAS-2026_427857.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 12/12/2026 23:00 | 48/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-12_48-DRC-2026_427841.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 12/12/2026 20:00 | BC109/2026/CROGON | [Frais d'impression au profit des conseils des ouléma de la région guelmim oued à l'occasion de mise en œuvre du plan TAS](2026-12-12_BC109-2026-CROGON_427612.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 12/12/2026 16:30 | 14/2026/DRMS | [Impression des rapports du Recensement Général de la Population et de l'Habitat (RGPH) 2024 pour les besoins de la Direc](2026-12-12_14-2026-DRMS_427607.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN A MARRAKECH | MARRAKECH |

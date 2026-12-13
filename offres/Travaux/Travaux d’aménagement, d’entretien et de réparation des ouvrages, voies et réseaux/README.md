@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (61)
+## ⏳ En cours (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | 29/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-13_29-2026_428121.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 13/12/2026 12:00 | 18/CQAOB/2026 | [Travaux de pavage du CQA Ouled Bougrine](2026-12-13_18-CQAOB-2026_427901.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 13/12/2026 14:00 | 42/2026 | [travaux d' entretien des equippement d' alimentation en eau potable des douars: BOUADOU , TABIA , AIT BOUHYA et AIT LAHC](2026-12-13_42-2026_426350.md) | Commune BOUABOUT | CHICHAOUA |
 | 14/12/2026 09:00 | 34/2026 | [Travaux d'entretien de cimetière Igourare au douar igouraren ET cimetière sidi mohamed echerif au centre de la Commune A](2026-12-14_34-2026_426685.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
 | 14/12/2026 09:00 | 45/2026 | [Travaux de renouvellement et d'entretien du réseau d'assainissement au centre Ain Kadi](2026-12-14_45-2026_428046.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
@@ -68,10 +66,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (25)
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:00 | 29/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-13_29-2026_428121.md) | Commune urbaine de ZAG | ASSA-ZAG |
+| 13/12/2026 12:00 | 18/CQAOB/2026 | [Travaux de pavage du CQA Ouled Bougrine](2026-12-13_18-CQAOB-2026_427901.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 12/12/2026 14:00 | 10/26 | [TRAVAUX DE REFECTION MUR DE CLOTURE DE 1,40 M DE HAUTEUR EN ENDUIT ET PEINTURE DE LA FAÇADE EXTERIEURE POUR CIMETIERE NK](2026-12-12_10-26_426895.md) | Commune DAR SI AISSA | SAFI |
 | 12/12/2026 12:10 | 27/2026 | [ENTRETIEN COURANT DE RESEAUX TELEPHONIQUES ELECTRIQUES ET D'EAU](2026-12-12_27-2026_427035.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 12/12/2026 12:00 | 21BC2026/2 | [Entretien d'installations d'eau publique](2026-12-12_21BC2026-2_426976.md) | Commune rurale de TILOUGGUITE | AZILAL |

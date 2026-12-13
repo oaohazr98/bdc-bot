@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 13:00 | 34/2026 | [Achat de matériel d'entretien d'ouvrage d’éclairage public](2026-12-13_34-2026_428338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 13/12/2026 15:00 | 49/2026 | [Achat de fourniture pour l'entretien d'éclairage public dans tous les douars de la commune.](2026-12-13_49-2026_427808.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 15:00 | 12/2026 | [achat de matériel d'entretien](2026-12-13_12-2026_426557.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 13/12/2026 16:30 | 42-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 29-BC-2026 Le Président de la commune de boumalne dades d](2026-12-13_42-bc-2026_428593.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
@@ -49,10 +48,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (11)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 13:00 | 34/2026 | [Achat de matériel d'entretien d'ouvrage d’éclairage public](2026-12-13_34-2026_428338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 12/12/2026 16:00 | 25/2026 | [Achat de matériels d’entretien d’éclairage public](2026-12-12_25-2026_427372.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 12/12/2026 14:00 | BC64/2026/CTAS | [Achat de matériel d'entretien (éclairage public)](2026-12-12_BC64-2026-CTAS_426968.md) | Commune rurale de AIN SBIT | KHEMISSET |
 | 12/12/2026 13:00 | 31/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-12_31-2026_426949.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |

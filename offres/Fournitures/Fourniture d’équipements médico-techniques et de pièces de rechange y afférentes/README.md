@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 12:00 | BCN52-2026 | [L'achat d'un microscope pour le diagnostic des échantillons biologiques dans la prison locale de Khenifra](2026-12-13_BCN52-2026_427060.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |
-| 13/12/2026 12:00 | 97/2026/GST | [ACHAT ET INSTALLATION D’EQUIPEMENT MEDICO-HOSPITALIER DE DISTRICT SANITAIRE DE OUAZZANE.](2026-12-13_97-2026-GST_427348.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 13/12/2026 14:30 | 51/DMSBM/2026 | [ACHAT D’ONDULEUR ELECTRIQUE POUR PROTECTION DU MATERIEL MEDICO-TECHNIQUE TYPE ECHOGRAPHE ET ECG , POUR LA DMS A LA PROVI](2026-12-13_51-DMSBM-2026_428480.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BENI MELLAL | BENI MELLAL |
 | 13/12/2026 16:00 | 50/2026 | [achat d’autoclaves destinés au laboratoire de sante publique relevant de la délégation de la santé et de la protection s](2026-12-13_50-2026_428045.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 09:00 | 59-2026 | [Achat de matériel médico technique](2026-12-14_59-2026_427491.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
@@ -25,10 +23,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 112/2026 | [Acquisition de cachets techniques d'estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-15_112-2026_428450.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 15/12/2026 12:00 | 36/2026/CHPESS | [l’Achat de Matériel d’Urologie pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_36-2026-CHPESS_428926.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 
-## Clôturés (29)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 13/12/2026 12:00 | BCN52-2026 | [L'achat d'un microscope pour le diagnostic des échantillons biologiques dans la prison locale de Khenifra](2026-12-13_BCN52-2026_427060.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |
+| 13/12/2026 12:00 | 97/2026/GST | [ACHAT ET INSTALLATION D’EQUIPEMENT MEDICO-HOSPITALIER DE DISTRICT SANITAIRE DE OUAZZANE.](2026-12-13_97-2026-GST_427348.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 12/12/2026 17:00 | 50/2026 | [ACHAT DES ACCESSOIRES DE L’EEG DE LA MARQUE NEUROSOFT ET DE MODELE NEURON-SPECTUM-4/EPM/S](2026-12-12_50-2026_427661.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 12/12/2026 16:30 | 103/2026 | [d’assurer l’achat des matériels médico techniques pour les ESSP relevant de la Délégation du Ministère de la Santé et de](2026-12-12_103-2026_427617.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BERKANE | BERKANE |
 | 12/12/2026 16:30 | 30/2026/CHPESS | [l’Achat de Matériel medico technique pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdella](2026-12-12_30-2026-CHPESS_426741.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
