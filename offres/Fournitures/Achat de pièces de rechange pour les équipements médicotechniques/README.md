@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 14:00 | 125/2026 | [Achat de pièce et des accessoires de matériel médical pour la polyclinique CNSS Tanger](2026-12-14_125-2026_428866.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 15:00 | 51/2026/CHRG | [FOURNITURE ET INSTALLATION DES PIÈCES DE RECHANGES.](2026-12-14_51-2026-CHRG_429380.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
 | 14/12/2026 16:30 | 53/2026/CHRG | [FOURNITURE ET INSTALLATION DE PIECES DE RECHANGES](2026-12-14_53-2026-CHRG_429471.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
 | 15/12/2026 09:00 | 115/2026 | [Achat manche pour bistouri électrique autoclavable pour le centre hospitalier provincial de khénifra](2026-12-15_115-2026_428233.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 
-## Clôturés (8)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | 125/2026 | [Achat de pièce et des accessoires de matériel médical pour la polyclinique CNSS Tanger](2026-12-14_125-2026_428866.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 09:00 | 69/2026/INH | [Achat de pièces de rechange pour matériel médico-Technique](2026-12-14_69-2026-INH_427177.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 52/2026 | [Achat de joints d’étanchéité pour trocarts de cœlioscopie destinés au bloc opératoire central](2026-12-14_52-2026_428383.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 12/12/2026 19:00 | 99/2026 | [ACHAT DE MATERIEL MEDICO-TECHNIQUE AU PROFIT DES ETABLISSEMENTS DE SANTE RELEVANT DE LA DELEGATION DU MINISTERE DE LA SA](2026-12-12_99-2026_426042.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |

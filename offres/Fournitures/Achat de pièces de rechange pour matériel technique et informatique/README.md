@@ -2,24 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 50/CNESTEN/2026 | [Acquisition de 06 capteurs d'oxygène atmosphériques de type fermé GGO 370 pour afficheurs de type OXY 360 MP (y compris ](2026-12-14_50-CNESTEN-2026_426276.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 14/12/2026 10:00 | 35/2026 | [Achat de fourniture pour matériel informatique.](2026-12-14_35-2026_426329.md) | Commune territorial AGUINANE | TATA |
-| 14/12/2026 10:00 | BC31/2026 | [ACHAT FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_BC31-2026_427847.md) | Gouverneur de la Province de Youssoufia | YOUSSOUFIA |
-| 14/12/2026 10:00 | 63/2026/DPETLOA | [Achat de fournitures informatique pour le service du transport routier relevant de la Direction Provinciale de l'Equipem](2026-12-14_63-2026-DPETLOA_427506.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 14/2026 | [ACHAT DE FOURNITURES POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE POUR LES BESOINS DE LA COMMUNE D'AIT OUAFQA, PROVINCE DE TI](2026-12-14_14-2026_427458.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 27/2026 | [Achat des pièces de rechange pour matériel technique et informatique](2026-12-14_27-2026_428242.md) | Commune SAADA | MARRAKECH |
-| 14/12/2026 10:00 | 31/2026/CZ | [Achat de toners pour imprimantes et photocopieurs de la Commune de Zegzel.](2026-12-14_31-2026-CZ_427942.md) | COMMUNE DE ZEGZEL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
-| 14/12/2026 11:00 | BC/53/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-53-KE-2026_428634.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 14/12/2026 11:15 | BC/54/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-54-KE-2026_428645.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 14/12/2026 12:00 | 32/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-14_32-2026_427636.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 14/12/2026 12:00 | 21/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza](2026-12-14_21-2026_428479.md) | Directeur provincial de la culture de Taza | TAZA |
-| 14/12/2026 12:00 | 48BG2026 | [Achat de fourniture pour matériel informatique pour les besoins de la préfecture d’agadir ida outanane.](2026-12-14_48BG2026_428352.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 33/2026 | [Acquisition des bacs à ordure POUR LA COMMUNE DE TALMEST.](2026-12-14_33-2026_427852.md) | Commune urbaine de TALMEST | ESSAOUIRA |
-| 14/12/2026 12:00 | 119/2026/BG | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ( TRANSMISSION ) AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN](2026-12-14_119-2026-BG_429246.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 15:00 | 22/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_22-2026_429276.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 14/12/2026 15:00 | 20/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_20-2026_429118.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 14/12/2026 15:00 | 31/FNC/2026 | [Achat de fournitures informatique pour le compte de l' ENCG- DAKHLA](2026-12-14_31-FNC-2026_429389.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
@@ -32,12 +18,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
+| 16/12/2026 12:00 | 60/2026/DRSPSRO | [Achat de Fournitures informatiques destiné à la DRSPSRO](2026-12-16_60-2026-DRSPSRO_429935.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 16/12/2026 12:00 | 05/LTIA/2026 | [Achat Lampe pour vidéo projecteur destine au lycée technique al idrissi](2026-12-16_05-LTIA-2026_429860.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
+| 16/12/2026 12:00 | 43/2026 | [achat de fournitures pour matériel informatique et technique](2026-12-16_43-2026_429818.md) | Commune BNI OUAL | SIDI KACEM |
+| 16/12/2026 13:30 | 37/2026/ABHT | [Achat des accessoires et fournitures pour équipement informatique](2026-12-16_37-2026-ABHT_429982.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (26)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 12:00 | 32/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-14_32-2026_427636.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 14/12/2026 12:00 | 21/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza](2026-12-14_21-2026_428479.md) | Directeur provincial de la culture de Taza | TAZA |
+| 14/12/2026 12:00 | 48BG2026 | [Achat de fourniture pour matériel informatique pour les besoins de la préfecture d’agadir ida outanane.](2026-12-14_48BG2026_428352.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 33/2026 | [Acquisition des bacs à ordure POUR LA COMMUNE DE TALMEST.](2026-12-14_33-2026_427852.md) | Commune urbaine de TALMEST | ESSAOUIRA |
+| 14/12/2026 12:00 | 119/2026/BG | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ( TRANSMISSION ) AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN](2026-12-14_119-2026-BG_429246.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
+| 14/12/2026 11:15 | BC/54/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-54-KE-2026_428645.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 14/12/2026 11:00 | BC/53/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-53-KE-2026_428634.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 14/12/2026 10:00 | 50/CNESTEN/2026 | [Acquisition de 06 capteurs d'oxygène atmosphériques de type fermé GGO 370 pour afficheurs de type OXY 360 MP (y compris ](2026-12-14_50-CNESTEN-2026_426276.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
+| 14/12/2026 10:00 | 35/2026 | [Achat de fourniture pour matériel informatique.](2026-12-14_35-2026_426329.md) | Commune territorial AGUINANE | TATA |
+| 14/12/2026 10:00 | BC31/2026 | [ACHAT FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_BC31-2026_427847.md) | Gouverneur de la Province de Youssoufia | YOUSSOUFIA |
+| 14/12/2026 10:00 | 63/2026/DPETLOA | [Achat de fournitures informatique pour le service du transport routier relevant de la Direction Provinciale de l'Equipem](2026-12-14_63-2026-DPETLOA_427506.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
+| 14/12/2026 10:00 | 14/2026 | [ACHAT DE FOURNITURES POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE POUR LES BESOINS DE LA COMMUNE D'AIT OUAFQA, PROVINCE DE TI](2026-12-14_14-2026_427458.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 27/2026 | [Achat des pièces de rechange pour matériel technique et informatique](2026-12-14_27-2026_428242.md) | Commune SAADA | MARRAKECH |
+| 14/12/2026 10:00 | 31/2026/CZ | [Achat de toners pour imprimantes et photocopieurs de la Commune de Zegzel.](2026-12-14_31-2026-CZ_427942.md) | COMMUNE DE ZEGZEL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 14/12/2026 09:00 | 238/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_238-2026_426845.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 09:00 | 240/2026 | [ACHAT DES TONERS POUR IMPRIMANTES POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_240-2026_428188.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 08:50 | 66/2026 | [Achat de pièces de rechange de matériel technique et informatique pour l'entretien et mise en service d’un Réseau inform](2026-12-14_66-2026_421933.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |

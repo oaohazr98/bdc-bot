@@ -2,35 +2,38 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 109/2026/81000 | [Nettoyage approfondi et nettoyage de finition du bâtiment après achèvement des travaux d’aménagement](2026-12-14_109-2026-81000_427600.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 14/12/2026 10:00 | 151/2026 | [Prestations de nettoyage du salon permanant de l’artisanat à Kenitra.](2026-12-14_151-2026_426933.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
-| 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
-| 14/12/2026 10:00 | 317/2026 | [Prestations de gardiennage et de surveillance des locaux au profit de l'Agence Marocaine du Médicament et des Produits d](2026-12-14_317-2026_428859.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
-| 14/12/2026 10:00 | 316/2026 | [Prestations de nettoyage des locaux au profit de l'Agence Marocaine du Médicament et des Produits de Santé](2026-12-14_316-2026_428845.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
-| 14/12/2026 10:00 | 5/FNC/2026 | [Prestations de gardiennage et de surveillance des locaux de la Faculté des Sciences Humaines et Sociales de Taroudant](2026-12-14_5-FNC-2026_429116.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
-| 14/12/2026 11:30 | AA_BC_63_2026SPORT | [FRAIS DE SECURITE ET DE GARDIENNAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INF](2026-12-14_AA_BC_63_2026SPORT_428419.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
-| 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
-| 14/12/2026 12:00 | 109/2026 | [Prestation de service de surveillance, gardiennage et jardinage de la polyclinique CNSS Sidi Bernoussi de la période all](2026-12-14_109-2026_428169.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
-| 14/12/2026 12:00 | 76/2026 | [Collecte et évacuation des déchets ménagers et assimilés y compris les déchets verts, gravats et encombrants des voies p](2026-12-14_76-2026_428497.md) | commune de shoul | SALE |
-| 14/12/2026 12:00 | AA_BC_64_2026SPORT | ❌ [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_64_2026SPORT_428429.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 14/12/2026 12:00 | AA_BC_65_2026SPORT | [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_65_2026SPORT_428813.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 15:00 | 14/2026 | [Prestations de nettoyage et de désinfection des différents locaux et services hospitaliers de l’Hôpital Mohamed BAOUAFI ](2026-12-15_14-2026_428997.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
+| 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 16/12/2026 12:00 | 1.2027 | ❌ [gardiennage des locaux de la DR Tourisme d'Agadir DU 15 Janvier 2025 AU 27 Décembre 2027](2026-12-16_1-2027_429833.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 
-## Clôturés (15)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
+| 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
+| 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
+| 14/12/2026 12:00 | 109/2026 | [Prestation de service de surveillance, gardiennage et jardinage de la polyclinique CNSS Sidi Bernoussi de la période all](2026-12-14_109-2026_428169.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 14/12/2026 12:00 | 76/2026 | [Collecte et évacuation des déchets ménagers et assimilés y compris les déchets verts, gravats et encombrants des voies p](2026-12-14_76-2026_428497.md) | commune de shoul | SALE |
+| 14/12/2026 12:00 | AA_BC_64_2026SPORT | ❌ [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_64_2026SPORT_428429.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 14/12/2026 12:00 | AA_BC_65_2026SPORT | [FRAIS D'ENTRETIEN ET DE NETTOYAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INFRA](2026-12-14_AA_BC_65_2026SPORT_428813.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 14/12/2026 11:30 | AA_BC_63_2026SPORT | [FRAIS DE SECURITE ET DE GARDIENNAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INF](2026-12-14_AA_BC_63_2026SPORT_428419.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 14/12/2026 10:00 | 109/2026/81000 | [Nettoyage approfondi et nettoyage de finition du bâtiment après achèvement des travaux d’aménagement](2026-12-14_109-2026-81000_427600.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 14/12/2026 10:00 | 151/2026 | [Prestations de nettoyage du salon permanant de l’artisanat à Kenitra.](2026-12-14_151-2026_426933.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
+| 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
+| 14/12/2026 10:00 | 317/2026 | [Prestations de gardiennage et de surveillance des locaux au profit de l'Agence Marocaine du Médicament et des Produits d](2026-12-14_317-2026_428859.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
+| 14/12/2026 10:00 | 316/2026 | [Prestations de nettoyage des locaux au profit de l'Agence Marocaine du Médicament et des Produits de Santé](2026-12-14_316-2026_428845.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
+| 14/12/2026 10:00 | 5/FNC/2026 | [Prestations de gardiennage et de surveillance des locaux de la Faculté des Sciences Humaines et Sociales de Taroudant](2026-12-14_5-FNC-2026_429116.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 13/12/2026 20:30 | 1/13/12/FNC/2026 | [Prestations de maintenance de propreté des locaux de L’Ecole Supérieure de Technologie Laâyoune du 01/01/2027 au 31/12/2](2026-12-13_1-13-12-FNC-2026_429098.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 13/12/2026 12:00 | 48/2026 | [Prestations de nettoyage des locaux de l’annexe Dakhla par 02 femmes de ménages pour une période de Trois (03) mois.](2026-12-13_48-2026_427540.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
 | 12/12/2026 20:00 | 47/2026 | [Entretien des espaces verts pour le compte de l’ISMAC à Rabat par 4 agents de jardinage pour une période de deux (02) mo](2026-12-12_47-2026_427525.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |

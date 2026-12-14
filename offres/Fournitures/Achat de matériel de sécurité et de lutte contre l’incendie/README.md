@@ -2,28 +2,28 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 26/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_26-2026-ANRAC_428103.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | CHEFCHAOUEN |
-| 14/12/2026 09:30 | 05/26 | [RECHARGE DES EXTINCTEURS DU CNRP](2026-12-14_05-26_428629.md) | DIRECTEUR DU CENTRE NATIONAL DE RADIOPROTECTION SALE | MAROC, SALE |
-| 14/12/2026 09:30 | 77/2026/DRSPS-DT | [ACHAT DE FOURNITURES ET DE MATERIEL DE LUTTE CONTRE L’INCENDIE (extincteurs portatifs au CO₂ de 5 kg avec supports murau](2026-12-14_77-2026-DRSPS-DT_428289.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
-| 14/12/2026 09:45 | 27/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_27-2026-ANRAC_428111.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | TAOUNATE |
-| 14/12/2026 10:00 | 28/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_28-2026-ANRAC_428123.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | AL HOCEIMA |
-| 14/12/2026 12:00 | 25/2026CNSSDRANFA | [Remplacement, fourniture, installation, configuration et mise en service d'une centrale de détection et d'alarme incendi](2026-12-14_25-2026CNSSDRANFA_426094.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
-| 14/12/2026 12:00 | 130/2026 | [ACQUISITION D'EXTINCTEURS AU DIOXYDE DE CARBONE (CO2).](2026-12-14_130-2026_428031.md) | GOUVERNEUR DE SKHIRAT TEMARA | SKHIRATE-TEMARA |
-| 14/12/2026 13:00 | 24/2026 | [Achat de petit matériel.](2026-12-14_24-2026_426960.md) | Collectivité Territoriale de ZOUADA | LARACHE |
-| 14/12/2026 14:00 | 48/be/2026 | [ACHAT DE PETIT MATÉRIEL DE LUTTE CONTRE L'INCENDIE AU PROFIT DE LA COMMUNE TAKATE.](2026-12-14_48-be-2026_424782.md) | Commune TAKATE | ESSAOUIRA |
 | 14/12/2026 19:00 | 107/2026/BG/PACA | [Achat d'extincteurs](2026-12-14_107-2026-BG-PACA_429494.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 14/12/2026 23:00 | 103/2026 | [ENTRETIEN ET LA REPARATION DES INSTALLATIONS DU SYSTEME DE PROTECTION CONTRE L''INCENDIE AU NIVEAU DES DIVERSES FORMATIO](2026-12-14_103-2026_429548.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 15/12/2026 13:30 | 30-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-15_30-2026_427941.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 16/12/2026 12:30 | 40-2026 | [Recharge des extincteurs pour les etablissements relevant de la direction provinciale de ain chok hay hassani nouaceur.](2026-12-16_40-2026_429642.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 
-## Clôturés (5)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | 48/be/2026 | [ACHAT DE PETIT MATÉRIEL DE LUTTE CONTRE L'INCENDIE AU PROFIT DE LA COMMUNE TAKATE.](2026-12-14_48-be-2026_424782.md) | Commune TAKATE | ESSAOUIRA |
+| 14/12/2026 13:00 | 24/2026 | [Achat de petit matériel.](2026-12-14_24-2026_426960.md) | Collectivité Territoriale de ZOUADA | LARACHE |
+| 14/12/2026 12:00 | 25/2026CNSSDRANFA | [Remplacement, fourniture, installation, configuration et mise en service d'une centrale de détection et d'alarme incendi](2026-12-14_25-2026CNSSDRANFA_426094.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
+| 14/12/2026 12:00 | 130/2026 | [ACQUISITION D'EXTINCTEURS AU DIOXYDE DE CARBONE (CO2).](2026-12-14_130-2026_428031.md) | GOUVERNEUR DE SKHIRAT TEMARA | SKHIRATE-TEMARA |
+| 14/12/2026 10:00 | 28/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_28-2026-ANRAC_428123.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | AL HOCEIMA |
+| 14/12/2026 09:45 | 27/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_27-2026-ANRAC_428111.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | TAOUNATE |
+| 14/12/2026 09:30 | 26/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_26-2026-ANRAC_428103.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | CHEFCHAOUEN |
+| 14/12/2026 09:30 | 05/26 | [RECHARGE DES EXTINCTEURS DU CNRP](2026-12-14_05-26_428629.md) | DIRECTEUR DU CENTRE NATIONAL DE RADIOPROTECTION SALE | MAROC, SALE |
+| 14/12/2026 09:30 | 77/2026/DRSPS-DT | [ACHAT DE FOURNITURES ET DE MATERIEL DE LUTTE CONTRE L’INCENDIE (extincteurs portatifs au CO₂ de 5 kg avec supports murau](2026-12-14_77-2026-DRSPS-DT_428289.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 09:15 | 25/2026/ANRAC | [Acquisition et installation des extincteurs pour le compte de l’Agence Nationale de Réglementation des Activités relativ](2026-12-14_25-2026-ANRAC_428080.md) | AGENCE NATIONALE DE REGLEMENTATION DES ACTIVITES RELATIVES AU CANNABIS | RABAT |
 | 14/12/2026 08:55 | 77/2026 | [Achat de matériel d extincteurs pour les batiments adm de la province d'assa zag](2026-12-14_77-2026_428761.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 13/12/2026 12:50 | BC/TA40/2026 | [Achat d’extincteurs au CO₂ de 5 kg pour la DPETL de Taroudant.](2026-12-13_BC-TA40-2026_428305.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |

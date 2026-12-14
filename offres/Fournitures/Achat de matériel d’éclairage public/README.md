@@ -2,32 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 23/2026 | [fourniture et pose de kits solaire pour éclairage public relevant des ksour de la commune d'aoufous.](2026-12-14_23-2026_426326.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
-| 14/12/2026 10:00 | 18/2026 | [Achat de Fournitures électriques pour entretien courant d'ouvrages d'électricité publique.](2026-12-14_18-2026_427188.md) | Commune territorial ALLOUGOUM | TATA |
-| 14/12/2026 10:00 | 43-bc-2026 | [ACHAT DE MATERIEL ELELCTRIQUE](2026-12-14_43-bc-2026_428883.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
-| 14/12/2026 10:00 | 43/2026 | [Achat de matériels d'entretien d'éclairage public commune laaouinate province de jerada](2026-12-14_43-2026_429026.md) | Commune rurale de LAAOUINATE | JERADA |
-| 14/12/2026 10:15 | 24/2026 | [Fourniture et pose de poteaux d'éclairage public relevant des ksour de la commune d'aoufous.](2026-12-14_24-2026_426347.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
-| 14/12/2026 10:30 | 61/2026/CM | [Achat de matériels d’entretien d’éclairage public à la Commune de Missour](2026-12-14_61-2026-CM_426134.md) | Commune urbaine de MISSOUR | BOULEMANE |
-| 14/12/2026 11:00 | 33/2026/BC | [ACHAT DE MATERIEL D'ENTRETIEN](2026-12-14_33-2026-BC_427008.md) | Commune de MIRLEFT | SIDI IFNI |
-| 14/12/2026 11:00 | 12/2026 | [Achat de matériel d’entretien (éclairage public)](2026-12-14_12-2026_426031.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
-| 14/12/2026 11:00 | BC/20/2026 | [fourniture et pose d’un totem lumineux de signalisation au profit de Service de l’Equipement, du Transport et de la Logi](2026-12-14_BC-20-2026_427970.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE BERRECHID | BERRECHID |
-| 14/12/2026 11:00 | 19/2026 | [ACHAT DE MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC.](2026-12-14_19-2026_427028.md) | commune rurale de Amouguer | MIDELT |
-| 14/12/2026 11:00 | 24/2026 | [Achat de Matériel Electrique pour Entretien du Réseau d’Eclairage Public au profit de la commune de Safi, Province de Sa](2026-12-14_24-2026_428510.md) | Commune urbaine de SAFI | SAFI |
-| 14/12/2026 11:30 | 16/2026 | [ENTRETIEN ET REPARATION COURANT DE RESEAUX ET D'INSTALLATION D'ELECTRICITE](2026-12-14_16-2026_426468.md) | COMMUNE OULAD CHRIF | TAZA |
-| 14/12/2026 12:00 | 18/2026 | [Achat de matériel d’entretien pour l’éclairage public.](2026-12-14_18-2026_427468.md) | Commune de SIDI LAMINE | KHENIFRA |
-| 14/12/2026 12:00 | 26/2026/CTHM | [ACHAT DU MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC.](2026-12-14_26-2026-CTHM_428154.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
-| 14/12/2026 12:00 | 17/2026 | [ACHAT DE MATERIEL D’ENTRETIEN D’ECLAIRAGE PUBLIQUE A LA COMMUNE SIDI ABDELLAH.](2026-12-14_17-2026_428207.md) | Commune SIDI ABDELLAH | REHAMNA |
-| 14/12/2026 12:00 | 12/2026 | [achat des matériel d'éclairage public](2026-12-14_12-2026_428600.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
-| 14/12/2026 12:30 | 17/2026 | [ENTRETIEN ET REPARATION D'INSTALLATION D'ECLAIRAGE PUBLIC](2026-12-14_17-2026_426485.md) | COMMUNE OULAD CHRIF | TAZA |
-| 14/12/2026 13:00 | 31/2026 | [Achat de Fournitures de matériels d’entretien d’ouvrages d’électricité publique au profit de la Commune Asni](2026-12-14_31-2026_427331.md) | Commune ASNI | AL HAOUZ |
-| 14/12/2026 13:00 | 12/2026 | [FOURNITURE POUR L’ENTRETIEN D’ECLAIRAGE PUBLIC](2026-12-14_12-2026_427307.md) | Commune rurale de FDALATE | BENSLIMANE |
-| 14/12/2026 13:00 | 13/2026 | [achat des matériel d'éclairage public](2026-12-14_13-2026_428622.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
-| 14/12/2026 13:30 | 31/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-14_31-2026_426665.md) | Commune rurale de MAAZIZ | KHEMISSET |
-| 14/12/2026 13:30 | 25/2026/CSF | [ACHAT DE MATERIELS POUR ENTRETIEN D’ECLAIRAGE PUBLIC](2026-12-14_25-2026-CSF_428019.md) | Commune STI FADMA | AL HAOUZ |
 | 14/12/2026 15:00 | 09/2026 | [Achat de matériel d’entretien d’eclairage public](2026-12-14_09-2026_415965.md) | C.T. D'AHL TIFNOUTE | MAROC, TAROUDANNT |
 | 15/12/2026 10:00 | 49/be/2026 | [Achat de petit matériel électrique](2026-12-15_49-be-2026_426687.md) | Commune TAKATE | ESSAOUIRA |
 | 15/12/2026 11:30 | 18/2026 | [Achat fournitures électrique pour éclairage public .](2026-12-15_18-2026_426532.md) | COMMUNE AIN TIMGUENAI | SEFROU |
@@ -37,14 +15,41 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 49/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-15_49-2026_428446.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 15/12/2026 14:00 | 61/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC](2026-12-15_61-2026_417664.md) | Commune AL HAOUAFATE | SIDI KACEM |
 | 16/12/2026 11:00 | 26/2026 | [Achat de matériel d'entretien de l’éclairage public](2026-12-16_26-2026_429255.md) | Collectivité territoriale de SIDI ALLAL TAZI | KENITRA |
+| 16/12/2026 12:00 | 36/2026 | [AQUISITION DES LAMPES PROJECTEUR D'ENERGIE SOLAIRES.](2026-12-16_36-2026_430055.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
+| 16/12/2026 12:00 | 44/2026 | [Achat de Matériel électriques pour l'entretien courants de réseau et installation d'électricité à la commune de chouihia](2026-12-16_44-2026_429959.md) | Commune rurale de CHOUIHIYA | BERKANE |
+| 16/12/2026 12:00 | 29/2026/BC/CTN | [Achat de fourniture pour l'entretien et réparation courants de réseaux et installation électricité a la CT Tamda Noumerc](2026-12-16_29-2026-BC-CTN_429930.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
+| 16/12/2026 12:00 | 32/2026 | [Achat de fourniture électrique pour l’entretien de réseau de l’éclairage public](2026-12-16_32-2026_429896.md) | COMMUNE DE BOUGHRIBA | BERKANE |
+| 16/12/2026 12:20 | 018/2026 | [Achat de matériel d'entretien d'électricité publique](2026-12-16_018-2026_423308.md) | Commune rurale de M'HAJER | DRIOUCH |
 | 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
 | 16/12/2026 16:00 | 35/2026 | [Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public](2026-12-16_35-2026_429785.md) | Collectivité Territoriale de RISSANA JANOUBIA | LARACHE |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (20)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:30 | 31/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-14_31-2026_426665.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 14/12/2026 13:30 | 25/2026/CSF | [ACHAT DE MATERIELS POUR ENTRETIEN D’ECLAIRAGE PUBLIC](2026-12-14_25-2026-CSF_428019.md) | Commune STI FADMA | AL HAOUZ |
+| 14/12/2026 13:00 | 31/2026 | [Achat de Fournitures de matériels d’entretien d’ouvrages d’électricité publique au profit de la Commune Asni](2026-12-14_31-2026_427331.md) | Commune ASNI | AL HAOUZ |
+| 14/12/2026 13:00 | 12/2026 | [FOURNITURE POUR L’ENTRETIEN D’ECLAIRAGE PUBLIC](2026-12-14_12-2026_427307.md) | Commune rurale de FDALATE | BENSLIMANE |
+| 14/12/2026 13:00 | 13/2026 | [achat des matériel d'éclairage public](2026-12-14_13-2026_428622.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
+| 14/12/2026 12:30 | 17/2026 | [ENTRETIEN ET REPARATION D'INSTALLATION D'ECLAIRAGE PUBLIC](2026-12-14_17-2026_426485.md) | COMMUNE OULAD CHRIF | TAZA |
+| 14/12/2026 12:00 | 18/2026 | [Achat de matériel d’entretien pour l’éclairage public.](2026-12-14_18-2026_427468.md) | Commune de SIDI LAMINE | KHENIFRA |
+| 14/12/2026 12:00 | 26/2026/CTHM | [ACHAT DU MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC.](2026-12-14_26-2026-CTHM_428154.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
+| 14/12/2026 12:00 | 17/2026 | [ACHAT DE MATERIEL D’ENTRETIEN D’ECLAIRAGE PUBLIQUE A LA COMMUNE SIDI ABDELLAH.](2026-12-14_17-2026_428207.md) | Commune SIDI ABDELLAH | REHAMNA |
+| 14/12/2026 12:00 | 12/2026 | [achat des matériel d'éclairage public](2026-12-14_12-2026_428600.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
+| 14/12/2026 11:30 | 16/2026 | [ENTRETIEN ET REPARATION COURANT DE RESEAUX ET D'INSTALLATION D'ELECTRICITE](2026-12-14_16-2026_426468.md) | COMMUNE OULAD CHRIF | TAZA |
+| 14/12/2026 11:00 | 33/2026/BC | [ACHAT DE MATERIEL D'ENTRETIEN](2026-12-14_33-2026-BC_427008.md) | Commune de MIRLEFT | SIDI IFNI |
+| 14/12/2026 11:00 | 12/2026 | [Achat de matériel d’entretien (éclairage public)](2026-12-14_12-2026_426031.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
+| 14/12/2026 11:00 | BC/20/2026 | [fourniture et pose d’un totem lumineux de signalisation au profit de Service de l’Equipement, du Transport et de la Logi](2026-12-14_BC-20-2026_427970.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE BERRECHID | BERRECHID |
+| 14/12/2026 11:00 | 19/2026 | [ACHAT DE MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC.](2026-12-14_19-2026_427028.md) | commune rurale de Amouguer | MIDELT |
+| 14/12/2026 11:00 | 24/2026 | [Achat de Matériel Electrique pour Entretien du Réseau d’Eclairage Public au profit de la commune de Safi, Province de Sa](2026-12-14_24-2026_428510.md) | Commune urbaine de SAFI | SAFI |
+| 14/12/2026 10:30 | 61/2026/CM | [Achat de matériels d’entretien d’éclairage public à la Commune de Missour](2026-12-14_61-2026-CM_426134.md) | Commune urbaine de MISSOUR | BOULEMANE |
+| 14/12/2026 10:15 | 24/2026 | [Fourniture et pose de poteaux d'éclairage public relevant des ksour de la commune d'aoufous.](2026-12-14_24-2026_426347.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
+| 14/12/2026 10:00 | 23/2026 | [fourniture et pose de kits solaire pour éclairage public relevant des ksour de la commune d'aoufous.](2026-12-14_23-2026_426326.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
+| 14/12/2026 10:00 | 18/2026 | [Achat de Fournitures électriques pour entretien courant d'ouvrages d'électricité publique.](2026-12-14_18-2026_427188.md) | Commune territorial ALLOUGOUM | TATA |
+| 14/12/2026 10:00 | 43-bc-2026 | [ACHAT DE MATERIEL ELELCTRIQUE](2026-12-14_43-bc-2026_428883.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
+| 14/12/2026 10:00 | 43/2026 | [Achat de matériels d'entretien d'éclairage public commune laaouinate province de jerada](2026-12-14_43-2026_429026.md) | Commune rurale de LAAOUINATE | JERADA |
 | 14/12/2026 09:05 | 35/2026 | [FOURNITURE DES LAMPES PROJECTEUR D'ENERGIE SOLAIRES INGELEC OU SIMILAIRE](2026-12-14_35-2026_426692.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
 | 14/12/2026 09:00 | 46/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-14_46-2026_427815.md) | Commune MESKALA | ESSAOUIRA |
 | 14/12/2026 09:00 | ASS22/2026 | [Achat de matériel d’entretien](2026-12-14_ASS22-2026_427535.md) | C.T. d'ASSADS | TAROUDANNT |

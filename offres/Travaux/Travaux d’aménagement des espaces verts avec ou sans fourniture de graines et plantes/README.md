@@ -2,20 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 32/2026 | [Aménagement d’un espace vert au centre de tizounine](2026-12-14_32-2026_427480.md) | Commune territorial Tizounine | TATA |
-| 14/12/2026 10:00 | 27/2026/CT | [Fourniture et pose de gazon naturel en Rouleaux à La Place " AIN CHAHBA" commune de Tahla](2026-12-14_27-2026-CT_425867.md) | Commune urbaine de TAHLA | MAROC, TAZA |
-| 14/12/2026 10:00 | BDC29/2026/CAM | [ENTRETIEN COURANT DE L'ESPACE VERT SIS AU QUARTIER ATLANTIK BANK](2026-12-14_BDC29-2026-CAM_428282.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
-| 14/12/2026 10:00 | 45/2026 | [TRAVAUX D'AMENAGEMENT DES ESPACES VERTS AVEC OU SANS FOURNITURE DE GRAINES ET PLANTES AU PROFIT DE LA CITE UNIVERSITAIRE](2026-12-14_45-2026_428011.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 14/12/2026 10:15 | 20/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’ Assa Zag](2026-12-14_20-2026-DPA-AZ_429099.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
-| 14/12/2026 11:15 | 81/2026 | [Travaux d'aménagement des espaces verts de la résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_81-2026_429196.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-| 14/12/2026 11:40 | 78/2026 | [Le Gouverneur de la Province d’Assa-Zag  Vu le Décret n° 2-22-431 du 15 chaabane 1444 (8 mars 2023) relatif aux marchés](2026-12-14_78-2026_429089.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-| 14/12/2026 12:00 | 60/ONSSA/DR-RSK/2026 | [Travaux d’aménagement et d’entretien des espaces verts du siège de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénit](2026-12-14_60-ONSSA-DR-RSK-2026_427523.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
-| 14/12/2026 12:00 | 63/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-14_63-BG-PSS-2026_428176.md) | Province Sidi Slimane | SIDI SLIMANE |
-| 14/12/2026 14:00 | 82/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2026-12-14_82-2026_429354.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 15:45 | 83/2026 | [Travaux d'aménagement des espaces verts de la résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_83-2026_429433.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 14/12/2026 21:50 | 43/2026 | [travaux d’aménagement des espaces verts de la colonie de vacance oudzagh relevant de la direction provinciale-secteur je](2026-12-14_43-2026_429579.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 14/12/2026 23:00 | 60/2026 | [travaux d’aménagement de l’espace vert du Centre d’Accueil de Guelmim, comprenant la fourniture et la plantation de gazo](2026-12-14_60-2026_429596.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
@@ -23,12 +13,26 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | 43/2026 | [travaux d’aménagement et d’entretien des espaces verts de la maison de jeunes Rahal Meskini –province de Kenitra.](2026-12-15_43-2026_429712.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 15/12/2026 18:00 | 43/2026 | [TRAVAUX D’ AMÉNAGEMENT DES ESPACES VERTS DE BÂTIMENTS ADMINISTRATIFS (ANNEXE DE LA COMMUNE ) .A LA COMMUNE D’IOUNANE, PR](2026-12-15_43-2026_429753.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
+| 16/12/2026 12:00 | 32/DRANEF-DT/2026 | [aménagement d’un point d’eau au niveau de la pépinière relevant de la Direction Provinciale de l’Agence Nationale des Ea](2026-12-16_32-DRANEF-DT-2026_430056.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
+| 16/12/2026 12:00 | 131/2026 | [Travaux d’entretien des espaces verts de la ville de Chefchaouen.](2026-12-16_131-2026_429972.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
+| 16/12/2026 12:00 | 143/2026 | [Achat et pose de matériels d’espace de jeu](2026-12-16_143-2026_429949.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 16/12/2026 12:15 | 22/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’Assa Zag](2026-12-16_22-2026-DPA-AZ_429990.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (18)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | 82/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2026-12-14_82-2026_429354.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 12:00 | 60/ONSSA/DR-RSK/2026 | [Travaux d’aménagement et d’entretien des espaces verts du siège de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénit](2026-12-14_60-ONSSA-DR-RSK-2026_427523.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
+| 14/12/2026 12:00 | 63/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-14_63-BG-PSS-2026_428176.md) | Province Sidi Slimane | SIDI SLIMANE |
+| 14/12/2026 11:40 | 78/2026 | [Le Gouverneur de la Province d’Assa-Zag  Vu le Décret n° 2-22-431 du 15 chaabane 1444 (8 mars 2023) relatif aux marchés](2026-12-14_78-2026_429089.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 11:15 | 81/2026 | [Travaux d'aménagement des espaces verts de la résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_81-2026_429196.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 10:15 | 20/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’ Assa Zag](2026-12-14_20-2026-DPA-AZ_429099.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
+| 14/12/2026 10:00 | 32/2026 | [Aménagement d’un espace vert au centre de tizounine](2026-12-14_32-2026_427480.md) | Commune territorial Tizounine | TATA |
+| 14/12/2026 10:00 | 27/2026/CT | [Fourniture et pose de gazon naturel en Rouleaux à La Place " AIN CHAHBA" commune de Tahla](2026-12-14_27-2026-CT_425867.md) | Commune urbaine de TAHLA | MAROC, TAZA |
+| 14/12/2026 10:00 | BDC29/2026/CAM | [ENTRETIEN COURANT DE L'ESPACE VERT SIS AU QUARTIER ATLANTIK BANK](2026-12-14_BDC29-2026-CAM_428282.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
+| 14/12/2026 10:00 | 45/2026 | [TRAVAUX D'AMENAGEMENT DES ESPACES VERTS AVEC OU SANS FOURNITURE DE GRAINES ET PLANTES AU PROFIT DE LA CITE UNIVERSITAIRE](2026-12-14_45-2026_428011.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 14/12/2026 08:30 | 56-2026 | [Travaux d’entretien et d’aménagement d’espace vert au profit du centre d’interprétation du patrimoine du gherb à KENITRA](2026-12-14_56-2026_427712.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
 | 13/12/2026 15:30 | 166/2026 | [Entretien des espaces verts de l’institut Supérieur des Professions Infirmières et Techniques de Santé Guelmim.](2026-12-13_166-2026_428484.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 13/12/2026 12:00 | 17/CQAOB/2026 | [Travaux d'aménagement d'espace vert au CQA OULED BOUGRINE](2026-12-13_17-CQAOB-2026_427884.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |

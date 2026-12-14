@@ -2,24 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 39/2026 | [Achat des mats des drapeau](2026-12-14_39-2026_427775.md) | Commune rurale de ALNIF | TINGHIR |
-| 14/12/2026 10:00 | 31/E/2026 | [Achat de drapeaux officiels et banderoles de pavoisement du Royaume du Maroc pour le compte de la Direction Provinciale ](2026-12-14_31-E-2026_427014.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
-| 14/12/2026 10:00 | 48/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-14_48-2026_426948.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 14/12/2026 10:00 | 14/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-14_14-2026_426035.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
-| 14/12/2026 10:00 | 28/2026 | [Achat de drapeaux officiels et de banderoles](2026-12-14_28-2026_425634.md) | Commune rurale de AIN LEHJER | TAOURIRT |
-| 14/12/2026 10:00 | 19/2026/CCISDT | [Achats des Drapeaux et Portraits](2026-12-14_19-2026-CCISDT_425546.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE DRAA - TAFILALTE | OUARZAZATE |
-| 14/12/2026 10:00 | 19/2026 | [ACHAT DE PETIT MATERIEL DE PAVOISEMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_19-2026_427547.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 59/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-14_59-2026_426924.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 14/12/2026 12:00 | 20/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET PAVOISEMENT Commune Sidi Hcine](2026-12-14_20-2026_426545.md) | Commune de SIDI HCINE | KHENIFRA |
-| 14/12/2026 12:00 | 29/2026 | [Acquisition de trophées et de diplômes avec porte-documents.](2026-12-14_29-2026_426963.md) | COMMUNE HAD BOUMOUSSA | FQUIH BEN SALAH |
-| 14/12/2026 12:00 | 28/2026 | [Achat petit matériel fongible de décoration et de pavoisement](2026-12-14_28-2026_428603.md) | Commune rurale de AL MAJJATIA OULED TALEB | MEDIOUNA |
-| 14/12/2026 12:00 | 14/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-14_14-12-FOC-26_429228.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 14/12/2026 13:00 | 40/36 | [Achat des tapis rouges](2026-12-14_40-36_427122.md) | Commune de M'RIZIG | SETTAT |
-| 14/12/2026 14:00 | BC.NU.12.NKOB.2026 | [ACQUISITION DE MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-14_BC-NU-12-NKOB-2026_429093.md) | Commune rurale de N'KOB | ZAGORA |
 | 14/12/2026 15:00 | 37/2026 | [Achat des drapeaux Nationaux pour La Faculté d’Economie et de Gestion de Béni Mellall](2026-12-14_37-2026_427606.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 14/12/2026 16:00 | 24/2026 | [Achat de prix et récompenses](2026-12-14_24-2026_429427.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 14/12/2026 17:45 | 88/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-14_88-2026_429497.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
@@ -34,13 +20,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 11:00 | 12/2026 | [ACQUISITION DE DALOTS ET DES CAHPITAEAUX POUR LES FETES NATIONALES](2026-12-16_12-2026_428691.md) | Commune urbaine de BIOUGRA | CHTOUKA-AIT BAHA |
 | 16/12/2026 12:00 | 19/2026 | [Achat des Drapeaux](2026-12-16_19-2026_426944.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 16/12/2026 12:00 | 88/PO/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI](2026-12-16_88-PO-2026_428582.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 12:00 | 20/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-16_20-2026_429890.md) | Commune rurale de FOUM JEMAA | AZILAL |
+| 16/12/2026 13:00 | 17/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_17-2026_430108.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
+| 16/12/2026 13:00 | 52/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-16_52-2026_430021.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (30)
+## Clôturés (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | BC.NU.12.NKOB.2026 | [ACQUISITION DE MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-14_BC-NU-12-NKOB-2026_429093.md) | Commune rurale de N'KOB | ZAGORA |
+| 14/12/2026 13:00 | 40/36 | [Achat des tapis rouges](2026-12-14_40-36_427122.md) | Commune de M'RIZIG | SETTAT |
+| 14/12/2026 12:00 | 20/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET PAVOISEMENT Commune Sidi Hcine](2026-12-14_20-2026_426545.md) | Commune de SIDI HCINE | KHENIFRA |
+| 14/12/2026 12:00 | 29/2026 | [Acquisition de trophées et de diplômes avec porte-documents.](2026-12-14_29-2026_426963.md) | COMMUNE HAD BOUMOUSSA | FQUIH BEN SALAH |
+| 14/12/2026 12:00 | 28/2026 | [Achat petit matériel fongible de décoration et de pavoisement](2026-12-14_28-2026_428603.md) | Commune rurale de AL MAJJATIA OULED TALEB | MEDIOUNA |
+| 14/12/2026 12:00 | 14/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-14_14-12-FOC-26_429228.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 14/12/2026 10:00 | 39/2026 | [Achat des mats des drapeau](2026-12-14_39-2026_427775.md) | Commune rurale de ALNIF | TINGHIR |
+| 14/12/2026 10:00 | 31/E/2026 | [Achat de drapeaux officiels et banderoles de pavoisement du Royaume du Maroc pour le compte de la Direction Provinciale ](2026-12-14_31-E-2026_427014.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 14/12/2026 10:00 | 48/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-14_48-2026_426948.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 14/12/2026 10:00 | 14/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-14_14-2026_426035.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
+| 14/12/2026 10:00 | 28/2026 | [Achat de drapeaux officiels et de banderoles](2026-12-14_28-2026_425634.md) | Commune rurale de AIN LEHJER | TAOURIRT |
+| 14/12/2026 10:00 | 19/2026/CCISDT | [Achats des Drapeaux et Portraits](2026-12-14_19-2026-CCISDT_425546.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE DRAA - TAFILALTE | OUARZAZATE |
+| 14/12/2026 10:00 | 19/2026 | [ACHAT DE PETIT MATERIEL DE PAVOISEMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_19-2026_427547.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 59/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-14_59-2026_426924.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 09:00 | 22/CTM/2026 | [Achat de Matériel de fête et de pavoisement](2026-12-14_22-CTM-2026_427471.md) | Commune rurale de M'SSICI | TINGHIR |
 | 14/12/2026 09:00 | 66/2026/INRA | [Achat de drapeaux](2026-12-14_66-2026-INRA_405214.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 14/12/2026 09:00 | BC/TE/36/2026 | [ACHAT DE Portrait Sa Majesté le Roi Mohammed VI ET DRAPEAUX POUR LA DPETL DE TETOUAN](2026-12-14_BC-TE-36-2026_428711.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |

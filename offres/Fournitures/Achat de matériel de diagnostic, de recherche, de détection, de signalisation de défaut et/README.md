@@ -2,25 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 57/2026 | [Fourniture et pose de panneaux de signalisation sur le réseau routier de la DPETL de Meknès -Préfecture de Meknès-](2026-12-14_57-2026_426812.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 14/12/2026 10:00 | 161/2026 | [Achat d’un 'Échographe vétérinaire et sonde micro-convex dans le cadre du projet de recherche de la valorisation des pla](2026-12-14_161-2026_427438.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 14/12/2026 10:00 | 159/2026 | [Achat d’une balance de précision MPB destinée aux travaux pratiques de chimie thérapeutique I et II de la Faculté de Méd](2026-12-14_159-2026_427409.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 14/12/2026 10:00 | 06/12/fnc/2026 | [achat de matériel scientifique pour LISTI de l’ENSAA 2026.](2026-12-14_06-12-fnc-2026_427083.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 40/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-14_40-2026-INRH-CRC_425809.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
-| 14/12/2026 13:00 | 212/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-14_212-2026_427081.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 14/12/2026 13:30 | 89/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-14_89-2026-CRRATNG_427321.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 91/2026/INRH/CRT | [Achat de Matériels pour LC-CR-TANGER (envoi des fiches techniques avants la date d’ouverture à SEDDIK@INRH.ma)](2026-12-15_91-2026-INRH-CRT_428653.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 15/12/2026 12:00 | 047/2026 | [Acquisition d’un pH-mètre de paillasse au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Uni](2026-12-15_047-2026_429531.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 16/12/2026 14:00 | 12/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-16_12-12-fnc-2026_429647.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 16/12/2026 16:00 | 151FCT-FSAC/2026 | [Achat de matériel scientifique (Laboratoire de Physique des Matériaux Avancés et Thermiques-FSAC)](2026-12-16_151FCT-FSAC-2026_429950.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 
-## Clôturés (8)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:30 | 89/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-14_89-2026-CRRATNG_427321.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 13:00 | 212/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-14_212-2026_427081.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 14/12/2026 12:00 | 40/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-14_40-2026-INRH-CRC_425809.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 14/12/2026 10:00 | 161/2026 | [Achat d’un 'Échographe vétérinaire et sonde micro-convex dans le cadre du projet de recherche de la valorisation des pla](2026-12-14_161-2026_427438.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 14/12/2026 10:00 | 159/2026 | [Achat d’une balance de précision MPB destinée aux travaux pratiques de chimie thérapeutique I et II de la Faculté de Méd](2026-12-14_159-2026_427409.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 14/12/2026 10:00 | 06/12/fnc/2026 | [achat de matériel scientifique pour LISTI de l’ENSAA 2026.](2026-12-14_06-12-fnc-2026_427083.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 09:30 | 57/2026 | [Fourniture et pose de panneaux de signalisation sur le réseau routier de la DPETL de Meknès -Préfecture de Meknès-](2026-12-14_57-2026_426812.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 09:00 | 100/2026 | [Acquisition de matériel scientifique](2026-12-14_100-2026_428575.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 13/12/2026 16:00 | 149FCT-FSAC/2026 | [Achat de de matériel scientifique pour (Départementt de Géologie-FSAC)](2026-12-13_149FCT-FSAC-2026_428434.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 13/12/2026 12:00 | 67/2026 | [Fourniture de panneaux et des équipements de signalisation routière pour la DPETL de Meknès -Préfecture de Meknès-](2026-12-13_67-2026_427919.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |

@@ -2,30 +2,31 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:50 | 33/2026 | [Location d’une tractopelle (type JCB ou similaire) pour travaux de terrassement et d’aménagement dans divers douars de l](2026-12-14_33-2026_428893.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
-| 14/12/2026 10:00 | 32/2026 | [Location des engins (avec carburant et chauffeur).](2026-12-14_32-2026_427489.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
-| 14/12/2026 10:00 | 25/2026 | [Location d’une niveleuse pour l’aménagement des pistes de divers douars relevant de la Commune de MARCHOUCH](2026-12-14_25-2026_427256.md) | Commune rurale de MARCHOUCH | KHEMISSET |
-| 14/12/2026 10:00 | 36/2026 | [LOCATION DES ENGINS](2026-12-14_36-2026_425557.md) | Commune rurale de AIT M'HAMED | AZILAL |
-| 14/12/2026 10:00 | 15/2026 | [LOCATION D'ENGINS AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_15-2026_427477.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 11:00 | 34/2026 | [Location d’engin avec gasoil et chauffeur pour l’aménagement de piste du Douar Tilioua au centre Aglagal dans la Commune](2026-12-14_34-2026_427783.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
-| 14/12/2026 11:00 | 016/2026/bc | [location de Matériel de Transport et engins pour Evacuation des déchets ménagères et assimilées dans la Commune Had Soua](2026-12-14_016-2026-bc_427094.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
-| 14/12/2026 11:00 | 16/2026/bc | ❌ [location de Matériel de Transport et engins pour évacuation des déchets ménagères et assimilées dans la Commune Had Soua](2026-12-14_16-2026-bc_426951.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
-| 14/12/2026 12:00 | 31/2026BC.CT.BINELOUIDANE | [LOCATION DE MATERIEL DE TRANSPORT ET ENGIN](2026-12-14_31-2026BC-CT-BINELOUIDANE_428904.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
-| 14/12/2026 13:00 | 30/2026 | [location d'engins au profit de la commune de maaziz](2026-12-14_30-2026_426662.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 15/12/2026 08:30 | 75/2026 | [Location matériel et engins](2026-12-15_75-2026_429210.md) | Commune de BOUMIA | MIDELT |
 | 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
 | 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
+| 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
 | 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
 
-## Clôturés (10)
+## Clôturés (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:00 | 30/2026 | [location d'engins au profit de la commune de maaziz](2026-12-14_30-2026_426662.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 14/12/2026 12:00 | 31/2026BC.CT.BINELOUIDANE | [LOCATION DE MATERIEL DE TRANSPORT ET ENGIN](2026-12-14_31-2026BC-CT-BINELOUIDANE_428904.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
+| 14/12/2026 11:00 | 34/2026 | [Location d’engin avec gasoil et chauffeur pour l’aménagement de piste du Douar Tilioua au centre Aglagal dans la Commune](2026-12-14_34-2026_427783.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
+| 14/12/2026 11:00 | 016/2026/bc | [location de Matériel de Transport et engins pour Evacuation des déchets ménagères et assimilées dans la Commune Had Soua](2026-12-14_016-2026-bc_427094.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
+| 14/12/2026 11:00 | 16/2026/bc | ❌ [location de Matériel de Transport et engins pour évacuation des déchets ménagères et assimilées dans la Commune Had Soua](2026-12-14_16-2026-bc_426951.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
+| 14/12/2026 10:00 | 32/2026 | [Location des engins (avec carburant et chauffeur).](2026-12-14_32-2026_427489.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
+| 14/12/2026 10:00 | 25/2026 | [Location d’une niveleuse pour l’aménagement des pistes de divers douars relevant de la Commune de MARCHOUCH](2026-12-14_25-2026_427256.md) | Commune rurale de MARCHOUCH | KHEMISSET |
+| 14/12/2026 10:00 | 36/2026 | [LOCATION DES ENGINS](2026-12-14_36-2026_425557.md) | Commune rurale de AIT M'HAMED | AZILAL |
+| 14/12/2026 10:00 | 15/2026 | [LOCATION D'ENGINS AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_15-2026_427477.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 09:50 | 33/2026 | [Location d’une tractopelle (type JCB ou similaire) pour travaux de terrassement et d’aménagement dans divers douars de l](2026-12-14_33-2026_428893.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 | 14/12/2026 09:00 | 49/2026 | [Location engins (Location Une pelle hydraulique à pneus) pour les Services de La Commune Ait M’zal](2026-12-14_49-2026_427104.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
 | 14/12/2026 09:00 | 19/2026 | [Location de deux (02) camions.](2026-12-14_19-2026_428007.md) | COMMUNE DKHISSA | MEKNES |
 | 13/12/2026 13:15 | 35/2026 | [LOCATION DES ENGINS](2026-12-13_35-2026_428375.md) | Commune de LAQSABI TAGOUST | GUELMIM |

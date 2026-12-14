@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 29-2026 | [Achat de matériel et de mobilier de bureau destinés L adirection provinciale de la jeunesse à Larache](2026-12-14_29-2026_429219.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE LARACHE | LARACHE |
-| 14/12/2026 13:00 | 39/ENCGF/2026 | [Achat de mobilier d’enseignement au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_39-ENCGF-2026_427051.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 15/12/2026 23:40 | 10/DPJY/2026 | [ACHAT ET LIVRAISON DE MOBILIERS D'ENSEIGNEMENT AU PROFIT DE DEUX MAISONS DES JEUNES AL FATH ET IGHOUD RELEVANT DE LA DIR](2026-12-15_10-DPJY-2026_429821.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 16/12/2026 09:00 | 35/CAN/2026 | [Achat de mobilier de bureauau profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_35-CAN-2026_428051.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 
-## Clôturés (5)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:00 | 39/ENCGF/2026 | [Achat de mobilier d’enseignement au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_39-ENCGF-2026_427051.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
+| 14/12/2026 10:00 | 29-2026 | [Achat de matériel et de mobilier de bureau destinés L adirection provinciale de la jeunesse à Larache](2026-12-14_29-2026_429219.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE LARACHE | LARACHE |
 | 14/12/2026 09:00 | 340FSTM/2026 | [Achat de mobilier d’enseignement](2026-12-14_340FSTM-2026_426259.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 12/12/2026 16:45 | 142/2026 | [Achat de mobilier scolaire, pour l’Institut des Techniciens Spécialisés en Mécanique Agricole et Equipement Rural de Bou](2026-12-12_142-2026_427663.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
 | 12/12/2026 09:00 | 64/2026 | [FOURNITURE, CONFECTION ET INSTALLATION DE RIDEAUX DE SCÈNE EN VELOURS POUR UN HABILLAGE COMPLET DES MAISON DE JEUNES BOU](2026-12-12_64-2026_426675.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |

@@ -2,26 +2,28 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 45/EXP/2026 | [Achat de matières premières pour laboratoire et enseignement au profit des collèges pionniers relevant de la direction p](2026-12-14_45-EXP-2026_428947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
-| 14/12/2026 10:00 | BC83/BIS/ESTBM/26 | [Achat de matières premières pour Laboratoire d'Ingénierie et Technologie Appliqué au compte d'ESTBM](2026-12-14_BC83-BIS-ESTBM-26_427714.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
-| 14/12/2026 10:00 | 133/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - L2BD](2026-12-14_133-2026-FSO_425561.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 45/ISPM/2026 | [Achat de fuelsave diesel 60](2026-12-14_45-ISPM-2026_392583.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 66/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-14_66-2026_428431.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
-| 14/12/2026 12:00 | OFPPT/DRFM/CFPRI/N10/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-14_OFPPT-DRFM-CFPRI-N10-2026_428310.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
 | 15/12/2026 12:00 | CMC-FM47/2026 | [Achat de matières premières pour laboratoire et enseignement pour le Pôle Artisanat de la CMC Fès-Meknès](2026-12-15_CMC-FM47-2026_427041.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
+| 16/12/2026 13:00 | Consultation134-2026ENSAM | [Achat de matières premières de laboratoire de recherche au profit de L'ENSAM de Meknès](2026-12-16_Consultation134-2026ENSAM_426919.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 16/12/2026 14:00 | 48/FPK/2026 | [Achat de Matières premières.](2026-12-16_48-FPK-2026_429811.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 
-## Clôturés (7)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 12:00 | 66/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-14_66-2026_428431.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
+| 14/12/2026 12:00 | OFPPT/DRFM/CFPRI/N10/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-14_OFPPT-DRFM-CFPRI-N10-2026_428310.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
+| 14/12/2026 10:00 | BC83/BIS/ESTBM/26 | [Achat de matières premières pour Laboratoire d'Ingénierie et Technologie Appliqué au compte d'ESTBM](2026-12-14_BC83-BIS-ESTBM-26_427714.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
+| 14/12/2026 10:00 | 133/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - L2BD](2026-12-14_133-2026-FSO_425561.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 14/12/2026 10:00 | 45/ISPM/2026 | [Achat de fuelsave diesel 60](2026-12-14_45-ISPM-2026_392583.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 09:30 | 45/EXP/2026 | [Achat de matières premières pour laboratoire et enseignement au profit des collèges pionniers relevant de la direction p](2026-12-14_45-EXP-2026_428947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 14/12/2026 09:00 | 101/2026 | [Acquisition de matières premières](2026-12-14_101-2026_428604.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 14/12/2026 09:00 | 47/FPK/2026 | [Achat de Matières premières.](2026-12-14_47-FPK-2026_427838.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 13/12/2026 16:00 | 150FCT-FSAC/2026 | [Achat de Matières premières pour (Département Chimie-FSAC)](2026-12-13_150FCT-FSAC-2026_428507.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |

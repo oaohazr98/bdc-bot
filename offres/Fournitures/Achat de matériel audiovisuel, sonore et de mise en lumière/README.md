@@ -2,33 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:25 | 75/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_75-2026-BG_427684.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
-| 14/12/2026 09:30 | 25/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_25-DPJK-2026_426925.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
-| 14/12/2026 09:30 | 26/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_26-DPJK-2026_428572.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
-| 14/12/2026 10:00 | 32/FLSHT/2026 | [Fourniture et pose d’un vidéoprojecteur dans les amphithéâtres de la FLSHT](2026-12-14_32-FLSHT-2026_427009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
-| 14/12/2026 10:00 | 42/2026/KH | [Installation du Système audio visuel de la Salle de Réunion de la Direction Provinciale de l'Equipement du Transport de ](2026-12-14_42-2026-KH_426921.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 14/12/2026 10:00 | 86/2026/AREF-BK | [Achat de Caméras et HUB d’écran au profit de l’AREF région Béni Mellal-Khenifra.](2026-12-14_86-2026-AREF-BK_425755.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
-| 14/12/2026 10:00 | 29/26 | [: Achat de matériel audiovisuel pour l’équipement des établissements de jeunes relevant de la direction provinciale du m](2026-12-14_29-26_427869.md) | DIRECTION PROVINCIALE DE LA JEUNESSE TANTAN | TAN-TAN |
-| 14/12/2026 10:00 | 29/2026 | [Fourniture, installation et mise en service des équipements de sonorisation et de projection audiovisuelle de la salle d](2026-12-14_29-2026_425692.md) | Commune rurale de AIN LEHJER | TAOURIRT |
-| 14/12/2026 10:00 | 29/2026 | [Fourniture des télévisions pour la commune SAADA](2026-12-14_29-2026_428297.md) | Commune SAADA | MARRAKECH |
-| 14/12/2026 10:00 | 09/2026 | [Achat de Matériel Audiovisuel au profit de la Direction Provinciale de l’Agriculture d’El Jadida](2026-12-14_09-2026_428132.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
-| 14/12/2026 10:20 | 52/2026/PB/DFM/INDH | [Equipement des bibliothèques et des salles d’activités parascolaires en matériel de projection.](2026-12-14_52-2026-PB-DFM-INDH_427231.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
-| 14/12/2026 10:30 | 19/2026/INDH | [Acquisition d'un appareil photo numérique destiné au fonctionnement des services de l'Action Sociale "Province d'Ifrane"](2026-12-14_19-2026-INDH_429181.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
-| 14/12/2026 11:00 | 24.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe de Marrakech . La présentation du catalogue est ob](2026-12-14_24-FLAM-2026_426815.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
-| 14/12/2026 11:00 | 19/2026 | [Fourniture, installation, raccordement et mise en service de projecteurs d’éclairage scénique professionnel et accessoir](2026-12-14_19-2026_428172.md) | Directeur provincial de la culture de Taza | TAZA |
-| 14/12/2026 11:00 | BC81/ESTBM/26 | [Fourniture et installation d’un système de video surveillance au compte d'ESTBM](2026-12-14_BC81-ESTBM-26_427442.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
-| 14/12/2026 12:00 | 22/BC-BG2/2026 | [Achat de matériel de sonorisation pour le compte de la province de Guelmim](2026-12-14_22-BC-BG2-2026_426554.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
-| 14/12/2026 12:00 | 86/2026/CRRATNG | [Acquisition de fournitures informatiques pour projet MCRDV](2026-12-14_86-2026-CRRATNG_427240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 12:00 | 8/2026 | [Achat de matériel audiovisuel pour le compte du Département du Développement Durable.](2026-12-14_8-2026_428335.md) | DIRECTION DE LA COOPERATION DU PARTENARIAT ET DE LA COMMUNICATION | RABAT |
-| 14/12/2026 12:00 | 20/DPAS/2026 | [Achat télévision smart au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_20-DPAS-2026_429294.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
-| 14/12/2026 12:00 | 134/2026 | [projet STUDIO TIMIZAR au profit de l’autoentrepreneur MOHAMED ELGHAZI.](2026-12-14_134-2026_429271.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 12:00 | 118/INDH/2026 | [Équipement de l’École 2SCoding de Selouane en matériel audiovisuel, dans le cadre de l’INDH – Province de Nador.](2026-12-14_118-INDH-2026_428975.md) | GOUVERNEUR DE NADOR | NADOR |
-| 14/12/2026 12:00 | 19/DPAS/2026 | [Achat de télécommande de présentation au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_19-DPAS-2026_429286.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
-| 14/12/2026 13:30 | 21/DPAS/2026 | [Achat des caméras de surveillance wifi au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_21-DPAS-2026_429340.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 14:30 | 158/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_158-2026_428785.md) | GOUVERNEUR DE BENSLIMANE | MAROC, CASABLANCA |
 | 14/12/2026 15:00 | 19/AUD-VIS/2026 | [Achat de matériel audio-visuel pour le compte de l’administration centrale du Ministère de l’Education Nationale, du Pré](2026-12-14_19-AUD-VIS-2026_427952.md) | Ministère de l’Education Nationale du Préscolaire et des Sports | RABAT |
 | 14/12/2026 15:00 | 72/2026 | [Achat de matériel audiovisuel destiné à la Direction régionale du Département de la Jeunesse de la région Béni Mellal-Kh](2026-12-14_72-2026_429109.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
@@ -47,12 +24,37 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 15/12/2026 15:00 | 62/2026 | [Acquisition de matériel audiovisuel au profit de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued No](2026-12-15_62-2026_429662.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
+| 16/12/2026 12:00 | 26/2026 | [Achat du matériel audio-visuel destiné à l’équipement de centre d’accueil Assalam, relevant de la direction provinciale ](2026-12-16_26-2026_429909.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
+| 16/12/2026 12:00 | 104/2026 | [Acquisition d'un casque audio sans fil](2026-12-16_104-2026_429882.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (53)
+## Clôturés (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:30 | 21/DPAS/2026 | [Achat des caméras de surveillance wifi au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_21-DPAS-2026_429340.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
+| 14/12/2026 12:00 | 22/BC-BG2/2026 | [Achat de matériel de sonorisation pour le compte de la province de Guelmim](2026-12-14_22-BC-BG2-2026_426554.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
+| 14/12/2026 12:00 | 86/2026/CRRATNG | [Acquisition de fournitures informatiques pour projet MCRDV](2026-12-14_86-2026-CRRATNG_427240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 12:00 | 8/2026 | [Achat de matériel audiovisuel pour le compte du Département du Développement Durable.](2026-12-14_8-2026_428335.md) | DIRECTION DE LA COOPERATION DU PARTENARIAT ET DE LA COMMUNICATION | RABAT |
+| 14/12/2026 12:00 | 20/DPAS/2026 | [Achat télévision smart au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_20-DPAS-2026_429294.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
+| 14/12/2026 12:00 | 134/2026 | [projet STUDIO TIMIZAR au profit de l’autoentrepreneur MOHAMED ELGHAZI.](2026-12-14_134-2026_429271.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
+| 14/12/2026 12:00 | 118/INDH/2026 | [Équipement de l’École 2SCoding de Selouane en matériel audiovisuel, dans le cadre de l’INDH – Province de Nador.](2026-12-14_118-INDH-2026_428975.md) | GOUVERNEUR DE NADOR | NADOR |
+| 14/12/2026 12:00 | 19/DPAS/2026 | [Achat de télécommande de présentation au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_19-DPAS-2026_429286.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
+| 14/12/2026 11:00 | 24.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe de Marrakech . La présentation du catalogue est ob](2026-12-14_24-FLAM-2026_426815.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 14/12/2026 11:00 | 19/2026 | [Fourniture, installation, raccordement et mise en service de projecteurs d’éclairage scénique professionnel et accessoir](2026-12-14_19-2026_428172.md) | Directeur provincial de la culture de Taza | TAZA |
+| 14/12/2026 11:00 | BC81/ESTBM/26 | [Fourniture et installation d’un système de video surveillance au compte d'ESTBM](2026-12-14_BC81-ESTBM-26_427442.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
+| 14/12/2026 10:30 | 19/2026/INDH | [Acquisition d'un appareil photo numérique destiné au fonctionnement des services de l'Action Sociale "Province d'Ifrane"](2026-12-14_19-2026-INDH_429181.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
+| 14/12/2026 10:20 | 52/2026/PB/DFM/INDH | [Equipement des bibliothèques et des salles d’activités parascolaires en matériel de projection.](2026-12-14_52-2026-PB-DFM-INDH_427231.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
+| 14/12/2026 10:00 | 32/FLSHT/2026 | [Fourniture et pose d’un vidéoprojecteur dans les amphithéâtres de la FLSHT](2026-12-14_32-FLSHT-2026_427009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
+| 14/12/2026 10:00 | 42/2026/KH | [Installation du Système audio visuel de la Salle de Réunion de la Direction Provinciale de l'Equipement du Transport de ](2026-12-14_42-2026-KH_426921.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
+| 14/12/2026 10:00 | 86/2026/AREF-BK | [Achat de Caméras et HUB d’écran au profit de l’AREF région Béni Mellal-Khenifra.](2026-12-14_86-2026-AREF-BK_425755.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
+| 14/12/2026 10:00 | 29/26 | [: Achat de matériel audiovisuel pour l’équipement des établissements de jeunes relevant de la direction provinciale du m](2026-12-14_29-26_427869.md) | DIRECTION PROVINCIALE DE LA JEUNESSE TANTAN | TAN-TAN |
+| 14/12/2026 10:00 | 29/2026 | [Fourniture, installation et mise en service des équipements de sonorisation et de projection audiovisuelle de la salle d](2026-12-14_29-2026_425692.md) | Commune rurale de AIN LEHJER | TAOURIRT |
+| 14/12/2026 10:00 | 29/2026 | [Fourniture des télévisions pour la commune SAADA](2026-12-14_29-2026_428297.md) | Commune SAADA | MARRAKECH |
+| 14/12/2026 10:00 | 09/2026 | [Achat de Matériel Audiovisuel au profit de la Direction Provinciale de l’Agriculture d’El Jadida](2026-12-14_09-2026_428132.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
+| 14/12/2026 09:30 | 25/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_25-DPJK-2026_426925.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
+| 14/12/2026 09:30 | 26/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_26-DPJK-2026_428572.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
+| 14/12/2026 09:25 | 75/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_75-2026-BG_427684.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 09:10 | 74/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_74-2026-BG_427677.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |

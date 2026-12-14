@@ -2,21 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 24/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-14_24-SB-BC-2026_427227.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
-| 14/12/2026 11:00 | 52/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-14_52-2026_429203.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
-| 14/12/2026 11:00 | 08/E/2026 | [Achat des stylos marqueurs et des brosses pour le renforcement de la maîtrise des langues et le renouvellement des parco](2026-12-14_08-E-2026_427699.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASA-ANFA | CASABLANCA |
-| 14/12/2026 12:00 | 26/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BiotecV](2026-12-14_26-12-FNC-2026_427475.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 25/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo GEG](2026-12-14_25-12-FNC-2026_427454.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 24/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BFE](2026-12-14_24-12-FNC-2026_427436.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 23/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo AQUAMAR](2026-12-14_23-12-FNC-2026_427416.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | BC-07-CNMAC-2026 | [ACHAT DE MATÉRIEL D ENSEIGNEMENT ARTISTIQUE AU PROFIT DE CONSERVATOIRE NATIONAL DE MUSIQUE ET D ART CHORÉGRAPHIQUE DE RA](2026-12-14_BC-07-CNMAC-2026_427876.md) | CONSERVATOIRE NATIONAL DE MUSIQUE ET D'ART CHOREGRAPHIQUE DE RABAT | RABAT |
-| 14/12/2026 12:00 | 01FBPLLOUDAYA/BF/2026 | [Achat de fourniture de bureau pour le centre de formation au sein de la PL Loudaya relevant du Complexe de Formation Pro](2026-12-14_01FBPLLOUDAYA-BF-2026_427927.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
-| 14/12/2026 12:00 | 23/DPJT/2026 | [Achat de fournitures scolaires destinées aux ateliers éducatifs de la direction provinciale du ministère délégué auprès ](2026-12-14_23-DPJT-2026_428806.md) | DIRECETEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS A TARFAYA | TARFAYA |
-| 14/12/2026 12:15 | 135/2026 | [projet centre d’enseignement de la langue anglaise au profit de l’Auto Entrepreneur AQERTIT ADIL.](2026-12-14_135-2026_429279.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 15:00 | CRE05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Coiffure Destin](2026-12-14_CRE05-2026_429185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 14/12/2026 21:00 | 45/CRO-DOE/2026 | [Achat de livres au profit des participants et invités au colloque scientifique organisées par Conseil Local des Oulémas ](2026-12-14_45-CRO-DOE-2026_429546.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 21:25 | 2-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-14_2-1-12-12-INV-2026_429567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
@@ -32,12 +21,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 12:00 | 48/2026/CQA-SAT | ❌ [Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – D](2026-12-16_48-2026-CQA-SAT_428974.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
+| 16/12/2026 12:00 | 58/2026 | [Achat de brosses pour tableaux magnétiques destinées aux établissements scolaires dépendant de la Direction Provinciale ](2026-12-16_58-2026_430006.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
+| 16/12/2026 12:00 | 33/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-16_33-2026-BC-DCQANSK_429975.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
+| 16/12/2026 12:00 | 32/E/2026 | [achat de fournitures scolaires pour le compte de la direction provincial Ain chock](2026-12-16_32-E-2026_429874.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (22)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 12:15 | 135/2026 | [projet centre d’enseignement de la langue anglaise au profit de l’Auto Entrepreneur AQERTIT ADIL.](2026-12-14_135-2026_429279.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
+| 14/12/2026 12:00 | 26/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BiotecV](2026-12-14_26-12-FNC-2026_427475.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 25/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo GEG](2026-12-14_25-12-FNC-2026_427454.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 24/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BFE](2026-12-14_24-12-FNC-2026_427436.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 23/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo AQUAMAR](2026-12-14_23-12-FNC-2026_427416.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | BC-07-CNMAC-2026 | [ACHAT DE MATÉRIEL D ENSEIGNEMENT ARTISTIQUE AU PROFIT DE CONSERVATOIRE NATIONAL DE MUSIQUE ET D ART CHORÉGRAPHIQUE DE RA](2026-12-14_BC-07-CNMAC-2026_427876.md) | CONSERVATOIRE NATIONAL DE MUSIQUE ET D'ART CHOREGRAPHIQUE DE RABAT | RABAT |
+| 14/12/2026 12:00 | 01FBPLLOUDAYA/BF/2026 | [Achat de fourniture de bureau pour le centre de formation au sein de la PL Loudaya relevant du Complexe de Formation Pro](2026-12-14_01FBPLLOUDAYA-BF-2026_427927.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 14/12/2026 12:00 | 23/DPJT/2026 | [Achat de fournitures scolaires destinées aux ateliers éducatifs de la direction provinciale du ministère délégué auprès ](2026-12-14_23-DPJT-2026_428806.md) | DIRECETEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS A TARFAYA | TARFAYA |
+| 14/12/2026 11:00 | 52/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-14_52-2026_429203.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
+| 14/12/2026 11:00 | 08/E/2026 | [Achat des stylos marqueurs et des brosses pour le renforcement de la maîtrise des langues et le renouvellement des parco](2026-12-14_08-E-2026_427699.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASA-ANFA | CASABLANCA |
+| 14/12/2026 09:30 | 24/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-14_24-SB-BC-2026_427227.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 14/12/2026 09:00 | 47/2026/CRODT | ❌ [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE ORGANISÉS PAR CŒUR DU SAINT CO](2026-12-14_47-2026-CRODT_426913.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 09:00 | 29/EXP/Z/2026 | [Achat de matières et fournitures d’enseignement pour les établissements scolaires relevant de la Direction Provinciale d](2026-12-14_29-EXP-Z-2026_421539.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 14/12/2026 09:00 | 31/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-14_31-2026-BC-DCQANSK_429007.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |

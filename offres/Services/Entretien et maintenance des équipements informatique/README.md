@@ -2,10 +2,28 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 10:00 | 21/2026 | [Entretien et réparation du matériel informatique pour le Service de la Formation Professionnelle de Khouribga.](2026-12-15_21-2026_429154.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
+| 15/12/2026 10:00 | 33/2026 | [ENTRETIEN DES MATERIEL TECHNIQUES ET INFORMATIQUE DES SERVICES DE LA COMMUNE SIDI GHANEM](2026-12-15_33-2026_429553.md) | Commune rurale de SIDI GHANEM | REHAMNA |
+| 15/12/2026 11:30 | 12INV2026 | [Maintenance préventive et corrective des dispositifs de vidéo projection des établissements scolaires pionniers relevant](2026-12-15_12INV2026_428465.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
+| 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
+| 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 16/12/2026 12:00 | 84/2026 | [Entretien de matériel informatique des services de la Province d'Assa Zag.](2026-12-16_84-2026_429918.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
+| 16/12/2026 15:00 | Bis14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-16_Bis14-fsan-26BF_429951.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 17/12/2026 09:00 | 49/DRANEF.O/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l'ANEF de l'Oriental siège et des Directio](2026-12-17_49-DRANEF-O-2026_429738.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+
+## Clôturés (28)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 14/12/2026 12:00 | 30/2026 | [Entretien et réparation du matériel informatique pour le compte de la direction provinciale de la justice de Guelmim. (E](2026-12-14_30-2026_427287.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM |
+| 14/12/2026 12:00 | 05/2026 | [Maintenance des imprimantes et du réseau informatique au profit de la Direction Provinciale de l'Agriculture de Berrechi](2026-12-14_05-2026_428393.md) | DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID | BERRECHID |
+| 14/12/2026 12:00 | 18/12/FOC/26 | [Achat de l'entretien du matériel informatique](2026-12-14_18-12-FOC-26_429238.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 14/12/2026 11:00 | 07/CTB/2026 | [Entretien et hébergement du logiciel SIBEC version 2026 pour la gestion des bureaux d’état civil de la commune Bouguergo](2026-12-14_07-CTB-2026_427300.md) | Commune de BOUGUARGOUH | SETTAT |
 | 14/12/2026 10:00 | BC83/2026 | [Entretien et réparation des imprimantes et photocopieurs de la Direction Régionale CNSS Guelmim Oued Noun.](2026-12-14_BC83-2026_425345.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 14/12/2026 10:00 | 95/BG/2026 | [Entretien et réparation avec remplacement de pièces de scanners de la Préfecture d'Arrondissement Hay Hassani](2026-12-14_95-BG-2026_427124.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE HAY HASSANI | CASABLANCA |
 | 14/12/2026 10:00 | 51/2026 | [Entretien et Réparation du Matériels Informatiques (Téléphonie ip) pour les services de la Cour d’Appel d’Oujda et les T](2026-12-14_51-2026_427044.md) | DIRECTION PROVINCIALE DE LA JUSTICE A OUJDA | OUJDA-ANGAD |
@@ -13,21 +31,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 12/CPTT/2026 | [ENTRETIEN ET REPARATION DU MATERIEL INFORMATIQUE AU PROFIT DU CONSEIL PROVINCIAL DE TAN-TAN.](2026-12-14_12-CPTT-2026_427214.md) | Province de TAN-TAN | TAN-TAN |
 | 14/12/2026 10:00 | 12/2026 | [ENTRETIEN ET REPARATION COURANT DE MATERIEL INFORMATIQUE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_12-2026_427361.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 14/12/2026 10:00 | 78/2026 | [Entretien et Maintenance des salles informatiques du tribunal premier instance pénal (ancien bâtiment) de Casablanca ; c](2026-12-14_78-2026_428942.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
-| 14/12/2026 11:00 | 07/CTB/2026 | [Entretien et hébergement du logiciel SIBEC version 2026 pour la gestion des bureaux d’état civil de la commune Bouguergo](2026-12-14_07-CTB-2026_427300.md) | Commune de BOUGUARGOUH | SETTAT |
-| 14/12/2026 12:00 | 30/2026 | [Entretien et réparation du matériel informatique pour le compte de la direction provinciale de la justice de Guelmim. (E](2026-12-14_30-2026_427287.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM |
-| 14/12/2026 12:00 | 05/2026 | [Maintenance des imprimantes et du réseau informatique au profit de la Direction Provinciale de l'Agriculture de Berrechi](2026-12-14_05-2026_428393.md) | DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID | BERRECHID |
-| 14/12/2026 12:00 | 18/12/FOC/26 | [Achat de l'entretien du matériel informatique](2026-12-14_18-12-FOC-26_429238.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 15/12/2026 10:00 | 21/2026 | [Entretien et réparation du matériel informatique pour le Service de la Formation Professionnelle de Khouribga.](2026-12-15_21-2026_429154.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
-| 15/12/2026 10:00 | 33/2026 | [ENTRETIEN DES MATERIEL TECHNIQUES ET INFORMATIQUE DES SERVICES DE LA COMMUNE SIDI GHANEM](2026-12-15_33-2026_429553.md) | Commune rurale de SIDI GHANEM | REHAMNA |
-| 15/12/2026 11:30 | 12INV2026 | [Maintenance préventive et corrective des dispositifs de vidéo projection des établissements scolaires pionniers relevant](2026-12-15_12INV2026_428465.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
-| 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
-| 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
-
-## Clôturés (17)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 09:15 | 35/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_35-2026_427089.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
 | 14/12/2026 09:00 | 31CT.SB/2026 | [Entretien et réparation courant de matériel informatique, PC portable et imprimante au profit de la commune territoriale](2026-12-14_31CT-SB-2026_427754.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 13/12/2026 17:00 | BC/TA41/2026 | [Maintenance du matériel informatique au profit de la direction provinciale de l’Equipement, du Transport et de la Logist](2026-12-13_BC-TA41-2026_428810.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |

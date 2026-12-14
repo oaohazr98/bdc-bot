@@ -2,26 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:25 | 31/2026 | [Impression et tirage de plans profit de la Commune d'Amskroud.](2026-12-14_31-2026_426180.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
-| 14/12/2026 09:30 | 009/2026 | [ACHAT DES IMPRIMES](2026-12-14_009-2026_427835.md) | Commune LOUADAINE | MOULAY-YACOUB |
-| 14/12/2026 09:30 | 13/2026 | [ACHAT D IMPRIMÉES AVEC LOGO DE GST CASA-SETTAT POUR LE DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_13-2026_428139.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
-| 14/12/2026 10:00 | 48-2026 | [Impression de dossier administratif, releve des congés et des permissions, correspondances ou affaires confidentielles e](2026-12-14_48-2026_427592.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
-| 14/12/2026 10:00 | 102/ISITT/2026 | [achat d’imprimés pour le compte de l’ISITT](2026-12-14_102-ISITT-2026_428475.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 10:00 | 57-BG-2026 | [Achat de papeterie et imprimés pour le compte de la Préfecture de Mohammedia](2026-12-14_57-BG-2026_428089.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |
-| 14/12/2026 10:00 | 34/2026/CHPT | [Achat des imprimés au profit du centre hospitalier provincial de Tinghir](2026-12-14_34-2026-CHPT_429178.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
-| 14/12/2026 10:00 | 107/2026/BG | [Achat de papeterie](2026-12-14_107-2026-BG_428864.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
-| 14/12/2026 10:00 | 13/2026/BC | [ACHAT DE FOURNITURE DE BUREAU PAPIER ET IMPRIMES](2026-12-14_13-2026-BC_429040.md) | Commune de ANFEG | SIDI IFNI |
-| 14/12/2026 11:00 | 221/26 | [FOURNITURE DE CARNET DE GASOIL POUR LE PARC AUTO DU CHP DE JERADA](2026-12-14_221-26_425432.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 14/12/2026 12:00 | HMAS/4/2026 | [Achat de papeterie](2026-12-14_HMAS-4-2026_426202.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 14/12/2026 12:00 | 113/2026/DRANEF-MS | [Prestation d’impression et d’édition du rapport IFN 2026 au profit de la Direction Régionale de l’Agence Nationale des E](2026-12-14_113-2026-DRANEF-MS_426821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
-| 14/12/2026 12:00 | 35/2026 | [Achat des imprimés- cartes professionnelles personnalisées aux profits des Professeurs et Administrateurs de la FEG USMS](2026-12-14_35-2026_427580.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 14/12/2026 12:00 | 14/2026DRANEF-SM/SAF | [Fournitures de bureau, papeterie, produits d’impression et imprimés destinés aux besoins de la Direction Régionale de l’](2026-12-14_14-2026DRANEF-SM-SAF_427038.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 30-2026 | [Achat des imprimes pour la prison locale Berrechid](2026-12-14_30-2026_427638.md) | DIRECTEUR DE LA PRISON LOCALE DE BERRCHID | BERRECHID |
-| 14/12/2026 13:00 | 41/2026/CL | [Achat de papeterie](2026-12-14_41-2026-CL_428180.md) | Commune urbaine de LARACHE | LARACHE |
 | 14/12/2026 15:30 | 162/2026 | [ACHAT DE PAPETRIES ET D’IMPRIMES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_162-2026_429423.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 17:30 | 46/2026 | [Achat de papeterie destinée aux services de la préfecture de Rabat](2026-12-14_46-2026_429478.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 14/12/2026 18:30 | 24/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-14_24-2026_429508.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |
@@ -31,11 +15,28 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 
-## Clôturés (26)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:00 | 41/2026/CL | [Achat de papeterie](2026-12-14_41-2026-CL_428180.md) | Commune urbaine de LARACHE | LARACHE |
+| 14/12/2026 12:00 | HMAS/4/2026 | [Achat de papeterie](2026-12-14_HMAS-4-2026_426202.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 14/12/2026 12:00 | 113/2026/DRANEF-MS | [Prestation d’impression et d’édition du rapport IFN 2026 au profit de la Direction Régionale de l’Agence Nationale des E](2026-12-14_113-2026-DRANEF-MS_426821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
+| 14/12/2026 12:00 | 35/2026 | [Achat des imprimés- cartes professionnelles personnalisées aux profits des Professeurs et Administrateurs de la FEG USMS](2026-12-14_35-2026_427580.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
+| 14/12/2026 12:00 | 14/2026DRANEF-SM/SAF | [Fournitures de bureau, papeterie, produits d’impression et imprimés destinés aux besoins de la Direction Régionale de l’](2026-12-14_14-2026DRANEF-SM-SAF_427038.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 14/12/2026 12:00 | 30-2026 | [Achat des imprimes pour la prison locale Berrechid](2026-12-14_30-2026_427638.md) | DIRECTEUR DE LA PRISON LOCALE DE BERRCHID | BERRECHID |
+| 14/12/2026 11:00 | 221/26 | [FOURNITURE DE CARNET DE GASOIL POUR LE PARC AUTO DU CHP DE JERADA](2026-12-14_221-26_425432.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 14/12/2026 10:00 | 48-2026 | [Impression de dossier administratif, releve des congés et des permissions, correspondances ou affaires confidentielles e](2026-12-14_48-2026_427592.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
+| 14/12/2026 10:00 | 102/ISITT/2026 | [achat d’imprimés pour le compte de l’ISITT](2026-12-14_102-ISITT-2026_428475.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 10:00 | 57-BG-2026 | [Achat de papeterie et imprimés pour le compte de la Préfecture de Mohammedia](2026-12-14_57-BG-2026_428089.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |
+| 14/12/2026 10:00 | 34/2026/CHPT | [Achat des imprimés au profit du centre hospitalier provincial de Tinghir](2026-12-14_34-2026-CHPT_429178.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
+| 14/12/2026 10:00 | 107/2026/BG | [Achat de papeterie](2026-12-14_107-2026-BG_428864.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
+| 14/12/2026 10:00 | 13/2026/BC | [ACHAT DE FOURNITURE DE BUREAU PAPIER ET IMPRIMES](2026-12-14_13-2026-BC_429040.md) | Commune de ANFEG | SIDI IFNI |
+| 14/12/2026 09:30 | 009/2026 | [ACHAT DES IMPRIMES](2026-12-14_009-2026_427835.md) | Commune LOUADAINE | MOULAY-YACOUB |
+| 14/12/2026 09:30 | 13/2026 | [ACHAT D IMPRIMÉES AVEC LOGO DE GST CASA-SETTAT POUR LE DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_13-2026_428139.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
+| 14/12/2026 09:25 | 31/2026 | [Impression et tirage de plans profit de la Commune d'Amskroud.](2026-12-14_31-2026_426180.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 | 14/12/2026 09:00 | 71/2026 | [Achat des imprimés et documents au profit de la prison locale Bourkaiz](2026-12-14_71-2026_427221.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 14/12/2026 09:00 | 49/2026 | [Achat de fiches de suivi de prise en charge psychomotrice et orthophonique destinées à l’Hôpital des Spécialités Bougafe](2026-12-14_49-2026_427186.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 14/12/2026 09:00 | BCDSR/14/2026 | [Achat des imprimés techniques.](2026-12-14_BCDSR-14-2026_428451.md) | DISTRICT SANITAIRE RABAT | RABAT |

@@ -2,17 +2,17 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
+
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 14/12/2026 11:00 | 35/2026/CAGBMK | [Transport des membres relevant de la province de Khénifra et cadres de la CAG BMK participant au voyage d’étude à la rég](2026-12-14_35-2026-CAGBMK_427097.md) | CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, CHEFCHAOUEN, KHENIFRA |
-| 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
-
-## Clôturés (7)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 09:00 | 472/ENA/2026 | [Location de quatorze (14) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 d](2026-12-14_472-ENA-2026_427222.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 14/12/2026 08:30 | 95-CRORCS-2026 | [LOCATION DE MOYENS DE TRANSPORT DES PERSONNES AU PROFIT DE CONSEIL REGIONAL ET DES CONSEILS LOCAUX DES OULEMA DE LA REGI](2026-12-14_95-CRORCS-2026_426835.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION CASBLANCA SETTAT | CASABLANCA, BERRECHID |
 | 13/12/2026 16:30 | 10/2026 | [Location de voiture au profit du PNPR d’Agadir](2026-12-13_10-2026_428303.md) | PARC NATIONAL DU PATRIMOINE RUPESTRE A AGADIR | AGADIR IDA OU TANANE |

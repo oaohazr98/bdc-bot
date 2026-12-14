@@ -2,31 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 18/2026/LAAJAJRA | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](2026-12-14_18-2026-LAAJAJRA_429073.md) | Commune LAAJAJRA | MOULAY-YACOUB |
-| 14/12/2026 10:00 | 18/2026 | [Réparation et entretien de photocopieurs](2026-12-14_18-2026_427161.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
-| 14/12/2026 10:00 | 149/2026 | [Entretien, maintenance et réparation du matériels et équipements de bureau.](2026-12-14_149-2026_426903.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
-| 14/12/2026 10:00 | OFPPT/DRBK/CFPGA/10/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-14_OFPPT-DRBK-CFPGA-10-2026_426713.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
-| 14/12/2026 10:00 | 35/2026/ABHT | [Réparation du mobilier de bureau pour l’ABHT](2026-12-14_35-2026-ABHT_425936.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
-| 14/12/2026 10:00 | 01ERMO/2026 | [Entretien et Réparation du matériel et outillage de l’Internat de l’ISTA Tiznit relevant du Complexe de Formation Profes](2026-12-14_01ERMO-2026_425492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 14/12/2026 10:00 | 32/2026CMC | [Prestation de Maintenance de l’onduleur Eaton 93E triphasé de 30 kVA, installé au Datacenter de la cité des métiers et d](2026-12-14_32-2026CMC_423970.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | SKHIRATE-TEMARA |
-| 14/12/2026 10:00 | 79/2026 | [Maintenance, Réparation et remise en état des systèmes de gestion de file d'attente du tribunal premier instance civil d](2026-12-14_79-2026_428993.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA |
-| 14/12/2026 10:10 | 46-2026 | [Entretien et réparation du groupe électrogène relatif à l’hôpital provincial de Boujdour.](2026-12-14_46-2026_427557.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
-| 14/12/2026 10:30 | 10/2026 | [Entretien et Réparation du Matériels informatique au profit de la Direction Provinciale de l'Agriculture d'El Jadida](2026-12-14_10-2026_428088.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
-| 14/12/2026 11:00 | 50/2026 | [Fourniture, remplacement et maintenance des composants électroniques pour écran LED publicitaire de la CCIS-SM](2026-12-14_50-2026_427063.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 14/12/2026 11:00 | 26/2026-BC-AUAH | [Entretien et rechargement des extincteurs pour le compte de l’Agence Urbaine d’Al Hoceima.](2026-12-14_26-2026-BC-AUAH_425733.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 14/12/2026 11:00 | 54/2026 | [Entretien, réparation et remplacement des pièces défectueuses des photocopieurs et fax pour le compte de l'ensemble des ](2026-12-14_54-2026_428609.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE NADOR | NADOR, DRIOUCH |
-| 14/12/2026 11:00 | 63/2026/SGG/IO | [Interventions préventives et curatives sur les machines d'impression numérique](2026-12-14_63-2026-SGG-IO_428570.md) | L'IMPRIMERIE OFFICIELLE | MAROC, RABAT |
-| 14/12/2026 11:15 | 20/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE](2026-12-14_20-2026_427057.md) | commune rurale de Amouguer | MIDELT |
-| 14/12/2026 12:00 | 14/2026/AUBB | [Entretien, réparation, maintenance et mise en marche des climatiseurs installés au siège de l’Agence Urbaine de Berrechi](2026-12-14_14-2026-AUBB_425289.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
-| 14/12/2026 12:00 | 30CT.SB/2026 | [Entretien courant de matériel technique (CLIMATISEURS) au profit de la commune territoriale Bidi Bourja.](2026-12-14_30CT-SB-2026_427739.md) | C.T. SIDI BORJA | TAROUDANNT |
-| 14/12/2026 12:00 | 15/2026DRANEF-SM/SAF | [Entretien et réparation du mobilier et du matériel de Bureau au profit de la Direction Régionale de l’Agence Nationale d](2026-12-14_15-2026DRANEF-SM-SAF_427118.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
-| 14/12/2026 12:00 | 44/2026 | [ENTRETIEN ET RÉPARATION COURANT DE DEUX (02) PHOTOCOPIEUSES](2026-12-14_44-2026_428060.md) | C.T. LAMNIZLA | TAROUDANNT |
-| 14/12/2026 12:00 | 105/ISITT/2026 | [ENTRETIEN CLIMATISEURS AU NIVEAU DE L'ISITT](2026-12-14_105-ISITT-2026_429258.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 12:00 | 19/12/FOC/26 | [Achat en entretien de mobilier du bureau](2026-12-14_19-12-FOC-26_429234.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
 | 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
@@ -42,15 +21,40 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 67/2026/TDL | [Entretien et réparation du matériel.](2026-12-15_67-2026-TDL_426239.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 16/12/2026 12:00 | AVISN46/202 | [Entretien et réparation des climatiseurs pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digita](2026-12-16_AVISN46-202_428315.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 16/12/2026 12:00 | 86/VE/2026 | [Travaux de vernissage et de peinture du mobilier des amphithéâtres C et D de l’annexe Souissi](2026-12-16_86-VE-2026_428547.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 12:00 | 59SP2026 | [Entretien et réparation des matériels et installations techniques DU SIEGE DE L’ADMINISTRATION DES DOUANES ET IMPOTS IND](2026-12-16_59SP2026_429907.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | RABAT, SALE, SKHIRATE-TEMARA, CASABLANCA, BENSLIMANE |
+| 16/12/2026 12:00 | HLAT/11/2026 | [Entretien et réparation des installations techniques](2026-12-16_HLAT-11-2026_429892.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 16/12/2026 12:00 | 73/2026 | [ENTRETIEN ET MAINTENANCE DES ASCENSEURS AU SIEGE DE LA DELEGATION GENERALE A L’ADMINISTRATION PENITENTIAIRE ET A LA REIN](2026-12-16_73-2026_429870.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
 | 16/12/2026 18:00 | CFAZ20/2026 | [Travaux de Maintenance et de réparation des équipements de l'établissement ISTHT EL HAOUZIA relevant de OFPPT / CFP AZEM](2026-12-16_CFAZ20-2026_426774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
+| 17/12/2026 09:00 | 48/DRANEF.O/2026 | [Entretien et réparation du matériel de bureau de la Direction Régionale de l'ANEF de l'Oriental siège et des Directions ](2026-12-17_48-DRANEF-O-2026_429734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 14:00 | 100/2026/DRANEF-FM | [Entretien et réparation de matériel de bureau relevant la Direction Régionale de l’Agence Nationale des Eaux et Forêts d](2026-12-17_100-2026-DRANEF-FM_428105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 
-## Clôturés (39)
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 12:00 | 14/2026/AUBB | [Entretien, réparation, maintenance et mise en marche des climatiseurs installés au siège de l’Agence Urbaine de Berrechi](2026-12-14_14-2026-AUBB_425289.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
+| 14/12/2026 12:00 | 30CT.SB/2026 | [Entretien courant de matériel technique (CLIMATISEURS) au profit de la commune territoriale Bidi Bourja.](2026-12-14_30CT-SB-2026_427739.md) | C.T. SIDI BORJA | TAROUDANNT |
+| 14/12/2026 12:00 | 15/2026DRANEF-SM/SAF | [Entretien et réparation du mobilier et du matériel de Bureau au profit de la Direction Régionale de l’Agence Nationale d](2026-12-14_15-2026DRANEF-SM-SAF_427118.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
+| 14/12/2026 12:00 | 44/2026 | [ENTRETIEN ET RÉPARATION COURANT DE DEUX (02) PHOTOCOPIEUSES](2026-12-14_44-2026_428060.md) | C.T. LAMNIZLA | TAROUDANNT |
+| 14/12/2026 12:00 | 105/ISITT/2026 | [ENTRETIEN CLIMATISEURS AU NIVEAU DE L'ISITT](2026-12-14_105-ISITT-2026_429258.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 12:00 | 19/12/FOC/26 | [Achat en entretien de mobilier du bureau](2026-12-14_19-12-FOC-26_429234.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 14/12/2026 11:15 | 20/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE](2026-12-14_20-2026_427057.md) | commune rurale de Amouguer | MIDELT |
+| 14/12/2026 11:00 | 50/2026 | [Fourniture, remplacement et maintenance des composants électroniques pour écran LED publicitaire de la CCIS-SM](2026-12-14_50-2026_427063.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 14/12/2026 11:00 | 26/2026-BC-AUAH | [Entretien et rechargement des extincteurs pour le compte de l’Agence Urbaine d’Al Hoceima.](2026-12-14_26-2026-BC-AUAH_425733.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 14/12/2026 11:00 | 54/2026 | [Entretien, réparation et remplacement des pièces défectueuses des photocopieurs et fax pour le compte de l'ensemble des ](2026-12-14_54-2026_428609.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE NADOR | NADOR, DRIOUCH |
+| 14/12/2026 11:00 | 63/2026/SGG/IO | [Interventions préventives et curatives sur les machines d'impression numérique](2026-12-14_63-2026-SGG-IO_428570.md) | L'IMPRIMERIE OFFICIELLE | MAROC, RABAT |
+| 14/12/2026 10:30 | 10/2026 | [Entretien et Réparation du Matériels informatique au profit de la Direction Provinciale de l'Agriculture d'El Jadida](2026-12-14_10-2026_428088.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
+| 14/12/2026 10:10 | 46-2026 | [Entretien et réparation du groupe électrogène relatif à l’hôpital provincial de Boujdour.](2026-12-14_46-2026_427557.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
+| 14/12/2026 10:00 | 18/2026 | [Réparation et entretien de photocopieurs](2026-12-14_18-2026_427161.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
+| 14/12/2026 10:00 | 149/2026 | [Entretien, maintenance et réparation du matériels et équipements de bureau.](2026-12-14_149-2026_426903.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 14/12/2026 10:00 | OFPPT/DRBK/CFPGA/10/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-14_OFPPT-DRBK-CFPGA-10-2026_426713.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
+| 14/12/2026 10:00 | 35/2026/ABHT | [Réparation du mobilier de bureau pour l’ABHT](2026-12-14_35-2026-ABHT_425936.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
+| 14/12/2026 10:00 | 01ERMO/2026 | [Entretien et Réparation du matériel et outillage de l’Internat de l’ISTA Tiznit relevant du Complexe de Formation Profes](2026-12-14_01ERMO-2026_425492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
+| 14/12/2026 10:00 | 32/2026CMC | [Prestation de Maintenance de l’onduleur Eaton 93E triphasé de 30 kVA, installé au Datacenter de la cité des métiers et d](2026-12-14_32-2026CMC_423970.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | SKHIRATE-TEMARA |
+| 14/12/2026 10:00 | 79/2026 | [Maintenance, Réparation et remise en état des systèmes de gestion de file d'attente du tribunal premier instance civil d](2026-12-14_79-2026_428993.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA |
+| 14/12/2026 09:30 | 18/2026/LAAJAJRA | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](2026-12-14_18-2026-LAAJAJRA_429073.md) | Commune LAAJAJRA | MOULAY-YACOUB |
 | 14/12/2026 09:15 | 83/2026/BG | [Entretien et réparation ascenseur au siège de la province de Tiznit.](2026-12-14_83-2026-BG_427029.md) | GOUVERNEUR DE LA PROVINCE DE TIZNIT | TIZNIT |
 | 14/12/2026 09:00 | 25/2026 | [Entretien et réparation du respirateur installé au bloc opératoire de l’hôpital Ben m’sick relevant du district sanitair](2026-12-14_25-2026_427481.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 14/12/2026 09:00 | 50/2026 | [Service de maintenance et de réparation De matériel audiovisuel au profit de la chambre d’artisanat région guelmim oued-](2026-12-14_50-2026_427371.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |

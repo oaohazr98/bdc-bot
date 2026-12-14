@@ -6,13 +6,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 28-FONCT-2026 | [La mise à niveau et la maintenance de la plateforme de virtualisation de l’Agence urbaine d’Agadir](2026-12-14_28-FONCT-2026_427705.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 10:00 | 037/2026 | [Entretien et maintenance annuelle du système d'information SageX3&Sage HRM au titre de l'Exercice 2027 (du 01/01/2027 au](2026-12-15_037-2026_428637.md) | AGENCE MAROCAINE POUR L’EFFICACITE ENERGETIQUE | RABAT, MARRAKECH |
 | 15/12/2026 11:00 | 21/2026 | [Maintenance et mise à jour de logiciel d’état civil assirah et réparation du matériel informatique de la commune SIDI RE](2026-12-15_21-2026_427978.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 17:00 | 33/2026 | [Entretien , Réparation et maintenance du matériel et logiciel informatique de l'état civil ( V11.1.143 ) de la commune S](2026-12-15_33-2026_429728.md) | Commune rurale Sidi Abed | EL JADIDA |
+| 16/12/2026 12:00 | 109/ISITT/2026 | [Administration de l’environnement Microsoft 365 Éducation (offre Office 365 A1) des étudiants et des enseignants au prof](2026-12-16_109-ISITT-2026_429858.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 
-## Clôturés (1)
+## Clôturés (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 10:00 | 28-FONCT-2026 | [La mise à niveau et la maintenance de la plateforme de virtualisation de l’Agence urbaine d’Agadir](2026-12-14_28-FONCT-2026_427705.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 | 11/12/2026 16:00 | 43/2026 | [Hébergement du site Web de la plateforme numérique Moodle de e-learning de l’INAS pour une durée d’une année](2026-12-11_43-2026_426416.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |

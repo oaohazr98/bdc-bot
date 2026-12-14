@@ -2,28 +2,29 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 37/2026 | [ACHAT DE LA MATIERE D'OEUVRE "PIECES DE RECHANGE" AU PROFIT DE CF TAOURIRT](2026-12-14_37-2026_427062.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
-| 14/12/2026 10:00 | 29/2026 | [Achat des pneus pour les vehicules de service de la commune](2026-12-14_29-2026_425605.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
-| 14/12/2026 11:00 | 01-26-BF-MO-AUTO-CMC | [Achat de pièces de rechange et pneumatiques pour véhicules et engins : Achat de la matière d’œuvre destinée à la formati](2026-12-14_01-26-BF-MO-AUTO-CMC_426637.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 14/12/2026 12:00 | 47/2026 | [Achat de pièces de rechange et pneumatiques pour véhicules et engins pour le compte de la commune d'Outat El haj.](2026-12-14_47-2026_428218.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
-| 14/12/2026 12:15 | 41/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES COMMUNALE](2026-12-14_41-2026_428873.md) | Commune de AIT MILK | CHTOUKA-AIT BAHA |
-| 14/12/2026 14:00 | 74/2026 | [ACHAT DE PNEUX POUR VEHICULES DE LA COMMUNE](2026-12-14_74-2026_429334.md) | Commune urbaine de BOUIZAKARNE | GUELMIM |
-| 14/12/2026 14:15 | 26/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR VEHICULES ET ENGINS](2026-12-14_26-2026_429365.md) | Commune rurale de OUTERBAT | MIDELT |
 | 14/12/2026 15:00 | 25/2026 | [Entretien et Réparation des véhicules et engins](2026-12-14_25-2026_429382.md) | Commune de JDIRIYA | ES-SEMARA |
 | 15/12/2026 10:00 | 34/2026 | [Achat de pièces de rechange et pneumatiques pour les véhicules et engins](2026-12-15_34-2026_429398.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 11:00 | 81/2026/CRRAR | [Achat de pièces de rechange pour les domaines expérimentaux relevant du Centre Régional de la Recherche Agronomique de R](2026-12-15_81-2026-CRRAR_425119.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 | 15/12/2026 12:00 | 35/2026 | [achat des pneus pour chariot de tracteur.](2026-12-15_35-2026_429092.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
 | 15/12/2026 12:00 | 21/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-15_21-2026_429636.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 | 15/12/2026 15:00 | 109/2026/PFG/BG | [Achat de pièces de rechange pour le parc auto de la province de Figuig a Bouarfa](2026-12-15_109-2026-PFG-BG_429601.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
+| 16/12/2026 13:00 | 11/2026 | [ACHAT DE LAMES DE DÉNEIGEMENT ET ACCESSOIRES DE FIXATION POUR LES ENGINS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRAC](2026-12-16_11-2026_429932.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 
-## Clôturés (8)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:15 | 26/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR VEHICULES ET ENGINS](2026-12-14_26-2026_429365.md) | Commune rurale de OUTERBAT | MIDELT |
+| 14/12/2026 14:00 | 74/2026 | [ACHAT DE PNEUX POUR VEHICULES DE LA COMMUNE](2026-12-14_74-2026_429334.md) | Commune urbaine de BOUIZAKARNE | GUELMIM |
+| 14/12/2026 12:15 | 41/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES COMMUNALE](2026-12-14_41-2026_428873.md) | Commune de AIT MILK | CHTOUKA-AIT BAHA |
+| 14/12/2026 12:00 | 47/2026 | [Achat de pièces de rechange et pneumatiques pour véhicules et engins pour le compte de la commune d'Outat El haj.](2026-12-14_47-2026_428218.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
+| 14/12/2026 11:00 | 01-26-BF-MO-AUTO-CMC | [Achat de pièces de rechange et pneumatiques pour véhicules et engins : Achat de la matière d’œuvre destinée à la formati](2026-12-14_01-26-BF-MO-AUTO-CMC_426637.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 14/12/2026 10:00 | 37/2026 | [ACHAT DE LA MATIERE D'OEUVRE "PIECES DE RECHANGE" AU PROFIT DE CF TAOURIRT](2026-12-14_37-2026_427062.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 14/12/2026 10:00 | 29/2026 | [Achat des pneus pour les vehicules de service de la commune](2026-12-14_29-2026_425605.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 13/12/2026 16:00 | 26/CPT/2026 | [Achat des pièces de rechange pneumatique des véhicules au profit de conseil provincial de Tinghir.](2026-12-13_26-CPT-2026_428660.md) | CONSEIL PROVINCIAL DE TINGHIR | TINGHIR |
 | 13/12/2026 12:30 | 30/2026 | [Pièces de rechange et Pneumatique pour les véhicules et engins](2026-12-13_30-2026_428277.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 12/12/2026 12:00 | 64/2026 | [ACHAT DE PIECE DE RECHANGE ET PNEUMATIQUE POU LA COMMUNE BOUNAAMANE](2026-12-12_64-2026_426893.md) | Collectivité territoriale de BOUNAAMANE | TIZNIT |

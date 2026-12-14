@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 61/2026 | [ACHAT DE MATIÈRES PREMIÈRES ‘’HAUTE COUTURE TRADITIONNELLE’’ NIVEAU TECHNICIEN (2EME ANNÉE)](2026-12-14_61-2026_427858.md) | CENTRE DE QUALIFICATION PROFESSIONELLE DES ARTS TRADITIONNELS INZEGANE | INEZGANE-AIT MELLOUL |
-| 14/12/2026 10:00 | CMC-FM44/2026 | [Achat de matières premières pour le textile, le cuir, la reliure des documents et autre pour le pôle artisanat de la CMC](2026-12-14_CMC-FM44-2026_424571.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 14/12/2026 12:00 | 52-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab.](2026-12-14_52-CADOE-2026_428276.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
-| 14/12/2026 14:00 | CFPOZ-BJ/PRDOZ-03/2026 | [Acquisition de la matière d’œuvre et petits outillages pour la filière de Coupe Couture au Centre de Formation Professio](2026-12-14_CFPOZ-BJ-PRDOZ-03-2026_427998.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUED-ZEM BOUJAAD | KHOURIBGA |
 | 14/12/2026 15:00 | QH01/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière coupe et couture ](2026-12-14_QH01-2026_429226.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 14/12/2026 16:00 | 21/2026 | [Achat de la matières premières pour l’ISAT de Dakhla.](2026-12-14_21-2026_427860.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 
-## Clôturés (8)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | CFPOZ-BJ/PRDOZ-03/2026 | [Acquisition de la matière d’œuvre et petits outillages pour la filière de Coupe Couture au Centre de Formation Professio](2026-12-14_CFPOZ-BJ-PRDOZ-03-2026_427998.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUED-ZEM BOUJAAD | KHOURIBGA |
+| 14/12/2026 12:00 | 52-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab.](2026-12-14_52-CADOE-2026_428276.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
+| 14/12/2026 10:00 | 61/2026 | [ACHAT DE MATIÈRES PREMIÈRES ‘’HAUTE COUTURE TRADITIONNELLE’’ NIVEAU TECHNICIEN (2EME ANNÉE)](2026-12-14_61-2026_427858.md) | CENTRE DE QUALIFICATION PROFESSIONELLE DES ARTS TRADITIONNELS INZEGANE | INEZGANE-AIT MELLOUL |
+| 14/12/2026 10:00 | CMC-FM44/2026 | [Achat de matières premières pour le textile, le cuir, la reliure des documents et autre pour le pôle artisanat de la CMC](2026-12-14_CMC-FM44-2026_424571.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 14/12/2026 09:00 | 31/2026 | [AVIS D'ACHAT DE PRODUIT ET FOURNITURE POUR LES ATELIERS EDUCATIFS DES FOYERS FEMININS RELEVANT DE LA DIRECTION REGIONALE](2026-12-14_31-2026_428457.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
 | 13/12/2026 18:00 | 35/2026 | [Achat de Matière première pour l’ISAT relevant de la Direction Régionale de l’Artisanat de Beni Mellal.](2026-12-13_35-2026_428819.md) | DIRECTEUR REGIONAL DE L'ARTISANAT DE BENIMELLAL | BENI MELLAL |
 | 13/12/2026 12:00 | ANNULATION-02/2026PRDOZ | ❌ [Décision d'annulation de l'avis d’achat N° CFPOZ-BJ/PRDOZ-02/2026 du 10/12/2026 à 15h00min](2026-12-13_ANNULATION-02-2026PRDOZ_428106.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUED-ZEM BOUJAAD | KHOURIBGA |

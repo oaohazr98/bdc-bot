@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:20 | 108/2026/CHR/BM | [ACHAT DES FILMS NUMERIQUES POUR LE SERVICE DE RADIOLOGIE DU CENTRE HOSPITALIER REGIONAL DE BENI MELLLAL](2026-12-14_108-2026-CHR-BM_428688.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
-| 14/12/2026 10:00 | 35/2026/CHPT | [Achat de supports d’impression pour la reproduction des images issues des équipements d’imagerie médicale au profit du C](2026-12-14_35-2026-CHPT_429190.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 16/12/2026 09:00 | 66/2026 | [ACHAT DE FOURNITURE DE RADIOLOGIE AU PROFIT DE LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA P](2026-12-16_66-2026_429752.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 
-## Clôturés (4)
+## Clôturés (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 10:00 | 35/2026/CHPT | [Achat de supports d’impression pour la reproduction des images issues des équipements d’imagerie médicale au profit du C](2026-12-14_35-2026-CHPT_429190.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
+| 14/12/2026 09:20 | 108/2026/CHR/BM | [ACHAT DES FILMS NUMERIQUES POUR LE SERVICE DE RADIOLOGIE DU CENTRE HOSPITALIER REGIONAL DE BENI MELLLAL](2026-12-14_108-2026-CHR-BM_428688.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
 | 13/12/2026 14:00 | 99/2026/GST | [Achat de films destiné au service de radiologie de l'Hôpital Abou Kacem Zahraoui, relevant du District Sanitaire de Ouaz](2026-12-13_99-2026-GST_428313.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 11/12/2026 17:00 | 94/2026/GST | [Achat de films destiné au service de radiologie de l'Hôpital Abou Kacem Zahraoui, relevant du District Sanitaire de Ouaz](2026-12-11_94-2026-GST_424027.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 11/12/2026 16:30 | 102/2026/CHR/BM | [ACHAT DES FILMS NUMERIQUE DE RADIOLOGIE POUR L'HOPITAL DE PROXIMITE MY ISMAIL DE KASBA TADLA](2026-12-11_102-2026-CHR-BM_426495.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |

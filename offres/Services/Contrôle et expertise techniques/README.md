@@ -2,31 +2,32 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 58/2026 | [Contrôle des prestations de la gestion déléguée des services de collecte et de nettoiement de la ville de SEFROU.](2026-12-14_58-2026_426303.md) | Commune urbaine de SEFROU | SEFROU |
-| 14/12/2026 10:00 | 118/DAT/2026 | [Élaboration des études techniques et suivi des travaux de démolition total de la mosquée Salama à Hay Salama1 bloc 2 rue](2026-12-14_118-DAT-2026_426994.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT MY RCHID | CASABLANCA |
-| 14/12/2026 10:00 | 17/ZSBH/2026 | [SUIVIE ET L'ASSIATANCE TECHNIQUE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAO](2026-12-14_17-ZSBH-2026_425801.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
-| 14/12/2026 10:00 | 66/2026/DPETLOA | [Plan de campagne 2026 :Réalisation des essais de contrôle et suivi de la qualité de Travaux de traitement de l’environne](2026-12-14_66-2026-DPETLOA_427598.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | JERADA |
-| 14/12/2026 10:00 | 133/2026 | [Expertise technique du Minaret de la mosquée RAHALA à la Commune Kasbat Sidi Abdelah Ben Mbarek](2026-12-14_133-2026_426453.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 10:30 | 18/ZSBH/2026 | [CONTROLE DE QUALITE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAOUIAT SIDI BEN](2026-12-14_18-ZSBH-2026_425840.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
-| 14/12/2026 12:00 | 53/2026 | [ETUDES TECHNIQUES ET SUIVI DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE A LA COMMUNE TERRITORIALE BOUTFERDA, -PROV](2026-12-14_53-2026_427791.md) | Commune rurale de BOUTFERDA | BENI MELLAL |
-| 14/12/2026 12:00 | 115/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d’aménagement d’un circuit pédestre et d’](2026-12-14_115-2026-DRANEF-MS_428262.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | REHAMNA |
-| 14/12/2026 12:00 | 114/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux de réhabilitation de la piste Tagadirt ve](2026-12-14_114-2026-DRANEF-MS_428251.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
-| 14/12/2026 14:00 | 70-SIA-2026 | [Établissement d’une expertise technique – recherche et détection éventuelle d’amiante dans les plaques de toiture de loc](2026-12-14_70-SIA-2026_426111.md) | CHEF DE LA SURETE NATIONALE A FES | FES |
 | 14/12/2026 17:30 | 43/2026 | [L’optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un foyer féminin a l](2026-12-14_43-2026_416986.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 15/12/2026 12:00 | BC32/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-15_BC32-2026_428783.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 75/2026 | [expertise technique sur la structure et la stabilité de la tribune du terrain municipal à Av.Alaouine dans la commune de](2026-12-15_75-2026_428543.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 15/12/2026 14:30 | 41/2026 | [L’optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_41-2026_416984.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 15/12/2026 23:30 | 65/2026 | [CONTROLES DES TRAVAUX D’ACHÈVEMENT DE CONSTRUCTION DES LOCAUX ADMINISTRATIFS, PÉDAGOGIQUES, DE FORMATION ET DE RECHERCHE](2026-12-15_65-2026_429816.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 10:00 | 25/2026/AHH | [Frais d'étude technique et expertise du bâtiment administratif El Baraka avec établissement d'un rapport détaillé compre](2026-12-16_25-2026-AHH_428967.md) | Arrondissement Hay Hassani | CASABLANCA |
+| 16/12/2026 12:00 | ACH26-0041 | [Consultation pour le choix d'un expert chargé d'évaluer la conformité des fiches techniques du matériel du système de su](2026-12-16_ACH26-0041_429839.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (13)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | 70-SIA-2026 | [Établissement d’une expertise technique – recherche et détection éventuelle d’amiante dans les plaques de toiture de loc](2026-12-14_70-SIA-2026_426111.md) | CHEF DE LA SURETE NATIONALE A FES | FES |
+| 14/12/2026 12:00 | 53/2026 | [ETUDES TECHNIQUES ET SUIVI DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE A LA COMMUNE TERRITORIALE BOUTFERDA, -PROV](2026-12-14_53-2026_427791.md) | Commune rurale de BOUTFERDA | BENI MELLAL |
+| 14/12/2026 12:00 | 115/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d’aménagement d’un circuit pédestre et d’](2026-12-14_115-2026-DRANEF-MS_428262.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | REHAMNA |
+| 14/12/2026 12:00 | 114/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux de réhabilitation de la piste Tagadirt ve](2026-12-14_114-2026-DRANEF-MS_428251.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
+| 14/12/2026 10:30 | 18/ZSBH/2026 | [CONTROLE DE QUALITE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAOUIAT SIDI BEN](2026-12-14_18-ZSBH-2026_425840.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
+| 14/12/2026 10:00 | 58/2026 | [Contrôle des prestations de la gestion déléguée des services de collecte et de nettoiement de la ville de SEFROU.](2026-12-14_58-2026_426303.md) | Commune urbaine de SEFROU | SEFROU |
+| 14/12/2026 10:00 | 118/DAT/2026 | [Élaboration des études techniques et suivi des travaux de démolition total de la mosquée Salama à Hay Salama1 bloc 2 rue](2026-12-14_118-DAT-2026_426994.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT MY RCHID | CASABLANCA |
+| 14/12/2026 10:00 | 17/ZSBH/2026 | [SUIVIE ET L'ASSIATANCE TECHNIQUE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAO](2026-12-14_17-ZSBH-2026_425801.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
+| 14/12/2026 10:00 | 66/2026/DPETLOA | [Plan de campagne 2026 :Réalisation des essais de contrôle et suivi de la qualité de Travaux de traitement de l’environne](2026-12-14_66-2026-DPETLOA_427598.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | JERADA |
+| 14/12/2026 10:00 | 133/2026 | [Expertise technique du Minaret de la mosquée RAHALA à la Commune Kasbat Sidi Abdelah Ben Mbarek](2026-12-14_133-2026_426453.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 09:00 | 43/2026 | [Contrôle technique : contrôle et optimisation des études techniques et suivi des travaux de construction d'un complexe s](2026-12-14_43-2026_429194.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
 | 13/12/2026 12:00 | 68/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux d'élargissement et de renforcement de la RR716 du ](2026-12-13_68-2026_428135.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |
 | 13/12/2026 10:00 | 65/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux d'élargissement et de renforcement de la RR716 du ](2026-12-13_65-2026_427658.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |

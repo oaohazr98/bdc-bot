@@ -2,36 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 29/2026 | [Achat de produits bruts des carrières.](2026-12-14_29-2026_428501.md) | Commune rurale de ASJEN | OUEZZANE |
-| 14/12/2026 10:00 | 39/2026 | [Achat de peinture pour la commune de Sidi Slimane Ech-cheraa.](2026-12-14_39-2026_426858.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
-| 14/12/2026 10:00 | 49-2026 | [Fourniture et Transport des matériaux de construction pour l'entretien du réseau routier de la DPETL D'ES-Semara.](2026-12-14_49-2026_428324.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT,DU TRANSPORT,DE LA LOGISTIQUE ET DE L'EAU DE SMARA | ES-SEMARA |
-| 14/12/2026 10:00 | 47/2026 | [Achat de matériaux de construction au profit de la cite universitaire sais 1 Fès.](2026-12-14_47-2026_428136.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 14/12/2026 10:00 | 16/2026 | [ACHAT DE CIMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_16-2026_427488.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 11/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_11-2026_427347.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 46/2026 | [Achat de peinture et produits nécessaires pour peindre les bureaux de la commune d'Idmine](2026-12-14_46-2026_427882.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
-| 14/12/2026 10:10 | 46/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-14_46-2026-KH_427814.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 14/12/2026 11:00 | 07/2026 | [ACHAT DE PEINTURE](2026-12-14_07-2026_426161.md) | Commune rurale de TABANT | AZILAL |
-| 14/12/2026 11:00 | 18/2026 | [Fourniture de matériaux de construction, de fournitures électriques et d’articles de plomberie et de quincaillerie pour ](2026-12-14_18-2026_426732.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
-| 14/12/2026 11:00 | 15/2026 | [ACHAT DE CIMENTS 45° ET DE BORDURES DE TROTTOIR TYPE T3 Y COMPRIS TRANSPORT AU CHEF LIEU DE LA COMMUNE](2026-12-14_15-2026_426181.md) | COMMUNE OULAD CHRIF | TAZA |
-| 14/12/2026 11:00 | 13/2026 | [achat de ciment](2026-12-14_13-2026_427962.md) | Arrondissement SIDI YOUSSEF BEN ALI | MARRAKECH |
-| 14/12/2026 11:10 | 36/2026/CMB | [ACHAT DE BUSES](2026-12-14_36-2026-CMB_427255.md) | Commune rurale de MOULAY BOUCHTA | MAROC, TAOUNATE |
-| 14/12/2026 11:30 | 24/2026 | [Achat de peinture pour la commune de Tainaste-province de Taza.](2026-12-14_24-2026_426911.md) | COMMUNE TAINASTE | TAZA |
-| 14/12/2026 11:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-14_21-2026_427154.md) | commune rurale de Amouguer | MIDELT |
-| 14/12/2026 12:00 | 15/2026 | [Achat de produits de ferronneries, regards et buses](2026-12-14_15-2026_427182.md) | Commune SEFSAF | SIDI KACEM |
-| 14/12/2026 12:00 | 26/2026 | [Achat de produits bruts des carrières pour la commune d’Ifrane.](2026-12-14_26-2026_426299.md) | Commune urbaine de IFRANE | IFRANE |
-| 14/12/2026 12:00 | 45/2026 | [Achat de matériaux de construction](2026-12-14_45-2026_429296.md) | Commune rurale de LAAOUINATE | JERADA |
-| 14/12/2026 12:10 | 27/2026 | [Achat de ciment pour la commune d’Ifrane.](2026-12-14_27-2026_426306.md) | Commune urbaine de IFRANE | IFRANE |
-| 14/12/2026 12:15 | 21/2026 | [ACHAT DE PRODUIT BRUT DE CARRIERES COMMUNE SIDI HCINE](2026-12-14_21-2026_426575.md) | Commune de SIDI HCINE | KHENIFRA |
-| 14/12/2026 12:30 | 22/BP/2026 | [Achat de Peinture au profil du Conseil Provincial de Tétouan](2026-12-14_22-BP-2026_428687.md) | Province de TETOUAN | TETOUAN |
-| 14/12/2026 12:45 | 155/2026 | [ACHAT DE PEINTURE POUR L’ENTRETIEN DES LOCAUX DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE .](2026-12-14_155-2026_428638.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 13:00 | 18/2026 | [Achat de peinture](2026-12-14_18-2026_426961.md) | Commune rurale de JAHJOUH | EL-HAJEB |
-| 14/12/2026 13:00 | 39/2026 | [Achat de matériaux de construction pour la Direction Provinciale de l’Équipement, du Transport et de la Logistique d’Oua](2026-12-14_39-2026_429071.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
-| 14/12/2026 13:00 | 41/BC/DRAC/2026 | [Achat de matière première en Bois pour les Etablissements de la Formation Professionnelle relavant de la Direction Régio](2026-12-14_41-BC-DRAC-2026_429330.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
-| 14/12/2026 13:30 | 41/2026 | [achat des briques](2026-12-14_41-2026_428247.md) | Commune de Krifate | FQUIH BEN SALAH |
 | 14/12/2026 14:30 | BC/TA46/2026 | [Fourniture des matériaux de construction pour l’entretien du réseau routier de la Direction Provinciale de l’Equipement,](2026-12-14_BC-TA46-2026_429368.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 15:00 | 33/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA COMMUNE ASNI](2026-12-14_33-2026_427434.md) | Commune ASNI | AL HAOUZ |
 | 14/12/2026 15:00 | 160/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR L’ENTRETIEN ET REPARATION DU LOGEMENT ADMINISTRTIF DU GOUVERNEUR DE LA PROVINCE ](2026-12-14_160-2026_428931.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
@@ -53,11 +27,41 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
+| 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
+| 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
+| 16/12/2026 14:00 | 69/AGM/2026 | [Achat de produits de ferronnerie, regards et buses](2026-12-16_69-AGM-2026_429914.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |
+| 16/12/2026 14:00 | 14/2026 | [Achat de matériaux de construction pour les cimetières à la commune de Bni Mathar](2026-12-16_14-2026_429828.md) | Commune rurale de BNI MATHAR | JERADA |
 
-## Clôturés (43)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:30 | 41/2026 | [achat des briques](2026-12-14_41-2026_428247.md) | Commune de Krifate | FQUIH BEN SALAH |
+| 14/12/2026 13:00 | 18/2026 | [Achat de peinture](2026-12-14_18-2026_426961.md) | Commune rurale de JAHJOUH | EL-HAJEB |
+| 14/12/2026 13:00 | 39/2026 | [Achat de matériaux de construction pour la Direction Provinciale de l’Équipement, du Transport et de la Logistique d’Oua](2026-12-14_39-2026_429071.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
+| 14/12/2026 13:00 | 41/BC/DRAC/2026 | [Achat de matière première en Bois pour les Etablissements de la Formation Professionnelle relavant de la Direction Régio](2026-12-14_41-BC-DRAC-2026_429330.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
+| 14/12/2026 12:45 | 155/2026 | [ACHAT DE PEINTURE POUR L’ENTRETIEN DES LOCAUX DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE .](2026-12-14_155-2026_428638.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 14/12/2026 12:30 | 22/BP/2026 | [Achat de Peinture au profil du Conseil Provincial de Tétouan](2026-12-14_22-BP-2026_428687.md) | Province de TETOUAN | TETOUAN |
+| 14/12/2026 12:15 | 21/2026 | [ACHAT DE PRODUIT BRUT DE CARRIERES COMMUNE SIDI HCINE](2026-12-14_21-2026_426575.md) | Commune de SIDI HCINE | KHENIFRA |
+| 14/12/2026 12:10 | 27/2026 | [Achat de ciment pour la commune d’Ifrane.](2026-12-14_27-2026_426306.md) | Commune urbaine de IFRANE | IFRANE |
+| 14/12/2026 12:00 | 15/2026 | [Achat de produits de ferronneries, regards et buses](2026-12-14_15-2026_427182.md) | Commune SEFSAF | SIDI KACEM |
+| 14/12/2026 12:00 | 26/2026 | [Achat de produits bruts des carrières pour la commune d’Ifrane.](2026-12-14_26-2026_426299.md) | Commune urbaine de IFRANE | IFRANE |
+| 14/12/2026 12:00 | 45/2026 | [Achat de matériaux de construction](2026-12-14_45-2026_429296.md) | Commune rurale de LAAOUINATE | JERADA |
+| 14/12/2026 11:30 | 24/2026 | [Achat de peinture pour la commune de Tainaste-province de Taza.](2026-12-14_24-2026_426911.md) | COMMUNE TAINASTE | TAZA |
+| 14/12/2026 11:30 | 21/2026 | [ACHAT DE PEINTURE](2026-12-14_21-2026_427154.md) | commune rurale de Amouguer | MIDELT |
+| 14/12/2026 11:10 | 36/2026/CMB | [ACHAT DE BUSES](2026-12-14_36-2026-CMB_427255.md) | Commune rurale de MOULAY BOUCHTA | MAROC, TAOUNATE |
+| 14/12/2026 11:00 | 07/2026 | [ACHAT DE PEINTURE](2026-12-14_07-2026_426161.md) | Commune rurale de TABANT | AZILAL |
+| 14/12/2026 11:00 | 18/2026 | [Fourniture de matériaux de construction, de fournitures électriques et d’articles de plomberie et de quincaillerie pour ](2026-12-14_18-2026_426732.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 14/12/2026 11:00 | 15/2026 | [ACHAT DE CIMENTS 45° ET DE BORDURES DE TROTTOIR TYPE T3 Y COMPRIS TRANSPORT AU CHEF LIEU DE LA COMMUNE](2026-12-14_15-2026_426181.md) | COMMUNE OULAD CHRIF | TAZA |
+| 14/12/2026 11:00 | 13/2026 | [achat de ciment](2026-12-14_13-2026_427962.md) | Arrondissement SIDI YOUSSEF BEN ALI | MARRAKECH |
+| 14/12/2026 10:10 | 46/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-14_46-2026-KH_427814.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
+| 14/12/2026 10:00 | 39/2026 | [Achat de peinture pour la commune de Sidi Slimane Ech-cheraa.](2026-12-14_39-2026_426858.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
+| 14/12/2026 10:00 | 49-2026 | [Fourniture et Transport des matériaux de construction pour l'entretien du réseau routier de la DPETL D'ES-Semara.](2026-12-14_49-2026_428324.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT,DU TRANSPORT,DE LA LOGISTIQUE ET DE L'EAU DE SMARA | ES-SEMARA |
+| 14/12/2026 10:00 | 47/2026 | [Achat de matériaux de construction au profit de la cite universitaire sais 1 Fès.](2026-12-14_47-2026_428136.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 14/12/2026 10:00 | 16/2026 | [ACHAT DE CIMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_16-2026_427488.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 11/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_11-2026_427347.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 14/12/2026 10:00 | 46/2026 | [Achat de peinture et produits nécessaires pour peindre les bureaux de la commune d'Idmine](2026-12-14_46-2026_427882.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
+| 14/12/2026 09:30 | 29/2026 | [Achat de produits bruts des carrières.](2026-12-14_29-2026_428501.md) | Commune rurale de ASJEN | OUEZZANE |
 | 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 14/12/2026 09:00 | 42/2026 | [ACHAT DE PEINTURE](2026-12-14_42-2026_429131.md) | Commune territorial TISSINT | TATA |

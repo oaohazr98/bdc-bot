@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 46/2026 | [Extension des réseaux d'électricité pour branchement des locaux commerciaux sis souk TADDART.](2026-12-14_46-2026_427133.md) | Commune rurale de TADDART | GUERCIF |
-| 14/12/2026 11:00 | 14/2026 | [FOURNITURE ET POSE DE TUYAUX EN POLYETHYLENE AUX DOUARS : * RGUIBAT HMIRI * LAMHAFDA RELEVANT LA COMMUNE DE BOUCHANE.](2026-12-14_14-2026_427275.md) | Commune BOUCHANE | REHAMNA |
-| 14/12/2026 12:00 | 59/2026/DRSPSRO | [Travaux de branchement au réseau d’eau potable de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-14_59-2026-DRSPSRO_428900.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 14/12/2026 12:30 | 9/2026 | [Réalisation de borne de fontaine au douar Msarniya commune Gdana – Province de Settat](2026-12-14_9-2026_428597.md) | Commune rurale de GDANA | SETTAT |
-| 14/12/2026 13:00 | 40/2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-14_40-2026_428130.md) | Commune RAS EL AIN | YOUSSOUFIA |
-| 14/12/2026 13:00 | 23/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN](2026-12-14_23-BP-2026_428773.md) | Province de TETOUAN | TETOUAN |
 | 15/12/2026 10:00 | 34/2026/BP/PFG | [Travaux de branchement du réseau d'électricité au siège de Dar Alaman à Bouarfa.](2026-12-15_34-2026-BP-PFG_427003.md) | Province de FIGUIG | MAROC, FIGUIG |
 | 15/12/2026 11:00 | 22/2026 | [Fourniture et pose de conduites de distribution d’eau avec accessoires pour douar Ait Brahim et Chaibate à la commune Me](2026-12-15_22-2026_425543.md) | Commune MEJJI | ESSAOUIRA |
 | 15/12/2026 12:00 | 26/2026 | [FOURNITURE ET POSE D'UN GROOUPE ELECTROPOMPE .](2026-12-15_26-2026_428093.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
@@ -19,10 +13,16 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (11)
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 13:00 | 40/2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-14_40-2026_428130.md) | Commune RAS EL AIN | YOUSSOUFIA |
+| 14/12/2026 13:00 | 23/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN](2026-12-14_23-BP-2026_428773.md) | Province de TETOUAN | TETOUAN |
+| 14/12/2026 12:30 | 9/2026 | [Réalisation de borne de fontaine au douar Msarniya commune Gdana – Province de Settat](2026-12-14_9-2026_428597.md) | Commune rurale de GDANA | SETTAT |
+| 14/12/2026 12:00 | 59/2026/DRSPSRO | [Travaux de branchement au réseau d’eau potable de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-14_59-2026-DRSPSRO_428900.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 14/12/2026 11:00 | 14/2026 | [FOURNITURE ET POSE DE TUYAUX EN POLYETHYLENE AUX DOUARS : * RGUIBAT HMIRI * LAMHAFDA RELEVANT LA COMMUNE DE BOUCHANE.](2026-12-14_14-2026_427275.md) | Commune BOUCHANE | REHAMNA |
+| 14/12/2026 10:00 | 46/2026 | [Extension des réseaux d'électricité pour branchement des locaux commerciaux sis souk TADDART.](2026-12-14_46-2026_427133.md) | Commune rurale de TADDART | GUERCIF |
 | 13/12/2026 12:30 | 56/2026/DRSPSRO | [Travaux de branchement au réseau d’électricité de l’Institut de Formation Professionnelle dans le domaine de la Santé (I](2026-12-13_56-2026-DRSPSRO_428231.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 13/12/2026 12:00 | 52/2026 | [Entretien de l'installation d'eau publique](2026-12-13_52-2026_427079.md) | Commune rurale de OUED MALHA | CHEFCHAOUEN |
 | 13/12/2026 12:00 | 36/2026 | [: ÉQUIPEMENT D'UN FORAGE AU DOUAR TIZGUI CT TAMALOUKT](2026-12-13_36-2026_427856.md) | C.T. TAMALOUKT | TAROUDANNT |

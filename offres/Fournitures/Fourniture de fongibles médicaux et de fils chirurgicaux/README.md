@@ -2,29 +2,29 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 58/2026/CHR-Marr | [ACHAT DE CONSOMMABLES D’ECHOGRAPHIE, DE CARDIOTOCOGRAPHIE ET ECG AU PROFIT DES ETABLISSEMENTS DU CENTRE HOSPITALIER REGI](2026-12-14_58-2026-CHR-Marr_427779.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
-| 14/12/2026 10:30 | HER/22/2026 | [ACHAT DE FONGIBLES MEDICAUX ET IMPLANTS](2026-12-14_HER-22-2026_427896.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 14/12/2026 11:00 | 238/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE DU CHP JERADA](2026-12-14_238-26_428692.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 14/12/2026 12:00 | 56/2026/CHR-Marr | [Achat de fongibles pour les laboratoires des hôpitaux relevant du Centre Hospitalier Régional de Marrakech](2026-12-14_56-2026-CHR-Marr_427338.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
-| 14/12/2026 12:00 | 107/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2026-12-14_107-2026_428713.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-| 14/12/2026 12:00 | 168/2026 | [Achat des Fongibles Médicaux pour l'Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM.](2026-12-14_168-2026_429206.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
-| 14/12/2026 12:05 | 239/26 | [FOURNITURE DE Drain de Jackson Pratt POUR LE BLOC OPERATOIRE](2026-12-14_239-26_428701.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 14/12/2026 13:00 | 240/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE](2026-12-14_240-26_428715.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 14/12/2026 14:00 | 29/2026 | [Achat de la matière d’œuvre et de fourniture de fongibles médicaux et de fils chirurgicaux au profit du Complexe de Form](2026-12-14_29-2026_428006.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 14/12/2026 16:00 | 85/2026 | [Achat de consommable médicaux destiné au District Sanitaire Al Hoceima.](2026-12-14_85-2026_427626.md) | ESPACE - DISTRICT SANITAIRE AL HOCEIMA | AL HOCEIMA |
 | 14/12/2026 18:00 | BCE66/CHPK/2026 | [ACHAT DE FOURNITURES MÉDICALES CONSOMMABLES ET DE FILS CHIRURGICAUX POUR LE CHP EL KELAA DES SRAGHNA.](2026-12-14_BCE66-CHPK-2026_428618.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 15/12/2026 09:00 | 70/2026/INH | [Fourniture de fongibles médicaux afférents au Laboratoire](2026-12-15_70-2026-INH_428745.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (14)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 14:00 | 29/2026 | [Achat de la matière d’œuvre et de fourniture de fongibles médicaux et de fils chirurgicaux au profit du Complexe de Form](2026-12-14_29-2026_428006.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
+| 14/12/2026 13:00 | 240/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE](2026-12-14_240-26_428715.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 14/12/2026 12:05 | 239/26 | [FOURNITURE DE Drain de Jackson Pratt POUR LE BLOC OPERATOIRE](2026-12-14_239-26_428701.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 14/12/2026 12:00 | 56/2026/CHR-Marr | [Achat de fongibles pour les laboratoires des hôpitaux relevant du Centre Hospitalier Régional de Marrakech](2026-12-14_56-2026-CHR-Marr_427338.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
+| 14/12/2026 12:00 | 107/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2026-12-14_107-2026_428713.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 14/12/2026 12:00 | 168/2026 | [Achat des Fongibles Médicaux pour l'Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM.](2026-12-14_168-2026_429206.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
+| 14/12/2026 11:00 | 238/26 | [ACHAT DE CONSOMABLES POUR LE BLOC OPERATOIRE DU CHP JERADA](2026-12-14_238-26_428692.md) | Centre Hospitalier Provincial de Jerada | JERADA |
+| 14/12/2026 10:30 | HER/22/2026 | [ACHAT DE FONGIBLES MEDICAUX ET IMPLANTS](2026-12-14_HER-22-2026_427896.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 14/12/2026 10:00 | 58/2026/CHR-Marr | [ACHAT DE CONSOMMABLES D’ECHOGRAPHIE, DE CARDIOTOCOGRAPHIE ET ECG AU PROFIT DES ETABLISSEMENTS DU CENTRE HOSPITALIER REGI](2026-12-14_58-2026-CHR-Marr_427779.md) | CENTRE HOSPITALIER REGIONAL DE MARRAKECH | MARRAKECH |
 | 14/12/2026 09:00 | 32/2026/CHPT | [Achat de fongibles médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-14_32-2026-CHPT_428833.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 13/12/2026 14:00 | 79/DMSPSJ/2026 | [Achat de consommables médicaux et de fils chirurgicaux destinés au centre dentaire relevant de la DMSPSJ.](2026-12-13_79-DMSPSJ-2026_428399.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PROVINCE JERRADA | JERADA |
 | 13/12/2026 13:00 | 68/26 | [Achat de fongibles médicaux pour DMSPS Rhamna.](2026-12-13_68-26_428340.md) | Délégation Provinciale de RHAMNA | REHAMNA |

@@ -2,18 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:30 | 36/2026 | [Achat des produits d’alimentation pour le personnel du SETL de Rhamna 2ème tranche au titre de l’année 2026](2026-12-14_36-2026_428505.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
-| 14/12/2026 10:00 | 30/2026/AZ | [Fourniture de produits alimentaires pour les agents chargés de l'entretien du réseau routier de la Direction Provinciale](2026-12-14_30-2026-AZ_427832.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
-| 14/12/2026 10:00 | 77/2026 | [Achat et fourniture de bouteilles d’eau minérale pour les tribunaux de la circonscription judiciaire de Casablanca.](2026-12-14_77-2026_428683.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
-| 14/12/2026 10:00 | 46/2026 | [Achat de l’eau minérale pour le personnel de la DPETL de Tan-Tan](2026-12-14_46-2026_428137.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT TRANSPORT ET LOGISTIQUE A TANTAN | TAN-TAN |
-| 14/12/2026 10:00 | 06/2026 | [FOURNITURE DES PRODUITS D’ALIMENTATION POUR LE PERSONNEL SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-14_06-2026_416590.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
-| 14/12/2026 11:00 | 56/2026/HZ | [Produit alimentaire pour le compte de la DPETL d'Al Haouz](2026-12-14_56-2026-HZ_427652.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
-| 14/12/2026 11:00 | 52/2026 | [Achat de produits alimentaires (Fête Manifeste de l’Indépendance, Fête du Travail et les sessions ordinaires et extraord](2026-12-14_52-2026_426768.md) | COMMUNE DE RISLANE | BERKANE |
-| 14/12/2026 11:00 | 28/2026 | [restauration](2026-12-14_28-2026_426647.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 14/12/2026 15:00 | OFP/DRFM/CFSOCIAL/N03/2026 | [Achat de produits alimentaires pour usage humain ; matière d’œuvre destinés à la formation au profit du Complexe de Form](2026-12-14_OFP-DRFM-CFSOCIAL-N03-2026_428098.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 14/12/2026 15:40 | 163/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_163-2026_429426.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 14/12/2026 15:45 | BC/TA52/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1](2026-12-14_BC-TA52-2026_429405.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
+| 14/12/2026 16:45 | BCE/GEP/85/2026 | [Achat de Produits alimentaires pour le fonctionnement de la DPETL de Marrakech (3ème tranche).](2026-12-14_BCE-GEP-85-2026_429479.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
+| 15/12/2026 12:10 | 64/2026 | [Achat de produits et fournitures de pâtisserie et cuisine pour les ateliers éducatifs et professionnels de la formation ](2026-12-15_64-2026_429652.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
+| 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
+| 16/12/2026 12:00 | 165/2026/FSJES/UMI | [ACHAT DE LAIT POUR L'IMPRIMEUR](2026-12-16_165-2026-FSJES-UMI_430040.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
+| 16/12/2026 12:00 | 71/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna.](2026-12-16_71-PLT-2026_429985.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
+| 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
+
+## Clôturés (41)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
 | 14/12/2026 12:00 | 45/CRIMS/2026 | [Achat de produits alimentaires pour usage humains pour le Centre Régional d'Investissement Marrakech - Safi](2026-12-14_45-CRIMS-2026_426546.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH |
 | 14/12/2026 12:00 | 30/DTR/2026 | [l’achat de produits alimentaires destinés aux réceptions organisées par la DTR](2026-12-14_30-DTR-2026_427099.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 14/12/2026 12:00 | CMC-FM46/2026 | [Achat d’épicerie destinés à la formation pour la CMC Fès-Meknès](2026-12-14_CMC-FM46-2026_426673.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
@@ -22,19 +29,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 07MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (VIANDE, VOLAILLE ET POISSON) pour la formation des filières aide cuisinier au sein du Centr](2026-12-14_07MOPLLOUDAYA-BF-2026_427899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 14/12/2026 12:00 | 09/12/fnc/2026 | [besoins alimentaires](2026-12-14_09-12-fnc-2026_428196.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 08MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-14_08MOPLLOUDAYA-BF-2026_427484.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
-| 14/12/2026 15:00 | OFP/DRFM/CFSOCIAL/N03/2026 | [Achat de produits alimentaires pour usage humain ; matière d’œuvre destinés à la formation au profit du Complexe de Form](2026-12-14_OFP-DRFM-CFSOCIAL-N03-2026_428098.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
-| 14/12/2026 15:40 | 163/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_163-2026_429426.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 15:45 | BC/TA52/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1](2026-12-14_BC-TA52-2026_429405.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 14/12/2026 16:45 | BCE/GEP/85/2026 | [Achat de Produits alimentaires pour le fonctionnement de la DPETL de Marrakech (3ème tranche).](2026-12-14_BCE-GEP-85-2026_429479.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
-| 15/12/2026 12:10 | 64/2026 | [Achat de produits et fournitures de pâtisserie et cuisine pour les ateliers éducatifs et professionnels de la formation ](2026-12-15_64-2026_429652.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
-| 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
-| 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
-
-## Clôturés (25)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 14/12/2026 11:00 | 56/2026/HZ | [Produit alimentaire pour le compte de la DPETL d'Al Haouz](2026-12-14_56-2026-HZ_427652.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
+| 14/12/2026 11:00 | 52/2026 | [Achat de produits alimentaires (Fête Manifeste de l’Indépendance, Fête du Travail et les sessions ordinaires et extraord](2026-12-14_52-2026_426768.md) | COMMUNE DE RISLANE | BERKANE |
+| 14/12/2026 11:00 | 28/2026 | [restauration](2026-12-14_28-2026_426647.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 14/12/2026 10:00 | 30/2026/AZ | [Fourniture de produits alimentaires pour les agents chargés de l'entretien du réseau routier de la Direction Provinciale](2026-12-14_30-2026-AZ_427832.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
+| 14/12/2026 10:00 | 77/2026 | [Achat et fourniture de bouteilles d’eau minérale pour les tribunaux de la circonscription judiciaire de Casablanca.](2026-12-14_77-2026_428683.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
+| 14/12/2026 10:00 | 46/2026 | [Achat de l’eau minérale pour le personnel de la DPETL de Tan-Tan](2026-12-14_46-2026_428137.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT TRANSPORT ET LOGISTIQUE A TANTAN | TAN-TAN |
+| 14/12/2026 10:00 | 06/2026 | [FOURNITURE DES PRODUITS D’ALIMENTATION POUR LE PERSONNEL SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-14_06-2026_416590.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
+| 14/12/2026 09:30 | 36/2026 | [Achat des produits d’alimentation pour le personnel du SETL de Rhamna 2ème tranche au titre de l’année 2026](2026-12-14_36-2026_428505.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
 | 14/12/2026 09:00 | 162/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR USAGE HUMAIN](2026-12-14_162-2026-BG_428165.md) | GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA | FAHS-ANJRA |
 | 14/12/2026 09:00 | 70/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-14_70-PLT-2026_429207.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 13/12/2026 17:10 | BC/TA42/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1.](2026-12-13_BC-TA42-2026_428908.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |

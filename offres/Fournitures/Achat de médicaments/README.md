@@ -2,10 +2,26 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 15:50 | 59/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-14_59-2026_429434.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
+| 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
+| 15/12/2026 08:45 | 40/2026/ITAT/BA | [Achat de produit et médicament vétérinaire pour les animaux de la ferme d'application](2026-12-15_40-2026-ITAT-BA_429095.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
+| 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
+| 15/12/2026 16:30 | 15/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l’Institut des Techniciens Spécialisées en Agriculture d’Er-Rachidia.](2026-12-15_15-2026-ITSAE_429692.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 18:05 | 02/2026/DRFM | [Achat de médicaments au profit des détenus des établissements pénitentiaires relevant de la Direction Régionale de Fès M](2026-12-15_02-2026-DRFM_429764.md) | DIRECTION REGIONALE AUPRES DE LA DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION FES-MEKNES | FES |
+| 16/12/2026 12:00 | 55/2026/INSEA | [Achat de médicaments pour le besoin des étudiants de l’Institut National de Statistique et d’Economie Appliquée.](2026-12-16_55-2026-INSEA_428869.md) | INSTITUT NATIONAL DE STATISTIQUE ET D'ECONOMIE APPLIQUEE | RABAT |
+| 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
+
+## Clôturés (43)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 14/12/2026 13:00 | 48/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-14_48-2026_428408.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 14/12/2026 12:00 | 49/2026/CHRG | [Achat des médicaments au profit du CHR Guelmim.](2026-12-14_49-2026-CHRG_428867.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
+| 14/12/2026 12:00 | 33/2026/CHPESS | [l’Achat de Médicaments pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’Essaouira)](2026-12-14_33-2026-CHPESS_428152.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 14/12/2026 10:00 | 104/2026 | [Achat de produits pharmaceutiques au profit de la polyclinique CNSS KENITRA](2026-12-14_104-2026_427042.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 14/12/2026 10:00 | 69/2026 | [Achat de METRONIDAZOL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_69-2026_428554.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 10:00 | 68/2026 | [Achat de PHENOBARBITAL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_68-2026_428546.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
@@ -18,21 +34,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 72/2026 | [Achat de SODIUM CHLORURE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_72-2026_428763.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 10:00 | 67/2026 | [Achat de METHYLPREDNISOLONE injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_67-2026_428540.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 10:00 | 73/2026 | [Achat de PHLOROGLUCINOL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_73-2026_428769.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 14/12/2026 12:00 | 49/2026/CHRG | [Achat des médicaments au profit du CHR Guelmim.](2026-12-14_49-2026-CHRG_428867.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
-| 14/12/2026 12:00 | 33/2026/CHPESS | [l’Achat de Médicaments pour Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’Essaouira)](2026-12-14_33-2026-CHPESS_428152.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 14/12/2026 13:00 | 48/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-14_48-2026_428408.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 14/12/2026 15:50 | 59/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-14_59-2026_429434.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
-| 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
-| 15/12/2026 08:45 | 40/2026/ITAT/BA | [Achat de produit et médicament vétérinaire pour les animaux de la ferme d'application](2026-12-15_40-2026-ITAT-BA_429095.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
-| 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
-| 15/12/2026 16:30 | 15/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l’Institut des Techniciens Spécialisées en Agriculture d’Er-Rachidia.](2026-12-15_15-2026-ITSAE_429692.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
-| 15/12/2026 18:05 | 02/2026/DRFM | [Achat de médicaments au profit des détenus des établissements pénitentiaires relevant de la Direction Régionale de Fès M](2026-12-15_02-2026-DRFM_429764.md) | DIRECTION REGIONALE AUPRES DE LA DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION FES-MEKNES | FES |
-| 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
-
-## Clôturés (28)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 09:00 | 124/2026/PSSINARA | [Achat de médicaments au profit de la Polyclinique CNSS INARA](2026-12-14_124-2026-PSSINARA_428610.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 14/12/2026 08:00 | 04-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_04-2026DRSM_429141.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
 | 14/12/2026 07:00 | 03-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_03-2026DRSM_429101.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |

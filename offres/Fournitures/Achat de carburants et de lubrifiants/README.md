@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 10:00 | 44/ISPM/2026 | [Achat de gasoil et lubrifiants pour le navire-école ARRACHID III](2026-12-14_44-ISPM-2026_391140.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 10:00 | 06/DBM/INDH/2026 | [Achat du carburant destiné aux véhicules mobilisés pour le transport des comités provinciaux et cadres techniques et org](2026-12-14_06-DBM-INDH-2026_427892.md) | GOUVERNEUR DE TAOURIRTE | TAOURIRT |
-| 14/12/2026 10:30 | 25/2026 | [ACHAT DE CARBURANTS AU PROFIT DU COMMUNE KHOUZAMA](2026-12-14_25-2026_428344.md) | Commune rurale de KHOUZAMA | OUARZAZATE |
-| 14/12/2026 11:00 | 71/2026 | [Achat de carburant pour le fonctionnement du Parc Auto de la Province de Taroudannt](2026-12-14_71-2026_426955.md) | GOUVERNEUR DE LA PROVINCE DE TAROUDANNT | TAROUDANNT |
-| 14/12/2026 12:00 | 57/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-14_57-2026-DRKK_425819.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
-| 14/12/2026 12:00 | 36/2026 | [Achat de carburant pour les moteurs de la salle de contrôle machine de L’ISEM.](2026-12-14_36-2026_427610.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ETUDES MARITIMES CASABLANCA | CASABLANCA |
-| 14/12/2026 12:00 | 44/2026 | [ACHAT DE CARBURANT](2026-12-14_44-2026_428690.md) | Commune LAATAMNA | BERKANE |
-| 14/12/2026 12:00 | BC122/2026/PN/PT | [Achat de carburant pour les véhicules de la délégation de la promotion nationale Province de Taza.](2026-12-14_BC122-2026-PN-PT_428646.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
-| 14/12/2026 12:10 | 29-2026 | [ACHAT DE CARBURANTS ET LUBRIFIANTS](2026-12-14_29-2026_427502.md) | Commune LABKHATI | SAFI |
 | 15/12/2026 08:30 | 76/2026 | [Achat de carburant.](2026-12-15_76-2026_429212.md) | Commune de BOUMIA | MIDELT |
 | 15/12/2026 11:00 | 31/2026 | [Achat Du Gasoil De Bonne Qualité](2026-12-15_31-2026_425831.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 15/12/2026 11:00 | 71/CTAMRI/2026 | [Achat de carburant et lubrifiant pour le fonctionnement du parc auto de la commune Tamri](2026-12-15_71-CTAMRI-2026_425193.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
@@ -22,13 +13,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
 | 15/12/2026 13:30 | 38/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-15_38-TA-BC-2026_429684.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
+| 16/12/2026 12:00 | 26/2026 | [ACHAT DE CARBURANTS](2026-12-16_26-2026_430038.md) | Commune territorial TIGZMERTE | TATA |
+| 16/12/2026 12:30 | 30/2026 | [Achat de Carburant et Lubrifiant](2026-12-16_30-2026_429889.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
+| 16/12/2026 13:30 | 12/2026 | [ACHAT DE CARBURANT ET LUBRIFIANTS POUR MATÉRIEL ROULANT POUR LE COMPTE DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHI](2026-12-16_12-2026_429943.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, TINGHIR, ZAGORA |
 | 16/12/2026 16:00 | 80/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-16_80-2026_429723.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
-## Clôturés (16)
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 12:10 | 29-2026 | [ACHAT DE CARBURANTS ET LUBRIFIANTS](2026-12-14_29-2026_427502.md) | Commune LABKHATI | SAFI |
+| 14/12/2026 12:00 | 57/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-14_57-2026-DRKK_425819.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
+| 14/12/2026 12:00 | 36/2026 | [Achat de carburant pour les moteurs de la salle de contrôle machine de L’ISEM.](2026-12-14_36-2026_427610.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ETUDES MARITIMES CASABLANCA | CASABLANCA |
+| 14/12/2026 12:00 | 44/2026 | [ACHAT DE CARBURANT](2026-12-14_44-2026_428690.md) | Commune LAATAMNA | BERKANE |
+| 14/12/2026 12:00 | BC122/2026/PN/PT | [Achat de carburant pour les véhicules de la délégation de la promotion nationale Province de Taza.](2026-12-14_BC122-2026-PN-PT_428646.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
+| 14/12/2026 11:00 | 71/2026 | [Achat de carburant pour le fonctionnement du Parc Auto de la Province de Taroudannt](2026-12-14_71-2026_426955.md) | GOUVERNEUR DE LA PROVINCE DE TAROUDANNT | TAROUDANNT |
+| 14/12/2026 10:30 | 25/2026 | [ACHAT DE CARBURANTS AU PROFIT DU COMMUNE KHOUZAMA](2026-12-14_25-2026_428344.md) | Commune rurale de KHOUZAMA | OUARZAZATE |
+| 14/12/2026 10:00 | 44/ISPM/2026 | [Achat de gasoil et lubrifiants pour le navire-école ARRACHID III](2026-12-14_44-ISPM-2026_391140.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
+| 14/12/2026 10:00 | 06/DBM/INDH/2026 | [Achat du carburant destiné aux véhicules mobilisés pour le transport des comités provinciaux et cadres techniques et org](2026-12-14_06-DBM-INDH-2026_427892.md) | GOUVERNEUR DE TAOURIRTE | TAOURIRT |
 | 14/12/2026 09:00 | 27/2026/CO/PAZ | [ACHAT DE GASOIL.](2026-12-14_27-2026-CO-PAZ_426929.md) | Commune rurale de OUAOULA | AZILAL |
 | 14/12/2026 09:00 | 76/2026/DRSPS-DT | [ACHAT DE GASOIL ET DE LIQUIDE DE REFROIDISSEMENT POUR LES BESOINS DE FONCTIONNEMENT DU GROUPE ÉLECTROGÈNE AU NIVEAU DE L](2026-12-14_76-2026-DRSPS-DT_428263.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 08:30 | 26/PMMP/21/BIS | [Achat de Carburant et lubrifiants au profit de la commune sidi boubker. (Les échantillons doivent être déposés au siège ](2026-12-14_26-PMMP-21-BIS_412803.md) | Commune SIDI BOUBKER | REHAMNA |
