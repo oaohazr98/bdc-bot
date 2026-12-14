@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (79)
+## ⏳ En cours (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 18:30 | 46/2026 | [La préparation et la distribution des repas aux malades et au personnel de garde du Centre Hospitalier Régional Oued Edd](2026-12-14_46-2026_429502.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
-| 14/12/2026 19:00 | 26/2026 | [Prestation de Restauration collective destinée au programme ASSASE aux seins des établissements de la jeunesse relevant ](2026-12-14_26-2026_429516.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
-| 14/12/2026 21:00 | 46/CRO-DOE/2026 | [La réalisation des prestations de restauration et de réception en l'honneur des participants et invités aux colloques sc](2026-12-14_46-CRO-DOE-2026_429559.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
-| 14/12/2026 21:00 | 26/2026 | [Prestation de réception à l'occasion de la célébration de la cérémonie de mémoire d’inauguration de l’école Royale Fores](2026-12-14_26-2026_429549.md) | DIRECTEUR DE L'INSTITUT ROYAL DES TECHNICIENS SPECIALISES DES EAUX ET FORETS DE SALE | SALE |
 | 14/12/2026 22:00 | 50/CRO-DOE/2026 | [Prestations de services relatives à l'hébergement, la restauration des participants aux colloques scientifiques organisé](2026-12-14_50-CRO-DOE-2026_429582.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 22:00 | 49/CRO-DOE/2026 | [La réalisation des prestations de réception en l'honneur des encadrants et participant aux actions sociales organiser pa](2026-12-14_49-CRO-DOE-2026_429576.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 23:00 | 71/2026 | [Prestation de restauration collective pour L’organisation de la formation ASAS aux profits des 10 maisons de jeunes rele](2026-12-14_71-2026_429532.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
@@ -48,6 +44,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 14/2026 | [FRAIS DE RESTAURATION](2026-12-16_14-2026_429895.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 13/2026 | [frais d'hébergements de restauration et de réception](2026-12-16_13-2026_429884.md) | Commune rurale de OULAD BOUBKER | DRIOUCH |
 | 16/12/2026 12:00 | 42-2026 | [Realisation des prestations de restauration collective au profit des beneficiaires du Programme de formation ASSAS et l ](2026-12-16_42-2026_429835.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
+| 16/12/2026 12:00 | 46/2026 | [Préparation et fourniture de repas pour les agents de l’entretien routier de la DPETL de Tiznit.](2026-12-16_46-2026_425521.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TIZNIT | TIZNIT |
 | 16/12/2026 12:15 | 69/2026/ENAAGADIR | [Frais d’hébergement relatifs à la participation à une réunion organisée à Rabat et à une cérémonie organisée à Casablanc](2026-12-16_69-2026-ENAAGADIR_430042.md) | ECOLE NATIONALE D'ARCHITECTURE D'AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 12:30 | 26/2026/BC/CTN | [restauration à l'occasion des fêtes nationales et réception des invités de la commune, année 2026](2026-12-16_26-2026-BC-CTN_429868.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 16/12/2026 13:00 | 67/FLB/2026 | [Prestation d'hébergement de 3 nuitées pour 3 personnes (3 chambres singles) en demi-pension pour une conférence de group](2026-12-16_67-FLB-2026_430123.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
@@ -58,6 +55,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:30 | 18/2026 | [Prestations de réception et de restauration au profit des invités de laboratoire LARGESS de la FEG d'El Jadida, à l’occa](2026-12-16_18-2026_430086.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 16/12/2026 14:00 | 14/12/fnc/2026 | [frais de Réception pour le personnel de l’ENSAA 2026 à l’occasion de la fin du 1er semestre.](2026-12-16_14-12-fnc-2026_429837.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 14:00 | BC/TE/40/2026 | [RESTAURATION DES CADRES EN MISSION RELEVANT DE LA DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQU](2026-12-16_BC-TE-40-2026_430220.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
+| 16/12/2026 14:00 | 69/ESTC/2026 | [Prestation de restauration et réception à l'occasion de Symposium du Laboratoire PRISME , prévu le 17 et 18 décembre 202](2026-12-16_69-ESTC-2026_429653.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 16/12/2026 14:10 | BC/45/2026 | [Hébergement et restauration au profit des invités à l'occasion de le 6 ème édition de festival du théâtre amazigh à la c](2026-12-16_BC-45-2026_430285.md) | COMMUNE DE TINGHIR | TINGHIR |
 | 16/12/2026 14:30 | 48/DRETLFM/2026 | [Frais de restauration au profit du personnel relevant de la DRETL Fès Meknès.](2026-12-16_48-DRETLFM-2026_430336.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
 | 16/12/2026 14:30 | 27/INV/2026 | [prestation de restauration des invites et des participants à des réunions, formations, séminaires organisés par la direc](2026-12-16_27-INV-2026_430282.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MDIQ-FNIDEQ | MDIQ-FNIDEQ |
@@ -68,6 +66,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 03/12/FNC/2026 | [Frais de réception et restauration dans la Faculté de Médecine et de Pharmacie- Laayoune](2026-12-16_03-12-FNC-2026_430384.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 16/12/2026 15:00 | 70/flb/2026 | [Prestation d'hébergement de 3 nuitées pour 2 personnes (2 chambres singles) en demi-pension pour une conférence de group](2026-12-16_70-flb-2026_430339.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 16/12/2026 15:00 | 106/26 | [Hébergement à l'occasion d' une soutenance sous le théme"فعالية الأنشطة الموسيقية القائمة على الدعامات و الموارد الرقمية](2026-12-16_106-26_430130.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
+| 16/12/2026 15:00 | 11/2026 | [PRESTATION DE RECEPTIONS COLLECTIF DES ASSOCIATIONS BENEFICIAIRES DE FORMATION A LA MAISON DES JEUNES AL MASSIRA JERADA.](2026-12-16_11-2026_430412.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
+| 16/12/2026 15:00 | 75/2026 | [Prestations de restauration au profit des bénéficiaires du programme relative à l’animation des établissements de la jeu](2026-12-16_75-2026_430204.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 16/12/2026 15:30 | 37/MDD/2026 | [Prestation d’hébergement et de restauration au profit des participants aux réceptions organisées par la direction provin](2026-12-16_37-MDD-2026_430488.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE OUARZAZATE | OUARZAZATE |
 | 16/12/2026 15:30 | 45/2026ESTN | [Frais de restauration dans le cadre de l’organisation d’un séminaire.](2026-12-16_45-2026ESTN_430292.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 16/12/2026 15:30 | 24/2026 | [PRESTATION D'HÉBERGEMENT AU PROFIT DE LA COMMUNE AMMELNE](2026-12-16_24-2026_430240.md) | Commune rurale de AMMELNE | TIZNIT |
@@ -79,17 +79,26 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:15 | 28/2026 | [Prestation de restauration des malades, personnel de garde et médecins internes de l’hôpital relevant du district sanita](2026-12-16_28-2026_430615.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 16/12/2026 16:15 | 14/2026 | [Prestations de la restauration collective des bénéficiaires des sessions des formations (Programme national de renforcem](2026-12-16_14-2026_430586.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS TAROUDANT | TAROUDANNT |
 | 16/12/2026 16:30 | 27/FNC/2026 | [Réception et restauration lors des formations et événements organisés par l'ESTO (concours, congrès, formations, séminai](2026-12-16_27-FNC-2026_430610.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 16/12/2026 17:10 | 100/12/FNC/2026 | [Prestations d’hébergements](2026-12-16_100-12-FNC-2026_430682.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 16/12/2026 17:45 | 04/12/FNC/2026 | [Frais de réception à l’occasion du FORUM ENSIASD-Entreprise prévu le 18/12/2026 à l’ENSIASD Taroudant](2026-12-16_04-12-FNC-2026_430726.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 16/12/2026 18:00 | 15/2026/FLLAN | [Prestations de restauration à l’occasion de : ندوة وطنية: الوحي وتشكيل الوعي بالواقع: في مواجهة أسئلة العصر](2026-12-16_15-2026-FLLAN_430700.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
 | 17/12/2026 09:00 | 50/DRANEF.O/2026 | [Hébergement, restauration et frais de réception au profit du personnel relevant de la Direction Provincial de l’Agence N](2026-12-17_50-DRANEF-O-2026_429766.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 09:00 | 51/DRANEF.O/2026 | [Frais de séminaire au profit du personnel relevant de la Direction Provincial de l’Agence Nationale des Eaux et Forêts d](2026-12-17_51-DRANEF-O-2026_429770.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 10:00 | 45.2026 | [FRAIS D'HEBERGEMENT RESTAURATION ET DE RECEPTION.](2026-12-17_45-2026_430197.md) | Commune de TANGARFA | SIDI IFNI |
+| 17/12/2026 10:00 | 49-2026 | [prestations de réception; restauration et d’hébergement du personnel et des invitées pour l'organisation de séminaire, e](2026-12-17_49-2026_430715.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 17/12/2026 11:00 | 28/2026-BC-AUAH | [Réception et restauration au profit de l’Agence Urbaine d’Al Hoceima](2026-12-17_28-2026-BC-AUAH_430347.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 17/12/2026 12:00 | 51/ESEFO/2026 | [ORGANISATION DE TROIS (03) EVENEMENTS (avec prise en charge globale, logistique, technique, restauration, sécurité et co](2026-12-17_51-ESEFO-2026_430596.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
+| 17/12/2026 14:30 | 11/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIT DU GROUPEMENT ASSAHEL](2026-12-17_11-2026_430751.md) | GROUPEMENT DES COMMUNE LOCALS ASSAHEL | CHEFCHAOUEN |
 | 19/12/2026 12:00 | FEG89/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat](2026-12-19_FEG89-2026_430027.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 
-## Clôturés (173)
+## Clôturés (177)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 21:00 | 46/CRO-DOE/2026 | [La réalisation des prestations de restauration et de réception en l'honneur des participants et invités aux colloques sc](2026-12-14_46-CRO-DOE-2026_429559.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 21:00 | 26/2026 | [Prestation de réception à l'occasion de la célébration de la cérémonie de mémoire d’inauguration de l’école Royale Fores](2026-12-14_26-2026_429549.md) | DIRECTEUR DE L'INSTITUT ROYAL DES TECHNICIENS SPECIALISES DES EAUX ET FORETS DE SALE | SALE |
+| 14/12/2026 19:00 | 26/2026 | [Prestation de Restauration collective destinée au programme ASSASE aux seins des établissements de la jeunesse relevant ](2026-12-14_26-2026_429516.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
+| 14/12/2026 18:30 | 46/2026 | [La préparation et la distribution des repas aux malades et au personnel de garde du Centre Hospitalier Régional Oued Edd](2026-12-14_46-2026_429502.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:40 | 50/2026 | [Réalisation des prestations de restauration collective au profit des nouvelles arrivées au centre de protection de l’enf](2026-12-14_50-2026_429495.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 14/12/2026 17:00 | AABC/32/2026/IF | [Restauration au profit du personnel relevant de la DPETL d’Ifrane.](2026-12-14_AABC-32-2026-IF_429480.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 14/12/2026 16:10 | consultation109/2026 | [TABLES DEJEUNER ET PAUSE CAFE DEPARTEMENT DE LA GEOGRAPHIE](2026-12-14_consultation109-2026_429460.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
@@ -186,7 +195,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 169/2026 | [Frais de restauration des jurys dans le cadre du concours de recrutement des maîtres de conférences le 14/12/2026 à la F](2026-12-13_169-2026_427969.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 12/12/2026 22:45 | 08/DPDJY/2026 | [COMPLÉMENT DE RESTAURATION COLLECTIVE POUR L’ORGANISATION DE LA FORMATION « ADMINISTRATION ASSOCIATIVE » AUX PROFITS DES](2026-12-12_08-DPDJY-2026_427842.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 12/12/2026 20:00 | 112-2026-BG | [FRAIS DE RECEPTION POUR L’ORGANISATION DE SESSIONS DE FORMATION CONTINUE AU PROFIT DU PERSONNEL DE LA PROVINCE DE CHEFCH](2026-12-12_112-2026-BG_427689.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 12/12/2026 18:30 | 98/FSTM/2026 | [Restauration dans le cadre de l’organisation de séminaires dans le cadre du Projet STELLAR (VLIR-UOS) 1ère tranche](2026-12-12_98-FSTM-2026_427736.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 12/12/2026 18:00 | 17/2026 | [Prestations de restauration collective destinée au programme de formation ASSASS et l’Administration Associative au sein](2026-12-12_17-2026_427678.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SETTAT | SETTAT |
-| 12/12/2026 17:30 | 80/2026 | [Prestation de Restauration des participants aux divers séminaires organisés au niveau de la Délégation du Ministère de l](2026-12-12_80-2026_427720.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 12/12/2026 17:00 | 46/2026 | [Réalisation des prestations de restauration collective au profit des nouvelles arrivées au centre de protection de l’enf](2026-12-12_46-2026_427687.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |

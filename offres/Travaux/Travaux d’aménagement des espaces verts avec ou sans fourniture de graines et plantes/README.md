@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:15 | 22/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’Assa Zag](2026-12-16_22-2026-DPA-AZ_429990.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
 | 16/12/2026 13:30 | 29/BC-BG2/2026 | [Travaux d’aménagement des espaces verts pour le compte de la province de Guelmim](2026-12-16_29-BC-BG2-2026_430120.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
 | 16/12/2026 13:45 | 48/2026 | [Travaux d'aménagement des espaces vert de la CUT](2026-12-16_48-2026_430215.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 16/12/2026 15:00 | 64/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-16_64-BG-PSS-2026_430370.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
 ## Clôturés (29)

@@ -2,12 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 15/12/2026 09:00 | 115/2026 | [Achat manche pour bistouri électrique autoclavable pour le centre hospitalier provincial de khénifra](2026-12-15_115-2026_428233.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 | 16/12/2026 13:00 | 49/2026/CHPESS | [l’Achat de pièces de rechanges pour équipement médicaux techniques du Centre Hospitalier Provincial d'Essaouira (Hôpital](2026-12-16_49-2026-CHPESS_430075.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 18/12/2026 14:00 | 77/2026/SAD/GSTTTA | [L’achat des accessoires et pièces de rechange des moniteurs DRAGER VISTA 120S et respirateurs de réanimation DRAGER EVIT](2026-12-18_77-2026-SAD-GSTTTA_430739.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 18/12/2026 14:00 | 78/2026/SAD/GSTTTA | [Acquisition des batteries des respirateurs de réanimation MAQUET SERVO-N et SERVO-U destinés aux services de réanimation](2026-12-18_78-2026-SAD-GSTTTA_430725.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (11)
 

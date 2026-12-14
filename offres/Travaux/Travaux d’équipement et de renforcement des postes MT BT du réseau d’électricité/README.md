@@ -2,12 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 16/12/2026 15:00 | 132/2026 | [Fourniture pose et installation d'un réseau de panneaux solaires LED](2026-12-16_132-2026_428371.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 16/12/2026 17:00 | 100/DMSPSD/2026 | [Travaux de branchement d’électricité -raccordement à 22 KV du dispensaire rural BM ZIANE — TSAFT relevant de la Délégati](2026-12-16_100-DMSPSD-2026_430663.md) | Délégation Provinciale de Driouch | DRIOUCH |
 
 ## Clôturés (6)
 

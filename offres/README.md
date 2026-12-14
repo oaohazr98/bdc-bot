@@ -1,53 +1,54 @@
 # Bons de commande par domaine
 
-Mis à jour le 14/12/2026 à 18:27. **1471** avis en cours.
+Mis à jour le 14/12/2026 à 21:46. **1668** avis en cours.
 
-## 🛒 Fournitures (958 en cours)
+## 🛒 Fournitures (1100 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **166** | 659 |
-| [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **113** | 357 |
-| [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **90** | 330 |
-| [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **69** | 253 |
-| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **53** | 175 |
-| [Fournitures et produits d’entretien et de nettoyage](Fournitures/Fournitures%20et%20produits%20d%E2%80%99entretien%20et%20de%20nettoyage/README.md) | **46** | 159 |
-| [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **33** | 127 |
-| [Achat de matériel audiovisuel, sonore et de mise en lumière](Fournitures/Achat%20de%20mat%C3%A9riel%20audiovisuel%2C%20sonore%20et%20de%20mise%20en%20lumi%C3%A8re/README.md) | **25** | 106 |
-| [Achat d’habillement](Fournitures/Achat%20d%E2%80%99habillement/README.md) | **25** | 90 |
-| [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en](Fournitures/Achat%20de%20cartables%2C%20de%20livres%2C%20de%20manuels%2C%20et%20de%20fournitures%20scolaires%20et%20de%20mat%C3%A9riel%20d%E2%80%99en/README.md) | **23** | 57 |
-| [Achat de matériaux de construction](Fournitures/Achat%20de%20mat%C3%A9riaux%20de%20construction/README.md) | **22** | 99 |
+| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **205** | 700 |
+| [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **120** | 372 |
+| [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **104** | 344 |
+| [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **81** | 265 |
+| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **63** | 187 |
+| [Fournitures et produits d’entretien et de nettoyage](Fournitures/Fournitures%20et%20produits%20d%E2%80%99entretien%20et%20de%20nettoyage/README.md) | **44** | 159 |
+| [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **36** | 130 |
+| [Achat de matériel audiovisuel, sonore et de mise en lumière](Fournitures/Achat%20de%20mat%C3%A9riel%20audiovisuel%2C%20sonore%20et%20de%20mise%20en%20lumi%C3%A8re/README.md) | **29** | 113 |
+| [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en](Fournitures/Achat%20de%20cartables%2C%20de%20livres%2C%20de%20manuels%2C%20et%20de%20fournitures%20scolaires%20et%20de%20mat%C3%A9riel%20d%E2%80%99en/README.md) | **28** | 64 |
+| [Achat de matériaux de construction](Fournitures/Achat%20de%20mat%C3%A9riaux%20de%20construction/README.md) | **27** | 104 |
+| [Achat de badges, de médailles, d’effigies, de fanions, de drapeaux et de portraits](Fournitures/Achat%20de%20badges%2C%20de%20m%C3%A9dailles%2C%20d%E2%80%99effigies%2C%20de%20fanions%2C%20de%20drapeaux%20et%20de%20portraits/README.md) | **24** | 71 |
+| [Achat de carburants et de lubrifiants](Fournitures/Achat%20de%20carburants%20et%20de%20lubrifiants/README.md) | **24** | 49 |
+| [Achat d’habillement](Fournitures/Achat%20d%E2%80%99habillement/README.md) | **24** | 92 |
+| [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **22** | 39 |
 | [Achat de matériel d’éclairage public](Fournitures/Achat%20de%20mat%C3%A9riel%20d%E2%80%99%C3%A9clairage%20public/README.md) | **22** | 65 |
-| [Achat de badges, de médailles, d’effigies, de fanions, de drapeaux et de portraits](Fournitures/Achat%20de%20badges%2C%20de%20m%C3%A9dailles%2C%20d%E2%80%99effigies%2C%20de%20fanions%2C%20de%20drapeaux%20et%20de%20portraits/README.md) | **21** | 68 |
-| [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **21** | 38 |
-| [Achat de pièces de rechange pour matériel technique et informatique](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **19** | 63 |
-| [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab](Fournitures/Achat%20de%20produits%20pharmaceutiques%20non-m%C3%A9dicamenteux%2C%20de%20gaz%20m%C3%A9dicaux%20et%20de%20r%C3%A9actifs%20de%20lab/README.md) | **17** | 51 |
-| [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **17** | 56 |
-| [Achat de carburants et de lubrifiants](Fournitures/Achat%20de%20carburants%20et%20de%20lubrifiants/README.md) | **16** | 41 |
-| [Achat de médicaments](Fournitures/Achat%20de%20m%C3%A9dicaments/README.md) | **15** | 60 |
-| [Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de](Fournitures/Achat%20de%20mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20de/README.md) | **13** | 36 |
-| [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **12** | 54 |
-| [Achat de papeteries et d’imprimés](Fournitures/Achat%20de%20papeteries%20et%20d%E2%80%99imprim%C3%A9s/README.md) | **11** | 55 |
-| [Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20diagnostic%2C%20de%20recherche%2C%20de%20d%C3%A9tection%2C%20de%20signalisation%20de%20d%C3%A9faut%20et/README.md) | **10** | 25 |
-| [Achat de produits d’impression, de reproduction et de photographie](Fournitures/Achat%20de%20produits%20d%E2%80%99impression%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **10** | 44 |
-| [Achat de matières premières pour laboratoire et enseignement](Fournitures/Achat%20de%20mati%C3%A8res%20premi%C3%A8res%20pour%20laboratoire%20et%20enseignement/README.md) | **9** | 22 |
-| [Achat de produits alimentaires pour usage humain](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20humain/README.md) | **9** | 54 |
-| [Fourniture de verrerie, petit matériel et outillage de laboratoire](Fournitures/Fourniture%20de%20verrerie%2C%20petit%20mat%C3%A9riel%20et%20outillage%20de%20laboratoire/README.md) | **9** | 41 |
-| [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs](Fournitures/Fourniture%20d%E2%80%99engrais%2C%20de%20graines%2C%20de%20plantes%2C%20de%20plants%20et%20de%20portoirs/README.md) | **8** | 30 |
+| [Achat de pièces de rechange pour matériel technique et informatique](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **21** | 66 |
+| [Achat de médicaments](Fournitures/Achat%20de%20m%C3%A9dicaments/README.md) | **20** | 65 |
+| [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **20** | 62 |
+| [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab](Fournitures/Achat%20de%20produits%20pharmaceutiques%20non-m%C3%A9dicamenteux%2C%20de%20gaz%20m%C3%A9dicaux%20et%20de%20r%C3%A9actifs%20de%20lab/README.md) | **18** | 52 |
+| [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **17** | 59 |
+| [Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de](Fournitures/Achat%20de%20mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20de/README.md) | **16** | 40 |
+| [Achat de produits alimentaires pour usage humain](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20humain/README.md) | **14** | 59 |
+| [Fourniture de verrerie, petit matériel et outillage de laboratoire](Fournitures/Fourniture%20de%20verrerie%2C%20petit%20mat%C3%A9riel%20et%20outillage%20de%20laboratoire/README.md) | **12** | 44 |
+| [Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20diagnostic%2C%20de%20recherche%2C%20de%20d%C3%A9tection%2C%20de%20signalisation%20de%20d%C3%A9faut%20et/README.md) | **11** | 26 |
+| [Achat de produits d’impression, de reproduction et de photographie](Fournitures/Achat%20de%20produits%20d%E2%80%99impression%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **11** | 45 |
+| [Achat de matières premières pour laboratoire et enseignement](Fournitures/Achat%20de%20mati%C3%A8res%20premi%C3%A8res%20pour%20laboratoire%20et%20enseignement/README.md) | **10** | 23 |
+| [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs](Fournitures/Fourniture%20d%E2%80%99engrais%2C%20de%20graines%2C%20de%20plantes%2C%20de%20plants%20et%20de%20portoirs/README.md) | **9** | 31 |
+| [Achat de papeteries et d’imprimés](Fournitures/Achat%20de%20papeteries%20et%20d%E2%80%99imprim%C3%A9s/README.md) | **8** | 55 |
+| [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **8** | 33 |
 | [Achat de pièces de rechange et pneumatiques pour véhicules et engins](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20et%20pneumatiques%20pour%20v%C3%A9hicules%20et%20engins/README.md) | **7** | 23 |
-| [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **7** | 32 |
 | [Fourniture de l’instrumentation médicotechnique](Fournitures/Fourniture%20de%20l%E2%80%99instrumentation%20m%C3%A9dicotechnique/README.md) | **7** | 20 |
-| [Achat de matériel de sécurité et de lutte contre l’incendie](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20s%C3%A9curit%C3%A9%20et%20de%20lutte%20contre%20l%E2%80%99incendie/README.md) | **4** | 18 |
+| [Achat de pièces de rechange pour les équipements médicotechniques](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20les%20%C3%A9quipements%20m%C3%A9dicotechniques/README.md) | **4** | 15 |
 | [Fourniture de combustibles et de produits de chauffage](Fournitures/Fourniture%20de%20combustibles%20et%20de%20produits%20de%20chauffage/README.md) | **4** | 21 |
+| [Achat de matériel de sécurité et de lutte contre l’incendie](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20s%C3%A9curit%C3%A9%20et%20de%20lutte%20contre%20l%E2%80%99incendie/README.md) | **3** | 18 |
+| [Achat de mobilier, d’enseignement, de laboratoire et d’exposition](Fournitures/Achat%20de%20mobilier%2C%20d%E2%80%99enseignement%2C%20de%20laboratoire%20et%20d%E2%80%99exposition/README.md) | **3** | 10 |
+| [Fourniture de films et de produits radiologiques](Fournitures/Fourniture%20de%20films%20et%20de%20produits%20radiologiques/README.md) | **3** | 9 |
 | [Fournitures électriques (ONDA)](Fournitures/Fournitures%20%C3%A9lectriques%20%28ONDA%29/README.md) | **3** | 3 |
-| [Achat de mobilier, d’enseignement, de laboratoire et d’exposition](Fournitures/Achat%20de%20mobilier%2C%20d%E2%80%99enseignement%2C%20de%20laboratoire%20et%20d%E2%80%99exposition/README.md) | **2** | 9 |
-| [Achat de pièces de rechange pour les équipements médicotechniques](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20les%20%C3%A9quipements%20m%C3%A9dicotechniques/README.md) | **2** | 13 |
+| [Achat de matières premières pour le textile, le cuir, la reliure des documents et autres](Fournitures/Achat%20de%20mati%C3%A8res%20premi%C3%A8res%20pour%20le%20textile%2C%20le%20cuir%2C%20la%20reliure%20des%20documents%20et%20autres/README.md) | **2** | 16 |
 | [Achat d’animaux](Fournitures/Achat%20d%E2%80%99animaux/README.md) | **2** | 6 |
 | [Achat d’articles de correction de la vue et articles pour personnes à besoins spécifiques](Fournitures/Achat%20d%E2%80%99articles%20de%20correction%20de%20la%20vue%20et%20articles%20pour%20personnes%20%C3%A0%20besoins%20sp%C3%A9cifiques/README.md) | **2** | 16 |
-| [Fourniture de films et de produits radiologiques](Fournitures/Fourniture%20de%20films%20et%20de%20produits%20radiologiques/README.md) | **2** | 8 |
 | [Matériaux de construction (ONDA)](Fournitures/Mat%C3%A9riaux%20de%20construction%20%28ONDA%29/README.md) | **2** | 2 |
-| [Achat de matières premières pour le textile, le cuir, la reliure des documents et autres](Fournitures/Achat%20de%20mati%C3%A8res%20premi%C3%A8res%20pour%20le%20textile%2C%20le%20cuir%2C%20la%20reliure%20des%20documents%20et%20autres/README.md) | **1** | 15 |
 | [Achat de matériel, de câbles, coffrets de distribution, de poteaux et autres accessoires d](Fournitures/Achat%20de%20mat%C3%A9riel%2C%20de%20c%C3%A2bles%2C%20coffrets%20de%20distribution%2C%20de%20poteaux%20et%20autres%20accessoires%20d/README.md) | **1** | 5 |
+| [Achat de produits alimentaires pour usage animal](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20animal/README.md) | **1** | 5 |
 | [Droguerie, outillage et quincaillerie (ONDA)](Fournitures/Droguerie%2C%20outillage%20et%20quincaillerie%20%28ONDA%29/README.md) | **1** | 2 |
 | [Fourniture de badge, articles similaires et accessoires (ONDA)](Fournitures/Fourniture%20de%20badge%2C%20articles%20similaires%20et%20accessoires%20%28ONDA%29/README.md) | **1** | 1 |
 | [Fourniture de sacs et produits d’emballage](Fournitures/Fourniture%20de%20sacs%20et%20produits%20d%E2%80%99emballage/README.md) | **1** | 5 |
@@ -57,7 +58,6 @@ Mis à jour le 14/12/2026 à 18:27. **1471** avis en cours.
 | [Matériel de sonorisation de téléphonie et de télécommunication (ONDA)](Fournitures/Mat%C3%A9riel%20de%20sonorisation%20de%20t%C3%A9l%C3%A9phonie%20et%20de%20t%C3%A9l%C3%A9communication%20%28ONDA%29/README.md) | **1** | 1 |
 | [Matériel médical pour unité médicale d’urgence (ONDA)](Fournitures/Mat%C3%A9riel%20m%C3%A9dical%20pour%20unit%C3%A9%20m%C3%A9dicale%20d%E2%80%99urgence%20%28ONDA%29/README.md) | **1** | 1 |
 | [Achat de matériel de navigation et de transmission](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20navigation%20et%20de%20transmission/README.md) | **0** | 4 |
-| [Achat de produits alimentaires pour usage animal](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20animal/README.md) | **0** | 4 |
 | [Achat d’affiches et d’articles publicitaires](Fournitures/Achat%20d%E2%80%99affiches%20et%20d%E2%80%99articles%20publicitaires/README.md) | **0** | 7 |
 | [Autres matériels (ONDA)](Fournitures/Autres%20mat%C3%A9riels%20%28ONDA%29/README.md) | **0** | 1 |
 | [Fourniture de prothèses et orthèses](Fournitures/Fourniture%20de%20proth%C3%A8ses%20et%20orth%C3%A8ses/README.md) | **0** | 5 |
@@ -68,31 +68,31 @@ Mis à jour le 14/12/2026 à 18:27. **1471** avis en cours.
 | [Matériel électrique, de groupes électrogènes, d’électropompes et de motopompes (ONDA)](Fournitures/Mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20%28ONDA%29/README.md) | **0** | 1 |
 | [Matériels de lutte contre l’incendie (ONDA)](Fournitures/Mat%C3%A9riels%20de%20lutte%20contre%20l%E2%80%99incendie%20%28ONDA%29/README.md) | **0** | 1 |
 
-## 🧰 Services (323 en cours)
+## 🧰 Services (359 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **79** | 252 |
-| [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **58** | 147 |
-| [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **28** | 120 |
-| [Entretien et réparation de matériel technique, de mobilier et des installations techniques](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20technique%2C%20de%20mobilier%20et%20des%20installations%20techniques/README.md) | **25** | 92 |
-| [Prestations topographiques et océanographiques](Services/Prestations%20topographiques%20et%20oc%C3%A9anographiques/README.md) | **19** | 41 |
+| [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **84** | 261 |
+| [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **69** | 158 |
+| [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **32** | 124 |
+| [Entretien et réparation de matériel technique, de mobilier et des installations techniques](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20technique%2C%20de%20mobilier%20et%20des%20installations%20techniques/README.md) | **25** | 94 |
+| [Prestations topographiques et océanographiques](Services/Prestations%20topographiques%20et%20oc%C3%A9anographiques/README.md) | **21** | 43 |
+| [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **13** | 44 |
 | [Prestations d’assistance et de conseil technique, juridique et comptable](Services/Prestations%20d%E2%80%99assistance%20et%20de%20conseil%20technique%2C%20juridique%20et%20comptable/README.md) | **13** | 22 |
 | [Entretien et maintenance des équipements informatique](Services/Entretien%20et%20maintenance%20des%20%C3%A9quipements%20informatique/README.md) | **12** | 40 |
-| [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **11** | 42 |
+| [Location d’engins et de moyens de transport de matériels et matériaux et d’engins](Services/Location%20d%E2%80%99engins%20et%20de%20moyens%20de%20transport%20de%20mat%C3%A9riels%20et%20mat%C3%A9riaux%20et%20d%E2%80%99engins/README.md) | **11** | 31 |
+| [Prestations de remise en état et de recharge des extincteurs](Services/Prestations%20de%20remise%20en%20%C3%A9tat%20et%20de%20recharge%20des%20extincteurs/README.md) | **10** | 22 |
 | [Contrôle et expertise techniques](Services/Contr%C3%B4le%20et%20expertise%20techniques/README.md) | **9** | 33 |
-| [Location d’engins et de moyens de transport de matériels et matériaux et d’engins](Services/Location%20d%E2%80%99engins%20et%20de%20moyens%20de%20transport%20de%20mat%C3%A9riels%20et%20mat%C3%A9riaux%20et%20d%E2%80%99engins/README.md) | **8** | 28 |
-| [Prestations de remise en état et de recharge des extincteurs](Services/Prestations%20de%20remise%20en%20%C3%A9tat%20et%20de%20recharge%20des%20extincteurs/README.md) | **8** | 20 |
-| [Organisation de manifestations culturelles, scientifiques et sportives](Services/Organisation%20de%20manifestations%20culturelles%2C%20scientifiques%20et%20sportives/README.md) | **7** | 29 |
+| [Organisation de manifestations culturelles, scientifiques et sportives](Services/Organisation%20de%20manifestations%20culturelles%2C%20scientifiques%20et%20sportives/README.md) | **9** | 31 |
+| [Prestations de contrôle et d’analyse des échantillons prélevés sur les produits, matériel](Services/Prestations%20de%20contr%C3%B4le%20et%20d%E2%80%99analyse%20des%20%C3%A9chantillons%20pr%C3%A9lev%C3%A9s%20sur%20les%20produits%2C%20mat%C3%A9riel/README.md) | **6** | 15 |
+| [Transport, acconage, magasinage et transit](Services/Transport%2C%20acconage%2C%20magasinage%20et%20transit/README.md) | **6** | 21 |
 | [Entretien et maintenance de logiciels et de progiciels](Services/Entretien%20et%20maintenance%20de%20logiciels%20et%20de%20progiciels/README.md) | **5** | 7 |
-| [Location de matériel et de mobilier](Services/Location%20de%20mat%C3%A9riel%20et%20de%20mobilier/README.md) | **5** | 10 |
 | [Location de moyens de transport des personnes (voitures et autocars)](Services/Location%20de%20moyens%20de%20transport%20des%20personnes%20%28voitures%20et%20autocars%29/README.md) | **4** | 12 |
-| [Prestations de contrôle et d’analyse des échantillons prélevés sur les produits, matériel](Services/Prestations%20de%20contr%C3%B4le%20et%20d%E2%80%99analyse%20des%20%C3%A9chantillons%20pr%C3%A9lev%C3%A9s%20sur%20les%20produits%2C%20mat%C3%A9riel/README.md) | **4** | 13 |
 | [Prestations d’entretien des véhicules et engins](Services/Prestations%20d%E2%80%99entretien%20des%20v%C3%A9hicules%20et%20engins/README.md) | **4** | 7 |
-| [Transport, acconage, magasinage et transit](Services/Transport%2C%20acconage%2C%20magasinage%20et%20transit/README.md) | **3** | 18 |
+| [Location de matériel et de mobilier](Services/Location%20de%20mat%C3%A9riel%20et%20de%20mobilier/README.md) | **3** | 10 |
+| [Prestations de collecte, de traitement et de blanchissage du linge](Services/Prestations%20de%20collecte%2C%20de%20traitement%20et%20de%20blanchissage%20du%20linge/README.md) | **3** | 3 |
+| [Prestations géotechniques et de laboratoire](Services/Prestations%20g%C3%A9otechniques%20et%20de%20laboratoire/README.md) | **3** | 13 |
 | [Location de salles, de stands et de mobilier d’exposition](Services/Location%20de%20salles%2C%20de%20stands%20et%20de%20mobilier%20d%E2%80%99exposition/README.md) | **2** | 7 |
-| [Prestations de collecte, de traitement et de blanchissage du linge](Services/Prestations%20de%20collecte%2C%20de%20traitement%20et%20de%20blanchissage%20du%20linge/README.md) | **2** | 2 |
-| [Prestations géotechniques et de laboratoire](Services/Prestations%20g%C3%A9otechniques%20et%20de%20laboratoire/README.md) | **2** | 12 |
 | [Entretien et réparation de matériel et de mobilier (ONDA)](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20et%20de%20mobilier%20%28ONDA%29/README.md) | **1** | 1 |
 | [Entretien et réparation des équipements et installation technique (ONDA)](Services/Entretien%20et%20r%C3%A9paration%20des%20%C3%A9quipements%20et%20installation%20technique%20%28ONDA%29/README.md) | **1** | 1 |
 | [Location de camions citernes](Services/Location%20de%20camions%20citernes/README.md) | **1** | 3 |
@@ -113,19 +113,19 @@ Mis à jour le 14/12/2026 à 18:27. **1471** avis en cours.
 | [Collecte des produits biologiques et sanguins](Services/Collecte%20des%20produits%20biologiques%20et%20sanguins/README.md) | **0** | 1 |
 | [Direction, animation et participation des artistes, intellectuels, conférenciers et techni](Services/Direction%2C%20animation%20et%20participation%20des%20artistes%2C%20intellectuels%2C%20conf%C3%A9renciers%20et%20techni/README.md) | **0** | 1 |
 
-## 🏗️ Travaux (190 en cours)
+## 🏗️ Travaux (209 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **108** | 373 |
-| [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux/README.md) | **30** | 99 |
-| [Travaux d’installation de matériels divers](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers/README.md) | **24** | 89 |
-| [Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20des%20espaces%20verts%20avec%20ou%20sans%20fourniture%20de%20graines%20et%20plantes/README.md) | **13** | 42 |
-| [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **7** | 24 |
-| [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **2** | 5 |
-| [Travaux d’équipement et de renforcement des postes MT BT du réseau d’électricité](Travaux/Travaux%20d%E2%80%99%C3%A9quipement%20et%20de%20renforcement%20des%20postes%20MT%20BT%20du%20r%C3%A9seau%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **2** | 8 |
+| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **118** | 387 |
+| [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux/README.md) | **32** | 102 |
+| [Travaux d’installation de matériels divers](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers/README.md) | **26** | 93 |
+| [Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20des%20espaces%20verts%20avec%20ou%20sans%20fourniture%20de%20graines%20et%20plantes/README.md) | **14** | 43 |
+| [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **8** | 25 |
+| [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **3** | 7 |
+| [Travaux d’équipement et de renforcement des postes MT BT du réseau d’électricité](Travaux/Travaux%20d%E2%80%99%C3%A9quipement%20et%20de%20renforcement%20des%20postes%20MT%20BT%20du%20r%C3%A9seau%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **3** | 9 |
+| [Travaux d’aménagement, d’entretien et de réparation des logements militaires](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20logements%20militaires/README.md) | **2** | 2 |
 | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs (ONDA)](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs%20%28ONDA%29/README.md) | **1** | 2 |
-| [Travaux d’aménagement, d’entretien et de réparation des logements militaires](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20logements%20militaires/README.md) | **1** | 1 |
 | [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux (ONDA)](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux%20%28ONDA%29/README.md) | **1** | 1 |
 | [Travaux d’assainissement, de raccordement au réseau d’assainissement et de curage (ONDA)](Travaux/Travaux%20d%E2%80%99assainissement%2C%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage%20%28ONDA%29/README.md) | **1** | 1 |
 | [Travaux d’aménagement et d’entretien des installations militaires](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20et%20d%E2%80%99entretien%20des%20installations%20militaires/README.md) | **0** | 1 |

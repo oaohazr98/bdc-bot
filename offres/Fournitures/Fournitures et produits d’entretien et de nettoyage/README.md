@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 21:10 | 08/2026 | [Achat de produits de nettoyage et d’entretien pour le compte du Service de la Formation Professionnelle de Tétouan](2026-12-14_08-2026_429561.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
-| 14/12/2026 21:20 | 28/2026 | [Achat des produits nettoyage pour le foyer féminin BERRECHID relevant de la direction provinciale de la jeunesse de la c](2026-12-14_28-2026_429566.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 09:00 | 12/2026 | [Achat de produits de nettoyage destinés à de la direction provinciale de la Jeunesse de Sidi Bennour](2026-12-15_12-2026_429442.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SIDI BENNOUR | SIDI BENNOUR |
 | 15/12/2026 10:00 | 30/2026 | [Achat de produits d’entretien ménagers de la commune de Ben Khlil](2026-12-15_30-2026_425696.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 15/12/2026 10:00 | 51/2026/EXP | [ACHATS DE MATIERES ET FOURNITURES D'HYGIENE ET DE SANTE DESTINEES AUX ETABLISSEMENTS DE L’ENSEIGNEMENT PRIMAIRES ET COLL](2026-12-15_51-2026-EXP_426969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
@@ -53,10 +51,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 11:30 | 26/2026 | [Achat des produits et outils désinfectants à la commune de Tainaste](2026-12-17_26-2026_430355.md) | COMMUNE TAINASTE | TAZA |
 | 17/12/2026 12:00 | 44.2026 | [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-17_44-2026_430175.md) | Commune de TANGARFA | SIDI IFNI |
 
-## Clôturés (113)
+## Clôturés (115)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 21:20 | 28/2026 | [Achat des produits nettoyage pour le foyer féminin BERRECHID relevant de la direction provinciale de la jeunesse de la c](2026-12-14_28-2026_429566.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
+| 14/12/2026 21:10 | 08/2026 | [Achat de produits de nettoyage et d’entretien pour le compte du Service de la Formation Professionnelle de Tétouan](2026-12-14_08-2026_429561.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 14/12/2026 18:00 | 45/2026 | [ACHAT DE PRODUITS DE NETTOYAGE](2026-12-14_45-2026_429393.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 18:00 | 89/2026 | [• Achat de produits d’hygiène au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_89-2026_429505.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:00 | 33/2026 | [ACHAT DE PRODUITS D ENTRETIEN MENAGER](2026-12-14_33-2026_428795.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
@@ -155,5 +155,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:10 | 43/CUC/2026 | [Achat de détergents et produits de nettoyage](2026-12-11_43-CUC-2026_425946.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 11/12/2026 15:00 | 01-26-BF-MO-PN-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-MO-PN-CMC_425238.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 14:45 | 36/2026/ITA-MBK | [ACHAT DE PRODUITS D'ENTRETIEN ET D'HYGIENE](2026-12-11_36-2026-ITA-MBK_425848.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |
-| 11/12/2026 14:45 | 63/ONSSA/DRFM/2026 | [Achat de produit d'hygiène et de désinfection pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-11_63-ONSSA-DRFM-2026_425773.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
-| 11/12/2026 14:35 | 85/DMSPSG/2026 | [ACHAT DES PRODUITS D’HYGIENE POUR LES FORMATIONS SANITAIRES RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA P](2026-12-11_85-DMSPSG-2026_426215.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |

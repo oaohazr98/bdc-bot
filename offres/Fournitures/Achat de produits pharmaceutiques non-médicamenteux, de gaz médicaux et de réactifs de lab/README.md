@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 51/2026/DELM/SA/CAS | [Achat de réactifs](2026-12-16_51-2026-DELM-SA-CAS_430308.md) | DIRECTEUR DE L'EPIDEMOLOGIE ET DE LUTTE CONTRE LES MALADIES RABAT | MAROC, RABAT |
 | 16/12/2026 16:20 | 76/2026 | [ACHAT DU MATERIEL MEDICAL ET PARAMEDICAL DESTINE AUX SALLES DES RESSOURCES RELEVANT DE LA DIRECTION PROVINCIALE DE L'ARE](2026-12-16_76-2026_430606.md) | Direction Provinciale du MEN FES | FES |
 | 17/12/2026 12:00 | HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_HMYR-3-2026_430386.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
+| 17/12/2026 13:00 | 55/2026 | [Achat d’articles en produits parapharmaceutiques destinés à la direction Région Tétouan Al-Hoceima.](2026-12-17_55-2026_430745.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (34)
 

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 21:30 | 42/2026 | [travaux d’aménagement d’entretien et réparation des ouvrages voies et réseau au colonie de vacance ouadzagh relevant de ](2026-12-14_42-2026_429568.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 14/12/2026 22:00 | AAPBCN-17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DES PUITS DES DOUARS TAAFROUKT](2026-12-14_AAPBCN-17-2026-Equi-sol-ta3f_427537.md) | Commune territorial TLITE | TATA |
 | 14/12/2026 23:00 | SO/BDC_24/2026 | [AMÉNAGEMENT SIÈGES ASSOCIATIONS : AIT ALI OUHEMMOU ET AIT OUSSAIH A LA COMMUNE SIDI OUAAZIZ.](2026-12-14_SO-BDC_24-2026_429577.md) | Commune rurale de SIDI OUAZIZ | TAROUDANNT |
 | 15/12/2026 08:30 | 77/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-15_77-2026_429216.md) | Commune de BOUMIA | MIDELT |
@@ -27,6 +26,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:15 | 37/26 | [Aménagement et Entretien de route à la commune de Bni Harchen y compris ouvrages d'art](2026-12-16_37-26_426455.md) | Commune rurale de BNI HARCHEN | TETOUAN |
 | 16/12/2026 12:30 | 08/2026/DPA/4/SAHA | [TRAVAUX D’ENTRETIEN ET DE REPARATION D’UN RESERVOIR D’EAU SURELEVE A LA COMMUNE TERRITORIALE DE DIR ELKSIBA PROVINCE DE ](2026-12-16_08-2026-DPA-4-SAHA_429952.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BENIMELLAL | BENI MELLAL |
 | 16/12/2026 13:00 | 18/2026 | [Entretien courant d’éclairage public de divers douars au niveau de la Commune de HADDADA](2026-12-16_18-2026_429097.md) | Collectivité territoriale de HADDADA | KENITRA |
+| 16/12/2026 13:00 | 39/2026 | [Travaux d’aménagement de deux Ponts au douar afrsou, commune d’Allyene.](2026-12-16_39-2026_430163.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
 | 16/12/2026 13:30 | 47/2026 | [Travaux d'aménagement des allées en béton de la CUT](2026-12-16_47-2026_430179.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 14:00 | 15/2026/DRA/LSH | [TRAVAUX D'AMENAGEMENT DE DEUX (2) UNITES DE VALORISATION DU COUSCOUS A TARFAYA ET FOUM EL OUED , PROVINCES DE TARFAYA ET](2026-12-16_15-2026-DRA-LSH_430250.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION LAAYOUNE-SAKYA AL HAMRA | TARFAYA |
 | 16/12/2026 15:00 | 37/2026 | [Entretien du réseau d'eau du siège de la commune](2026-12-16_37-2026_430135.md) | Commune rurale de SIDI AAYAD | MIDELT |
@@ -35,12 +35,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:10 | 81/2026 | [Construction de trois niches de protection pour le compte de la DPETL de MEKNES](2026-12-16_81-2026_430599.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |
+| 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
 | 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
+| 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
 
-## Clôturés (69)
+## Clôturés (70)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 21:30 | 42/2026 | [travaux d’aménagement d’entretien et réparation des ouvrages voies et réseau au colonie de vacance ouadzagh relevant de ](2026-12-14_42-2026_429568.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 14/12/2026 15:10 | BC/TA49/2026 | [Travaux de signalisation horizontale de RN10 du PK 115+177 au PK 127+216, Province de Taroudant](2026-12-14_BC-TA49-2026_429377.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 14:30 | 50/2026/CHRG | [FOURNITURE ET POSE DES CAMERA DE LA SURVEILLANCE AU PROFIT DE LA CHR GUELMIM](2026-12-14_50-2026-CHRG_429031.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
 | 14/12/2026 14:30 | 159/2026 | [TRAVAUX D’ELECTRIFICATION DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-14_159-2026_428907.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |

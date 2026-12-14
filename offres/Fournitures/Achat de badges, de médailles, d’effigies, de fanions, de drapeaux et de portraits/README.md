@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,9 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 20/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-16_20-2026_429890.md) | Commune rurale de FOUM JEMAA | AZILAL |
 | 16/12/2026 13:00 | 17/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_17-2026_430108.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
 | 16/12/2026 13:00 | 52/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-16_52-2026_430021.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 16/12/2026 13:00 | 38/2026 | [Achat petit matériel de décoration et de pavoisement](2026-12-16_38-2026_430141.md) | Commune rurale de SIDI AAYAD | MIDELT |
 | 16/12/2026 13:30 | 19/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_19-2026_430194.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
 | 16/12/2026 15:00 | 49/2026 | [Achat des prix et récompense pour les étudiants résidant à la CUT](2026-12-16_49-2026_430316.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 16/12/2026 15:00 | 23/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_23-2026_430167.md) | Commune rurale de AMMELNE | TIZNIT |
 | 16/12/2026 15:30 | 50/2026 | [Achat drapeau officiel](2026-12-16_50-2026_430368.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE MARRAKECH - SAFI | MARRAKECH |
+| 16/12/2026 16:40 | 84/2026 | [Achat des drapeaux marocains officiels au profit de la DPEE de Meknès.](2026-12-16_84-2026_430652.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 09/2026/c/sab | [Achat de matériel fongible de décoration et de pavoisement](2026-12-17_09-2026-c-sab_430177.md) | Commune rurale de SIDI ALI BOURAKBA | TAZA |
 | 17/12/2026 13:00 | 74/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-17_74-2026_429967.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |

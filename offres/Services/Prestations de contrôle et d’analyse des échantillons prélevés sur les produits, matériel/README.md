@@ -2,12 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 15/12/2026 13:30 | 41/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux d’entretien par la réalisation d’un revêtement bic](2026-12-15_41-2026_429675.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 16/12/2026 14:00 | 13/2026/INDH | [CONTRÔLE DE LA QUALITE DES TRAVAUX DE CONSTRUCTION DE DAR ATTALIB ET DAR ATTALIBA A LA COMMUNE ZERKTEN, PROVINCE D’AL HA](2026-12-16_13-2026-INDH_430166.md) | GOUVERNEUR DE LA PROVINCE D'EL HAOUZ | AL HAOUZ |
+| 16/12/2026 14:00 | 12/2026/INDH | [Contrôle de la qualité des travaux de construction et d'aménagement des voies d'accès aux écoles d'enseignements et aux ](2026-12-16_12-2026-INDH_430157.md) | GOUVERNEUR DE LA PROVINCE D'EL HAOUZ | AL HAOUZ |
+| 16/12/2026 14:00 | 11/2026/INDH | [Contrôle de la qualité des travaux de construction de la piste d'accès aux établissements publiques sociaux au centre de](2026-12-16_11-2026-INDH_430142.md) | GOUVERNEUR DE LA PROVINCE D'EL HAOUZ | AL HAOUZ |
 | 16/12/2026 15:45 | 85/2026/CRRAR | [Réalisation de la prestation des analyses génomiques (génotypage et séquençage du génome entier) d’échantillons d’ADN d’](2026-12-16_85-2026-CRRAR_430321.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 16:30 | 30/2026/DPETZAGORA | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume : Contrôle et suivi de l](2026-12-16_30-2026-DPETZAGORA_430608.md) | CHARGE DE LA DIRECTION PROVINCIALE D'EQUIPEMENT DE ZAGORA | ZAGORA |
 

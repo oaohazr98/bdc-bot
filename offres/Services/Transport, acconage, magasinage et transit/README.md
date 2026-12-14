@@ -2,13 +2,16 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 15/12/2026 10:00 | 28/2026/DRANEF-DT | [Transport des animaux pour les besoins de la Direction Provinciale de L’Agence Nationale des Eaux et Forêts de Zagora.](2026-12-15_28-2026-DRANEF-DT_427216.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ZAGORA |
 | 15/12/2026 11:00 | 101/2026/CRRATNG | [Prestation de transport de matériels agricoles](2026-12-15_101-2026-CRRATNG_427773.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | LARACHE |
+| 16/12/2026 15:00 | 13/2026/SGCLCASA | [Transport et de traitement des déchets reliquats des produits pétroliers après analyse (RPP)](2026-12-16_13-2026-SGCLCASA_430275.md) | DIRECTION DES AFFAIRES JURIDIQUES DU CONTROLE ET DE LA PREVENTION DES RISQUES | TANGER-ASSILAH, MEKNES, CASABLANCA |
 | 16/12/2026 16:00 | 6/FNC/2026 | [Acquisition de billet d'avion.](2026-12-16_6-FNC-2026_430528.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
+| 16/12/2026 20:00 | 79/2026 | [location de moyens de transport avec main-d'oeuvre nécessaire pour assurer : Le ramassage, le chargement, le transport e](2026-12-16_79-2026_430791.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
+| 18/12/2026 10:00 | 52/2026/EACCE | [PRESTATIONS DE TRANSPORT DES EQUIPEMENTS DE LABORATOIRE DU LABORATOIRE CENTRAL DE L’EACCE A CASABLANCA VERS LA DELEGATIO](2026-12-18_52-2026-EACCE_430675.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA |
 
 ## Clôturés (15)
 

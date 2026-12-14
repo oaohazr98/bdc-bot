@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 70/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_70-FMPM-2026_430312.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 16:00 | 130/2026 | [FOURNITURE D'OUTILLAGE AU PROFIT DES EQUIPES D'ENTRETIEN ROUTIER DE LA DPETL DE SIDI KACEM](2026-12-16_130-2026_425235.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM | SIDI KACEM |
 | 16/12/2026 16:20 | 45/2026 | [Achat de petit outillage et autre matériel au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_45-2026_430583.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 16/12/2026 17:35 | 47/2026 | [Achat de matériel scientifique au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_47-2026_430723.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 17/12/2026 12:00 | BC-247-ISSS-2026 | [Achat de petit outillage dans le cadre du projet FP au profit de l’Institut Supérieur des Sciences de la Santé de l’Univ](2026-12-17_BC-247-ISSS-2026_430470.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 12:00 | BC-246-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de](2026-12-17_BC-246-ISSS-2026_430391.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 
 ## Clôturés (32)
 

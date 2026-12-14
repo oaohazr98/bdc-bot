@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 18:30 | 24/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-14_24-2026_429508.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |
-| 14/12/2026 19:00 | 35/2026 | ❌ [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_35-2026_429503.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
-| 14/12/2026 20:00 | 36/2026 | [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_36-2026_429518.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
 | 15/12/2026 13:00 | 255/2026 | [Fourniture et livraison des billets thermiques pour le musée Mohammed VI d'Art Moderne et Contemporain](2026-12-15_255-2026_426780.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 14:30 | 11/BP/2026 | [CONCEPTION, IMPRESSION DE DOCUMENTS AU PROFIT DE CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_11-BP-2026_430272.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
@@ -18,10 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 
-## Clôturés (44)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 20:00 | 36/2026 | [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_36-2026_429518.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
+| 14/12/2026 19:00 | 35/2026 | ❌ [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_35-2026_429503.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
+| 14/12/2026 18:30 | 24/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-14_24-2026_429508.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |
 | 14/12/2026 17:30 | 46/2026 | [Achat de papeterie destinée aux services de la préfecture de Rabat](2026-12-14_46-2026_429478.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 14/12/2026 15:30 | 162/2026 | [ACHAT DE PAPETRIES ET D’IMPRIMES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_162-2026_429423.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 13:00 | 41/2026/CL | [Achat de papeterie](2026-12-14_41-2026-CL_428180.md) | Commune urbaine de LARACHE | LARACHE |

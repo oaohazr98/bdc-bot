@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 14:00 | 48/FPK/2026 | [Achat de Matières premières.](2026-12-16_48-FPK-2026_429811.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 
 ## Clôturés (13)
 

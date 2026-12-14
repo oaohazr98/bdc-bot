@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,10 +13,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | 1.2027 | ❌ [gardiennage des locaux de la DR Tourisme d'Agadir DU 15 Janvier 2025 AU 27 Décembre 2027](2026-12-16_1-2027_429833.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 16/12/2026 12:00 | 1..2027 | [gardiennage des locaux de la DRT agadir 15 Janvier 2027 AU 27 Décembre 2027](2026-12-16_1-2027_430015.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 13:00 | 11-2026 | [Entretien des espaces verts du Service de la Formation Professionnelle de Tétouan](2026-12-16_11-2026_430195.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 16/12/2026 16:00 | 01/12/FNC/2026 | [Prestation de nettoyage des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_01-12-FNC-2026_430572.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
+| 17/12/2026 10:00 | 72/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-17_72-2026-DAAJ_430770.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 
 ## Clôturés (31)
 

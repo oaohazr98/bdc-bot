@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,8 +26,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | 52/2026 | [Achat de produits de ferronneries.](2026-12-16_52-2026_430102.md) | Collectivité Territoriale de TATOFT | LARACHE |
 | 16/12/2026 14:00 | 69/AGM/2026 | [Achat de produits de ferronnerie, regards et buses](2026-12-16_69-AGM-2026_429914.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |
 | 16/12/2026 14:00 | 14/2026 | [Achat de matériaux de construction pour les cimetières à la commune de Bni Mathar](2026-12-16_14-2026_429828.md) | Commune rurale de BNI MATHAR | JERADA |
+| 16/12/2026 14:00 | 50/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-16_50-2026-KH_430293.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 16/12/2026 15:00 | 28/2026 | [ACHAT DE PRODUITS BRUTS DE CARRIERES](2026-12-16_28-2026_428258.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |
+| 16/12/2026 15:20 | 31/2026 | [Achat de ciment, trottoirs et carreaux](2026-12-16_31-2026_430464.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |
+| 16/12/2026 16:35 | BER/27/2026 | [PC 2026 : Acquisition des matériaux de construction pour l’entretien du réseau routier de la Direction Provinciale de l'](2026-12-16_BER-27-2026_430632.md) | DIRECTION PROVINCIALE DE L'ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE BERKANE | BERKANE |
+| 16/12/2026 17:10 | 88/2026 | [Acquisition du matériel et outillage nécessaire à l'entretien routier pour la DPEE de Meknès](2026-12-16_88-2026_430701.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 11:00 | 12/CAS/2026 | [ACHAT DE PRODUITS BRUTS DES CARRIERES](2026-12-17_12-CAS-2026_430603.md) | Arrondissement de CHARF-SOUANI | TANGER-ASSILAH |
+| 17/12/2026 14:00 | 57/2026 | [Achat de peinture pour l’entretien des bâtiments destinés aux établissements relevant de la Direction Régionale de Tange](2026-12-17_57-2026_430763.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (77)
 

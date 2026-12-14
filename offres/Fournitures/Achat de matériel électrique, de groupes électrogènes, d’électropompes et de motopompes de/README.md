@@ -2,28 +2,32 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 18:30 | 23/CQPMD/26 | [Acquisition de matériel électroportatif. Meuleuse d’angle sans fil.](2026-12-14_23-CQPMD-26_429492.md) | DIRECTEUR DU CENTRE DE QUALIFICATION MARITIME A DAKHLA | DAKHLA |
 | 15/12/2026 10:00 | 11/2026 | ❌ [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_11-2026_428977.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 15/12/2026 10:00 | 13/2026 | [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_13-2026_429008.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 16/12/2026 07:00 | 47/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-16_47-2026_429810.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 16/12/2026 12:00 | 012/2026 | [Achat et installation des climatiseurs et caméra de surveillance pour la commune M'HAJER](2026-12-16_012-2026_423391.md) | Commune rurale de M'HAJER | DRIOUCH |
+| 16/12/2026 12:00 | 49/2026 | [ACHAT DE MOTEUR DE POMPE POUR PUIT ET EQUIPEMENTS NECESSAIRES.](2026-12-16_49-2026_429984.md) | Commune de TOUNFITE | MAROC, MIDELT |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
 | 16/12/2026 14:00 | 53/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-16_53-2026_430247.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 16/12/2026 15:50 | 17/2026/CHP | [ACHAT, INSTALLATION ET CHANGEMENT DES ACCESSOIRES ET MISE EN MARCHE DE « POMPE IMMERGE » POUR LE CENTRE HOSPITALIER PROV](2026-12-16_17-2026-CHP_428368.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
 | 16/12/2026 16:10 | 21/2026 | [ACQUISITION DU MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-16_21-2026_430595.md) | COMMUNE DE BELYOUNECH | MDIQ-FNIDEQ |
+| 16/12/2026 16:25 | 48/2026 | [Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_48-2026_430630.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 16:25 | 39/2026Annulation | ❌ [Décision d'annulation relatif à l’Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_39-2026Annulation_430619.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 20:00 | 45/jeunesse/2026 | [Achat MATERIELS ELECTRIQUES POUR COLONIES DE VACANCES RAS LMA BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PROVINCIALE DE](2026-12-16_45-jeunesse-2026_430790.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
 | 17/12/2026 11:00 | 43/2026/CAE/PB | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_43-2026-CAE-PB_429978.md) | Commune rurale de AIT EL MANE | BOULEMANE |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (23)
+## Clôturés (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 18:30 | 23/CQPMD/26 | [Acquisition de matériel électroportatif. Meuleuse d’angle sans fil.](2026-12-14_23-CQPMD-26_429492.md) | DIRECTEUR DU CENTRE DE QUALIFICATION MARITIME A DAKHLA | DAKHLA |
 | 14/12/2026 13:30 | 118/PUCA/2026 | [Acquisition, installation et mise en service des onduleurs professionnels nécessaires au fonctionnement des équipements ](2026-12-14_118-PUCA-2026_424051.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 14/12/2026 12:00 | 29/2026 | [fourniture et installation d'une Pompe Immergée au profit de la commune d Asni.](2026-12-14_29-2026_427281.md) | Commune ASNI | AL HAOUZ |
 | 14/12/2026 12:00 | 23/2026 | [Achat d’un onduleur.](2026-12-14_23-2026_426941.md) | Collectivité Territoriale de ZOUADA | LARACHE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:30 | 107/2026 | [Acquisition d’un potentiostat-galvanostat de laboratoire](2026-12-16_107-2026_430416.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 16/12/2026 16:00 | 151FCT-FSAC/2026 | [Achat de matériel scientifique (Laboratoire de Physique des Matériaux Avancés et Thermiques-FSAC)](2026-12-16_151FCT-FSAC-2026_429950.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 16:00 | 108/2026 | [Acquisition de matériel scientifique](2026-12-16_108-2026_430514.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 08:00 | 46/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-17_46-2026-INRH-CRC_430479.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 17/12/2026 09:00 | 474/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès ( projet CPROMA)](2026-12-17_474-ENA-2026_430377.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 

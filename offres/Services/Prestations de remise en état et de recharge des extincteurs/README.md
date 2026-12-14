@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:20 | 77/2026 | [ECHARGE D' EXTINCTEURS POUR LES ETABLISSEMENTS RELEVANT DE LADIRECTION PROVINCIALE DU DEPARTEMENT DE LA JEUNESSE BENSLIM](2026-12-16_77-2026_430239.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 16/12/2026 14:00 | Consultation137-2026ENSAM | [Entretien et recharge des Extincteurs de l’ENSAM de Meknès](2026-12-16_Consultation137-2026ENSAM_427604.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 16/12/2026 15:45 | 46/2026 | [Entretien et recharge des extincteurs de la Cité Université Settat](2026-12-16_46-2026_430545.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 18:00 | 33/2026/ANRUR | [Entretien et vérification des extincteurs au profit de l’ANRUR.](2026-12-16_33-2026-ANRUR_430402.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
+| 17/12/2026 09:30 | 30/12/FNC/2026 | [Entretien, vérification et recharge des extincteurs de la Faculté des Sciences d'El Jadida.](2026-12-17_30-12-FNC-2026_430616.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 17/12/2026 12:00 | 18/2026 | [Remise en état et recharge d’extincteurs](2026-12-17_18-2026_430160.md) | ARCHIVES DU MAROC | RABAT |
 
 ## Clôturés (12)

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 71/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna.](2026-12-16_71-PLT-2026_429985.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 16/12/2026 12:00 | 95/2026 | [Frais de réception à l’occasion de devers cérémonies religieuses avec le tissu associatif local.](2026-12-16_95-2026_429945.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 16/12/2026 14:30 | 111/2026 | [Achat de produits alimentaires](2026-12-16_111-2026_430183.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
+| 16/12/2026 16:30 | BC/55/KE/2026 | [Restauration du personnel de l’entretien du réseau routier relevant de la DPETL DE KENITRA](2026-12-16_BC-55-KE-2026_429600.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 16:45 | BC/56/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-56-KE-2026_430211.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 16:50 | BC/57/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-57-KE-2026_430246.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 17:00 | BC/35/2026 | [Fourniture des produits alimentaires pour la DPETL d’Errachidia.](2026-12-16_BC-35-2026_430636.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
+| 16/12/2026 17:00 | BC/59/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-59-KE-2026_430627.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
 | 17/12/2026 10:00 | HER/23/2026 | [ACHAT DE LAIT MEDICAMENTEUX](2026-12-17_HER-23-2026_430309.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
 

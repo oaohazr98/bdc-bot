@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 09:00 | 28/CRMEFLSH-COL/2026 | [Réalisation des prestations nécessaires à l’organisation des manifestations culturelles et scientifiques par Le CRMEF LS](2026-12-16_28-CRMEFLSH-COL-2026_429820.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 16/12/2026 12:30 | 152FCT-FSAC/2026 | [Restauration pour la journée scientifique "Matériaux et Énergie" - 22/12/2026 (Laboratoire de Physique des Matériaux Ava](2026-12-16_152FCT-FSAC-2026_430129.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 15:30 | Consultation140-2026ENSAM | [Prestations de réception et restauration pour laboratoires le 19/12/2026 au profit de L'ENSAM de Meknès](2026-12-16_Consultation140-2026ENSAM_430472.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 16/12/2026 16:30 | 156FCT-FSAC/2026 | [Journée pédagogique de la FSAC - 21/12/2026 (Administration-FSAC)](2026-12-16_156FCT-FSAC-2026_430622.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 16/12/2026 19:00 | 55/2026 | [Organisation de la cérémonie de remise des diplômes le 28 décembre 2026 au théâtre Mohammed V Rabat.](2026-12-16_55-2026_430748.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 
 ## Clôturés (22)
 

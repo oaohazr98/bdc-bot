@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (58)
+## ⏳ En cours (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -45,14 +45,23 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 125/2026/ENSAO | [L’organisation d’une formation en Conception de solutions innovantes et des prototypages en faveur des élèves ingénieurs](2026-12-16_125-2026-ENSAO_430062.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 16/12/2026 15:00 | 109/2026 | [Etude technique de protection incendie aux différents bâtiments à la cite universitaire d’Agadir.](2026-12-16_109-2026_430406.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 15:00 | 17/2026/DRLD | [Organisation d’une formation au profit du personnel de la Direction Régionale de L’Agence Nationale de la Sécurité Routi](2026-12-16_17-2026-DRLD_430118.md) | LA DIRECTION REGIONALE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE DE LA REGION LAAYOUNE SAKIA ELHAMRA ET DAKHLA OUAD EDDAHAB | MAROC, LAAYOUNE |
+| 16/12/2026 15:00 | 06/2026 | [Élaboration des DAO pour le contrôle et le suivi topographique, pour le contrôle de qualité des matériaux et des travaux](2026-12-16_06-2026_430353.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE TIZNIT | TIZNIT |
 | 16/12/2026 15:30 | 20/2026 | [Etablissement du diagnostic et Etude technique des travaux de maintenance et de réhabilitation du réseau électrique d’éc](2026-12-16_20-2026_430361.md) | Commune rurale de SIDI GHIATE | AL HAOUZ |
+| 16/12/2026 16:35 | 91/2026 | [ÉTUDES TECHNIQUES ET SUIVI DES TRAVAUX DE CONSTRUCTION D’UN LABORATOIRE DE BIOLOGIE MEDICALE AU CHP DE OUARZAZATE](2026-12-16_91-2026_430642.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE OUARZAZATE | OUARZAZATE |
+| 16/12/2026 17:00 | 27/BC/2026 | [ETUDES TECHNIQUES DES TRAVAUX DE CONSTRUCTION DES ROUTES A LA COMMUNE TERRITORIALE DE TAZARINE PROVINCE DE ZAGORA](2026-12-16_27-BC-2026_430672.md) | Commune rurale de TAZARINE | ZAGORA |
+| 16/12/2026 17:00 | 26/BC/2026 | ❌ [ETUDES TECHNIQUES DES TRAVAUX DE CONSTRUCTION DES ROUTES A LA COMMUNE TERRITORIALE DE TAZARINE PROVINCE DE ZAGORA](2026-12-16_26-BC-2026_430648.md) | Commune rurale de TAZARINE | ZAGORA |
+| 16/12/2026 17:50 | 45/2026 | [Etude géotechniques du sol et le contrôle de la qualité des matériaux des travaux de création de l'école ENNAHDA,Commune](2026-12-16_45-2026_430733.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
+| 17/12/2026 09:00 | 93/2026/DPTAOU | [ETUDES TECHNIQUE ET SUIVI DES TRAVAUX D’EXTENSION DE LYCEE QUALIFIANT IBN KHALDOUN A LA COMMUNE KARIA BA MOHAMED RELEVAN](2026-12-17_93-2026-DPTAOU_430674.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
+| 17/12/2026 09:00 | 92/2026/DPTAOU | [: ETUDES TECHNIQUE ET SUIVI DES TRAVAUX D’EXTENSION DE LYCEE COLLEGIAL HASSAN II A LA COMMUNE MKANSSA RELEVANT DE LA DIR](2026-12-17_92-2026-DPTAOU_430664.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 | 17/12/2026 10:00 | 39/2026 | [Établissement d’une étude topographique d’un lot de terrain à détacher d’un lot existant, destiné à la construction d’un](2026-12-17_39-2026_430524.md) | Commune rurale de AIT BLAL | AZILAL |
 | 17/12/2026 10:00 | 36/2026/DRANEF-DT | [Suivi et assistance aux travaux d’ouverture d’une piste forestière relevant de la direction provinciale de l’Agence Nati](2026-12-17_36-2026-DRANEF-DT_430152.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | MIDELT |
 | 17/12/2026 10:00 | 29/2026 | [Etude et suivi du projet de protection et sécurisation du site archéologique au commune ighoud](2026-12-17_29-2026_430073.md) | Commune IGHOUD | YOUSSOUFIA |
+| 17/12/2026 10:00 | 21/2026 | [Elaboration des études techniques et suivi des travaux d’aménagement de deux (2) terrains de proximité en gazon synthéti](2026-12-17_21-2026_430768.md) | Commune rurale de CHERAT | BENSLIMANE |
 | 17/12/2026 12:00 | 55/2026 | [REALISATION DE PRESTATIONS DE FORMATION AU PROFIT DU PERSONNEL DE L’AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE](2026-12-17_55-2026_428280.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 | 17/12/2026 12:00 | 55/2026 | [Étude technique de deux pistes rurales – Commune de BNI SELMANE – Province de CHEFCHAOUEN](2026-12-17_55-2026_430234.md) | Commune rurale de BNI SELMANE | CHEFCHAOUEN |
 | 17/12/2026 12:00 | 32/2026 | [- Etude Technique Pour Aménagement des pistes des douars : OULED KHRISS, AABIDAT LMHARIR, OULED SAID, AABICHAT, OULED SE](2026-12-17_32-2026_430190.md) | Commune KHNICHET | SIDI KACEM |
 | 17/12/2026 12:00 | 11/DR-ERRACHIDIA/2026 | [Etudes techniques et suivi des travaux d'aménagement du bâtiment abritant DAR AL MOUWATEN GOULMIMA relevant de la direct](2026-12-17_11-DR-ERRACHIDIA-2026_429991.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 17/12/2026 12:00 | 15/2026 | [Suivi, assistance aux réceptions et contrôle d’exécution des travaux de construction des routes à la commune Ait Malek, ](2026-12-17_15-2026_430755.md) | Commune rurale de AIT MALEK | KHEMISSET |
 | 17/12/2026 13:00 | 73/2026 | [Réalisation des prestations topographiques, cadastrales et de régularisation foncière relatives aux biens et équipements](2026-12-17_73-2026_429962.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 17/12/2026 13:30 | 27/2026 | [Assistance Et Conseil Technique à La Commission D'appel D'offre en Ce Qui Concerne L'AO N°14/2026 Ayant L'objet: Acquisi](2026-12-17_27-2026_430208.md) | Commune rurale de MY BOUSSELHAM | KENITRA |
 | 21/12/2026 10:00 | 13/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-21_13-2026_430425.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
@@ -64,6 +73,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 48/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE : Formation sur les exigences techniques et réglementaires re](2026-12-21_48-2026-EACCE_430444.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 15:00 | 47/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE : Maitrise des évolutions réglementaires internationales (Eur](2026-12-21_47-2026-EACCE_430430.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 15:30 | 49/2026/EACCE | [Réalisation de formation sur les principes et la mise en œuvre de la norme ISO 45001.](2026-12-21_49-2026-EACCE_430522.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:30 | 51/2026/EACCE | [Réalisation de formation sur le LEAD VERIFIER ISO 14067 (bilan carbone).](2026-12-21_51-2026-EACCE_430654.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:30 | 50/2026/EACCE | [Réalisation de formation sur les principes et la mise en œuvre de la norme ISO 37001](2026-12-21_50-2026-EACCE_430638.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
 ## Clôturés (89)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 16/12/2026 14:00 | 24/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN.](2026-12-16_24-BP-2026_430299.md) | Province de TETOUAN | TETOUAN |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
+| 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |
 
 ## Clôturés (17)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:30 | 26/2026/DPJM | [Achat des toners pour photocopieurs Au Profit De La Circonscription Judiciaire De Marrakech.](2026-12-16_26-2026-DPJM_430165.md) | Sous Direction Régionale auprès de la Cour d'Appel Marrakech | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 16/12/2026 15:00 | 054/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-16_054-2026_430337.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 16/12/2026 15:30 | 36/FMD/2026 | [Achat de produits d'impression au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-16_36-FMD-2026_430420.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 16/12/2026 16:00 | 221/2026 | [ACHAT DES PRODUITS POUR IMPRESSION](2026-12-16_221-2026_430516.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 
 ## Clôturés (34)
 

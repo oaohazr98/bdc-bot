@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 60/2026 | [Achat d’arbres et de plantes](2026-12-16_60-2026_430149.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
 | 16/12/2026 16:00 | 10/DDA/2026 | [Fourniture des plants d’olivier au profit des agriculteurs sinistrés de la commune de Zaaroura (incendie) et des plants ](2026-12-16_10-DDA-2026_429767.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 16/12/2026 16:00 | 163/2026/IAV | [Achat de plants et semences dans le cadre du projet MCRDV](2026-12-16_163-2026-IAV_430552.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 16/12/2026 16:30 | BC26/2026/CT.ELMENZEL | [Achat d’arbres et de plantes d’ornement.](2026-12-16_BC26-2026-CT-ELMENZEL_430557.md) | Commune urbaine de EL MENZEL | SEFROU |
 
 ## Clôturés (22)
 

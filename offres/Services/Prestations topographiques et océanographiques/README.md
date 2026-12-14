@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,8 +17,10 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 59/2026/HZ | [Prestations topographiques au PK 302+320 et au PK 321+270 de la RN9](2026-12-16_59-2026-HZ_429927.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
 | 16/12/2026 12:00 | 77/2026/INRH/CRA | [Prestation de plongée professionnelle pour l'installation d'une bouée océanographique au large de Sidi Ifni](2026-12-16_77-2026-INRH-CRA_429955.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | SIDI IFNI |
 | 16/12/2026 12:00 | 32/2026 | [prestations de topographie relatives a l'etude de la construction des liaisons routieres au douar tatlte commune tiqqi](2026-12-16_32-2026_429801.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
+| 16/12/2026 14:00 | 46/INV-FBS/2026 | [ETUDES TOPOGRAPHIQUES DU TERRAIN DESTINE A LA CREATION DE L'ANNEXE LMRABTA A LA C/T OULED ZMAM RELEVANT DE LA PROVINCE D](2026-12-16_46-INV-FBS-2026_430305.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 16/12/2026 14:30 | BCN36/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-16_BCN36-2026_430320.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
 | 17/12/2026 10:00 | 27/2026-BC-AUAH | [PRESTATIONS DE PRISES DE VUES AÉRIENNES EN COULEUR PAR DRONE ET ÉTABLISSEMENT DES PLANS DE RESTITUTION ET D’ORTHOPHOTOPL](2026-12-17_27-2026-BC-AUAH_430324.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 17/12/2026 11:00 | 29/2026/CTHM | [ETUDE TOPOGRAPHIQUE DES TRAVAUX DE CONSTRUCTION DU ROUTES AU NIVEAU DE TERRITOIRE DE LA COMMUNE HEL MERBAA SUR UNE LONGU](2026-12-17_29-2026-CTHM_430532.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
 | 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
 | 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
 | 18/12/2026 10:00 | 34/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Douars situés à la commune de Majmaa Tolb](2026-12-18_34-2026-AUKH_428710.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |

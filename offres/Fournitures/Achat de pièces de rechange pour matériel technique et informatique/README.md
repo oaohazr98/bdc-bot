@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 20:55 | 11/2026 | [Fourniture pour matériel technique et informatique](2026-12-14_11-2026_429556.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
@@ -20,16 +19,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:30 | 37/2026/ABHT | [Achat des accessoires et fournitures pour équipement informatique](2026-12-16_37-2026-ABHT_429982.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 16/12/2026 13:30 | 48/2026 | [Fournitures pour matériel technique et informatique](2026-12-16_48-2026_430237.md) | Commune ADASSIL | CHICHAOUA |
 | 16/12/2026 14:00 | 22/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza.](2026-12-16_22-2026_430281.md) | Directeur provincial de la culture de Taza | TAZA |
+| 16/12/2026 14:00 | 27/2026 | [Fourniture pour matériel technique et informatique.](2026-12-16_27-2026_430261.md) | Commune rurale de MY BRAHIM | AL HAOUZ |
 | 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 | 16/12/2026 15:30 | 40/2026 | [ACHAT DE MATERIEL D’INFORMATIQUE POUR LA COMMUNE D'AFERKAT](2026-12-16_40-2026_430389.md) | Commune de AFERKAT | GUELMIM |
 | 16/12/2026 16:30 | 45/BG/2026 | [ACHAT DES PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE AU PROFIT DU SIEGE DU SECRETARIAT GENERAL ET DES POSTES DE COMMA](2026-12-16_45-BG-2026_430592.md) | GOUVERNEUR DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 16/12/2026 18:00 | BC-30/AREP-DOE/2026 | [Achat de fourniture informatique au profit de l’AREP-DOE.](2026-12-16_BC-30-AREP-DOE-2026_430611.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 16/12/2026 19:00 | PMP-TG-71/2026 | ❌ [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-71-2026_430765.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
+| 16/12/2026 19:50 | PMP-TG-72/2026 | [Achat complémentaire de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-72-2026_430789.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
 
-## Clôturés (44)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 20:55 | 11/2026 | [Fourniture pour matériel technique et informatique](2026-12-14_11-2026_429556.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 14/12/2026 17:30 | 25/2026 | [Achat de fourniture informatique](2026-12-14_25-2026_429489.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 14/12/2026 15:00 | 22/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_22-2026_429276.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 14/12/2026 15:00 | 20/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_20-2026_429118.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |

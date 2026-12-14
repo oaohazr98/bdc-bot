@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 10/2026/INRH/CRN | [Acquisition d'une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière du centre](2026-12-17_10-2026-INRH-CRN_430104.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
 | 17/12/2026 10:00 | 20/2026 | [ACHAT D'UN FOURGON MORTUAIRE AU PROFIT DE LA REGION FES MEKNES](2026-12-17_20-2026_430005.md) | REGION de FES - MEKNES | FES |
 | 17/12/2026 10:00 | 15/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda Superb » ou équivalent au profit de l’Agence Urbaine de Berrechid-B](2026-12-17_15-2026-AUBB_429976.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
+| 17/12/2026 10:00 | BC-143-PR-2026 | [Acquisition d’un Véhicule utilitaire neuf au profit des établissements relevant de l’Université Hassan Premier de Settat](2026-12-17_BC-143-PR-2026_430774.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 17/12/2026 11:00 | 81/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-17_81-2026-INRH-SIEGE-CASABLANCA_430454.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 
 ## Clôturés (17)

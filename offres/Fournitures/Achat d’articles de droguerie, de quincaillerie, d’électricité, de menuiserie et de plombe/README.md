@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (69)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 14:00 | 50/2026/CHPESS | [l’Achat de Produits de Peinture pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’E](2026-12-16_50-2026-CHPESS_430232.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 16/12/2026 14:00 | 09/26 | [ACHAT FOURNITURES DROGUERIE](2026-12-16_09-26_430231.md) | LE DIRECTEUR DU CENTRE DES ETUDES ET DE RECHERCHES DU PATRIMOINE MAROCO-LUSITANIEN EL JADIDA | EL JADIDA |
 | 16/12/2026 14:00 | 28/2026 | [Achat de Matériel d’entretien pour le réseau d’éclairage Public.](2026-12-16_28-2026_430051.md) | Commune rurale de BOUHOUDA | MAROC, TAOUNATE |
+| 16/12/2026 14:00 | 25/BC/2026 | [ACHAT DES TUYAU POLYÉTHYLÈNE (PEHD) D’EAU POTABL Certifiés ACS](2026-12-16_25-BC-2026_430229.md) | Commune rurale de TAZARINE | ZAGORA |
 | 16/12/2026 14:20 | 82/2026 | [Achat d'outillage et de matériel d'atelier pour l'ENSM:](2026-12-16_82-2026_427519.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 16/12/2026 14:30 | 42/2026 | [ACHAT D'ARTICLES DE QUINCAILLERIE](2026-12-16_42-2026_430367.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 16/12/2026 14:30 | 45/2026/PB/DFM/BG | [Achat d’articles de quincaillerie ; fournitures électriques et de plomberie sanitaire pour entretien et réparation de lo](2026-12-16_45-2026-PB-DFM-BG_430342.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
@@ -60,19 +61,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 14:40 | KF-BC/33-2026 | [Achat Du Matériel Et Outillage Nécessaire A L’entretien Du Réseau Routier De La DPETL De Khénifra-Province De Khénifra-](2026-12-16_KF-BC-33-2026_430371.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KHENIFRA | KHENIFRA |
 | 16/12/2026 14:45 | 112/2026/BG | [Achat de petit outillage pour la Préfecture d’Arrondissements de Sidi Bernoussi](2026-12-16_112-2026-BG_430284.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 15:00 | 31/2026/INAU | [achat de fournitures électriques au profit de l'INAU](2026-12-16_31-2026-INAU_430269.md) | INSTITUT NATIONAL D'AMENAGEMENT ET D'URBANISME | RABAT |
+| 16/12/2026 15:00 | 14/CPA/2026 | [ACHAT D'ARTICLE SANITAIRES ET DE PLOMBERIE](2026-12-16_14-CPA-2026_430354.md) | Province de AOUSSERD | AOUSSERD |
 | 16/12/2026 15:13 | 110/2026 | [Achat d'articles de plomberie.](2026-12-16_110-2026_429158.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 16/12/2026 15:15 | 70/AGM/2026 | [ACHAT DU MATERIEL TECHNIQUE AU PROFIT DE LA CT AGADIR MELLOUL PROVINCE DE TAROUDANT](2026-12-16_70-AGM-2026_429929.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |
 | 16/12/2026 15:15 | 15/CPA/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-16_15-CPA-2026_430380.md) | Province de AOUSSERD | AOUSSERD |
 | 16/12/2026 16:00 | 94/2026/INRH/CRT | [Fourniture et fabrication de chariot pour la multinet HydroBios MIDI pour URDO-CR-TANGER](2026-12-16_94-2026-INRH-CRT_430589.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 16/12/2026 16:00 | 93/2026/INRH/CRT | [Fourniture et fabrication de supports d’installation/déploiement du courantomètre électromagnétique JFE Advantech INFINI](2026-12-16_93-2026-INRH-CRT_430571.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 16/12/2026 16:00 | 33/I/2026 | [Achat de fournitures et matières pour peinture des bâtiments administratifs au sein des établissements scolaires](2026-12-16_33-I-2026_430148.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 16/12/2026 16:00 | 23/2026/Annulation | ❌ [Annulation de l'avis d'achat 23/2026 ayant pour objet: Fourniture des équipements et accessoires destinés à compléter l’](2026-12-16_23-2026-Annulation_430463.md) | DIRECTEUR DE LA PRISON LOCALE DE ES-SMARA | ES-SEMARA |
 | 16/12/2026 18:00 | 28/2026 | [Achat de matière d’œuvre et de petit outillage destinés aux travaux pratiques des filières du génie électrique : électri](2026-12-16_28-2026_428049.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 16/12/2026 18:00 | 22/2026 | [ACHAT DE PETIT MATÉRIEL ÉLECTRIQUE](2026-12-16_22-2026_430683.md) | Commune rurale de EL KBAB | KHENIFRA |
+| 16/12/2026 19:00 | 43/jeunesse/2026 | [ACHAT DES ARTICLES DE PLOMBERIE-SANITAIRE ET PROTECTION CONTRE INCENDIEDES COLONIES DES VACANCES RAS LMA , BENSMIM ET OU](2026-12-16_43-jeunesse-2026_430766.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
+| 16/12/2026 19:00 | 17/2026/FLLAN | [Achat d’articles de plomberie et sanitaire pour le compte de la FLLAN.](2026-12-16_17-2026-FLLAN_430735.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 16/12/2026 19:00 | 23/2026 | [ACHAT PETIT MATÉRIEL](2026-12-16_23-2026_430719.md) | Commune rurale de EL KBAB | KHENIFRA |
+| 16/12/2026 19:10 | 96/DMSPSG/2026 | [ACHAT D’OUTILLAGE POUR L’UNITE IONFORMATIQUE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIA](2026-12-16_96-DMSPSG-2026_430769.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
+| 17/12/2026 09:00 | 6/2026 | [achat de petit materiel](2026-12-17_6-2026_430634.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
 | 17/12/2026 10:00 | 48/2026 | [achat et pose de polyéthylène (les travaux de pose de polyéthylène seront exécutés par la fédération des associations de](2026-12-17_48-2026_429924.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
 | 17/12/2026 10:00 | 011/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages destinées à la formation Fabrication Mécanique pour les établissements ](2026-12-17_011-2026CFPBENMSIK_430543.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
 | 17/12/2026 10:00 | 010/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages électriques destinées à la formation Génie électrique pour les établiss](2026-12-17_010-2026CFPBENMSIK_430468.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
+| 17/12/2026 10:00 | 25/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA](2026-12-17_25-2026-CB_430577.md) | Commune Rurale de BOUCHFAA | TAZA |
 | 17/12/2026 11:00 | 22/2026 | [Achat de la matière d’œuvre et du petit outillage pour les filières Décors et Accessoire et PIE (Droguerie) au profit de](2026-12-17_22-2026_430101.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUARZAZATE | OUARZAZATE |
+| 17/12/2026 11:00 | 35/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE SABAA AIYOUN](2026-12-17_35-2026_430667.md) | Commune urbaine de SEBAA AIYOUN | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 07/2026 | [Achat de tube U-PVC et de moteurs des pompes immergées pour l'entretien des points d'eau.](2026-12-17_07-2026_429165.md) | Commune ERRAFIAYA | EL KELAA DES SRAGHNA |
 | 18/12/2026 11:30 | 26JZN0077 | [ACHAT DE FOURNITURE DE PLOMBERIE ET D’EQUIPEMENT SANITAIRE](2026-12-18_26JZN0077_428834.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 18/12/2026 12:00 | 70/2026/TDL | [Achat de matériel d’irrigation.](2026-12-18_70-2026-TDL_430385.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
 | 21/12/2026 12:00 | 77/2026 | [Achat de petit matériel électrique](2026-12-21_77-2026_429881.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 

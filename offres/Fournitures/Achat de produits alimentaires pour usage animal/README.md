@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 16/12/2026 18:00 | 42/2026/ITAT/BA | [achat d'alimentation pour les animaux de la ferme d'application](2026-12-16_42-2026-ITAT-BA_430736.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 
 ## Clôturés (4)
 
