@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 15:00 | CRE05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Coiffure Destin](2026-12-14_CRE05-2026_429185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 14/12/2026 21:00 | 45/CRO-DOE/2026 | [Achat de livres au profit des participants et invités au colloque scientifique organisées par Conseil Local des Oulémas ](2026-12-14_45-CRO-DOE-2026_429546.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 21:25 | 2-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-14_2-1-12-12-INV-2026_429567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
@@ -25,11 +24,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 33/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-16_33-2026-BC-DCQANSK_429975.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
 | 16/12/2026 12:00 | 32/E/2026 | [achat de fournitures scolaires pour le compte de la direction provincial Ain chock](2026-12-16_32-E-2026_429874.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
+| 16/12/2026 15:50 | 76/2026 | [ACHAT DE JEUX ÉDUCATIFS DESTINÉS AUX ATELIERS ÉDUCATIFS DES GARDERIES D’ENFANTS RELEVANT DU DÉPARTEMENT DE LA JEUNESSE –](2026-12-16_76-2026_430452.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
+| 16/12/2026 16:00 | 37/FMD/2026 | [Achat de matériel d'enseignement au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-16_37-FMD-2026_430469.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 16/12/2026 16:05 | 42/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_42-2026_430465.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 17/12/2026 10:00 | 57/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-17_57-2026_430549.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
+| 17/12/2026 12:30 | 08/CPGE/TAZA/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU CPGE -TAZA.](2026-12-17_08-CPGE-TAZA-2026_430415.md) | LYCEE QUALIFIANT CHARIF AL IDRISSI - CENTRE CPGE TAZA | MAROC, TAZA |
 
-## Clôturés (33)
+## Clôturés (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 15:00 | CRE05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Coiffure Destin](2026-12-14_CRE05-2026_429185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 14/12/2026 12:15 | 135/2026 | [projet centre d’enseignement de la langue anglaise au profit de l’Auto Entrepreneur AQERTIT ADIL.](2026-12-14_135-2026_429279.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 12:00 | 26/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo BiotecV](2026-12-14_26-12-FNC-2026_427475.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 25/12/FNC/2026 | [Achat de matériel d'enseignement pour Labo GEG](2026-12-14_25-12-FNC-2026_427454.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |

@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 17/12/2026 11:00 | 19/2026 | [ACHAT DE TOUT-VENANT AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION D'AMENAGEMENT](2026-12-17_19-2026_430388.md) | Province de EL HAJEB | EL-HAJEB |
 
 ## Clôturés (1)
 

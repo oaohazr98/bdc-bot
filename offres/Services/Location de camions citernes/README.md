@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 16/12/2026 16:00 | 30/2026 | [Location d’un camion-citerne pour l’arrosage des pistes desservant les douars relevant de la Commune de Béni Gorfet.](2026-12-16_30-2026_430548.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 
 ## Clôturés (2)
 

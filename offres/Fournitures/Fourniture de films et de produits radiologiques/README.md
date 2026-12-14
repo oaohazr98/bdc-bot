@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 09:00 | 66/2026 | [ACHAT DE FOURNITURE DE RADIOLOGIE AU PROFIT DE LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA P](2026-12-16_66-2026_429752.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
+| 16/12/2026 16:10 | 80/2026/drsps-dt | [Fourniture des Film radiologique numérique sec (clichés) compatible avec le reprographe AGFA DRYSTAR 5302](2026-12-16_80-2026-drsps-dt_430486.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 
 ## Clôturés (6)
 

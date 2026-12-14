@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
-| 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
-| 14/12/2026 16:00 | 94/2026/CRRATNG | [Réparation et mise en service des appareils de distillation](2026-12-14_94-2026-CRRATNG_427423.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
-| 14/12/2026 16:00 | 52/2026/CHRG | [Maintenance préventive et corrective d’unité de traitement et de distribution d’eau pour centre d’hémodialyse.](2026-12-14_52-2026-CHRG_429435.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
-| 14/12/2026 16:00 | 68/2026 | [Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.](2026-12-14_68-2026_429370.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
-| 14/12/2026 16:58 | 60/BG/2026 | [Entretien et fonctionnement du réseau de transmission déjà existant de type Simens Hicom 352](2026-12-14_60-BG-2026_429483.md) | WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH | MAROC, FES |
 | 14/12/2026 19:30 | 135/CHPZ/2026 | [REPARATION ET A LA REMISE EN ETAT DE FONCTIONNEMENT D'UN EQUIPEMENT MEDICOTECHNIQUE DE RADIOLOGIE INSTALLE AU CENTRE HOS](2026-12-14_135-CHPZ-2026_429520.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 14/12/2026 20:15 | 07/2026 | [Entretien et réparation du matériel de bureau pour le compte du service de la formation professionnelle de Tétouan.](2026-12-14_07-2026_429541.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 15/12/2026 10:00 | 69/ONSSA/DRFM/2026 | [Entretien, maintenance et mise en service des caméras de surveillance des entités relevant de la direction régionale de ](2026-12-15_69-ONSSA-DRFM-2026_427323.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES |
@@ -24,16 +17,32 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 59SP2026 | [Entretien et réparation des matériels et installations techniques DU SIEGE DE L’ADMINISTRATION DES DOUANES ET IMPOTS IND](2026-12-16_59SP2026_429907.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | RABAT, SALE, SKHIRATE-TEMARA, CASABLANCA, BENSLIMANE |
 | 16/12/2026 12:00 | HLAT/11/2026 | [Entretien et réparation des installations techniques](2026-12-16_HLAT-11-2026_429892.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 16/12/2026 12:00 | 73/2026 | [ENTRETIEN ET MAINTENANCE DES ASCENSEURS AU SIEGE DE LA DELEGATION GENERALE A L’ADMINISTRATION PENITENTIAIRE ET A LA REIN](2026-12-16_73-2026_429870.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
+| 16/12/2026 15:00 | 74/2026 | [LA MAINTENANCE PREVENTIVE ET CURATIVE Y COMPRIS FOURNITURE DES PIECES DE RECHANGE DES ASCENSEURS SELON LES CLAUSES TECHN](2026-12-16_74-2026_430410.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 16/12/2026 15:00 | 48/2026 | [Fourniture et installation de matériel pour la réparation d'une chaudière](2026-12-16_48-2026_430359.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
+| 16/12/2026 15:30 | 85/2026 | [Maintenance des postes électriques de la Cité Universitaire Amerchiche et son annexe. IMPORTANT : Le bon de commande n’e](2026-12-16_85-2026_430450.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 16/12/2026 16:00 | 55/DPJELJADIDA/2026 | [REPARATION, ENTRETIEN ET REMPLACEMENT DES PIECES DEFECTUEUSES DES PHOTOCOPIEURS ET DES FAX POUR LE COMPTE DE LA CIRCONSC](2026-12-16_55-DPJELJADIDA-2026_430536.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'EL JADIDA | EL JADIDA, SIDI BENNOUR |
+| 16/12/2026 16:00 | 02/2026BF | [Prestation d'entretien, réparation et maintenance des équipements et matériels au profit de Complexe de Formation DAKHLA](2026-12-16_02-2026BF_430502.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE DAKHLA | DAKHLA |
+| 16/12/2026 16:00 | 34/E/2026 | [Entretien curatif, fourniture des pièces de rechange d’origine constructeur ou équivalent et matières consommables pour ](2026-12-16_34-E-2026_430376.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 16/12/2026 16:10 | 43/2026 | [Entretien et réparation du mobilier, du matériel de bureau et du matériel d’impression au profit de l’Ecole Normale Supé](2026-12-16_43-2026_430491.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 16/12/2026 16:15 | 17/2026 | [Entretien et réparation de la machine tour parallèle conventionnelle de L’institut spécialisé Industriel Casablanca, rel](2026-12-16_17-2026_430500.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL AIN SEBAA HAY MOHAMMEDI | MAROC, CASABLANCA |
+| 16/12/2026 16:30 | 18/2026/DRLD | [Entretien et réparations des biens mobiliers de la Direction Régionale de NARSA de Laâyoune Sakia EL Hamra et Dakhla Oue](2026-12-16_18-2026-DRLD_430498.md) | LA DIRECTION REGIONALE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE DE LA REGION LAAYOUNE SAKIA ELHAMRA ET DAKHLA OUAD EDDAHAB | MAROC, LAAYOUNE, BOUJDOUR, ES-SEMARA, DAKHLA |
 | 16/12/2026 18:00 | CFAZ20/2026 | [Travaux de Maintenance et de réparation des équipements de l'établissement ISTHT EL HAOUZIA relevant de OFPPT / CFP AZEM](2026-12-16_CFAZ20-2026_426774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 17/12/2026 09:00 | 48/DRANEF.O/2026 | [Entretien et réparation du matériel de bureau de la Direction Régionale de l'ANEF de l'Oriental siège et des Directions ](2026-12-17_48-DRANEF-O-2026_429734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 14:00 | 100/2026/DRANEF-FM | [Entretien et réparation de matériel de bureau relevant la Direction Régionale de l’Agence Nationale des Eaux et Forêts d](2026-12-17_100-2026-DRANEF-FM_428105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 
-## Clôturés (60)
+## Clôturés (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 16:58 | 60/BG/2026 | [Entretien et fonctionnement du réseau de transmission déjà existant de type Simens Hicom 352](2026-12-14_60-BG-2026_429483.md) | WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH | MAROC, FES |
+| 14/12/2026 16:00 | 94/2026/CRRATNG | [Réparation et mise en service des appareils de distillation](2026-12-14_94-2026-CRRATNG_427423.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
+| 14/12/2026 16:00 | 52/2026/CHRG | [Maintenance préventive et corrective d’unité de traitement et de distribution d’eau pour centre d’hémodialyse.](2026-12-14_52-2026-CHRG_429435.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
+| 14/12/2026 16:00 | 68/2026 | [Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.](2026-12-14_68-2026_429370.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
+| 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
+| 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
+| 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 14/12/2026 12:00 | 14/2026/AUBB | [Entretien, réparation, maintenance et mise en marche des climatiseurs installés au siège de l’Agence Urbaine de Berrechi](2026-12-14_14-2026-AUBB_425289.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
 | 14/12/2026 12:00 | 30CT.SB/2026 | [Entretien courant de matériel technique (CLIMATISEURS) au profit de la commune territoriale Bidi Bourja.](2026-12-14_30CT-SB-2026_427739.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 14/12/2026 12:00 | 15/2026DRANEF-SM/SAF | [Entretien et réparation du mobilier et du matériel de Bureau au profit de la Direction Régionale de l’Agence Nationale d](2026-12-14_15-2026DRANEF-SM-SAF_427118.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |

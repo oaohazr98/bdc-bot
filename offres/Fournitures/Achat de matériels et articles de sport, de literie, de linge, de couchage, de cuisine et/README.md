@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 16:00 | 73/2026 | [Acquisition du matériel et des équipements de cuisine au profit des établissements de la deuxième chance relevant de la ](2026-12-14_73-2026_428073.md) | Direction Provinciale du MEN FES | FES |
-| 14/12/2026 16:00 | 06/2026/INDH | [Equipement d'atelier de cuisine du centre UNFM Ouislane Préfecture de Meknès](2026-12-14_06-2026-INDH_428749.md) | GOUVERNEUR DE LA PREFECTURE DE MEKNES | MEKNES |
-| 14/12/2026 16:15 | 24.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-14_24-2026-DPSI_429451.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
-| 14/12/2026 16:30 | 10/2026 | [ACHAT DE MATERIEL DE SPORTS POUR LES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE A JERADA](2026-12-14_10-2026_429464.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
-| 14/12/2026 16:30 | BC/59/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-14_BC-59-2026-CH_429465.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |
-| 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 15/12/2026 09:00 | 22/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation professionnelle indus](2026-12-15_22-2026_428056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 15/12/2026 09:00 | 30/2026 | [ACHAT DE MACHINE A LAVER POUR LE FOYER FEMININ BERRCHIDE RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE BERRCHID](2026-12-15_30-2026_429587.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 09:30 | 16/2026/ITAT/BC | [Achat de matériel pour l'internat de l'ITA de Tiflet](2026-12-15_16-2026-ITAT-BC_424610.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
@@ -35,12 +29,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 27/2026 | [Achat des articles de sport pour organisation de tournois et manifestations sportives.](2026-12-16_27-2026_429857.md) | Commune urbaine de SIDI KACEM | SIDI KACEM |
 | 16/12/2026 12:00 | 89/ITSAIH/2026 | [Achat matériel de literie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_89-ITSAIH-2026_429841.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
 | 16/12/2026 12:00 | 87/ITSAIH/2026 | [Achat de matériel de cuisine et de buanderie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – A](2026-12-16_87-ITSAIH-2026_429832.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
+| 16/12/2026 12:00 | 12/2026/CRMEFCS | [Achat de literie pour Centre Régional des Métiers de l'Éducation et de la Formation Casablanca-Settat et ses annexes (Si](2026-12-16_12-2026-CRMEFCS_429964.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
+| 16/12/2026 12:00 | 149/2026/PSS/MOHAMMEDIA | [Achat de couverture au profit de la polyclinique CNSS Mohammedia.](2026-12-16_149-2026-PSS-MOHAMMEDIA_429855.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 16/12/2026 13:00 | 19-2026 | [ACHAT DES ARTICLS DE SPORT POUR LA DIRECTION PROVINCIALE DE LA JEUNESSE D’AZILAL.](2026-12-16_19-2026_430003.md) | Délégation Provinciale de la Jeunesse et des Sports d'Azilal | AZILAL |
+| 16/12/2026 15:15 | 21/TZ/2026 | [Achat d’article de sport.](2026-12-16_21-TZ-2026_430314.md) | C.T. TAZEMMOURT | TAROUDANNT |
+| 16/12/2026 15:30 | 45/2026 | [Acquisition d’articles de sport divers au profit des étudiants résidents participants aux diverses compétitions sportive](2026-12-16_45-2026_430499.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 15:30 | 36/2026 | ❌ [ACHAT DE MATERIEL DE SPORT](2026-12-16_36-2026_430423.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 16/12/2026 15:45 | 22/2026 | [ACQUISITION ET INSTALLATION DES EQUIPEMENTS SPORTIFS EXTERIEURS AU CENTRE SOCIO-SPORTIF DE PROXIMITE LALLA HASSNA COMMUN](2026-12-16_22-2026_430520.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS CHTOUKA - AIT BAHA - INEZGANE | INEZGANE-AIT MELLOUL |
+| 16/12/2026 15:55 | 18/2026/CHP | [Achat de matériel de literie et de couchage pour CHP ASSA-ZAG](2026-12-16_18-2026-CHP_428379.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
+| 16/12/2026 16:00 | 41/2026 | [Achat d’articles de sport pour la FEG USMS.](2026-12-16_41-2026_430298.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
+| 17/12/2026 12:00 | 69/2026/TDL | [Achat de petit matériel et ustensiles de cuisine.](2026-12-17_69-2026-TDL_430238.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (88)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
+| 14/12/2026 16:30 | 10/2026 | [ACHAT DE MATERIEL DE SPORTS POUR LES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE A JERADA](2026-12-14_10-2026_429464.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
+| 14/12/2026 16:30 | BC/59/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-14_BC-59-2026-CH_429465.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |
+| 14/12/2026 16:15 | 24.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-14_24-2026-DPSI_429451.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
+| 14/12/2026 16:00 | 73/2026 | [Acquisition du matériel et des équipements de cuisine au profit des établissements de la deuxième chance relevant de la ](2026-12-14_73-2026_428073.md) | Direction Provinciale du MEN FES | FES |
+| 14/12/2026 16:00 | 06/2026/INDH | [Equipement d'atelier de cuisine du centre UNFM Ouislane Préfecture de Meknès](2026-12-14_06-2026-INDH_428749.md) | GOUVERNEUR DE LA PREFECTURE DE MEKNES | MEKNES |
 | 14/12/2026 14:00 | 28/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation BERKANE.](2026-12-14_28-2026_427974.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 14/12/2026 14:00 | BC55DPE/2026 | [ACHAT DES MACHINES A LAVER DESTINES A DE DELEGATION DE LA SANTE ET DE PROTECTION SOCIALE ERRACHIDIA.](2026-12-14_BC55DPE-2026_428897.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 14:00 | 40/2026 | [Achat des lits au profit du centre hospitalier provincial Hassan II de Khouribga.](2026-12-14_40-2026_429336.md) | DIRECTEUR CENTRE HOSPITALIER PROVINCIAL DE KHOURIBGA | KHOURIBGA |

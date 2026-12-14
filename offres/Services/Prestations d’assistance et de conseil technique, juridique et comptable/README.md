@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | BC27/2026 | [CONTRÔLE TECHNIQUES ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DU BLOC PÉDAGOGIQUE DE LA PRISON LOCALE DE TAROUDANT](2026-12-16_BC27-2026_429908.md) | DIRECTEUR DE LA PRISON LOCALE DE TAROUDANT | TAROUDANNT |
+| 16/12/2026 16:00 | 26/2026 | [Assistance technique pour réalisation des fiches et des cartes de classification des zones selon leur niveau d’équipemen](2026-12-16_26-2026_430422.md) | Commune TAMAZOUZTE | AL HAOUZ |
+| 16/12/2026 17:00 | BC/34/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume - Contrôle topographique](2026-12-16_BC-34-2026_429880.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
+| 17/12/2026 11:00 | 26/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-17_26-INV-DRCAFM-2026_430407.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |
+| 17/12/2026 11:00 | BC-52.26/I/DR5 | [Prestations de prospections phytosanitaires, au profit des services de la Direction Régionale de l'ONSSA -région de Draa](2026-12-17_BC-52-26-I-DR5_430191.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
+| 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
 ## Clôturés (9)
 

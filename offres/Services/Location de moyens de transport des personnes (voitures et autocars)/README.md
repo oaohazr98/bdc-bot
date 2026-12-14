@@ -2,10 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 14:30 | 473/ENA/2026 | [Location de deux (2) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décemb](2026-12-16_473-ENA-2026_430079.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 16/12/2026 15:00 | 155FCT-FSAC/2026 | [location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-16_155FCT-FSAC-2026_430436.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 16/12/2026 15:00 | 475/ENA/2026 | [Location de deux (2) véhicules de cinq (5) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décem](2026-12-16_475-ENA-2026_430434.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 
 ## Clôturés (8)

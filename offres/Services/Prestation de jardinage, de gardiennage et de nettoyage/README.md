@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
@@ -15,11 +13,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | 1.2027 | ❌ [gardiennage des locaux de la DR Tourisme d'Agadir DU 15 Janvier 2025 AU 27 Décembre 2027](2026-12-16_1-2027_429833.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 16/12/2026 13:00 | 11-2026 | [Entretien des espaces verts du Service de la Formation Professionnelle de Tétouan](2026-12-16_11-2026_430195.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
+| 16/12/2026 16:00 | 01/12/FNC/2026 | [Prestation de nettoyage des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_01-12-FNC-2026_430572.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
+| 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
+| 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 
-## Clôturés (29)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |

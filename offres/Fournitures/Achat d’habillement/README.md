@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 14:30 | 27/2026 | [ACHAT D’HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-14_27-2026_429375.md) | Commune rurale de OUTERBAT | MIDELT |
-| 14/12/2026 15:00 | 03/PN/PA/2026. | ❌ [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-14_03-PN-PA-2026_426604.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
-| 14/12/2026 15:00 | 30/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima .](2026-12-14_30-2026_429004.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
-| 14/12/2026 15:00 | 17/2026 | [ACHAT D’HABILLEMENT.](2026-12-14_17-2026_429327.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
-| 14/12/2026 15:15 | 31/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima Partie 2.](2026-12-14_31-2026_429010.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
-| 14/12/2026 15:15 | 135/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-14_135-BG-2026_429410.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 14/12/2026 16:00 | 20/2026/BG | [Achat d’habillement pour les chauffeurs et les ouvriers travaillant au sein de la Province de Khénifra.](2026-12-14_20-2026-BG_427654.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | KHENIFRA |
-| 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |
-| 14/12/2026 16:00 | 56/2026/ISPITSRABAT | [Achat d’articles de sport au profit des membres de l’association des étudiants de l’ISPITS Rabat.](2026-12-14_56-2026-ISPITSRABAT_429329.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 14/12/2026 19:30 | 25/2026 | [Achat d'habillement pour les agents de la commune](2026-12-14_25-2026_419826.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |
 | 14/12/2026 20:35 | 10/2026 | [Achat d’ habillements au profit des agents y ayant droit de la commune](2026-12-14_10-2026_429547.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 14/12/2026 21:00 | 44/CRO-DOE/202 | [Achat de packs de naissance au profit des bénéficiaires d'une action sociale organisée par les Conseils des Oulémas de l](2026-12-14_44-CRO-DOE-202_429542.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
@@ -29,14 +20,31 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 09:00 | 25/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-16_25-2026_427649.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
 | 16/12/2026 10:00 | 36/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_36-CAN-2026_428075.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 16/12/2026 12:00 | 31/2026/BC/CTN | [ACHAT D'HABILLMENT DES AGENTS.](2026-12-16_31-2026-BC-CTN_429954.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
+| 16/12/2026 12:00 | 90/ITSAIH/2026 | [Achat de casquettes personnalisées pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_90-ITSAIH-2026_429856.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
+| 16/12/2026 14:00 | 30/BC-BG2/2026 | [Achat d’habillement pour le compte de la province de Guelmim](2026-12-16_30-BC-BG2-2026_430256.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
+| 16/12/2026 15:00 | 15/2026/CH | [Achat d'habillement / vêtements de travail et d’équipements de protection individuelle de la Commune de Houderrane.](2026-12-16_15-2026-CH_430379.md) | Commune rurale de HOUDERRANE | KHEMISSET |
+| 16/12/2026 15:10 | 44/2026 | [Achat de vêtements de travail au profit des agents de métier de la Cité Universitaire Settat](2026-12-16_44-2026_430461.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 15:35 | 23/TZ/2026 | [ACHAT DE VÊTEMENTS DE TRAVAIL AU PROFIT DES AGENTS COMMUNAUX Y AYANT DROIT.](2026-12-16_23-TZ-2026_430382.md) | C.T. TAZEMMOURT | TAROUDANNT |
+| 16/12/2026 15:35 | 16/2026/CHPAZ | [Achat d'habillement pour le personnel du CHP ASSA ZAG](2026-12-16_16-2026-CHPAZ_428341.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
+| 16/12/2026 16:00 | 83/2026 | [Achat d’habillement d’agents](2026-12-16_83-2026_430533.md) | Commune urbaine de TAOUNATE | TAOUNATE |
+| 16/12/2026 16:15 | 82/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-16_82-2026_430612.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 16/12/2026 16:30 | 33/26 | [Achat d’habillements de travail de prêt à porter pour les agents de l’Agence Urbaine de Fès](2026-12-16_33-26_429844.md) | AGENCE URBAINE DE FES | FES |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (56)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 16:00 | 20/2026/BG | [Achat d’habillement pour les chauffeurs et les ouvriers travaillant au sein de la Province de Khénifra.](2026-12-14_20-2026-BG_427654.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | KHENIFRA |
+| 14/12/2026 16:00 | 3/2026/ABBA | [Achat d'Habillement au profit des visiteurs au chantier du barrage Beni Azimane - P / Driouch.](2026-12-14_3-2026-ABBA_428709.md) | CHEF D'AMENAGEMENT DU BARRAGE BENI AZIMANE | DRIOUCH |
+| 14/12/2026 16:00 | 56/2026/ISPITSRABAT | [Achat d’articles de sport au profit des membres de l’association des étudiants de l’ISPITS Rabat.](2026-12-14_56-2026-ISPITSRABAT_429329.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 14/12/2026 15:15 | 31/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima Partie 2.](2026-12-14_31-2026_429010.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
+| 14/12/2026 15:15 | 135/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-14_135-BG-2026_429410.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
+| 14/12/2026 15:00 | 03/PN/PA/2026. | ❌ [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-14_03-PN-PA-2026_426604.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
+| 14/12/2026 15:00 | 30/2026 | [Achat d’Habillement au profit de la DPETL d’Al Hoceima .](2026-12-14_30-2026_429004.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
+| 14/12/2026 15:00 | 17/2026 | [ACHAT D’HABILLEMENT.](2026-12-14_17-2026_429327.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 14/12/2026 14:30 | 27/2026 | [ACHAT D’HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-14_27-2026_429375.md) | Commune rurale de OUTERBAT | MIDELT |
 | 14/12/2026 14:00 | 256/2026 | [Achat de costumes complets au profit des chauffeurs de la fondation nationale des musées](2026-12-14_256-2026_427973.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 14/12/2026 12:00 | 31/2026 | [ACHAT D HABILLEMENT POUR DES AGENTS AYANT DROIT](2026-12-14_31-2026_427595.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 14/12/2026 12:00 | 30/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-14_30-2026_428652.md) | Commune SAADA | MARRAKECH |

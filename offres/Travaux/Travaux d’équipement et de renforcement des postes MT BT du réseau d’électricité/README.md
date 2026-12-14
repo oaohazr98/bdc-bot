@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
+| 16/12/2026 15:00 | 132/2026 | [Fourniture pose et installation d'un réseau de panneaux solaires LED](2026-12-16_132-2026_428371.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 
 ## Clôturés (6)
 

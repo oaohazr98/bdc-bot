@@ -2,16 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (4)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 16/12/2026 16:00 | 33/BG/2026 | [ACHAT DE BOIS DE CHAUFFAGE POUR DIFFERENTS POSTES DE COMMANDEMENT (CERCLE MIDELT, CERCLE ER-RICH , CERCLE BOUMIA , CERCL](2026-12-16_33-BG-2026_430504.md) | Province de Midelt | MIDELT |
+| 16/12/2026 16:00 | 62/2026 | [Achat de bois de chauffage destinée aux établissements scolaires primaires, lycées collégiaux et qualifiants relevant de](2026-12-16_62-2026_430503.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
+| 16/12/2026 16:00 | CMC-FM52/2026 | [Achat de Gaz de Butane destinés à la formation pour la CMC Fès-Meknès](2026-12-16_CMC-FM52-2026_430044.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 16/12/2026 16:20 | BCE55/CHPK/2026 | [ACHAT DE GAZOIL POUR LE CENTRE HOSPITALIER PROVINCIAL D'EL KELAA DES SRAGHNA.](2026-12-16_BCE55-CHPK-2026_391662.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 14/12/2026 15:00 | CMC-FM49/2026 | [Achat de papeterie et d’imprimés destinés à la formation pour la CMC Fès-Meknès](2026-12-14_CMC-FM49-2026_427541.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-
-## Clôturés (16)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 14:00 | 10/2026 | [Fourniture et livraison du bois de chauffage pour la direction provinciale de l'Energie et Mines de Midelt](2026-12-14_10-2026_429338.md) | DIRECTION REGIONALE DE LA TRANSITION ENERGETIQUE ERRACHIDIA | MIDELT |
 | 14/12/2026 11:00 | 93/2026/BG | [Achat de recharges des bouteilles de gaz et présentoir au profit de la préfecture de Marrakech](2026-12-14_93-2026-BG_429003.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:15 | BCN36/DR-FES/2026 | [Achat de bois de chauffage et recharge bouteilles de Gaz 12 KG avec consignation aux sièges des directions provinciales ](2026-12-14_BCN36-DR-FES-2026_426511.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | EL-HAJEB, IFRANE, BOULEMANE |

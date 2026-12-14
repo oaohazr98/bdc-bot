@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 21/2026 | [Maintenance et mise à jour de logiciel d’état civil assirah et réparation du matériel informatique de la commune SIDI RE](2026-12-15_21-2026_427978.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 17:00 | 33/2026 | [Entretien , Réparation et maintenance du matériel et logiciel informatique de l'état civil ( V11.1.143 ) de la commune S](2026-12-15_33-2026_429728.md) | Commune rurale Sidi Abed | EL JADIDA |
 | 16/12/2026 12:00 | 109/ISITT/2026 | [Administration de l’environnement Microsoft 365 Éducation (offre Office 365 A1) des étudiants et des enseignants au prof](2026-12-16_109-ISITT-2026_429858.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
+| 17/12/2026 11:00 | 38/2026/DRANEF-DT | [Entretien et réparation du matériel informatique et mise à jour des logiciels au profit de la Direction Régionale de l’A](2026-12-17_38-2026-DRANEF-DT_430274.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 
 ## Clôturés (2)
 

@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 14:30 | BCCAC28/2026 | [Etude pour la mise en place d’un système d’adressage pour la commune Ain Cheggag.](2026-12-14_BCCAC28-2026_428973.md) | COMMUNE AIN CHEGGAG | SEFROU |
-| 14/12/2026 14:30 | 55/CASL/2026 | [Étude technique relative au projet d'extension du réseau d'eau potable au douar Aïn Jerrah – Commune Ait Sebaa Lajrouf.](2026-12-14_55-CASL-2026_429374.md) | COMMUNE AIT SEBAA LAJROUF | SEFROU |
-| 14/12/2026 15:00 | 17/NARSA-DT/2026 | [ORGANISATION D’UNE FORMATION AU PROFIT DU PERSONNEL DE LA DIRECTION REGIONALE DE LA NARSA DRAA TAFILALET](2026-12-14_17-NARSA-DT-2026_427639.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIOANLE DE LA SECUTITE ROUTIERE DE LA REGION DRAA TAFILALET | ERRACHIDIA |
-| 14/12/2026 15:00 | 14/2026 | [La réalisation d'étude technique des travaux de construction en bicouche des pistes Consistance de la prestation](2026-12-14_14-2026_428109.md) | Commune rurale de AIT AMMAR | KHOURIBGA |
-| 14/12/2026 15:00 | 59/2026 | [Etude et conception de l’aménagement de l’espace touristique Boudilite](2026-12-14_59-2026_428405.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
-| 14/12/2026 15:30 | 32/2026 | [ÉTUDE DE PROTECTION DE LA FALAISE ADJACENTE A LA PLAGE DE SFIHA CONTRE LES CHUTES DE ROCHES, COMMUNE AJDIR, PROVINCE D’A](2026-12-14_32-2026_429015.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
-| 14/12/2026 16:30 | 53PT/BG/2026 | [Etude Technique et expertise des Travaux d'amenagement et d'entretien des Postes de Commandemant (Siège Postes commandem](2026-12-14_53PT-BG-2026_428922.md) | GOUVERNEUR DE TAOUNATE | TAOUNATE |
 | 15/12/2026 09:00 | 47/2026 | [ÉTUDE RELATIVE AUX TRAVAUX DE CONSTRUCTION D’UNE PISTE RELIANT LA RP1014 AU DOUAR AGHRAISS, SUR UNE LONGUEUR DE 4,97 KM,](2026-12-15_47-2026_428068.md) | Commune de AIT AMIRA | CHTOUKA-AIT BAHA |
 | 15/12/2026 10:00 | 13/2026 | [L’ETUDE DES TRAVAUX D’AMENAGEMENT DES MARCHES COMMUNAUX- MARCHE ALLAL BEN ABDELLAH ET MARCHE 11 JANVIER- A LA COMMUNE OU](2026-12-15_13-2026_426166.md) | Commune urbaine de OUISLANE | MEKNES |
 | 15/12/2026 10:00 | 81/2026/IM6LEC | [Etude d’aménagement intérieur et de définition des équipements portant sur la bibliothèque et les placards bâtis au sein](2026-12-15_81-2026-IM6LEC_426883.md) | INSTITUT MOHAMMED VI DES LECTURES ET ETUDES CORANIQUES | RABAT |
@@ -46,15 +39,43 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 31/2026 | [Etude technique de construction des liaisons routières au douar TALMAT,GOUNGUI et BIFIKHCHOU commune tiqqi](2026-12-16_31-2026_429800.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | 30/2026 | [ETUDE ET ASSISTANCE TECHNIQUE RELATIVES TERRAIN PROXIMITE AU DOUAR TIQQI,IMIGHZER ET TINFTAH COMMUNE TIQQI](2026-12-16_30-2026_429799.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 16/12/2026 13:00 | 29-2026 | [Etudes Générales :Suivi et contrôle des Travaux d’aménagement des pistes sur 1870 ml aux douars Old ayad-Ouled boubker-G](2026-12-16_29-2026_429875.md) | Commune SIDI M'HAMED CHELH | SIDI KACEM |
+| 16/12/2026 13:00 | 48/26 | [Etude technique pour la réalisation d’un passage submersible destiné aux piétons au douar Tamazirte Imaizen](2026-12-16_48-26_430156.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
+| 16/12/2026 14:00 | 05/2026 | [L’Assistance, suivi et contrôle du MARCHE N° 01/2026/CTSA RELATIF AU TRAVAUX DE CONSTRUCTION DES PISTES SUIVANTES : - 1)](2026-12-16_05-2026_430226.md) | Commune de SIDI ABDELKRIM | MAROC, SETTAT |
 | 16/12/2026 15:00 | 15/2026 | [ETUDE GEOLOGIQUE POUR LA DETERMINATION DU SITE D’EXPLOITATION D’UNE CARRIERE DE PIERRES A LA COMMUNE DE M’SIED PROVINCE ](2026-12-16_15-2026_430065.md) | Commune rurale de MSIED | MAROC, TAN-TAN |
 | 16/12/2026 15:00 | 125/2026/ENSAO | [L’organisation d’une formation en Conception de solutions innovantes et des prototypages en faveur des élèves ingénieurs](2026-12-16_125-2026-ENSAO_430062.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 16/12/2026 15:00 | 109/2026 | [Etude technique de protection incendie aux différents bâtiments à la cite universitaire d’Agadir.](2026-12-16_109-2026_430406.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 16/12/2026 15:00 | 17/2026/DRLD | [Organisation d’une formation au profit du personnel de la Direction Régionale de L’Agence Nationale de la Sécurité Routi](2026-12-16_17-2026-DRLD_430118.md) | LA DIRECTION REGIONALE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE DE LA REGION LAAYOUNE SAKIA ELHAMRA ET DAKHLA OUAD EDDAHAB | MAROC, LAAYOUNE |
+| 16/12/2026 15:30 | 20/2026 | [Etablissement du diagnostic et Etude technique des travaux de maintenance et de réhabilitation du réseau électrique d’éc](2026-12-16_20-2026_430361.md) | Commune rurale de SIDI GHIATE | AL HAOUZ |
+| 17/12/2026 10:00 | 39/2026 | [Établissement d’une étude topographique d’un lot de terrain à détacher d’un lot existant, destiné à la construction d’un](2026-12-17_39-2026_430524.md) | Commune rurale de AIT BLAL | AZILAL |
+| 17/12/2026 10:00 | 36/2026/DRANEF-DT | [Suivi et assistance aux travaux d’ouverture d’une piste forestière relevant de la direction provinciale de l’Agence Nati](2026-12-17_36-2026-DRANEF-DT_430152.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | MIDELT |
+| 17/12/2026 10:00 | 29/2026 | [Etude et suivi du projet de protection et sécurisation du site archéologique au commune ighoud](2026-12-17_29-2026_430073.md) | Commune IGHOUD | YOUSSOUFIA |
 | 17/12/2026 12:00 | 55/2026 | [REALISATION DE PRESTATIONS DE FORMATION AU PROFIT DU PERSONNEL DE L’AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE](2026-12-17_55-2026_428280.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
+| 17/12/2026 12:00 | 55/2026 | [Étude technique de deux pistes rurales – Commune de BNI SELMANE – Province de CHEFCHAOUEN](2026-12-17_55-2026_430234.md) | Commune rurale de BNI SELMANE | CHEFCHAOUEN |
+| 17/12/2026 12:00 | 32/2026 | [- Etude Technique Pour Aménagement des pistes des douars : OULED KHRISS, AABIDAT LMHARIR, OULED SAID, AABICHAT, OULED SE](2026-12-17_32-2026_430190.md) | Commune KHNICHET | SIDI KACEM |
+| 17/12/2026 12:00 | 11/DR-ERRACHIDIA/2026 | [Etudes techniques et suivi des travaux d'aménagement du bâtiment abritant DAR AL MOUWATEN GOULMIMA relevant de la direct](2026-12-17_11-DR-ERRACHIDIA-2026_429991.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 17/12/2026 13:00 | 73/2026 | [Réalisation des prestations topographiques, cadastrales et de régularisation foncière relatives aux biens et équipements](2026-12-17_73-2026_429962.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
+| 17/12/2026 13:30 | 27/2026 | [Assistance Et Conseil Technique à La Commission D'appel D'offre en Ce Qui Concerne L'AO N°14/2026 Ayant L'objet: Acquisi](2026-12-17_27-2026_430208.md) | Commune rurale de MY BOUSSELHAM | KENITRA |
+| 21/12/2026 10:00 | 13/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-21_13-2026_430425.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
 | 21/12/2026 13:00 | 09/2026 | [Etude, Suivi Et Contrôle Des Travaux Construction D’un Abri En Charpente Métallique Au Niveau De l’administration de La ](2026-12-21_09-2026_430084.md) | Commune rurale de OULAD ALI TOUALAA | BENSLIMANE |
+| 21/12/2026 14:00 | 46/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430601.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 14:00 | 46/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430414.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:00 | 47/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE : Maitrise des évolutions réglementaires internationales (Eur](2026-12-21_47-2026-EACCE_430585.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:00 | 48/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE : Formation sur les exigences techniques et réglementaires re](2026-12-21_48-2026-EACCE_430562.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:00 | 48/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE : Formation sur les exigences techniques et réglementaires re](2026-12-21_48-2026-EACCE_430444.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:00 | 47/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE : Maitrise des évolutions réglementaires internationales (Eur](2026-12-21_47-2026-EACCE_430430.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:30 | 49/2026/EACCE | [Réalisation de formation sur les principes et la mise en œuvre de la norme ISO 45001.](2026-12-21_49-2026-EACCE_430522.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
-## Clôturés (82)
+## Clôturés (89)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 16:30 | 53PT/BG/2026 | [Etude Technique et expertise des Travaux d'amenagement et d'entretien des Postes de Commandemant (Siège Postes commandem](2026-12-14_53PT-BG-2026_428922.md) | GOUVERNEUR DE TAOUNATE | TAOUNATE |
+| 14/12/2026 15:30 | 32/2026 | [ÉTUDE DE PROTECTION DE LA FALAISE ADJACENTE A LA PLAGE DE SFIHA CONTRE LES CHUTES DE ROCHES, COMMUNE AJDIR, PROVINCE D’A](2026-12-14_32-2026_429015.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
+| 14/12/2026 15:00 | 17/NARSA-DT/2026 | [ORGANISATION D’UNE FORMATION AU PROFIT DU PERSONNEL DE LA DIRECTION REGIONALE DE LA NARSA DRAA TAFILALET](2026-12-14_17-NARSA-DT-2026_427639.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIOANLE DE LA SECUTITE ROUTIERE DE LA REGION DRAA TAFILALET | ERRACHIDIA |
+| 14/12/2026 15:00 | 14/2026 | [La réalisation d'étude technique des travaux de construction en bicouche des pistes Consistance de la prestation](2026-12-14_14-2026_428109.md) | Commune rurale de AIT AMMAR | KHOURIBGA |
+| 14/12/2026 15:00 | 59/2026 | [Etude et conception de l’aménagement de l’espace touristique Boudilite](2026-12-14_59-2026_428405.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
+| 14/12/2026 14:30 | BCCAC28/2026 | [Etude pour la mise en place d’un système d’adressage pour la commune Ain Cheggag.](2026-12-14_BCCAC28-2026_428973.md) | COMMUNE AIN CHEGGAG | SEFROU |
+| 14/12/2026 14:30 | 55/CASL/2026 | [Étude technique relative au projet d'extension du réseau d'eau potable au douar Aïn Jerrah – Commune Ait Sebaa Lajrouf.](2026-12-14_55-CASL-2026_429374.md) | COMMUNE AIT SEBAA LAJROUF | SEFROU |
 | 14/12/2026 14:00 | 062026/DPA/48/SAHA | [ETUDE ET SUIVI DES TRAVAUX D’AMENAGEMENT DES UNITES DE VALORISATION DANS LES COMMUNES TERRITORIALES SERGHINA ET TALZEMT,](2026-12-14_062026-DPA-48-SAHA_428718.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 14/12/2026 14:00 | 13/2026 | [Etude de Conception, développement et mise en œuvre d’une base de données et d’un système d’information (archivage élect](2026-12-14_13-2026_428059.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
 | 14/12/2026 13:30 | 36/2026 | [ÉLABORATION DES ÉTUDES TECHNIQUES RELEVANT A LA COMMUNE TERRITORIALE IDA OU MOUMEN.](2026-12-14_36-2026_428674.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |

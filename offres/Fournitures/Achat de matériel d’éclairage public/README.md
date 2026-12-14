@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 15:00 | 09/2026 | [Achat de matériel d’entretien d’eclairage public](2026-12-14_09-2026_415965.md) | C.T. D'AHL TIFNOUTE | MAROC, TAROUDANNT |
 | 15/12/2026 10:00 | 49/be/2026 | [Achat de petit matériel électrique](2026-12-15_49-be-2026_426687.md) | Commune TAKATE | ESSAOUIRA |
 | 15/12/2026 11:30 | 18/2026 | [Achat fournitures électrique pour éclairage public .](2026-12-15_18-2026_426532.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 15/12/2026 12:00 | 20/2026 | [Achat de Matériel d’éclairage public pour entretien courant d’ouvrage d’électricité](2026-12-15_20-2026_427047.md) | Commune rurale de MELAAB | ERRACHIDIA |
@@ -19,15 +18,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 44/2026 | [Achat de Matériel électriques pour l'entretien courants de réseau et installation d'électricité à la commune de chouihia](2026-12-16_44-2026_429959.md) | Commune rurale de CHOUIHIYA | BERKANE |
 | 16/12/2026 12:00 | 29/2026/BC/CTN | [Achat de fourniture pour l'entretien et réparation courants de réseaux et installation électricité a la CT Tamda Noumerc](2026-12-16_29-2026-BC-CTN_429930.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 16/12/2026 12:00 | 32/2026 | [Achat de fourniture électrique pour l’entretien de réseau de l’éclairage public](2026-12-16_32-2026_429896.md) | COMMUNE DE BOUGHRIBA | BERKANE |
+| 16/12/2026 12:00 | 50/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-16_50-2026_429911.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 16/12/2026 12:20 | 018/2026 | [Achat de matériel d'entretien d'électricité publique](2026-12-16_018-2026_423308.md) | Commune rurale de M'HAJER | DRIOUCH |
 | 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
+| 16/12/2026 13:00 | 5/2026 | [FOURNITURE ET POSE ELECTRIQUE DESTINEESN A L'ENTRETIEN DES INSTALATIONS ELECTRIQUE](2026-12-16_5-2026_430139.md) | Commune MIKKES | MOULAY-YACOUB |
 | 16/12/2026 16:00 | 35/2026 | [Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public](2026-12-16_35-2026_429785.md) | Collectivité Territoriale de RISSANA JANOUBIA | LARACHE |
+| 16/12/2026 16:00 | 23/2026 | [Achat de matériel pour entretien courants de réseaux et installation d'éclairage public](2026-12-16_23-2026_430538.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
+| 17/12/2026 11:00 | 8/2026 | [Fournitures électriques](2026-12-17_8-2026_430082.md) | Collectivité territoriale de OULED BEN HAMMADI | SIDI SLIMANE |
+| 17/12/2026 11:00 | 33/2026 | [ACHAT DES LUMINAIRES LED 180 W POUR LE COMPTE DE LA COMMUNE TERRITORIALE BEN KHLIL - PROVINCE DE TANTAN](2026-12-17_33-2026_430032.md) | Commune rurale de BEN KHLIL | TAN-TAN |
+| 17/12/2026 12:00 | 21/2026 | [Achat de Matériel d’Entretien pour la commune de sidi ali el korati .](2026-12-17_21-2026_430171.md) | Commune SIDI ALI EL KORATI | ESSAOUIRA |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (42)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 15:00 | 09/2026 | [Achat de matériel d’entretien d’eclairage public](2026-12-14_09-2026_415965.md) | C.T. D'AHL TIFNOUTE | MAROC, TAROUDANNT |
 | 14/12/2026 13:30 | 31/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-14_31-2026_426665.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 14/12/2026 13:30 | 25/2026/CSF | [ACHAT DE MATERIELS POUR ENTRETIEN D’ECLAIRAGE PUBLIC](2026-12-14_25-2026-CSF_428019.md) | Commune STI FADMA | AL HAOUZ |
 | 14/12/2026 13:00 | 31/2026 | [Achat de Fournitures de matériels d’entretien d’ouvrages d’électricité publique au profit de la Commune Asni](2026-12-14_31-2026_427331.md) | Commune ASNI | AL HAOUZ |

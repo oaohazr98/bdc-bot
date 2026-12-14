@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,9 +21,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 32/2026/AUKH | [Véhicule de Tourisme Neuf](2026-12-16_32-2026-AUKH_428016.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 16/12/2026 13:00 | 15/2026 | [Acquisition d’un motocycle pour la commune territoriale de SADDINA.](2026-12-16_15-2026_424933.md) | Commune rurale de SADDINA | TETOUAN |
 | 16/12/2026 14:00 | 36/2026/ABHT | [Acquisition de deux véhicules utilitaires neufs.](2026-12-16_36-2026-ABHT_425951.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
+| 16/12/2026 14:00 | 49/2026 | [Achat de Balayeuse Autoportée, destinée à la Délégation Préfectorale de la Promotion Nationale de Rabat;](2026-12-16_49-2026_430278.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 16/12/2026 14:00 | 34/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-16_34-2026_430064.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 17/12/2026 09:00 | 10/2026/INRH/CRN | [Acquisition d'une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière du centre](2026-12-17_10-2026-INRH-CRN_430104.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
 | 17/12/2026 10:00 | 20/2026 | [ACHAT D'UN FOURGON MORTUAIRE AU PROFIT DE LA REGION FES MEKNES](2026-12-17_20-2026_430005.md) | REGION de FES - MEKNES | FES |
 | 17/12/2026 10:00 | 15/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda Superb » ou équivalent au profit de l’Agence Urbaine de Berrechid-B](2026-12-17_15-2026-AUBB_429976.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
+| 17/12/2026 11:00 | 81/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-17_81-2026-INRH-SIEGE-CASABLANCA_430454.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 
 ## Clôturés (17)
 

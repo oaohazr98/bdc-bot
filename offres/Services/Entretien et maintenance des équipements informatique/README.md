@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,9 +12,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 84/2026 | [Entretien de matériel informatique des services de la Province d'Assa Zag.](2026-12-16_84-2026_429918.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 16/12/2026 13:00 | 48/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-16_48-2026-DR4-ONSSA_409307.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 | 16/12/2026 15:00 | Bis14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-16_Bis14-fsan-26BF_429951.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 17/12/2026 09:00 | 49/DRANEF.O/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l'ANEF de l'Oriental siège et des Directio](2026-12-17_49-DRANEF-O-2026_429738.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 17/12/2026 10:00 | 46.2026 | [ENTRETIEN COURANT ET REPARATION DE MATERIEL INFORMATIQUE.](2026-12-17_46-2026_430249.md) | Commune de TANGARFA | SIDI IFNI |
+| 17/12/2026 10:00 | 53/2026 | [Mise en place d’un système de synchronisation des données de pointage avec le système d’information de la CCIS-SM , y co](2026-12-17_53-2026_430187.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 
 ## Clôturés (28)
 

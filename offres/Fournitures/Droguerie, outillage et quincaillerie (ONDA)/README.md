@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 10:00 | DP/019/ZAG/26 | [FOURNITURE D’OUTILLAGES TECHNIQUES AU PROFIT DE L’AÉROPORT DE ZAGORA](2026-12-21_DP-019-ZAG-26_430409.md) | ONDA - AEROPORT ZAGORA | ZAGORA |
 
 ## Clôturés (1)
 

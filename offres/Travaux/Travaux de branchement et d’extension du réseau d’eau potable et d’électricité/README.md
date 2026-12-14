@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 26/2026 | [FOURNITURE ET POSE D'UN GROOUPE ELECTROPOMPE .](2026-12-15_26-2026_428093.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 15/12/2026 15:30 | 31-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-15_31-2026_428027.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
+| 16/12/2026 14:00 | 24/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN.](2026-12-16_24-BP-2026_430299.md) | Province de TETOUAN | TETOUAN |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
 ## Clôturés (17)

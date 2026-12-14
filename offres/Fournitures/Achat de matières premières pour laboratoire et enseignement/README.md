@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | Consultation134-2026ENSAM | [Achat de matières premières de laboratoire de recherche au profit de L'ENSAM de Meknès](2026-12-16_Consultation134-2026ENSAM_426919.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 14:00 | 48/FPK/2026 | [Achat de Matières premières.](2026-12-16_48-FPK-2026_429811.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
 ## Clôturés (13)
 

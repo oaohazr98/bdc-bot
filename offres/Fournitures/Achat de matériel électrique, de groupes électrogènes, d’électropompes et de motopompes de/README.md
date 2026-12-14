@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,7 +12,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 07:00 | 47/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-16_47-2026_429810.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 16/12/2026 12:00 | 012/2026 | [Achat et installation des climatiseurs et caméra de surveillance pour la commune M'HAJER](2026-12-16_012-2026_423391.md) | Commune rurale de M'HAJER | DRIOUCH |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
+| 16/12/2026 14:00 | 53/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-16_53-2026_430247.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 16/12/2026 15:50 | 17/2026/CHP | [ACHAT, INSTALLATION ET CHANGEMENT DES ACCESSOIRES ET MISE EN MARCHE DE « POMPE IMMERGE » POUR LE CENTRE HOSPITALIER PROV](2026-12-16_17-2026-CHP_428368.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
+| 16/12/2026 16:10 | 21/2026 | [ACQUISITION DU MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-16_21-2026_430595.md) | COMMUNE DE BELYOUNECH | MDIQ-FNIDEQ |
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
+| 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
 | 17/12/2026 11:00 | 43/2026/CAE/PB | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_43-2026-CAE-PB_429978.md) | Commune rurale de AIT EL MANE | BOULEMANE |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
 

@@ -2,14 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 15/12/2026 13:45 | 53/2026 | [Recharge des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Cas](2026-12-15_53-2026_429690.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 15/12/2026 20:00 | 2026/DP/13 | [Recharge, Entretien et Vérification des extincteurs](2026-12-15_2026-DP-13_429778.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 16/12/2026 12:00 | 72/FONC/2026/ESEFK | [RECHARGE D'EXTINCTEURS pour l’ESEF Kénitra.](2026-12-16_72-FONC-2026-ESEFK_429867.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
+| 16/12/2026 12:00 | 32CUAR2026 | [Entretien et recharge des extincteurs de la cité universitaire Agdal](2026-12-16_32CUAR2026_429708.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
+| 16/12/2026 13:20 | 77/2026 | [ECHARGE D' EXTINCTEURS POUR LES ETABLISSEMENTS RELEVANT DE LADIRECTION PROVINCIALE DU DEPARTEMENT DE LA JEUNESSE BENSLIM](2026-12-16_77-2026_430239.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 16/12/2026 14:00 | Consultation137-2026ENSAM | [Entretien et recharge des Extincteurs de l’ENSAM de Meknès](2026-12-16_Consultation137-2026ENSAM_427604.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 16/12/2026 15:45 | 46/2026 | [Entretien et recharge des extincteurs de la Cité Université Settat](2026-12-16_46-2026_430545.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 17/12/2026 12:00 | 18/2026 | [Remise en état et recharge d’extincteurs](2026-12-17_18-2026_430160.md) | ARCHIVES DU MAROC | RABAT |
 
 ## Clôturés (12)
 

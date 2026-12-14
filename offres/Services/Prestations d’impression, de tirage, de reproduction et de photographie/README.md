@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 14:30 | 89/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-14_89-2026ESTF_428668.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
-| 14/12/2026 15:00 | 06/12/PUCD/2026 | [Prestation d’impression au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida dans le cadre de la Conf](2026-12-14_06-12-PUCD-2026_428012.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 14/12/2026 15:00 | 32/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_32-FNC-2026_429399.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
-| 14/12/2026 15:00 | 30/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_30-FNC-2026_429386.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
-| 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
-| 14/12/2026 16:00 | 03/12/FNC/2026 | [Prestations d’Impression au profit de l’ENSIASD Taroudant](2026-12-14_03-12-FNC-2026_429214.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
-| 14/12/2026 16:00 | 53/2026/ISPITSRABAT | [Services d’impression au profit de l’ISPITS Rabat.](2026-12-14_53-2026-ISPITSRABAT_429187.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 14/12/2026 23:45 | 56/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-14_56-DRC-2026_429605.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 15/12/2026 09:00 | 165/2026 | [PRESTATION D’IMPRESSION POUR LES BESOINS DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-15_165-2026_429540.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
@@ -27,15 +20,32 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | FEG90/2026 | [Prestation de conception et impression pour la Faculté D’économie Et De Gestion De Settat](2026-12-16_FEG90-2026_430039.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 16/12/2026 12:00 | 10/2026 | [Impression, conception, fourniture et installation d'une enseigne pour le Service de la Formation Professionnelle de Tét](2026-12-16_10-2026_429948.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
+| 16/12/2026 12:00 | 125/2026/INDH/PS | [Conception et Impressions de supports de communication destinés à la division de l’action sociale de la province de Sefr](2026-12-16_125-2026-INDH-PS_429894.md) | GOUVERNEUR PROVINCIAL DE SEFROU | MAROC, SEFROU |
 | 16/12/2026 13:00 | 02/GCTFM.D/2026 | [Prestations d’impression et de reproduction Au Profit du GCTFM.D](2026-12-16_02-GCTFM-D-2026_427608.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES FES-MEKNES DISTRIBUTION | MAROC, MEKNES |
+| 16/12/2026 14:00 | 08/2026 | [Fourniture et impression pour le déroulement de différents manifestations organisées par la faculté d’Economie et de Ges](2026-12-16_08-2026_429981.md) | FACULTE D'ECONOMIE ET DE GESTION-FES | MAROC, FES |
+| 16/12/2026 15:00 | 98/DMSPSD/2026 | [Diverses impressions destinées aux SRES relevant de la Délégation de la Santé et de la Protection Sociale de la Province](2026-12-16_98-DMSPSD-2026_430398.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 16/12/2026 15:00 | Consultation-106/2026 | [Impression des banderoles pour la cérémonie de remise des diplômes de la 3ème promotion, organisée à l'ENSA-BM.](2026-12-16_Consultation-106-2026_430383.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
+| 16/12/2026 15:10 | 04-12-2026-FNC | [Réalisation des prestations de conception et d’impression dans le cadre de l’organisation de conférence à FEG Ait MELLOU](2026-12-16_04-12-2026-FNC_430459.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 16/12/2026 15:30 | 57/FSJESS/2026 | [Impression dans le cadre d'un événement](2026-12-16_57-FSJESS-2026_430466.md) | FACULTE DES SCIENCES JURIDIQUES,ECONOMIQUES ET SOCIALE – SOUISSI | MAROC, RABAT |
+| 16/12/2026 15:30 | 56/2026/INSEA | [Travaux d’impression personnalisée pour le compte de l’Institut National de Statistique et d’Economie Appliquée (INSEA).](2026-12-16_56-2026-INSEA_430441.md) | INSTITUT NATIONAL DE STATISTIQUE ET D'ECONOMIE APPLIQUEE | RABAT |
+| 16/12/2026 15:30 | 05/FSJPN/2026 | [Prestations d’impression, de tirage, de reproduction et de photographie pour administration](2026-12-16_05-FSJPN-2026_430428.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - NADOR | NADOR |
+| 16/12/2026 17:00 | 37/2026 | [Impression des plaques signalétiques de bureau au profit du l’ISPITS LAAYOUNE](2026-12-16_37-2026_430517.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET DES TECHNIQUES DE SANTE - LAAYOUNE | LAAYOUNE |
 | 17/12/2026 09:00 | 52/DRANEF.O/2026 | [Impression des dossiers pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_52-DRANEF-O-2026_430052.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 10:00 | 19/2026/aut | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-17_19-2026-aut_430066.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
+| 17/12/2026 12:00 | 29/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique](2026-12-17_29-2026-BC-AUAH_430374.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (85)
+## Clôturés (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
+| 14/12/2026 16:00 | 03/12/FNC/2026 | [Prestations d’Impression au profit de l’ENSIASD Taroudant](2026-12-14_03-12-FNC-2026_429214.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 14/12/2026 16:00 | 53/2026/ISPITSRABAT | [Services d’impression au profit de l’ISPITS Rabat.](2026-12-14_53-2026-ISPITSRABAT_429187.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 14/12/2026 15:00 | 06/12/PUCD/2026 | [Prestation d’impression au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida dans le cadre de la Conf](2026-12-14_06-12-PUCD-2026_428012.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 14/12/2026 15:00 | 32/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_32-FNC-2026_429399.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
+| 14/12/2026 15:00 | 30/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_30-FNC-2026_429386.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
+| 14/12/2026 14:30 | 89/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-14_89-2026ESTF_428668.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 14/12/2026 14:15 | BC/TA45/2026 | [IMPRESSION DE DOCUMENTS POUR LE FONCTIONNEMENT DE LA DPETL DE TAROUDANT](2026-12-14_BC-TA45-2026_429364.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 14:00 | 40/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-14_40-BC-2026_425694.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 14/12/2026 14:00 | 21/FECAM/2026 | [Impression d’entête et d’enveloppe avec logo pour le compte de la Fédération des chambres d’agriculture.](2026-12-14_21-FECAM-2026_428504.md) | Fédération des Chambres d'Agriculture du Maroc | RABAT |

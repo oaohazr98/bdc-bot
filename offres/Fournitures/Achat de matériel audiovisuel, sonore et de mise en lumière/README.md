@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 14:30 | 158/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_158-2026_428785.md) | GOUVERNEUR DE BENSLIMANE | MAROC, CASABLANCA |
-| 14/12/2026 15:00 | 19/AUD-VIS/2026 | [Achat de matériel audio-visuel pour le compte de l’administration centrale du Ministère de l’Education Nationale, du Pré](2026-12-14_19-AUD-VIS-2026_427952.md) | Ministère de l’Education Nationale du Préscolaire et des Sports | RABAT |
-| 14/12/2026 15:00 | 72/2026 | [Achat de matériel audiovisuel destiné à la Direction régionale du Département de la Jeunesse de la région Béni Mellal-Kh](2026-12-14_72-2026_429109.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
-| 14/12/2026 16:00 | 55/DRC/2026 | [ACHAT DE MATERIEL AUDIOVISUEL, SONOR ET MIS EN LUMIERE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENI](2026-12-14_55-DRC-2026_429454.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA |
-| 14/12/2026 16:30 | 45/2026/INRH/CRC | [Fourniture et installation de SMART-TV pour un usage professionnel efficace et durable : Salle de réunion du CR de l’INR](2026-12-14_45-2026-INRH-CRC_427568.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 14/12/2026 18:30 | 79/2026/MIC | [Achat de matériel audiovisuel](2026-12-14_79-2026-MIC_429514.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 14/12/2026 18:30 | 70/2026 | [ACHAT DE MATERIEL DE MUSIC AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-14_70-2026_429512.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 14/12/2026 21:00 | 4/2026 | [Achat d'un téléviseur au profit de la direction régionale de l’énergie et des mines de tanger](2026-12-14_4-2026_429551.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH |
@@ -26,12 +21,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 16/12/2026 12:00 | 26/2026 | [Achat du matériel audio-visuel destiné à l’équipement de centre d’accueil Assalam, relevant de la direction provinciale ](2026-12-16_26-2026_429909.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
 | 16/12/2026 12:00 | 104/2026 | [Acquisition d'un casque audio sans fil](2026-12-16_104-2026_429882.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 16/12/2026 12:00 | 22/DPAK/2026 | [Achat tv smart au profit de l'annexe de la direction provinciale de l artisanat khemisset](2026-12-16_22-DPAK-2026_429888.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
+| 16/12/2026 13:15 | 97/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-16_97-HB-2026_430216.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
+| 16/12/2026 14:30 | 49/OR2026 | [Achat de matériel audio-visuel au profit du Ministère Délégué Chargé de l'Artisanat et de l’Economie Solidaire](2026-12-16_49-OR2026_430329.md) | Minisètre de l'Artisanat | RABAT |
+| 16/12/2026 15:00 | 35/2026 | [ACHAT DE MATERIEL TECHNIQUE ET MATERIEL DE L AUDIOVISUEL](2026-12-16_35-2026_430341.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 16/12/2026 15:15 | 27/2026 | [Achat de matériels audio-visuels et accessoires pour la cité universitaire souissi 1 Rabat](2026-12-16_27-2026_430413.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
+| 16/12/2026 15:30 | 24/TZ/2026 | [Acquisition et installation d'un système de vidéosurveillance composé de deux (02) caméras au profit du service de l'éta](2026-12-16_24-TZ-2026_430481.md) | C.T. TAZEMMOURT | TAROUDANNT |
+| 16/12/2026 16:00 | 41/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_41-2026_430456.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 16/12/2026 16:00 | 17/2026 | [ACHAT FOURNITURES,INSTALATIONET MISE ENSERVICE D'ECRANS](2026-12-16_17-2026_428578.md) | Arrondissement EL MAARIF | CASABLANCA |
+| 17/12/2026 10:00 | 75/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-17_75-I2S-2026_430301.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (76)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 16:30 | 45/2026/INRH/CRC | [Fourniture et installation de SMART-TV pour un usage professionnel efficace et durable : Salle de réunion du CR de l’INR](2026-12-14_45-2026-INRH-CRC_427568.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 14/12/2026 16:00 | 55/DRC/2026 | [ACHAT DE MATERIEL AUDIOVISUEL, SONOR ET MIS EN LUMIERE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENI](2026-12-14_55-DRC-2026_429454.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA |
+| 14/12/2026 15:00 | 19/AUD-VIS/2026 | [Achat de matériel audio-visuel pour le compte de l’administration centrale du Ministère de l’Education Nationale, du Pré](2026-12-14_19-AUD-VIS-2026_427952.md) | Ministère de l’Education Nationale du Préscolaire et des Sports | RABAT |
+| 14/12/2026 15:00 | 72/2026 | [Achat de matériel audiovisuel destiné à la Direction régionale du Département de la Jeunesse de la région Béni Mellal-Kh](2026-12-14_72-2026_429109.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
+| 14/12/2026 14:30 | 158/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_158-2026_428785.md) | GOUVERNEUR DE BENSLIMANE | MAROC, CASABLANCA |
 | 14/12/2026 13:30 | 21/DPAS/2026 | [Achat des caméras de surveillance wifi au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_21-DPAS-2026_429340.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 12:00 | 22/BC-BG2/2026 | [Achat de matériel de sonorisation pour le compte de la province de Guelmim](2026-12-14_22-BC-BG2-2026_426554.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
 | 14/12/2026 12:00 | 86/2026/CRRATNG | [Acquisition de fournitures informatiques pour projet MCRDV](2026-12-14_86-2026-CRRATNG_427240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |

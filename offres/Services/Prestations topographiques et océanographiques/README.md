@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,11 +15,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 60/2026 | [levé topographique du réseau électrique Basse Tension (BT) existant et des foyers à alimenter au niveau des douars de la](2026-12-15_60-2026_409743.md) | Commune AL HAOUAFATE | SIDI KACEM |
 | 15/12/2026 16:00 | 68/2026/AUTTT | [Levé topographique par drone et établissement de plans planimétriques et altimétriques, et d’orthophotos plans à l’échel](2026-12-15_68-2026-AUTTT_426696.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT, TIZNIT |
 | 16/12/2026 12:00 | 59/2026/HZ | [Prestations topographiques au PK 302+320 et au PK 321+270 de la RN9](2026-12-16_59-2026-HZ_429927.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
+| 16/12/2026 12:00 | 77/2026/INRH/CRA | [Prestation de plongée professionnelle pour l'installation d'une bouée océanographique au large de Sidi Ifni](2026-12-16_77-2026-INRH-CRA_429955.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | SIDI IFNI |
+| 16/12/2026 12:00 | 32/2026 | [prestations de topographie relatives a l'etude de la construction des liaisons routieres au douar tatlte commune tiqqi](2026-12-16_32-2026_429801.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
+| 16/12/2026 14:30 | BCN36/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-16_BCN36-2026_430320.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
+| 17/12/2026 10:00 | 27/2026-BC-AUAH | [PRESTATIONS DE PRISES DE VUES AÉRIENNES EN COULEUR PAR DRONE ET ÉTABLISSEMENT DES PLANS DE RESTITUTION ET D’ORTHOPHOTOPL](2026-12-17_27-2026-BC-AUAH_430324.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
 | 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
 | 18/12/2026 10:00 | 34/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Douars situés à la commune de Majmaa Tolb](2026-12-18_34-2026-AUKH_428710.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026 | [Etude de protection contre les inondations de Douar Ait Amer (Tazdayte) relevant de la commune de Bitit province d’El Ha](2026-12-18_33-2026_429989.md) | Commune rurale de BITIT | EL-HAJEB |
+| 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 
 ## Clôturés (22)
 

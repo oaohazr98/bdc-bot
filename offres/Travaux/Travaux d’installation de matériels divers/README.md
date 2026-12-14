@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 15:00 | 35/2026/DPJT | [Fourniture et installation des moniteurs de visualisation au profit des Tribunaux de la Circonscription Judicaire de Tan](2026-12-14_35-2026-DPJT_429333.md) | DIRECTION PROVINCIALE DE LA JUSTICE A TANGER | TANGER-ASSILAH |
-| 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
-| 14/12/2026 16:00 | 20/2026 | [Travaux d’installation de matériels divers ( matériel technique des ateliers de l’ISAT de Dakhla ,matériel et équipement](2026-12-14_20-2026_427781.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 20:00 | 255/2026DMSPSNADOR | [Travaux d’installation d'un système de distribution des tickets numérotés.](2026-12-14_255-2026DMSPSNADOR_429529.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 14/12/2026 21:00 | 5/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-14_5-2026_429557.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
 | 14/12/2026 22:40 | 108/2026/PFG/BG | [Acquisition et installation des climatiseur au seing du siege de la province de figuig à bouarfa](2026-12-14_108-2026-PFG-BG_429594.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
@@ -28,12 +25,19 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 40/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-16_40-2026-SRERRACHIDIA-SAR-SI_429956.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 16/12/2026 13:00 | 24/2026 | [Approfondissement d'un puits a la circonscription 02](2026-12-16_24-2026_429733.md) | Commune rurale de IMI-N'TLIT | ESSAOUIRA |
+| 16/12/2026 15:30 | 92/2026/PSSAGADIR | [Acquisition et installation et mise en service d’unepompe à eau au profil de la polyclinique CNSS Agadir.](2026-12-16_92-2026-PSSAGADIR_430457.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 16/12/2026 15:30 | 89/2026 | [la fourniture et pose de petit matériel de signalisation](2026-12-16_89-2026_430437.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 16/12/2026 16:00 | OFPPT/DRFM/CFPRI/N11/2026 | [Fourniture et remplacement de deux (02) groupes électropompes immergés de forage (4 pouces) au profit du Complexe de For](2026-12-16_OFPPT-DRFM-CFPRI-N11-2026_430356.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
+| 17/12/2026 12:00 | 13/2026 | [TRAVAUX D’INSTALLATION DE SYSTEME DE SECURITE DE LA BIBLIOTHEQUE DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A F](2026-12-17_13-2026_430584.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 | 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
 
-## Clôturés (62)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 14/12/2026 16:00 | 20/2026 | [Travaux d’installation de matériels divers ( matériel technique des ateliers de l’ISAT de Dakhla ,matériel et équipement](2026-12-14_20-2026_427781.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
+| 14/12/2026 15:00 | 35/2026/DPJT | [Fourniture et installation des moniteurs de visualisation au profit des Tribunaux de la Circonscription Judicaire de Tan](2026-12-14_35-2026-DPJT_429333.md) | DIRECTION PROVINCIALE DE LA JUSTICE A TANGER | TANGER-ASSILAH |
 | 14/12/2026 14:00 | 62/2026 | [TRAVAUX D’INSTALLATION D’UN SYSTEME DE VIDEOSURVEILLANCE AUX LOCAUX RELEVANT DE LA DIRECTION PROVINCIALE DE L'EQUIPEMENT](2026-12-14_62-2026_429251.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 13:00 | 42/ENCGF/2026 | [Travaux d’installation du matériel audio-visuel au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_42-ENCGF-2026_427128.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 14/12/2026 13:00 | AA_BC_67_2026SPORT | [TRAVAUX D’INSTALLATION ET ENTRETIEN DES ARTICLES PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIF](2026-12-14_AA_BC_67_2026SPORT_429275.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |

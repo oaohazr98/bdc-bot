@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 16/12/2026 14:00 | 30/2026 | [La réalisation de prestations d’interprétariat simultanée au profit de la NARSA.](2026-12-16_30-2026_430168.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | BENSLIMANE |
 
 ## Clôturés (1)
 

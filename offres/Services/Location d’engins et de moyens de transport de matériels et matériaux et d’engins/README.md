@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,7 +11,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
 | 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
+| 16/12/2026 15:00 | 29/2026 | [LOCATION D'ENGINS](2026-12-16_29-2026_428245.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |
 | 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
+| 17/12/2026 09:00 | 37/CAN/2026 | [« Location d’engin au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-17_37-CAN-2026_430144.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 
 ## Clôturés (20)
 
