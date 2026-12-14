@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (79)
+## ⏳ En cours (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:00 | DREE/42/2026 | [Achat de fourniture de détergents et Nettoyage nécessaire pour le bon fonctionnement des services relevant de la directi](2026-12-14_DREE-42-2026_426823.md) | DIRECTEUR REGIONAL D'EQUIPEMENT GRAND CASA ET DIRECTEUR PROVINCIAL D'EQUIPEMENT DU GRAND CASA | CASABLANCA |
-| 14/12/2026 08:30 | BCE/GEP/68/2026 | [Achat d’articles nécessaire pour le nettoyage du siège de la Direction Provinciale de l’Équipement du Transport et de la](2026-12-14_BCE-GEP-68-2026_428969.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 14/12/2026 09:00 | 15/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-14_15-2026-DRANEF-GON_427230.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
-| 14/12/2026 09:00 | 45/2026 | [Achat de produits de nettoyage destinés au cabinet du Ministre pour le compte du Ministère de l’Intelligence Artificiell](2026-12-14_45-2026_427923.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
-| 14/12/2026 09:00 | 39/2026/DMSPSSI | [ACHAT DE PRODUITS DE NETTOYAGES POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE DE SIDI IFNI](2026-12-14_39-2026-DMSPSSI_426731.md) | DELEGUE PROVINCIAL DE LA SANTE PROVINCE DE SIDI IFNI | SIDI IFNI |
-| 14/12/2026 09:00 | 14-2026 | [ACHAT DE PRODUITS D'ENTRETIEN POUR LES ETABLISSEMENTS DE JEUNES RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE C](2026-12-14_14-2026_428382.md) | Délégation Provinciale de la Jeunesse et Sports- Chichaoua | CHICHAOUA |
 | 14/12/2026 09:20 | BER/22/2026 | [Achat de produits de nettoyage pour la DPETL de Berkane.](2026-12-14_BER-22-2026_428559.md) | DIRECTION PROVINCIALE DE L'ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE BERKANE | BERKANE |
 | 14/12/2026 10:00 | BC88/2026 | [L’achat de fourniture d’entretien pour la direction régionale CNSS Guelmim Oued Noun.](2026-12-14_BC88-2026_425372.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 14/12/2026 10:00 | 10/2026 | [PRODUITS D’ENTRETIEN MENAGER.](2026-12-14_10-2026_427237.md) | Province de Youssoufia | YOUSSOUFIA |
@@ -82,14 +76,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 16:20 | 37/2026 | [Achat de produits nécessaire pour les opérations de nettoyage des locaux de la Direction Régionale de l’Equipement, du T](2026-12-15_37-2026_429737.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
 | 15/12/2026 18:00 | 22/2026 | [Achat produits de nettoyage](2026-12-15_22-2026_429750.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
+| 15/12/2026 23:15 | 52/2026 | [achat de produits d 'entretien et de nettoyage destinés à l 'entretien des bâtiments administratifs abritant les locaux ](2026-12-15_52-2026_429807.md) | 7003 - DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION FES | FES, SEFROU |
 | 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (59)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 15/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-14_15-2026-DRANEF-GON_427230.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
+| 14/12/2026 09:00 | 45/2026 | [Achat de produits de nettoyage destinés au cabinet du Ministre pour le compte du Ministère de l’Intelligence Artificiell](2026-12-14_45-2026_427923.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
+| 14/12/2026 09:00 | 39/2026/DMSPSSI | [ACHAT DE PRODUITS DE NETTOYAGES POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE DE SIDI IFNI](2026-12-14_39-2026-DMSPSSI_426731.md) | DELEGUE PROVINCIAL DE LA SANTE PROVINCE DE SIDI IFNI | SIDI IFNI |
+| 14/12/2026 09:00 | 14-2026 | [ACHAT DE PRODUITS D'ENTRETIEN POUR LES ETABLISSEMENTS DE JEUNES RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE C](2026-12-14_14-2026_428382.md) | Délégation Provinciale de la Jeunesse et Sports- Chichaoua | CHICHAOUA |
+| 14/12/2026 08:30 | BCE/GEP/68/2026 | [Achat d’articles nécessaire pour le nettoyage du siège de la Direction Provinciale de l’Équipement du Transport et de la](2026-12-14_BCE-GEP-68-2026_428969.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 14/12/2026 08:00 | DREE/42/2026 | [Achat de fourniture de détergents et Nettoyage nécessaire pour le bon fonctionnement des services relevant de la directi](2026-12-14_DREE-42-2026_426823.md) | DIRECTEUR REGIONAL D'EQUIPEMENT GRAND CASA ET DIRECTEUR PROVINCIAL D'EQUIPEMENT DU GRAND CASA | CASABLANCA |
 | 13/12/2026 22:10 | 28/2026 | [Achat de produits d'hygiène et de désinfection pour le compte de la délégation des pêches maritime de Laâyoune.](2026-12-13_28-2026_429145.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 13/12/2026 19:00 | 50/2026/PLED2 | [Détergent poudre pour machine à laver marque ARIEL ou équivalent, sac de 5,6,7 kg](2026-12-13_50-2026-PLED2_429022.md) | DIRECTEUR DE LA PRISON LOCALE EDDAKHLA 2 | DAKHLA |
 | 13/12/2026 18:30 | 05/2026/BF | [Acquisition de la matière d’œuvre pour les métiers d'employé d'étage et agent de cuisine destiné à la formation au profi](2026-12-13_05-2026-BF_424145.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |

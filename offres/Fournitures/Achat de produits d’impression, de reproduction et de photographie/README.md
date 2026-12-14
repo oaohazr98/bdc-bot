@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:00 | 046/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-14_046-2026_428879.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 14/12/2026 09:20 | 60/DRAIRSK/2026/BG | [Achat de produits d’impression pour le compte de la délégation régionale et les délégations provinciales des affaires is](2026-12-14_60-DRAIRSK-2026-BG_427862.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
 | 14/12/2026 10:00 | 22.FLAM.2026 | [Prestation d'impression au profit de la Faculté de Langue Arabe Marrakech ( Edition des ouvrages) Veuillez lire attentiv](2026-12-14_22-FLAM-2026_426406.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:00 | 27/2027 | [fourniture pour materiel informatique](2026-12-14_27-2027_426644.md) | Commune rurale de MAAZIZ | KHEMISSET |
@@ -30,10 +29,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 17/2026 | [Achat de fournitures de produits d’impression de reproduction et de photographie pour le compte de l’AUEKS-R.](2026-12-16_17-2026_427992.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 90/TN/2026 | [Acquisition de consommables pour photocopieurs et duplicopieurs au profit de la Faculté des Sciences Juridiques, Économi](2026-12-16_90-TN-2026_428626.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 
-## Clôturés (17)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 08:00 | 046/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-14_046-2026_428879.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 13/12/2026 21:05 | avis18/2026/GU/REG | [Achat de fourniture informatique](2026-12-13_avis18-2026-GU-REG_428919.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE GUELMIM OUED NOUN | GUELMIM |
 | 13/12/2026 16:30 | 67/2026 | [Confection et impression des cachets au profit de la DPETL de Sidi Ifni.](2026-12-13_67-2026_428767.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
 | 13/12/2026 16:00 | 129/FSJESO/2026 | [Acquisition de produits d’impression (encre risographe et master Riso) au profit de la FSJESO.](2026-12-13_129-FSJESO-2026_428648.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |

@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:00 | 11/FEGN/2026. | [Frais d'organisation à l’occasion de: "6e Conférence internationale d’économétrie de l’environnement CE2 2026"](2026-12-14_11-FEGN-2026_428380.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
-| 14/12/2026 09:00 | 38/2026 | [prestation d'organisation et animation de la rencontre regionale des foyer féminin relevant de la direction régionale ca](2026-12-14_38-2026_428120.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
-| 14/12/2026 09:00 | 14/2026/DRH | [Organisation de deux séminaires au profit des fonctionnaires du Ministère de l’Agriculture, de la Pêche Maritime et de l](2026-12-14_14-2026-DRH_428001.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 14/12/2026 10:00 | 37/BC/2026 | [organisations des manifestations organisées par la circonscription judiciaire de Safi](2026-12-14_37-BC-2026_428496.md) | SOUS DIRECTEUR REGIONAL AUPRES DE LA COURS D'APPEL DE SAFI | MAROC, ESSAOUIRA, SAFI, YOUSSOUFIA |
 | 14/12/2026 12:00 | 08/12/fnc/2026 | [frais d'organisation de colloques et de séminaires pour l’ENSA-Agadir 2026.](2026-12-14_08-12-fnc-2026_428157.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 18/2026/CRRAK | [Conception, impression et production, des supports de communication personnalisés pour l'organisation des manifestations](2026-12-14_18-2026-CRRAK_428035.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
@@ -17,11 +14,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |
 | 15/12/2026 12:45 | 67/2026 | [Organisation d’une journée de sensibilisation au profit des entreprises et des apprentis bénéficiaires du programme de l](2026-12-15_67-2026_429673.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
+| 16/12/2026 09:00 | 28/CRMEFLSH-COL/2026 | [Réalisation des prestations nécessaires à l’organisation des manifestations culturelles et scientifiques par Le CRMEF LS](2026-12-16_28-CRMEFLSH-COL-2026_429820.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 
-## Clôturés (15)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 38/2026 | [prestation d'organisation et animation de la rencontre regionale des foyer féminin relevant de la direction régionale ca](2026-12-14_38-2026_428120.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
+| 14/12/2026 09:00 | 14/2026/DRH | [Organisation de deux séminaires au profit des fonctionnaires du Ministère de l’Agriculture, de la Pêche Maritime et de l](2026-12-14_14-2026-DRH_428001.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
+| 14/12/2026 08:00 | 11/FEGN/2026. | [Frais d'organisation à l’occasion de: "6e Conférence internationale d’économétrie de l’environnement CE2 2026"](2026-12-14_11-FEGN-2026_428380.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 13/12/2026 17:30 | 07/DPES/2026 | [Organisation d’une journée de restitution et de présentation des résultats des journées de sensibilisations autour du Pr](2026-12-13_07-DPES-2026_428949.md) | DIRECTEUR DE LA PROMOTION DE L'ECONOMIE SOCIALE | RABAT |
 | 13/12/2026 12:00 | 24/2026 | [Organisation d'une manifestation culturelle et sportive au profit des étudiants de la cité universitaire Moulay Ismail R](2026-12-13_24-2026_427865.md) | CITE UNIVERSITAIRE MOULAY ISMAIL-RABAT | RABAT |
 | 12/12/2026 22:00 | 46-2026 | [Organisation d’une manifestation culturelle dédiée à la valorisation du patrimoine et du savoir-faire artisanal en marge](2026-12-12_46-2026_427827.md) | CHAMBRE DE L'ARTISANAT DE LA REGION MARRAKECH SAFI | MAROC, MARRAKECH |

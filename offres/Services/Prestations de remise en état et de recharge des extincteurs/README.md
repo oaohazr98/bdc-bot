@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 27/2026 | [Entretien et recharge des extincteurs des formations sanitaires relevant de la district sanitaire Ben M'sick.](2026-12-14_27-2026_428148.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 14/12/2026 10:00 | consultation54/2026 | [Entretien et recharge des extincteurs pour les besoins de la Présidence de l’Université Moulay Ismail Meknès.](2026-12-14_consultation54-2026_426795.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 14/12/2026 11:00 | 23/2026 | [Recharge des extincteurs destinés pour les établissements de jeunesse et foyer féminin suivant : - Maison de jeunes ATTA](2026-12-14_23-2026_427879.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
 | 14/12/2026 11:30 | 40/2026 | [Recharge des extincteurs](2026-12-14_40-2026_428183.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
@@ -15,10 +14,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:45 | 53/2026 | [Recharge des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Cas](2026-12-15_53-2026_429690.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 15/12/2026 20:00 | 2026/DP/13 | [Recharge, Entretien et Vérification des extincteurs](2026-12-15_2026-DP-13_429778.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 
-## Clôturés (6)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 27/2026 | [Entretien et recharge des extincteurs des formations sanitaires relevant de la district sanitaire Ben M'sick.](2026-12-14_27-2026_428148.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 13/12/2026 13:00 | 60/2026 | [Recharge des Extincteurs installés au niveau des formations sanitaires relevant de la délégation du ministère de la sant](2026-12-13_60-2026_428158.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
 | 13/12/2026 12:00 | 48/2026 | [Recharge des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Cas](2026-12-13_48-2026_428042.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 12/12/2026 21:00 | 15/2026/ITSAT | [ENTRETIEN ET RECHARGE DES EXTINCTEURS DE L’INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE TAROUDANT](2026-12-12_15-2026-ITSAT_427798.md) | INSTITUT TECHNIQUE AGRICOLE DE TAROUDANT | TAROUDANNT |

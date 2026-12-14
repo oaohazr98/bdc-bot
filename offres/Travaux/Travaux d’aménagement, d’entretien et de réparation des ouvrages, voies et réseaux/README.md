@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (60)
+## ⏳ En cours (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 34/2026 | [Travaux d'entretien de cimetière Igourare au douar igouraren ET cimetière sidi mohamed echerif au centre de la Commune A](2026-12-14_34-2026_426685.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
-| 14/12/2026 09:00 | 45/2026 | [Travaux de renouvellement et d'entretien du réseau d'assainissement au centre Ain Kadi](2026-12-14_45-2026_428046.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
-| 14/12/2026 09:00 | 35/2026 | [travaux d'aménagement des voies en béton armé et d'une place en pavés autobloquants dans la Commune de Sidi Boutayeb, Pr](2026-12-14_35-2026_428117.md) | Commune rurale de SIDI BOUTAYEB | BOULEMANE |
-| 14/12/2026 09:00 | 52/2026 | [Travaux d’entretien et d’aménagements des pistes au sien de la Commune zaouiat saiss](2026-12-14_52-2026_427790.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
-| 14/12/2026 09:00 | 4/2026 | [FORAGE DE PUITS](2026-12-14_4-2026_427961.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 14/12/2026 09:20 | 46/2026 | [Travaux de bétonnage des rues et ruelles du centre Ain Kadi.](2026-12-14_46-2026_428097.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
 | 14/12/2026 09:30 | 36/2026 | [TRAVAUX D'AMENAGEMENT ET DE CONSTRUCTION DES VOIES AU CENTRE IGHREM LAALAM ( IGHREM LAALAM ET DOUAR TISSI N'AIT IKKOU ) ](2026-12-14_36-2026_427132.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
 | 14/12/2026 09:30 | 15/IDA/2026 | [TRAVAUX D'AMENAGEMENT DES PLACES PUBLIQUES AU PROFIT DOUAR BOUERGH A LA CT IDAOUGMAD PROVINCE DE TAROUDANT](2026-12-14_15-IDA-2026_428586.md) | C.T. de IDA OUGOUMMAD | MAROC, TAROUDANNT |
@@ -67,10 +62,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 
-## Clôturés (28)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 34/2026 | [Travaux d'entretien de cimetière Igourare au douar igouraren ET cimetière sidi mohamed echerif au centre de la Commune A](2026-12-14_34-2026_426685.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
+| 14/12/2026 09:00 | 45/2026 | [Travaux de renouvellement et d'entretien du réseau d'assainissement au centre Ain Kadi](2026-12-14_45-2026_428046.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
+| 14/12/2026 09:00 | 35/2026 | [travaux d'aménagement des voies en béton armé et d'une place en pavés autobloquants dans la Commune de Sidi Boutayeb, Pr](2026-12-14_35-2026_428117.md) | Commune rurale de SIDI BOUTAYEB | BOULEMANE |
+| 14/12/2026 09:00 | 52/2026 | [Travaux d’entretien et d’aménagements des pistes au sien de la Commune zaouiat saiss](2026-12-14_52-2026_427790.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
+| 14/12/2026 09:00 | 4/2026 | [FORAGE DE PUITS](2026-12-14_4-2026_427961.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 13/12/2026 14:00 | 42/2026 | [travaux d' entretien des equippement d' alimentation en eau potable des douars: BOUADOU , TABIA , AIT BOUHYA et AIT LAHC](2026-12-13_42-2026_426350.md) | Commune BOUABOUT | CHICHAOUA |
 | 13/12/2026 12:00 | 29/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-13_29-2026_428121.md) | Commune urbaine de ZAG | ASSA-ZAG |
 | 13/12/2026 12:00 | 18/CQAOB/2026 | [Travaux de pavage du CQA Ouled Bougrine](2026-12-13_18-CQAOB-2026_427901.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |

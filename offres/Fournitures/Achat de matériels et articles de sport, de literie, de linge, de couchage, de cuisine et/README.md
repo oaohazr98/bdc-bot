@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (61)
+## ⏳ En cours (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:00 | 131/2026 | [Acquisition des équipements pour un projet de Café au profit de l’autoentrepreneur HICHAM BENDAG](2026-12-14_131-2026_426441.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 08:00 | 129/2026 | [Acquisition des équipements pour un projet de boulangerie au profit de l’autoentrepreneur AICHA OUMANSOUR](2026-12-14_129-2026_426410.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 09:00 | 40/2026 | [Achat de matériels et articles de sports pour la commune](2026-12-14_40-2026_426733.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
-| 14/12/2026 09:00 | 28/2026 | [ACHAT DE MATÉRIEL DE CUISINE POUR LE CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TIZNIT DU](2026-12-14_28-2026_429150.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
 | 14/12/2026 09:30 | 29/2026/INAU | [achat de matériel sportif au profit de l'INAU](2026-12-14_29-2026-INAU_425113.md) | INSTITUT NATIONAL D'AMENAGEMENT ET D'URBANISME | RABAT |
 | 14/12/2026 09:30 | 12/2026 | [Achat de linge et couchage avec logo du GST casa -settat pour le CHP MOHAMED BAOUAFI relevant du district el fida mers s](2026-12-14_12-2026_427934.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 09:35 | 110/2026/CHR/BM | [ACHAT DES MACHINES A LAVER POUR L’HOPITAL DE PROXIMITE MOULAY ISMAIL DE KASBA TADLA RELEVANT DU CHR BENI MELLAL](2026-12-14_110-2026-CHR-BM_428876.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
@@ -68,10 +64,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (51)
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 40/2026 | [Achat de matériels et articles de sports pour la commune](2026-12-14_40-2026_426733.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
+| 14/12/2026 09:00 | 28/2026 | [ACHAT DE MATÉRIEL DE CUISINE POUR LE CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TIZNIT DU](2026-12-14_28-2026_429150.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
+| 14/12/2026 08:00 | 131/2026 | [Acquisition des équipements pour un projet de Café au profit de l’autoentrepreneur HICHAM BENDAG](2026-12-14_131-2026_426441.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
+| 14/12/2026 08:00 | 129/2026 | [Acquisition des équipements pour un projet de boulangerie au profit de l’autoentrepreneur AICHA OUMANSOUR](2026-12-14_129-2026_426410.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 13/12/2026 18:15 | 25s/2026 | [achat de matériel de sport pour les établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_25s-2026_429012.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
 | 13/12/2026 16:00 | 66/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-13_66-2026_428794.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 13/12/2026 15:15 | 65/2026 | [ACHAT DE MATERIEL DE SPORT AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-13_65-2026_428553.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |

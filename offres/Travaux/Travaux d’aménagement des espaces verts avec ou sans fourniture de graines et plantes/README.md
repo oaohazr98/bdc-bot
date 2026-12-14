@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:30 | 56-2026 | [Travaux d’entretien et d’aménagement d’espace vert au profit du centre d’interprétation du patrimoine du gherb à KENITRA](2026-12-14_56-2026_427712.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
 | 14/12/2026 10:00 | 32/2026 | [Aménagement d’un espace vert au centre de tizounine](2026-12-14_32-2026_427480.md) | Commune territorial Tizounine | TATA |
 | 14/12/2026 10:00 | 27/2026/CT | [Fourniture et pose de gazon naturel en Rouleaux à La Place " AIN CHAHBA" commune de Tahla](2026-12-14_27-2026-CT_425867.md) | Commune urbaine de TAHLA | MAROC, TAZA |
 | 14/12/2026 10:00 | BDC29/2026/CAM | [ENTRETIEN COURANT DE L'ESPACE VERT SIS AU QUARTIER ATLANTIK BANK](2026-12-14_BDC29-2026-CAM_428282.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
@@ -26,10 +25,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (17)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 08:30 | 56-2026 | [Travaux d’entretien et d’aménagement d’espace vert au profit du centre d’interprétation du patrimoine du gherb à KENITRA](2026-12-14_56-2026_427712.md) | DIRECTEUR PROVINCIAL DU MINISTERE DES AFFAIRES CULTURELLES A KENITRA | KENITRA |
 | 13/12/2026 15:30 | 166/2026 | [Entretien des espaces verts de l’institut Supérieur des Professions Infirmières et Techniques de Santé Guelmim.](2026-12-13_166-2026_428484.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 13/12/2026 12:00 | 17/CQAOB/2026 | [Travaux d'aménagement d'espace vert au CQA OULED BOUGRINE](2026-12-13_17-CQAOB-2026_427884.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 12/12/2026 15:00 | 39/2026 | [travaux d’aménagement des espaces verts de la colonie de vacance oudzagh relevant de la direction provinciale-secteur je](2026-12-12_39-2026_427235.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |

@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 22/CTM/2026 | [Achat de Matériel de fête et de pavoisement](2026-12-14_22-CTM-2026_427471.md) | Commune rurale de M'SSICI | TINGHIR |
-| 14/12/2026 09:00 | 66/2026/INRA | [Achat de drapeaux](2026-12-14_66-2026-INRA_405214.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
-| 14/12/2026 09:00 | BC/TE/36/2026 | [ACHAT DE Portrait Sa Majesté le Roi Mohammed VI ET DRAPEAUX POUR LA DPETL DE TETOUAN](2026-12-14_BC-TE-36-2026_428711.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
-| 14/12/2026 09:00 | 26-2026 | [Achat des Drapeaux et Portraits pour le compte de l’ECI « AL ASSIMA »](2026-12-14_26-2026_427427.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL ASSIMA | RABAT |
 | 14/12/2026 10:00 | 39/2026 | [Achat des mats des drapeau](2026-12-14_39-2026_427775.md) | Commune rurale de ALNIF | TINGHIR |
 | 14/12/2026 10:00 | 31/E/2026 | [Achat de drapeaux officiels et banderoles de pavoisement du Royaume du Maroc pour le compte de la Direction Provinciale ](2026-12-14_31-E-2026_427014.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 14/12/2026 10:00 | 48/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-14_48-2026_426948.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
@@ -41,10 +37,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (26)
+## Clôturés (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 22/CTM/2026 | [Achat de Matériel de fête et de pavoisement](2026-12-14_22-CTM-2026_427471.md) | Commune rurale de M'SSICI | TINGHIR |
+| 14/12/2026 09:00 | 66/2026/INRA | [Achat de drapeaux](2026-12-14_66-2026-INRA_405214.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
+| 14/12/2026 09:00 | BC/TE/36/2026 | [ACHAT DE Portrait Sa Majesté le Roi Mohammed VI ET DRAPEAUX POUR LA DPETL DE TETOUAN](2026-12-14_BC-TE-36-2026_428711.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
+| 14/12/2026 09:00 | 26-2026 | [Achat des Drapeaux et Portraits pour le compte de l’ECI « AL ASSIMA »](2026-12-14_26-2026_427427.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL ASSIMA | RABAT |
 | 13/12/2026 15:00 | 09/2026 | [Achat d'objets d'art ou cadeaux remis en prix ou cadeaux remis aux délégations étrangères](2026-12-13_09-2026_425456.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
 | 13/12/2026 13:50 | 71/26 | [Achat de drapeaux destinés à la DMSPS RHAMNA.](2026-12-13_71-26_428424.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 13/12/2026 12:15 | 70/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-13_70-2026_428175.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |

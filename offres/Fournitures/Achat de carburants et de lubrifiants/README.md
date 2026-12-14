@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:30 | 26/PMMP/21/BIS | [Achat de Carburant et lubrifiants au profit de la commune sidi boubker. (Les échantillons doivent être déposés au siège ](2026-12-14_26-PMMP-21-BIS_412803.md) | Commune SIDI BOUBKER | REHAMNA |
-| 14/12/2026 09:00 | 27/2026/CO/PAZ | [ACHAT DE GASOIL.](2026-12-14_27-2026-CO-PAZ_426929.md) | Commune rurale de OUAOULA | AZILAL |
-| 14/12/2026 09:00 | 76/2026/DRSPS-DT | [ACHAT DE GASOIL ET DE LIQUIDE DE REFROIDISSEMENT POUR LES BESOINS DE FONCTIONNEMENT DU GROUPE ÉLECTROGÈNE AU NIVEAU DE L](2026-12-14_76-2026-DRSPS-DT_428263.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 14/12/2026 10:00 | 44/ISPM/2026 | [Achat de gasoil et lubrifiants pour le navire-école ARRACHID III](2026-12-14_44-ISPM-2026_391140.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 06/DBM/INDH/2026 | [Achat du carburant destiné aux véhicules mobilisés pour le transport des comités provinciaux et cadres techniques et org](2026-12-14_06-DBM-INDH-2026_427892.md) | GOUVERNEUR DE TAOURIRTE | TAOURIRT |
 | 14/12/2026 10:30 | 25/2026 | [ACHAT DE CARBURANTS AU PROFIT DU COMMUNE KHOUZAMA](2026-12-14_25-2026_428344.md) | Commune rurale de KHOUZAMA | OUARZAZATE |
@@ -28,10 +25,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 80/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-16_80-2026_429723.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
-## Clôturés (13)
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 27/2026/CO/PAZ | [ACHAT DE GASOIL.](2026-12-14_27-2026-CO-PAZ_426929.md) | Commune rurale de OUAOULA | AZILAL |
+| 14/12/2026 09:00 | 76/2026/DRSPS-DT | [ACHAT DE GASOIL ET DE LIQUIDE DE REFROIDISSEMENT POUR LES BESOINS DE FONCTIONNEMENT DU GROUPE ÉLECTROGÈNE AU NIVEAU DE L](2026-12-14_76-2026-DRSPS-DT_428263.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
+| 14/12/2026 08:30 | 26/PMMP/21/BIS | [Achat de Carburant et lubrifiants au profit de la commune sidi boubker. (Les échantillons doivent être déposés au siège ](2026-12-14_26-PMMP-21-BIS_412803.md) | Commune SIDI BOUBKER | REHAMNA |
 | 13/12/2026 16:30 | 18/2026 | [Achat de carburant pour des engins de groupement des communes 'ATTAAOUEN' destinés à Collectivité territoriale Bni bouzr](2026-12-13_18-2026_428707.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 13/12/2026 12:00 | 32/2026 | [Achat du Carburant et lubrifiants](2026-12-13_32-2026_428082.md) | Commune rurale de BOUZEMMOUR | ESSAOUIRA |
 | 12/12/2026 18:05 | 24BC2026 | [Achat de lubrifiants et AdBlue](2026-12-12_24BC2026_427735.md) | Commune rurale de TILOUGGUITE | AZILAL |

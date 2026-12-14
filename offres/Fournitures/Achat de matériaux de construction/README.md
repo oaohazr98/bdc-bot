@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:30 | 75/2026 | [Achat des produits des carrières destinés à l’aménagement des différentes pistes dans les Communes suivantes : -Pistes T](2026-12-14_75-2026_428871.md) | Province de SEFROU | SEFROU |
-| 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
-| 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
-| 14/12/2026 09:00 | 42/2026 | [ACHAT DE PEINTURE](2026-12-14_42-2026_429131.md) | Commune territorial TISSINT | TATA |
-| 14/12/2026 09:00 | 12/2026/BC | [ACHAT DE PEINTURE](2026-12-14_12-2026-BC_429028.md) | Commune de ANFEG | SIDI IFNI |
 | 14/12/2026 09:30 | 29/2026 | [Achat de produits bruts des carrières.](2026-12-14_29-2026_428501.md) | Commune rurale de ASJEN | OUEZZANE |
 | 14/12/2026 10:00 | 39/2026 | [Achat de peinture pour la commune de Sidi Slimane Ech-cheraa.](2026-12-14_39-2026_426858.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 14/12/2026 10:00 | 49-2026 | [Fourniture et Transport des matériaux de construction pour l'entretien du réseau routier de la DPETL D'ES-Semara.](2026-12-14_49-2026_428324.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT,DU TRANSPORT,DE LA LOGISTIQUE ET DE L'EAU DE SMARA | ES-SEMARA |
@@ -59,10 +54,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 
-## Clôturés (38)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
+| 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
+| 14/12/2026 09:00 | 42/2026 | [ACHAT DE PEINTURE](2026-12-14_42-2026_429131.md) | Commune territorial TISSINT | TATA |
+| 14/12/2026 09:00 | 12/2026/BC | [ACHAT DE PEINTURE](2026-12-14_12-2026-BC_429028.md) | Commune de ANFEG | SIDI IFNI |
+| 14/12/2026 08:30 | 75/2026 | [Achat des produits des carrières destinés à l’aménagement des différentes pistes dans les Communes suivantes : -Pistes T](2026-12-14_75-2026_428871.md) | Province de SEFROU | SEFROU |
 | 13/12/2026 20:30 | 99/2026/BG/PACA | [Achat de matériaux de construction pour entretien bâtiments administratifs.](2026-12-13_99-2026-BG-PACA_429052.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 13/12/2026 17:30 | 80/2026 | [Achat de matériaux de construction pour la DPEE de Meknès](2026-12-13_80-2026_428978.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 16:34 | 107/2026 | [Achat de verre.](2026-12-13_107-2026_426777.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |

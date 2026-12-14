@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
-| 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 14/12/2026 09:00 | 102/2026 | [Acquisition de matériel audio-visuel](2026-12-14_102-2026_428647.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 14/12/2026 09:00 | 46/2026 | [Acquisition de kits de visioconférence pour le compte du Ministère de l’Intelligence artificielle, de la Transformation ](2026-12-14_46-2026_428142.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
-| 14/12/2026 09:10 | 74/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_74-2026-BG_427677.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 09:25 | 75/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_75-2026-BG_427684.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 09:30 | 25/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_25-DPJK-2026_426925.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
 | 14/12/2026 09:30 | 26/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_26-DPJK-2026_428572.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
@@ -54,10 +49,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (48)
+## Clôturés (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:10 | 74/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_74-2026-BG_427677.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
+| 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
+| 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 14/12/2026 09:00 | 102/2026 | [Acquisition de matériel audio-visuel](2026-12-14_102-2026_428647.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 14/12/2026 09:00 | 46/2026 | [Acquisition de kits de visioconférence pour le compte du Ministère de l’Intelligence artificielle, de la Transformation ](2026-12-14_46-2026_428142.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
 | 13/12/2026 20:00 | 21/DPAK/2026 | [Achat TV smart au profit de l'annexe de la direction provinciale de l'artisanat de khémisset](2026-12-13_21-DPAK-2026_429078.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
 | 13/12/2026 16:30 | 82/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-13_82-BG-2026_428854.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
 | 13/12/2026 16:00 | 37/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat;](2026-12-13_37-2026_418561.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |

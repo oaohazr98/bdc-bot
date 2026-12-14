@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 47/2026/CRODT | ❌ [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE ORGANISÉS PAR CŒUR DU SAINT CO](2026-12-14_47-2026-CRODT_426913.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
-| 14/12/2026 09:00 | 29/EXP/Z/2026 | [Achat de matières et fournitures d’enseignement pour les établissements scolaires relevant de la Direction Provinciale d](2026-12-14_29-EXP-Z-2026_421539.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
-| 14/12/2026 09:00 | 31/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-14_31-2026-BC-DCQANSK_429007.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
-| 14/12/2026 09:00 | 44/EXP/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-14_44-EXP-2026_428797.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 14/12/2026 09:30 | 24/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-14_24-SB-BC-2026_427227.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 14/12/2026 11:00 | 52/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-14_52-2026_429203.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 14/12/2026 11:00 | 08/E/2026 | [Achat des stylos marqueurs et des brosses pour le renforcement de la maîtrise des langues et le renouvellement des parco](2026-12-14_08-E-2026_427699.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASA-ANFA | CASABLANCA |
@@ -31,16 +27,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:35 | 63/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées dans la région de](2026-12-15_63-2026-DRAIRSK-BG_429685.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
 | 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 23:59 | BC110/2026/CROGON | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit des conseils des oulémas de la région guel](2026-12-15_BC110-2026-CROGON_429829.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 12:00 | 48/2026/CQA-SAT | ❌ [Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – D](2026-12-16_48-2026-CQA-SAT_428974.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (18)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 47/2026/CRODT | ❌ [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE ORGANISÉS PAR CŒUR DU SAINT CO](2026-12-14_47-2026-CRODT_426913.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
+| 14/12/2026 09:00 | 29/EXP/Z/2026 | [Achat de matières et fournitures d’enseignement pour les établissements scolaires relevant de la Direction Provinciale d](2026-12-14_29-EXP-Z-2026_421539.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 14/12/2026 09:00 | 31/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-14_31-2026-BC-DCQANSK_429007.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
+| 14/12/2026 09:00 | 44/EXP/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-14_44-EXP-2026_428797.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 13/12/2026 18:30 | 08/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière éducation spécialisé en petite enfance destiné à la](2026-12-13_08-2026-BF_426059.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 13/12/2026 16:15 | 62/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels des centres de formation par apprentissag](2026-12-13_62-2026_428799.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 13/12/2026 09:00 | 48/2026/CRODT | [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE PAR CŒUR DU SAINT CORAN ORGANI](2026-12-13_48-2026-CRODT_427837.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |

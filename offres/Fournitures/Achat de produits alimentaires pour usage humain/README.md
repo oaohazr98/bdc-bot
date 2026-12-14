@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 162/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR USAGE HUMAIN](2026-12-14_162-2026-BG_428165.md) | GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA | FAHS-ANJRA |
-| 14/12/2026 09:00 | 70/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-14_70-PLT-2026_429207.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 14/12/2026 09:30 | 36/2026 | [Achat des produits d’alimentation pour le personnel du SETL de Rhamna 2ème tranche au titre de l’année 2026](2026-12-14_36-2026_428505.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
 | 14/12/2026 10:00 | 30/2026/AZ | [Fourniture de produits alimentaires pour les agents chargés de l'entretien du réseau routier de la Direction Provinciale](2026-12-14_30-2026-AZ_427832.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
 | 14/12/2026 10:00 | 77/2026 | [Achat et fourniture de bouteilles d’eau minérale pour les tribunaux de la circonscription judiciaire de Casablanca.](2026-12-14_77-2026_428683.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
@@ -33,10 +31,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (23)
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 162/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR USAGE HUMAIN](2026-12-14_162-2026-BG_428165.md) | GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA | FAHS-ANJRA |
+| 14/12/2026 09:00 | 70/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-14_70-PLT-2026_429207.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 13/12/2026 17:10 | BC/TA42/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1.](2026-12-13_BC-TA42-2026_428908.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 13/12/2026 14:20 | 75/2026 | [Achat de produits d'alimentation pour le compte de la DPEE de Meknès](2026-12-13_75-2026_428488.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 12/12/2026 22:00 | BC169/2026ISADAC | [Alimentation humaine pour l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle – Rabat](2026-12-12_BC169-2026ISADAC_427830.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |

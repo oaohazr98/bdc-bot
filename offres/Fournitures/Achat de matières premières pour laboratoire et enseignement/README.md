@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 101/2026 | [Acquisition de matières premières](2026-12-14_101-2026_428604.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 14/12/2026 09:00 | 47/FPK/2026 | [Achat de Matières premières.](2026-12-14_47-FPK-2026_427838.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 14/12/2026 09:30 | 45/EXP/2026 | [Achat de matières premières pour laboratoire et enseignement au profit des collèges pionniers relevant de la direction p](2026-12-14_45-EXP-2026_428947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 14/12/2026 10:00 | BC83/BIS/ESTBM/26 | [Achat de matières premières pour Laboratoire d'Ingénierie et Technologie Appliqué au compte d'ESTBM](2026-12-14_BC83-BIS-ESTBM-26_427714.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 10:00 | 133/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - L2BD](2026-12-14_133-2026-FSO_425561.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
@@ -18,11 +16,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
+| 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 
-## Clôturés (5)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 101/2026 | [Acquisition de matières premières](2026-12-14_101-2026_428604.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 14/12/2026 09:00 | 47/FPK/2026 | [Achat de Matières premières.](2026-12-14_47-FPK-2026_427838.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 13/12/2026 16:00 | 150FCT-FSAC/2026 | [Achat de Matières premières pour (Département Chimie-FSAC)](2026-12-13_150FCT-FSAC-2026_428507.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 11/12/2026 14:00 | 62/2026 | [Achat des produits chimiques pour le déroulement des travaux de recherche du projet MAEWA](2026-12-11_62-2026_426028.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 11/12/2026 12:30 | 97/2026 | [Acquisition de matières premières](2026-12-11_97-2026_425771.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |

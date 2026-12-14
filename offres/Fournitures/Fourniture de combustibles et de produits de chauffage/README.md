@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:45 | 61/DRAIRSK/2026/BG | [fourniture de bouteilles de GAZ au profit des établissements de l’enseignement traditionnel à Kénitra et à Témara.](2026-12-14_61-DRAIRSK-2026-BG_429174.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | SKHIRATE-TEMARA, KENITRA |
-| 14/12/2026 09:00 | 54/2026 | [Fourniture de propane pour chauffage, y compris mise à disposition d’une citerne.](2026-12-14_54-2026_428914.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 14/12/2026 10:00 | 28/2026/AZ | [Fourniture de bois de chauffage pour les Fonctionnaires de la Direction Provinciale de l’Equipement, du Transport et de ](2026-12-14_28-2026-AZ_427826.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
 | 14/12/2026 10:00 | 45/2026 | [Achat de recharges de gaz propane pour cuisine de l’ITPM D’AL HOCEIMA - pour une durée de livraison de 10 jours](2026-12-14_45-2026_427318.md) | INSTITUT DE TECHNOLOGIE DES PECHES MARITIMES - AL HOCEIMA | AL HOCEIMA |
 | 14/12/2026 10:15 | BCN36/DR-FES/2026 | [Achat de bois de chauffage et recharge bouteilles de Gaz 12 KG avec consignation aux sièges des directions provinciales ](2026-12-14_BCN36-DR-FES-2026_426511.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | EL-HAJEB, IFRANE, BOULEMANE |
@@ -15,10 +13,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 10/2026 | [Fourniture et livraison du bois de chauffage pour la direction provinciale de l'Energie et Mines de Midelt](2026-12-14_10-2026_429338.md) | DIRECTION REGIONALE DE LA TRANSITION ENERGETIQUE ERRACHIDIA | MIDELT |
 | 14/12/2026 15:00 | CMC-FM49/2026 | [Achat de papeterie et d’imprimés destinés à la formation pour la CMC Fès-Meknès](2026-12-14_CMC-FM49-2026_427541.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 
-## Clôturés (9)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 54/2026 | [Fourniture de propane pour chauffage, y compris mise à disposition d’une citerne.](2026-12-14_54-2026_428914.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
+| 14/12/2026 08:45 | 61/DRAIRSK/2026/BG | [fourniture de bouteilles de GAZ au profit des établissements de l’enseignement traditionnel à Kénitra et à Témara.](2026-12-14_61-DRAIRSK-2026-BG_429174.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | SKHIRATE-TEMARA, KENITRA |
 | 12/12/2026 20:05 | 37/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-12_37-CTA-2026_427792.md) | Commune de ANEMZI | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN, OUEZZANE, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE, BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA, ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA, GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 12/12/2026 17:30 | 50/ITSAOA/2026 | [ACHAT DE COMBUSTIBLE POUR LE FONCTIONNEMENT DE LA CUISINE](2026-12-12_50-ITSAOA-2026_427686.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 16:00 | 111/2026 | [Fourniture de Gaz propane pour le réseau d’observation et d’insémination du Programme Al-Ghait destinée aux centres des ](2026-12-12_111-2026_427522.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB, BENI MELLAL, AZILAL |

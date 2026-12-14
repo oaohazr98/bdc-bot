@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (109)
+## ⏳ En cours (104)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 108/26 | [Réservation d’hébergement hôtelier dans un hôtel 5 Etoiles au profit des invités de la rencontre d’échange et de suivi o](2026-12-14_108-26_427945.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 14/12/2026 09:00 | 107/26 | [Frais de restauration au profit des invités de la rencontre d’échange et de suivi organisée par le CRO de l’Oriental dan](2026-12-14_107-26_427939.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 14/12/2026 09:00 | 82/2026 | [: Organisation du service de restauration au profit des participants aux Examens oraux d’accès au cycle de qualification](2026-12-14_82-2026_428754.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
-| 14/12/2026 09:00 | 16/2026 | [Frais de réception et de restauration au profit de la Commune Tnine Aday , Province de Tiznit.](2026-12-14_16-2026_427770.md) | Collectivité territoriale de TNINE ADAY | TIZNIT |
-| 14/12/2026 09:15 | 49/2026 | [Organisation et animation d’un évènement journée technique de la DPETL de Larache](2026-12-14_49-2026_428471.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU LOGISTIQUE DE LARACHE | LARACHE |
 | 14/12/2026 09:30 | 31/2026 | [Réception des participants aux différentes cérémonies organisées par La Direction Provinciale de l’Equipement, du Transp](2026-12-14_31-2026_426649.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
 | 14/12/2026 09:30 | 139/FONC/2026 | [Restauration au profit de la commission des PES pour le mardi 15 décembre 2026](2026-12-14_139-FONC-2026_427261.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 14/12/2026 09:30 | 138/HB/2026 | [Pause café pour le 20/12/2026](2026-12-14_138-HB-2026_426999.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
@@ -116,10 +111,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 11bis/2026/CT/Ti | [Accueil, hébergement et restauration pour la CT Tiffert n'Ait Hamza.](2026-12-16_11bis-2026-CT-Ti_429722.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 16/12/2026 11:00 | 25/2026 | [Restauration et réception à la commune de Bitit .](2026-12-16_25-2026_427268.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (97)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:15 | 49/2026 | [Organisation et animation d’un évènement journée technique de la DPETL de Larache](2026-12-14_49-2026_428471.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU LOGISTIQUE DE LARACHE | LARACHE |
+| 14/12/2026 09:00 | 108/26 | [Réservation d’hébergement hôtelier dans un hôtel 5 Etoiles au profit des invités de la rencontre d’échange et de suivi o](2026-12-14_108-26_427945.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 14/12/2026 09:00 | 107/26 | [Frais de restauration au profit des invités de la rencontre d’échange et de suivi organisée par le CRO de l’Oriental dan](2026-12-14_107-26_427939.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 14/12/2026 09:00 | 82/2026 | [: Organisation du service de restauration au profit des participants aux Examens oraux d’accès au cycle de qualification](2026-12-14_82-2026_428754.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
+| 14/12/2026 09:00 | 16/2026 | [Frais de réception et de restauration au profit de la Commune Tnine Aday , Province de Tiznit.](2026-12-14_16-2026_427770.md) | Collectivité territoriale de TNINE ADAY | TIZNIT |
 | 13/12/2026 21:00 | 44/CUC/2026 | [Frais d'organisation pour la participation aux manifestations culturels et sportifs des résidents](2026-12-13_44-CUC-2026_429080.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 13/12/2026 18:00 | 46/2026/DELM/SA/BF | [Restauration des participants au séminaire organisé au profit des participants à la réunion du comité scientifique pour ](2026-12-13_46-2026-DELM-SA-BF_428916.md) | DIRECTEUR DE L'EPIDEMOLOGIE ET DE LUTTE CONTRE LES MALADIES RABAT | MAROC, RABAT |
 | 13/12/2026 18:00 | 67/FNC/2026 | [Hébergement Du 18/12/2026 Au 19/12/2026 de 4 personnes intervenant dans le cadre d'une conférence Hébergement Du 19/12/2](2026-12-13_67-FNC-2026_428281.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
@@ -215,5 +215,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 10/12/2026 19:00 | BC-106/2026 | [Frais d'hébergement au profit de la faculté des sciences appliquées de Béni Mellal](2026-12-10_BC-106-2026_425351.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 10/12/2026 18:00 | 60/2026 | [PRESTATION DE RESTAURATION COLLECTIVE AU SEIN DE PROGRAMME « REFNFORCEMENT DES COMPETENCES » ORGANISE PAR LA DIRECTION D](2026-12-10_60-2026_425336.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 10/12/2026 17:50 | 18/2026 | [Hébergement dans un établissement hôtelier classé 4* en chambre double avec pension complète](2026-12-10_18-2026_425337.md) | CHAMBRE DES PECHES MARITIMES DE L'ATLANTIQUE SUD | DAKHLA |
-| 10/12/2026 17:15 | 17/2026 | [Réception et restauration en faveur des membres et invités de la CPMAS à l'occasion de la tenue de l'assemblée générale ](2026-12-10_17-2026_425318.md) | CHAMBRE DES PECHES MARITIMES DE L'ATLANTIQUE SUD | DAKHLA |
-| 10/12/2026 16:30 | 2/FNC/2026 | [Réservation d'Hôtel à Taroudant pour un invité.](2026-12-10_2-FNC-2026_425261.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |

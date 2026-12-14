@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 08:30 | BCE/GEP/67/2026 | [Fourniture et pose de climatiseur pour le compte de la Direction Provinciale de l’Équipement du Transport et de la Logis](2026-12-14_BCE-GEP-67-2026_428963.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 14/12/2026 08:30 | BCE/GEP/66/2026 | [Travaux d'installation d'un chauffe-eau électrique supplémentaire au siège de la Direction Provinciale de l'Équipement, ](2026-12-14_BCE-GEP-66-2026_428932.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 14/12/2026 09:00 | 37/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-14_37-2026_428606.md) | Commune rurale de BNI SAID | TETOUAN |
-| 14/12/2026 09:00 | 29/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE.](2026-12-14_29-2026_428367.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
-| 14/12/2026 09:00 | 54/2026 | [installation de climatiseur au siège de la Direction Régionale de l’Equipement du Transport Et de la Logistique de Beni ](2026-12-14_54-2026_428776.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
-| 14/12/2026 09:00 | 28/2026 | ❌ [ANNULATION DU BON DE COMMANDE AYANT POUR OBJET ACHAT DES CAMERAS DE SURVEILLANCE.](2026-12-14_28-2026_428298.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
 | 14/12/2026 10:00 | 82/2026/CRRATNG | [Fourniture et installation de matériel de climatisation pour projet CRP](2026-12-14_82-2026-CRRATNG_427184.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 10:00 | 05/12/fnc/2026 | [Fourniture et installation de matériels divers pour l’ENSA -Agadir 2026.](2026-12-14_05-12-fnc-2026_427048.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 46/2026 | [achat et installation d’une pompe immergée avec accessoires au puits sis au douar ouled arrech..](2026-12-14_46-2026_427928.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
@@ -49,17 +43,25 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | AA_BC_68_2026SPORT | [ACHAT DE FOURNITURES ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION REL](2026-12-15_AA_BC_68_2026SPORT_429632.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 15/12/2026 23:10 | 40/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETL de TAOURIRT](2026-12-15_40-TA-BC-2026_429809.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 10:00 | consultation107/2026 | [INSTALLATION DE STORES](2026-12-16_consultation107-2026_428700.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 16/12/2026 10:00 | consultation106/2026 | [INSTALLATION DE CLIMATISEURS](2026-12-16_consultation106-2026_428684.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
 | 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 13:00 | 24/2026 | [Approfondissement d'un puits a la circonscription 02](2026-12-16_24-2026_429733.md) | Commune rurale de IMI-N'TLIT | ESSAOUIRA |
 
-## Clôturés (32)
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 37/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-14_37-2026_428606.md) | Commune rurale de BNI SAID | TETOUAN |
+| 14/12/2026 09:00 | 29/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE.](2026-12-14_29-2026_428367.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
+| 14/12/2026 09:00 | 54/2026 | [installation de climatiseur au siège de la Direction Régionale de l’Equipement du Transport Et de la Logistique de Beni ](2026-12-14_54-2026_428776.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
+| 14/12/2026 09:00 | 28/2026 | ❌ [ANNULATION DU BON DE COMMANDE AYANT POUR OBJET ACHAT DES CAMERAS DE SURVEILLANCE.](2026-12-14_28-2026_428298.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
+| 14/12/2026 08:30 | BCE/GEP/67/2026 | [Fourniture et pose de climatiseur pour le compte de la Direction Provinciale de l’Équipement du Transport et de la Logis](2026-12-14_BCE-GEP-67-2026_428963.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
+| 14/12/2026 08:30 | BCE/GEP/66/2026 | [Travaux d'installation d'un chauffe-eau électrique supplémentaire au siège de la Direction Provinciale de l'Équipement, ](2026-12-14_BCE-GEP-66-2026_428932.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 13/12/2026 23:00 | 54/2026/DPJJ | [Travaux d’installation des caméras de surveillance aux établissements relevant de la D.P de la Jeunesse d’EI-Jadida (y c](2026-12-13_54-2026-DPJJ_429058.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
 | 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |

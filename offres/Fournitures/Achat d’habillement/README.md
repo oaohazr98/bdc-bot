@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 14/12/2026 09:00 | BC/TE/38/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-14_BC-TE-38-2026_428839.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 14/12/2026 09:30 | 05/2026 | [ACHAT DE VETEMENTS DE TRAVAIL POUR LES PERSONNELS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-14_05-2026_416527.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 09:35 | 15/2026 | [Habillement Des Agents Y Ayant Droit](2026-12-14_15-2026_427765.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 | 14/12/2026 09:45 | 58/2026 | [Achat de l’habillement pour les agents de la Direction Provinciale de l’Equipement du Transport et de la Logistique de M](2026-12-14_58-2026_426896.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
@@ -48,10 +46,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (39)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 14/12/2026 09:00 | BC/TE/38/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-14_BC-TE-38-2026_428839.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 13/12/2026 18:35 | 87/2026 | [Achat d’articles d’habillement au profit de la délégation de santé et de protection sociale Marrakech.](2026-12-13_87-2026_429034.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 13/12/2026 14:00 | 50/BCE/2026 | [ACHAT DE BLOUSES ET TOQUES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELLES DES CFA RELEVANT DE LA REGION MARRAKECH SAFI.](2026-12-13_50-BCE-2026_428394.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
 | 13/12/2026 13:00 | 61-2026 | [achat d’habillement](2026-12-13_61-2026_428317.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |

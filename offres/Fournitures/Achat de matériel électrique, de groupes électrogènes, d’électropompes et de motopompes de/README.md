@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 07:00 | 46/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-14_46-2026_429225.md) | Commune rurale de ASSAIS | ESSAOUIRA |
-| 14/12/2026 09:00 | 35/2026 | [Achat et pose d’un groupe électrogène](2026-12-14_35-2026_427239.md) | Commune rurale de LAGHOUALEM | KHEMISSET |
-| 14/12/2026 09:00 | 36/2026 | [: Acquisition d’une pompe pour puits alimentant Hammat Moulay Ali Chérif en eau potable.](2026-12-14_36-2026_424307.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
-| 14/12/2026 09:15 | 107/2026/CHR/BM | [ACHAT D'ONDULEUR 120KVA/120KW AU CENTRE HOSPITALIER REGIONAL DE BENI MELLAL](2026-12-14_107-2026-CHR-BM_428680.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
-| 14/12/2026 09:15 | 38/PT/BG/2026 | [Achat des articles et matériels d’électricité à la province de Tan-Tan](2026-12-14_38-PT-BG-2026_427957.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
 | 14/12/2026 10:00 | 19/2026/CB | [FOURNITURE ET LIVRAISON D’UN MOTEUR ÉLECTRIQUE TRIPHASÉ POUR POMPE IMMERGÉE, D’UNE PUISSANCE DE 7,5 KW (10 HP), AU PROFI](2026-12-14_19-2026-CB_427091.md) | Commune rurale de BOURD | TAZA |
 | 14/12/2026 10:00 | 18/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-14_18-2026-CB_427059.md) | Commune rurale de BOURD | TAZA |
 | 14/12/2026 10:00 | 47/2026 | [Achat de matériaux électriques pour le service de la commune d'Idmine](2026-12-14_47-2026_427886.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
@@ -24,14 +19,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 18:30 | 23/CQPMD/26 | [Acquisition de matériel électroportatif. Meuleuse d’angle sans fil.](2026-12-14_23-CQPMD-26_429492.md) | DIRECTEUR DU CENTRE DE QUALIFICATION MARITIME A DAKHLA | DAKHLA |
 | 15/12/2026 10:00 | 11/2026 | ❌ [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_11-2026_428977.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
 | 15/12/2026 10:00 | 13/2026 | [Fourniture et livraison de dix (10) vibreurs électriques télescopiques pour la récolte des olives au profit de la Direct](2026-12-15_13-2026_429008.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
+| 16/12/2026 07:00 | 47/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-16_47-2026_429810.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (8)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:15 | 107/2026/CHR/BM | [ACHAT D'ONDULEUR 120KVA/120KW AU CENTRE HOSPITALIER REGIONAL DE BENI MELLAL](2026-12-14_107-2026-CHR-BM_428680.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
+| 14/12/2026 09:15 | 38/PT/BG/2026 | [Achat des articles et matériels d’électricité à la province de Tan-Tan](2026-12-14_38-PT-BG-2026_427957.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
+| 14/12/2026 09:00 | 35/2026 | [Achat et pose d’un groupe électrogène](2026-12-14_35-2026_427239.md) | Commune rurale de LAGHOUALEM | KHEMISSET |
+| 14/12/2026 09:00 | 36/2026 | [: Acquisition d’une pompe pour puits alimentant Hammat Moulay Ali Chérif en eau potable.](2026-12-14_36-2026_424307.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
+| 14/12/2026 07:00 | 46/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-14_46-2026_429225.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 13/12/2026 22:00 | 30/2026 | [ACHAT DE CAMERA DE SERVEILLANCE](2026-12-13_30-2026_427100.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 13/12/2026 16:30 | 52/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-13_52-2026_427861.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 13/12/2026 15:00 | 10/2026 | [Achat de petit matériel électrique](2026-12-13_10-2026_425470.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |

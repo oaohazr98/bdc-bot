@@ -2,30 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (181)
+## ⏳ En cours (162)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 13/12/2026 23:55 | 20/2026 | [Achat de matériel et de mobilier de bureau](2026-12-13_20-2026_429223.md) | DIRECTION PROVINCIALE DE L'ARTISANAT ERRACHIDIA | ERRACHIDIA |
-| 14/12/2026 08:00 | BC52.26 | [Achat de Fauteuil de direction professionnel au profit de la prison locale de Bouizakarne.](2026-12-14_BC52-26_428743.md) | DIRECTEUR DE LA PRISON LOCALE DE BOUIZAKARNE | GUELMIM |
-| 14/12/2026 08:00 | 130/2026 | [Acquisition d’équipements pour un projet de production de produits de nettoyage au profit de la société FAGROUCH DETERGE](2026-12-14_130-2026_426423.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 08:30 | 117/2026/BG | [Achat de matériel et mobilier des bureaux au profit de la Wilaya de la région Drâa-Tafilalet.](2026-12-14_117-2026-BG_427339.md) | WALI DE LA REGION DRAA - TAFILALET ET GOUVERNEUR DE LA PROVINCE D'ERRACHIDIA | ERRACHIDIA |
-| 14/12/2026 08:30 | 37/2026/DRMNE | [Fourniture et pose de vitrines murales suspendues en bois MDF 1er Choix dans les locaux de la Direction Régionale de la ](2026-12-14_37-2026-DRMNE_426759.md) | DIRECTION REGIONALE DE LA METEOROLOGIE DU NORD EST FES | FES |
-| 14/12/2026 08:30 | 84/26/DRI-RABAT | [Achat de chevalets pour les salles de formation relevant de la Direction Régionale des Impôts de RABAT.](2026-12-14_84-26-DRI-RABAT_428741.md) | Charge de la Direction Regionale des Impots des prefectures de Rabat, de Sale, et de Skhirat-Temara et des provinces de Kenitra, de Khemisset, de Sidi Kacem et de Sidi Slimane | RABAT |
-| 14/12/2026 08:30 | 64/2026 | [achat de mobilier de bureau pour la dpm de Jebha](2026-12-14_64-2026_429195.md) | DELEGATION DES PECHES MARITIMES DE JEBHA | CHEFCHAOUEN |
-| 14/12/2026 09:00 | 38/26 | [achat de mobilier de bureau pour des salle d ecoute](2026-12-14_38-26_426671.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
-| 14/12/2026 09:00 | 80/2026/CRRATNG | [Acquisition de mobilier de bureau pour projet CRP](2026-12-14_80-2026-CRRATNG_427165.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 09:00 | 42/2026/INRH/CSPAA | [Achat des smartphones pour le CSPAA de l'INRH à TANGER](2026-12-14_42-2026-INRH-CSPAA_426757.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 14/12/2026 09:00 | 23/2026 | [ACHAT DE DIVERS MATERIEL ET MOBILIER DE BUREAU POUR LE GCT HAWD MOGADOR A ESSAOUIRA](2026-12-14_23-2026_426065.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
-| 14/12/2026 09:00 | 36/DRCS/NARSA/2026 | [Achat de mobilier de bureau pour le nouveau local du Service Préfectoral Casa-Bernoussi.](2026-12-14_36-DRCS-NARSA-2026_427624.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE CASABLANCA - SETTAT | MAROC, CASABLANCA |
-| 14/12/2026 09:00 | 67/2026 | [Achat d’accessoire de bureau](2026-12-14_67-2026_427373.md) | CHARGE DE LA DIRECTION REGIONALE DES IMPOTS DES PREFECTURES DE TANGER-ASSILAH ET DE MDIQ-FNIDEQ ET DES PROVINCES DE TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN ET OUEZZANE | MAROC, TANGER-ASSILAH |
-| 14/12/2026 09:00 | 46/DRETLFM/2026 | [Achat de mobilier de bureau nécessaire au fonctionnement de la DRETL de Fès-Meknès.](2026-12-14_46-DRETLFM-2026_428095.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
-| 14/12/2026 09:00 | BC/PMMP/34/2026 | [Achat de mobilier de bureau pour la DPETL de Dakhla](2026-12-14_BC-PMMP-34-2026_427085.md) | Direction Provinciale de l'Equipement ,du Transport , de la Logistique et de l'Eau de DAKHLA | OUED ED DAHAB |
-| 14/12/2026 09:00 | 53-2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE L'AREFSM A TAROUDANT](2026-12-14_53-2026_423545.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
-| 14/12/2026 09:00 | 34/2026 | [Acquisition de fauteuils de bureau et d’imprimantes](2026-12-14_34-2026_428837.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 14/12/2026 09:00 | 16/FSJPKS/2026 | [Achat des photocopieurs au profit de la FSJPKS](2026-12-14_16-FSJPKS-2026_428625.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 14/12/2026 09:00 | 26/2026 | [Achat de mobilier de bureau](2026-12-14_26-2026_429106.md) | DELEGATION DES PECHES MARITIMES D'AL HOCEIMA | AL HOCEIMA |
-| 14/12/2026 09:00 | 66/2026 | [ACHATS DES COFFRES-FORTS AU PROFIT DES TRIBUNAUX DE LA CIRCONSCRIPTION JUDICAIRE AUPRES DE LA COUR D'APPEL DE SETTAT.](2026-12-14_66-2026_429133.md) | DIRECTION PROVINCIALE DE LA JUSTICE SETTAT | BERRECHID, SETTAT |
 | 14/12/2026 09:30 | 36/2026 | [Achat de mobilier de bureau pour l'Institut](2026-12-14_36-2026_428000.md) | INSTITUT ROYAL DE L'ADMINISTRATION TERRITORIALE | KENITRA |
 | 14/12/2026 09:30 | 21/2026/BG | [Achat de mobilier de bureau au profit de la province d'Es-semara](2026-12-14_21-2026-BG_428878.md) | GOUVERNEUR DE LA PROVINCE D'ES-SMARA | ES-SEMARA |
 | 14/12/2026 09:30 | 30/2026 | [Achat de mobilier de bureau et de radiateurs au profit de la Délégation de la Santé et de la Protection Sociale de la Pr](2026-12-14_30-2026_428875.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE EL HAOUZ | AL HAOUZ |
@@ -171,6 +151,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:40 | 85/DPB/2026 | [Achat de quinze (15) fauteuils président de direction au profit des directeurs des établissements primaires et collégiau](2026-12-15_85-DPB-2026_429544.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 15/12/2026 16:00 | BC.NU.14.NKOB.2026 | [ACQUISITION MATERIEL ET MOBILIER DE BUREAU](2026-12-15_BC-NU-14-NKOB-2026_429704.md) | Commune rurale de N'KOB | ZAGORA |
 | 15/12/2026 23:00 | 45/2026 | [Achat du mobilier de bureau de deux maisons des jeunes relevant du Ministère délégué auprès du ministère de la jeunesse ](2026-12-15_45-2026_429804.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
+| 15/12/2026 23:15 | 09/DPJY/2026 | ❌ [ACHAT ET LIVRAISON DE MOBILIERS AU PROFIT DE DEUX MAISONS DES JEUNES : AL FATH ET IGHOUD RELEVANT DE LA DIRECTION PROVIN](2026-12-15_09-DPJY-2026_429812.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 16/12/2026 09:00 | BC50/2026/91100 | [Acquisition et mise en place des banquettes d’attente à trois places pour la Direction Régionale CNSS Rabat Salé et les ](2026-12-16_BC50-2026-91100_427891.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 16/12/2026 09:00 | 69/2026/CHP/AZILAL | [Achat de mobilier de bureau pour le Centre Hospitalier Provincial d’Azilal.](2026-12-16_69-2026-CHP-AZILAL_429754.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
 | 16/12/2026 10:00 | 01/ARO/2026 | [Fourniture des Matériels de bureau pour l'Agence Préfectorale ANAPEC d'OUJDA](2026-12-16_01-ARO-2026_427959.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
@@ -188,10 +169,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | C102-2026 | [MOBILIER DE BUREAU](2026-12-17_C102-2026_428072.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (120)
+## Clôturés (140)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 38/26 | [achat de mobilier de bureau pour des salle d ecoute](2026-12-14_38-26_426671.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
+| 14/12/2026 09:00 | 80/2026/CRRATNG | [Acquisition de mobilier de bureau pour projet CRP](2026-12-14_80-2026-CRRATNG_427165.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
+| 14/12/2026 09:00 | 42/2026/INRH/CSPAA | [Achat des smartphones pour le CSPAA de l'INRH à TANGER](2026-12-14_42-2026-INRH-CSPAA_426757.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
+| 14/12/2026 09:00 | 23/2026 | [ACHAT DE DIVERS MATERIEL ET MOBILIER DE BUREAU POUR LE GCT HAWD MOGADOR A ESSAOUIRA](2026-12-14_23-2026_426065.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
+| 14/12/2026 09:00 | 36/DRCS/NARSA/2026 | [Achat de mobilier de bureau pour le nouveau local du Service Préfectoral Casa-Bernoussi.](2026-12-14_36-DRCS-NARSA-2026_427624.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE CASABLANCA - SETTAT | MAROC, CASABLANCA |
+| 14/12/2026 09:00 | 67/2026 | [Achat d’accessoire de bureau](2026-12-14_67-2026_427373.md) | CHARGE DE LA DIRECTION REGIONALE DES IMPOTS DES PREFECTURES DE TANGER-ASSILAH ET DE MDIQ-FNIDEQ ET DES PROVINCES DE TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN ET OUEZZANE | MAROC, TANGER-ASSILAH |
+| 14/12/2026 09:00 | 46/DRETLFM/2026 | [Achat de mobilier de bureau nécessaire au fonctionnement de la DRETL de Fès-Meknès.](2026-12-14_46-DRETLFM-2026_428095.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |
+| 14/12/2026 09:00 | BC/PMMP/34/2026 | [Achat de mobilier de bureau pour la DPETL de Dakhla](2026-12-14_BC-PMMP-34-2026_427085.md) | Direction Provinciale de l'Equipement ,du Transport , de la Logistique et de l'Eau de DAKHLA | OUED ED DAHAB |
+| 14/12/2026 09:00 | 53-2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE L'AREFSM A TAROUDANT](2026-12-14_53-2026_423545.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
+| 14/12/2026 09:00 | 34/2026 | [Acquisition de fauteuils de bureau et d’imprimantes](2026-12-14_34-2026_428837.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 14/12/2026 09:00 | 16/FSJPKS/2026 | [Achat des photocopieurs au profit de la FSJPKS](2026-12-14_16-FSJPKS-2026_428625.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 14/12/2026 09:00 | 26/2026 | [Achat de mobilier de bureau](2026-12-14_26-2026_429106.md) | DELEGATION DES PECHES MARITIMES D'AL HOCEIMA | AL HOCEIMA |
+| 14/12/2026 09:00 | 66/2026 | [ACHATS DES COFFRES-FORTS AU PROFIT DES TRIBUNAUX DE LA CIRCONSCRIPTION JUDICAIRE AUPRES DE LA COUR D'APPEL DE SETTAT.](2026-12-14_66-2026_429133.md) | DIRECTION PROVINCIALE DE LA JUSTICE SETTAT | BERRECHID, SETTAT |
+| 14/12/2026 08:30 | 117/2026/BG | [Achat de matériel et mobilier des bureaux au profit de la Wilaya de la région Drâa-Tafilalet.](2026-12-14_117-2026-BG_427339.md) | WALI DE LA REGION DRAA - TAFILALET ET GOUVERNEUR DE LA PROVINCE D'ERRACHIDIA | ERRACHIDIA |
+| 14/12/2026 08:30 | 37/2026/DRMNE | [Fourniture et pose de vitrines murales suspendues en bois MDF 1er Choix dans les locaux de la Direction Régionale de la ](2026-12-14_37-2026-DRMNE_426759.md) | DIRECTION REGIONALE DE LA METEOROLOGIE DU NORD EST FES | FES |
+| 14/12/2026 08:30 | 84/26/DRI-RABAT | [Achat de chevalets pour les salles de formation relevant de la Direction Régionale des Impôts de RABAT.](2026-12-14_84-26-DRI-RABAT_428741.md) | Charge de la Direction Regionale des Impots des prefectures de Rabat, de Sale, et de Skhirat-Temara et des provinces de Kenitra, de Khemisset, de Sidi Kacem et de Sidi Slimane | RABAT |
+| 14/12/2026 08:30 | 64/2026 | [achat de mobilier de bureau pour la dpm de Jebha](2026-12-14_64-2026_429195.md) | DELEGATION DES PECHES MARITIMES DE JEBHA | CHEFCHAOUEN |
+| 14/12/2026 08:00 | BC52.26 | [Achat de Fauteuil de direction professionnel au profit de la prison locale de Bouizakarne.](2026-12-14_BC52-26_428743.md) | DIRECTEUR DE LA PRISON LOCALE DE BOUIZAKARNE | GUELMIM |
+| 14/12/2026 08:00 | 130/2026 | [Acquisition d’équipements pour un projet de production de produits de nettoyage au profit de la société FAGROUCH DETERGE](2026-12-14_130-2026_426423.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
+| 13/12/2026 23:55 | 20/2026 | [Achat de matériel et de mobilier de bureau](2026-12-13_20-2026_429223.md) | DIRECTION PROVINCIALE DE L'ARTISANAT ERRACHIDIA | ERRACHIDIA |
 | 13/12/2026 23:15 | 23-2026 | [ACHAT DE MATERIEL ET DE MOBILIER DE BUREAU POUR LES ETABLISSEMENTS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE ](2026-12-13_23-2026_429193.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 21:00 | 29/FNC/2026 | [Achat de matériel de bureau pour le compte de l'ENCG-DAKHLA](2026-12-13_29-FNC-2026_429088.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 13/12/2026 20:00 | 53/2026/DPJJ | [Achat de matériel de bureau pour les établissements relevant de la direction provinciale de la jeunesse à El-Jadida.](2026-12-13_53-2026-DPJJ_429042.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
@@ -272,23 +273,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:20 | 49/BDC/2026 | [Achat de materiel et mobilier de bureau pour le fonctionnement des comites locaux de developpement humain et la Division](2026-12-11_49-BDC-2026_426300.md) | GOUVERNEUR DE KHOURIBGA | KHOURIBGA |
 | 11/12/2026 15:15 | 162/2026 | [Achat des matériels de bureau pour l’Institut Supérieur des Professions Infirmières et Techniques de santé Agadir. 11](2026-12-11_162-2026_426154.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | AGADIR IDA OU TANANE |
 | 11/12/2026 15:15 | 141/ESTS/2026 | [ACHAT DE MOBILIER DE BUREAU FICHE DESCRIPTIVE OBLIGATOIRE](2026-12-11_141-ESTS-2026_426310.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 11/12/2026 15:00 | 102/26 | [Achat de destructeur de documents de bureau](2026-12-11_102-26_426249.md) | Commune urbaine de KENITRA | KENITRA |
-| 11/12/2026 15:00 | 30/2026/INDH | [Acquisition des équipements bureautiques et informatiques au profit de la Bibliothèque Médiathèque Alkoudia à Marrakech](2026-12-11_30-2026-INDH_426084.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
-| 11/12/2026 15:00 | 13/2026 | [ACHAT DE DEUX BUREAUX, DEUX BANQUETTES ET DEUX ARMOIRES AU PROFIT DE LA COMMUNE OULAD CHRIF](2026-12-11_13-2026_425906.md) | COMMUNE OULAD CHRIF | TAZA |
-| 11/12/2026 15:00 | 87/2026/BG | [Achat du matériel et mobilier de bureaux au profit de la Préfecture de Marrakech](2026-12-11_87-2026-BG_425878.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
-| 11/12/2026 15:00 | 208/2026 | [Achat d'un duplicopieur](2026-12-11_208-2026_425866.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 11/12/2026 15:00 | 32/2026 | [Achat de photocopieurs pour le compte du Département du Développement Durable.](2026-12-11_32-2026_425956.md) | DIRECTION DES RESSOURCES ET DES SYSTEMES D'INFORMATION | RABAT |
-| 11/12/2026 14:30 | 168/2026 | [acquisition et installation de mobilier de bureau pour le conseil régional des oulémas de la région Tanger Tétouan Al-Ho](2026-12-11_168-2026_426135.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH, FAHS-ANJRA |
-| 11/12/2026 14:00 | 14/2026 | [Achat du Matériel de bureau, avec Installation et mise en marche dans les locaux de l’Agence Urbaine de Nador-Driouch-Gu](2026-12-11_14-2026_426119.md) | AGENCE URBAINE DE NADOR | NADOR |
-| 11/12/2026 14:00 | 61/2026 | [Achat de mobilier de bureau pour le déroulement des travaux de recherche dans le cadre du projet PRIMA-MAEWA](2026-12-11_61-2026_426026.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
-| 11/12/2026 14:00 | 51/2026/81700 | [Acquisition des comptoirs d'accueil pour les services médicaux au profit de la Polyclinique CNSS de Settat.](2026-12-11_51-2026-81700_425945.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
-| 11/12/2026 14:00 | 15/2026/och | [Acquisition de matériels et mobiliers de bureau](2026-12-11_15-2026-och_425782.md) | Collectivité Territoriale de OULAD OUCHIH | LARACHE |
-| 11/12/2026 14:00 | 52/2026/81700 | [Acquisition des comptoirs d'accueil pour les services médicaux au profit de la Polyclinique CNSS de Settat.](2026-12-11_52-2026-81700_426038.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
-| 11/12/2026 14:00 | 23/2026/BG | [ACHAT DE MATERIEL DE BUREAU POUR L’EQUIPEMENT DES POSTES DE COMMANDEMENT -PROVINCE DE DRIOUCH.](2026-12-11_23-2026-BG_425855.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
-| 11/12/2026 14:00 | BC28/2026 | [Achat de matériel et mobilier de bureau pour le compte de service de transport routier de la DPETL Tinghir.](2026-12-11_BC28-2026_425559.md) | CHEF DE SERVICE DE L'EQUIPEMENT DU TRANSPORTS DE LA LOGISTIQUE ET DE L'EAU TINGHIR | TINGHIR |
-| 11/12/2026 14:00 | 62/2026 | [ACHAT EN RENOUVELLEMENT DU MOBILIER DE BUREAUAU PROFIT DE LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOC](2026-12-11_62-2026_425532.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
-| 11/12/2026 13:45 | 40/2026 | [Achat de mobilier de bureau pour la cité universitaire KENITRA 2.](2026-12-11_40-2026_426049.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
-| 11/12/2026 13:40 | 141/2026 | ❌ [Achat de matériel de bureau pour les besoins de la division de l’action sociale de la province de Benslimane.](2026-12-11_141-2026_424811.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 11/12/2026 13:30 | 35/2026 | [Achat de mobilier et matériel de bureau pour la DRETL de Laâyoune Sakia EL Hamra](2026-12-11_35-2026_426036.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE ET DE L EAU LAAYOUNE | LAAYOUNE |
-| 11/12/2026 13:30 | 120/2026 | [Achat de matériel et mobilier de bureau au profit de la Province de Sidi Ifni](2026-12-11_120-2026_425976.md) | GOUVERNEUR DE LA PROVINCE DE SIDI IFNI | SIDI IFNI |
-| 11/12/2026 13:15 | 82/2026 | [Achat du matériel de bureau pour les maisons de jeunes relevant de la direction régionale Rabat Sale Kenitra](2026-12-11_82-2026_425944.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION RABAT-SALE-KENITRA | RABAT |

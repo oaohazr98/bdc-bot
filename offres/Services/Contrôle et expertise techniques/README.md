@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 09:00 | 43/2026 | [Contrôle technique : contrôle et optimisation des études techniques et suivi des travaux de construction d'un complexe s](2026-12-14_43-2026_429194.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
 | 14/12/2026 10:00 | 58/2026 | [Contrôle des prestations de la gestion déléguée des services de collecte et de nettoiement de la ville de SEFROU.](2026-12-14_58-2026_426303.md) | Commune urbaine de SEFROU | SEFROU |
 | 14/12/2026 10:00 | 118/DAT/2026 | [Élaboration des études techniques et suivi des travaux de démolition total de la mosquée Salama à Hay Salama1 bloc 2 rue](2026-12-14_118-DAT-2026_426994.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT MY RCHID | CASABLANCA |
 | 14/12/2026 10:00 | 17/ZSBH/2026 | [SUIVIE ET L'ASSIATANCE TECHNIQUE DES TRAVAUX DE REALISATION DU COLLECTEUR DU DOUAR EL MEDDAHA ( lot unique ) COMMUNE ZAO](2026-12-14_17-ZSBH-2026_425801.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
@@ -21,12 +20,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | BC32/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-15_BC32-2026_428783.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 75/2026 | [expertise technique sur la structure et la stabilité de la tribune du terrain municipal à Av.Alaouine dans la commune de](2026-12-15_75-2026_428543.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 15/12/2026 14:30 | 41/2026 | [L’optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_41-2026_416984.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
+| 15/12/2026 23:30 | 65/2026 | [CONTROLES DES TRAVAUX D’ACHÈVEMENT DE CONSTRUCTION DES LOCAUX ADMINISTRATIFS, PÉDAGOGIQUES, DE FORMATION ET DE RECHERCHE](2026-12-15_65-2026_429816.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 10:00 | 25/2026/AHH | [Frais d'étude technique et expertise du bâtiment administratif El Baraka avec établissement d'un rapport détaillé compre](2026-12-16_25-2026-AHH_428967.md) | Arrondissement Hay Hassani | CASABLANCA |
 
-## Clôturés (12)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 43/2026 | [Contrôle technique : contrôle et optimisation des études techniques et suivi des travaux de construction d'un complexe s](2026-12-14_43-2026_429194.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
 | 13/12/2026 12:00 | 68/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux d'élargissement et de renforcement de la RR716 du ](2026-12-13_68-2026_428135.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |
 | 13/12/2026 10:00 | 65/2026 | [Réalisation des essais de contrôle et suivi de la qualité des travaux d'élargissement et de renforcement de la RR716 du ](2026-12-13_65-2026_427658.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | EL-HAJEB |
 | 12/12/2026 16:00 | BC64/2026/BG | [EXPERTISE TECHNIQUE SUR DES EDIFICES DES MOSQUEES ET SES DEPENDANCES MENAÇANT RUINE A LA PROVINCE DE BERKANE](2026-12-12_BC64-2026-BG_427378.md) | GOUVERNEUR DE BERKANE | BERKANE |

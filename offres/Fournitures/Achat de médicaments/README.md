@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 06:00 | BC75-2026PLAM2 | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 2](2026-12-14_BC75-2026PLAM2_429051.md) | DIRECTEUR DE LA PRISON LOCALE D'AIT MELLOUL 2 | INEZGANE-AIT MELLOUL |
-| 14/12/2026 07:00 | 03-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_03-2026DRSM_429101.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
-| 14/12/2026 08:00 | 04-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_04-2026DRSM_429141.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
-| 14/12/2026 09:00 | 124/2026/PSSINARA | [Achat de médicaments au profit de la Polyclinique CNSS INARA](2026-12-14_124-2026-PSSINARA_428610.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 14/12/2026 10:00 | 104/2026 | [Achat de produits pharmaceutiques au profit de la polyclinique CNSS KENITRA](2026-12-14_104-2026_427042.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 14/12/2026 10:00 | 69/2026 | [Achat de METRONIDAZOL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_69-2026_428554.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 14/12/2026 10:00 | 68/2026 | [Achat de PHENOBARBITAL injectable pour l’Hôpital Azzamouri de Kenitra.](2026-12-14_68-2026_428546.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
@@ -33,10 +29,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 18:05 | 02/2026/DRFM | [Achat de médicaments au profit des détenus des établissements pénitentiaires relevant de la Direction Régionale de Fès M](2026-12-15_02-2026-DRFM_429764.md) | DIRECTION REGIONALE AUPRES DE LA DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION FES-MEKNES | FES |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 
-## Clôturés (24)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 09:00 | 124/2026/PSSINARA | [Achat de médicaments au profit de la Polyclinique CNSS INARA](2026-12-14_124-2026-PSSINARA_428610.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
+| 14/12/2026 08:00 | 04-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_04-2026DRSM_429141.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
+| 14/12/2026 07:00 | 03-2026DRSM | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 1](2026-12-14_03-2026DRSM_429101.md) | DIRECTEUR REGIONAL AUPRES DE LA DELEGATION GENERAL A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION SOUS-MASSA | INEZGANE-AIT MELLOUL |
+| 14/12/2026 06:00 | BC75-2026PLAM2 | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 2](2026-12-14_BC75-2026PLAM2_429051.md) | DIRECTEUR DE LA PRISON LOCALE D'AIT MELLOUL 2 | INEZGANE-AIT MELLOUL |
 | 13/12/2026 17:00 | 79/2026/drsps-dt | [ACHAT DE SERUM ANTI VIPERIN](2026-12-13_79-2026-drsps-dt_428918.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 13/12/2026 15:30 | 47/2026/CHRG | [Achat de médicaments au profil du CHR Guelmim](2026-12-13_47-2026-CHRG_428301.md) | Centre Hospitalier Régional de Guelmim | MAROC |
 | 13/12/2026 15:00 | 24/2026 | [Achat de médicaments pour le Centre de sauvegarde de l’enfance à Témara relevant de la Direction Préfectorale de SKHIRAT](2026-12-13_24-2026_428467.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |

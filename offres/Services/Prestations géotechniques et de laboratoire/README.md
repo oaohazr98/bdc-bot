@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 17/2026 | [Etude géotechnique concernant les travaux de construction et revêtement de la route reliant la mosquée Mohammadia et la ](2026-12-14_17-2026_426719.md) | COMMUNE AGHBALOU AQORAR | SEFROU |
 | 14/12/2026 11:00 | 22/2026 | [ETUDE GEOTECHNIQUE](2026-12-14_22-2026_427123.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 15/12/2026 11:00 | 35/2026/BP | [suivi essais et contrôle de la qualité des Travaux de construction d’un pont au douar Ait Khouya Aguelmam n’maimi à la c](2026-12-15_35-2026-BP_428923.md) | Province de KHENIFRA | KHENIFRA |
+| 15/12/2026 23:45 | 66/2026 | [ÉTUDE GÉOTECHNIQUE DU SOLS TERRAIN DESTINÉ À LA CONSTRUCTION D’UN INTERNAT AU SEIN DE L’INSTITUT DES TECHNICIENS SPECIAL](2026-12-15_66-2026_429825.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 
 ## Clôturés (6)
 
