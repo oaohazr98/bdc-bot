@@ -2,11 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 12:00 | 37/2026 | [Analyses Medicales au profit des detenus malades de la prison locale Mohammedia](2026-12-16_37-2026_430083.md) | DIRECTEUR DE LAPRISON LOCALE MOHAMMADIA | MAROC, CASABLANCA, MOHAMMADIA |
+| 18/12/2026 10:00 | 113/2026 | [:Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca ](2026-12-18_113-2026_431029.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 18/12/2026 12:00 | 25JZN0075 | [Prestation médicale ( Parage orthopédique des éléphants).](2026-12-18_25JZN0075_431098.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 
 ## Clôturés (2)
 

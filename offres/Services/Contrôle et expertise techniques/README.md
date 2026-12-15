@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | BC32/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-15_BC32-2026_428783.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
-| 15/12/2026 12:00 | 75/2026 | [expertise technique sur la structure et la stabilité de la tribune du terrain municipal à Av.Alaouine dans la commune de](2026-12-15_75-2026_428543.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 15/12/2026 14:30 | 41/2026 | [L’optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_41-2026_416984.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 15/12/2026 23:30 | 65/2026 | [CONTROLES DES TRAVAUX D’ACHÈVEMENT DE CONSTRUCTION DES LOCAUX ADMINISTRATIFS, PÉDAGOGIQUES, DE FORMATION ET DE RECHERCHE](2026-12-15_65-2026_429816.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 10:00 | 25/2026/AHH | [Frais d'étude technique et expertise du bâtiment administratif El Baraka avec établissement d'un rapport détaillé compre](2026-12-16_25-2026-AHH_428967.md) | Arrondissement Hay Hassani | CASABLANCA |
@@ -17,11 +15,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:30 | 22/2026/BG | [Contrôle et optimisation des études et suivi des travaux de construction poste Khalifa Sidi Amer - Province De Khénifra.](2026-12-16_22-2026-BG_430658.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | MAROC, KHENIFRA |
 | 16/12/2026 17:30 | 21/2026/BG | [Contrôle et optimisation des études et suivi des travaux de construction des Logements Administratifs De Caïd El Hammam ](2026-12-16_21-2026-BG_430598.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | MAROC, KHENIFRA |
 | 17/12/2026 11:00 | 39/2026 | ❌ [Étude technique pour la mise à niveau de l’éclairage public et suivi des travaux au niveau de la traversée de Sidi Boukn](2026-12-17_39-2026_430288.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
+| 17/12/2026 12:00 | 29/2026 | [SUIVI ET CONTROLE DES TRAVAUX D'AMENAGEMENT ET CONSTRUCTION DES PISTES AUX DOUARS RELEVANT DE LA COMMUNE KASBAT BEN MCHI](2026-12-17_29-2026_430978.md) | Commune rurale de KASBAT BEN MCHICH | BERRECHID |
 
-## Clôturés (24)
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | BC32/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-15_BC32-2026_428783.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
+| 15/12/2026 12:00 | 75/2026 | [expertise technique sur la structure et la stabilité de la tribune du terrain municipal à Av.Alaouine dans la commune de](2026-12-15_75-2026_428543.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 14/12/2026 17:30 | 43/2026 | [L’optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un foyer féminin a l](2026-12-14_43-2026_416986.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 14/12/2026 14:00 | 70-SIA-2026 | [Établissement d’une expertise technique – recherche et détection éventuelle d’amiante dans les plaques de toiture de loc](2026-12-14_70-SIA-2026_426111.md) | CHEF DE LA SURETE NATIONALE A FES | FES |
 | 14/12/2026 12:00 | 53/2026 | [ETUDES TECHNIQUES ET SUIVI DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE A LA COMMUNE TERRITORIALE BOUTFERDA, -PROV](2026-12-14_53-2026_427791.md) | Commune rurale de BOUTFERDA | BENI MELLAL |

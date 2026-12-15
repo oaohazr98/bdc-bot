@@ -2,18 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
-| 15/12/2026 10:00 | 18/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-15_18-2026-AUT_428237.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
-| 15/12/2026 11:00 | 10/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-15_10-2026_428696.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
-| 15/12/2026 12:00 | 57/2026 | [Conception et impression d’ouvrages](2026-12-15_57-2026_424937.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
-| 15/12/2026 12:00 | 12/2026/DRANEF-BMK | [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-15_12-2026-DRANEF-BMK_428520.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 15/12/2026 12:00 | 12/2026/DRANEFBMK | ❌ [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-15_12-2026-DRANEFBMK_429266.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 15/12/2026 13:30 | 52/CRO-DOE/2026 | [Impression et Conception des ouvrages du projet « TASSDID TABLIGH » au profit des Conseils des oulémas de la région Dakh](2026-12-15_52-CRO-DOE-2026_429602.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
-| 15/12/2026 14:00 | 12/DR-CASABLANCA/2026 | [Impression des diplômes attribués aux lauréats des CEF relevant de la Direction Régionale de l’Entraide Nationale de Cas](2026-12-15_12-DR-CASABLANCA-2026_428453.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 15/12/2026 21:30 | 57/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA ET LES ETABLISSEMEN](2026-12-15_57-DRC-2026_429796.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | FEG90/2026 | [Prestation de conception et impression pour la Faculté D’économie Et De Gestion De Settat](2026-12-16_FEG90-2026_430039.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
@@ -37,12 +29,26 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 19/2026/aut | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-17_19-2026-aut_430066.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 12:00 | 29/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique](2026-12-17_29-2026-BC-AUAH_430374.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 17/12/2026 12:00 | 54/2026 | [Prestations d’impression](2026-12-17_54-2026_430729.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 17/12/2026 12:00 | 74/FONC/2026/ESEFK | [Impression de Roll-up, de Programme, de de badges personnalisés, de banderole, et d’attestations pour le 21 Décembre 202](2026-12-17_74-FONC-2026-ESEFK_431052.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
+| 17/12/2026 12:00 | 84/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_84-FLSHM-MOH-2026_431013.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 17/12/2026 12:00 | 79/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_79-FLSHM-MOH-2026_425760.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 17/12/2026 13:00 | 38/FMD/2026 | [Impression de divers articles au profit de la Faculté de Médecine dentaire de Rabat.](2026-12-17_38-FMD-2026_430864.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 17/12/2026 14:00 | 83/2026 | [Impression d'un ouvrage au profit de l'ENSM dans le cadre de la recherche scientifique :](2026-12-17_83-2026_430874.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 17/12/2026 14:30 | 93/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-17_93-2026ESTF_431060.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (94)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 12/DR-CASABLANCA/2026 | [Impression des diplômes attribués aux lauréats des CEF relevant de la Direction Régionale de l’Entraide Nationale de Cas](2026-12-15_12-DR-CASABLANCA-2026_428453.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
+| 15/12/2026 13:30 | 52/CRO-DOE/2026 | [Impression et Conception des ouvrages du projet « TASSDID TABLIGH » au profit des Conseils des oulémas de la région Dakh](2026-12-15_52-CRO-DOE-2026_429602.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 15/12/2026 12:00 | 57/2026 | [Conception et impression d’ouvrages](2026-12-15_57-2026_424937.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
+| 15/12/2026 12:00 | 12/2026/DRANEF-BMK | [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-15_12-2026-DRANEF-BMK_428520.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 15/12/2026 12:00 | 12/2026/DRANEFBMK | ❌ [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-15_12-2026-DRANEFBMK_429266.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 15/12/2026 11:00 | 10/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-15_10-2026_428696.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
+| 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
+| 15/12/2026 10:00 | 18/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-15_18-2026-AUT_428237.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 09:00 | 165/2026 | [PRESTATION D’IMPRESSION POUR LES BESOINS DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-15_165-2026_429540.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 23:45 | 56/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-14_56-DRC-2026_429605.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
@@ -135,5 +141,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 04/2026 | [Conception et impression quadrichromie d’un livre sur le patrimoine rupestre de la région Guelmim Oued Noun au profit de](2026-12-11_04-2026_425635.md) | CONSERVATION REGIONALE DU PATRIMOINE CULTUREL REGION GUELMIM OUED NOUN | GUELMIM |
 | 11/12/2026 12:00 | 33/2026/BC/CARTTH | [documentation audiovisuel du festival régionale de coiffure 2026.](2026-12-11_33-2026-BC-CARTTH_425564.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | LARACHE |
 | 10/12/2026 17:40 | 49-2026 | [Prestation d’impression numérique sur enveloppes et étiquettes autocollantes au profit du Département de la Communicatio](2026-12-10_49-2026_425271.md) | DOMAINE DE LA COMMUNICATION | RABAT |
-| 10/12/2026 17:00 | 42/EXP/-FBS2026 | [Prestations d'impression pour la mise en place de la formation des animateurs des activités parascolaires dans les collè](2026-12-10_42-EXP--FBS2026_425304.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
-| 10/12/2026 16:25 | 42/EXP/2026 | ❌ [Prestations d'impression pour la mise en place de la formation des animateurs des activités parascolaires dans les collè](2026-12-10_42-EXP-2026_425253.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |

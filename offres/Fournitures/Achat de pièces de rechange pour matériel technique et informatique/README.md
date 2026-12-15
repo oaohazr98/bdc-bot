@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
-| 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
@@ -26,12 +22,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | BC-30/AREP-DOE/2026 | [Achat de fourniture informatique au profit de l’AREP-DOE.](2026-12-16_BC-30-AREP-DOE-2026_430611.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 19:00 | PMP-TG-71/2026 | ❌ [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-71-2026_430765.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 19:50 | PMP-TG-72/2026 | [Achat complémentaire de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-72-2026_430789.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
+| 17/12/2026 13:00 | 8/FNC/2026 | [Achat de Fourniture Informatique pour le laboratoire 2GBEI](2026-12-17_8-FNC-2026_431070.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
 
-## Clôturés (45)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
+| 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
+| 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
+| 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 14/12/2026 20:55 | 11/2026 | [Fourniture pour matériel technique et informatique](2026-12-14_11-2026_429556.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 14/12/2026 17:30 | 25/2026 | [Achat de fourniture informatique](2026-12-14_25-2026_429489.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 14/12/2026 15:00 | 22/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_22-2026_429276.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |

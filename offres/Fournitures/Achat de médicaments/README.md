@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
 | 15/12/2026 16:30 | 15/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l’Institut des Techniciens Spécialisées en Agriculture d’Er-Rachidia.](2026-12-15_15-2026-ITSAE_429692.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 18:05 | 02/2026/DRFM | [Achat de médicaments au profit des détenus des établissements pénitentiaires relevant de la Direction Régionale de Fès M](2026-12-15_02-2026-DRFM_429764.md) | DIRECTION REGIONALE AUPRES DE LA DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION FES-MEKNES | FES |
 | 16/12/2026 12:00 | 55/2026/INSEA | [Achat de médicaments pour le besoin des étudiants de l’Institut National de Statistique et d’Economie Appliquée.](2026-12-16_55-2026-INSEA_428869.md) | INSTITUT NATIONAL DE STATISTIQUE ET D'ECONOMIE APPLIQUEE | RABAT |
@@ -17,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:35 | 41/2026/ITAT/BA | [Achat de produit pharmaceutique](2026-12-16_41-2026-ITAT-BA_430727.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 19:50 | 62/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-16_62-2026_430786.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
+| 17/12/2026 12:00 | 50/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-17_50-2026_430373.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 18/12/2026 12:00 | BCHPAS/31/2026 | [achat de médicaments](2026-12-18_BCHPAS-31-2026_430206.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/30/2026 | [achat de médicaments](2026-12-18_BCHPAS-30-2026_430202.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/29/2026 | [achat de médicaments](2026-12-18_BCHPAS-29-2026_430189.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -26,10 +26,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | BCHPAS/33/2026 | [achat de médicaments](2026-12-18_BCHPAS-33-2026_430222.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/32/2026 | [achat de médicaments](2026-12-18_BCHPAS-32-2026_430217.md) | HOPITAL ARRAZI - SALE | SALE |
 
-## Clôturés (46)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 17/2026/CHPSI | [ACHAT DE MEDICAMENTS](2026-12-15_17-2026-CHPSI_428777.md) | Centre Hospitalier Provincial de Sidi Ifni | SIDI IFNI |
 | 15/12/2026 08:45 | 40/2026/ITAT/BA | [Achat de produit et médicament vétérinaire pour les animaux de la ferme d'application](2026-12-15_40-2026-ITAT-BA_429095.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 14/12/2026 16:00 | BC120/2026/INDH/PT | [Achat de médicaments pour les caravanes médicales de l'espace sanitaire de Taza - Province de Taza.](2026-12-14_BC120-2026-INDH-PT_428323.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 14/12/2026 15:50 | 59/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-14_59-2026_429434.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |

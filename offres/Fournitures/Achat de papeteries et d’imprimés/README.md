@@ -6,20 +6,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 13:00 | 255/2026 | [Fourniture et livraison des billets thermiques pour le musée Mohammed VI d'Art Moderne et Contemporain](2026-12-15_255-2026_426780.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 14:30 | 11/BP/2026 | [CONCEPTION, IMPRESSION DE DOCUMENTS AU PROFIT DE CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_11-BP-2026_430272.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 14:30 | 41/2026ESTN | [Frais d’impression pour l’enseignement](2026-12-16_41-2026ESTN_429965.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
 | 17/12/2026 10:00 | 90/2026 | [L'achat des imprimées au profit de la commune d'assilah](2026-12-17_90-2026_430624.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |
+| 17/12/2026 12:00 | 33/2026 | [Achat de rames de papiers au profit des services de la commune d’ER-RICH](2026-12-17_33-2026_430951.md) | Commune urbaine de ER-RICH | MIDELT |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 
-## Clôturés (47)
+## Clôturés (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 13:00 | 255/2026 | [Fourniture et livraison des billets thermiques pour le musée Mohammed VI d'Art Moderne et Contemporain](2026-12-15_255-2026_426780.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 14/12/2026 20:00 | 36/2026 | [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_36-2026_429518.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 19:00 | 35/2026 | ❌ [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_35-2026_429503.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 18:30 | 24/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-14_24-2026_429508.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |

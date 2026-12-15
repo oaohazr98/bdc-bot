@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:20 | 16/2026/CAICG | [Mise à jour du système de management des risques au sein de l’ORMVA de la Moulouya.](2026-12-15_16-2026-CAICG_428069.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
-| 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | BC27/2026 | [CONTRÔLE TECHNIQUES ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DU BLOC PÉDAGOGIQUE DE LA PRISON LOCALE DE TAROUDANT](2026-12-16_BC27-2026_429908.md) | DIRECTEUR DE LA PRISON LOCALE DE TAROUDANT | TAROUDANNT |
 | 16/12/2026 16:00 | 26/2026 | [Assistance technique pour réalisation des fiches et des cartes de classification des zones selon leur niveau d’équipemen](2026-12-16_26-2026_430422.md) | Commune TAMAZOUZTE | AL HAOUZ |
@@ -15,12 +13,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 11:00 | 26/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-17_26-INV-DRCAFM-2026_430407.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |
 | 17/12/2026 11:00 | BC-52.26/I/DR5 | [Prestations de prospections phytosanitaires, au profit des services de la Direction Régionale de l'ONSSA -région de Draa](2026-12-17_BC-52-26-I-DR5_430191.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 17/12/2026 12:00 | 54/DRANEF.O/2026 | [Etude et contrôle pour l’Entretien et la réparation des logements administratifs relevant de la DRANEF de l’Oriental y c](2026-12-17_54-DRANEF-O-2026_430734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
+| 17/12/2026 14:00 | 101/2026/DRANEF-FM | [Assistance au maitre d’ouvrage pour le suivi de l’exécution des travaux de réhabilitation et d’entretien du chemin fores](2026-12-17_101-2026-DRANEF-FM_430896.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | BOULEMANE |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
-## Clôturés (12)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
+| 15/12/2026 10:20 | 16/2026/CAICG | [Mise à jour du système de management des risques au sein de l’ORMVA de la Moulouya.](2026-12-15_16-2026-CAICG_428069.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 09:00 | 98/2026 | [Assistance technique pour le suivi et la réception des travaux de réalisation de terrains de proximité en gazon synthéti](2026-12-15_98-2026_426752.md) | Commune de AOURIR | AGADIR IDA OU TANANE |
 | 15/12/2026 09:00 | 99/2026 | [Assistance technique pour le suivi et la réception des travaux de construction de mur de clôture au cimetière](2026-12-15_99-2026_427880.md) | Commune de AOURIR | AGADIR IDA OU TANANE |
 | 14/12/2026 23:30 | 64/2026 | [ASSISTANCE TECHNIQUE POUR L'ÉLABORATION DE REFERENTIELS DE FORMATION PAR APPRENTISSAGE](2026-12-14_64-2026_429606.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |

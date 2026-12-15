@@ -6,19 +6,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 16/12/2026 16:30 | 99/DMSPSD/2026 | [Achat de fongibles médicaux destinés à l’Hôpital Provincial de Driouch](2026-12-16_99-DMSPSD-2026_430620.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 16/12/2026 21:30 | 36/2026/CHPT | [Achat de consommables médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-16_36-2026-CHPT_430814.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 17/12/2026 12:00 | BC168/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC168-2026-GST-CS_430568.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 17/12/2026 12:00 | BC167/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC167-2026-GST-CS_430559.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 17/12/2026 12:00 | BC166/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC166-2026-GST-CS_430547.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
+| 17/12/2026 12:00 | 47/2026 | [Achat des dispositifs médicaux](2026-12-17_47-2026_430920.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 18/12/2026 14:00 | 115/2026/CHM6M | [L’achat des consommable au profit de laboratoire d’analyses biologiques de l’Hôpital Ibn Tofail relevant du Centre Hospi](2026-12-18_115-2026-CHM6M_430690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (26)
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 09:00 | 70/2026/INH | [Fourniture de fongibles médicaux afférents au Laboratoire](2026-12-15_70-2026-INH_428745.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 18:00 | BCE66/CHPK/2026 | [ACHAT DE FOURNITURES MÉDICALES CONSOMMABLES ET DE FILS CHIRURGICAUX POUR LE CHP EL KELAA DES SRAGHNA.](2026-12-14_BCE66-CHPK-2026_428618.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 16:00 | 85/2026 | [Achat de consommable médicaux destiné au District Sanitaire Al Hoceima.](2026-12-14_85-2026_427626.md) | ESPACE - DISTRICT SANITAIRE AL HOCEIMA | AL HOCEIMA |

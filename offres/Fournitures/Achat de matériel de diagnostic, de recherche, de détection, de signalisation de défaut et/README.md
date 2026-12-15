@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 91/2026/INRH/CRT | [Achat de Matériels pour LC-CR-TANGER (envoi des fiches techniques avants la date d’ouverture à SEDDIK@INRH.ma)](2026-12-15_91-2026-INRH-CRT_428653.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 15/12/2026 12:00 | 047/2026 | [Acquisition d’un pH-mètre de paillasse au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Uni](2026-12-15_047-2026_429531.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 16/12/2026 14:00 | 12/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-16_12-12-fnc-2026_429647.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 15:30 | 64-ESEFB-2026 | [Acquisition d’un stéréomicroscope binoculaire grand champ destiné aux activités scientifiques, pédagogiques et de recher](2026-12-16_64-ESEFB-2026_430473.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 16/12/2026 15:30 | 107/2026 | [Acquisition d’un potentiostat-galvanostat de laboratoire](2026-12-16_107-2026_430416.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -18,13 +15,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 08:00 | 46/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-17_46-2026-INRH-CRC_430479.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 17/12/2026 09:00 | 474/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès ( projet CPROMA)](2026-12-17_474-ENA-2026_430377.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 61/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-17_61-FNC-ESTSB-26_430625.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 17/12/2026 12:00 | BC-245-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-17_BC-245-ISSS-2026_430313.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 12:10 | 09/12/FNC/2026 | [Achat de matériel scientifique département chimie](2026-12-17_09-12-FNC-2026_431090.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 18/12/2026 12:00 | 72/2026/TDL | [Achat de matériel scientifique.](2026-12-18_72-2026-TDL_430809.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (15)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 15/12/2026 12:00 | 047/2026 | [Acquisition d’un pH-mètre de paillasse au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Uni](2026-12-15_047-2026_429531.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 15/12/2026 10:00 | 91/2026/INRH/CRT | [Achat de Matériels pour LC-CR-TANGER (envoi des fiches techniques avants la date d’ouverture à SEDDIK@INRH.ma)](2026-12-15_91-2026-INRH-CRT_428653.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 14/12/2026 13:30 | 89/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-14_89-2026-CRRATNG_427321.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 13:00 | 212/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-14_212-2026_427081.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 12:00 | 40/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-14_40-2026-INRH-CRC_425809.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |

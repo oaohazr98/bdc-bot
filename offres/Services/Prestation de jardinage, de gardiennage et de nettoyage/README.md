@@ -6,9 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
-| 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
-| 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 15:00 | 14/2026 | [Prestations de nettoyage et de désinfection des différents locaux et services hospitaliers de l’Hôpital Mohamed BAOUAFI ](2026-12-15_14-2026_428997.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
@@ -19,11 +16,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 17/12/2026 10:00 | 72/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-17_72-2026-DAAJ_430770.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
+| 17/12/2026 12:00 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Supérieure de Technologie Ouarzazate. Du 01/01/2027 Au 31/12/20](2026-12-17_01-FNC-2027_430866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 17/12/2026 13:00 | 34/2026 | [Prestations de nettoyage des bâtiments de la cité universitaire OUJDA.](2026-12-17_34-2026_430850.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
+| 18/12/2026 10:00 | 26/EXP-GF/2026 | [Gardiennage et surveillance des établissements scolaires primaire relevant de la Direction provinciale de Guercif - Acad](2026-12-18_26-EXP-GF-2026_430924.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 
-## Clôturés (31)
+## Clôturés (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
+| 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
+| 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |

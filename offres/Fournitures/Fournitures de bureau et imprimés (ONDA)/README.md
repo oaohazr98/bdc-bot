@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 17/12/2026 12:00 | 30/DP/AHU/2026 | [ACHAT DES FOURNITURES DIVERSES AU PROFIT DE L’AEROPORT AL HOCEIMA CHERIF EL IDRISSI](2026-12-17_30-DP-AHU-2026_430973.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
 
 ## Clôturés (1)
 

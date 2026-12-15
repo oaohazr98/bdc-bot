@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 06/2026 | [Achat de petit matériel pour le bureau municipal d’hygiène de la commune de Souk Sebt Ouled Nemma](2026-12-15_06-2026_426443.md) | COMMUNE SOUK SEBT OULED NEMMA | FQUIH BEN SALAH |
-| 15/12/2026 10:00 | 88/2026 | [Achat de produits pharmaceutiques](2026-12-15_88-2026_428725.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 15/12/2026 10:00 | CMC-FM48/2026 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de laboratoires pour le pôle santé d](2026-12-15_CMC-FM48-2026_427406.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 15/12/2026 10:00 | 044/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-15_044-2026_429362.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |
 | 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 15/12/2026 16:30 | 14/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l'internat de l’Institut des Techniciens Spécialisées en Agriculture d’Er-](2026-12-15_14-2026-ITSAE_429688.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 16/12/2026 09:00 | 67/2026 | [ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA](2026-12-16_67-2026_429755.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
@@ -21,12 +16,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 51/2026/DELM/SA/CAS | [Achat de réactifs](2026-12-16_51-2026-DELM-SA-CAS_430308.md) | DIRECTEUR DE L'EPIDEMOLOGIE ET DE LUTTE CONTRE LES MALADIES RABAT | MAROC, RABAT |
 | 16/12/2026 16:20 | 76/2026 | [ACHAT DU MATERIEL MEDICAL ET PARAMEDICAL DESTINE AUX SALLES DES RESSOURCES RELEVANT DE LA DIRECTION PROVINCIALE DE L'ARE](2026-12-16_76-2026_430606.md) | Direction Provinciale du MEN FES | FES |
 | 17/12/2026 12:00 | HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_HMYR-3-2026_430386.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
+| 17/12/2026 12:00 | 65/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-17_65-2026_430268.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 17/12/2026 13:00 | 55/2026 | [Achat d’articles en produits parapharmaceutiques destinés à la direction Région Tétouan Al-Hoceima.](2026-12-17_55-2026_430745.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (36)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |
+| 15/12/2026 10:00 | 06/2026 | [Achat de petit matériel pour le bureau municipal d’hygiène de la commune de Souk Sebt Ouled Nemma](2026-12-15_06-2026_426443.md) | COMMUNE SOUK SEBT OULED NEMMA | FQUIH BEN SALAH |
+| 15/12/2026 10:00 | 88/2026 | [Achat de produits pharmaceutiques](2026-12-15_88-2026_428725.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 15/12/2026 10:00 | CMC-FM48/2026 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de laboratoires pour le pôle santé d](2026-12-15_CMC-FM48-2026_427406.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 15/12/2026 10:00 | 044/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-15_044-2026_429362.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 09:00 | 72/26 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-15_72-26_429430.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 14/12/2026 22:20 | 09/2026 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-14_09-2026_429588.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 14/12/2026 12:00 | 161/2026/FSJES/UMI | [ACHAT DE PRODUITS PHARMACEUTIQUE POUR LE CENTRE MÉDICAL DE LA FSJES MEKNES](2026-12-14_161-2026-FSJES-UMI_426162.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |

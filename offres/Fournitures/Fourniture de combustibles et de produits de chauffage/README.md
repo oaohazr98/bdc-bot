@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:20 | BCE55/CHPK/2026 | [ACHAT DE GAZOIL POUR LE CENTRE HOSPITALIER PROVINCIAL D'EL KELAA DES SRAGHNA.](2026-12-16_BCE55-CHPK-2026_391662.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 22:00 | 38/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-16_38-CTA-2026_430811.md) | Commune de ANEMZI | MIDELT |
 | 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
+| 17/12/2026 11:00 | BC20/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-17_BC20-2026-ABHM_430841.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, MIDELT |
 
 ## Clôturés (17)
 

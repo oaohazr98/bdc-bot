@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:30 | 45/FES/2026 | [Travaux de fourniture et de pose de la signalétique « Ministère de l’Équipement, de l’Eau et des Forêts en arabe et en f](2026-12-15_45-FES-2026_429583.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES | FES |
-| 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
-| 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
-| 15/12/2026 12:00 | AA_BC_69_2026SPORT | [ACHAT D’ARTICLES DE PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION RELEV](2026-12-15_AA_BC_69_2026SPORT_429635.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 15/12/2026 12:00 | AA_BC_68_2026SPORT | [ACHAT DE FOURNITURES ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION REL](2026-12-15_AA_BC_68_2026SPORT_429632.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 15/12/2026 23:10 | 40/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETL de TAOURIRT](2026-12-15_40-TA-BC-2026_429809.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
@@ -31,12 +25,22 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 74/CUT/2026 | [installation des bornes de jardin pour éclairage public de la Cité Universitaire de Tétouan.](2026-12-17_74-CUT-2026_430433.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 10:00 | 47/RH/2026/INV | [TRAVAUX DE RENOVATION DU RESEAU INFORMATIQUE DE LA DIRECTION PROVINCIALE RHAMNA.](2026-12-17_47-RH-2026-INV_430219.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 17/12/2026 12:00 | 13/2026 | [TRAVAUX D’INSTALLATION DE SYSTEME DE SECURITE DE LA BIBLIOTHEQUE DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A F](2026-12-17_13-2026_430584.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
+| 17/12/2026 12:00 | AMG26-030 | [la réparation du fourgon de marque IVECO 2014](2026-12-17_AMG26-030_430862.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 17/12/2026 12:00 | AMG26-028 | [vidange et changement des plaquettes de frein](2026-12-17_AMG26-028_430854.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 17/12/2026 13:00 | 22/2026 | [Travaux d’installation de grillage des sites d’enfouissement des déchets aux divers douars à la CT Ouisselsate province ](2026-12-17_22-2026_430936.md) | Commune rurale de OUISSELSATE | OUARZAZATE |
+| 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |
 | 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
 
-## Clôturés (68)
+## Clôturés (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
+| 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
+| 15/12/2026 12:00 | AA_BC_69_2026SPORT | [ACHAT D’ARTICLES DE PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION RELEV](2026-12-15_AA_BC_69_2026SPORT_429635.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 15/12/2026 12:00 | AA_BC_68_2026SPORT | [ACHAT DE FOURNITURES ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION REL](2026-12-15_AA_BC_68_2026SPORT_429632.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 15/12/2026 09:30 | 45/FES/2026 | [Travaux de fourniture et de pose de la signalétique « Ministère de l’Équipement, de l’Eau et des Forêts en arabe et en f](2026-12-15_45-FES-2026_429583.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES | FES |
 | 14/12/2026 22:40 | 108/2026/PFG/BG | [Acquisition et installation des climatiseur au seing du siege de la province de figuig à bouarfa](2026-12-14_108-2026-PFG-BG_429594.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 14/12/2026 21:00 | 5/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-14_5-2026_429557.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
 | 14/12/2026 20:00 | 255/2026DMSPSNADOR | [Travaux d’installation d'un système de distribution des tickets numérotés.](2026-12-14_255-2026DMSPSNADOR_429529.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |

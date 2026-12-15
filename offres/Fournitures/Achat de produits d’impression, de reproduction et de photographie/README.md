@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | 27/2026 | [ACHAT DE TONER POUR LE COMPTE DE LA PERCEPTION COMMUNAL DE TIT-MELIL](2026-12-15_27-2026_428468.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
 | 15/12/2026 15:20 | 35/2026 | [Achat de fourniture informatique nécessaire pour le fonctionnement des services de la Direction Régionale de l’Equipemen](2026-12-15_35-2026_429719.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
 | 15/12/2026 16:00 | 36/2026 | [Achat de fourniture informatique nécessaire pour le fonctionnement des services de la Direction Régionale de l’Equipemen](2026-12-15_36-2026_429726.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | 17/2026 | [Achat de fournitures de produits d’impression de reproduction et de photographie pour le compte de l’AUEKS-R.](2026-12-16_17-2026_427992.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
@@ -16,11 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 054/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-16_054-2026_430337.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 16/12/2026 15:30 | 36/FMD/2026 | [Achat de produits d'impression au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-16_36-FMD-2026_430420.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 16/12/2026 16:00 | 221/2026 | [ACHAT DES PRODUITS POUR IMPRESSION](2026-12-16_221-2026_430516.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 18/12/2026 11:00 | 19/2026 | [Achat des rouleaux de papiers et de calque stable](2026-12-18_19-2026_430960.md) | AGENCE URBAINE DE MEKNES | MEKNES |
 
-## Clôturés (35)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 27/2026 | [ACHAT DE TONER POUR LE COMPTE DE LA PERCEPTION COMMUNAL DE TIT-MELIL](2026-12-15_27-2026_428468.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
 | 15/12/2026 08:00 | 93/2026/ispitsmrk | [achat de produits d'imprission pour ispits marrakech](2026-12-15_93-2026-ispitsmrk_429612.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
 | 14/12/2026 14:30 | 59/BC/2026 | [Achat de papier pour les établissements scolaires qualifiants relevant de la direction provinciale de l’Académie Régiona](2026-12-14_59-BC-2026_428094.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 14:20 | 20/2026 | [ACHAT DES TONERS POUR PHOTOCOPIEURS POUR LE COMPTE DES TRIBUNAUX RELEVANT DE LA CIRCONSCRIPTION JUDICIAIRE D’AGADIR](2026-12-14_20-2026_429366.md) | DIRECTION PROVINCIALE DE LA JUSTICE D'AGADIR | AGADIR IDA OU TANANE |

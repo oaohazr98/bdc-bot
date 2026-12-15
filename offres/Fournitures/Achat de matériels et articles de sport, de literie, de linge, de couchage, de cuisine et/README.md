@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:30 | 16/2026/ITAT/BC | [Achat de matériel pour l'internat de l'ITA de Tiflet](2026-12-15_16-2026-ITAT-BC_424610.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
-| 15/12/2026 10:00 | 40/2026/ITA-MBK | [ACHAT DE MATERIEL DE CUISINE](2026-12-15_40-2026-ITA-MBK_429534.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |
-| 15/12/2026 10:00 | 24/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-15_24-2026_429530.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
-| 15/12/2026 12:00 | AVISN46/2026 | [achat de matériel de cuisine au compte de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.](2026-12-15_AVISN46-2026_428291.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
-| 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 15/12/2026 12:30 | 14-2026 | [Achat de matériel de sport au profit du Centre socio-sportif de proximité Lalla Meriem relevant de la Direction provinci](2026-12-15_14-2026_429661.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE et SPORTS A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 15/12/2026 14:30 | 243/2026/CHPG | [Achat de matelas médical hospitalier pour CHP Guercif](2026-12-15_243-2026-CHPG_429706.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 15/12/2026 14:35 | 244/2026/CHPG | [Achat de lits d'Hospitalisations pour CHP Guercif](2026-12-15_244-2026-CHPG_429707.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 15/12/2026 14:45 | 245/2026/CHPG | [achat de berceau médical pour CHP GUERCIF](2026-12-15_245-2026-CHPG_429709.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
@@ -43,12 +37,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 71/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-17_71-CUT-2026_430401.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 10:00 | 106/FSSM/2026 | [ACHAT D'ARTICLE DE SPORT au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-17_106-FSSM-2026_430048.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 17/12/2026 10:00 | 100/2026 | [Achat d'articles de sport pour les activités sportives de l'École Supérieure de Technologie de Meknès ( Dépôt obligatoir](2026-12-17_100-2026_429912.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 17/12/2026 11:00 | 49/2026/DRDOE | [Acquisition de deux chariots de manutention à plateforme pour le transport de charge lourde au profit de la Direction Ré](2026-12-17_49-2026-DRDOE_430205.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 17/12/2026 12:00 | 69/2026/TDL | [Achat de petit matériel et ustensiles de cuisine.](2026-12-17_69-2026-TDL_430238.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 17/12/2026 12:00 | BC37/2026/CMR | [Fourniture de Boites à Kleenex et de Caches Bouteilles destinés aux cérémonies officielles de la CMR.](2026-12-17_BC37-2026-CMR_430921.md) | LA CAISSE MAROCAINE DES RETRAITES | RABAT |
+| 17/12/2026 12:00 | 38-2026 | [ACHAT ARTICLES DE SPORT COMMUNE TERRITORIALE OUM RABIA PROVINCE KHENIFRA](2026-12-17_38-2026_430858.md) | Commune de OUM RABIA | KHENIFRA |
+| 17/12/2026 12:30 | 44/2026CMC | [Achat du matériel de cuisine destinée à la formation au sein du pôle Agriculture et Agro-industrie de la Cité des Métier](2026-12-17_44-2026CMC_428366.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 17/12/2026 15:00 | 17/2026/OFPPT/CMC-BMK | [Achat de matériel sportif pour la formation en éducation physique pour la Cité des Métiers et des Compétences Béni Mella](2026-12-17_17-2026-OFPPT-CMC-BMK_431019.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 17/12/2026 15:30 | 48/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_48-2026_430871.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 17/12/2026 16:00 | BC066-FSTS-2026 | [Achat de matériel, d’équipements et de tenues sportifs destinés aux activités sportives de la Faculté des Sciences et Te](2026-12-17_BC066-FSTS-2026_430912.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 
-## Clôturés (96)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:30 | 14-2026 | [Achat de matériel de sport au profit du Centre socio-sportif de proximité Lalla Meriem relevant de la Direction provinci](2026-12-15_14-2026_429661.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE et SPORTS A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 15/12/2026 12:00 | AVISN46/2026 | [achat de matériel de cuisine au compte de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.](2026-12-15_AVISN46-2026_428291.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 15/12/2026 10:00 | 40/2026/ITA-MBK | [ACHAT DE MATERIEL DE CUISINE](2026-12-15_40-2026-ITA-MBK_429534.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |
+| 15/12/2026 10:00 | 24/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-15_24-2026_429530.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
+| 15/12/2026 09:30 | 16/2026/ITAT/BC | [Achat de matériel pour l'internat de l'ITA de Tiflet](2026-12-15_16-2026-ITAT-BC_424610.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 15/12/2026 09:00 | 22/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation professionnelle indus](2026-12-15_22-2026_428056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 15/12/2026 09:00 | 30/2026 | [ACHAT DE MACHINE A LAVER POUR LE FOYER FEMININ BERRCHIDE RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE BERRCHID](2026-12-15_30-2026_429587.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
@@ -143,5 +151,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 11:00 | 10/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-11_10-2026_425381.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SIDI BENNOUR | SIDI BENNOUR |
 | 11/12/2026 09:00 | 69/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-11_69-CUT-2026_425316.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 10/12/2026 17:30 | 59/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-10_59-2026_425302.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
-| 10/12/2026 17:00 | 97/2026/IMM | [ACHAT DE MATELAS, AVEC HOUSSE, DE MARQUE KINEDORSAL OU EQUIVALENT (AVEC ATTESTATION DE GARANTIE LIVREE PAR LA SOCIETE D'](2026-12-10_97-2026-IMM_425246.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
-| 10/12/2026 16:15 | 35/2026 | [Achat d’une machine à laver au profit de l’école de l’enseignement traditionnel Imam Chatibi à Laayoune.](2026-12-10_35-2026_425236.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION LAYOUNE-SAKIA A LHAMRA | LAAYOUNE |

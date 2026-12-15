@@ -2,24 +2,25 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 34/2026/BP/PFG | [Travaux de branchement du réseau d'électricité au siège de Dar Alaman à Bouarfa.](2026-12-15_34-2026-BP-PFG_427003.md) | Province de FIGUIG | MAROC, FIGUIG |
-| 15/12/2026 11:00 | 22/2026 | [Fourniture et pose de conduites de distribution d’eau avec accessoires pour douar Ait Brahim et Chaibate à la commune Me](2026-12-15_22-2026_425543.md) | Commune MEJJI | ESSAOUIRA |
-| 15/12/2026 12:00 | 26/2026 | [FOURNITURE ET POSE D'UN GROOUPE ELECTROPOMPE .](2026-12-15_26-2026_428093.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 15/12/2026 15:30 | 31-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-15_31-2026_428027.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 16/12/2026 14:00 | 24/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN.](2026-12-16_24-BP-2026_430299.md) | Province de TETOUAN | TETOUAN |
 | 17/12/2026 10:30 | 24/2026 | [TRAVAUX D’ALIMENTATION EN EAU POTABLE. EQUIPEMENT D’UN (01) PUITS A LA CT DE TNINE AMELLOU.](2026-12-17_24-2026_430819.md) | Commune de TNINE AMELLOU | SIDI IFNI |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |
+| 17/12/2026 12:00 | 26/2026 | [Adduction l’eau potable au DOUAR OULAD SALEM DHAR au profit De La Commune AIN LEGDAH.](2026-12-17_26-2026_430946.md) | Commune rurale de AIN LEGDAH | TAOUNATE |
 
-## Clôturés (17)
+## Clôturés (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 26/2026 | [FOURNITURE ET POSE D'UN GROOUPE ELECTROPOMPE .](2026-12-15_26-2026_428093.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
+| 15/12/2026 11:00 | 22/2026 | [Fourniture et pose de conduites de distribution d’eau avec accessoires pour douar Ait Brahim et Chaibate à la commune Me](2026-12-15_22-2026_425543.md) | Commune MEJJI | ESSAOUIRA |
+| 15/12/2026 10:00 | 34/2026/BP/PFG | [Travaux de branchement du réseau d'électricité au siège de Dar Alaman à Bouarfa.](2026-12-15_34-2026-BP-PFG_427003.md) | Province de FIGUIG | MAROC, FIGUIG |
 | 14/12/2026 13:00 | 40/2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-14_40-2026_428130.md) | Commune RAS EL AIN | YOUSSOUFIA |
 | 14/12/2026 13:00 | 23/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN](2026-12-14_23-BP-2026_428773.md) | Province de TETOUAN | TETOUAN |
 | 14/12/2026 12:30 | 9/2026 | [Réalisation de borne de fontaine au douar Msarniya commune Gdana – Province de Settat](2026-12-14_9-2026_428597.md) | Commune rurale de GDANA | SETTAT |

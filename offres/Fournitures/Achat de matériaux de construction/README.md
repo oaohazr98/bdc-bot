@@ -2,21 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:15 | 751/CAL/2026 | [achat de produits bruts des carrières](2026-12-15_751-CAL-2026_428616.md) | CT AIN LOUH | IFRANE |
-| 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
-| 15/12/2026 11:00 | 22/2026 | [Achat de la peinture, commune de Bitit.](2026-12-15_22-2026_426841.md) | Commune rurale de BITIT | EL-HAJEB |
-| 15/12/2026 11:00 | 52/2026/BG | [Achat de matériaux de constructions destinées à l’entretien et à la réparation des logements administratifs.](2026-12-15_52-2026-BG_427913.md) | GOUVERNEUR DE JERADA | JERADA |
-| 15/12/2026 11:45 | 755/CAL/2026 | [Achat des matériaux de construction](2026-12-15_755-CAL-2026_428972.md) | CT AIN LOUH | IFRANE |
-| 15/12/2026 12:00 | 23/CI/2026 | [Achat des buses](2026-12-15_23-CI-2026_428388.md) | Commune rurale de IRHAZRANE | SEFROU |
-| 15/12/2026 12:00 | 36/2026 | [achat de produit de construction](2026-12-15_36-2026_429507.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
-| 15/12/2026 12:00 | 32/2026 | [Achat de produit de ferronnerie pour la C.T Bab Marzouka](2026-12-15_32-2026_429640.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
-| 15/12/2026 13:00 | 752/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-15_752-CAL-2026_428685.md) | CT AIN LOUH | IFRANE |
-| 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
-| 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
@@ -32,12 +21,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:35 | BER/27/2026 | [PC 2026 : Acquisition des matériaux de construction pour l’entretien du réseau routier de la Direction Provinciale de l'](2026-12-16_BER-27-2026_430632.md) | DIRECTION PROVINCIALE DE L'ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE BERKANE | BERKANE |
 | 16/12/2026 17:10 | 88/2026 | [Acquisition du matériel et outillage nécessaire à l'entretien routier pour la DPEE de Meknès](2026-12-16_88-2026_430701.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 11:00 | 12/CAS/2026 | [ACHAT DE PRODUITS BRUTS DES CARRIERES](2026-12-17_12-CAS-2026_430603.md) | Arrondissement de CHARF-SOUANI | TANGER-ASSILAH |
+| 17/12/2026 12:00 | 27/2026 | [ACHAT DE CHAUX](2026-12-17_27-2026_431009.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 17/12/2026 12:00 | 26/2026 | [ACHAT DE PEINTURE](2026-12-17_26-2026_430998.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 17/12/2026 12:00 | 24/2026 | [: ACHAT DE CIMENT](2026-12-17_24-2026_430970.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 17/12/2026 12:00 | 32/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE.](2026-12-17_32-2026_430429.md) | Commune urbaine de BOUFKRANE | MEKNES |
+| 17/12/2026 12:15 | 34/2026 | [Achat de ciment au profit de la commune d’Er-Rich](2026-12-17_34-2026_430965.md) | Commune urbaine de ER-RICH | MIDELT |
+| 17/12/2026 13:00 | 764/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-17_764-CAL-2026_430948.md) | CT AIN LOUH | IFRANE |
+| 17/12/2026 13:00 | 31/2026/CTHM | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR CIMETIER DU DOUAR OULED YAALA A LA CT HEL MERBAA](2026-12-17_31-2026-CTHM_430937.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
 | 17/12/2026 14:00 | 57/2026 | [Achat de peinture pour l’entretien des bâtiments destinés aux établissements relevant de la Direction Régionale de Tange](2026-12-17_57-2026_430763.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (77)
+## Clôturés (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
+| 15/12/2026 13:00 | 752/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-15_752-CAL-2026_428685.md) | CT AIN LOUH | IFRANE |
+| 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
+| 15/12/2026 12:00 | 23/CI/2026 | [Achat des buses](2026-12-15_23-CI-2026_428388.md) | Commune rurale de IRHAZRANE | SEFROU |
+| 15/12/2026 12:00 | 36/2026 | [achat de produit de construction](2026-12-15_36-2026_429507.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
+| 15/12/2026 12:00 | 32/2026 | [Achat de produit de ferronnerie pour la C.T Bab Marzouka](2026-12-15_32-2026_429640.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
+| 15/12/2026 11:45 | 755/CAL/2026 | [Achat des matériaux de construction](2026-12-15_755-CAL-2026_428972.md) | CT AIN LOUH | IFRANE |
+| 15/12/2026 11:00 | 22/2026 | [Achat de la peinture, commune de Bitit.](2026-12-15_22-2026_426841.md) | Commune rurale de BITIT | EL-HAJEB |
+| 15/12/2026 11:00 | 52/2026/BG | [Achat de matériaux de constructions destinées à l’entretien et à la réparation des logements administratifs.](2026-12-15_52-2026-BG_427913.md) | GOUVERNEUR DE JERADA | JERADA |
+| 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
+| 15/12/2026 10:15 | 751/CAL/2026 | [achat de produits bruts des carrières](2026-12-15_751-CAL-2026_428616.md) | CT AIN LOUH | IFRANE |
 | 14/12/2026 16:00 | 47/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-14_47-2026_428624.md) | Commune MESKALA | ESSAOUIRA |
 | 14/12/2026 16:00 | 18/WRLSH/PT/CRT/2026 | [Achat de peinture pour le compte de la commune de TAH.](2026-12-14_18-WRLSH-PT-CRT-2026_429385.md) | Commune rurale de TAH | TARFAYA |
 | 14/12/2026 15:30 | 14/2026 | [Achat de peinture](2026-12-14_14-2026_428874.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |

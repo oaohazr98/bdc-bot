@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 11:00 | 31/2026 | [Achat Du Gasoil De Bonne Qualité](2026-12-15_31-2026_425831.md) | Commune rurale de BEN KHLIL | TAN-TAN |
-| 15/12/2026 11:00 | 71/CTAMRI/2026 | [Achat de carburant et lubrifiant pour le fonctionnement du parc auto de la commune Tamri](2026-12-15_71-CTAMRI-2026_425193.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
-| 15/12/2026 12:00 | 16/2026 | [ACHAT DE CARBURANT.](2026-12-15_16-2026_426943.md) | Commune rurale de MELAAB | ERRACHIDIA |
-| 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
-| 15/12/2026 13:30 | 38/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-15_38-TA-BC-2026_429684.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
 | 16/12/2026 12:00 | 26/2026 | [ACHAT DE CARBURANTS](2026-12-16_26-2026_430038.md) | Commune territorial TIGZMERTE | TATA |
 | 16/12/2026 12:00 | 30/2026/BC/CTN | [ACHAT DE CARBURANT](2026-12-16_30-2026-BC-CTN_429936.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
@@ -28,13 +23,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:30 | 24/2026 | [Achat de Gazoil](2026-12-16_24-2026_430587.md) | Commune rurale de S. AHMED OU MOUSSA | TIZNIT |
 | 17/12/2026 10:30 | 06/2026 | [Achat du gaz pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-17_06-2026_430640.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
 | 17/12/2026 11:00 | 07/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-17_07-2026_430650.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
+| 17/12/2026 12:00 | 11-GOS-2026 | [Achat de carburant au profit du Groupement Oued Souss Province de Taroudannt](2026-12-17_11-GOS-2026_427160.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES OUED SOUSS | TAROUDANNT |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 17/12/2026 16:00 | 82/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-17_82-2026_430685.md) | Commune rurale de AIT-YAHYA | MIDELT |
 
-## Clôturés (26)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 13:30 | 38/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-15_38-TA-BC-2026_429684.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
+| 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
+| 15/12/2026 12:00 | 16/2026 | [ACHAT DE CARBURANT.](2026-12-15_16-2026_426943.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 15/12/2026 11:00 | 31/2026 | [Achat Du Gasoil De Bonne Qualité](2026-12-15_31-2026_425831.md) | Commune rurale de BEN KHLIL | TAN-TAN |
+| 15/12/2026 11:00 | 71/CTAMRI/2026 | [Achat de carburant et lubrifiant pour le fonctionnement du parc auto de la commune Tamri](2026-12-15_71-CTAMRI-2026_425193.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 15/12/2026 08:30 | 76/2026 | [Achat de carburant.](2026-12-15_76-2026_429212.md) | Commune de BOUMIA | MIDELT |
 | 14/12/2026 12:10 | 29-2026 | [ACHAT DE CARBURANTS ET LUBRIFIANTS](2026-12-14_29-2026_427502.md) | Commune LABKHATI | SAFI |
 | 14/12/2026 12:00 | 57/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-14_57-2026-DRKK_425819.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |

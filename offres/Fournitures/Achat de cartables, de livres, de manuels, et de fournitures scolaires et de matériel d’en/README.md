@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 15/12/2026 12:00 | 72/2026 | [achat de fourniture des ateliers éducatifs au profil des bénéficiaire de colonies de vacances relevant de la direction p](2026-12-15_72-2026_429620.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
-| 15/12/2026 12:00 | 63/2026 | [Achat de produits et fournitures de coiffure et esthétique pour les ateliers éducatifs et professionnels de la formation](2026-12-15_63-2026_429646.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
-| 15/12/2026 12:20 | 65/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels de la formation par apprentissage « branc](2026-12-15_65-2026_429659.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
-| 15/12/2026 13:35 | 63/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées dans la région de](2026-12-15_63-2026-DRAIRSK-BG_429685.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
 | 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 23:59 | BC110/2026/CROGON | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit des conseils des oulémas de la région guel](2026-12-15_BC110-2026-CROGON_429829.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM |
@@ -33,13 +28,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 17/12/2026 10:00 | 57/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-17_57-2026_430549.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
+| 17/12/2026 12:00 | 83/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_83-2026_430938.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | FQUIH BEN SALAH |
+| 17/12/2026 12:00 | 82/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_82-2026_430930.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHENIFRA |
+| 17/12/2026 12:00 | 13/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour la filière « AIDE EDUCATEUR EN PRESCOLAIRE » au profit du C](2026-12-17_13-2026-CFPLKEK_430929.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
+| 17/12/2026 12:00 | 81/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_81-2026_430922.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHOURIBGA |
+| 17/12/2026 12:00 | 80/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_80-2026_430916.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | AZILAL |
+| 17/12/2026 12:00 | 34/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-17_34-2026_430680.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 17/12/2026 12:30 | 08/CPGE/TAZA/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU CPGE -TAZA.](2026-12-17_08-CPGE-TAZA-2026_430415.md) | LYCEE QUALIFIANT CHARIF AL IDRISSI - CENTRE CPGE TAZA | MAROC, TAZA |
 | 17/12/2026 13:00 | 26/2026/CFPT2 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières de gestion et de commerce](2026-12-17_26-2026-CFPT2_430679.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 2 | MAROC, TANGER-ASSILAH |
 
-## Clôturés (36)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 13:35 | 63/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées dans la région de](2026-12-15_63-2026-DRAIRSK-BG_429685.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
+| 15/12/2026 12:20 | 65/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels de la formation par apprentissage « branc](2026-12-15_65-2026_429659.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
+| 15/12/2026 12:00 | 72/2026 | [achat de fourniture des ateliers éducatifs au profil des bénéficiaire de colonies de vacances relevant de la direction p](2026-12-15_72-2026_429620.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
+| 15/12/2026 12:00 | 63/2026 | [Achat de produits et fournitures de coiffure et esthétique pour les ateliers éducatifs et professionnels de la formation](2026-12-15_63-2026_429646.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
+| 15/12/2026 10:00 | 95/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT - Envoi de la documentation techniques officielle obligatoire à l'adresse email suivant](2026-12-15_95-2026_423188.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 14/12/2026 21:25 | 2-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-14_2-1-12-12-INV-2026_429567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 14/12/2026 21:00 | 45/CRO-DOE/2026 | [Achat de livres au profit des participants et invités au colloque scientifique organisées par Conseil Local des Oulémas ](2026-12-14_45-CRO-DOE-2026_429546.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 15:00 | CRE05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Coiffure Destin](2026-12-14_CRE05-2026_429185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |

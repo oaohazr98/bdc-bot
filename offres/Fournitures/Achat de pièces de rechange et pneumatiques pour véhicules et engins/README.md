@@ -2,23 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 34/2026 | [Achat de pièces de rechange et pneumatiques pour les véhicules et engins](2026-12-15_34-2026_429398.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
-| 15/12/2026 11:00 | 81/2026/CRRAR | [Achat de pièces de rechange pour les domaines expérimentaux relevant du Centre Régional de la Recherche Agronomique de R](2026-12-15_81-2026-CRRAR_425119.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
-| 15/12/2026 12:00 | 35/2026 | [achat des pneus pour chariot de tracteur.](2026-12-15_35-2026_429092.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
-| 15/12/2026 12:00 | 21/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-15_21-2026_429636.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 | 15/12/2026 15:00 | 109/2026/PFG/BG | [Achat de pièces de rechange pour le parc auto de la province de Figuig a Bouarfa](2026-12-15_109-2026-PFG-BG_429601.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 16/12/2026 13:00 | 11/2026 | [ACHAT DE LAMES DE DÉNEIGEMENT ET ACCESSOIRES DE FIXATION POUR LES ENGINS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRAC](2026-12-16_11-2026_429932.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 17/12/2026 10:00 | 22/2026 | [ACHAT DES PNEUMATIQUES ET PIÈCES DE RECHANGE POUR LES VÉHICULES DE LA COMMUNE OULED SBIH.](2026-12-17_22-2026_430530.md) | Commune OULAD SBIH | EL KELAA DES SRAGHNA |
 | 17/12/2026 10:00 | 15MO2026 | [Achat de Matières d'œuvres ,petits outillages et didactiques (Produits et Outillages de Réparateur des véhicules automob](2026-12-17_15MO2026_430346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | AL HAOUZ |
+| 17/12/2026 12:15 | 762/CAL/2026 | [Pièces de rechange et pneumatique pour les véhicules et engins](2026-12-17_762-CAL-2026_430915.md) | CT AIN LOUH | IFRANE |
+| 17/12/2026 14:00 | 34CT.SB/2026 | [Achat de pièces de rechanges pour CAMION FUSO CANTER 199066J.](2026-12-17_34CT-SB-2026_431102.md) | C.T. SIDI BORJA | TAROUDANNT |
 
-## Clôturés (16)
+## Clôturés (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 35/2026 | [achat des pneus pour chariot de tracteur.](2026-12-15_35-2026_429092.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
+| 15/12/2026 12:00 | 21/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-15_21-2026_429636.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
+| 15/12/2026 11:00 | 81/2026/CRRAR | [Achat de pièces de rechange pour les domaines expérimentaux relevant du Centre Régional de la Recherche Agronomique de R](2026-12-15_81-2026-CRRAR_425119.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
+| 15/12/2026 10:00 | 34/2026 | [Achat de pièces de rechange et pneumatiques pour les véhicules et engins](2026-12-15_34-2026_429398.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 14/12/2026 15:00 | 25/2026 | [Entretien et Réparation des véhicules et engins](2026-12-14_25-2026_429382.md) | Commune de JDIRIYA | ES-SEMARA |
 | 14/12/2026 14:15 | 26/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR VEHICULES ET ENGINS](2026-12-14_26-2026_429365.md) | Commune rurale de OUTERBAT | MIDELT |
 | 14/12/2026 14:00 | 74/2026 | [ACHAT DE PNEUX POUR VEHICULES DE LA COMMUNE](2026-12-14_74-2026_429334.md) | Commune urbaine de BOUIZAKARNE | GUELMIM |

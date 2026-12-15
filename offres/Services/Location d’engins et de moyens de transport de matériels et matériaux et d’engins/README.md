@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
 | 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
 | 16/12/2026 12:00 | 36/2026 | [LOCATION DES ENGINS ET CAMIONS POUR ENTRETIEN ET REPARATION DES PISTES DANS LE CADRE DES MESURES NECESSAIRES A LA SUCERI](2026-12-16_36-2026_429926.md) | COMMUNE TAIFA | TAZA |
@@ -17,11 +16,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 37/CAN/2026 | [« Location d’engin au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-17_37-CAN-2026_430144.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 17/12/2026 10:00 | 18/2026 | [LOCATION DES ENGINS AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION DE TERRASSEMEN](2026-12-17_18-2026_430344.md) | Province de EL HAJEB | EL-HAJEB |
 | 17/12/2026 12:00 | 63/2026 | [LOCATION D’UN CAMION BENNE POUR LE TRANSPORT DE MATÉRIAUX DE CONSTRUCTION ET TOUT VENANT A LA VILLE D’AIT BAHA .](2026-12-17_63-2026_430829.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
+| 17/12/2026 12:00 | 19/2026/CR | [Location des Engins pour Aménagement des pistes des douars de la Commune](2026-12-17_19-2026-CR_430985.md) | Commune rurale de RGHIOUA | TAOUNATE |
+| 17/12/2026 12:00 | BC39/2026/ABHBC | [Location d’engins pour la réalisation des travaux de terrassement, de recalibrage et de nettoyage du domaine public hydr](2026-12-17_BC39-2026-ABHBC_430169.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
 
-## Clôturés (22)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
 | 15/12/2026 08:30 | 75/2026 | [Location matériel et engins](2026-12-15_75-2026_429210.md) | Commune de BOUMIA | MIDELT |
 | 14/12/2026 13:00 | 30/2026 | [location d'engins au profit de la commune de maaziz](2026-12-14_30-2026_426662.md) | Commune rurale de MAAZIZ | KHEMISSET |

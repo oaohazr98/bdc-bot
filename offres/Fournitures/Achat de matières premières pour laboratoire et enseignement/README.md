@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 12:00 | CMC-FM47/2026 | [Achat de matières premières pour laboratoire et enseignement pour le Pôle Artisanat de la CMC Fès-Meknès](2026-12-15_CMC-FM47-2026_427041.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 13:00 | Consultation134-2026ENSAM | [Achat de matières premières de laboratoire de recherche au profit de L'ENSAM de Meknès](2026-12-16_Consultation134-2026ENSAM_426919.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
@@ -18,10 +16,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 12:00 | 06/LTIA/2026 | [Achat de matières premières destiné au lycée technique qualifiant Al Idrissi,et classes BTS Agadir.](2026-12-17_06-LTIA-2026_430828.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
 
-## Clôturés (13)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 15/12/2026 12:00 | CMC-FM47/2026 | [Achat de matières premières pour laboratoire et enseignement pour le Pôle Artisanat de la CMC Fès-Meknès](2026-12-15_CMC-FM47-2026_427041.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 14/12/2026 12:00 | 66/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-14_66-2026_428431.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 14/12/2026 12:00 | OFPPT/DRFM/CFPRI/N10/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-14_OFPPT-DRFM-CFPRI-N10-2026_428310.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
 | 14/12/2026 10:00 | BC83/BIS/ESTBM/26 | [Achat de matières premières pour Laboratoire d'Ingénierie et Technologie Appliqué au compte d'ESTBM](2026-12-14_BC83-BIS-ESTBM-26_427714.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |

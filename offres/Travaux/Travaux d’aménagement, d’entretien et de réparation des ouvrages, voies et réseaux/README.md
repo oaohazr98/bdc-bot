@@ -2,18 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | BC08/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-15_BC08-2026DRANEFLSH_427199.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 15/12/2026 10:00 | 36/2026 | [Travaux d’aménagement d’une piste au Douar ikhbazen au profit de la commune Dar Oum Soltane.](2026-12-15_36-2026_425955.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
-| 15/12/2026 10:00 | 18/2026 | [Travaux d'aménagement des Pistes sur 2630ml Relevant de la Commune Ouled Mimoun- Province Moulay Yacoub](2026-12-15_18-2026_428525.md) | Commune OULAD MIMOUN | MOULAY-YACOUB |
-| 15/12/2026 10:00 | 33/2026 | [Travaux d’aménagement de la piste avec revêtement en pavé au douar EL HAOUZIA à partir de château d'eau sur une longueur](2026-12-15_33-2026_428410.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
-| 15/12/2026 10:15 | 29/2026/DRANEF-DT | [Travaux d’aménagement de la maison forestière du chef de CPF d’Errachidia et de la maison forestière du responsable de l](2026-12-15_29-2026-DRANEF-DT_427294.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
-| 15/12/2026 11:00 | 30/2026 | [voies urbaines : aménagement et signalisation des routes](2026-12-15_30-2026_425885.md) | COMMUNE OULED YAICH | BENI MELLAL |
-| 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
-| 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
 | 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 16/12/2026 10:00 | BC08bis/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-16_BC08bis-2026DRANEFLSH_429760.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
@@ -31,14 +23,29 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:10 | 81/2026 | [Construction de trois niches de protection pour le compte de la DPETL de MEKNES](2026-12-16_81-2026_430599.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |
+| 17/12/2026 12:00 | 32/2026 | [Entretien courant d'ouvrage d'électricité public pour tout le territoire de la commune Ain kerma oued Rommane.](2026-12-17_32-2026_431050.md) | Commune rurale de OUED ROMMANE | MEKNES |
+| 17/12/2026 12:00 | 86/2026 | [Fourniture et pose de matériel divers pour l’entretien et la réparation des terrains de sport de la Cité Universitaire M](2026-12-17_86-2026_430943.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 17/12/2026 12:00 | 30/2026 | [Fourniture des panneaux solaires pour les douars de la commune afra.](2026-12-17_30-2026_430910.md) | Commune rurale de AFRA | ZAGORA |
 | 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
 | 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
+| 17/12/2026 13:00 | 61/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-17_61-WRLSH-PT-CPT-BC-2026_431091.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 17/12/2026 15:00 | BC/CFR/24/2026 | [MISE A NIVEAU DE L’INSTALLATION ELECTRIQUE DE LA SALLE TECHNIQUE PRINCIPALE DE LA CAISSE POUR LE FINANCEMENT ROUTIER](2026-12-17_BC-CFR-24-2026_430988.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
 | 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
+| 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
+| 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
 
-## Clôturés (74)
+## Clôturés (82)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
+| 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
+| 15/12/2026 11:00 | 30/2026 | [voies urbaines : aménagement et signalisation des routes](2026-12-15_30-2026_425885.md) | COMMUNE OULED YAICH | BENI MELLAL |
+| 15/12/2026 10:15 | 29/2026/DRANEF-DT | [Travaux d’aménagement de la maison forestière du chef de CPF d’Errachidia et de la maison forestière du responsable de l](2026-12-15_29-2026-DRANEF-DT_427294.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
+| 15/12/2026 10:00 | BC08/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-15_BC08-2026DRANEFLSH_427199.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 15/12/2026 10:00 | 36/2026 | [Travaux d’aménagement d’une piste au Douar ikhbazen au profit de la commune Dar Oum Soltane.](2026-12-15_36-2026_425955.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
+| 15/12/2026 10:00 | 18/2026 | [Travaux d'aménagement des Pistes sur 2630ml Relevant de la Commune Ouled Mimoun- Province Moulay Yacoub](2026-12-15_18-2026_428525.md) | Commune OULAD MIMOUN | MOULAY-YACOUB |
+| 15/12/2026 10:00 | 33/2026 | [Travaux d’aménagement de la piste avec revêtement en pavé au douar EL HAOUZIA à partir de château d'eau sur une longueur](2026-12-15_33-2026_428410.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 09:00 | 31/2026 | [FOURNITURE ET POSE RALENTISSEUR DE VITESSE DES VOIES PUBLIQUES A LA COMMUNE DE MARTIL.](2026-12-15_31-2026_428472.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 15/12/2026 08:30 | 77/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-15_77-2026_429216.md) | Commune de BOUMIA | MIDELT |
 | 14/12/2026 23:00 | SO/BDC_24/2026 | [AMÉNAGEMENT SIÈGES ASSOCIATIONS : AIT ALI OUHEMMOU ET AIT OUSSAIH A LA COMMUNE SIDI OUAAZIZ.](2026-12-14_SO-BDC_24-2026_429577.md) | Commune rurale de SIDI OUAZIZ | TAROUDANNT |

@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 18:00 | 42/2026/ITAT/BA | [achat d'alimentation pour les animaux de la ferme d'application](2026-12-16_42-2026-ITAT-BA_430736.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
+| 17/12/2026 12:00 | 56/DRANEF.O/2026 | [La fourniture d’aliments pour gibier au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de l’O](2026-12-17_56-DRANEF-O-2026_430783.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | JERADA |
 
 ## Clôturés (4)
 

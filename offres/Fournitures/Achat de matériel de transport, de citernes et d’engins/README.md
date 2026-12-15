@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 80/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-15_80-2026-INRH-SIEGE-CASABLANCA_426198.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
-| 15/12/2026 10:00 | 26/2026 | [Acquisition d'une ambulance pour la Commune de marchouch](2026-12-15_26-2026_427367.md) | Commune rurale de MARCHOUCH | KHEMISSET |
-| 15/12/2026 10:00 | 72/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-15_72-I2S-2026_428641.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 15/12/2026 12:00 | 09/2026/INRH/CRN | [Acquisition d'une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière du centre](2026-12-15_09-2026-INRH-CRN_427440.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
-| 15/12/2026 12:00 | 21/2026 | [ACHAT D’UN CAMION](2026-12-15_21-2026_427066.md) | Commune rurale de MELAAB | ERRACHIDIA |
-| 15/12/2026 12:00 | BC-141-PR-2026 | [Acquisition d’un Véhicule utilitaire neuf au profit des établissements relevant de l’Université Hassan Premier de Settat](2026-12-15_BC-141-PR-2026_428273.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | BERRECHID, SETTAT |
-| 15/12/2026 14:00 | 44-2026 | [ACHAT DE MOTOS DE SERVICE POUR LA COMMUNE D’EL –OUATIA PROVINCE DE TAN-TAN.](2026-12-15_44-2026_427362.md) | Commune urbaine de EL OUATIA | TAN-TAN |
 | 15/12/2026 15:30 | 31/26 | [Achat de deux véhicules de tourisme neufs au profit de l’agence urbaine de Fès, et ce, conformément aux termes de référe](2026-12-15_31-26_427897.md) | AGENCE URBAINE DE FES | FES |
 | 15/12/2026 16:30 | 07/AUDOE/2026 | [Acquisition de Deux Véhicules Utilitaires pour le compte de l’Agence Urbaine de Dakhla Oued Eddahab.](2026-12-15_07-AUDOE-2026_428782.md) | AGENCE URBAINE DE DAKHLA - OUED ED-DAHAB | MAROC, DAKHLA |
 | 15/12/2026 16:30 | 06/AUDOE/2026 | [Acquisition d´un véhicule de tourisme pour le compte de l’Agence Urbaine de Dakhla Oued Eddahab.](2026-12-15_06-AUDOE-2026_428770.md) | AGENCE URBAINE DE DAKHLA - OUED ED-DAHAB | MAROC, DAKHLA |
@@ -27,10 +20,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | BC-143-PR-2026 | [Acquisition d’un Véhicule utilitaire neuf au profit des établissements relevant de l’Université Hassan Premier de Settat](2026-12-17_BC-143-PR-2026_430774.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 17/12/2026 11:00 | 81/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-17_81-2026-INRH-SIEGE-CASABLANCA_430454.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 
-## Clôturés (19)
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 44-2026 | [ACHAT DE MOTOS DE SERVICE POUR LA COMMUNE D’EL –OUATIA PROVINCE DE TAN-TAN.](2026-12-15_44-2026_427362.md) | Commune urbaine de EL OUATIA | TAN-TAN |
+| 15/12/2026 12:00 | 09/2026/INRH/CRN | [Acquisition d'une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière du centre](2026-12-15_09-2026-INRH-CRN_427440.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
+| 15/12/2026 12:00 | 21/2026 | [ACHAT D’UN CAMION](2026-12-15_21-2026_427066.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 15/12/2026 12:00 | BC-141-PR-2026 | [Acquisition d’un Véhicule utilitaire neuf au profit des établissements relevant de l’Université Hassan Premier de Settat](2026-12-15_BC-141-PR-2026_428273.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | BERRECHID, SETTAT |
+| 15/12/2026 10:00 | 80/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-15_80-2026-INRH-SIEGE-CASABLANCA_426198.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 15/12/2026 10:00 | 26/2026 | [Acquisition d'une ambulance pour la Commune de marchouch](2026-12-15_26-2026_427367.md) | Commune rurale de MARCHOUCH | KHEMISSET |
+| 15/12/2026 10:00 | 72/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-15_72-I2S-2026_428641.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 15/12/2026 09:00 | 03/2026 | [Achat d’un fourgon mortuaire pour le compte de groupement des collectivités territoriales de sidi kacem](2026-12-15_03-2026_427763.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 15/12/2026 09:00 | FEG88/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de la faculté d’économie et de gestion de Settat.](2026-12-15_FEG88-2026_429126.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 14/12/2026 12:00 | 14/2026 | [ACQUISITION D’UNE MOTO ELECTRIQUE AU PROFIT DE LA COMMUNE OULAD CHRIF](2026-12-14_14-2026_426120.md) | COMMUNE OULAD CHRIF | TAZA |

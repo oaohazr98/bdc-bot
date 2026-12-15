@@ -2,13 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 15/12/2026 23:40 | 10/DPJY/2026 | [ACHAT ET LIVRAISON DE MOBILIERS D'ENSEIGNEMENT AU PROFIT DE DEUX MAISONS DES JEUNES AL FATH ET IGHOUD RELEVANT DE LA DIR](2026-12-15_10-DPJY-2026_429821.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 16/12/2026 09:00 | 35/CAN/2026 | [Achat de mobilier de bureauau profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_35-CAN-2026_428051.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 16/12/2026 19:30 | 35/2026 | [Achat de mobilier d’enseignement pour les établissements relevant de la direction provinciale de la jeunesse de Berrechi](2026-12-16_35-2026_430780.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
+| 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 
 ## Clôturés (7)
 

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 26/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-15_26-ENSSUP-2026_428579.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 15/12/2026 16:00 | 43/2026 | [travaux d’aménagement et d’entretien des espaces verts de la maison de jeunes Rahal Meskini –province de Kenitra.](2026-12-15_43-2026_429712.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 15/12/2026 18:00 | 43/2026 | [TRAVAUX D’ AMÉNAGEMENT DES ESPACES VERTS DE BÂTIMENTS ADMINISTRATIFS (ANNEXE DE LA COMMUNE ) .A LA COMMUNE D’IOUNANE, PR](2026-12-15_43-2026_429753.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
@@ -18,12 +17,16 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:45 | 48/2026 | [Travaux d'aménagement des espaces vert de la CUT](2026-12-16_48-2026_430215.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 15:00 | 64/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-16_64-BG-PSS-2026_430370.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 17/12/2026 10:00 | 27/ENSSUP/2026 | [Travaux d’aménagement d'une serre agricole pédagogique au profit de l'Ecole Normale Supérieure Tétouan](2026-12-17_27-ENSSUP-2026_429484.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 17/12/2026 12:00 | 34/2026 | [ENTRETIEN DES ESPACES VERTS](2026-12-17_34-2026_430962.md) | Commune de FASK | GUELMIM |
+| 17/12/2026 12:00 | 144/20265 | [Achat de matériels d’espace de jeu](2026-12-17_144-20265_430898.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 18/12/2026 12:00 | 64/ONSSA/DR-RSK/2026 | [Entretien des espaces verts du Service Vétérinaire et du Service de Contrôle des Produits Végétaux et d’Origine Végétale](2026-12-18_64-ONSSA-DR-RSK-2026_430918.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | KHEMISSET |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (31)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 10:00 | 26/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-15_26-ENSSUP-2026_428579.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 14/12/2026 23:00 | 60/2026 | [travaux d’aménagement de l’espace vert du Centre d’Accueil de Guelmim, comprenant la fourniture et la plantation de gazo](2026-12-14_60-2026_429596.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 14/12/2026 21:50 | 43/2026 | [travaux d’aménagement des espaces verts de la colonie de vacance oudzagh relevant de la direction provinciale-secteur je](2026-12-14_43-2026_429579.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
 | 14/12/2026 15:45 | 83/2026 | [Travaux d'aménagement des espaces verts de la résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_83-2026_429433.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |

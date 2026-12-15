@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 10:00 | 69/ONSSA/DRFM/2026 | [Entretien, maintenance et mise en service des caméras de surveillance des entités relevant de la direction régionale de ](2026-12-15_69-ONSSA-DRFM-2026_427323.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES |
-| 15/12/2026 12:00 | 59/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .](2026-12-15_59-2026_411921.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 15/12/2026 13:00 | 113/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-15_113-2026_428454.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
-| 15/12/2026 14:00 | 67/2026/TDL | [Entretien et réparation du matériel.](2026-12-15_67-2026-TDL_426239.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 16/12/2026 12:00 | AVISN46/202 | [Entretien et réparation des climatiseurs pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digita](2026-12-16_AVISN46-202_428315.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 16/12/2026 12:00 | 86/VE/2026 | [Travaux de vernissage et de peinture du mobilier des amphithéâtres C et D de l’annexe Souissi](2026-12-16_86-VE-2026_428547.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 59SP2026 | [Entretien et réparation des matériels et installations techniques DU SIEGE DE L’ADMINISTRATION DES DOUANES ET IMPOTS IND](2026-12-16_59SP2026_429907.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | RABAT, SALE, SKHIRATE-TEMARA, CASABLANCA, BENSLIMANE |
@@ -30,14 +26,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 48/DRANEF.O/2026 | [Entretien et réparation du matériel de bureau de la Direction Régionale de l'ANEF de l'Oriental siège et des Directions ](2026-12-17_48-DRANEF-O-2026_429734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 10:00 | 51/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-17_51-2026-DR4-ONSSA_425541.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 17/12/2026 10:00 | 50/2026/DR4/ONSSA | [Achat de service de Maintenance et réparation d'autres matériels](2026-12-17_50-2026-DR4-ONSSA_424616.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
+| 17/12/2026 12:00 | 1/2/12/FNC/2026 | [Entretien et changement des filtres pour une fontaine d'eau froid et chaud à la Faculté de Médecine et de Pharmacie de G](2026-12-17_1-2-12-FNC-2026_430982.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 17/12/2026 14:00 | 100/2026/DRANEF-FM | [Entretien et réparation de matériel de bureau relevant la Direction Régionale de l’Agence Nationale des Eaux et Forêts d](2026-12-17_100-2026-DRANEF-FM_428105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
+| 17/12/2026 14:00 | Consultation139-2026ENSAM | [Entretien et réparation du matériel de laboratoire GIP au profit de l 'ENSAM de Meknès](2026-12-17_Consultation139-2026ENSAM_430034.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
-## Clôturés (69)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 14:00 | 67/2026/TDL | [Entretien et réparation du matériel.](2026-12-15_67-2026-TDL_426239.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 15/12/2026 13:00 | 113/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-15_113-2026_428454.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 15/12/2026 12:00 | 59/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .](2026-12-15_59-2026_411921.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 15/12/2026 10:00 | 69/ONSSA/DRFM/2026 | [Entretien, maintenance et mise en service des caméras de surveillance des entités relevant de la direction régionale de ](2026-12-15_69-ONSSA-DRFM-2026_427323.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES |
 | 14/12/2026 20:15 | 07/2026 | [Entretien et réparation du matériel de bureau pour le compte du service de la formation professionnelle de Tétouan.](2026-12-14_07-2026_429541.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 14/12/2026 19:30 | 135/CHPZ/2026 | [REPARATION ET A LA REMISE EN ETAT DE FONCTIONNEMENT D'UN EQUIPEMENT MEDICOTECHNIQUE DE RADIOLOGIE INSTALLE AU CENTRE HOS](2026-12-14_135-CHPZ-2026_429520.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 14/12/2026 16:58 | 60/BG/2026 | [Entretien et fonctionnement du réseau de transmission déjà existant de type Simens Hicom 352](2026-12-14_60-BG-2026_429483.md) | WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH | MAROC, FES |
