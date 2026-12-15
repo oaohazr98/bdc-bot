@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -44,7 +44,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | 26/2026 | [Achat de produits désinfectants](2026-12-17_26-2026_431242.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
 | 17/12/2026 16:10 | 49/2026 | [Achat de détergents et produits de nettoyage pour le service lingerie et des services administratifs de la Cité Universi](2026-12-17_49-2026_431440.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 18/12/2026 10:00 | 48/2026/OR/OZ/BC | [Achat de détergents, de produits de nettoyage et d'hygiène pour le compte de l’ORMVAO.](2026-12-18_48-2026-OR-OZ-BC_431432.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
+| 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
+| 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 21/12/2026 10:00 | 37/2026 | [ACHATS DE PRODUIT DE NETTOYAGE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM AR](2026-12-21_37-2026_431513.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 11:00 | 43-2026 | [Achat de Produits de Désinfection](2026-12-21_43-2026_430980.md) | Commune TAGHJIJT | GUELMIM |
+| 21/12/2026 11:00 | 61-2026-CNSSDRO | [Achat produits d’entretien pour la Direction Régionale CNSS Orient et agences rattachées y compris la DCO/Perception](2026-12-21_61-2026-CNSSDRO_431471.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 
 ## Clôturés (134)
 

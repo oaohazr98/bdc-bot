@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 21:30 | 57/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA ET LES ETABLISSEMEN](2026-12-15_57-DRC-2026_429796.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 16/12/2026 12:00 | 92/IMP/2026 | [Impression d’un ouvrage.](2026-12-16_92-IMP-2026_428659.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | FEG90/2026 | [Prestation de conception et impression pour la Faculté D’économie Et De Gestion De Settat](2026-12-16_FEG90-2026_430039.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 16/12/2026 12:00 | 10/2026 | [Impression, conception, fourniture et installation d'une enseigne pour le Service de la Formation Professionnelle de Tét](2026-12-16_10-2026_429948.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
@@ -46,11 +45,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 11:30 | 86/2026/CRRAR | [Consultation pour conception, impression et multiplication des supports de communication pour l’Atelier du Projet MCRDV.](2026-12-18_86-2026-CRRAR_431344.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 18/12/2026 12:00 | 14/2026 | [Impression des dossiers au profit de la Faculté des Sciences Juridiques et politiques de Fès.](2026-12-18_14-2026_430891.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
+| 18/12/2026 12:00 | 16/DR-ERRACHDIA/2026 | [Impression des diplômes des lauréats des centres relevant de la Direction Régionale de l'Entraide Nationale de la Région](2026-12-18_16-DR-ERRACHDIA-2026_431528.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 
-## Clôturés (102)
+## Clôturés (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 21:30 | 57/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA ET LES ETABLISSEMEN](2026-12-15_57-DRC-2026_429796.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 15/12/2026 14:00 | 12/DR-CASABLANCA/2026 | [Impression des diplômes attribués aux lauréats des CEF relevant de la Direction Régionale de l’Entraide Nationale de Cas](2026-12-15_12-DR-CASABLANCA-2026_428453.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 15/12/2026 13:30 | 52/CRO-DOE/2026 | [Impression et Conception des ouvrages du projet « TASSDID TABLIGH » au profit des Conseils des oulémas de la région Dakh](2026-12-15_52-CRO-DOE-2026_429602.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 15/12/2026 12:00 | 57/2026 | [Conception et impression d’ouvrages](2026-12-15_57-2026_424937.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
@@ -150,4 +151,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 25/2026 | [IMPRESSION](2026-12-11_25-2026_425656.md) | DELEGUE PROVINCIAL DE L'HABITAT ZOUAGA-MOULAY YACOUB & FES MEDINA | MOULAY-YACOUB |
 | 11/12/2026 12:00 | 04/2026 | [Conception et impression quadrichromie d’un livre sur le patrimoine rupestre de la région Guelmim Oued Noun au profit de](2026-12-11_04-2026_425635.md) | CONSERVATION REGIONALE DU PATRIMOINE CULTUREL REGION GUELMIM OUED NOUN | GUELMIM |
 | 11/12/2026 12:00 | 33/2026/BC/CARTTH | [documentation audiovisuel du festival régionale de coiffure 2026.](2026-12-11_33-2026-BC-CARTTH_425564.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | LARACHE |
-| 10/12/2026 17:40 | 49-2026 | [Prestation d’impression numérique sur enveloppes et étiquettes autocollantes au profit du Département de la Communicatio](2026-12-10_49-2026_425271.md) | DOMAINE DE LA COMMUNICATION | RABAT |

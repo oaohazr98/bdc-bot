@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 20:20 | 25/2026 | [ACHAT D'HABILLEMENTS DESTINES AUX DIFFERENTES FORMATIONS SANITAIRES](2026-12-15_25-2026_429784.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 16/12/2026 09:00 | 25/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-16_25-2026_427649.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
 | 16/12/2026 10:00 | 36/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_36-CAN-2026_428075.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 16/12/2026 12:00 | 31/2026/BC/CTN | [ACHAT D'HABILLMENT DES AGENTS.](2026-12-16_31-2026-BC-CTN_429954.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
@@ -24,13 +23,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | BC/TE/41/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-16_BC-TE-41-2026_430710.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 12:00 | 28/2026 | [ACHAT D'HABILLEMENT DES AGENT Y AYANT DROIT](2026-12-17_28-2026_429994.md) | Commune rurale de FERKLA ES-SOUFLA | ERRACHIDIA |
+| 17/12/2026 15:00 | 15/2026/CRRAAGD | [Achat de vêtements spéciaux et habillement de travail au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_15-2026-CRRAAGD_431305.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 17/12/2026 16:00 | 33/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-17_33-2026_430495.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 18/12/2026 11:30 | 20/2026 | [Achat des costumes, chemises, chaussures et cravates en faveur des chauffeurs](2026-12-18_20-2026_430964.md) | AGENCE URBAINE DE MEKNES | MEKNES |
 
-## Clôturés (75)
+## Clôturés (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 20:20 | 25/2026 | [ACHAT D'HABILLEMENTS DESTINES AUX DIFFERENTES FORMATIONS SANITAIRES](2026-12-15_25-2026_429784.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 12:00 | 74/2026 | [Achat d'habillement des agents](2026-12-15_74-2026_428010.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 15/12/2026 12:00 | 71/2026 | [Achat d'habillement pour les enfants des centres de sauvegarde de l'enfance ZIAT et ABDELAZIZ BEN DRISS à FES](2026-12-15_71-2026_429614.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 15/12/2026 10:45 | 753/CAL/2026 | [habillement des agents y ayant droit](2026-12-15_753-CAL-2026_428793.md) | CT AIN LOUH | IFRANE |

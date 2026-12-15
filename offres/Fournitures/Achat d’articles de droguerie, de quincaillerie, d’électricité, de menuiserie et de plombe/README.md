@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (86)
+## ⏳ En cours (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:20 | 73/CTAMRI/2026 | [ACQUISITION DE BROUETTES METALLIQUES POUR L’ENTRETIEN DES ESPACES VERTS A LA COMMUNE DE TAMRI](2026-12-17_73-CTAMRI-2026_431035.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 17/12/2026 12:45 | 47/2026 | [Achat de fournitures électriques pour l’entretien des ouvrages d’éclairage public.](2026-12-17_47-2026_431112.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
 | 17/12/2026 13:00 | 111/2026 | [Achat de fournitures de bâtiments pour la cité universitaire AGADIR](2026-12-17_111-2026_431146.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 17/12/2026 14:30 | 46/2026CMC | [Achat du Consommable et petit outillage destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité](2026-12-17_46-2026CMC_428461.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 15:00 | 45/2026 | [ACHAT DE TUYAU POLYÉTHYLÈNE](2026-12-17_45-2026_431296.md) | Commune de TIOUGHZA | SIDI IFNI |
 | 17/12/2026 15:00 | OFP/DRFM/CFSOCIAL/N04/2026 | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plomberie sanitaire ; matière d’œuvr](2026-12-17_OFP-DRFM-CFSOCIAL-N04-2026_430703.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 17/12/2026 15:05 | 21/2026 | [Achat de matériel d'entretien](2026-12-17_21-2026_431340.md) | C.T. d'EL KOUDIA EL BEIDA | TAROUDANNT |
@@ -79,8 +80,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | 62/2026 | [ENTRETIEN DE L’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE DE JAIDATE.](2026-12-17_62-2026_431423.md) | Commune JAIDATE | REHAMNA |
 | 17/12/2026 16:00 | 61/2026 | ❌ [ENTRETIEN DE L’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE DE JAIDATE.](2026-12-17_61-2026_431397.md) | Commune JAIDATE | REHAMNA |
 | 17/12/2026 16:00 | 46/2026 | [ACHAT DE LA MATIERE D'OEUVRE "MACONNERIE" AU PROFIT DE CFPL NADOR.](2026-12-17_46-2026_431382.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 17/12/2026 16:00 | 45/2026 | [ACHAT DE LA MATIERE D'OEUVRE “ PEINTURE " AU PROFIT DE CFPL ZAIO.](2026-12-17_45-2026_431369.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 17/12/2026 16:20 | 41/2026 | [ACHAT DE LA MATIERE D'OEUVRE POUR LES FILIERES LOGISTIQUE AU PROFIT DE L'ISMTRL TAOURIRT](2026-12-17_41-2026_431448.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 17/12/2026 16:45 | 11/2026/CREBOUIZAKAREN-GUELMIM | [Acquisition de la matière d'œuvre et du petit outillage pour la filière Électricité de bâtiment et Plomberie Sanitaire a](2026-12-17_11-2026-CREBOUIZAKAREN-GUELMIM_431434.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
+| 17/12/2026 16:45 | 10/2026/CREBOUIZAKAREN-GUELMIM | [Acquisition de la matière d'œuvre et du petit outillage pour la filière Coiffure au profit de CENTRE REINSERTION EDUCATI](2026-12-17_10-2026-CREBOUIZAKAREN-GUELMIM_431430.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
+| 17/12/2026 17:15 | CRE07-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Carrosserie Pei](2026-12-17_CRE07-2026_431484.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 17/12/2026 17:30 | CRE08-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Menuiserie Dest](2026-12-17_CRE08-2026_431492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 17/12/2026 18:00 | PRD09BIS/2026 | [Fourniture de matière d’œuvre pour "Peintre Vitrier".](2026-12-17_PRD09BIS-2026_431493.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1 | SALE |
 | 18/12/2026 09:00 | 09/2026-CFP-MOHAMMEDIA1 | [Achat de matière d’œuvre, petit outillage et didactique, pour les filières du secteur génie électrique destinés à la For](2026-12-18_09-2026-CFP-MOHAMMEDIA1_430991.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 1 | MAROC, MOHAMMADIA |
+| 18/12/2026 10:00 | 12/2026/CS | [Acquisition de peinture à la Commune Territoriale de Sfafaa Province de Sidi Slimane](2026-12-18_12-2026-CS_431168.md) | Collectivité territoriale de SFAFAA | SIDI SLIMANE |
 | 18/12/2026 11:00 | 331/2026 | [Simulateur Laparoscopique conçu pour l'entraînement des chirurgiens et internes aux techniques de chirurgie laparoscopiq](2026-12-18_331-2026_431226.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 18/12/2026 11:30 | 26JZN0077 | [ACHAT DE FOURNITURE DE PLOMBERIE ET D’EQUIPEMENT SANITAIRE](2026-12-18_26JZN0077_428834.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 18/12/2026 12:00 | 70/2026/TDL | [Achat de matériel d’irrigation.](2026-12-18_70-2026-TDL_430385.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |

@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 20:00 | 2026/DP/13 | [Recharge, Entretien et Vérification des extincteurs](2026-12-15_2026-DP-13_429778.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 16/12/2026 12:00 | 72/FONC/2026/ESEFK | [RECHARGE D'EXTINCTEURS pour l’ESEF Kénitra.](2026-12-16_72-FONC-2026-ESEFK_429867.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
 | 16/12/2026 12:00 | 32CUAR2026 | [Entretien et recharge des extincteurs de la cité universitaire Agdal](2026-12-16_32CUAR2026_429708.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 16/12/2026 13:20 | 77/2026 | [ECHARGE D' EXTINCTEURS POUR LES ETABLISSEMENTS RELEVANT DE LADIRECTION PROVINCIALE DU DEPARTEMENT DE LA JEUNESSE BENSLIM](2026-12-16_77-2026_430239.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
@@ -15,11 +14,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | 33/2026/ANRUR | [Entretien et vérification des extincteurs au profit de l’ANRUR.](2026-12-16_33-2026-ANRUR_430402.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 17/12/2026 09:30 | 30/12/FNC/2026 | [Entretien, vérification et recharge des extincteurs de la Faculté des Sciences d'El Jadida.](2026-12-17_30-12-FNC-2026_430616.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 17/12/2026 12:00 | 18/2026 | [Remise en état et recharge d’extincteurs](2026-12-17_18-2026_430160.md) | ARCHIVES DU MAROC | RABAT |
+| 17/12/2026 14:00 | 46/2026 | [Vérification et recharge des extincteurs de la cité Universitaire de Safi.](2026-12-17_46-2026_431106.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 
-## Clôturés (13)
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 20:00 | 2026/DP/13 | [Recharge, Entretien et Vérification des extincteurs](2026-12-15_2026-DP-13_429778.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 15/12/2026 13:45 | 53/2026 | [Recharge des extincteurs pour les établissements relevant de la direction préfectorale de Ben M'Sik et Moulay Rachid Cas](2026-12-15_53-2026_429690.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 14/12/2026 14:00 | 06/2026 | [Entretien et recharge des extincteurs au niveau du COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI CASABLANC](2026-12-14_06-2026_426105.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
 | 14/12/2026 13:00 | 23/2026 | [Entretien et Recharge complète des extincteurs au niveau des établissements de formation OFPPT /CFP EL JADIDA](2026-12-14_23-2026_428438.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL JADIDA | EL JADIDA |

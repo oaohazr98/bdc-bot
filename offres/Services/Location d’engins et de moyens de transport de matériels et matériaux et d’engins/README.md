@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 63/2026 | [LOCATION D’UN CAMION BENNE POUR LE TRANSPORT DE MATÉRIAUX DE CONSTRUCTION ET TOUT VENANT A LA VILLE D’AIT BAHA .](2026-12-17_63-2026_430829.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 17/12/2026 12:00 | 19/2026/CR | [Location des Engins pour Aménagement des pistes des douars de la Commune](2026-12-17_19-2026-CR_430985.md) | Commune rurale de RGHIOUA | TAOUNATE |
 | 17/12/2026 12:00 | BC39/2026/ABHBC | [Location d’engins pour la réalisation des travaux de terrassement, de recalibrage et de nettoyage du domaine public hydr](2026-12-17_BC39-2026-ABHBC_430169.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
+| 17/12/2026 14:00 | 14/BC/2026 | [LOCATION D’UNE TRACTOPELLE POUR : - Aménagement de déférente pistes non construites et curage des fossés des routes cons](2026-12-17_14-BC-2026_430348.md) | C.T. de TALGJOUNT | TAROUDANNT |
 | 18/12/2026 10:00 | 17/2026 | [LOCATION DES ENGINS (AVEC CARBURANT) POUR LA COMMUNE DE BOUHLOU.](2026-12-18_17-2026_431442.md) | Commune rurale de BOUHLOU | TAZA |
 | 18/12/2026 11:00 | 31/2026/BC | [Location de matériel de transport et engins.](2026-12-18_31-2026-BC_431222.md) | Commune urbaine de SIDI IFNI | MAROC, SIDI IFNI |
 | 18/12/2026 12:00 | 37/2026 | [location d'engins pour intervention dans le territoire de ouijjane](2026-12-18_37-2026_431298.md) | Collectivité territoriale de OUIJJANE | TIZNIT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 11:00 | 39/2026 | ❌ [Étude technique pour la mise à niveau de l’éclairage public et suivi des travaux au niveau de la traversée de Sidi Boukn](2026-12-17_39-2026_430288.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
 | 17/12/2026 12:00 | 29/2026 | [SUIVI ET CONTROLE DES TRAVAUX D'AMENAGEMENT ET CONSTRUCTION DES PISTES AUX DOUARS RELEVANT DE LA COMMUNE KASBAT BEN MCHI](2026-12-17_29-2026_430978.md) | Commune rurale de KASBAT BEN MCHICH | BERRECHID |
 | 17/12/2026 13:00 | 51/CSO/2026 | [ETUDE D’EXPERTISE, ANALYSE ET CONTROLE DE LA STABILITE DES BATIMENTS DU SIEGE DE LA COMMUNE DE SIDI OUASSAY PROVINCE DE ](2026-12-17_51-CSO-2026_431151.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
+| 17/12/2026 21:00 | 27/BC/CPZ/2026 | [PRESTATIONS DE LABORATOIRE RELATIVES À L’ÉTUDE GÉOTECHNIQUE, AU CONTRÔLE DE LA QUALITÉ DES MATÉRIAUX ET AU SUIVI DES TRA](2026-12-17_27-BC-CPZ-2026_431496.md) | Province de ZAGORA | ZAGORA |
 
 ## Clôturés (27)
 

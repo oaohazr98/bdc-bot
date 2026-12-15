@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 19:15 | 22/2026 | [Fourniture et installation de mobilier hospitalier destiné aux unités d’hospitalisation et d’ergothérapie du nouveau Ser](2026-12-15_22-2026_429773.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
-| 15/12/2026 21:30 | 27/2026 | [ACHAT DES SPÉCULUMS VAGINAUX POUR LE CENTRE DE REFERENCE DE LA SANTE REPRODUCTIVE, RELEVANT DE LA DELEGATION DU MINISTER](2026-12-15_27-2026_429798.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 16/12/2026 09:00 | 68/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PRO](2026-12-16_68-2026_429758.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 13:00 | 70/2026 | [Achat de matériel médico-techniques pour le CHP d’Azilal. (SONDE CARDIAQUE ESAOTE P1-5)](2026-12-16_70-2026_430106.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
 | 16/12/2026 14:15 | 103/2026/DMSPST | [Achat et pose du matériel médico technique pour ESSP relevant de la délégation du ministère de la santé et de la protect](2026-12-16_103-2026-DMSPST_430322.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
@@ -23,10 +21,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 43/2026 | [ACHAT DE MATERIEL MEDICOTECHNIQUE](2026-12-17_43-2026_431031.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (49)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 21:30 | 27/2026 | [ACHAT DES SPÉCULUMS VAGINAUX POUR LE CENTRE DE REFERENCE DE LA SANTE REPRODUCTIVE, RELEVANT DE LA DELEGATION DU MINISTER](2026-12-15_27-2026_429798.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
+| 15/12/2026 19:15 | 22/2026 | [Fourniture et installation de mobilier hospitalier destiné aux unités d’hospitalisation et d’ergothérapie du nouveau Ser](2026-12-15_22-2026_429773.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 16:30 | 45/2026/CHPESS | [Fourniture de Tambours Container de Stérilisation pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohame](2026-12-15_45-2026-CHPESS_429645.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 15:00 | 96/2026 | [Achat de matériel et d’accessoires médico-technique pour les centre de santé relevant de la délégation de la santé et de](2026-12-15_96-2026_429714.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 15/12/2026 12:00 | 112/2026 | [Acquisition de cachets techniques d'estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-15_112-2026_428450.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |

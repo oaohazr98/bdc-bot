@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (240)
+## ⏳ En cours (251)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 20:00 | 66/2026 | [ACHAT DE MATERIEL INFORMATIQUE POUR LES ÉTABLISSEMENTS DE JEUNESSE RELEVANT DE LA DIRECTION RÉGIONALE DE GUELMIM-OUED NO](2026-12-15_66-2026_429777.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 16/12/2026 09:00 | 88/2026ESTF | [ACHAT DE LICENCES CLAUDE PRO 2027 AU PROFIT DE L’ÉQUIPE DE DIRECTION - ÉCOLE SUPÉRIEURE DE TECHNOLOGIE DE FÈS](2026-12-16_88-2026ESTF_427229.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 16/12/2026 09:00 | 64/2026 | [ACHAT DE MATERIEL D'ATELIER DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE D](2026-12-16_64-2026_429739.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 10:00 | 140/2026/FSO | [Achat d’un abonnement annuel à une plateforme de formation en ligne certifiante (Coursera Plus) au profit de la Faculté ](2026-12-16_140-2026-FSO_428041.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
@@ -192,12 +191,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 14:15 | 92/2026ESTF | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DE LABORATOIRE DE RECHERCHE: LTSI](2026-12-17_92-2026ESTF_430992.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 17/12/2026 14:15 | 2026/DP/18 | [Achat de matériel informatique : 1 seul laptop avec licence office académique perpétuelle](2026-12-17_2026-DP-18_431123.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 17/12/2026 14:20 | 130/2026 | [Achat du matériel informatique dans le cadre de la prime de recherche scientifique (accordée par UAE)](2026-12-17_130-2026_430338.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE TANGER | TANGER-ASSILAH |
+| 17/12/2026 14:30 | 2026/DP/20 | [Achat de matériel informatique : laptop](2026-12-17_2026-DP-20_431211.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 17/12/2026 14:45 | 2026/DP/21 | [Achat de matériel informatique : 1 laptop](2026-12-17_2026-DP-21_431269.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 17/12/2026 15:00 | 11/FLSHM/2026 | [Achat de matériel informatique au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-17_11-FLSHM-2026_430471.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 17/12/2026 15:00 | 127/2026/ENSAO | [Achat de matériel informatique](2026-12-17_127-2026-ENSAO_431246.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 17/12/2026 15:00 | 109/2026 | [ACHAT DE DISQUE DUR EXTERNE](2026-12-17_109-2026_431117.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 17/12/2026 15:00 | 21/2026/CUAO | [Achat de caissons métalliques au profit de la Commune Ait Ourir](2026-12-17_21-2026-CUAO_430932.md) | Commune urbaine de AIT OURIR | AL HAOUZ |
 | 17/12/2026 15:00 | 133/2026 | [Fourniture et installation d’un écran tactile pour le compte de la FSJES AC](2026-12-17_133-2026_430059.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 17/12/2026 15:00 | 126/2026/ENSAO | [Achat de matériel informatique](2026-12-17_126-2026-ENSAO_431230.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 17/12/2026 15:30 | 26/2026 | [Achat de materiel informatique](2026-12-17_26-2026_431330.md) | Commune OULED DLIM | MARRAKECH |
 | 17/12/2026 15:30 | 69-EXP-2026 | [ACHAT DE FOURNITURES INFORMATIQUE DESTINES AUX INSPECTEURS RELEVANT DE LA DIRECTION PROVINCIALE DE NADOR – AREFO.](2026-12-17_69-EXP-2026_431238.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE NADOR | NADOR |
 | 17/12/2026 15:35 | 08/INV-FEGA/2026 | [Achat de matériel informatique au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LERASE](2026-12-17_08-INV-FEGA-2026_431389.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
@@ -210,13 +211,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | 014/FLLAS/2026 | [Achat de matériel informatique et de logiciels au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-17_014-FLLAS-2026_431358.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 17/12/2026 16:00 | 19/INCVT/2026 | [Achat de matériel et logiciel informatique destinée à l’Institut National des Conditions de Vie au Travail.](2026-12-17_19-INCVT-2026_431315.md) | L'INSTITUT NATIONAL DES CONDITIONS DE VIE AU TRAVAIL | RABAT |
 | 17/12/2026 16:00 | 06/fsan/26BI | [Achat de Matériel Informatique pour les Equipes : IRIS du Labo « MIASI »de la faculté des sciences appliquées de Nador.](2026-12-17_06-fsan-26BI_431118.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 17/12/2026 16:00 | 15/2026 | [Fourniture et livraison de citernes en acier inoxydable de 2 000 L et de 3 000 L destinées au stockage de l’huile d’oliv](2026-12-17_15-2026_431304.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH | MARRAKECH, AL HAOUZ |
+| 17/12/2026 16:00 | 36/2026 | [Achat de PC portable et d'écran PC pour le compte de la CARSM](2026-12-17_36-2026_431299.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 17/12/2026 17:00 | 09/fsan/26BI | [Achat de Matériel Informatique pour l’Equipe : MOSDML du Labo « MIASI » de la faculté des sciences appliquées de Nador.](2026-12-17_09-fsan-26BI_431166.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 17/12/2026 17:00 | 08/fsan/26BI | [Achat de Matériel Informatique pour l’Equipe : SDIA du Labo « MIASI » de la faculté des sciences appliquées de Nador.](2026-12-17_08-fsan-26BI_431155.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 17/12/2026 17:00 | 07/fsan/26BI | [Achat de Matériel Informatique pour l’Equipe : MCS du Labo « MIASI » de la faculté des sciences appliquées de Nador.](2026-12-17_07-fsan-26BI_431149.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 17/12/2026 17:40 | 48/2026 | [Achat de matériel technique pour l’ISTP d’Agadir](2026-12-17_48-2026_431507.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
+| 17/12/2026 17:45 | 49/2026 | [Achat de matériel technique pour l’ISTP d’Agadir](2026-12-17_49-2026_431508.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
+| 17/12/2026 18:00 | 100/2026 | [Achat de matériel informatiques au profit de la délégation de la santé et de la protection sociale Marrakech.](2026-12-17_100-2026_431512.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
+| 17/12/2026 18:00 | 1/14/12/FNC/2026 | [: Achat de matériel informatique pour L’Ecole Supérieure de Technologie Laâyoune.](2026-12-17_1-14-12-FNC-2026_431503.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 17/12/2026 18:00 | 57/2026/ISPITSRABAT | [Achat de matériel informatique au profit de l'ISPITS de Rabat et son annexe de Kenitra.](2026-12-17_57-2026-ISPITSRABAT_431103.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 17/12/2026 23:00 | 36CFP/2026 | [Approvisionnement en postes informatiques (Fourniture, installation et mise en service) pour les filières Développement ](2026-12-17_36CFP-2026_431147.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 18/12/2026 09:00 | 348FSTM/2026 | [Achat de matériel informatique](2026-12-18_348FSTM-2026_430917.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 18/12/2026 09:00 | 78/I2S/2026 | [Achat des tablettes dans le cadre du projet DICTECH (distribution des prix).](2026-12-18_78-I2S-2026_431433.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 09:00 | BCDSR/15/2026 | [Achat de matériel technique.](2026-12-18_BCDSR-15-2026_431414.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 18/12/2026 09:30 | 02-26-BI-MI | [Achat de matériels informatiques destinés aux Unités Mobiles de Formation : UMF N°07, UMF N°08, UMF N°13, UMF N°15 et UM](2026-12-18_02-26-BI-MI_431453.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 18/12/2026 10:00 | 18-BCN-2026-CRIRSK | [Achat de matériel informatique au profit du Centre Régional d’Investissement de la Région Rabat-Salé-Kénitra](2026-12-18_18-BCN-2026-CRIRSK_428555.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT |
 | 18/12/2026 10:00 | 28/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-18_28-2026_430875.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 18/12/2026 10:00 | CFAZ22/2026 | [Achat et installation de matériel informatique et de logiciels destinés aux établissements relevant de l’OFPPT – CFP AZE](2026-12-18_CFAZ22-2026_431351.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
@@ -243,14 +252,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
 | 21/12/2026 10:00 | 62/COD/2026 | [Acquisition De Matériel De Lutte Contre Les Chiens Errants Au Profit De La Commune Oulad Dahou (dans le cadre d'une auto](2026-12-21_62-COD-2026_431174.md) | Commune d' OULAD DAHOU | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 57/2026 | [Achat de matériel informatique au profit de l'Université Mohammed V de Rabat.](2026-12-21_57-2026_431099.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 21/12/2026 12:00 | 12/2026/SDR-CSD | [ACQUISITION DE MATERIEL INFORMATIQUE POUR LE COMPTE DE LA SOCIETE DE DEVELOPPEMENT REGIONAL CASABLANCA-SETTAT DEVELOPPEM](2026-12-21_12-2026-SDR-CSD_431533.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 21/12/2026 15:00 | 42/2026 | ❌ [la fourniture, la livraison et la mise en service de tablettes professionnelles destinées aux besoins de l’Office des Ch](2026-12-21_42-2026_431341.md) | OFFICE DES CHANGES | RABAT |
+| 21/12/2026 15:00 | 43/2026 | [la fourniture, la livraison et la mise en service de tablettes professionnelles destinées aux besoins de l’Office des Ch](2026-12-21_43-2026_431468.md) | OFFICE DES CHANGES | RABAT |
 | 22/12/2026 11:00 | R1BCDGST16-2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-22_R1BCDGST16-2026_431346.md) | CENTRE HOSPITALIER UNIVERSITAIRE IBN SINA RABAT | RABAT |
 | 22/12/2026 12:00 | 56/2026/EACCE | [Achat d’équipements pour les laboratoires de l’EACCE](2026-12-22_56-2026-EACCE_430983.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
-## Clôturés (547)
+## Clôturés (548)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 20:00 | 66/2026 | [ACHAT DE MATERIEL INFORMATIQUE POUR LES ÉTABLISSEMENTS DE JEUNESSE RELEVANT DE LA DIRECTION RÉGIONALE DE GUELMIM-OUED NO](2026-12-15_66-2026_429777.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 15/12/2026 16:30 | 12/2026/SA | [Achat de matériel technique (Radiateur de bain d’huile 1500 WATT) pour le compte du Ministère de l'Agriculture, de la Pê](2026-12-15_12-2026-SA_429569.md) | SERVICE DES ACHATS | RABAT |
 | 15/12/2026 16:00 | 42/DR11/2026 | [Achat de matériel informatique au profit de la direction régionale de l'Office National de Sécurité Sanitaire des Produi](2026-12-15_42-DR11-2026_427905.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 15/12/2026 16:00 | 97/2026 | [Achat de matériel informatiques au profit de la délégation de la santé et de la protection sociale Marrakech .](2026-12-15_97-2026_429732.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
@@ -350,4 +362,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:20 | BC/22/2026 | [Achat de matériel informatique relevant du SETL Berrechid. Province de Berrechid](2026-12-14_BC-22-2026_428732.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE BERRECHID | BERRECHID |
 | 14/12/2026 13:00 | 16/2026 | [ACHAT DES FOURNITURES POUR MATERIEL INFORMATIQUE POUR LA CT OD SIDI ALI BEN YOUSSEF](2026-12-14_16-2026_426588.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
 | 14/12/2026 13:00 | 31/2026 | [Achat de matériels informatiques- Lecteurs pour Administration de la FEG USMS.](2026-12-14_31-2026_427483.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 14/12/2026 13:00 | 41/ENCGF/2026 | [Achat des ordinateurs bureau au profit de l’Ecole Nationale de Commerce et de Gestion de Fès](2026-12-14_41-ENCGF-2026_427090.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |

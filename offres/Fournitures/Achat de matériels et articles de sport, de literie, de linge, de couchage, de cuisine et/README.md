@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 21:25 | AABC/33/2026/IF | [Fourniture de couvertures de lit pour les abris de neige relevant de la DPETL d’Ifrane](2026-12-15_AABC-33-2026-IF_429794.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 09:00 | 19/2026/ITAT/BC | [Achat de matériel et d'articles pour internat de l’ITA de Tiflet](2026-12-16_19-2026-ITAT-BC_429815.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
@@ -41,15 +40,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | 17/2026/OFPPT/CMC-BMK | [Achat de matériel sportif pour la formation en éducation physique pour la Cité des Métiers et des Compétences Béni Mella](2026-12-17_17-2026-OFPPT-CMC-BMK_431019.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 17/12/2026 15:30 | 48/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_48-2026_430871.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 16:00 | BC066-FSTS-2026 | [Achat de matériel, d’équipements et de tenues sportifs destinés aux activités sportives de la Faculté des Sciences et Te](2026-12-17_BC066-FSTS-2026_430912.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 17/12/2026 18:30 | 112/2026 | [ACHAT D ARTICLE DE SPORT](2026-12-17_112-2026_431520.md) | C.T. AIT IGASS | TAROUDANNT |
 | 18/12/2026 09:00 | 19/2026/OFPPT/CMC-BMK | [Fourniture des rideaux d’obscurcissement à la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_19-2026-OFPPT-CMC-BMK_431411.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 18/12/2026 13:00 | AV41/BC/2026 | [Achat de matériel de cuisine et de buanderie](2026-12-18_AV41-BC-2026_431178.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
 | 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 
-## Clôturés (109)
+## Clôturés (110)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 21:25 | AABC/33/2026/IF | [Fourniture de couvertures de lit pour les abris de neige relevant de la DPETL d’Ifrane](2026-12-15_AABC-33-2026-IF_429794.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 15/12/2026 17:00 | 29/2026 | [ACHAT D'EQUIPEMENTS INDIVIDUELS DES SPORTIFS POUR LES DEUX CSP : (ITZER ET IMILCHIL) relevant de LA DIRECTION PROVINCIAL](2026-12-15_29-2026_429743.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
 | 15/12/2026 16:30 | 70/2026/DAAJ | [Achat de matériel de cuisine pour le compte du Ministère de l'Agriculture, de la Pêche Maritime et de la souveraineté al](2026-12-15_70-2026-DAAJ_429164.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 15/12/2026 15:30 | 86/DPB/2026 | [Achat de deux (02) réfrigérateurs double porte grand volume (500 à 550 Litres) au profit des cantines scolaires des étab](2026-12-15_86-DPB-2026_429555.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
@@ -149,4 +150,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 01-26-BF-MO-CUISINE-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-MO-CUISINE-CMC_425208.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 15:00 | 02-26-BF-FD-CMC | [Achat d’articles de sport (football, basketball, handball et arbitrage) pour les activités sportives des stagiaires de l](2026-12-11_02-26-BF-FD-CMC_425123.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 14:00 | 58SP2026 | [ACHAT DE LIT SUPERPOSÉ POUR LE INSTITUT DE FORMATION DOUANIERE A BENSLIMANE](2026-12-11_58SP2026_426005.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | BENSLIMANE |
-| 11/12/2026 13:30 | 85-BC-ENSA-2026 | [Achat du matériel du sport pour l’ENSA de Berrechid](2026-12-11_85-BC-ENSA-2026_425573.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |

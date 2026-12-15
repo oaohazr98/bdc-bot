@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | 07/INV-FEGA/2026 | [Achat de matériel audiovisuel au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LAREFMO](2026-12-17_07-INV-FEGA-2026_431385.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 16:00 | 1/4/12/FNC/2026 | [Achat du matériel audiovisuel pour le compte de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-17_1-4-12-FNC-2026_431353.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
+| 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
 | 18/12/2026 14:00 | 25/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-18_25-BI-2026-MRK_430295.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 
 ## Clôturés (93)

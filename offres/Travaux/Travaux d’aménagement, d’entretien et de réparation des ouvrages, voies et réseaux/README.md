@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -35,7 +35,10 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | 29/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-17_29-2026_431377.md) | Commune de LEHRI | KHENIFRA |
 | 17/12/2026 16:00 | 30/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-17_30-2026_431396.md) | Commune de LEHRI | KHENIFRA |
 | 17/12/2026 16:30 | 26-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRE](2026-12-17_26-2026_431395.md) | Commune OULAD IMLOUL | REHAMNA |
+| 17/12/2026 19:00 | 26/BC/CPZ/2026 | [TRAVAUX D’AMÉNAGEMENT DU BÂTIMENT EXISTANT DU VILLAGE DE LA POTERIE, DANS LA PROVINCE DE ZAGORA, COMPRENANT LA RÉALISATI](2026-12-17_26-BC-CPZ-2026_431303.md) | Province de ZAGORA | ZAGORA |
 | 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
+| 18/12/2026 09:00 | 27/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar ait ali , à la commune de Mezguiuta province de z](2026-12-18_27-MEZ-2026_431504.md) | Commune rurale de MEZGUITA | ZAGORA |
+| 18/12/2026 09:00 | 26/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar zaouit essouk , à la commune de Mezguiuta provinc](2026-12-18_26-MEZ-2026_431500.md) | Commune rurale de MEZGUITA | ZAGORA |
 | 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
 | 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
 | 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |

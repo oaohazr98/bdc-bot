@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 11-GOS-2026 | [Achat de carburant au profit du Groupement Oued Souss Province de Taroudannt](2026-12-17_11-GOS-2026_427160.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES OUED SOUSS | TAROUDANNT |
 | 17/12/2026 12:00 | AMG26-029 | [ACHAT DE GASOIL POU INCINERATEUR DE LA FOURRIERE ANIMALIERE](2026-12-17_AMG26-029_430856.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 17/12/2026 14:15 | 14/BC/2026 | [ACHAT DE LUBRIFIANTS AU PROFIT DU PARC AUTOMOBILES](2026-12-17_14-BC-2026_431266.md) | COMMUNE TICHLA | AOUSSERD |
+| 17/12/2026 14:30 | 03/PN/PTA/2026 | [Achat de carburant destiné au fonctionnement des véhicules de la promotion Nationale à la province de Tata.](2026-12-17_03-PN-PTA-2026_430996.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 17/12/2026 15:40 | 70/2026 | [ACHAT DE CARBURANTS](2026-12-17_70-2026_430859.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 17/12/2026 16:00 | 82/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-17_82-2026_430685.md) | Commune rurale de AIT-YAHYA | MIDELT |

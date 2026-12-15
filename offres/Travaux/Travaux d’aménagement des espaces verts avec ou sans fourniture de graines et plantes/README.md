@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 144/20265 | [Achat de matériels d’espace de jeu](2026-12-17_144-20265_430898.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 17/12/2026 12:00 | 34/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-17_34-2026-DRANEF-CS_430888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
 | 18/12/2026 12:00 | 64/ONSSA/DR-RSK/2026 | [Entretien des espaces verts du Service Vétérinaire et du Service de Contrôle des Produits Végétaux et d’Origine Végétale](2026-12-18_64-ONSSA-DR-RSK-2026_430918.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | KHEMISSET |
+| 19/12/2026 12:00 | 30/2026 | [Aménagement et entretien des espaces verts de l’ISMV Derb Ghallef sur une superficie de 250 m².](2026-12-19_30-2026_431524.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 21/12/2026 10:00 | 47/2026/OR/OZ/BC | [Aménagement et entretien des espaces verts pour divers locaux administratifs de l’ORMVAO](2026-12-21_47-2026-OR-OZ-BC_431405.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 

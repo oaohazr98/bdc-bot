@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,8 +19,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | FSBM_BC_127/26 | [Achat de matériel scientifique de mesure pour le département de chimie](2026-12-17_FSBM_BC_127-26_430855.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 17/12/2026 12:10 | 09/12/FNC/2026 | [Achat de matériel scientifique département chimie](2026-12-17_09-12-FNC-2026_431090.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 17/12/2026 14:00 | 30/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-17_30-2026_431181.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 17/12/2026 14:30 | 0162/HB/FSK/2026 | [Achat de matériel de mesure dans le cadre de la formation continue LUS : Aménagement Hydroagricoles (LUS-AHAG 37FC/2024)](2026-12-17_0162-HB-FSK-2026_431228.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 16:40 | 150/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-17_150-ESTS-2026_431473.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 18/12/2026 12:00 | 72/2026/TDL | [Achat de matériel scientifique.](2026-12-18_72-2026-TDL_430809.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 

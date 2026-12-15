@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 09:00 | 44/CCISTTA/2026 | [Prestation d'habillage intérieur du chapiteau (1000 m2) dans le cadre de l'organisation de la 2ème édition du Forum Régi](2026-12-16_44-CCISTTA-2026_429788.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 87/2026 | [Location de photocopieurs et imprimantes pour la polyclinique CNSS Oujda (du 01/01/2027 au 31/12/2027)](2026-12-16_87-2026_425893.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 17/12/2026 15:45 | 33/2026 | [Location d’engins (un chargeur et une niveleuse pour la commune d’ifrane).](2026-12-17_33-2026_431379.md) | Commune urbaine de IFRANE | IFRANE |
+| 17/12/2026 16:20 | 66/2026/CRISM | [Location de matériels d’affichage pour le centre régional d’investissement Souss Massa.](2026-12-17_66-2026-CRISM_430558.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 
 ## Clôturés (8)
 

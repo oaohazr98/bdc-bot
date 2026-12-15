@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (125)
+## ⏳ En cours (132)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -108,20 +108,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 14:00 | 15/HB/2026/MRK | [Achat de matériel et mobilier de bureau pour le Centre Régional de la Recherche Agronomique (CRRA) de Marrakech](2026-12-17_15-HB-2026-MRK_431096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 17/12/2026 14:00 | 131/FSJESO/2026 | [Acquisition de mobilier de bureau pour la salle VIP de la salle de conférences de la FSJESO.](2026-12-17_131-FSJESO-2026_430957.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 17/12/2026 14:00 | 146/ESTS/2026 | [ACHAT DE MATERIEL ET DE MOBLIER DE BUREAU FICHE DESCRIPTIVE A ENVOYER AVANT ATTRIBUTION DU BON DE COMMANDE](2026-12-17_146-ESTS-2026_431234.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 17/12/2026 14:00 | 96/2026/INRH/CRT | [Achat des smartphones pour le CR de l'INRH à TANGER](2026-12-17_96-2026-INRH-CRT_431193.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 17/12/2026 14:15 | 193/FSK/2026 | [Fourniture, fixation et pose des étagères de rangement en métal galvanisé 6 niveaux pour Faculté des Sciences de Kénitra](2026-12-17_193-FSK-2026_431256.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 17/12/2026 15:00 | C102-2026 | [MOBILIER DE BUREAU](2026-12-17_C102-2026_428072.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 17/12/2026 15:00 | 30-AUKSS-2026 | [Achat de matériel de bureau](2026-12-17_30-AUKSS-2026_430880.md) | AGENCE URBAINE DE KENITRA-SIDI KACEM | MAROC, KENITRA |
 | 17/12/2026 15:00 | SODEP/F/31/2026 | [Acquisition, livraison, installation et mise en service d'un photocopieur multifonction laser couleur et noir et blanc A](2026-12-17_SODEP-F-31-2026_431220.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
+| 17/12/2026 15:00 | 147/ESTS/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU fiche descriptive obligatoire pour chaque article](2026-12-17_147-ESTS-2026_431302.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 17/12/2026 15:30 | 014/2026 | [Achat de mobilier de bureau au profit de la Faculté des Sciences Humaines et Sociales de Safi](2026-12-17_014-2026_431254.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 17/12/2026 15:30 | 12/2026 | [Achat de Mobilier de bureau pour le compte de groupement des collectivités territoriales al atlas à khénifra.](2026-12-17_12-2026_431231.md) | Groupement de communes ATLAS | KHENIFRA |
 | 17/12/2026 15:30 | 013/2026 | [Achat de matériel de bureau pour la Faculté des Sciences Humaines et Sociales de Safi.](2026-12-17_013-2026_431225.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 17/12/2026 15:45 | 166/2026 | [ACHAT DE MOBILIERS DE BUREAU POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-17_166-2026_431393.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 17/12/2026 16:00 | 17/2026 | [Achat d'équipements, d'électroménager et d'articles de signalétique pour le compte du Programme de Valorisation Durable ](2026-12-17_17-2026_431345.md) | DIRECTEUR NATIONAL DU PROGRAMME DE VALORISATION DURABLE DES KSOUR ET KASBAH | RABAT, ERRACHIDIA |
 | 17/12/2026 16:00 | 45/2026/INRH/CSPAA | [Fourniture et installation de TV SMART pour CSPAA-TANGER](2026-12-17_45-2026-INRH-CSPAA_431322.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
+| 17/12/2026 17:00 | BC67/2026/BG | [Achat de matériel de bureau au profit des services de la province de Berkane](2026-12-17_BC67-2026-BG_431475.md) | GOUVERNEUR DE BERKANE | BERKANE |
 | 17/12/2026 18:00 | BC-32/AREP-DOE/2026 | [Achat de mobilier de bureau au profit de l’AREP-DOE](2026-12-17_BC-32-AREP-DOE-2026_431400.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 17/12/2026 18:00 | 10/fsan/26BI | [Achat de Mobilier de bureau pour le Laboratoire LCM2E de la faculté des sciences appliquées de Nador.](2026-12-17_10-fsan-26BI_431312.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 17/12/2026 18:00 | 58/2026/ISPITSRABAT | [Achat de mobilier de bureau au profit de l'ISPITS de Rabat.](2026-12-17_58-2026-ISPITSRABAT_431143.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
+| 17/12/2026 18:05 | 47/INV-FBS/2026 | [Achat de mobilier de bureau au profit siège de la direction provinciale et les établissements scolaire relevant de la di](2026-12-17_47-INV-FBS-2026_431517.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 18/12/2026 09:00 | 23/RABAT/2026 | [Acquisition de matériel de bureau pour les centres relevant de la direction Régionale de l'Entraide Nationale de la régi](2026-12-18_23-RABAT-2026_431036.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 18/12/2026 09:00 | 478/ENA/2026 | [Acquisition de mobilier de bureau pour l'ENA de Meknès](2026-12-18_478-ENA-2026_431278.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 18/12/2026 09:00 | 17/FSJPKS/2026 | [Achat d’un photocopieur au profit de la FSJPKS](2026-12-18_17-FSJPKS-2026_431494.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 18/12/2026 10:00 | 14/CK/2026 | [ACHAT MATERIEL ET MOBILIER DE BUREAU](2026-12-18_14-CK-2026_430944.md) | Collectivité territoriale de KCEIBYA | SIDI SLIMANE |
 | 18/12/2026 10:00 | 77/I2S/2026 | [Acquisition et installation d’armoires fortes blindées pour l'archivage sécurisé de l'Institut des Sciences du Sport de ](2026-12-18_77-I2S-2026_431429.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 10:00 | 83/2026/INRH/SIEGE/CASABLANCA | [Acquisition de mobilier de bureau.](2026-12-18_83-2026-INRH-SIEGE-CASABLANCA_431284.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
@@ -129,6 +135,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 59-2026-CNSSDRO | [Achat de cadres porte-affiches verrouillables pour les affiches de format 50 x 70 cm](2026-12-21_59-2026-CNSSDRO_431454.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 10:00 | 58-2026-CNSSDRO | [Achat, livraison et montage de rayonnages en acier galvanisé à 5 niveaux pour les besoins de la Direction Régionale Orie](2026-12-21_58-2026-CNSSDRO_431444.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 10:00 | 57-2026-CNSSDRO | [Achat de pots en porcelaine ou équivalents pour plantes naturelles pour la Direction Régionale de l’Orient, Oujda, Chouh](2026-12-21_57-2026-CNSSDRO_431420.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD, BERKANE |
+| 21/12/2026 12:00 | 38/2026 | [Achat du mobilier de bureau pour de la commune de Meknes](2026-12-21_38-2026_431479.md) | Commune urbaine de MEKNES | MEKNES |
 | 22/12/2026 14:00 | 54/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_54-2026_431362.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 

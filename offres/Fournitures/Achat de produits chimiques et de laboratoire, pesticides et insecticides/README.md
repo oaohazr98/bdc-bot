@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | BC-251-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-251-ISSS-2026_431061.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 15:30 | BC-250-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-250-ISSS-2026_431023.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 16:00 | 42/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agroindustrie ) au profit de la Cité des Métiers et des compétences (CMC D](2026-12-17_42-2026-CMCDAK_431310.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
+| 17/12/2026 16:25 | 50/2026 | [Achat de fourniture d'entretien et désinfection pour la Cité Universitaire de Settat](2026-12-17_50-2026_431463.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 17/12/2026 16:30 | BC-234-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-17_BC-234-ISSS-2026_425181.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 11:00 | 84/2026/CRRAR | [Achat de produits chimiques, de matières fertilisantes et de produits phytosanitaires pour le Centre Régional de la Rech](2026-12-18_84-2026-CRRAR_426980.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 18/12/2026 14:00 | 116/2026/CHM6M | [L’achat des réactifs au profit du service génétique au Centre de Recherche Clinique relevant du Centre Hospitalo-Univers](2026-12-18_116-2026-CHM6M_430711.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |

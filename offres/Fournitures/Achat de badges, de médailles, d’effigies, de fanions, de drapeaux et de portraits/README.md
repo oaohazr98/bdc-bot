@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 13:00 | 74/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-17_74-2026_429967.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 17/12/2026 13:00 | 24/2026 | [Achat de petit Matériel fongible de décoration et de pavoisement](2026-12-17_24-2026_431173.md) | C.T. de LAKHNAFIF | TAROUDANNT |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
+| 17/12/2026 16:00 | 19/2026/C.S | [ACCHAT DE DRAPEAUX NATIONAL](2026-12-17_19-2026-C-S_431241.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
+| 17/12/2026 17:45 | 28-2026 | [ACHAT DE MATERIELS DU FETES ET DE PAVOISEMENT POUR FESTIVAL SELLAM.](2026-12-17_28-2026_431506.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 22:00 | AAPBCN-18-12/2026-TenteCaidale | [ACQUISITION D UNE TENTE CAIDALE EQUIPEE](2026-12-17_AAPBCN-18-12-2026-TenteCaidale_431339.md) | Commune territorial TLITE | TATA |
 | 18/12/2026 10:30 | 63/ONSSA/DR-RSK/2026 | [Acquisition de portraits officiels de Sa Majesté le Roi Mohammed VI, que Dieu L’assiste, au profit de la Direction Régio](2026-12-18_63-ONSSA-DR-RSK-2026_430906.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |

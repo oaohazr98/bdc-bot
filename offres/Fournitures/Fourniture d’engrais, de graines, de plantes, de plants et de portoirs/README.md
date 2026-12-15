@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,8 +14,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:30 | BC26/2026/CT.ELMENZEL | [Achat d’arbres et de plantes d’ornement.](2026-12-16_BC26-2026-CT-ELMENZEL_430557.md) | Commune urbaine de EL MENZEL | SEFROU |
 | 17/12/2026 12:00 | 62/2026 | [ACHAT D’ARBRES POUR LA VILLES D’AIT BAHA .](2026-12-17_62-2026_430826.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 17/12/2026 12:15 | 43/2026CMC | [Achat de la matière d'œuvre pour la ferme pédagogique destinée à la formation au sein du pôle Agriculture et Agro-indust](2026-12-17_43-2026CMC_428261.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 17/12/2026 14:00 | 80/2026/CMY | [Achat des arbres et arbustes](2026-12-17_80-2026-CMY_431233.md) | Commune urbaine de MOULAY-YACOUB | MOULAY-YACOUB |
 | 17/12/2026 16:00 | OFP/DRSM/CFPSA/BC07/2026 | [Achat de la matière d'œuvre et petit outillage destinés à la formation, pour la filière Aide Jardinier.](2026-12-17_OFP-DRSM-CFPSA-BC07-2026_431350.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 16:00 | 41/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agriculture ) au profit de la Cité des Métiers et des compétences (CMC DAK](2026-12-17_41-2026-CMCDAK_431121.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
+| 17/12/2026 16:30 | 32/2026 | [Achat d’arbre](2026-12-17_32-2026_431447.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 
 ## Clôturés (25)
 

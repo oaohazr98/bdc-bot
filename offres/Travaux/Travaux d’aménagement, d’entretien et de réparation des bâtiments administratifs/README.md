@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (119)
+## ⏳ En cours (126)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 19:30 | 25/2026 | [Travaux d’entretien de réparation et de remise en état des lits de couchage](2026-12-15_25-2026_429774.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 15/12/2026 23:00 | 34CFP/2026 | [Entretien courant et renouvellement de l'éclairage des locaux professionnels et pédagogiques au profit des établissement](2026-12-15_34CFP-2026_427473.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 16/12/2026 10:00 | 31/2026/DRANEF-DT | [Travaux d’entretien et de réparation du bâtiment administratif de la Direction Provinciale de l’Agence Nationale des Eau](2026-12-16_31-2026-DRANEF-DT_427389.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ZAGORA |
 | 16/12/2026 10:00 | 47/2026 | [L’exécution des travaux de ravalement et peinture des façades du siège de l’agence Urbaine d’El Jadida-Sidi Bennour](2026-12-16_47-2026_426695.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
@@ -104,6 +103,9 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | 25/2026 | [Fourniture et pose d’une clôture métallique pour le terrain de football du douar EL BGHOULA, y compris un portail métall](2026-12-17_25-2026_431366.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 16:00 | 21/INDH/2026. | [TRAVAUX D'AMENAGEMENT DE L'ANNEXE DE LA PLATEFORME DES JEUNES D'AOUSSERD A DAKHLA](2026-12-17_21-INDH-2026_431337.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | MAROC |
 | 17/12/2026 16:30 | 44/2026/INRH/CSPAA | [Fourniture et pose de panel LED dans les laboratoires du CSPAA](2026-12-17_44-2026-INRH-CSPAA_431317.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
+| 17/12/2026 16:30 | 77/2026 | [Fourniture et pose des fenêtres en grillage pour les chambres de détenus de la prison locale Tan-Tan.](2026-12-17_77-2026_431462.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
+| 17/12/2026 16:30 | 78/FONC/2026/FSHSK | [Travaux d’entretien, de réhabilitation et d’aménagement de deux blocs sanitaires](2026-12-17_78-FONC-2026-FSHSK_431446.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
+| 17/12/2026 19:10 | 101/2026 | [Travaux d’entretien et réparation du siège de la délégation, centre de santé mhamid 10 et du logement de fonction releva](2026-12-17_101-2026_431522.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 18/12/2026 09:30 | 25/2026 | [travaux de restauration et réhabilitation de divers ksour a la commune d'aoufous](2026-12-18_25-2026_430564.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
 | 18/12/2026 10:00 | 103/FST/2026 | [Travaux d’aménagement d’une buvette au profit des fonctionnaires de la FSTM (La visite des lieux est obligatoire sous pe](2026-12-18_103-FST-2026_430843.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 18/12/2026 10:00 | 113/2026/CHM6M | [la réalisation des travaux de fourniture et pose des stores au niveau des locaux de la Direction du Centre Hospitalo-Uni](2026-12-18_113-2026-CHM6M_431115.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
@@ -112,13 +114,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 110/2026/CHM6M | [Travaux de mise à niveau des locaux sanitaires au niveau du bâtiment chirurgical de l'hôpital Ibn Tofail relevant du Cen](2026-12-18_110-2026-CHM6M_431015.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 10:00 | 85/2026 | [Travaux d’aménagement d’un mur sécurisée au cours de promenades au sein de la maison centrale moul bergui.](2026-12-18_85-2026_420247.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
 | 18/12/2026 11:00 | 23/2026 | [Travaux d’aménagement du Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – Khénifra.](2026-12-18_23-2026_431445.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 18/12/2026 11:00 | 13INV/2026 | [Aménagement des salles pour la FMPDF](2026-12-18_13INV-2026_431499.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 18/12/2026 11:30 | 257/2026 | [Travaux de traitement de la toiture du musée National de la Parure, les Oudayas à Rabat](2026-12-18_257-2026_429979.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 18/12/2026 12:00 | 31/2026 | [FOURNITURE ET POSE DE RIDEAUX ET STORES AU SIEGE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE.](2026-12-18_31-2026_430212.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 18/12/2026 12:00 | RMS/03/2026 | [Fourniture, installation et mise en services des climatiseurs, ventilateurs extracteurs, extincteurs et des cameras de s](2026-12-18_RMS-03-2026_429968.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION MARRAKECH SAFI | MARRAKECH, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 18/12/2026 12:00 | 11/RDOE/2026 | [TRAVAUX DE DÉMOLITION RELATIFS AU PROJET DE REAMENAGEMENT DU CENTRE SOCIAL OUM TOUNSSI A DAKHLA](2026-12-18_11-RDOE-2026_431416.md) | REGION de OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 18/12/2026 12:00 | 44/2026 | [FOURNITURE ET POSE DE MATERIAUX DE SEPARATION ENTRE LES BUREAU D'UNE SALLE ADMINISTRATIVE](2026-12-18_44-2026_431204.md) | Commune BNI OUAL | SIDI KACEM |
+| 18/12/2026 12:00 | 05/2026 | [TRAVAUX D'AMÉNAGEMENT DE MUR DE CLÔTURE À L'ÉCOLE LAHOUASKA RELEVANT DE LA COMMUNE BNI TSIRISS – PROVINCE DE SIDI BENNOU](2026-12-18_05-2026_431313.md) | Commune rurale de BNI TSIRISS | SIDI BENNOUR |
+| 18/12/2026 12:30 | 35/2026 | [TRAVAUX D'AMENAGEMENT DE L’INTERNAT DU COLLEGE MOHAMED CHEIKH RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON](2026-12-18_35-2026_431501.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
+| 18/12/2026 12:45 | 36/2026 | [TRAVAUX D'AMENAGEMENT DE DE L’ANNEXE DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON.](2026-12-18_36-2026_431505.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 18/12/2026 13:00 | 29/2026/CFPITR | [Entretien et Réparation des portes bois bâtiment du centre ISTA RA relevant au complexe de formation Professionnelle Ind](2026-12-18_29-2026-CFPITR_431404.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET DE TRANSPORT ROUTIER TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 15:00 | 25/2026/DRCA-SM | [Travaux d’aménagement et de réhabilitation des bâtiments administratifs des Centres du Conseil Agricole, relevant de la ](2026-12-18_25-2026-DRCA-SM_430832.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DU SOUSS MASSA | TIZNIT, TATA |
+| 18/12/2026 15:00 | 21/2026/ABHM | [Entretien et aménagement des bâtiments administratifs de l'agence du bassin hydraulique de la Moulouya.](2026-12-18_21-2026-ABHM_431449.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 18/12/2026 16:00 | 29/2026 | [Entretien et réparation des immeubles au profit du logement de fonction de l’ISMV Derb Ghallef. Les travaux concernent l](2026-12-18_29-2026_430876.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 21/12/2026 10:00 | 16/2026 | [Prestation complète, d'entretien et maintenance préventive et curative des 2 ascenseurs,pièces et main d'oeuvre de l'ann](2026-12-21_16-2026_431328.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 21/12/2026 12:00 | 10/BF/2026 | [Travaux de Plomberie, de Quincaillerie et d’Électricité au niveau du siège de la CARRSK à Kénitra et de ses annexes à Ra](2026-12-21_10-BF-2026_430404.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | RABAT, KENITRA, SIDI KACEM |
@@ -126,10 +133,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 53/2026 | [Fourniture et installation de séparations en aluminium Marrakech : Dans le cadre de l’aménagement et de l’organisation d](2026-12-22_53-2026_431088.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (310)
+## Clôturés (311)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 19:30 | 25/2026 | [Travaux d’entretien de réparation et de remise en état des lits de couchage](2026-12-15_25-2026_429774.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 15/12/2026 18:00 | 45/2026 | [Travaux de clôture des cimetières aux douars suivants AOULLASSEN - ICHOUKEN ETTIGHSSAIEN (JAMOUNEN) à la commune d’Iouna](2026-12-15_45-2026_429757.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 15/12/2026 17:40 | 76/2026 | [Fourniture et installation de fenêtres en aluminium et de portes métalliques au profit de la Maison des Jeunes de Bouzni](2026-12-15_76-2026_429762.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 15/12/2026 17:15 | 219/2026 | [Travaux et fournitures de peinture pour des locaux pédagogiques de la FST Tanger.](2026-12-15_219-2026_429482.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
@@ -229,4 +237,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 150/2026 | [FOURNITURE ET POSE DES CLIMATISEURES AU SIEGE DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-14_150-2026_428508.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 12:00 | 149/2026 | [FOURNITURE ET POSE DES CLIMATISEURES AU SIEGE DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_149-2026_428491.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 12:00 | 41/2026 | [Travaux d'entretien des maisons des jeunes relevant de la Direction Régionale du Département de la Jeunesse de Casablanc](2026-12-14_41-2026_428304.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 14/12/2026 12:00 | 37/2026/DRSPS | [TRAVAUX D’ENTRETIEN ET DE RÉPARATION DES LOGEMENTS DE FONCTION RELEVANT DE LA DÉLÉGATION DE LA SANTÉ DE BÉNI MELLAL, SIT](2026-12-14_37-2026-DRSPS_428296.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |

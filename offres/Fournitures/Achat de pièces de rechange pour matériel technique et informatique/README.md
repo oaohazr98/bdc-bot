@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,10 +21,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | PMP-TG-71/2026 | ❌ [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-71-2026_430765.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 19:50 | PMP-TG-72/2026 | [Achat complémentaire de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-72-2026_430789.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 13:00 | 8/FNC/2026 | [Achat de Fourniture Informatique pour le laboratoire 2GBEI](2026-12-17_8-FNC-2026_431070.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 17/12/2026 14:00 | 24/2026/COG | [Fournitures pour matériel technique et informatique](2026-12-17_24-2026-COG_431113.md) | COMMUNE OULED GNAOU | BENI MELLAL |
 | 17/12/2026 15:00 | 35/2026 | [Acquisition du Matériel Informatique.](2026-12-17_35-2026_431261.md) | COMMUNE DE FEZOUANE | BERKANE |
 | 17/12/2026 15:20 | 26/2026 | [Achat des fournitures informatiques relevant du District Sanitaire Casa-Anfa.](2026-12-17_26-2026_431306.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 17/12/2026 15:30 | 62FC/2026 | [Achat de fourniture informatique](2026-12-17_62FC-2026_431352.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 17/12/2026 18:30 | OFPT/DRFM/CFPALADARISSA/N08/2026 | [Achat de pièces de rechange pour matériel technique et informatique destinées à la formation au profit du Complexe de Fo](2026-12-17_OFPT-DRFM-CFPALADARISSA-N08-2026_431487.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AL ADARISSA FES | FES |
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
+| 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
+| 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 
 ## Clôturés (51)
 

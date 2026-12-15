@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:30 | 22/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune RDA](2026-12-18_22-2026_431165.md) | Province de BENSLIMANE | BENSLIMANE |
 | 18/12/2026 10:30 | 21/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune Oul](2026-12-18_21-2026_431130.md) | Province de BENSLIMANE | BENSLIMANE |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
 ## Clôturés (15)
 

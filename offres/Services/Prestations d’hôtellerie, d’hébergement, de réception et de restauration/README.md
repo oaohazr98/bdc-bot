@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (87)
+## ⏳ En cours (89)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 19:30 | 17/2026 | [Réalisation d’une prestation de buffet à l’occasion de la cérémonie de clôture des programmes de formation ASSASS et d’a](2026-12-15_17-2026_429326.md) | DIRECTEUR PROVINCIAL DE JEUNNES ET SPORT PROVINCE DE MEDIAQ FNIDEQ | MDIQ-FNIDEQ |
-| 15/12/2026 20:50 | 123-2026-BG | [FRAIS DE RECEPTION POUR L’ORGANISATION DE SESSIONS DE FORMATION CONTINUE AU PROFIT DU PERSONNEL DE LA PROVINCE DE CHEFCH](2026-12-15_123-2026-BG_429790.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 15/12/2026 21:20 | 26/2026 | [Prestation de réception et de restauration des participants aux séminaires et réunions de coordination, au profit du per](2026-12-15_26-2026_429792.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 16/12/2026 10:00 | 141/2026/FSO | [Réservation de chambres singles pour la Faculté des Sciences d'Oujda](2026-12-16_141-2026-FSO_428061.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 11bis/2026/CT/Ti | [Accueil, hébergement et restauration pour la CT Tiffert n'Ait Hamza.](2026-12-16_11bis-2026-CT-Ti_429722.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 16/12/2026 11:00 | 25/2026 | [Restauration et réception à la commune de Bitit .](2026-12-16_25-2026_427268.md) | Commune rurale de BITIT | EL-HAJEB |
@@ -77,7 +74,10 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 14:00 | 43/2026 | [frais de restauration et de réception au profit de la commune de Ras tabouda, province de séfrou.](2026-12-17_43-2026_431219.md) | COMMUNE RAS TABOUDA | SEFROU |
 | 17/12/2026 14:00 | 09/12/FNC/2026 | [Frais de restauration au profit des invités de Colloque « Le Maroc à travers les images et les cartes » organisé par l’é](2026-12-17_09-12-FNC-2026_431114.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 14:00 | 18/2026 | [Frais de restauration et de réception](2026-12-17_18-2026_430989.md) | Commune rurale de OULMES | KHEMISSET |
+| 17/12/2026 14:00 | 70/LAB/2026 | [Prestation de restauration pour le colloque du 19/12/2026](2026-12-17_70-LAB-2026_431187.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
+| 17/12/2026 14:00 | 10/12/FNC/2026 | [Frais de réception au profit des invités de Colloque « Le Maroc à travers les images et les cartes » organisé par l’équi](2026-12-17_10-12-FNC-2026_431119.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 14:30 | 11/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIT DU GROUPEMENT ASSAHEL](2026-12-17_11-2026_430751.md) | GROUPEMENT DES COMMUNE LOCALS ASSAHEL | CHEFCHAOUEN |
+| 17/12/2026 14:30 | 251-2026FMPDO | [Pause-café à l’occasion d’un séminaire de formation continue en "Pédagogie médicale".](2026-12-17_251-2026FMPDO_431294.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
 | 17/12/2026 15:00 | 19/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DU CONSEIL DE LA REGION DE L’ORIENTAL.](2026-12-17_19-2026_430847.md) | REGION de ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 15:00 | 19/2026/DRLD | [Organisation de la cérémonie d’inauguration de la piste d’examen Pratique de permis de conduire à Dakhla.](2026-12-17_19-2026-DRLD_431213.md) | LA DIRECTION REGIONALE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE DE LA REGION LAAYOUNE SAKIA ELHAMRA ET DAKHLA OUAD EDDAHAB | MAROC, DAKHLA |
 | 17/12/2026 15:00 | 12/2026 | [PRESTATION DE RECEPTION ET DE RESTAURATION A LA COMMUNE DE SIDI YAHIA ZAERS](2026-12-17_12-2026_431083.md) | Commune de SIDI YAHYA ZAER | SKHIRATE-TEMARA |
@@ -88,16 +88,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | BC79/ESTBM/26 | [Prestation de restauration au compte d'ESTBM](2026-12-17_BC79-ESTBM-26_426320.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 17/12/2026 16:20 | 17/2025 | [prestation de restauration et de réception pause café et déjeuner (selon la demande de l'administration) au profit du pe](2026-12-17_17-2025_431450.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 17/12/2026 16:30 | 06/2026 | [Prestation de restauration au profit Des surveillants d’examen au titre d’une journée d’examen du district sanitaire Ain](2026-12-17_06-2026_431441.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 17/12/2026 18:00 | 29/2026/AREPO | [Réception et restauration au profit de l’Agence Régionale d’Exécution des Projets de l’Oriental.](2026-12-17_29-2026-AREPO_431208.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE L'ORIENTAL | OUJDA-ANGAD |
+| 18/12/2026 10:00 | 70/2026/AUTTT | [Organisation d’une Rencontre du personnel de l’Agence urbaine de Taroudannt -Tiznit-Tata](2026-12-18_70-2026-AUTTT_431518.md) | AGENCE URBAINE DE TAROUDANNT | AGADIR IDA OU TANANE |
 | 18/12/2026 12:00 | 38/2026 | [frais de restauration](2026-12-18_38-2026_431451.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
 | 18/12/2026 12:00 | 36/2026 | [FRAIS D'HEBERGEMENT, DE RESTAURATION ET DE RECEPTION POUR LE COMPTE DE LA COMMUNE MOULAY BOUAZZA](2026-12-18_36-2026_431275.md) | Commune de MOULAY BOUAZZA | KHENIFRA |
 | 18/12/2026 12:00 | 12/2026 | [Location de salle de formation et restauration des bénéficiaires du programme de formation objet de la convention de par](2026-12-18_12-2026_431229.md) | Commune urbaine de MECHOUAR-KESBA | MARRAKECH |
 | 19/12/2026 12:00 | FEG89/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat](2026-12-19_FEG89-2026_430027.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 
-## Clôturés (200)
+## Clôturés (203)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 21:20 | 26/2026 | [Prestation de réception et de restauration des participants aux séminaires et réunions de coordination, au profit du per](2026-12-15_26-2026_429792.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
+| 15/12/2026 20:50 | 123-2026-BG | [FRAIS DE RECEPTION POUR L’ORGANISATION DE SESSIONS DE FORMATION CONTINUE AU PROFIT DU PERSONNEL DE LA PROVINCE DE CHEFCH](2026-12-15_123-2026-BG_429790.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
+| 15/12/2026 19:30 | 17/2026 | [Réalisation d’une prestation de buffet à l’occasion de la cérémonie de clôture des programmes de formation ASSASS et d’a](2026-12-15_17-2026_429326.md) | DIRECTEUR PROVINCIAL DE JEUNNES ET SPORT PROVINCE DE MEDIAQ FNIDEQ | MDIQ-FNIDEQ |
 | 15/12/2026 17:00 | 99/FSTM/2026 | [Restauration dans le cadre de l’organisation de séminaires dans le cadre du Projet STELLAR (VLIR-UOS)](2026-12-15_99-FSTM-2026_429730.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 15/12/2026 15:30 | BC.NU.15.NKOB.2026 | [PRESTATIONS HÉBERGEMENT, RESTAURATION ET DE RÉCEPTION](2026-12-15_BC-NU-15-NKOB-2026_429716.md) | Commune rurale de N'KOB | ZAGORA |
 | 15/12/2026 15:00 | BC24/2026 | [L’équipe de préparation des repas des élèves de l'IMT](2026-12-15_BC24-2026_429717.md) | INSTITUT DES MINES DE TOUSSIT | OUJDA-ANGAD |
@@ -195,6 +200,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:45 | BC/42/2026 | [Hébergement et restauration au profit des invités à l'occasion de le 6 ème édition de festival du théâtre amazigh à la c](2026-12-14_BC-42-2026_428814.md) | COMMUNE DE TINGHIR | TINGHIR |
 | 14/12/2026 09:30 | 31/2026 | [Réception des participants aux différentes cérémonies organisées par La Direction Provinciale de l’Equipement, du Transp](2026-12-14_31-2026_426649.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
 | 14/12/2026 09:30 | 139/FONC/2026 | [Restauration au profit de la commission des PES pour le mardi 15 décembre 2026](2026-12-14_139-FONC-2026_427261.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
-| 14/12/2026 09:30 | 138/HB/2026 | [Pause café pour le 20/12/2026](2026-12-14_138-HB-2026_426999.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
-| 14/12/2026 09:15 | 49/2026 | [Organisation et animation d’un évènement journée technique de la DPETL de Larache](2026-12-14_49-2026_428471.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU LOGISTIQUE DE LARACHE | LARACHE |
-| 14/12/2026 09:00 | 108/26 | [Réservation d’hébergement hôtelier dans un hôtel 5 Etoiles au profit des invités de la rencontre d’échange et de suivi o](2026-12-14_108-26_427945.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |

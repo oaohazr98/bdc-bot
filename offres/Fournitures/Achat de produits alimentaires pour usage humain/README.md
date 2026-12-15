@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | 06MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-17_06MOPLLOUDAYA-BF-2026_431093.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 17/12/2026 15:30 | 37CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-17_37CFP-2026_431195.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 16:10 | 27/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR ACCUEIL DE DIVERS INVITES DANS LA PROVINCE.](2026-12-17_27-2026-BG_431421.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
+| 17/12/2026 17:00 | QF04-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-17_QF04-2026_421339.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 18/12/2026 10:00 | CFAZ21/2026 | [Achat de Matiere d'Oeuvre déstinée à la formation des filières de la restauration relevant de l'ISTHT EL HAOUZIA OFPPT /](2026-12-18_CFAZ21-2026_431301.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 
 ## Clôturés (48)
