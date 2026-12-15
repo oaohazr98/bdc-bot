@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | CFAZ20/2026 | [Travaux de Maintenance et de réparation des équipements de l'établissement ISTHT EL HAOUZIA relevant de OFPPT / CFP AZEM](2026-12-16_CFAZ20-2026_426774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 16/12/2026 19:00 | 71/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-16_71-2026-TDL_430692.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 17/12/2026 09:00 | 48/DRANEF.O/2026 | [Entretien et réparation du matériel de bureau de la Direction Régionale de l'ANEF de l'Oriental siège et des Directions ](2026-12-17_48-DRANEF-O-2026_429734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 17/12/2026 10:00 | 51/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-17_51-2026-DR4-ONSSA_425541.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
+| 17/12/2026 10:00 | 50/2026/DR4/ONSSA | [Achat de service de Maintenance et réparation d'autres matériels](2026-12-17_50-2026-DR4-ONSSA_424616.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 17/12/2026 14:00 | 100/2026/DRANEF-FM | [Entretien et réparation de matériel de bureau relevant la Direction Régionale de l’Agence Nationale des Eaux et Forêts d](2026-12-17_100-2026-DRANEF-FM_428105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |

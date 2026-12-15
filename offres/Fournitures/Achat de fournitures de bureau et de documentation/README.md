@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (104)
+## ⏳ En cours (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 08:30 | BC-FC-10-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-10-ISSS-2026_429428.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 15/12/2026 08:30 | BC-FC-08-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-08-ISSS-2026_429415.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 15/12/2026 08:30 | BC-FC-07-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-07-ISSS-2026_429413.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 15/12/2026 09:00 | 252/2026 | [Achat et livraison des fournitures de bureau aux musées relevant de la FNM](2026-12-15_252-2026_425583.md) | FONDATION NATIONALE DES MUSEES | RABAT, CASABLANCA, MARRAKECH, SAFI, AGADIR IDA OU TANANE |
-| 15/12/2026 09:00 | 29/2026 | [Achat de fourniture de bureau pour la direction provinciale de la jeunesse BERRECHID](2026-12-15_29-2026_429578.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
-| 15/12/2026 09:00 | 32/2026 | [achat de fourniture de bureau pour la direction provinciale de la jeunesse BERRECHID](2026-12-15_32-2026_429613.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 10:00 | 60/2026 | [Achat de fourniture de bureau](2026-12-15_60-2026_428300.md) | SECRETARIAT GENERAL DU GOUVERNEMENT | RABAT |
 | 15/12/2026 10:00 | 55/2026 | [Achat de fournitures de bureau destinés au développement du programme de la formation par apprentissage](2026-12-15_55-2026_429402.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 15/12/2026 10:00 | 38/2026 | [Fourniture de bureau](2026-12-15_38-2026_429562.md) | C.T AIT MAKHLOUF C.T AIT MAKHLOUF C.T AIT MAKHLOUF C.T AIT MAKHLOUF C.T AIT MAKHLOUF | TAROUDANNT |
@@ -58,6 +52,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:45 | 85/2026 | [Achat de fourniture de bureau, papeterie et imprimés pour le compte de la Province d’Asse-Zag (INDH) .](2026-12-16_85-2026_430030.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 16/12/2026 12:55 | DRETLTTA/EE/30/2026 | [ACHAT D'AGENDAS ET DE BLOCS EPHEMERIDES POUR LE PERSONNEL DE LA DRETL TTA](2026-12-16_DRETLTTA-EE-30-2026_430181.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER TETOUAN -AL HOCEIMA | TANGER-ASSILAH |
 | 16/12/2026 13:00 | 55/2026 | [Achat de fourniture de bureau pour le fonctionnement des services de la Direction Régionale de l’Equipement du Transport](2026-12-16_55-2026_430041.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
+| 16/12/2026 13:00 | 04/2026 | [achat de fourniture de bureau](2026-12-16_04-2026_430095.md) | Commune MIKKES | MOULAY-YACOUB |
 | 16/12/2026 13:20 | 73-DPJ-R-2026 | [Achat de fourniture de bureau pour le compte de la circonscription judiciaire de rabat](2026-12-16_73-DPJ-R-2026_430230.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE RABAT | RABAT, SALE, SKHIRATE-TEMARA, KHEMISSET |
 | 16/12/2026 13:30 | 45/2026/DRCTTH | [ACHAT DE FOURNITURE DE BUREAU AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE REGION DE TANGER TETOUAN AL HOCEIMA](2026-12-16_45-2026-DRCTTH_430243.md) | DIRECTEUR REGIONAL DE LA CULTURE TANGER-TETOUAN-AL HOCEIMA | TANGER-ASSILAH |
 | 16/12/2026 13:30 | 20/2026/INDH | [ACHAT DE FOURNITURES DE BUREAU DESTINES AUX SERVICES DE L'ACTION SOCIALE DE LA PROVINCE D'IFRANE.](2026-12-16_20-2026-INDH_430203.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
@@ -90,13 +85,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | 32/2026/ANRUR | [Achat de fournitures de bureau au profit de l’ANRUR.](2026-12-16_32-2026-ANRUR_430381.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 16/12/2026 18:30 | 22/DPAS/2026 | [Achat de fournitures bureau au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-16_22-DPAS-2026_430749.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 16/12/2026 19:05 | N.36/DRDE/CASA/2026 | [Achat de fournitures de bureau pour le compte de la Direction Régionale des Domaines de l’Etat de Casablanca](2026-12-16_N-36-DRDE-CASA-2026_430773.md) | DIRECTEUR REGIONAL DES DOMAINES A CASA ANFA | CASABLANCA |
+| 16/12/2026 22:30 | 12-2026 | [Achat de fournitures de bureau pour les besoins du Service de la Formation Professionnelle de Tétouan](2026-12-16_12-2026_430823.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 17/12/2026 09:00 | 38/2026 | [ACQUISITION DE TAMPONS METALLIQUES POUR L’ESTAMPILLAGE SANITAIRE DES VIANDES, ET CACHETS BOITIERS, POUR LA COMMUNE DE MA](2026-12-17_38-2026_430505.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
 | 17/12/2026 09:00 | 61/2026 | [Achat des fournitures de papeterie destinées au centre provincial d’examens, aux services administratifs à la formation ](2026-12-17_61-2026_430427.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
 | 17/12/2026 09:00 | 04CRES/2026 | [Achat de fournitures de bureau au profit du CRE Ain Ali Moumen Settat.](2026-12-17_04CRES-2026_429999.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 09:00 | 25/MEZ/2026 | [ACHAT ET LIVRAISON DE FOURNITURES DE BUREAU AU PROFIL DE LA COMMUNE DE MEZGUITA - PROVINCE DE ZAGORA.](2026-12-17_25-MEZ-2026_430689.md) | Commune rurale de MEZGUITA | ZAGORA |
+| 17/12/2026 09:00 | 26/LQIT/2026 | [Achat de fournitures de bureau, de reprographie, informatiques et audio-visuelles du Lycée Qualifiant Ibn Taymia de Marr](2026-12-17_26-LQIT-2026_429808.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 17/12/2026 10:00 | 05/BC/ANEPCO/FONC/2026 | [FOURNITURE DE BUREAU POUR LE COMPTE DE LA DIRECTION RÉGIONALE DE L’AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OU](2026-12-17_05-BC-ANEPCO-FONC-2026_430474.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OUEST | CASABLANCA |
 | 17/12/2026 10:00 | 19/2026 | [Achat de fourniture de bureau pour la commune de Tanant](2026-12-17_19-2026_430411.md) | Commune rurale de TANANT | AZILAL |
 | 17/12/2026 10:00 | 01/2026 | [Achat de Fournitures de bureau](2026-12-17_01-2026_430244.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DEVELOPPEMENT | AL HOCEIMA |
+| 17/12/2026 10:00 | 18/BC-SMH/2026 | [Achat de fourniture de bureau.](2026-12-17_18-BC-SMH-2026_430560.md) | C.T. de SIDI MOUSSA LHAMRI | TAROUDANNT |
 | 17/12/2026 10:30 | 40/2026 | [Fournitures de bureau](2026-12-17_40-2026_430573.md) | Commune rurale de AIT BLAL | AZILAL |
 | 17/12/2026 11:00 | 25/2026 | [fourniture de bureau.](2026-12-17_25-2026_428160.md) | COMMUNE TAINASTE | TAZA |
 | 17/12/2026 11:00 | 28/2026 | [Achat de Fourniture de bureau à la commune de Bitit .](2026-12-17_28-2026_427467.md) | Commune rurale de BITIT | EL-HAJEB |
@@ -111,10 +109,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:30 | 12/2026 | [Achat de fourniture de bureau et produit d’impression](2026-12-18_12-2026_430315.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 18/12/2026 12:00 | 06-2026/PL | [Achat de fournitures bureautiques destinées au PRD Berrechid, au titre de l’année de formation 2026-2027](2026-12-18_06-2026-PL_430351.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
 
-## Clôturés (240)
+## Clôturés (246)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 252/2026 | [Achat et livraison des fournitures de bureau aux musées relevant de la FNM](2026-12-15_252-2026_425583.md) | FONDATION NATIONALE DES MUSEES | RABAT, CASABLANCA, MARRAKECH, SAFI, AGADIR IDA OU TANANE |
+| 15/12/2026 09:00 | 29/2026 | [Achat de fourniture de bureau pour la direction provinciale de la jeunesse BERRECHID](2026-12-15_29-2026_429578.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
+| 15/12/2026 09:00 | 32/2026 | [achat de fourniture de bureau pour la direction provinciale de la jeunesse BERRECHID](2026-12-15_32-2026_429613.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
+| 15/12/2026 08:30 | BC-FC-10-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-10-ISSS-2026_429428.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 15/12/2026 08:30 | BC-FC-08-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-08-ISSS-2026_429415.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 15/12/2026 08:30 | BC-FC-07-ISSS-2026 | [Achat de fourniture de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-07-ISSS-2026_429413.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 16:30 | 95/2026/CRRATNG | [Fournitures et accessoires informatiques pour le CRRA de Tanger](2026-12-14_95-2026-CRRATNG_427464.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 16:25 | BCE/GEP/82/2026 | [Fourniture de Bureau pour le fonctionnement de la DPETL de Marrakech (2ème tranche).](2026-12-14_BCE-GEP-82-2026_429466.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:00 | 01/2026 | [Achat de fournitures de bureau pour ANAPEC Région Rabat-Salé-Kénitra](2026-12-14_01-2026_426602.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE RABAT SALE KENITRA | RABAT |
@@ -209,9 +213,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 13/2026 | [: ACHAT DE FOURNITURE DE BUREAU POUR LES BESOINS DE LA COMMUNE D'AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_13-2026_427431.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 14/12/2026 10:00 | 52/BC/2026 | [ACHAT DE RAMES DE PAPIER A3 AU PROFIT DU CENTRE PROVINCIAL DES EXAMENS DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA R](2026-12-14_52-BC-2026_426785.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 14/12/2026 10:00 | 19/2026 | [ACHAT DE FOURNITURE DE BUREAUX.](2026-12-14_19-2026_428355.md) | Commune rurale de AIT HARZ ALLAH | MAROC, EL-HAJEB |
-| 14/12/2026 10:00 | 43/2026 | [ACHAT FOURNITURE DE BUREAU](2026-12-14_43-2026_428513.md) | Commune rurale de SIDI EL RHANDOUR | MAROC, KHEMISSET |
-| 14/12/2026 10:00 | 5/CTE/2026 | [Achat et fourniture de bureau au profit de la commune de Toudgha Essoufla Province de Tinghir.](2026-12-14_5-CTE-2026_427929.md) | Commune rurale de TOUDGHA EL SOUFLA | TINGHIR |
-| 14/12/2026 10:00 | 41-bc-2026 | [Achat de Fourniture de Bureau](2026-12-14_41-bc-2026_426146.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
-| 14/12/2026 10:00 | 69/2026 | [Achat de fournitures de bureau pour divers services relevant à la délégation provinciale de la santé et de la protection](2026-12-14_69-2026_429090.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE DE TANTAN | TAN-TAN |
-| 14/12/2026 10:00 | 24/2026/CEK/BC | [ACHAT D’ESTAMPILLES POUR L’IDENTIFICATION DES VIANDES.](2026-12-14_24-2026-CEK-BC_428133.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
-| 14/12/2026 09:30 | BER/23/2026 | [Achat de Fourniture de Bureau pour la DPETLE de Berkane.](2026-12-14_BER-23-2026_428577.md) | DIRECTION PROVINCIALE DE L'ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE BERKANE | BERKANE |

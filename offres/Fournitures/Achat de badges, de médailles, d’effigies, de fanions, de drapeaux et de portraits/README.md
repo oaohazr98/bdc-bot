@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 22:00 | 48/CRO-DOE/2026 | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit du des Conseils des Oulémas de la région D](2026-12-14_48-CRO-DOE-2026_429572.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
-| 14/12/2026 22:00 | 47/CRO-DOE/2026 | [Achat des prix destinés aux gagnants du concours « جائزة الإبداع في الثوابت الدينية والسيرة النبوية »au profit du consei](2026-12-14_47-CRO-DOE-2026_429571.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 15/12/2026 11:00 | 13/2026 | [achat de petit matériel fongible de décoration et de pavoisement pour l'année 2026](2026-12-15_13-2026_428122.md) | Commune OUED NAANAA | SETTAT |
 | 15/12/2026 11:30 | 754/CAL/2026 | [achat de matériel fongible de décoration et de pavoisement](2026-12-15_754-CAL-2026_428951.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 12:00 | 17/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-15_17-2026_426965.md) | Commune rurale de MELAAB | ERRACHIDIA |
@@ -31,10 +29,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (47)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 22:00 | 48/CRO-DOE/2026 | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit du des Conseils des Oulémas de la région D](2026-12-14_48-CRO-DOE-2026_429572.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 22:00 | 47/CRO-DOE/2026 | [Achat des prix destinés aux gagnants du concours « جائزة الإبداع في الثوابت الدينية والسيرة النبوية »au profit du consei](2026-12-14_47-CRO-DOE-2026_429571.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:45 | 88/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-14_88-2026_429497.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:00 | 24/2026 | [Achat de prix et récompenses](2026-12-14_24-2026_429427.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 14/12/2026 15:00 | 37/2026 | [Achat des drapeaux Nationaux pour La Faculté d’Economie et de Gestion de Béni Mellall](2026-12-14_37-2026_427606.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |

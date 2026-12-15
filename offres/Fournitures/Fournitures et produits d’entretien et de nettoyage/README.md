@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:00 | 12/2026 | [Achat de produits de nettoyage destinés à de la direction provinciale de la Jeunesse de Sidi Bennour](2026-12-15_12-2026_429442.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SIDI BENNOUR | SIDI BENNOUR |
 | 15/12/2026 10:00 | 30/2026 | [Achat de produits d’entretien ménagers de la commune de Ben Khlil](2026-12-15_30-2026_425696.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 15/12/2026 10:00 | 51/2026/EXP | [ACHATS DE MATIERES ET FOURNITURES D'HYGIENE ET DE SANTE DESTINEES AUX ETABLISSEMENTS DE L’ENSEIGNEMENT PRIMAIRES ET COLL](2026-12-15_51-2026-EXP_426969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
 | 15/12/2026 10:00 | 54/2026 | [Entretien Courant de Cimetière ERRATAHA à la Commune d’Azrou](2026-12-15_54-2026_428939.md) | Commune urbaine de AZROU | IFRANE |
@@ -45,16 +44,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 17/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-17_17-2026-DRANEF-GON_429922.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 17/12/2026 09:00 | 47/DRANEF.O/2026 | [Achat de détergents et produits de nettoyage pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_47-DRANEF-O-2026_429565.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 09:00 | 18/2026 | [Achat de produit d hygiène au profit des internes des Etablissements scolaires relevant de la direction provinciale de k](2026-12-17_18-2026_428481.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
+| 17/12/2026 09:00 | 25/LQIT/2026 | [Achat de produits d'hygiène et de désinfection du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-17_25-LQIT-2026_430801.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
+| 17/12/2026 09:00 | 33CT.SB/2026 | [Achat de produits d'entretien et nettoyage au profit de la CT Sidi Bourja pour 2026](2026-12-17_33CT-SB-2026_430707.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
 | 17/12/2026 11:00 | 58/2026 | [Achat de produits de nettoyage destinés à la direction régionale du Ministère délégué auprès du Ministère de la jeunesse](2026-12-17_58-2026_430569.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 17/12/2026 11:30 | 26/2026 | [Achat des produits et outils désinfectants à la commune de Tainaste](2026-12-17_26-2026_430355.md) | COMMUNE TAINASTE | TAZA |
 | 17/12/2026 12:00 | 44.2026 | [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-17_44-2026_430175.md) | Commune de TANGARFA | SIDI IFNI |
+| 17/12/2026 12:00 | 11/2026/CPN | [Achat de produits désinfectants pour le nettoyage des locaux de l'administration](2026-12-17_11-2026-CPN_429521.md) | Province de NADOR | MAROC, NADOR |
 
-## Clôturés (115)
+## Clôturés (116)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 12/2026 | [Achat de produits de nettoyage destinés à de la direction provinciale de la Jeunesse de Sidi Bennour](2026-12-15_12-2026_429442.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SIDI BENNOUR | SIDI BENNOUR |
 | 14/12/2026 21:20 | 28/2026 | [Achat des produits nettoyage pour le foyer féminin BERRECHID relevant de la direction provinciale de la jeunesse de la c](2026-12-14_28-2026_429566.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 14/12/2026 21:10 | 08/2026 | [Achat de produits de nettoyage et d’entretien pour le compte du Service de la Formation Professionnelle de Tétouan](2026-12-14_08-2026_429561.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 14/12/2026 18:00 | 45/2026 | [ACHAT DE PRODUITS DE NETTOYAGE](2026-12-14_45-2026_429393.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
@@ -154,4 +157,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:10 | 37/PT/BG/2026 | [Achat de produits de nettoyage pour l’entretien des postes de commandement à la province de Tan-Tan](2026-12-11_37-PT-BG-2026_426185.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
 | 11/12/2026 15:10 | 43/CUC/2026 | [Achat de détergents et produits de nettoyage](2026-12-11_43-CUC-2026_425946.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 11/12/2026 15:00 | 01-26-BF-MO-PN-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-MO-PN-CMC_425238.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 11/12/2026 14:45 | 36/2026/ITA-MBK | [ACHAT DE PRODUITS D'ENTRETIEN ET D'HYGIENE](2026-12-11_36-2026-ITA-MBK_425848.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:00 | 22/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation professionnelle indus](2026-12-15_22-2026_428056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
-| 15/12/2026 09:00 | 30/2026 | [ACHAT DE MACHINE A LAVER POUR LE FOYER FEMININ BERRCHIDE RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE BERRCHID](2026-12-15_30-2026_429587.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 09:30 | 16/2026/ITAT/BC | [Achat de matériel pour l'internat de l'ITA de Tiflet](2026-12-15_16-2026-ITAT-BC_424610.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 15/12/2026 10:00 | 40/2026/ITA-MBK | [ACHAT DE MATERIEL DE CUISINE](2026-12-15_40-2026-ITA-MBK_429534.md) | INSTITUT TECHNIQUE AGRIGOLE DE MACHRAA BELKSIRI | SIDI KACEM |
 | 15/12/2026 10:00 | 24/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-15_24-2026_429530.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
@@ -41,12 +39,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 41/2026 | [Achat d’articles de sport pour la FEG USMS.](2026-12-16_41-2026_430298.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 16/12/2026 16:30 | 71/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-16_71-2026_430576.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 16/12/2026 20:20 | 46/jeunesse/2026 | [Achat de matériels de laiterie et de couchage pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA](2026-12-16_46-jeunesse-2026_430795.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
+| 16/12/2026 23:35 | 69/2026 | [ACHAT DE MATÉRIEL DE LITERIE ET DE COUCHAGE](2026-12-16_69-2026_430836.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
+| 17/12/2026 09:00 | 71/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-17_71-CUT-2026_430401.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 17/12/2026 10:00 | 106/FSSM/2026 | [ACHAT D'ARTICLE DE SPORT au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-17_106-FSSM-2026_430048.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 17/12/2026 10:00 | 100/2026 | [Achat d'articles de sport pour les activités sportives de l'École Supérieure de Technologie de Meknès ( Dépôt obligatoir](2026-12-17_100-2026_429912.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 17/12/2026 12:00 | 69/2026/TDL | [Achat de petit matériel et ustensiles de cuisine.](2026-12-17_69-2026-TDL_430238.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (94)
+## Clôturés (96)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 22/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation professionnelle indus](2026-12-15_22-2026_428056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 15/12/2026 09:00 | 30/2026 | [ACHAT DE MACHINE A LAVER POUR LE FOYER FEMININ BERRCHIDE RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE BERRCHID](2026-12-15_30-2026_429587.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:30 | 10/2026 | [ACHAT DE MATERIEL DE SPORTS POUR LES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE A JERADA](2026-12-14_10-2026_429464.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
 | 14/12/2026 16:30 | BC/59/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-14_BC-59-2026-CH_429465.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |

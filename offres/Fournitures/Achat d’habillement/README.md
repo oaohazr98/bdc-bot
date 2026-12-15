@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 22:00 | 05/ABTOM/2026 | [Achat des habillements aux profits des personnels du barrage Targa ou Madi dans la province de Guercif.](2026-12-14_05-ABTOM-2026_429560.md) | Chef d'Aménagement du Barrage Targa Oumadi | GUERCIF |
-| 15/12/2026 08:00 | DA38/CRO-DOE/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° 38/CRO-DOE/2026 relatif à l’Achat de packs de naissance a](2026-12-15_DA38-CRO-DOE-2026_429537.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 15/12/2026 10:00 | CMC-FM50/2026 | [Achat des blouses pour les stagiaires de la Cité des Métiers et des Compétences Fès-Meknès.](2026-12-15_CMC-FM50-2026_428753.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 15/12/2026 10:00 | 14/2026 | [Achat de tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane](2026-12-15_14-2026_428676.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 15/12/2026 10:45 | 753/CAL/2026 | [habillement des agents y ayant droit](2026-12-15_753-CAL-2026_428793.md) | CT AIN LOUH | IFRANE |
@@ -31,10 +29,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | BC/TE/41/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-16_BC-TE-41-2026_430710.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 
-## Clôturés (68)
+## Clôturés (70)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 08:00 | DA38/CRO-DOE/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° 38/CRO-DOE/2026 relatif à l’Achat de packs de naissance a](2026-12-15_DA38-CRO-DOE-2026_429537.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
+| 14/12/2026 22:00 | 05/ABTOM/2026 | [Achat des habillements aux profits des personnels du barrage Targa ou Madi dans la province de Guercif.](2026-12-14_05-ABTOM-2026_429560.md) | Chef d'Aménagement du Barrage Targa Oumadi | GUERCIF |
 | 14/12/2026 21:00 | 44/CRO-DOE/202 | [Achat de packs de naissance au profit des bénéficiaires d'une action sociale organisée par les Conseils des Oulémas de l](2026-12-14_44-CRO-DOE-202_429542.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 20:35 | 10/2026 | [Achat d’ habillements au profit des agents y ayant droit de la commune](2026-12-14_10-2026_429547.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 14/12/2026 19:30 | 25/2026 | [Achat d'habillement pour les agents de la commune](2026-12-14_25-2026_419826.md) | Commune rurale de M'HAMID ELGHISLANE | ZAGORA |

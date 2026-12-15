@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | 22/2026CRIMA | [Entretien véhicules Kia sportage pour la commune Rima.](2026-12-16_22-2026CRIMA_430186.md) | Commune rurale de RIMA | SETTAT |
 | 16/12/2026 14:00 | 13-2026 | [ENTRETIEN ET RÉPARATION DES ENGINS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-16_13-2026_430068.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 16/12/2026 15:00 | 30/2026 | [GROSSE RÉPARATION DES VÉHICULES ET ENGINS](2026-12-16_30-2026_430138.md) | COMMUNE MIJIK | OUED ED DAHAB |
+| 17/12/2026 16:00 | 06/2026/SMG | [ENTRETIEN ET RÉPARATION DES ENGINS DE L’ORMVAL](2026-12-17_06-2026-SMG_429769.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 
 ## Clôturés (3)
 

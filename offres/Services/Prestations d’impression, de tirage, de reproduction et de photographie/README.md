@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 23:45 | 56/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-14_56-DRC-2026_429605.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
-| 15/12/2026 09:00 | 165/2026 | [PRESTATION D’IMPRESSION POUR LES BESOINS DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-15_165-2026_429540.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 15/12/2026 10:00 | 31/DTR/2026 | [impression de documents sécurisés destinés au fonctionnement des services centraux de la Direction des Transports Routie](2026-12-15_31-DTR-2026_427778.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
 | 15/12/2026 10:00 | 18/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-15_18-2026-AUT_428237.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 11:00 | 10/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-15_10-2026_428696.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
@@ -22,6 +20,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 10/2026 | [Impression, conception, fourniture et installation d'une enseigne pour le Service de la Formation Professionnelle de Tét](2026-12-16_10-2026_429948.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 16/12/2026 12:00 | 125/2026/INDH/PS | [Conception et Impressions de supports de communication destinés à la division de l’action sociale de la province de Sefr](2026-12-16_125-2026-INDH-PS_429894.md) | GOUVERNEUR PROVINCIAL DE SEFROU | MAROC, SEFROU |
 | 16/12/2026 13:00 | 02/GCTFM.D/2026 | [Prestations d’impression et de reproduction Au Profit du GCTFM.D](2026-12-16_02-GCTFM-D-2026_427608.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES FES-MEKNES DISTRIBUTION | MAROC, MEKNES |
+| 16/12/2026 13:00 | 12/2026 | [IMPRESSION DES ENVELOPPES, IMPRESSION SUR CHEMISES, IMPRESSION DES CACHETS AUTOMATIQUES ET IMPRESSION SUR PORTES DOCUMEN](2026-12-16_12-2026_430172.md) | DELEGUE REGIONAL DE LA FORMATION PROFESSIONNELLE REGION CENTRAL-NORD FES | FES |
 | 16/12/2026 14:00 | 08/2026 | [Fourniture et impression pour le déroulement de différents manifestations organisées par la faculté d’Economie et de Ges](2026-12-16_08-2026_429981.md) | FACULTE D'ECONOMIE ET DE GESTION-FES | MAROC, FES |
 | 16/12/2026 15:00 | 98/DMSPSD/2026 | [Diverses impressions destinées aux SRES relevant de la Délégation de la Santé et de la Protection Sociale de la Province](2026-12-16_98-DMSPSD-2026_430398.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 16/12/2026 15:00 | Consultation-106/2026 | [Impression des banderoles pour la cérémonie de remise des diplômes de la 3ème promotion, organisée à l'ENSA-BM.](2026-12-16_Consultation-106-2026_430383.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
@@ -33,16 +32,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:00 | 37/2026 | [Impression des plaques signalétiques de bureau au profit du l’ISPITS LAAYOUNE](2026-12-16_37-2026_430517.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET DES TECHNIQUES DE SANTE - LAAYOUNE | LAAYOUNE |
 | 16/12/2026 17:00 | 101/2026/DMSPSD | [Diverses impressions destinées aux SRES relevant de la Délégation de la Santé et de la Protection Sociale de la Province](2026-12-16_101-2026-DMSPSD_430687.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 16/12/2026 18:00 | BC-31/AREP-DOE/2026 | [Impression de supports de communication pour le compte de l’AREP.](2026-12-16_BC-31-AREP-DOE-2026_430644.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 16/12/2026 22:00 | 69/2026/AUTTT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel](2026-12-16_69-2026-AUTTT_430798.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
 | 17/12/2026 09:00 | 52/DRANEF.O/2026 | [Impression des dossiers pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_52-DRANEF-O-2026_430052.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 10:00 | 19/2026/aut | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-17_19-2026-aut_430066.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 12:00 | 29/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique](2026-12-17_29-2026-BC-AUAH_430374.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 17/12/2026 12:00 | 54/2026 | [Prestations d’impression](2026-12-17_54-2026_430729.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (92)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 165/2026 | [PRESTATION D’IMPRESSION POUR LES BESOINS DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-15_165-2026_429540.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
+| 14/12/2026 23:45 | 56/DRC/2026 | [IMPRESSION ET TRAVAUX DE TIRAGE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA.](2026-12-14_56-DRC-2026_429605.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
 | 14/12/2026 16:00 | 114/2026 | [Conception, fabrication et fourniture de supports de signalétique et de communication (plaques signalétiques internes et](2026-12-14_114-2026_427653.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 03/12/FNC/2026 | [Prestations d’Impression au profit de l’ENSIASD Taroudant](2026-12-14_03-12-FNC-2026_429214.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 14/12/2026 16:00 | 53/2026/ISPITSRABAT | [Services d’impression au profit de l’ISPITS Rabat.](2026-12-14_53-2026-ISPITSRABAT_429187.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |

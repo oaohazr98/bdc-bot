@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:00 | 109/2026/PFG/BG | [Achat de pièces de rechange pour le parc auto de la province de Figuig a Bouarfa](2026-12-15_109-2026-PFG-BG_429601.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 16/12/2026 13:00 | 11/2026 | [ACHAT DE LAMES DE DÉNEIGEMENT ET ACCESSOIRES DE FIXATION POUR LES ENGINS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRAC](2026-12-16_11-2026_429932.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 17/12/2026 10:00 | 22/2026 | [ACHAT DES PNEUMATIQUES ET PIÈCES DE RECHANGE POUR LES VÉHICULES DE LA COMMUNE OULED SBIH.](2026-12-17_22-2026_430530.md) | Commune OULAD SBIH | EL KELAA DES SRAGHNA |
+| 17/12/2026 10:00 | 15MO2026 | [Achat de Matières d'œuvres ,petits outillages et didactiques (Produits et Outillages de Réparateur des véhicules automob](2026-12-17_15MO2026_430346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | AL HAOUZ |
 
 ## Clôturés (16)
 

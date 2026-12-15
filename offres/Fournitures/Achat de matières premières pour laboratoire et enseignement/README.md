@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 17/12/2026 12:00 | 06/LTIA/2026 | [Achat de matières premières destiné au lycée technique qualifiant Al Idrissi,et classes BTS Agadir.](2026-12-17_06-LTIA-2026_430828.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
 
 ## Clôturés (13)
 

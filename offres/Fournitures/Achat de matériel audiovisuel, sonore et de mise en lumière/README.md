@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 08:30 | BC-FC-03-ISSS-2026 | [Achat de matériel audiovisuel pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-03-ISSS-2026_429396.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 15/12/2026 09:00 | 342FSTM/2026 | [Achat de matériel audiovisuel](2026-12-15_342FSTM-2026_428074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 15/12/2026 09:00 | 31/2026 | [Achat des projecteurs solaires pour siège de la Direction provinciale de la jeunesse de Berrechid](2026-12-15_31-2026_429595.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 10:00 | 15/2026/SVOP | [Fourniture, installation et mise en service des équipements en matériel audio-visuel pour la salle de réunions de siège ](2026-12-15_15-2026-SVOP_428028.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 10:00 | 59/2026 | [ÉQUIPEMENT DES VOIES PUBLIQUES ET BATIMENTS ADMINISTRATIFS COMMUNALE PAR DES CAMERAS DE SURVEILLANCE A LA COMMUNE EL GUE](2026-12-15_59-2026_427087.md) | Commune urbaine de EL GUERDANE | TAROUDANNT |
 | 15/12/2026 10:00 | 38-2026 | [Achat de materiel audio visuel pour l’equipement des etablissements de la jeunesse relevant de la Direction Provinciale ](2026-12-15_38-2026_429457.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
@@ -32,14 +29,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | 24/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-16_24-2026_430762.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 19:00 | 14/2026 | [Achat du matériel audio-visuel pour les maisons des jeunes (NAHDA-ELKECHRIENE- ZOUMI- ASJEN- MOKRISSAT- -MASMOUDA) relev](2026-12-16_14-2026_430760.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
 | 16/12/2026 19:30 | 56/2026/DPJSK | [ACQUISITION DE MATERIEL DIDACTIQUE ET AUDIOVISUEL (TELEVISEURS) DESTINE AUX FORMATIONS ORGANISEES AU PROFIT DES MAISONS ](2026-12-16_56-2026-DPJSK_430781.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
+| 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 17/12/2026 09:45 | 27/12/FNC/2026 | [Acquisition de Matériel Audiovisuel pour le Département de Biologie de la Faculté des Sciences D’El Jadida.](2026-12-17_27-12-FNC-2026_430565.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 17/12/2026 10:00 | 75/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-17_75-I2S-2026_430301.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 17/12/2026 10:00 | 105/FSSM/2026 | [Achat de matériel audiovisuel au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-17_105-FSSM-2026_430020.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 
-## Clôturés (84)
+## Clôturés (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 342FSTM/2026 | [Achat de matériel audiovisuel](2026-12-15_342FSTM-2026_428074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 15/12/2026 09:00 | 31/2026 | [Achat des projecteurs solaires pour siège de la Direction provinciale de la jeunesse de Berrechid](2026-12-15_31-2026_429595.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
+| 15/12/2026 08:30 | BC-FC-03-ISSS-2026 | [Achat de matériel audiovisuel pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-03-ISSS-2026_429396.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 14/12/2026 21:00 | 4/2026 | [Achat d'un téléviseur au profit de la direction régionale de l’énergie et des mines de tanger](2026-12-14_4-2026_429551.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH |
 | 14/12/2026 18:30 | 79/2026/MIC | [Achat de matériel audiovisuel](2026-12-14_79-2026-MIC_429514.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
 | 14/12/2026 18:30 | 70/2026 | [ACHAT DE MATERIEL DE MUSIC AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-14_70-2026_429512.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |

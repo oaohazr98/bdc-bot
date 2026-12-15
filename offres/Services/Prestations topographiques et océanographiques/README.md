@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:00 | 09INV2026 | [ETUDE TOPOGRAPHIQUE RELATIVE AUX ETABLISSMENT SUIVANTS : ECOLE COMMUNAUTAIRE TANFNIT ET LYCEE COLLEGIAL BRAHIM RAJI A CT](2026-12-15_09INV2026_428372.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 15/12/2026 10:00 | 19/2026/CK | [Réalisation des études Topographiques pour les terrains suivants : Logements fonctionnels et l’ancien siège de la commun](2026-12-15_19-2026-CK_428608.md) | Commune territoriale de KRIDID | SIDI BENNOUR |
 | 15/12/2026 12:00 | DMBAT/BC17/2026 | [Etudes topographiques à l'ISHR Laayoune](2026-12-15_DMBAT-BC17-2026_427915.md) | OFPPT - DIRECTION DU PATRIMOINE | LAAYOUNE |
 | 15/12/2026 12:00 | DMBAT/BC16/2026 | [Etudes topographiques de l’ISTA INTER-ENTREPRISES – Casablanca](2026-12-15_DMBAT-BC16-2026_427902.md) | OFPPT - DIRECTION DU PATRIMOINE | CASABLANCA |
@@ -28,10 +27,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 33/2026 | [Etude de protection contre les inondations de Douar Ait Amer (Tazdayte) relevant de la commune de Bitit province d’El Ha](2026-12-18_33-2026_429989.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 
-## Clôturés (22)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 09INV2026 | [ETUDE TOPOGRAPHIQUE RELATIVE AUX ETABLISSMENT SUIVANTS : ECOLE COMMUNAUTAIRE TANFNIT ET LYCEE COLLEGIAL BRAHIM RAJI A CT](2026-12-15_09INV2026_428372.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 14/12/2026 12:00 | 22/2026 | [Prestations d’études topographiques relatives aux projets de création de 6 lycées qualifiants relevant de l’AREF Marrake](2026-12-14_22-2026_426246.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
 | 14/12/2026 12:00 | 21/2026 | [Prestations d’études topographiques relatives aux projets de création de 5 collèges relevant de l’AREF Marrakech Safi.](2026-12-14_21-2026_426238.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, AL HAOUZ |
 | 14/12/2026 12:00 | 20/2026 | [Prestations d’études topographiques relatives aux projets de création de 4 écoles relevant de l’AREF Marrakech Safi.](2026-12-14_20-2026_426216.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ |

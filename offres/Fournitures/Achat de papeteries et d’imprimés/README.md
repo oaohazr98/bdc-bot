@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 14:30 | 11/BP/2026 | [CONCEPTION, IMPRESSION DE DOCUMENTS AU PROFIT DE CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_11-BP-2026_430272.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 14:30 | 41/2026ESTN | [Frais d’impression pour l’enseignement](2026-12-16_41-2026ESTN_429965.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
+| 17/12/2026 10:00 | 90/2026 | [L'achat des imprimées au profit de la commune d'assilah](2026-12-17_90-2026_430624.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |

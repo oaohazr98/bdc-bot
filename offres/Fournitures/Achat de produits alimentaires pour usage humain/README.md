@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 12:10 | 64/2026 | [Achat de produits et fournitures de pâtisserie et cuisine pour les ateliers éducatifs et professionnels de la formation ](2026-12-15_64-2026_429652.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 16/12/2026 12:00 | 165/2026/FSJES/UMI | [ACHAT DE LAIT POUR L'IMPRIMEUR](2026-12-16_165-2026-FSJES-UMI_430040.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
@@ -21,10 +20,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | HER/23/2026 | [ACHAT DE LAIT MEDICAMENTEUX](2026-12-17_HER-23-2026_430309.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (45)
+## Clôturés (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 16:45 | BCE/GEP/85/2026 | [Achat de Produits alimentaires pour le fonctionnement de la DPETL de Marrakech (3ème tranche).](2026-12-14_BCE-GEP-85-2026_429479.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 14/12/2026 15:45 | BC/TA52/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1](2026-12-14_BC-TA52-2026_429405.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 15:40 | 163/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_163-2026_429426.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | ACH26-0041 | [Consultation pour le choix d'un expert chargé d'évaluer la conformité des fiches techniques du matériel du système de su](2026-12-16_ACH26-0041_429839.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 16/12/2026 15:15 | 78/2026/BG | [Etudes d’exécutions relatives aux Travaux de construction de deux logements administratifs à la ville d’Azrou « Province](2026-12-16_78-2026-BG_430455.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 16/12/2026 16:30 | 40/2026 | [Étude technique pour la mise à niveau de l’éclairage public au niveau de la traversée de Sidi Bouknadel (RN1) sur 3,5 Km](2026-12-16_40-2026_430477.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
+| 16/12/2026 17:30 | 22/2026/BG | [Contrôle et optimisation des études et suivi des travaux de construction poste Khalifa Sidi Amer - Province De Khénifra.](2026-12-16_22-2026-BG_430658.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | MAROC, KHENIFRA |
+| 16/12/2026 17:30 | 21/2026/BG | [Contrôle et optimisation des études et suivi des travaux de construction des Logements Administratifs De Caïd El Hammam ](2026-12-16_21-2026-BG_430598.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | MAROC, KHENIFRA |
 | 17/12/2026 11:00 | 39/2026 | ❌ [Étude technique pour la mise à niveau de l’éclairage public et suivi des travaux au niveau de la traversée de Sidi Boukn](2026-12-17_39-2026_430288.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
 
 ## Clôturés (24)

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 09:00 | 72/2026/INH | [Acquisition et l’Installation de matériel de Laboratoire](2026-12-15_72-2026-INH_429247.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
-| 15/12/2026 09:00 | 71/2026/INH | [L'acquisition et l’Installation de matériel de Laboratoire](2026-12-15_71-2026-INH_429245.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 15/12/2026 11:00 | HMAS/5/2026 | [Achat d'un appareil échocardiogramme 12 pistes](2026-12-15_HMAS-5-2026_426928.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 15/12/2026 12:00 | 112/2026 | [Acquisition de cachets techniques d'estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-15_112-2026_428450.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 15/12/2026 12:00 | 36/2026/CHPESS | [l’Achat de Matériel d’Urologie pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_36-2026-CHPESS_428926.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
@@ -24,13 +22,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:15 | 106/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_106-2026-DMSPST_430702.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 16/12/2026 17:20 | 107/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_107-2026-DMSPST_430712.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 16/12/2026 17:25 | 77/2026 | [Achat de matériel médico-technique pour le bloc opératoire du CHP Hassan II -- BOUARFA.](2026-12-16_77-2026_430720.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 16/12/2026 17:30 | 108/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_108-2026-DMSPST_430721.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 16/12/2026 19:10 | 98/2026 | [Achat de matériels de rééducation, de kinésithérapie et d’orthophonie au profit de l’hôpital de proximité Mhamid relevan](2026-12-16_98-2026_430775.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 16/12/2026 19:10 | 102/2026/DMSPSD | [Achat de Matériel médico-technique destiné au SRES relevant de la Délégation du Ministère de la Santé et de la Protectio](2026-12-16_102-2026-DMSPSD_430771.md) | Délégation Provinciale de Driouch | DRIOUCH |
 
-## Clôturés (42)
+## Clôturés (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 72/2026/INH | [Acquisition et l’Installation de matériel de Laboratoire](2026-12-15_72-2026-INH_429247.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
+| 15/12/2026 09:00 | 71/2026/INH | [L'acquisition et l’Installation de matériel de Laboratoire](2026-12-15_71-2026-INH_429245.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 20:30 | 97/2026/DMSPSD | [Achat d’accessoires médicaux technique destinés à la Délégation du Ministère de la Santé et de la Protection Sociale à l](2026-12-14_97-2026-DMSPSD_429545.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 14/12/2026 20:15 | 96/2026/DMSPSD | [Achat matériels médicaux technique destinées aux SRES relevant de la Délégation du Ministère de la Santé et de la Protec](2026-12-14_96-2026-DMSPSD_429524.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 14/12/2026 18:45 | 134/CHPZ/2026 | [ACHAT D’UNE ARMOIRE FRIGORIFIQUE DESTINEE AU STOCKAGE DES PRODUITS CHIMIQUES DE LABORATOIRE AU SEIN DU CENTRE HOSPITALIE](2026-12-14_134-CHPZ-2026_429517.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |

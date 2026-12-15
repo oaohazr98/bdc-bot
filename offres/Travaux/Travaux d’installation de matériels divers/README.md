@@ -6,7 +6,6 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 22:40 | 108/2026/PFG/BG | [Acquisition et installation des climatiseur au seing du siege de la province de figuig à bouarfa](2026-12-14_108-2026-PFG-BG_429594.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 09:30 | 45/FES/2026 | [Travaux de fourniture et de pose de la signalétique « Ministère de l’Équipement, de l’Eau et des Forêts en arabe et en f](2026-12-15_45-FES-2026_429583.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES | FES |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
@@ -30,13 +29,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:00 | BC/36/2026 | [Travaux de fourniture et pose des glissières sur différentes sections de la RR706 entre PK 0+000 et 80+000 dans la Provi](2026-12-16_BC-36-2026_430656.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 16/12/2026 17:35 | 15/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-16_15-12-fnc-2026_429840.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 09:00 | 74/CUT/2026 | [installation des bornes de jardin pour éclairage public de la Cité Universitaire de Tétouan.](2026-12-17_74-CUT-2026_430433.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 17/12/2026 10:00 | 47/RH/2026/INV | [TRAVAUX DE RENOVATION DU RESEAU INFORMATIQUE DE LA DIRECTION PROVINCIALE RHAMNA.](2026-12-17_47-RH-2026-INV_430219.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 17/12/2026 12:00 | 13/2026 | [TRAVAUX D’INSTALLATION DE SYSTEME DE SECURITE DE LA BIBLIOTHEQUE DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A F](2026-12-17_13-2026_430584.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 | 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
 
-## Clôturés (67)
+## Clôturés (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 14/12/2026 22:40 | 108/2026/PFG/BG | [Acquisition et installation des climatiseur au seing du siege de la province de figuig à bouarfa](2026-12-14_108-2026-PFG-BG_429594.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 14/12/2026 21:00 | 5/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-14_5-2026_429557.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
 | 14/12/2026 20:00 | 255/2026DMSPSNADOR | [Travaux d’installation d'un système de distribution des tickets numérotés.](2026-12-14_255-2026DMSPSNADOR_429529.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |

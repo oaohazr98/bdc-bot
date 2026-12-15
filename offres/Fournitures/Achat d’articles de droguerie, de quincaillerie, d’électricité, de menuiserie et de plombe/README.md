@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 23:20 | 47/CUC/2026 | [Fourniture de quincaillerie pour entretien et réparation du bâtiment](2026-12-14_47-CUC-2026_429598.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
-| 15/12/2026 08:00 | 16/2026 | [Achat de petit outillage et petit matériel au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_16-2026_429590.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
-| 15/12/2026 08:00 | 15/2026 | [Achat de fournitures de plomberie et articles sanitaires au profit de l'École Supérieure de Technologie de Tétouan (ESTT](2026-12-15_15-2026_429586.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
-| 15/12/2026 08:00 | 14/2026 | [Achat de fournitures électriques au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_14-2026_429585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
-| 15/12/2026 09:00 | 08/2026-CFP-MOHAMMEDIA1 | [Achat de matière d’œuvre, petit outillage et didactique, pour les filières du secteur génie électrique destinés à la For](2026-12-15_08-2026-CFP-MOHAMMEDIA1_426857.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 1 | MAROC, MOHAMMADIA |
 | 15/12/2026 09:30 | 98/2026/CRRATNG | [Acquisition de fournitures diverses pour projet AIEA Irradiation](2026-12-15_98-2026-CRRATNG_427496.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 251/2026 | [Achat et livraison du matériel de quincaillerie et d’outillage technique pour les besoins du service informatique](2026-12-15_251-2026_425519.md) | FONDATION NATIONALE DES MUSEES | RABAT, SALE, CASABLANCA, MARRAKECH |
 | 15/12/2026 10:00 | 29/2026 | [Achat de petit matériel](2026-12-15_29-2026_428058.md) | Commune urbaine de TAOURIRT | TAOURIRT |
@@ -76,6 +71,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | 23/2026 | [ACHAT PETIT MATÉRIEL](2026-12-16_23-2026_430719.md) | Commune rurale de EL KBAB | KHENIFRA |
 | 16/12/2026 19:10 | 96/DMSPSG/2026 | [ACHAT D’OUTILLAGE POUR L’UNITE IONFORMATIQUE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIA](2026-12-16_96-DMSPSG-2026_430769.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 17/12/2026 09:00 | 6/2026 | [achat de petit materiel](2026-12-17_6-2026_430634.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
+| 17/12/2026 09:00 | 72/CUT/2026 | [Achat des articles de plomberie pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-17_72-CUT-2026_430408.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 10:00 | 48/2026 | [achat et pose de polyéthylène (les travaux de pose de polyéthylène seront exécutés par la fédération des associations de](2026-12-17_48-2026_429924.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
 | 17/12/2026 10:00 | 011/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages destinées à la formation Fabrication Mécanique pour les établissements ](2026-12-17_011-2026CFPBENMSIK_430543.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
 | 17/12/2026 10:00 | 010/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages électriques destinées à la formation Génie électrique pour les établiss](2026-12-17_010-2026CFPBENMSIK_430468.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
@@ -83,15 +79,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 11:00 | 22/2026 | [Achat de la matière d’œuvre et du petit outillage pour les filières Décors et Accessoire et PIE (Droguerie) au profit de](2026-12-17_22-2026_430101.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUARZAZATE | OUARZAZATE |
 | 17/12/2026 11:00 | 35/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE SABAA AIYOUN](2026-12-17_35-2026_430667.md) | Commune urbaine de SEBAA AIYOUN | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 07/2026 | [Achat de tube U-PVC et de moteurs des pompes immergées pour l'entretien des points d'eau.](2026-12-17_07-2026_429165.md) | Commune ERRAFIAYA | EL KELAA DES SRAGHNA |
+| 17/12/2026 12:00 | 14/CAS/2026 | [Achat d'articles sanitaires et de plomberie](2026-12-17_14-CAS-2026_430835.md) | Arrondissement de CHARF-SOUANI | TANGER-ASSILAH |
 | 18/12/2026 11:30 | 26JZN0077 | [ACHAT DE FOURNITURE DE PLOMBERIE ET D’EQUIPEMENT SANITAIRE](2026-12-18_26JZN0077_428834.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 18/12/2026 12:00 | 70/2026/TDL | [Achat de matériel d’irrigation.](2026-12-18_70-2026-TDL_430385.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
 | 21/12/2026 12:00 | 77/2026 | [Achat de petit matériel électrique](2026-12-21_77-2026_429881.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 
-## Clôturés (184)
+## Clôturés (189)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 08/2026-CFP-MOHAMMEDIA1 | [Achat de matière d’œuvre, petit outillage et didactique, pour les filières du secteur génie électrique destinés à la For](2026-12-15_08-2026-CFP-MOHAMMEDIA1_426857.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 1 | MAROC, MOHAMMADIA |
+| 15/12/2026 08:00 | 16/2026 | [Achat de petit outillage et petit matériel au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_16-2026_429590.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 15/12/2026 08:00 | 15/2026 | [Achat de fournitures de plomberie et articles sanitaires au profit de l'École Supérieure de Technologie de Tétouan (ESTT](2026-12-15_15-2026_429586.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 15/12/2026 08:00 | 14/2026 | [Achat de fournitures électriques au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-15_14-2026_429585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 14/12/2026 23:20 | 47/CUC/2026 | [Fourniture de quincaillerie pour entretien et réparation du bâtiment](2026-12-14_47-CUC-2026_429598.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 14/12/2026 17:35 | 63/2026/BG | [Achat de petits outillages au profit de la délégation de la Promotion Nationale de la Préfecture de Casablanca](2026-12-14_63-2026-BG_429490.md) | WALI DE LA REGION DU GRAND CASABLANCA ET GOUVERNEUR DE LA PREFECTURE CASA ANFA | CASABLANCA |
 | 14/12/2026 17:00 | 44/2026 | [Achat de fournitures électriques, électroniques et techniques](2026-12-14_44-2026_429358.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
 | 14/12/2026 16:30 | 43/2026 | [ACHAT DE PLOMBERIE SANITAIRE.](2026-12-14_43-2026_429352.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |
@@ -187,8 +189,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 18:00 | 03/2026/CRE/BOUIZAKAREN | [Acquisition de la matière d'œuvre et du petit outillage pour la filière Menuiserie Aluminium et Peintre au profit de CEN](2026-12-13_03-2026-CRE-BOUIZAKAREN_420766.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 13/12/2026 18:00 | 02/2026/CRE/BOUIZAKAREN | [Acquisition de la matière d'œuvre et du petit outillage pour la filière Électricité de bâtiment et Plomberie Sanitaire a](2026-12-13_02-2026-CRE-BOUIZAKAREN_419948.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 13/12/2026 15:30 | 39/2026/CMCDAK | ❌ [Acquisition de MO&PO destinée à la formation (Pôle Pêche ) au profit de la Cité des Métiers et des compétences (CMC DAKH](2026-12-13_39-2026-CMCDAK_428595.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
-| 13/12/2026 15:00 | 48/2026 | [ACHAT DES TUYAUX ET ACCESSOIRES POUR L’ADDUCTION EN EAU POTABLE AU PROFIT DE LA COMMUNE DE SIROUA PROVINCE OUARZAZATE.](2026-12-13_48-2026_427795.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 13/12/2026 15:00 | 239/2026/CHPG | [fourniture de 3 portes en aluminium (menuiserie) pour CHP GUERCIF](2026-12-13_239-2026-CHPG_428416.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 13/12/2026 15:00 | 11/2026 | [Achat d'articles sanitaires et de plomberie](2026-12-13_11-2026_425494.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |
-| 13/12/2026 13:00 | 99/2026/IMM | [ACHAT D'ARTICLES DE DROGUERIE POUR L'INSTITUT DES MINES DE MARRAKECH](2026-12-13_99-2026-IMM_428215.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
-| 13/12/2026 12:00 | 37/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AFOULKI DOUAR TAMALOUKT](2026-12-13_37-2026_427871.md) | C.T. TAMALOUKT | TAROUDANNT |

@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 08:30 | 75/2026 | [Location matériel et engins](2026-12-15_75-2026_429210.md) | Commune de BOUMIA | MIDELT |
-| 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
 | 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
 | 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
@@ -15,13 +13,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 29/2026 | [LOCATION D'ENGINS](2026-12-16_29-2026_428245.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |
 | 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 16/12/2026 16:00 | 29/2026 | [Location de matériel de transport et d’engins de travaux publics pour l’aménagement de différentes pistes desservant les](2026-12-16_29-2026_430535.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
+| 17/12/2026 08:30 | 78/2026 | [Location matériel et engins](2026-12-17_78-2026_430793.md) | Commune de BOUMIA | MIDELT |
 | 17/12/2026 09:00 | 37/CAN/2026 | [« Location d’engin au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-17_37-CAN-2026_430144.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 17/12/2026 10:00 | 18/2026 | [LOCATION DES ENGINS AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION DE TERRASSEMEN](2026-12-17_18-2026_430344.md) | Province de EL HAJEB | EL-HAJEB |
+| 17/12/2026 12:00 | 63/2026 | [LOCATION D’UN CAMION BENNE POUR LE TRANSPORT DE MATÉRIAUX DE CONSTRUCTION ET TOUT VENANT A LA VILLE D’AIT BAHA .](2026-12-17_63-2026_430829.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 
-## Clôturés (20)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
+| 15/12/2026 08:30 | 75/2026 | [Location matériel et engins](2026-12-15_75-2026_429210.md) | Commune de BOUMIA | MIDELT |
 | 14/12/2026 13:00 | 30/2026 | [location d'engins au profit de la commune de maaziz](2026-12-14_30-2026_426662.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 14/12/2026 12:00 | 31/2026BC.CT.BINELOUIDANE | [LOCATION DE MATERIEL DE TRANSPORT ET ENGIN](2026-12-14_31-2026BC-CT-BINELOUIDANE_428904.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
 | 14/12/2026 11:00 | 34/2026 | [Location d’engin avec gasoil et chauffeur pour l’aménagement de piste du Douar Tilioua au centre Aglagal dans la Commune](2026-12-14_34-2026_427783.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |

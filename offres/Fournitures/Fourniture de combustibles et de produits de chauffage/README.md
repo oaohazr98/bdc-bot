@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 62/2026 | [Achat de bois de chauffage destinée aux établissements scolaires primaires, lycées collégiaux et qualifiants relevant de](2026-12-16_62-2026_430503.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 16/12/2026 16:00 | CMC-FM52/2026 | [Achat de Gaz de Butane destinés à la formation pour la CMC Fès-Meknès](2026-12-16_CMC-FM52-2026_430044.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 16/12/2026 16:20 | BCE55/CHPK/2026 | [ACHAT DE GAZOIL POUR LE CENTRE HOSPITALIER PROVINCIAL D'EL KELAA DES SRAGHNA.](2026-12-16_BCE55-CHPK-2026_391662.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
+| 16/12/2026 22:00 | 38/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-16_38-CTA-2026_430811.md) | Commune de ANEMZI | MIDELT |
+| 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 
 ## Clôturés (17)
 

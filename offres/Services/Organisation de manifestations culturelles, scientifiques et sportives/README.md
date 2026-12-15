@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 08:30 | 96/2026/CRRATNG | [Achat de prestation de service de réception relative à l’organisation d’une journée de formation pratique des coopérativ](2026-12-15_96-2026-CRRATNG_427487.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |
 | 15/12/2026 12:45 | 67/2026 | [Organisation d’une journée de sensibilisation au profit des entreprises et des apprentis bénéficiaires du programme de l](2026-12-15_67-2026_429673.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
@@ -16,10 +15,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:30 | 156FCT-FSAC/2026 | [Journée pédagogique de la FSAC - 21/12/2026 (Administration-FSAC)](2026-12-16_156FCT-FSAC-2026_430622.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 19:00 | 55/2026 | [Organisation de la cérémonie de remise des diplômes le 28 décembre 2026 au théâtre Mohammed V Rabat.](2026-12-16_55-2026_430748.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 
-## Clôturés (22)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 08:30 | 96/2026/CRRATNG | [Achat de prestation de service de réception relative à l’organisation d’une journée de formation pratique des coopérativ](2026-12-15_96-2026-CRRATNG_427487.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 16:00 | consultation108/2026 | [IMPRESSION DE SUPPORTS POUR ORGANISATION DE CONFERENCES](2026-12-14_consultation108-2026_429453.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 14/12/2026 12:00 | 08/12/fnc/2026 | [frais d'organisation de colloques et de séminaires pour l’ENSA-Agadir 2026.](2026-12-14_08-12-fnc-2026_428157.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 18/2026/CRRAK | [Conception, impression et production, des supports de communication personnalisés pour l'organisation des manifestations](2026-12-14_18-2026-CRRAK_428035.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |

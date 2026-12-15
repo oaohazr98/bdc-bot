@@ -2,18 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (118)
+## ⏳ En cours (115)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 23:00 | 46/CUC/2026 | [Travaux d'aménagement à la cité universitaire casablanca](2026-12-14_46-CUC-2026_429593.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
-| 14/12/2026 23:50 | 13/DPTT/2026 | [Entretien et réparation du siège de la DPT à Tétouan](2026-12-14_13-DPTT-2026_429607.md) | DÉLÉGUÉ PROVINCIAL DU TOURISME DE TÉTOUAN | TETOUAN |
-| 15/12/2026 09:00 | 18/2026-CFP-MOHAMMEDIA2 | [Entretien et réparation du système de pompage des eaux du puits de l'ISTA Mohammedia au Complexe de Formation Profession](2026-12-15_18-2026-CFP-MOHAMMEDIA2_427413.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 2 | MAROC, MOHAMMADIA |
-| 15/12/2026 09:00 | 343FSTM/2026 | [Aménagement du Laboratoire MSPASI](2026-12-15_343FSTM-2026_428426.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 15/12/2026 09:00 | 21/2026 | [L’Aménagement des Bâtiments Administratifs au Siège de la Commune Ighrem N'ougdal](2026-12-15_21-2026_425750.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
-| 15/12/2026 09:00 | 157/2026 | [Travaux d’aménagement de la salle des professeurs et administratifs relevant de l’ENCG de Settat. • Un échantillon de ch](2026-12-15_157-2026_429291.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
-| 15/12/2026 09:00 | 36/2026 | [Travaux d'aménagement des bâtiments administratifs de la Délégation des Pêches Maritimes de Safi](2026-12-15_36-2026_429575.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
-| 15/12/2026 09:00 | 16BC2026 | [TRAVAUX D’AMENAGEMENT DE SIEGE DE LA COMMUNE M’SEMRIR A LA COMMUNE DE M’SEMRIR PROVINCE TINGHIR.](2026-12-15_16BC2026_429506.md) | Commune rurale de MSEMRIR | TINGHIR |
 | 15/12/2026 10:00 | 99/2026/CRRATNG | [Prestations d’agencement, d’aménagement et d’installation dans les bâtiments du CRRA de Tanger et de l’UR Al Hoceima - I](2026-12-15_99-2026-CRRATNG_427504.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 15/12/2026 10:00 | 19/2026 | [Entretien et réparation du bâtiment administratif du Service de la Formation Professionnelle de Khouribga.](2026-12-15_19-2026_428983.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
 | 15/12/2026 10:00 | 26.2026/DPSI | [TRAVAUX D’AMÉNAGEMENT DU RESEAU INTERNE D’ASSAINISSEMENT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROV](2026-12-15_26-2026-DPSI_429611.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
@@ -106,6 +98,10 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:30 | 124-2026-BG | [TRAVAUX D'AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF A LA VILLE DE CHEFCHAOUEN](2026-12-16_124-2026-BG_430767.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 20:00 | 47/2026 | [Travaux d’aménagement du Centre Socio-Sportif Moulay El Hassan, Centre Socio-Sportif cournich sebou, Centre Socio-Sporti](2026-12-16_47-2026_430792.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 16/12/2026 20:00 | 19/2026/FLLAN | [Travaux d’agencement, d’aménagement et d’installation pour le compte de la FLLAN.](2026-12-16_19-2026-FLLAN_430756.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 16/12/2026 21:27 | 80/2026 | [Travaux de peinture vinylique des façades et de peinture des garde-corps de la Direction Provinciale chargée de la Jeune](2026-12-16_80-2026_430815.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
+| 16/12/2026 21:30 | 81/2026 | [Travaux de peinture vinylique des façades et de décapage, traitement antirouille et peinture des garde-corps métalliques](2026-12-16_81-2026_430816.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
+| 16/12/2026 22:30 | 21/2026/ITAT/BC | [Travaux d'aménagement au magasin de l'ITA de Tiflet](2026-12-16_21-2026-ITAT-BC_430824.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
+| 16/12/2026 23:15 | 27/2026 | [Travaux d’aménagement des bâtiments administratifs relevant de la direction régionale à dakhla](2026-12-16_27-2026_430830.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 17/12/2026 09:00 | 22/2026 | [Travaux d’aménagement, et de réparation des bâtiments administratifs et technique de CFPMS TIT MELLIL relevant de la Dir](2026-12-17_22-2026_429904.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEDIOUNA | MAROC, MEDIOUNA |
 | 17/12/2026 09:00 | 19/2026-CFP-MOHAMMEDIA2 | [Travaux d'entretien des blocs sanitaires à l'ISTA Mohammedia au Complexe de Formation Professionnelle Mohammedia 2](2026-12-17_19-2026-CFP-MOHAMMEDIA2_427917.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 2 | MAROC, MOHAMMADIA |
 | 17/12/2026 09:00 | 347FSTM/2026 | [L’aménagement de l’espace vert de la buvette des enseignants et du personnel administratif de la FSTM](2026-12-17_347FSTM-2026_430151.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -123,12 +119,21 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:30 | 257/2026 | [Travaux de traitement de la toiture du musée National de la Parure, les Oudayas à Rabat](2026-12-18_257-2026_429979.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 18/12/2026 12:00 | 31/2026 | [FOURNITURE ET POSE DE RIDEAUX ET STORES AU SIEGE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE.](2026-12-18_31-2026_430212.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 18/12/2026 12:00 | RMS/03/2026 | [Fourniture, installation et mise en services des climatiseurs, ventilateurs extracteurs, extincteurs et des cameras de s](2026-12-18_RMS-03-2026_429968.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION MARRAKECH SAFI | MARRAKECH, AL HAOUZ, EL KELAA DES SRAGHNA, REHAMNA |
+| 18/12/2026 15:00 | 25/2026/DRCA-SM | [Travaux d’aménagement et de réhabilitation des bâtiments administratifs des Centres du Conseil Agricole, relevant de la ](2026-12-18_25-2026-DRCA-SM_430832.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DU SOUSS MASSA | TIZNIT, TATA |
 | 21/12/2026 12:00 | 10/BF/2026 | [Travaux de Plomberie, de Quincaillerie et d’Électricité au niveau du siège de la CARRSK à Kénitra et de ses annexes à Ra](2026-12-21_10-BF-2026_430404.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | RABAT, KENITRA, SIDI KACEM |
 
-## Clôturés (269)
+## Clôturés (277)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 18/2026-CFP-MOHAMMEDIA2 | [Entretien et réparation du système de pompage des eaux du puits de l'ISTA Mohammedia au Complexe de Formation Profession](2026-12-15_18-2026-CFP-MOHAMMEDIA2_427413.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 2 | MAROC, MOHAMMADIA |
+| 15/12/2026 09:00 | 343FSTM/2026 | [Aménagement du Laboratoire MSPASI](2026-12-15_343FSTM-2026_428426.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 15/12/2026 09:00 | 21/2026 | [L’Aménagement des Bâtiments Administratifs au Siège de la Commune Ighrem N'ougdal](2026-12-15_21-2026_425750.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
+| 15/12/2026 09:00 | 157/2026 | [Travaux d’aménagement de la salle des professeurs et administratifs relevant de l’ENCG de Settat. • Un échantillon de ch](2026-12-15_157-2026_429291.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
+| 15/12/2026 09:00 | 36/2026 | [Travaux d'aménagement des bâtiments administratifs de la Délégation des Pêches Maritimes de Safi](2026-12-15_36-2026_429575.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
+| 15/12/2026 09:00 | 16BC2026 | [TRAVAUX D’AMENAGEMENT DE SIEGE DE LA COMMUNE M’SEMRIR A LA COMMUNE DE M’SEMRIR PROVINCE TINGHIR.](2026-12-15_16BC2026_429506.md) | Commune rurale de MSEMRIR | TINGHIR |
+| 14/12/2026 23:50 | 13/DPTT/2026 | [Entretien et réparation du siège de la DPT à Tétouan](2026-12-14_13-DPTT-2026_429607.md) | DÉLÉGUÉ PROVINCIAL DU TOURISME DE TÉTOUAN | TETOUAN |
+| 14/12/2026 23:00 | 46/CUC/2026 | [Travaux d'aménagement à la cité universitaire casablanca](2026-12-14_46-CUC-2026_429593.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 14/12/2026 20:50 | 94/2026 | [Travaux d’entretien et réparation du centre de santé MHAMID 10 et du PARC AUTO relevant de la délégation de la santé et ](2026-12-14_94-2026_429554.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 20:45 | 93/2026 | ❌ [Travaux d’entretien et réparation du centre de santé MHAMID 10 et du PARC AUTO relevant de la délégation de la santé et ](2026-12-14_93-2026_429550.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 20:25 | 92/2026 | [Fourniture et pose de plaques signalétiques et de signalisation au profit des établissements de santé relevant de la dél](2026-12-14_92-2026_429543.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
@@ -221,11 +226,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 19/SBA/DAAJ/2026 | [CONCEPTION GRAPHIQUE, FABRICATION, FOURNITURE ET INSTALLATION D’ENSEIGNES EXTÉRIEURES ET DE TOTEM SIGNALÉTIQUE EXTÉRIEUR](2026-12-14_19-SBA-DAAJ-2026_428667.md) | MINISTERE DE L'EQUIPEMENT ET DE L'EAU | RABAT |
 | 14/12/2026 10:00 | BC61-2026 | [Travaux d'aménagement d'un locale administratif de l'établissement](2026-12-14_BC61-2026_428580.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 14/12/2026 10:00 | 19/2026/DPA/AZ | [Aménagement des sanitaires au niveau de la Direction Provinciale D’agriculture D’assa Zag](2026-12-14_19-2026-DPA-AZ_428463.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
-| 14/12/2026 10:00 | 13BC-BG2026-ITAKM | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION AU NIVEAU DE L’INSTITUT TECHNIQUE AGRICOLE KHMISS M’TOUH](2026-12-14_13BC-BG2026-ITAKM_428253.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE KMISS METTOUH | EL JADIDA |
-| 14/12/2026 10:00 | 46/2026 | [TRAVAUX D'AMENAGEMENT, D'ENTRETIEN ET REPARATION DES BATIMENTS ADMINISTRATIFS AU PROFIT DE LA CITE UNIVERSITAIRE SAIS 1 ](2026-12-14_46-2026_428037.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 14/12/2026 10:00 | 19/2026 | [ENTRETIEN COURANT DE BATIMENTS ADMINISTRATIFS](2026-12-14_19-2026_427951.md) | Commune de AGHBALOU | MIDELT |
-| 14/12/2026 10:00 | 44/2026 | [Fourniture et pose de deux enseignes extérieures destinées à l’IFMS Casablanca et à l’IFMGD Casablanca relevant de la Di](2026-12-14_44-2026_426861.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
-| 14/12/2026 10:00 | 23/2026/DPA/46 | [Travaux d’aménagement du siège de la DPA de Tanger](2026-12-14_23-2026-DPA-46_428948.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 10:00 | 02/2026/DERRO | [TRAVAUX D AMENAGEMENT AU SEIN DU SIEGE DE LA PROVINCE DE DRIOUCH](2026-12-14_02-2026-DERRO_428862.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
-| 14/12/2026 10:00 | 58-INDH-2026 | [TRAVAUX D AMENAGEMENT DE BOOK CLUB A LA COMMUNE DE BENI YAKHLEF A LA PREFECTURE DE MOHAMMEDIA](2026-12-14_58-INDH-2026_428619.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |
-| 14/12/2026 10:00 | 49-2026 | [TRAVAUX D’AMENAGEMENT DU CENTRE DE COLONIES DE VACANCES BEDOUZA RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE S](2026-12-14_49-2026_429192.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |

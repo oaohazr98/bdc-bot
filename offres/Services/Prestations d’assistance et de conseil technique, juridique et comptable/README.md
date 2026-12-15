@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 23:30 | 64/2026 | [ASSISTANCE TECHNIQUE POUR L'ÉLABORATION DE REFERENTIELS DE FORMATION PAR APPRENTISSAGE](2026-12-14_64-2026_429606.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
-| 15/12/2026 09:00 | 98/2026 | [Assistance technique pour le suivi et la réception des travaux de réalisation de terrains de proximité en gazon synthéti](2026-12-15_98-2026_426752.md) | Commune de AOURIR | AGADIR IDA OU TANANE |
-| 15/12/2026 09:00 | 99/2026 | [Assistance technique pour le suivi et la réception des travaux de construction de mur de clôture au cimetière](2026-12-15_99-2026_427880.md) | Commune de AOURIR | AGADIR IDA OU TANANE |
 | 15/12/2026 10:20 | 16/2026/CAICG | [Mise à jour du système de management des risques au sein de l’ORMVA de la Moulouya.](2026-12-15_16-2026-CAICG_428069.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
@@ -20,10 +17,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
-## Clôturés (9)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 98/2026 | [Assistance technique pour le suivi et la réception des travaux de réalisation de terrains de proximité en gazon synthéti](2026-12-15_98-2026_426752.md) | Commune de AOURIR | AGADIR IDA OU TANANE |
+| 15/12/2026 09:00 | 99/2026 | [Assistance technique pour le suivi et la réception des travaux de construction de mur de clôture au cimetière](2026-12-15_99-2026_427880.md) | Commune de AOURIR | AGADIR IDA OU TANANE |
+| 14/12/2026 23:30 | 64/2026 | [ASSISTANCE TECHNIQUE POUR L'ÉLABORATION DE REFERENTIELS DE FORMATION PAR APPRENTISSAGE](2026-12-14_64-2026_429606.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 14/12/2026 12:00 | 92/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-14_92-12-FNC-2026_426099.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 14/12/2026 11:00 | 26/2026 | [Assistance technique pour le suivi d'exécution des travaux d'aménagement des pistes sur une longueur de 32,36 km relevan](2026-12-14_26-2026_426360.md) | Commune rurale de BOULAOUANE | EL JADIDA |
 | 14/12/2026 11:00 | 58/ONSSA/DR-RSK/2026 | [Assistance de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra pour le maintien de son système de management de l](2026-12-14_58-ONSSA-DR-RSK-2026_427492.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |

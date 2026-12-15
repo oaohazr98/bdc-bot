@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 14/12/2026 22:20 | 09/2026 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-14_09-2026_429588.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
-| 15/12/2026 09:00 | 72/26 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-15_72-26_429430.md) | Délégation Provinciale de RHAMNA | REHAMNA |
 | 15/12/2026 10:00 | 06/2026 | [Achat de petit matériel pour le bureau municipal d’hygiène de la commune de Souk Sebt Ouled Nemma](2026-12-15_06-2026_426443.md) | COMMUNE SOUK SEBT OULED NEMMA | FQUIH BEN SALAH |
 | 15/12/2026 10:00 | 88/2026 | [Achat de produits pharmaceutiques](2026-12-15_88-2026_428725.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 15/12/2026 10:00 | CMC-FM48/2026 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de laboratoires pour le pôle santé d](2026-12-15_CMC-FM48-2026_427406.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
@@ -25,10 +23,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_HMYR-3-2026_430386.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
 | 17/12/2026 13:00 | 55/2026 | [Achat d’articles en produits parapharmaceutiques destinés à la direction Région Tétouan Al-Hoceima.](2026-12-17_55-2026_430745.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (34)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 09:00 | 72/26 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-15_72-26_429430.md) | Délégation Provinciale de RHAMNA | REHAMNA |
+| 14/12/2026 22:20 | 09/2026 | [Achat de produits pharmaceutiques et de consommables médicaux](2026-12-14_09-2026_429588.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 14/12/2026 12:00 | 161/2026/FSJES/UMI | [ACHAT DE PRODUITS PHARMACEUTIQUE POUR LE CENTRE MÉDICAL DE LA FSJES MEKNES](2026-12-14_161-2026-FSJES-UMI_426162.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 14/12/2026 12:00 | 39/2026 | [Achat de médicaments au profit de la Commune de Témara.](2026-12-14_39-2026_426869.md) | Commune urbaine de TEMARA | SKHIRATE-TEMARA |
 | 14/12/2026 12:00 | 17-2026DMSPSAZ | [ACHAT D OXYGENE MEDICAL POUR DMSPS ASSA ZAG](2026-12-14_17-2026DMSPSAZ_428838.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |

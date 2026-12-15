@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 11:00 | 33/2026 | [ACHAT DES LUMINAIRES LED 180 W POUR LE COMPTE DE LA COMMUNE TERRITORIALE BEN KHLIL - PROVINCE DE TANTAN](2026-12-17_33-2026_430032.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 17/12/2026 12:00 | 21/2026 | [Achat de Matériel d’Entretien pour la commune de sidi ali el korati .](2026-12-17_21-2026_430171.md) | Commune SIDI ALI EL KORATI | ESSAOUIRA |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
+| 18/12/2026 10:00 | 25/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune territorial d’Ida-Gougmar, Caïdat d’Ida-Gou](2026-12-18_25-2026_430019.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 
 ## Clôturés (43)
 
