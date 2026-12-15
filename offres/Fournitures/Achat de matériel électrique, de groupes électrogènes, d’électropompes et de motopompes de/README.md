@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
 | 17/12/2026 11:00 | 43/2026/CAE/PB | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_43-2026-CAE-PB_429978.md) | Commune rurale de AIT EL MANE | BOULEMANE |
+| 17/12/2026 14:00 | 49/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_49-2026_431176.md) | Commune rurale de BNI OUNJIL TAFRAOUT | TAOUNATE |
+| 17/12/2026 14:00 | 45/2026 | [Achat de matériel de climatisation pour la cité universitaire de Safi.](2026-12-17_45-2026_431062.md) | CITE UNIVERSITAIRE SAFI | SAFI |
+| 17/12/2026 15:00 | 13/2026/CRRAAGD | [Achat de petit outillage pour le Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_13-2026-CRRAAGD_431150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
+| 18/12/2026 09:00 | 15/2026 | [Achat des motopompes au profit de la commune Ouled Azzouz](2026-12-18_15-2026_431286.md) | Commune Rurale Oulad Azzouz | NOUACEUR |
+| 18/12/2026 10:00 | 04/2026 | [MATERIEL TECHNIQUE ( MATERIEL DE CAPTURE ET DE RAMASSAGE DES CHIENS ERRANTS)](2026-12-18_04-2026_431180.md) | GROUPEMENT DES COMMUNES TAMLELT | FIGUIG |
+| 18/12/2026 10:30 | 12/EHTP/2026 | [Achat d’onduleurs pour le compte de l’EHTP](2026-12-18_12-EHTP-2026_431329.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
 
 ## Clôturés (26)

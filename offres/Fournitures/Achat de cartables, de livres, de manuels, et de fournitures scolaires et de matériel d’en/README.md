@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
-| 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 23:59 | BC110/2026/CROGON | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit des conseils des oulémas de la région guel](2026-12-15_BC110-2026-CROGON_429829.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
@@ -36,11 +34,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 34/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-17_34-2026_430680.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 17/12/2026 12:30 | 08/CPGE/TAZA/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU CPGE -TAZA.](2026-12-17_08-CPGE-TAZA-2026_430415.md) | LYCEE QUALIFIANT CHARIF AL IDRISSI - CENTRE CPGE TAZA | MAROC, TAZA |
 | 17/12/2026 13:00 | 26/2026/CFPT2 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières de gestion et de commerce](2026-12-17_26-2026-CFPT2_430679.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 2 | MAROC, TANGER-ASSILAH |
+| 17/12/2026 15:00 | 26/2026 | [ACHAT FOURNITURE D'ENSEIGNEMENT](2026-12-17_26-2026_431323.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
+| 17/12/2026 15:00 | 113/2026 | [Acquisition de matériel d'enseignement](2026-12-17_113-2026_431206.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 15:30 | OFP/DRFM/CFSOCIAL/N06/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-17_OFP-DRFM-CFSOCIAL-N06-2026_430747.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 17/12/2026 16:00 | 44/2026 | [ACHAT DE LA MATIERE D'OEUVRE "COIFFURE" AU PROFIT DE CFPL ZAIO](2026-12-17_44-2026_431349.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 
-## Clôturés (41)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 15/12/2026 13:35 | 63/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées dans la région de](2026-12-15_63-2026-DRAIRSK-BG_429685.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |
 | 15/12/2026 12:20 | 65/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels de la formation par apprentissage « branc](2026-12-15_65-2026_429659.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 15/12/2026 12:00 | 72/2026 | [achat de fourniture des ateliers éducatifs au profil des bénéficiaire de colonies de vacances relevant de la direction p](2026-12-15_72-2026_429620.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |

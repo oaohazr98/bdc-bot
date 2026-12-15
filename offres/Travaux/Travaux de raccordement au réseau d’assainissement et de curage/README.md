@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 65/2026 | [TRAVAUX DE BRANCHEMENT AU RÉSEAU D'EAU POTABLE ET D'ASSAINISSEMENT DU LYCEE COLLEGIAL SALEK RAMDAN ALOUAT A LAAYOUNE](2026-12-17_65-2026_430705.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 17/12/2026 12:00 | 41/2026 | [TRAVAUX DE CURAGE ET RACCORDEMENT EN RÉSEAU D'ASSAINISSEMENT AU CENTRE OUAOUMANA](2026-12-17_41-2026_427751.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 17/12/2026 12:00 | 30/2026/CTHM | [Travaux d’aménagement et entretien du Réseaux des égouts sis aux DOUARS OULED RGUIAA et HEL MERBAA de la Commune HEL MER](2026-12-17_30-2026-CTHM_430905.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
+| 24/12/2026 15:00 | 42/2026 | [Travaux de raccordement au réseau d’assainissement de Cinq Etablissements qui sont : Lycée Qualifiant Abou Bakr Siddiq, ](2026-12-24_42-2026_431202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 
 ## Clôturés (4)
 

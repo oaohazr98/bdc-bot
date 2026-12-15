@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 16:00 | CMC-FM51/2026 | [Achat de matières premières pour le textile, le cuir, la reliure des documents et autre pour le pôle artisanat de la CMC](2026-12-16_CMC-FM51-2026_430077.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 16/12/2026 19:50 | 26/2026 | [Achat de la matières premières pour l’ISAT de Dakhla.](2026-12-16_26-2026_430787.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
+| 17/12/2026 15:20 | 52-1-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab.](2026-12-17_52-1-CADOE-2026_431308.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 
 ## Clôturés (14)
 

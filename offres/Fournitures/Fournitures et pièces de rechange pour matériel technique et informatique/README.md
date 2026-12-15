@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (62)
+## ⏳ En cours (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:30 | 46/2026 | [Achat de fourniture informatique](2026-12-15_46-2026_429424.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
-| 15/12/2026 16:30 | 13/2026 | [Achat de toner et kit drum imprimante pour le compte de l’ONMT.](2026-12-15_13-2026_427465.md) | OFFICE NATIONAL MAROCAIN DU TOURISME | RABAT |
 | 15/12/2026 20:35 | 121/2026/BG | [ACHAT DE FOURNITURE TELECOMMUNICATION AU PROFIT DU SECRÉTARIAT GÉNÉRAL DE LA PROVINCE DE CHEFCHAOUEN](2026-12-15_121-2026-BG_429786.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 16/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte de l’AUEKS-R.](2026-12-16_16-2026_427946.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 12:00 | 80/TN/2026 | [Acquisition de fournitures informatiques au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_80-TN-2026_428064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
@@ -62,17 +60,28 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 06/2026 | [Fournitures pour matériel technique et informatique](2026-12-17_06-2026_415328.md) | ETABLISSEMENT DE COOPERATAION INTERCOMMUNALE CHAMAL AL GHARBI | TETOUAN |
 | 17/12/2026 12:40 | 39/MDD/2026 | [Achat de fourniture informatique destinée aux diverses activités de l’éducation non formelle de la direction provinciale](2026-12-17_39-MDD-2026_430542.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE OUARZAZATE | OUARZAZATE |
 | 17/12/2026 13:00 | 85/2026 | [Achat de fourniture informatique pour l'ENSM](2026-12-17_85-2026_431039.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 17/12/2026 13:30 | 112/2026 | [Acquisition des toners d'origine](2026-12-17_112-2026_431177.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 13:30 | 111/2026 | [Acquisition des toners d'origine](2026-12-17_111-2026_431175.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 14:00 | 191/FSK/2026 | [Achat de fourniture informatique (Pr. Mouhib Omar)](2026-12-17_191-FSK-2026_431223.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 17/12/2026 14:00 | 14/DRCA/DOE/2026 | [Achat de fournitures et produits pour matériels informatique.](2026-12-17_14-DRCA-DOE-2026_431190.md) | Direction Regionale de l'Office National du Conseil Agricole de la Région Dakhla Oued Eddahab | DAKHLA |
+| 17/12/2026 14:20 | 28/2026 | [Achat de fourniture informatique pour la DPETL de Guelmim.](2026-12-17_28-2026_431282.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE QUELMIM | GUELMIM |
+| 17/12/2026 15:00 | 14/2026 | [Achat de petits outillages et matière d’œuvre de dessin assisté par ordinateur (DAO), destinés à la formation au Complex](2026-12-17_14-2026_431274.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
+| 17/12/2026 16:00 | 35CT.SB/2026 | [ACHAT DE FOURNITURE POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE (TONNER).](2026-12-17_35CT-SB-2026_431240.md) | C.T. SIDI BORJA | TAROUDANNT |
+| 17/12/2026 17:00 | 31/2026 | [Achat de fournitures Informatiques au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Administration](2026-12-17_31-2026_431198.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 18/12/2026 10:00 | 145/2026/FSO | [Achat de fourniture informatique pour la Faculté des Sciences d’Oujda](2026-12-18_145-2026-FSO_430728.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 18/12/2026 10:00 | 144/2026/FSO | [Achat de fourniture informatique pour la Faculté des Sciences d’Oujda](2026-12-18_144-2026-FSO_430694.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 18/12/2026 10:00 | 143/2026/FSO | [Achat de fourniture informatique pour la Faculté des Sciences d’Oujda](2026-12-18_143-2026-FSO_430657.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 18/12/2026 10:00 | 142/2026/FSO | [Achat de fourniture informatique pour la Faculté des Sciences d’Oujda](2026-12-18_142-2026-FSO_430594.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 18/12/2026 10:50 | 66/2026/CM | [Achat de Toner pour les services de la Commune de Missour.](2026-12-18_66-2026-CM_430995.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 18/12/2026 15:00 | 012/2026 | [Fournitures et pièces de rechange pour matériel informatique](2026-12-18_012-2026_431051.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 18/12/2026 22:00 | AAPBCN-16-26-F.MAT/INFO | [Achat de Fournitures pour matériel technique et informatique](2026-12-18_AAPBCN-16-26-F-MAT-INFO_431087.md) | Commune territorial TLITE | TATA |
 
-## Clôturés (136)
+## Clôturés (138)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:30 | 13/2026 | [Achat de toner et kit drum imprimante pour le compte de l’ONMT.](2026-12-15_13-2026_427465.md) | OFFICE NATIONAL MAROCAIN DU TOURISME | RABAT |
+| 15/12/2026 15:30 | 46/2026 | [Achat de fourniture informatique](2026-12-15_46-2026_429424.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 13:20 | 19/2026 | [ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA P](2026-12-15_19-2026_429682.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 12:00 | BC-224-ISSS-2026 | [Achat de fourniture informatique dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université H](2026-12-15_BC-224-ISSS-2026_427175.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 15/12/2026 12:00 | 20/2026/DRCALSH | [Achat de fourniture pour matériel informatique au profit de la Direction Régionale du Conseil Agricole de Laayoune Sakia](2026-12-15_20-2026-DRCALSH_428630.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
@@ -171,5 +180,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:50 | 126/INDH/2026 | [Achat de fourniture pour matériels informatique au profit de la province de Settat.](2026-12-12_126-INDH-2026_427524.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
 | 12/12/2026 14:35 | 06/2026 | [Achat de toners pour imprimantes au profit des services du Conseil Préfectoral Skhirate Témara](2026-12-12_06-2026_427167.md) | PREFECTURE de SKHIRATE- TEMARA | SKHIRATE-TEMARA |
 | 12/12/2026 14:30 | 53/2026 | [Achat de fourniture informatique pour le fonctionnement des services de la Direction Régionale de l’Equipement du Transp](2026-12-12_53-2026_427303.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
-| 12/12/2026 14:30 | 15/2026 | [achat de fournitures pour matériel technique et informatique](2026-12-12_15-2026_427301.md) | DELEGUE PROVINCIAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A MOHAMMADIA | MOHAMMADIA |
-| 12/12/2026 14:00 | 23/2026 | [ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DE L'ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN.](2026-12-12_23-2026_427020.md) | ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN | TETOUAN |

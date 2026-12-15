@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
-| 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 16/12/2026 10:00 | BC08bis/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-16_BC08bis-2026DRANEFLSH_429760.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 16/12/2026 12:00 | 40/2026 | [ENTRETIEN DES CIMETIERES DE LA COMMUNE ( ANOUAL , LAKSIRAT ET BOUTIJJOUT) ET FOURNITURE DES PIERES TOMBALES](2026-12-16_40-2026_428971.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 16/12/2026 12:00 | 31/2026/CTL | [Travaux d’aménagement de citernes de captage des eaux pluviales(Métfias) dans des localités relevant de la commune de La](2026-12-16_31-2026-CTL_429332.md) | Commune de LABYAR | GUELMIM |
@@ -26,18 +24,29 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 32/2026 | [Entretien courant d'ouvrage d'électricité public pour tout le territoire de la commune Ain kerma oued Rommane.](2026-12-17_32-2026_431050.md) | Commune rurale de OUED ROMMANE | MEKNES |
 | 17/12/2026 12:00 | 86/2026 | [Fourniture et pose de matériel divers pour l’entretien et la réparation des terrains de sport de la Cité Universitaire M](2026-12-17_86-2026_430943.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 17/12/2026 12:00 | 30/2026 | [Fourniture des panneaux solaires pour les douars de la commune afra.](2026-12-17_30-2026_430910.md) | Commune rurale de AFRA | ZAGORA |
+| 17/12/2026 12:00 | 31/2026 | [Acquisition d’un enclos en pierres pour stabiliser le sol et prévenir les inondations dans les douars timidert tangarfa ](2026-12-17_31-2026_430935.md) | Commune rurale de AFRA | ZAGORA |
+| 17/12/2026 12:00 | 26/2026 | [Entretien des voies communales](2026-12-17_26-2026_430458.md) | Commune AGAFAY | MARRAKECH |
 | 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
 | 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
 | 17/12/2026 13:00 | 61/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-17_61-WRLSH-PT-CPT-BC-2026_431091.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 17/12/2026 14:00 | 39/Ask/2026 | [TRAVAUX D'AMÉNAGEMENT, D'ÉLARGISSEMENTET DE CLÔTURE DU TERRAIN DE SPORT AU DOUAR TISKHT NAIT BRAHIM A LA COMMUNE D’ASKAO](2026-12-17_39-Ask-2026_431243.md) | C.T. D' ASKAOUEN | TAROUDANNT |
+| 17/12/2026 14:30 | 40/Ask/2026 | [Aménagement du Messala Aux Douars : TAMANART, TIMOUMNIN, AIT SMAIL Amalo Timskit Agnya Agadir Tighza ET IMIDER à la comm](2026-12-17_40-Ask-2026_431267.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 17/12/2026 15:00 | BC/CFR/24/2026 | [MISE A NIVEAU DE L’INSTALLATION ELECTRIQUE DE LA SALLE TECHNIQUE PRINCIPALE DE LA CAISSE POUR LE FINANCEMENT ROUTIER](2026-12-17_BC-CFR-24-2026_430988.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
+| 17/12/2026 15:30 | 29/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-17_29-2026_431377.md) | Commune de LEHRI | KHENIFRA |
+| 17/12/2026 16:00 | 30/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-17_30-2026_431396.md) | Commune de LEHRI | KHENIFRA |
+| 17/12/2026 16:30 | 26-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRE](2026-12-17_26-2026_431395.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
 | 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
+| 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
 | 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
+| 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
 
-## Clôturés (82)
+## Clôturés (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
+| 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
 | 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 11:00 | 30/2026 | [voies urbaines : aménagement et signalisation des routes](2026-12-15_30-2026_425885.md) | COMMUNE OULED YAICH | BENI MELLAL |

@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | BC27/2026 | [CONTRÔLE TECHNIQUES ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DU BLOC PÉDAGOGIQUE DE LA PRISON LOCALE DE TAROUDANT](2026-12-16_BC27-2026_429908.md) | DIRECTEUR DE LA PRISON LOCALE DE TAROUDANT | TAROUDANNT |
 | 16/12/2026 16:00 | 26/2026 | [Assistance technique pour réalisation des fiches et des cartes de classification des zones selon leur niveau d’équipemen](2026-12-16_26-2026_430422.md) | Commune TAMAZOUZTE | AL HAOUZ |
 | 16/12/2026 17:00 | BC/34/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume - Contrôle topographique](2026-12-16_BC-34-2026_429880.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
@@ -15,12 +14,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 17/12/2026 12:00 | 54/DRANEF.O/2026 | [Etude et contrôle pour l’Entretien et la réparation des logements administratifs relevant de la DRANEF de l’Oriental y c](2026-12-17_54-DRANEF-O-2026_430734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 14:00 | 101/2026/DRANEF-FM | [Assistance au maitre d’ouvrage pour le suivi de l’exécution des travaux de réhabilitation et d’entretien du chemin fores](2026-12-17_101-2026-DRANEF-FM_430896.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | BOULEMANE |
+| 18/12/2026 10:00 | 35/2026 | [La tenue de la Comptabilité Générale de la CARSM pour l’exercice 2026](2026-12-18_35-2026_431290.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 18/12/2026 10:30 | 22/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune RDA](2026-12-18_22-2026_431165.md) | Province de BENSLIMANE | BENSLIMANE |
+| 18/12/2026 10:30 | 21/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune Oul](2026-12-18_21-2026_431130.md) | Province de BENSLIMANE | BENSLIMANE |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
-## Clôturés (14)
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 15/12/2026 10:20 | 16/2026/CAICG | [Mise à jour du système de management des risques au sein de l’ORMVA de la Moulouya.](2026-12-15_16-2026-CAICG_428069.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE MELOUIA | BERKANE |
 | 15/12/2026 09:00 | 98/2026 | [Assistance technique pour le suivi et la réception des travaux de réalisation de terrains de proximité en gazon synthéti](2026-12-15_98-2026_426752.md) | Commune de AOURIR | AGADIR IDA OU TANANE |

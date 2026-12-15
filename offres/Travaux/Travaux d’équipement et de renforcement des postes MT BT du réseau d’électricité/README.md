@@ -2,13 +2,15 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 16/12/2026 15:00 | 132/2026 | [Fourniture pose et installation d'un réseau de panneaux solaires LED](2026-12-16_132-2026_428371.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 16/12/2026 17:00 | 100/DMSPSD/2026 | [Travaux de branchement d’électricité -raccordement à 22 KV du dispensaire rural BM ZIANE — TSAFT relevant de la Délégati](2026-12-16_100-DMSPSD-2026_430663.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 17/12/2026 14:30 | 22/2026 | [Renforcement de réseau électrique de la cuisine de la prison locale oued laou](2026-12-17_22-2026_431209.md) | DIRECTEUR DE LA PRISON LOCALE D'OUED-LAOU TETOUAN | TETOUAN |
+| 22/12/2026 12:00 | CONS64/2026 | [Travaux de réalisation des installations électriques, d'alimentation et de distribution basse tension, ainsi que du rése](2026-12-22_CONS64-2026_431435.md) | CAISSE NATIONALE DE SECURITE SOCIALE | IFRANE |
 
 ## Clôturés (6)
 

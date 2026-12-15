@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
-| 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
 | 16/12/2026 12:00 | 60/2026/DRSPSRO | [Achat de Fournitures informatiques destiné à la DRSPSRO](2026-12-16_60-2026-DRSPSRO_429935.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 05/LTIA/2026 | [Achat Lampe pour vidéo projecteur destine au lycée technique al idrissi](2026-12-16_05-LTIA-2026_429860.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
@@ -23,12 +21,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | PMP-TG-71/2026 | ❌ [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-71-2026_430765.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 19:50 | PMP-TG-72/2026 | [Achat complémentaire de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-72-2026_430789.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 13:00 | 8/FNC/2026 | [Achat de Fourniture Informatique pour le laboratoire 2GBEI](2026-12-17_8-FNC-2026_431070.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 17/12/2026 15:00 | 35/2026 | [Acquisition du Matériel Informatique.](2026-12-17_35-2026_431261.md) | COMMUNE DE FEZOUANE | BERKANE |
+| 17/12/2026 15:20 | 26/2026 | [Achat des fournitures informatiques relevant du District Sanitaire Casa-Anfa.](2026-12-17_26-2026_431306.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 17/12/2026 15:30 | 62FC/2026 | [Achat de fourniture informatique](2026-12-17_62FC-2026_431352.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
 
-## Clôturés (49)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |

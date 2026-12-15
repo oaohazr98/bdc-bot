@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,8 +34,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 79/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_79-FLSHM-MOH-2026_425760.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 17/12/2026 13:00 | 38/FMD/2026 | [Impression de divers articles au profit de la Faculté de Médecine dentaire de Rabat.](2026-12-17_38-FMD-2026_430864.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 17/12/2026 14:00 | 83/2026 | [Impression d'un ouvrage au profit de l'ENSM dans le cadre de la recherche scientifique :](2026-12-17_83-2026_430874.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 17/12/2026 14:00 | 12/12/FNC/2026 | [Impression d’ouvrage en faveur d’équipe de recherche LVSD.](2026-12-17_12-12-FNC-2026_431184.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 17/12/2026 14:10 | 38/2026/CAGBMK | [Conception et impression des documents techniques](2026-12-17_38-2026-CAGBMK_431248.md) | CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA | BENI MELLAL |
 | 17/12/2026 14:30 | 93/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-17_93-2026ESTF_431060.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
+| 17/12/2026 15:00 | 67-ESEFB-2026 | [Prestation d’édition et d’impression de Trois (03) ouvrages scientifiques du laboratoire Éducation, sciences humaines et](2026-12-17_67-ESEFB-2026_430821.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 17/12/2026 15:30 | BDC31/2026/CAM | [PRESTATION D'IMPRESSION](2026-12-17_BDC31-2026-CAM_431276.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
+| 17/12/2026 16:00 | 43/2026/CMCLSH | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-17_43-2026-CMCLSH_431318.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 17/12/2026 16:00 | 36.2026 | [impression des documents et des attestations au profit des sessions des formations organisées par la dp D’es-smara.](2026-12-17_36-2026_431262.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ES-SMARA | MAROC |
+| 17/12/2026 16:00 | 83/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-17_83-FLSHM-MOH-2026_431008.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 18/12/2026 09:00 | 80/12/FNC/2026 | [Conception et Impression des livres](2026-12-18_80-12-FNC-2026_431403.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 11:30 | 86/2026/CRRAR | [Consultation pour conception, impression et multiplication des supports de communication pour l’Atelier du Projet MCRDV.](2026-12-18_86-2026-CRRAR_431344.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 18/12/2026 12:00 | 14/2026 | [Impression des dossiers au profit de la Faculté des Sciences Juridiques et politiques de Fès.](2026-12-18_14-2026_430891.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 
 ## Clôturés (102)
 

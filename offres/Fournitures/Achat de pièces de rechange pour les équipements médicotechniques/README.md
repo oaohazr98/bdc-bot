@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 13:00 | 49/2026/CHPESS | [l’Achat de pièces de rechanges pour équipement médicaux techniques du Centre Hospitalier Provincial d'Essaouira (Hôpital](2026-12-16_49-2026-CHPESS_430075.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 18/12/2026 10:30 | 100/2026 | [Achat de pièces de rechange pour les fluides médicaux au profit du Centre Hospitalo-Universitaire Mohammed VI d’Oujda](2026-12-18_100-2026_431342.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 18/12/2026 14:00 | 77/2026/SAD/GSTTTA | [L’achat des accessoires et pièces de rechange des moniteurs DRAGER VISTA 120S et respirateurs de réanimation DRAGER EVIT](2026-12-18_77-2026-SAD-GSTTTA_430739.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 18/12/2026 14:00 | 78/2026/SAD/GSTTTA | [Acquisition des batteries des respirateurs de réanimation MAQUET SERVO-N et SERVO-U destinés aux services de réanimation](2026-12-18_78-2026-SAD-GSTTTA_430725.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 18:00 | 23/2026 | [ACHAT MATERIEL DE DECORATION ET DE PAVOISEMENT](2026-12-15_23-2026_429759.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 16/12/2026 11:00 | 12/2026 | [ACQUISITION DE DALOTS ET DES CAHPITAEAUX POUR LES FETES NATIONALES](2026-12-16_12-2026_428691.md) | Commune urbaine de BIOUGRA | CHTOUKA-AIT BAHA |
 | 16/12/2026 12:00 | 19/2026 | [Achat des Drapeaux](2026-12-16_19-2026_426944.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 16/12/2026 12:00 | 88/PO/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI](2026-12-16_88-PO-2026_428582.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
@@ -21,14 +20,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:40 | 84/2026 | [Achat des drapeaux marocains officiels au profit de la DPEE de Meknès.](2026-12-16_84-2026_430652.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 09/2026/c/sab | [Achat de matériel fongible de décoration et de pavoisement](2026-12-17_09-2026-c-sab_430177.md) | Commune rurale de SIDI ALI BOURAKBA | TAZA |
 | 17/12/2026 13:00 | 74/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-17_74-2026_429967.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
+| 17/12/2026 13:00 | 24/2026 | [Achat de petit Matériel fongible de décoration et de pavoisement](2026-12-17_24-2026_431173.md) | C.T. de LAKHNAFIF | TAROUDANNT |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
+| 17/12/2026 22:00 | AAPBCN-18-12/2026-TenteCaidale | [ACQUISITION D UNE TENTE CAIDALE EQUIPEE](2026-12-17_AAPBCN-18-12-2026-TenteCaidale_431339.md) | Commune territorial TLITE | TATA |
 | 18/12/2026 10:30 | 63/ONSSA/DR-RSK/2026 | [Acquisition de portraits officiels de Sa Majesté le Roi Mohammed VI, que Dieu L’assiste, au profit de la Direction Régio](2026-12-18_63-ONSSA-DR-RSK-2026_430906.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
 
-## Clôturés (54)
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 18:00 | 23/2026 | [ACHAT MATERIEL DE DECORATION ET DE PAVOISEMENT](2026-12-15_23-2026_429759.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 15/12/2026 12:20 | BC/TA53/2026 | [Achat de drapeaux officiels et de banderoles pour la DPETL de Taroudant.](2026-12-15_BC-TA53-2026_429664.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 15/12/2026 12:00 | 17/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-15_17-2026_426965.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 12:00 | 13/26 | [Achat de drapeaux marocains du bureau](2026-12-15_13-26_428077.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |

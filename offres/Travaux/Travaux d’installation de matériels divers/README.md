@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 15/12/2026 23:10 | 40/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETL de TAOURIRT](2026-12-15_40-TA-BC-2026_429809.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 10:00 | consultation107/2026 | [INSTALLATION DE STORES](2026-12-16_consultation107-2026_428700.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
@@ -28,13 +27,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | AMG26-030 | [la réparation du fourgon de marque IVECO 2014](2026-12-17_AMG26-030_430862.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 17/12/2026 12:00 | AMG26-028 | [vidange et changement des plaquettes de frein](2026-12-17_AMG26-028_430854.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 17/12/2026 13:00 | 22/2026 | [Travaux d’installation de grillage des sites d’enfouissement des déchets aux divers douars à la CT Ouisselsate province ](2026-12-17_22-2026_430936.md) | Commune rurale de OUISSELSATE | OUARZAZATE |
+| 17/12/2026 13:00 | 54/2026 | [travaux pour la mise en œuvre des panneaux solaire et accessoires pour l’alimentation du château d’eau potable à partir ](2026-12-17_54-2026_431186.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 17/12/2026 13:00 | 57F/2026 | [Fourniture et installation de Huit (08) projecteurs solaires LED autonomes, présentant les caractéristiques techniques m](2026-12-17_57F-2026_431164.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 17/12/2026 14:00 | 38/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-17_38-2026_431105.md) | Commune rurale de BNI SAID | TETOUAN |
 | 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |
+| 17/12/2026 15:00 | 28/2026 | [ACHAT ET POSE DE MATERIELS D ENRETIEN DES POINTS D'EAU](2026-12-17_28-2026_431046.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
+| 18/12/2026 10:00 | 76/I2S/2026 | [Fourniture, livraison, pose, installation et mise en service d’équipements techniques et sanitaires : (1) Distributeurs ](2026-12-18_76-I2S-2026_431428.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 18/12/2026 10:00 | 34/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-18_34-2026_431237.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
 
-## Clôturés (74)
+## Clôturés (75)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |

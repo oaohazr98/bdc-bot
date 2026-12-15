@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,7 +13,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 90/2026 | [L'achat des imprimées au profit de la commune d'assilah](2026-12-17_90-2026_430624.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |
 | 17/12/2026 12:00 | 33/2026 | [Achat de rames de papiers au profit des services de la commune d’ER-RICH](2026-12-17_33-2026_430951.md) | Commune urbaine de ER-RICH | MIDELT |
+| 17/12/2026 15:30 | BDC30/2026/CAM | [ACHAT DE Papier A5](2026-12-17_BDC30-2026-CAM_431273.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
+| 17/12/2026 15:30 | 25/2026 | [Achat des imprimés de pèlerinage relevant du District Sanitaire Casa-Anfa.](2026-12-17_25-2026_431251.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 18/12/2026 12:00 | 90/2026 | [Achat des agendas et calendriers pour la Polyclinique CNSS Oujda](2026-12-18_90-2026_431452.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 
 ## Clôturés (48)

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,8 +16,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 474/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès ( projet CPROMA)](2026-12-17_474-ENA-2026_430377.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 61/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-17_61-FNC-ESTSB-26_430625.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 17/12/2026 12:00 | BC-245-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-17_BC-245-ISSS-2026_430313.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 12:00 | FSBM_BC_127/26 | [Achat de matériel scientifique de mesure pour le département de chimie](2026-12-17_FSBM_BC_127-26_430855.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 17/12/2026 12:10 | 09/12/FNC/2026 | [Achat de matériel scientifique département chimie](2026-12-17_09-12-FNC-2026_431090.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 17/12/2026 14:30 | 0162/HB/FSK/2026 | [Achat de matériel de mesure dans le cadre de la formation continue LUS : Aménagement Hydroagricoles (LUS-AHAG 37FC/2024)](2026-12-17_0162-HB-FSK-2026_431228.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 18/12/2026 12:00 | 72/2026/TDL | [Achat de matériel scientifique.](2026-12-18_72-2026-TDL_430809.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
 ## Clôturés (18)

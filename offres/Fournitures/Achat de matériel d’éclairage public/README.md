@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,10 +24,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 23/ST/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC](2026-12-17_23-ST-2026_430928.md) | Commune rurale de KSAR-BJIR | MAROC, LARACHE |
 | 17/12/2026 12:00 | 12/BC/2026 | [Achat du petit matériel électrique pour la commune de Tancherfi, Caïdat Mestegmeur, Cercle El Aioun, Province de Taourir](2026-12-17_12-BC-2026_430873.md) | Commune rurale de TANCHERFI | TAOURIRT |
 | 17/12/2026 12:00 | 50/be/2026 | [Achat de petit matériel électrique](2026-12-17_50-be-2026_430860.md) | Commune TAKATE | ESSAOUIRA |
+| 17/12/2026 12:00 | 22/2026 | [Entretien de réseaux D'éclairage Public de La Commune.](2026-12-17_22-2026_430834.md) | Commune de SBOUYA | SIDI IFNI |
+| 17/12/2026 13:00 | 64/BA/2026 | [Entretien d’installation d’éclairage public](2026-12-17_64-BA-2026_430842.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 14:00 | 34/SM/2026 | [Achat de matériel d’entretien pour l'éclairage public dans toutes les localités et douars de la commune de tarmigt.](2026-12-17_34-SM-2026_430895.md) | Commune rurale de TARMIGT | OUARZAZATE |
 | 17/12/2026 15:00 | 33/SM/2024 | [Achat de matériel d’entretien pour l'éclairage public au profit de la pole urbain a la commune de tarmigt province d’oua](2026-12-17_33-SM-2024_430851.md) | Commune rurale de TARMIGT | OUARZAZATE |
+| 17/12/2026 15:45 | 56-2026 | [Achat et Fourniture de materiel d'èclairage public à la commune de Laanoussar , Province de Séfrou](2026-12-17_56-2026_431402.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 18/12/2026 10:00 | 25/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune territorial d’Ida-Gougmar, Caïdat d’Ida-Gou](2026-12-18_25-2026_430019.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
+| 18/12/2026 12:00 | 41/2026 | [Achat de petit matériel électrique](2026-12-18_41-2026_427796.md) | Commune BNI OUAL | SIDI KACEM |
+| 21/12/2026 10:00 | 39/2026 | [achat matériel d’entretien pour l’éclairage public](2026-12-21_39-2026_431295.md) | Commune MOUL EL BERGUI | SAFI |
 
 ## Clôturés (50)
 

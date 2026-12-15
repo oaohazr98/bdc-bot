@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 16/12/2026 12:00 | 165/2026/FSJES/UMI | [ACHAT DE LAIT POUR L'IMPRIMEUR](2026-12-16_165-2026-FSJES-UMI_430040.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 16/12/2026 12:00 | 71/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna.](2026-12-16_71-PLT-2026_429985.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 16/12/2026 12:00 | 95/2026 | [Frais de réception à l’occasion de devers cérémonies religieuses avec le tissu associatif local.](2026-12-16_95-2026_429945.md) | Commune urbaine de TIZNIT | TIZNIT |
@@ -19,11 +18,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | HER/23/2026 | [ACHAT DE LAIT MEDICAMENTEUX](2026-12-17_HER-23-2026_430309.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 17/12/2026 12:30 | 20/2026 | [Achat des produits alimentaires pour organisation des réceptions au profit des invités du Conseil de la Province de Bens](2026-12-17_20-2026_431085.md) | Province de BENSLIMANE | BENSLIMANE |
+| 17/12/2026 15:00 | 06MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-17_06MOPLLOUDAYA-BF-2026_431093.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 17/12/2026 15:30 | 37CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-17_37CFP-2026_431195.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
+| 17/12/2026 16:10 | 27/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR ACCUEIL DE DIVERS INVITES DANS LA PROVINCE.](2026-12-17_27-2026-BG_431421.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
+| 18/12/2026 10:00 | CFAZ21/2026 | [Achat de Matiere d'Oeuvre déstinée à la formation des filières de la restauration relevant de l'ISTHT EL HAOUZIA OFPPT /](2026-12-18_CFAZ21-2026_431301.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 
-## Clôturés (47)
+## Clôturés (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 15/12/2026 12:10 | 64/2026 | [Achat de produits et fournitures de pâtisserie et cuisine pour les ateliers éducatifs et professionnels de la formation ](2026-12-15_64-2026_429652.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 14/12/2026 16:45 | BCE/GEP/85/2026 | [Achat de Produits alimentaires pour le fonctionnement de la DPETL de Marrakech (3ème tranche).](2026-12-14_BCE-GEP-85-2026_429479.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |

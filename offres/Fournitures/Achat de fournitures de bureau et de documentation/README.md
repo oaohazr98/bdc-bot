@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (105)
+## ⏳ En cours (112)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 14:20 | BC/TA54/2026 | [Achat de fourniture de Bureau pour le fonctionnement de DPETL de Taroudannt-Tranche 10-](2026-12-15_BC-TA54-2026_429695.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 15/12/2026 14:30 | 28/2026 | [Achat de produits et fournitures pour les ateliers éducatifs des colonies de vacances relevant de la Direction Préfector](2026-12-15_28-2026_429700.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
-| 15/12/2026 14:30 | 41/2026 | [ACHAT FOURNITURE DE BUREAU DE LA COMMUNE OULED BOUALI LOUED](2026-12-15_41-2026_429693.md) | Commune OULAD BOUALI LOUED | MAROC, EL KELAA DES SRAGHNA |
-| 15/12/2026 15:30 | 54/2026 | [Achat de fournitures de bureau pour la direction préfectorale du Ministère délégué auprès du ministère de la jeunesse, d](2026-12-15_54-2026_429724.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
-| 15/12/2026 15:40 | 74/2026 | [Achat de fournitures de bureau pour les Directions provinciales de Khénifra et de Khouribga, relevant du Département de ](2026-12-15_74-2026_429720.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHENIFRA, KHOURIBGA |
-| 15/12/2026 15:40 | 73/2026 | [Achat de fournitures de bureau pour les Directions provinciales d’Azilal et de Fquih Ben Salah, relevant du Département ](2026-12-15_73-2026_429715.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | AZILAL, FQUIH BEN SALAH |
-| 15/12/2026 16:00 | 1.CPGELMIF2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-15_1-CPGELMIF2026_429339.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
-| 15/12/2026 17:30 | 17/2026/ITSAE | [Achat de Fournitures de bureau au profit du bloc administratif de l’Institut des Techniciens Spécialisées en Agriculture](2026-12-15_17-2026-ITSAE_429698.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
-| 15/12/2026 18:00 | 2.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "MARQUEUR pour tableau blanc"](2026-12-15_2-CPGELMIF2026_429487.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
 | 15/12/2026 18:30 | 16/2026/ITSAE | [Achat de Fournitures de bureau au profit du bloc administaratif de l’Institut des Techniciens Spécialisées en Agricultur](2026-12-15_16-2026-ITSAE_429696.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 19:30 | 41-2026 | [Achat de fourniture de bureau pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur .](2026-12-15_41-2026_429775.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 16/12/2026 08:30 | 9/12/FNC/2026 | [Achat de fournitures de bureau pour l'ENCG Agadir](2026-12-16_9-12-FNC-2026_429535.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
@@ -97,25 +88,50 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 20/2026/01 | ❌ [Décision de l annulation d avis de bon commande n 20/2026 relatif aux achat de fourniture de bureau pour motive vice de ](2026-12-17_20-2026-01_430979.md) | Commune TAMESLOHTE | AL HAOUZ |
 | 17/12/2026 12:00 | BC067-FSTS-2026 | [Achat de fournitures de bureau et d’articles de classement destinés aux besoins administratifs de la Faculté des Science](2026-12-17_BC067-FSTS-2026_430919.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 17/12/2026 12:00 | 104/FSTE-2026 | [Achat de fourniture de bureau destiné à la FSTE](2026-12-17_104-FSTE-2026_430904.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 17/12/2026 12:00 | 15/2026 | [Achat de fourniture de bureau](2026-12-17_15-2026_430949.md) | Commune de M'GARTO | SETTAT |
 | 17/12/2026 12:15 | 23/2026 | [Achat fourniture de bureau d’impression papeterie et imprime](2026-12-17_23-2026_430927.md) | Commune de SBOUYA | SIDI IFNI |
 | 17/12/2026 12:30 | 30-2026 | [Achat de fourniture de bureau](2026-12-17_30-2026_431067.md) | Commune de SIDI BOUSHAB | CHTOUKA-AIT BAHA |
 | 17/12/2026 12:30 | 11/2026 | [Achat de Fournitures de bureau, au profit de la faculté d’Economie et de Gestion de Fès.](2026-12-17_11-2026_430947.md) | FACULTE D'ECONOMIE ET DE GESTION-FES | MAROC, FES |
 | 17/12/2026 13:00 | 50/CSO/2026 | [Achat de fourniture pour matériel technique et informatique (toners pour imprimantes) .](2026-12-17_50-CSO-2026_431104.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
 | 17/12/2026 13:00 | 76/2026 | [Achat de tonner destinés aux machines photocopieuses relevant du conseil provincial de Sefrou.](2026-12-17_76-2026_431078.md) | Province de SEFROU | SEFROU |
+| 17/12/2026 13:00 | 12/2026/CT/AY | [Achat de fourniture de bureau](2026-12-17_12-2026-CT-AY_431163.md) | Commune rurale de AOUINT YGHOUMMANE | ASSA-ZAG |
+| 17/12/2026 13:00 | 10/2026 | [Achat de fourniture de bureau pour la commune Amersid](2026-12-17_10-2026_431159.md) | Commune de AMERSID | MIDELT |
+| 17/12/2026 13:00 | 04/2026 | [Achat de fourniture de bureau et de documentation pour le compte du groupement des collectivités territoriales Sidi Kace](2026-12-17_04-2026_431128.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 17/12/2026 14:00 | 86/2026 | [Achat de fourniture de bureau pour le projet ares de l'ensm](2026-12-17_86-2026_431073.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 17/12/2026 14:00 | 47/BC/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF SOUSS MASSA A TATA.](2026-12-17_47-BC-2026_431072.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
+| 17/12/2026 14:30 | 007/2026 | [Achat des fournitures de bureau au profit de la Faculté d'Economie et de Gestion de Safi](2026-12-17_007-2026_431268.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |
 | 17/12/2026 15:00 | 56/2026 | [Achat de fournitures de bureau au profit de la cité des Métiers et Compétences Tanger Tétouan Al-Hoceima.](2026-12-17_56-2026_430758.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 17/12/2026 15:00 | 22/2026 | [Achat de fournitures de bureau, papeterie et imprimés au profit de la Direction Régionale de l'Habitat et de la Politiqu](2026-12-17_22-2026_431281.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE OUJDA | OUJDA-ANGAD |
+| 17/12/2026 15:00 | 06/2026/ANEPCE | [Achat de fournitures de Bureau pour le besoin de la direction régionale de l’ANEP du Centre Est.](2026-12-17_06-2026-ANEPCE_431148.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE EST | FES |
+| 17/12/2026 15:00 | 23/2026 | [Achat de fourniture de bureau pour le compte de la commune de Bni Lent - Province de Taza.](2026-12-17_23-2026_430602.md) | COMMUNE BNI LENT | TAZA |
+| 17/12/2026 15:15 | 81/ENSATE/2026 | [Achat de fournitures de bureau - départements de l'ENSA de Tétouan](2026-12-17_81-ENSATE-2026_431108.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 17/12/2026 16:00 | 47/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL NADOR.](2026-12-17_47-2026_431387.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 17/12/2026 16:00 | 35.2026 | [achat de fournitures de bureau au profit des sessions des formations organisées par la dp D’es-smara](2026-12-17_35-2026_431255.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ES-SMARA | MAROC |
+| 17/12/2026 16:30 | 27/2026/Menara | [Achat de cachets professionnels.](2026-12-17_27-2026-Menara_431300.md) | Arrondissement MENARA | MAROC, MARRAKECH |
+| 18/12/2026 09:00 | 46/2026/INRH/CSPAA | [Achat de fourniture de bureau pour CSPAA-TANGER (envoi des fiches techniques avants date d’ouverture à SEDDIK@INRH.MA)](2026-12-18_46-2026-INRH-CSPAA_431333.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 18/12/2026 10:00 | 17-BCN-2026-CRIRSK | [Achat de fournitures de bureau au profit du Centre Régional d’Investissement de la Région Rabat-Salé-Kénitra](2026-12-18_17-BCN-2026-CRIRSK_426661.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT |
 | 18/12/2026 10:00 | 33/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-18_33-2026_430340.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 18/12/2026 10:00 | 14/2026 | [Achat du Toner avec certificat d'originalité du fournisseur pour l'ANAPEC.](2026-12-18_14-2026_430271.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
+| 18/12/2026 10:00 | 38/2026 | [Achat de fournitures de bureau](2026-12-18_38-2026_431291.md) | CHAMBRE DE L'ARTISANAT DE LA REGION BENI MELLAL KHENIFRA | BENI MELLAL |
 | 18/12/2026 10:15 | 34/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-18_34-2026_430352.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 18/12/2026 10:30 | 12/2026 | [Achat de fourniture de bureau et produit d’impression](2026-12-18_12-2026_430315.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
+| 18/12/2026 11:00 | 15/2026 | [Achat de fournitures de bureau pour le siège de l'ANAPEC](2026-12-18_15-2026_430467.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 18/12/2026 12:00 | 06-2026/PL | [Achat de fournitures bureautiques destinées au PRD Berrechid, au titre de l’année de formation 2026-2027](2026-12-18_06-2026-PL_430351.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
+| 18/12/2026 12:00 | 45FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-18_45FCN2026_431271.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 
-## Clôturés (256)
+## Clôturés (265)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 18:00 | 2.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "MARQUEUR pour tableau blanc"](2026-12-15_2-CPGELMIF2026_429487.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 15/12/2026 17:30 | 17/2026/ITSAE | [Achat de Fournitures de bureau au profit du bloc administratif de l’Institut des Techniciens Spécialisées en Agriculture](2026-12-15_17-2026-ITSAE_429698.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 16:00 | 1.CPGELMIF2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-15_1-CPGELMIF2026_429339.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 15/12/2026 15:40 | 74/2026 | [Achat de fournitures de bureau pour les Directions provinciales de Khénifra et de Khouribga, relevant du Département de ](2026-12-15_74-2026_429720.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHENIFRA, KHOURIBGA |
+| 15/12/2026 15:40 | 73/2026 | [Achat de fournitures de bureau pour les Directions provinciales d’Azilal et de Fquih Ben Salah, relevant du Département ](2026-12-15_73-2026_429715.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | AZILAL, FQUIH BEN SALAH |
+| 15/12/2026 15:30 | 54/2026 | [Achat de fournitures de bureau pour la direction préfectorale du Ministère délégué auprès du ministère de la jeunesse, d](2026-12-15_54-2026_429724.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 15/12/2026 14:30 | 28/2026 | [Achat de produits et fournitures pour les ateliers éducatifs des colonies de vacances relevant de la Direction Préfector](2026-12-15_28-2026_429700.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
+| 15/12/2026 14:30 | 41/2026 | [ACHAT FOURNITURE DE BUREAU DE LA COMMUNE OULED BOUALI LOUED](2026-12-15_41-2026_429693.md) | Commune OULAD BOUALI LOUED | MAROC, EL KELAA DES SRAGHNA |
+| 15/12/2026 14:20 | BC/TA54/2026 | [Achat de fourniture de Bureau pour le fonctionnement de DPETL de Taroudannt-Tranche 10-](2026-12-15_BC-TA54-2026_429695.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 15/12/2026 13:15 | 76/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels pour les centres de sauvegarde de l'enfan](2026-12-15_76-2026_429628.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 15/12/2026 13:15 | 18/2026 | [Achat de fournitures de bureau](2026-12-15_18-2026_429667.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 15/12/2026 13:00 | 63/2026 | [achat de fournitures de bureau au profit du centre des examens](2026-12-15_63-2026_423134.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
@@ -207,12 +223,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 29/2026 | [Achat de fournitures de bureau au profit des services de la DPETL d'Al Hoceima Partie 4.](2026-12-14_29-2026_426337.md) | LE DIRECTEUR PROVINCIAL L DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE AL HOCEMA | AL HOCEIMA |
 | 14/12/2026 10:00 | 50/CCISRSK/2026 | [Achat de fourniture de bureau au profit de la chambre de commerce de la région de rabat sale kenitra](2026-12-14_50-CCISRSK-2026_425685.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 14/12/2026 10:00 | 03/2026/AUSY | [Achat de fournitures de bureau](2026-12-14_03-2026-AUSY_428236.md) | AGENCE URBAINE DE SAFI | SAFI |
-| 14/12/2026 10:00 | 49/2026 | [Achat de fourniture de bureau](2026-12-14_49-2026_428234.md) | FACULTE OSSOUL EDDINE TETOUAN | TETOUAN |
-| 14/12/2026 10:00 | 43/2026 | [Achat de fournitures de bureau et de documentation au profit de la cite universitaire sais 1 Fès .](2026-12-14_43-2026_427966.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 14/12/2026 10:00 | 25/ELEBC/DAAJG/MTL/2026 | [Achat de fourniture de bureau au profit des services relevant du Ministère du Transport et de la Logistique](2026-12-14_25-ELEBC-DAAJG-MTL-2026_427521.md) | Ministère de l'Equipement et du Transport (Département du Transport) Direction des Affaires Administratives | RABAT |
-| 14/12/2026 10:00 | 134/2026/FSO | [Achat de fourniture de bureau pour la Faculté des Sciences d’Oujda](2026-12-14_134-2026-FSO_425588.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 30/2026 | [Achat de Fournitures de bureaux.](2026-12-14_30-2026_428765.md) | Commune rurale de ASJEN | OUEZZANE |
-| 14/12/2026 10:00 | 62/26 | [ACHAT DES CACHETS POUR CHP BERKANE](2026-12-14_62-26_428666.md) | CENTRE HOSPITALIER PROVINCIAL DE BERKANE | BERKANE |
-| 14/12/2026 10:00 | 41/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-14_41-2026_428658.md) | C.T. de IGOUDAR MNABHA | TAROUDANNT |
-| 14/12/2026 10:00 | 08/2026DRDEMA | [Achat de fournitures de bureau, papier et consommables pour photocopieurs pour le compte de la Direction Régionale du Dé](2026-12-14_08-2026DRDEMA_428611.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 10:00 | BC/27/2026 | [Achat de fournitures de bureau pour le compte de la DRETL de Drâa-Tafilalet](2026-12-14_BC-27-2026_428556.md) | LA DIRECTION REGIONALE DE L’EQUIPEMENT, DU TRANSPORT DE LA LOGISTIQUE ET DE L’EAU DE DRAA TAFILALT | ERRACHIDIA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 22:00 | 38/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-16_38-CTA-2026_430811.md) | Commune de ANEMZI | MIDELT |
 | 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 17/12/2026 11:00 | BC20/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-17_BC20-2026-ABHM_430841.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, MIDELT |
+| 17/12/2026 12:00 | 23/2026 | [Achat de la matière d’œuvre et petit outillage « Gaz » pour le complexe de formation professionnelle industriel OUJDA.](2026-12-17_23-2026_430884.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 17/12/2026 16:00 | 40/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE » AU PROFIT DE L’INTERNAT L’ISMTRL TAOURIRT](2026-12-17_40-2026_431425.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 18/12/2026 15:30 | 11/2026 | [Frais de chauffage et Produits de chauffage au profit de la commune Amersid.](2026-12-18_11-2026_431343.md) | Commune de AMERSID | MIDELT |
 
 ## Clôturés (17)
 

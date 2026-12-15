@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 16:00 | 32/2026 | [Achat de produit D'entretien , de nettoyage et D'hygiène](2026-12-15_32-2026_429725.md) | Commune rurale Sidi Abed | EL JADIDA |
-| 15/12/2026 16:20 | 37/2026 | [Achat de produits nécessaire pour les opérations de nettoyage des locaux de la Direction Régionale de l’Equipement, du T](2026-12-15_37-2026_429737.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
-| 15/12/2026 18:00 | 22/2026 | [Achat produits de nettoyage](2026-12-15_22-2026_429750.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 15/12/2026 23:15 | 52/2026 | [achat de produits d 'entretien et de nettoyage destinés à l 'entretien des bâtiments administratifs abritant les locaux ](2026-12-15_52-2026_429807.md) | 7003 - DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION FES | FES, SEFROU |
 | 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
@@ -41,13 +38,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 25/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-17_25-2026_430981.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
 | 17/12/2026 12:00 | 23/2026 | [ACHAT DE PRODUIT MENAGER](2026-12-17_23-2026_430963.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
 | 17/12/2026 12:15 | 72/CTAMRI/2026 | [ACHAT TUYAUX POUR ARROSAGE AU PROFIT DE LA COMMUNE](2026-12-17_72-CTAMRI-2026_431022.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
+| 17/12/2026 14:00 | 13/12/FNC/2026 | [ACHAT DE PRODUITS D’ENTRTIEN pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-17_13-12-FNC-2026_431200.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 14:30 | 49/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_49-2026_430972.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 17/12/2026 14:30 | 477/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-17_477-ENA-2026_431257.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 17/12/2026 15:30 | 26/2026 | [Achat de produits désinfectants](2026-12-17_26-2026_431242.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
+| 17/12/2026 16:10 | 49/2026 | [Achat de détergents et produits de nettoyage pour le service lingerie et des services administratifs de la Cité Universi](2026-12-17_49-2026_431440.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 18/12/2026 10:00 | 48/2026/OR/OZ/BC | [Achat de détergents, de produits de nettoyage et d'hygiène pour le compte de l’ORMVAO.](2026-12-18_48-2026-OR-OZ-BC_431432.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 21/12/2026 11:00 | 43-2026 | [Achat de Produits de Désinfection](2026-12-21_43-2026_430980.md) | Commune TAGHJIJT | GUELMIM |
 
-## Clôturés (131)
+## Clôturés (134)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 18:00 | 22/2026 | [Achat produits de nettoyage](2026-12-15_22-2026_429750.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
+| 15/12/2026 16:20 | 37/2026 | [Achat de produits nécessaire pour les opérations de nettoyage des locaux de la Direction Régionale de l’Equipement, du T](2026-12-15_37-2026_429737.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN | AGADIR IDA OU TANANE |
+| 15/12/2026 16:00 | 32/2026 | [Achat de produit D'entretien , de nettoyage et D'hygiène](2026-12-15_32-2026_429725.md) | Commune rurale Sidi Abed | EL JADIDA |
 | 15/12/2026 13:50 | 17/2026 | [: ACHAT DE PRODUITS D'HYGIÈNE ET DE DÉSINFECTION AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION ](2026-12-15_17-2026_429691.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 13:35 | 18/2026 | [ACHAT DE PRODUITS DE NETTOYAGE AU PROFIT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVI](2026-12-15_18-2026_429687.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 12:45 | 74/2026 | [ACHAT DE PRODUITS D’ENTRETIEN AU PROFIT DES MAISONS DE JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JE](2026-12-15_74-2026_429624.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
@@ -145,6 +150,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:00 | 90/CHPT/2026 | [Achat de produits d’hygiène destinés au service maternité pour CHP TAOURIRT](2026-12-12_90-CHPT-2026_427385.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 12/12/2026 14:30 | 88/CHPT/2026 | [Achat de produits d’hygiène destinés au service radiologie au Centre Hospitalier Provincial De Taourirt .](2026-12-12_88-CHPT-2026_427226.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 12/12/2026 14:00 | 37/jeunesse/2026 | [Achat de détergents et produits de nettoyage pour les établissements relevant de la Direction Provinciale du département](2026-12-12_37-jeunesse-2026_427106.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 12/12/2026 13:30 | 87/CHPT/2026 | [Achat des produits d'hygiène destinés au service d’hospitalisation au Centre Hospitalier Provincial de Taourirt](2026-12-12_87-CHPT-2026_427156.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 12/12/2026 12:30 | 28/2026 | [Achat de Produits Désinfectants](2026-12-12_28-2026_427055.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 12/12/2026 12:00 | 164/2026 | [Achat des produits d’hygiène pour l’institut Supérieur des Professions Infirmières et Techniques de Santé d’Agadir annex](2026-12-12_164-2026_426613.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | TIZNIT |

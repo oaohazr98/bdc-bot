@@ -2,13 +2,16 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 14:30 | 473/ENA/2026 | [Location de deux (2) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décemb](2026-12-16_473-ENA-2026_430079.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 16/12/2026 15:00 | 155FCT-FSAC/2026 | [location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-16_155FCT-FSAC-2026_430436.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 15:00 | 475/ENA/2026 | [Location de deux (2) véhicules de cinq (5) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décem](2026-12-16_475-ENA-2026_430434.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 17/12/2026 12:00 | 60/WRLSH/PT/CPT/BC/2026 | [Location de véhicules (7 SUV 4x4 et 7 Citadines) avec chauffeur et carburant inclus au profit de conseil provincial de T](2026-12-17_60-WRLSH-PT-CPT-BC-2026_431063.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 17/12/2026 14:15 | 60/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-17_60-2026_431272.md) | Commune JAIDATE | REHAMNA |
+| 17/12/2026 15:10 | AvisN79/2026 | [Location d’un autocar pour une sortie de terrain pédagogique et scientifique vers le moyen Atlas au profit des étudiant ](2026-12-17_AvisN79-2026_431307.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |
 | 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 
 ## Clôturés (8)

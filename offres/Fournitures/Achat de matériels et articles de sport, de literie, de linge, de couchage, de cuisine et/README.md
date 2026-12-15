@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 14:30 | 243/2026/CHPG | [Achat de matelas médical hospitalier pour CHP Guercif](2026-12-15_243-2026-CHPG_429706.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 15/12/2026 14:35 | 244/2026/CHPG | [Achat de lits d'Hospitalisations pour CHP Guercif](2026-12-15_244-2026-CHPG_429707.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 15/12/2026 14:45 | 245/2026/CHPG | [achat de berceau médical pour CHP GUERCIF](2026-12-15_245-2026-CHPG_429709.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 15/12/2026 15:25 | 84/DPB/2026 | [Achat de mobilier d'internat au profit des internes des écoles communautaires et des établissements collégiaux relevant ](2026-12-15_84-DPB-2026_429538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
-| 15/12/2026 15:30 | 86/DPB/2026 | [Achat de deux (02) réfrigérateurs double porte grand volume (500 à 550 Litres) au profit des cantines scolaires des étab](2026-12-15_86-DPB-2026_429555.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
-| 15/12/2026 16:30 | 70/2026/DAAJ | [Achat de matériel de cuisine pour le compte du Ministère de l'Agriculture, de la Pêche Maritime et de la souveraineté al](2026-12-15_70-2026-DAAJ_429164.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
-| 15/12/2026 17:00 | 29/2026 | [ACHAT D'EQUIPEMENTS INDIVIDUELS DES SPORTIFS POUR LES DEUX CSP : (ITZER ET IMILCHIL) relevant de LA DIRECTION PROVINCIAL](2026-12-15_29-2026_429743.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
 | 15/12/2026 21:25 | AABC/33/2026/IF | [Fourniture de couvertures de lit pour les abris de neige relevant de la DPETL d’Ifrane](2026-12-15_AABC-33-2026-IF_429794.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 09:00 | 19/2026/ITAT/BC | [Achat de matériel et d'articles pour internat de l’ITA de Tiflet](2026-12-16_19-2026-ITAT-BC_429815.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
@@ -42,15 +35,28 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | BC37/2026/CMR | [Fourniture de Boites à Kleenex et de Caches Bouteilles destinés aux cérémonies officielles de la CMR.](2026-12-17_BC37-2026-CMR_430921.md) | LA CAISSE MAROCAINE DES RETRAITES | RABAT |
 | 17/12/2026 12:00 | 38-2026 | [ACHAT ARTICLES DE SPORT COMMUNE TERRITORIALE OUM RABIA PROVINCE KHENIFRA](2026-12-17_38-2026_430858.md) | Commune de OUM RABIA | KHENIFRA |
 | 17/12/2026 12:30 | 44/2026CMC | [Achat du matériel de cuisine destinée à la formation au sein du pôle Agriculture et Agro-industrie de la Cité des Métier](2026-12-17_44-2026CMC_428366.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 17/12/2026 13:30 | 33CUAR2026 | [Achat d’articles de sport au profit de la Cité Universitaire Agdal RABAT](2026-12-17_33CUAR2026_429718.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
+| 17/12/2026 14:00 | 115/2026 | [Achat de linge au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-17_115-2026_431145.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 17/12/2026 14:00 | 37/2026 | [ACHAT DE MATERIEL DE SPORT](2026-12-17_37-2026_431132.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 17/12/2026 15:00 | 17/2026/OFPPT/CMC-BMK | [Achat de matériel sportif pour la formation en éducation physique pour la Cité des Métiers et des Compétences Béni Mella](2026-12-17_17-2026-OFPPT-CMC-BMK_431019.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 17/12/2026 15:30 | 48/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_48-2026_430871.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 16:00 | BC066-FSTS-2026 | [Achat de matériel, d’équipements et de tenues sportifs destinés aux activités sportives de la Faculté des Sciences et Te](2026-12-17_BC066-FSTS-2026_430912.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 18/12/2026 09:00 | 19/2026/OFPPT/CMC-BMK | [Fourniture des rideaux d’obscurcissement à la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_19-2026-OFPPT-CMC-BMK_431411.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 18/12/2026 13:00 | AV41/BC/2026 | [Achat de matériel de cuisine et de buanderie](2026-12-18_AV41-BC-2026_431178.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
+| 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 
-## Clôturés (102)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 17:00 | 29/2026 | [ACHAT D'EQUIPEMENTS INDIVIDUELS DES SPORTIFS POUR LES DEUX CSP : (ITZER ET IMILCHIL) relevant de LA DIRECTION PROVINCIAL](2026-12-15_29-2026_429743.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
+| 15/12/2026 16:30 | 70/2026/DAAJ | [Achat de matériel de cuisine pour le compte du Ministère de l'Agriculture, de la Pêche Maritime et de la souveraineté al](2026-12-15_70-2026-DAAJ_429164.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
+| 15/12/2026 15:30 | 86/DPB/2026 | [Achat de deux (02) réfrigérateurs double porte grand volume (500 à 550 Litres) au profit des cantines scolaires des étab](2026-12-15_86-DPB-2026_429555.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
+| 15/12/2026 15:25 | 84/DPB/2026 | [Achat de mobilier d'internat au profit des internes des écoles communautaires et des établissements collégiaux relevant ](2026-12-15_84-DPB-2026_429538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
+| 15/12/2026 14:45 | 245/2026/CHPG | [achat de berceau médical pour CHP GUERCIF](2026-12-15_245-2026-CHPG_429709.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 15/12/2026 14:35 | 244/2026/CHPG | [Achat de lits d'Hospitalisations pour CHP Guercif](2026-12-15_244-2026-CHPG_429707.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 15/12/2026 14:30 | 243/2026/CHPG | [Achat de matelas médical hospitalier pour CHP Guercif](2026-12-15_243-2026-CHPG_429706.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 15/12/2026 12:30 | 14-2026 | [Achat de matériel de sport au profit du Centre socio-sportif de proximité Lalla Meriem relevant de la Direction provinci](2026-12-15_14-2026_429661.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE et SPORTS A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 15/12/2026 12:00 | AVISN46/2026 | [achat de matériel de cuisine au compte de l’Ecole Nationale d’Intelligence Artificielle et du Digital Berkane.](2026-12-15_AVISN46-2026_428291.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 15/12/2026 12:00 | 34/2026/CHPESS | [Fourniture et installation des lits de psychiatrie au profit du CHP ESSAOUIRA](2026-12-15_34-2026-CHPESS_428910.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
@@ -144,10 +150,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 02-26-BF-FD-CMC | [Achat d’articles de sport (football, basketball, handball et arbitrage) pour les activités sportives des stagiaires de l](2026-12-11_02-26-BF-FD-CMC_425123.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 11/12/2026 14:00 | 58SP2026 | [ACHAT DE LIT SUPERPOSÉ POUR LE INSTITUT DE FORMATION DOUANIERE A BENSLIMANE](2026-12-11_58SP2026_426005.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | BENSLIMANE |
 | 11/12/2026 13:30 | 85-BC-ENSA-2026 | [Achat du matériel du sport pour l’ENSA de Berrechid](2026-12-11_85-BC-ENSA-2026_425573.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
-| 11/12/2026 13:00 | 232/2026/CHPG | [Fourniture de matériel de literie destinés aux services de soins pour CHP GUERCIF](2026-12-11_232-2026-CHPG_425790.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 11/12/2026 13:00 | 062/2026 | [Fourniture et Installation d’une machine à laver Professionnel à la Prison Locale Safi.](2026-12-11_062-2026_425738.md) | DIRECTEUR DE LA PRISON DE SAFI | SAFI |
-| 11/12/2026 13:00 | 39.2026 | ❌ [Achat d'articles de sport](2026-12-11_39-2026_425560.md) | Commune de TANGARFA | SIDI IFNI |
-| 11/12/2026 12:00 | 119/2026/ISTAHTT | [Achat matériels de cuisine de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique de Touarga](2026-12-11_119-2026-ISTAHTT_425568.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
-| 11/12/2026 11:00 | 10/2026 | [Acquisition, livraison, montage, fixation, essais et mise en service du matériel de sport au profit du Centre socio-spor](2026-12-11_10-2026_425381.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SIDI BENNOUR | SIDI BENNOUR |
-| 11/12/2026 09:00 | 69/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-11_69-CUT-2026_425316.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 10/12/2026 17:30 | 59/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-10_59-2026_425302.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |

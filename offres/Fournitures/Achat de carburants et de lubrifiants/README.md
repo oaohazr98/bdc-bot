@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
 | 16/12/2026 12:00 | 26/2026 | [ACHAT DE CARBURANTS](2026-12-16_26-2026_430038.md) | Commune territorial TIGZMERTE | TATA |
 | 16/12/2026 12:00 | 30/2026/BC/CTN | [ACHAT DE CARBURANT](2026-12-16_30-2026-BC-CTN_429936.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 16/12/2026 12:00 | 468/ENA/2026 | [Acquisition de carburant gasoil 50 pour chaudière internat de l'Ecole Nationale d'Agriculture de Meknès](2026-12-16_468-ENA-2026_424635.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -24,13 +23,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:30 | 06/2026 | [Achat du gaz pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-17_06-2026_430640.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
 | 17/12/2026 11:00 | 07/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-17_07-2026_430650.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
 | 17/12/2026 12:00 | 11-GOS-2026 | [Achat de carburant au profit du Groupement Oued Souss Province de Taroudannt](2026-12-17_11-GOS-2026_427160.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES OUED SOUSS | TAROUDANNT |
+| 17/12/2026 12:00 | AMG26-029 | [ACHAT DE GASOIL POU INCINERATEUR DE LA FOURRIERE ANIMALIERE](2026-12-17_AMG26-029_430856.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 17/12/2026 14:15 | 14/BC/2026 | [ACHAT DE LUBRIFIANTS AU PROFIT DU PARC AUTOMOBILES](2026-12-17_14-BC-2026_431266.md) | COMMUNE TICHLA | AOUSSERD |
+| 17/12/2026 15:40 | 70/2026 | [ACHAT DE CARBURANTS](2026-12-17_70-2026_430859.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 17/12/2026 16:00 | 82/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-17_82-2026_430685.md) | Commune rurale de AIT-YAHYA | MIDELT |
+| 18/12/2026 09:00 | 51/CARLSH/2026 | [Achat de carburants](2026-12-18_51-CARLSH-2026_431232.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 18/12/2026 10:00 | 14/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-18_14-2026_431384.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
 
-## Clôturés (31)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:00 | 32/2026 | [Fourniture de gasoil pour aménagement terrain de sport et certains pistes relevant de la commune en utilisant des engins](2026-12-15_32-2026_427565.md) | Commune rurale de TIZI N'ISLY | BENI MELLAL |
 | 15/12/2026 13:30 | 38/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-15_38-TA-BC-2026_429684.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 15/12/2026 13:00 | 17/2026 | [Achat de carburants et de lubrifiants](2026-12-15_17-2026_428198.md) | Commune M'NABHA | MARRAKECH |
 | 15/12/2026 12:00 | 16/2026 | [ACHAT DE CARBURANT.](2026-12-15_16-2026_426943.md) | Commune rurale de MELAAB | ERRACHIDIA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,8 +16,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 53/2026 | [Mise en place d’un système de synchronisation des données de pointage avec le système d’information de la CCIS-SM , y co](2026-12-17_53-2026_430187.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 17/12/2026 11:00 | 48/2026/DRDOE | [Travaux de Nettoyage et d’ étiquetage des armoires informatique de la Direction Régionale de Dakhla Oued Eddahab et agen](2026-12-17_48-2026-DRDOE_430174.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 17/12/2026 12:30 | 35/2026 | [Entretien matériel informatique](2026-12-17_35-2026_430940.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
+| 17/12/2026 13:00 | 68/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-17_68-CAO-2026_431134.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 17/12/2026 14:30 | 47/2026 | [Entretien et réparation courant de matériel informatique.](2026-12-17_47-2026_431244.md) | Commune rurale de TADDART | GUERCIF |
 | 17/12/2026 16:00 | 38/2026/DRSPS | [Entretien et réparation du matériel informatique relevant de la direction régionale de la santé et de la protection soci](2026-12-17_38-2026-DRSPS_430537.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
+| 17/12/2026 16:00 | 62/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-17_62-2026_431383.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 18/12/2026 10:00 | 37/2026 | [Entretien et réparation de matériel informatique « Ordinateur de bureau » à l’administration de CFMNTIOE OUJDA](2026-12-18_37-2026_430939.md) | COMPLEXE DE FORMATION PROFESSIONNELLE OUJDA - JERRADA | OUJDA-ANGAD |
+| 18/12/2026 10:30 | 23/2026 | [Réparation de matériel Informatique au profit du Conseil de la Province de Benslimane](2026-12-18_23-2026_431196.md) | Province de BENSLIMANE | BENSLIMANE |
+| 18/12/2026 11:30 | 34-2026 | [Entretien et réparation courant de matériel informatique](2026-12-18_34-2026_431129.md) | Commune urbaine de EL MARSA | LAAYOUNE |
 
 ## Clôturés (32)
 

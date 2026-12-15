@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 15/12/2026 16:30 | 14/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l'internat de l’Institut des Techniciens Spécialisées en Agriculture d’Er-](2026-12-15_14-2026-ITSAE_429688.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 16/12/2026 09:00 | 67/2026 | [ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA](2026-12-16_67-2026_429755.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 09:00 | 65/2026 | [ACHAT DE PRODUITS DE DESINFECTION DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROV](2026-12-16_65-2026_429751.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 12:30 | 108/2026 | [Achat de produits paramédical pour le centre médical de la cité et son annexe.](2026-12-16_108-2026_430072.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
@@ -18,11 +16,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_HMYR-3-2026_430386.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
 | 17/12/2026 12:00 | 65/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-17_65-2026_430268.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 17/12/2026 13:00 | 55/2026 | [Achat d’articles en produits parapharmaceutiques destinés à la direction Région Tétouan Al-Hoceima.](2026-12-17_55-2026_430745.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 17/12/2026 14:30 | R1/HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_R1-HMYR-3-2026_431059.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
+| 17/12/2026 16:30 | BC43/2026 | [Achat e de Produit de vaccination](2026-12-17_BC43-2026_431170.md) | Commune rurale de TILEMZOUN | TAN-TAN |
+| 18/12/2026 10:00 | OFPPT/DRBK/CFP-BM2/11/2026 | [Achat des matières d’œuvres et d’outillages destinés à la formation, secteur : Métiers de Santé pour l’Institut de Forma](2026-12-18_OFPPT-DRBK-CFP-BM2-11-2026_431443.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 
-## Clôturés (41)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:30 | 14/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l'internat de l’Institut des Techniciens Spécialisées en Agriculture d’Er-](2026-12-15_14-2026-ITSAE_429688.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
+| 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |
 | 15/12/2026 10:00 | 06/2026 | [Achat de petit matériel pour le bureau municipal d’hygiène de la commune de Souk Sebt Ouled Nemma](2026-12-15_06-2026_426443.md) | COMMUNE SOUK SEBT OULED NEMMA | FQUIH BEN SALAH |
 | 15/12/2026 10:00 | 88/2026 | [Achat de produits pharmaceutiques](2026-12-15_88-2026_428725.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |

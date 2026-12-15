@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
 | 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
@@ -28,12 +27,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:15 | 34/2026 | [Achat de ciment au profit de la commune d’Er-Rich](2026-12-17_34-2026_430965.md) | Commune urbaine de ER-RICH | MIDELT |
 | 17/12/2026 13:00 | 764/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-17_764-CAL-2026_430948.md) | CT AIN LOUH | IFRANE |
 | 17/12/2026 13:00 | 31/2026/CTHM | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR CIMETIER DU DOUAR OULED YAALA A LA CT HEL MERBAA](2026-12-17_31-2026-CTHM_430937.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
+| 17/12/2026 13:00 | 59/2026 | [ACHAT DES PRODUIS BRUTE DES CARRIERES (TOUT-VENANT :GNF2 (0/40) POUR ENTRETIE DES PISTES DE LA COMMUNE JAIDATE.](2026-12-17_59-2026_431161.md) | Commune JAIDATE | REHAMNA |
 | 17/12/2026 14:00 | 57/2026 | [Achat de peinture pour l’entretien des bâtiments destinés aux établissements relevant de la Direction Régionale de Tange](2026-12-17_57-2026_430763.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 17/12/2026 14:30 | 51/2026 | [Achat des Buses pour la commune de TIGRIGRA](2026-12-17_51-2026_431293.md) | CT TIGRIGRA | IFRANE |
+| 17/12/2026 14:30 | 50/2026 | [L’achat de produits brutes des carrières (Tout venant).](2026-12-17_50-2026_431264.md) | CT TIGRIGRA | IFRANE |
+| 17/12/2026 15:10 | 37/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION](2026-12-17_37-2026_431338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
+| 17/12/2026 15:15 | 51/CUC/2026 | [Achat de matériaux de construction](2026-12-17_51-CUC-2026_431270.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 18/12/2026 10:00 | 10/2026 | [Achat de ciment](2026-12-18_10-2026_431258.md) | Commune rurale de BOUCHABEL | TAOUNATE |
+| 18/12/2026 10:00 | 20/2026/C.S | [ACHAT DE PEINTURE](2026-12-18_20-2026-C-S_431253.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
+| 18/12/2026 10:00 | 41/2026 | [Achat de ciment](2026-12-18_41-2026_431160.md) | Commune rurale de AIT BLAL | AZILAL |
+| 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |
 
-## Clôturés (88)
+## Clôturés (89)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
 | 15/12/2026 13:00 | 752/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-15_752-CAL-2026_428685.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |

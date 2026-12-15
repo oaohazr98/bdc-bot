@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 12:00 | 06/LTIA/2026 | [Achat de matières premières destiné au lycée technique qualifiant Al Idrissi,et classes BTS Agadir.](2026-12-17_06-LTIA-2026_430828.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
+| 17/12/2026 13:00 | 11/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-17_11-FNC-2026_431154.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 17/12/2026 13:00 | 110/2026 | [Acquisition de matières premières](2026-12-17_110-2026_431092.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 17:00 | 149/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRE ET ENSEIGNEMENT](2026-12-17_149-ESTS-2026_431426.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 18/12/2026 10:00 | 49/2026CMC | [Achat de fournitures et Consommable informatiques destinée à la formation au sein de la Cité des Métiers et des Compéten](2026-12-18_49-2026CMC_431392.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 18/12/2026 10:00 | 39/FMD/2026 | [Achat de matière premières pour les besoins de la Faculté de Médecine Dentaire de Rabat](2026-12-18_39-FMD-2026_431086.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 
 ## Clôturés (15)
 

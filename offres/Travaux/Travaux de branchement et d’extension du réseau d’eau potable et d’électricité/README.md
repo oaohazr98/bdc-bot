@@ -6,18 +6,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 15:30 | 31-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-15_31-2026_428027.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
-| 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 16/12/2026 14:00 | 24/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN.](2026-12-16_24-BP-2026_430299.md) | Province de TETOUAN | TETOUAN |
 | 17/12/2026 10:30 | 24/2026 | [TRAVAUX D’ALIMENTATION EN EAU POTABLE. EQUIPEMENT D’UN (01) PUITS A LA CT DE TNINE AMELLOU.](2026-12-17_24-2026_430819.md) | Commune de TNINE AMELLOU | SIDI IFNI |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |
 | 17/12/2026 12:00 | 26/2026 | [Adduction l’eau potable au DOUAR OULAD SALEM DHAR au profit De La Commune AIN LEGDAH.](2026-12-17_26-2026_430946.md) | Commune rurale de AIN LEGDAH | TAOUNATE |
+| 18/12/2026 10:00 | 59/2026 | [Modification de réseaux basse tension du bd Zrektouni tranche 2 /CT Khénifra](2026-12-18_59-2026_431040.md) | Commune urbaine de KHENIFRA | KHENIFRA |
+| 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |
 
-## Clôturés (20)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
+| 15/12/2026 15:30 | 31-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-15_31-2026_428027.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 15/12/2026 12:00 | 26/2026 | [FOURNITURE ET POSE D'UN GROOUPE ELECTROPOMPE .](2026-12-15_26-2026_428093.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 15/12/2026 11:00 | 22/2026 | [Fourniture et pose de conduites de distribution d’eau avec accessoires pour douar Ait Brahim et Chaibate à la commune Me](2026-12-15_22-2026_425543.md) | Commune MEJJI | ESSAOUIRA |
 | 15/12/2026 10:00 | 34/2026/BP/PFG | [Travaux de branchement du réseau d'électricité au siège de Dar Alaman à Bouarfa.](2026-12-15_34-2026-BP-PFG_427003.md) | Province de FIGUIG | MAROC, FIGUIG |
