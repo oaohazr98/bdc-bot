@@ -6,14 +6,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 23:45 | 66/2026 | [ÉTUDE GÉOTECHNIQUE DU SOLS TERRAIN DESTINÉ À LA CONSTRUCTION D’UN INTERNAT AU SEIN DE L’INSTITUT DES TECHNICIENS SPECIAL](2026-12-15_66-2026_429825.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 18:20 | 33/BP/2026 | [Suivi et contrôle de la qualité des travaux d’aménagement de la piste menant au Douar AGUERDANE sur une longueur de 1 km](2026-12-16_33-BP-2026_430731.md) | Province de TAROUDANT | TAROUDANNT |
 | 17/12/2026 10:00 | 28/2026/CTHM | [ETUDE GEOTECHNIQUE DES TRAVAUX DE CONSTRUCTION DU ROUTES SUR LE TERRITOIRE DE LA COMMUNE HEL MERBAA SUR UNE LONGUEUR DE ](2026-12-17_28-2026-CTHM_430507.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
+| 18/12/2026 10:00 | 22/2026/AREP-MS | [Prestations de contrôle extérieur et de suivi de la qualité des Travaux de signalisation routière et équipements de sécu](2026-12-18_22-2026-AREP-MS_431094.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION MARRAKECH SAFI | MARRAKECH |
 
-## Clôturés (11)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 23:45 | 66/2026 | [ÉTUDE GÉOTECHNIQUE DU SOLS TERRAIN DESTINÉ À LA CONSTRUCTION D’UN INTERNAT AU SEIN DE L’INSTITUT DES TECHNICIENS SPECIAL](2026-12-15_66-2026_429825.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 15/12/2026 11:00 | 35/2026/BP | [suivi essais et contrôle de la qualité des Travaux de construction d’un pont au douar Ait Khouya Aguelmam n’maimi à la c](2026-12-15_35-2026-BP_428923.md) | Province de KHENIFRA | KHENIFRA |
 | 14/12/2026 11:00 | 22/2026 | [ETUDE GEOTECHNIQUE](2026-12-14_22-2026_427123.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 10:00 | 27/2026 | [Contrôle de qualité des travaux de Fourniture et pose des panneaux de signalisation verticale et équipements de sécurité](2026-12-14_27-2026_427508.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MOHAMMADIA | MAROC, MOHAMMADIA |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 09:00 | 67/2026 | [ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA](2026-12-16_67-2026_429755.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
-| 16/12/2026 09:00 | 65/2026 | [ACHAT DE PRODUITS DE DESINFECTION DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROV](2026-12-16_65-2026_429751.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 12:30 | 108/2026 | [Achat de produits paramédical pour le centre médical de la cité et son annexe.](2026-12-16_108-2026_430072.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 14:00 | AA51/2026 | [Achat de produits pharmaceutiques pour la Direction régionale Fès Meknès](2026-12-16_AA51-2026_430004.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 16/12/2026 14:30 | 246/2026/CHPG | [Achat de dispositifs médicaux pour centre d hémodialyse du CHP Guercif](2026-12-16_246-2026-CHPG_430343.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
@@ -21,10 +19,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | OFPPT/DRBK/CFP-BM2/11/2026 | [Achat des matières d’œuvres et d’outillages destinés à la formation, secteur : Métiers de Santé pour l’Institut de Forma](2026-12-18_OFPPT-DRBK-CFP-BM2-11-2026_431443.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 18/12/2026 15:00 | 21/2026/OFPPT/CMC-BMK | [Achat des produits pharmaceutiques pour la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_21-2026-OFPPT-CMC-BMK_431480.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 
-## Clôturés (43)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 09:00 | 67/2026 | [ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA](2026-12-16_67-2026_429755.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
+| 16/12/2026 09:00 | 65/2026 | [ACHAT DE PRODUITS DE DESINFECTION DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROV](2026-12-16_65-2026_429751.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 15/12/2026 16:30 | 14/2026/ITSAE | [Achat de Produits Pharmaceutique au profit de l'internat de l’Institut des Techniciens Spécialisées en Agriculture d’Er-](2026-12-15_14-2026-ITSAE_429688.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 15:00 | 32/2026 | [ACHAT DE PETIT MATERIEL DE BUREAU D’HYGIENE DE LA COMMUNE DE MARTIL.](2026-12-15_32-2026_428827.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 15/12/2026 11:00 | 18/26/CR | [Achat de produits pharmaceutiques pour les BMH de la Commune de Rabat](2026-12-15_18-26-CR_427212.md) | Conseil de la Commune de Rabat | RABAT |

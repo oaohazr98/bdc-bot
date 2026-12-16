@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | BC42/2026 | [AQUISITION DE MOTOCYCLES](2026-12-17_BC42-2026_431153.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 18/12/2026 10:00 | 16/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda SELECTION » ou équivalent au profit de l’Agence Urbaine de Berrechi](2026-12-18_16-2026-AUBB_431526.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
 | 18/12/2026 10:00 | 79/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-18_79-I2S-2026_431456.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 18/12/2026 11:30 | 28/2026 | [Acquisition d’un tracteur, une lame niveleuse et un remorque à benne](2026-12-18_28-2026_431546.md) | Commune rurale de BRACHOUA | KHEMISSET |
 
 ## Clôturés (29)
 

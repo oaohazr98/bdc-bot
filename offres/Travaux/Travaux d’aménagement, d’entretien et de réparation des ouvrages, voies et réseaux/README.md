@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
 | 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
 | 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
+| 18/12/2026 11:30 | 32/2026 | [RENFORCEMENT ET MAINTENANCE DES VOIES URBAINES DE LA COMMUNE TAMALLALT.](2026-12-18_32-2026_431259.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 
 ## Clôturés (84)
 

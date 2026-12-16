@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (89)
+## ⏳ En cours (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 23:00 | 29/2026 | [Elaboration et actualisation des études techniques de (construction -dallage)des rues des quartiers cités à la commune T](2026-12-15_29-2026_429797.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
-| 15/12/2026 23:52 | 67/2026 | [ETUDE TRAVAUX AMENAGEMENT ESPACE VERT](2026-12-15_67-2026_429826.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 10:00 | 18/2026 | [Etudes techniques et suivi des travaux d'aménagement du Siégé et Annexe Administratif de la Direction Provinciale de l'E](2026-12-16_18-2026_428766.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | TAROUDANNT |
 | 16/12/2026 10:00 | 19/2026 | [ÉTUDE TECHNIQUE D’ENTRETIEN D’UNE PISTE À LA COMMUNE TERRITORIALE D'AYIR — PROVINCE DE SAFI, RÉGION MARRAKECH-SAFI • Pis](2026-12-16_19-2026_429082.md) | Commune AYIR | SAFI |
 | 16/12/2026 10:00 | 18/2026 | [ÉTUDE TECHNIQUE D’ENTRETIEN D’UNE PISTE À LA COMMUNE TERRITORIALE D'AYIR — PROVINCE DE SAFI, RÉGION MARRAKECH-SAFI • Pis](2026-12-16_18-2026_429076.md) | Commune AYIR | SAFI |
@@ -69,6 +67,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | 14/2026 | [Etude et assistance technique pour l’adduction des douars de la commune en eau potable.](2026-12-17_14-2026_431355.md) | COMMUNE DE EL FOQRA | KHOURIBGA |
 | 17/12/2026 15:30 | 34/2026 | [SUIVI DES TRAVAUX DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE NATIONALE N° 1 AU DOUAR AIT SI SAID SUR UN LINEAIRE DE 90](2026-12-17_34-2026_431311.md) | Commune urbaine de TALMEST | ESSAOUIRA |
 | 17/12/2026 22:00 | 28BC/CPZ/2026 | [CONTRÔLE DES ÉTUDES D’EXÉCUTION, ASSISTANCE TECHNIQUE AU MAÎTRE D’OUVRAGE ET SUIVI DES TRAVAUX D’ALIMENTATION EN EAU POT](2026-12-17_28BC-CPZ-2026_431509.md) | Province de ZAGORA | ZAGORA |
+| 18/12/2026 09:00 | 39/2026 | [Réalisation d’une Étude Technique pour la construction des pistes suivantes : - piste reliant Bouydighane à Ksirt Chérif](2026-12-18_39-2026_430908.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 18/12/2026 10:00 | 57/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS AUX C](2026-12-18_57-BC-2026_430997.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 18/12/2026 10:00 | 41-2026 | [Etude technique et suivi des travaux pour aménagement et entretien d'un jardin à Hay PAM MADAGH centre.](2026-12-18_41-2026_430872.md) | Commune MADAGH | BERKANE |
 | 18/12/2026 10:00 | 24/RABAT/2026 | [Elaboration des études techniques et suivi des travaux d'aménagement du centre d'éducation et de formation Tamesna à Skh](2026-12-18_24-RABAT-2026_431309.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | SKHIRATE-TEMARA |
@@ -96,10 +95,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 54/CNESTEN/2026 | [Prestation des formations au profit du personnel du CNESTEN](2026-12-23_54-CNESTEN-2026_431380.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 53/CNESTEN/2026 | [Prestation de formations dans différents domaines au profit du personnel du CNESTEN.](2026-12-23_53-CNESTEN-2026_431336.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 
-## Clôturés (101)
+## Clôturés (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 23:52 | 67/2026 | [ETUDE TRAVAUX AMENAGEMENT ESPACE VERT](2026-12-15_67-2026_429826.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
+| 15/12/2026 23:00 | 29/2026 | [Elaboration et actualisation des études techniques de (construction -dallage)des rues des quartiers cités à la commune T](2026-12-15_29-2026_429797.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 15/12/2026 14:00 | 61/2026 | [• optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_61-2026_429649.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 15/12/2026 14:00 | 42/2026 | [Étude hydrologique et hydraulique de trente (30) zones de franchissement et points de coupure situés sur la RN5 entre le](2026-12-15_42-2026_429678.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 12:30 | 41/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-15_41-jeunesse-2026_429654.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
@@ -198,5 +199,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 11/12/2026 11:00 | 28/2026 | [Etude technique pour l'entretien et la réhabilitation des Routes communales et l'ouverture d'un accès a la collectivité ](2026-12-11_28-2026_425317.md) | Commune ASNI | AL HAOUZ |
 | 11/12/2026 11:00 | 15/2026 | [Suivi des travaux d’aménagement et d’entretien des bâtiments administratifs de la direction Régionale de l’Office Nation](2026-12-11_15-2026_425298.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
 | 11/12/2026 10:00 | 14/2026 | [Étude technique pour l’établissement d’un dossier topographique relatif à l’identification des constructions existantes ](2026-12-11_14-2026_425352.md) | Commune urbaine de HATTANE | KHOURIBGA |
-| 11/12/2026 10:00 | 14/2026 | [Actualisation de l’étude technique , et suivi et contrôle d’exécution des travaux de construction des routes à la commun](2026-12-11_14-2026_425234.md) | Commune rurale de AIT MALEK | KHEMISSET |
-| 11/12/2026 10:00 | 49/2026 | [Étude technique relative aux travaux d’aménagement de la piste « Ain Lkhil » sur une longueur approximative de 6,00 km, ](2026-12-11_49-2026_425228.md) | CT TIGRIGRA | IFRANE |

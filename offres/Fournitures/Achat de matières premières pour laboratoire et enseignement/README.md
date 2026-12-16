@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 49/2026CMC | [Achat de fournitures et Consommable informatiques destinée à la formation au sein de la Cité des Métiers et des Compéten](2026-12-18_49-2026CMC_431392.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 10:00 | 39/FMD/2026 | [Achat de matière premières pour les besoins de la Faculté de Médecine Dentaire de Rabat](2026-12-18_39-FMD-2026_431086.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 18/12/2026 10:00 | CMC-FM55/2026 | [Achat de matières premières pour laboratoire et enseignement pour le pôle Artisanat de la CMC Fès-Meknès](2026-12-18_CMC-FM55-2026_431074.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 18/12/2026 14:00 | 17/fsan/26.BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-18_17-fsan-26-BF_431567.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 
 ## Clôturés (15)
 

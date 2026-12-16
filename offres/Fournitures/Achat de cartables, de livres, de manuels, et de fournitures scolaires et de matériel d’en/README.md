@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 23:59 | BC110/2026/CROGON | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit des conseils des oulémas de la région guel](2026-12-15_BC110-2026-CROGON_429829.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM |
 | 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
@@ -40,10 +39,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | 44/2026 | [ACHAT DE LA MATIERE D'OEUVRE "COIFFURE" AU PROFIT DE CFPL ZAIO](2026-12-17_44-2026_431349.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 18/12/2026 10:00 | 14/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour le programme d’innovation entrepreneuriale au profit du com](2026-12-18_14-2026-CFPLKEK_431152.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 
-## Clôturés (43)
+## Clôturés (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 23:59 | BC110/2026/CROGON | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit des conseils des oulémas de la région guel](2026-12-15_BC110-2026-CROGON_429829.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM |
 | 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 15/12/2026 13:35 | 63/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées dans la région de](2026-12-15_63-2026-DRAIRSK-BG_429685.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |

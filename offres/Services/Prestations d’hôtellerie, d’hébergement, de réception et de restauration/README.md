@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (89)
+## ⏳ En cours (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -76,6 +76,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 14:00 | 18/2026 | [Frais de restauration et de réception](2026-12-17_18-2026_430989.md) | Commune rurale de OULMES | KHEMISSET |
 | 17/12/2026 14:00 | 70/LAB/2026 | [Prestation de restauration pour le colloque du 19/12/2026](2026-12-17_70-LAB-2026_431187.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 17/12/2026 14:00 | 10/12/FNC/2026 | [Frais de réception au profit des invités de Colloque « Le Maroc à travers les images et les cartes » organisé par l’équi](2026-12-17_10-12-FNC-2026_431119.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 17/12/2026 14:00 | 15/BC/2026 | [RESTAURATION ET RECEPTION A L'OCCASION DES DIFFERENTS FESTIVAL ORGANISES A LA COMMUNE DE TALGJOUNT.](2026-12-17_15-BC-2026_431214.md) | C.T. de TALGJOUNT | TAROUDANNT |
 | 17/12/2026 14:30 | 11/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIT DU GROUPEMENT ASSAHEL](2026-12-17_11-2026_430751.md) | GROUPEMENT DES COMMUNE LOCALS ASSAHEL | CHEFCHAOUEN |
 | 17/12/2026 14:30 | 251-2026FMPDO | [Pause-café à l’occasion d’un séminaire de formation continue en "Pédagogie médicale".](2026-12-17_251-2026FMPDO_431294.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
 | 17/12/2026 15:00 | 19/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DU CONSEIL DE LA REGION DE L’ORIENTAL.](2026-12-17_19-2026_430847.md) | REGION de ORIENTAL | OUJDA-ANGAD |

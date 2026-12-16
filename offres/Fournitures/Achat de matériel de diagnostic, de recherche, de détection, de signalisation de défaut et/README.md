@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 16:40 | 150/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-17_150-ESTS-2026_431473.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 18/12/2026 10:00 | 29/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Géologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_29-12-FNC-2026_430593.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 12:00 | 72/2026/TDL | [Achat de matériel scientifique.](2026-12-18_72-2026-TDL_430809.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
 ## Clôturés (18)

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 23:40 | 10/DPJY/2026 | [ACHAT ET LIVRAISON DE MOBILIERS D'ENSEIGNEMENT AU PROFIT DE DEUX MAISONS DES JEUNES AL FATH ET IGHOUD RELEVANT DE LA DIR](2026-12-15_10-DPJY-2026_429821.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
-| 16/12/2026 09:00 | 35/CAN/2026 | [Achat de mobilier de bureauau profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_35-CAN-2026_428051.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 16/12/2026 19:30 | 35/2026 | [Achat de mobilier d’enseignement pour les établissements relevant de la direction provinciale de la jeunesse de Berrechi](2026-12-16_35-2026_430780.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 17/12/2026 13:30 | 145/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT](2026-12-17_145-ESTS-2026_431053.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 17/12/2026 14:30 | 109/FONC/2026/FLLA | [Achat de tableaux magnétiques au profit de la FLLA.](2026-12-17_109-FONC-2026-FLLA_431245.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
@@ -17,10 +15,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (7)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 09:00 | 35/CAN/2026 | [Achat de mobilier de bureauau profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_35-CAN-2026_428051.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
+| 15/12/2026 23:40 | 10/DPJY/2026 | [ACHAT ET LIVRAISON DE MOBILIERS D'ENSEIGNEMENT AU PROFIT DE DEUX MAISONS DES JEUNES AL FATH ET IGHOUD RELEVANT DE LA DIR](2026-12-15_10-DPJY-2026_429821.md) | Délégation Provinciale de la Jeunesse et des Spots Youssoufia | YOUSSOUFIA |
 | 14/12/2026 13:00 | 39/ENCGF/2026 | [Achat de mobilier d’enseignement au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_39-ENCGF-2026_427051.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 14/12/2026 10:00 | 29-2026 | [Achat de matériel et de mobilier de bureau destinés L adirection provinciale de la jeunesse à Larache](2026-12-14_29-2026_429219.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE LARACHE | LARACHE |
 | 14/12/2026 09:00 | 340FSTM/2026 | [Achat de mobilier d’enseignement](2026-12-14_340FSTM-2026_426259.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |

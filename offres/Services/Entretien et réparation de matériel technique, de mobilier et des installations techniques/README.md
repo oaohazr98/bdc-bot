@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -32,13 +32,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 14:00 | 100/2026/DRANEF-FM | [Entretien et réparation de matériel de bureau relevant la Direction Régionale de l’Agence Nationale des Eaux et Forêts d](2026-12-17_100-2026-DRANEF-FM_428105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 17/12/2026 14:00 | Consultation139-2026ENSAM | [Entretien et réparation du matériel de laboratoire GIP au profit de l 'ENSAM de Meknès](2026-12-17_Consultation139-2026ENSAM_430034.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 17/12/2026 14:00 | 50/CUC/2026 | [Entretien et Réparation techniques des chaudières de CUC](2026-12-17_50-CUC-2026_431217.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 17/12/2026 14:00 | 30/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](2026-12-17_30-2026_431199.md) | Commune rurale de TEROUAL | OUEZZANE |
 | 17/12/2026 15:30 | 9/2026/DRANEF-LSH | [Entretien et réparation de matériel de bureau relevant de la Direction Régionale de l’Agence Nationale des Eaux et Forêt](2026-12-17_9-2026-DRANEF-LSH_431321.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE, BOUJDOUR, ES-SEMARA |
 | 17/12/2026 16:00 | 46FCN2026 | [Entretien et réparation de matériel pour l'est Dakhla.](2026-12-17_46FCN2026_431320.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN, OUEZZANE, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE, BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA, ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA, GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 17/12/2026 18:00 | 23/2026/ABHDON | [Prestation d’entretien, de diagnostic et de remise en service de l’ascenseur SCHINDLER (535 kg / 7 personnes) installé a](2026-12-17_23-2026-ABHDON_431502.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM |
 | 17/12/2026 18:00 | 27/2026 | [Entretien et réparation du mobilier et du matériel](2026-12-17_27-2026_431470.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
+| 17/12/2026 21:00 | 28/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-17_28-2026_431538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 18/12/2026 10:00 | 53/2026/EXP | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-18_53-2026-EXP_431124.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 18/12/2026 11:00 | 28/EXP-GF/2026 | [Entretien et réparation du mobilier de bureau du siège de la direction provinciale de Guercif -AREF de l’oriental.](2026-12-18_28-EXP-GF-2026_431335.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
+| 18/12/2026 12:00 | 71/2026/AUTTT | [Entretien et réparation du matériel de bureau de l’Agence Urbaine de Taroudannt-Tiznit-Tata .(Avec constitution de la ca](2026-12-18_71-2026-AUTTT_431537.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
 | 18/12/2026 15:00 | 16/2026/CRRAAGD | [Maintenance Curative du réseau informatique du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-18_16-2026-CRRAAGD_431497.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 09:00 | 38CFP/2026 | [Entretien et Réparation du Matériels et Outillages pour les établissements du Complexe de Formation Professionnelle Sett](2026-12-21_38CFP-2026_431332.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |

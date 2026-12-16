@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
-| 16/12/2026 09:00 | 19/2026/ITAT/BC | [Achat de matériel et d'articles pour internat de l’ITA de Tiflet](2026-12-16_19-2026-ITAT-BC_429815.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 16/12/2026 12:00 | 72/2026 | [Achat de matériel de cuisine pour le centre national Abdelkarim Fellous relevant de la Direction préfectorale de la jeun](2026-12-16_72-2026_429988.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
 | 16/12/2026 12:00 | 150/2026/PSS/MOHAMMEDIA | [Achat polaires au profit de la polyclinique CNSS Mohammedia.](2026-12-16_150-2026-PSS-MOHAMMEDIA_429938.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
@@ -46,10 +44,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 
-## Clôturés (110)
+## Clôturés (112)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 09:00 | 19/2026/ITAT/BC | [Achat de matériel et d'articles pour internat de l’ITA de Tiflet](2026-12-16_19-2026-ITAT-BC_429815.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
+| 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 15/12/2026 21:25 | AABC/33/2026/IF | [Fourniture de couvertures de lit pour les abris de neige relevant de la DPETL d’Ifrane](2026-12-15_AABC-33-2026-IF_429794.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 15/12/2026 17:00 | 29/2026 | [ACHAT D'EQUIPEMENTS INDIVIDUELS DES SPORTIFS POUR LES DEUX CSP : (ITZER ET IMILCHIL) relevant de LA DIRECTION PROVINCIAL](2026-12-15_29-2026_429743.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
 | 15/12/2026 16:30 | 70/2026/DAAJ | [Achat de matériel de cuisine pour le compte du Ministère de l'Agriculture, de la Pêche Maritime et de la souveraineté al](2026-12-15_70-2026-DAAJ_429164.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
@@ -148,5 +148,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 29/2026/INDH | [Acquisition des Equipements Et du Matériel Sportif Au Profit Du Complexe Socio Sportif Sid Zouine, Préfecture Marrakech](2026-12-11_29-2026-INDH_426063.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 15:00 | 236/2026 | [Achat d'une machine à laver grand format 23 kg avec support d'immobilisation pour le service de buanderie de l' hôpital ](2026-12-11_236-2026_426044.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 11/12/2026 15:00 | 01-26-BF-MO-CUISINE-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-MO-CUISINE-CMC_425208.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 11/12/2026 15:00 | 02-26-BF-FD-CMC | [Achat d’articles de sport (football, basketball, handball et arbitrage) pour les activités sportives des stagiaires de l](2026-12-11_02-26-BF-FD-CMC_425123.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 11/12/2026 14:00 | 58SP2026 | [ACHAT DE LIT SUPERPOSÉ POUR LE INSTITUT DE FORMATION DOUANIERE A BENSLIMANE](2026-12-11_58SP2026_426005.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | BENSLIMANE |

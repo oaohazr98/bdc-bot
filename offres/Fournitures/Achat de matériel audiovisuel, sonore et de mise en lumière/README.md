@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 16/12/2026 12:00 | 26/2026 | [Achat du matériel audio-visuel destiné à l’équipement de centre d’accueil Assalam, relevant de la direction provinciale ](2026-12-16_26-2026_429909.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
 | 16/12/2026 12:00 | 104/2026 | [Acquisition d'un casque audio sans fil](2026-12-16_104-2026_429882.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 16/12/2026 12:00 | 22/DPAK/2026 | [Achat tv smart au profit de l'annexe de la direction provinciale de l artisanat khemisset](2026-12-16_22-DPAK-2026_429888.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
@@ -40,14 +39,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 13:00 | 88/2026/AREF-BK | [Achat de TOTEM LED au profit de l’AREF région Béni Mellal-Khenifra](2026-12-17_88-2026-AREF-BK_431030.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
 | 17/12/2026 15:30 | 07/INV-FEGA/2026 | [Achat de matériel audiovisuel au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LAREFMO](2026-12-17_07-INV-FEGA-2026_431385.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 16:00 | 1/4/12/FNC/2026 | [Achat du matériel audiovisuel pour le compte de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-17_1-4-12-FNC-2026_431353.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
+| 17/12/2026 21:10 | 2-1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL dans le cadre du projet digital 2026](2026-12-17_2-1-9-12-INV-2026_431547.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
 | 18/12/2026 14:00 | 25/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-18_25-BI-2026-MRK_430295.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (93)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 15/12/2026 15:00 | 62/2026 | [Acquisition de matériel audiovisuel au profit de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued No](2026-12-15_62-2026_429662.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 15/12/2026 13:00 | 17/2026 | [Achat de bacs à ordures ménagères.](2026-12-15_17-2026_426506.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 15/12/2026 11:00 | 56/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-15_56-2026_429412.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |

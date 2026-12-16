@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 15/12/2026 23:30 | 65/2026 | [CONTROLES DES TRAVAUX D’ACHÈVEMENT DE CONSTRUCTION DES LOCAUX ADMINISTRATIFS, PÉDAGOGIQUES, DE FORMATION ET DE RECHERCHE](2026-12-15_65-2026_429816.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 10:00 | 25/2026/AHH | [Frais d'étude technique et expertise du bâtiment administratif El Baraka avec établissement d'un rapport détaillé compre](2026-12-16_25-2026-AHH_428967.md) | Arrondissement Hay Hassani | CASABLANCA |
 | 16/12/2026 12:00 | ACH26-0041 | [Consultation pour le choix d'un expert chargé d'évaluer la conformité des fiches techniques du matériel du système de su](2026-12-16_ACH26-0041_429839.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 16/12/2026 15:15 | 78/2026/BG | [Etudes d’exécutions relatives aux Travaux de construction de deux logements administratifs à la ville d’Azrou « Province](2026-12-16_78-2026-BG_430455.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
@@ -17,11 +16,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 29/2026 | [SUIVI ET CONTROLE DES TRAVAUX D'AMENAGEMENT ET CONSTRUCTION DES PISTES AUX DOUARS RELEVANT DE LA COMMUNE KASBAT BEN MCHI](2026-12-17_29-2026_430978.md) | Commune rurale de KASBAT BEN MCHICH | BERRECHID |
 | 17/12/2026 13:00 | 51/CSO/2026 | [ETUDE D’EXPERTISE, ANALYSE ET CONTROLE DE LA STABILITE DES BATIMENTS DU SIEGE DE LA COMMUNE DE SIDI OUASSAY PROVINCE DE ](2026-12-17_51-CSO-2026_431151.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
 | 17/12/2026 21:00 | 27/BC/CPZ/2026 | [PRESTATIONS DE LABORATOIRE RELATIVES À L’ÉTUDE GÉOTECHNIQUE, AU CONTRÔLE DE LA QUALITÉ DES MATÉRIAUX ET AU SUIVI DES TRA](2026-12-17_27-BC-CPZ-2026_431496.md) | Province de ZAGORA | ZAGORA |
+| 18/12/2026 10:00 | BC33/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-18_BC33-2026_431531.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 
-## Clôturés (27)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 15/12/2026 23:30 | 65/2026 | [CONTROLES DES TRAVAUX D’ACHÈVEMENT DE CONSTRUCTION DES LOCAUX ADMINISTRATIFS, PÉDAGOGIQUES, DE FORMATION ET DE RECHERCHE](2026-12-15_65-2026_429816.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 15/12/2026 14:30 | 41/2026 | [L’optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_41-2026_416984.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 15/12/2026 12:00 | BC32/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-15_BC32-2026_428783.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 15/12/2026 12:00 | 75/2026 | [expertise technique sur la structure et la stabilité de la tribune du terrain municipal à Av.Alaouine dans la commune de](2026-12-15_75-2026_428543.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |

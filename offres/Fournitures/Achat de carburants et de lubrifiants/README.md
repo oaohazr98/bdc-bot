@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 17/12/2026 16:00 | 82/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-17_82-2026_430685.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 18/12/2026 09:00 | 51/CARLSH/2026 | [Achat de carburants](2026-12-18_51-CARLSH-2026_431232.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 18/12/2026 09:00 | 49/2026 | [ACHAT DE CARBURANTS POUR LE FONCTIONNEMENT DES VEHICULES DU PARC COMMUNAL.](2026-12-18_49-2026_431575.md) | Commune ADASSIL | CHICHAOUA |
 | 18/12/2026 10:00 | 14/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-18_14-2026_431384.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
 
 ## Clôturés (32)

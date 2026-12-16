@@ -6,17 +6,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 09:00 | 28/CRMEFLSH-COL/2026 | [Réalisation des prestations nécessaires à l’organisation des manifestations culturelles et scientifiques par Le CRMEF LS](2026-12-16_28-CRMEFLSH-COL-2026_429820.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 16/12/2026 12:30 | 152FCT-FSAC/2026 | [Restauration pour la journée scientifique "Matériaux et Énergie" - 22/12/2026 (Laboratoire de Physique des Matériaux Ava](2026-12-16_152FCT-FSAC-2026_430129.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 15:30 | Consultation140-2026ENSAM | [Prestations de réception et restauration pour laboratoires le 19/12/2026 au profit de L'ENSAM de Meknès](2026-12-16_Consultation140-2026ENSAM_430472.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 16/12/2026 16:30 | 156FCT-FSAC/2026 | [Journée pédagogique de la FSAC - 21/12/2026 (Administration-FSAC)](2026-12-16_156FCT-FSAC-2026_430622.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 19:00 | 55/2026 | [Organisation de la cérémonie de remise des diplômes le 28 décembre 2026 au théâtre Mohammed V Rabat.](2026-12-16_55-2026_430748.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 17/12/2026 12:00 | 130/FSJESO/2026 | [Frais d’organisation de la 5ème édition du colloque international CIREM 2026 « Gouvernance de l’intelligence artificiell](2026-12-17_130-FSJESO-2026_430631.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
+| 17/12/2026 14:00 | 08/12/FNC/2026 | [ACHAT de bloc-notes, porte documents, chemises… en faveur d’équipe de recherche LVSD](2026-12-17_08-12-FNC-2026_431110.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (26)
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 09:00 | 28/CRMEFLSH-COL/2026 | [Réalisation des prestations nécessaires à l’organisation des manifestations culturelles et scientifiques par Le CRMEF LS](2026-12-16_28-CRMEFLSH-COL-2026_429820.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 15/12/2026 12:45 | 67/2026 | [Organisation d’une journée de sensibilisation au profit des entreprises et des apprentis bénéficiaires du programme de l](2026-12-15_67-2026_429673.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 15/12/2026 12:00 | 31/2026 | [Frais de réception à l’occasion d’une manifestation à la Cour d’appel de Guelmim , au Tribunal de première instance de T](2026-12-15_31-2026_428250.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE GUELMIM | GUELMIM, TAN-TAN, SIDI IFNI |
 | 15/12/2026 10:00 | 09/2026/CP | [Travaux d’aménagement et installation d’un bivouac d’une capacité de 500 personnes au site « Bivouac Erfoud » coordonnée](2026-12-15_09-2026-CP_426964.md) | Province de ERRACHIDIA | ERRACHIDIA |

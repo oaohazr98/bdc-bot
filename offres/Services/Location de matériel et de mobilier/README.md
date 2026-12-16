@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 09:00 | 44/CCISTTA/2026 | [Prestation d'habillage intérieur du chapiteau (1000 m2) dans le cadre de l'organisation de la 2ème édition du Forum Régi](2026-12-16_44-CCISTTA-2026_429788.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 87/2026 | [Location de photocopieurs et imprimantes pour la polyclinique CNSS Oujda (du 01/01/2027 au 31/12/2027)](2026-12-16_87-2026_425893.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 17/12/2026 15:45 | 33/2026 | [Location d’engins (un chargeur et une niveleuse pour la commune d’ifrane).](2026-12-17_33-2026_431379.md) | Commune urbaine de IFRANE | IFRANE |
 | 17/12/2026 16:20 | 66/2026/CRISM | [Location de matériels d’affichage pour le centre régional d’investissement Souss Massa.](2026-12-17_66-2026-CRISM_430558.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 
-## Clôturés (8)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 09:00 | 44/CCISTTA/2026 | [Prestation d'habillage intérieur du chapiteau (1000 m2) dans le cadre de l'organisation de la 2ème édition du Forum Régi](2026-12-16_44-CCISTTA-2026_429788.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | CHEFCHAOUEN |
 | 15/12/2026 10:00 | 102/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra](2026-12-15_102-2026_426096.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 14/12/2026 21:30 | 27/2026 | [Location de matériel et mobilier à l'occasion d’organisation d'une manifestation agricole à l’Institut Royal des Technic](2026-12-14_27-2026_429563.md) | DIRECTEUR DE L'INSTITUT ROYAL DES TECHNICIENS SPECIALISES DES EAUX ET FORETS DE SALE | SALE |
 | 14/12/2026 21:15 | 02/12/FNC/2026 | [Location de Matériels et de mobilier dans le cadre du FORUM ENSIASD-Entreprise prévue le 18-12-2026 au profit de l’ENSIA](2026-12-14_02-12-FNC-2026_429128.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 13:00 | 38/FMD/2026 | [Impression de divers articles au profit de la Faculté de Médecine dentaire de Rabat.](2026-12-17_38-FMD-2026_430864.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 17/12/2026 14:00 | 83/2026 | [Impression d'un ouvrage au profit de l'ENSM dans le cadre de la recherche scientifique :](2026-12-17_83-2026_430874.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 17/12/2026 14:00 | 12/12/FNC/2026 | [Impression d’ouvrage en faveur d’équipe de recherche LVSD.](2026-12-17_12-12-FNC-2026_431184.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 17/12/2026 14:00 | 07/12/FNC/2026 | [Impression d’ouvrage en faveur d’équipe de recherche LLCI.](2026-12-17_07-12-FNC-2026_431024.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 14:10 | 38/2026/CAGBMK | [Conception et impression des documents techniques](2026-12-17_38-2026-CAGBMK_431248.md) | CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA | BENI MELLAL |
 | 17/12/2026 14:30 | 93/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-17_93-2026ESTF_431060.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 17/12/2026 15:00 | 67-ESEFB-2026 | [Prestation d’édition et d’impression de Trois (03) ouvrages scientifiques du laboratoire Éducation, sciences humaines et](2026-12-17_67-ESEFB-2026_430821.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
@@ -41,11 +42,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | 43/2026/CMCLSH | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-17_43-2026-CMCLSH_431318.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 17/12/2026 16:00 | 36.2026 | [impression des documents et des attestations au profit des sessions des formations organisées par la dp D’es-smara.](2026-12-17_36-2026_431262.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ES-SMARA | MAROC |
 | 17/12/2026 16:00 | 83/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-17_83-FLSHM-MOH-2026_431008.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 17/12/2026 23:30 | 37/2026 | [Prestation de conception et impression au profit de la DPM de Safi](2026-12-17_37-2026_431577.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
+| 17/12/2026 23:50 | 38/2026 | [Impression de documents techniques au profit de la Délégation des Pêches Maritimes de Safi](2026-12-17_38-2026_431578.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
 | 18/12/2026 09:00 | 80/12/FNC/2026 | [Conception et Impression des livres](2026-12-18_80-12-FNC-2026_431403.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 11:30 | 86/2026/CRRAR | [Consultation pour conception, impression et multiplication des supports de communication pour l’Atelier du Projet MCRDV.](2026-12-18_86-2026-CRRAR_431344.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 18/12/2026 12:00 | 14/2026 | [Impression des dossiers au profit de la Faculté des Sciences Juridiques et politiques de Fès.](2026-12-18_14-2026_430891.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 | 18/12/2026 12:00 | 16/DR-ERRACHDIA/2026 | [Impression des diplômes des lauréats des centres relevant de la Direction Régionale de l'Entraide Nationale de la Région](2026-12-18_16-DR-ERRACHDIA-2026_431528.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 18/12/2026 23:20 | 05/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-18_05-2026_431576.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 
 ## Clôturés (103)
 
