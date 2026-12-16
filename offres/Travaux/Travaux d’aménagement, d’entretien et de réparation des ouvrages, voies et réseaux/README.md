@@ -2,18 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | BC08bis/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-16_BC08bis-2026DRANEFLSH_429760.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 16/12/2026 12:00 | 40/2026 | [ENTRETIEN DES CIMETIERES DE LA COMMUNE ( ANOUAL , LAKSIRAT ET BOUTIJJOUT) ET FOURNITURE DES PIERES TOMBALES](2026-12-16_40-2026_428971.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
-| 16/12/2026 12:00 | 31/2026/CTL | [Travaux d’aménagement de citernes de captage des eaux pluviales(Métfias) dans des localités relevant de la commune de La](2026-12-16_31-2026-CTL_429332.md) | Commune de LABYAR | GUELMIM |
-| 16/12/2026 12:15 | 37/26 | [Aménagement et Entretien de route à la commune de Bni Harchen y compris ouvrages d'art](2026-12-16_37-26_426455.md) | Commune rurale de BNI HARCHEN | TETOUAN |
-| 16/12/2026 12:30 | 08/2026/DPA/4/SAHA | [TRAVAUX D’ENTRETIEN ET DE REPARATION D’UN RESERVOIR D’EAU SURELEVE A LA COMMUNE TERRITORIALE DE DIR ELKSIBA PROVINCE DE ](2026-12-16_08-2026-DPA-4-SAHA_429952.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BENIMELLAL | BENI MELLAL |
-| 16/12/2026 13:00 | 18/2026 | [Entretien courant d’éclairage public de divers douars au niveau de la Commune de HADDADA](2026-12-16_18-2026_429097.md) | Collectivité territoriale de HADDADA | KENITRA |
-| 16/12/2026 13:00 | 39/2026 | [Travaux d’aménagement de deux Ponts au douar afrsou, commune d’Allyene.](2026-12-16_39-2026_430163.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
-| 16/12/2026 13:30 | 47/2026 | [Travaux d'aménagement des allées en béton de la CUT](2026-12-16_47-2026_430179.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 14:00 | 15/2026/DRA/LSH | [TRAVAUX D'AMENAGEMENT DE DEUX (2) UNITES DE VALORISATION DU COUSCOUS A TARFAYA ET FOUM EL OUED , PROVINCES DE TARFAYA ET](2026-12-16_15-2026-DRA-LSH_430250.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION LAAYOUNE-SAKYA AL HAMRA | TARFAYA |
 | 16/12/2026 15:00 | 37/2026 | [Entretien du réseau d'eau du siège de la commune](2026-12-16_37-2026_430135.md) | Commune rurale de SIDI AAYAD | MIDELT |
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
@@ -44,11 +36,22 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
 | 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
 | 18/12/2026 11:30 | 32/2026 | [RENFORCEMENT ET MAINTENANCE DES VOIES URBAINES DE LA COMMUNE TAMALLALT.](2026-12-18_32-2026_431259.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
+| 18/12/2026 13:00 | 16/2026 | [Travaux d'amenagement de reseau d’assainissement a la commune territoriale bradia province fquih ben salah](2026-12-18_16-2026_431801.md) | Commune de Bradia | FQUIH BEN SALAH |
+| 18/12/2026 13:00 | 28/2026 | [Travaux de Déviation des poteaux BT qui empiètent sur l'emprise de la piste située au douars Chtaiba, OULAD HASSOUNE, ZA](2026-12-18_28-2026_431629.md) | Commune CHTAIBA | MAROC, EL KELAA DES SRAGHNA |
+| 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 
-## Clôturés (84)
+## Clôturés (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:30 | 47/2026 | [Travaux d'aménagement des allées en béton de la CUT](2026-12-16_47-2026_430179.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 16/12/2026 13:00 | 18/2026 | [Entretien courant d’éclairage public de divers douars au niveau de la Commune de HADDADA](2026-12-16_18-2026_429097.md) | Collectivité territoriale de HADDADA | KENITRA |
+| 16/12/2026 13:00 | 39/2026 | [Travaux d’aménagement de deux Ponts au douar afrsou, commune d’Allyene.](2026-12-16_39-2026_430163.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
+| 16/12/2026 12:30 | 08/2026/DPA/4/SAHA | [TRAVAUX D’ENTRETIEN ET DE REPARATION D’UN RESERVOIR D’EAU SURELEVE A LA COMMUNE TERRITORIALE DE DIR ELKSIBA PROVINCE DE ](2026-12-16_08-2026-DPA-4-SAHA_429952.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BENIMELLAL | BENI MELLAL |
+| 16/12/2026 12:15 | 37/26 | [Aménagement et Entretien de route à la commune de Bni Harchen y compris ouvrages d'art](2026-12-16_37-26_426455.md) | Commune rurale de BNI HARCHEN | TETOUAN |
+| 16/12/2026 12:00 | 40/2026 | [ENTRETIEN DES CIMETIERES DE LA COMMUNE ( ANOUAL , LAKSIRAT ET BOUTIJJOUT) ET FOURNITURE DES PIERES TOMBALES](2026-12-16_40-2026_428971.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
+| 16/12/2026 12:00 | 31/2026/CTL | [Travaux d’aménagement de citernes de captage des eaux pluviales(Métfias) dans des localités relevant de la commune de La](2026-12-16_31-2026-CTL_429332.md) | Commune de LABYAR | GUELMIM |
+| 16/12/2026 10:00 | BC08bis/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-16_BC08bis-2026DRANEFLSH_429760.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
 | 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |

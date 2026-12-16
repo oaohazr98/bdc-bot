@@ -2,18 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-| 16/12/2026 10:00 | consultation107/2026 | [INSTALLATION DE STORES](2026-12-16_consultation107-2026_428700.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
-| 16/12/2026 10:00 | consultation106/2026 | [INSTALLATION DE CLIMATISEURS](2026-12-16_consultation106-2026_428684.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
-| 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
-| 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
-| 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 16/12/2026 12:00 | 40/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-16_40-2026-SRERRACHIDIA-SAR-SI_429956.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
-| 16/12/2026 13:00 | 24/2026 | [Approfondissement d'un puits a la circonscription 02](2026-12-16_24-2026_429733.md) | Commune rurale de IMI-N'TLIT | ESSAOUIRA |
 | 16/12/2026 15:30 | 92/2026/PSSAGADIR | [Acquisition et installation et mise en service d’unepompe à eau au profil de la polyclinique CNSS Agadir.](2026-12-16_92-2026-PSSAGADIR_430457.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 15:30 | 89/2026 | [la fourniture et pose de petit matériel de signalisation](2026-12-16_89-2026_430437.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 16/12/2026 16:00 | OFPPT/DRFM/CFPRI/N11/2026 | [Fourniture et remplacement de deux (02) groupes électropompes immergés de forage (4 pouces) au profit du Complexe de For](2026-12-16_OFPPT-DRFM-CFPRI-N11-2026_430356.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
@@ -34,14 +26,25 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 76/I2S/2026 | [Fourniture, livraison, pose, installation et mise en service d’équipements techniques et sanitaires : (1) Distributeurs ](2026-12-18_76-I2S-2026_431428.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 10:00 | 34/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-18_34-2026_431237.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
+| 18/12/2026 12:00 | 17/2026 | [Fourniture et installation d’un réseau informatique, électrique et d’un système de vidéosurveillance et de contrôle d’ac](2026-12-18_17-2026_431732.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
+| 18/12/2026 12:00 | 137/FNC/2026/IMSK | [TRAVAUX D’INSTALLATION DES CLIMATISEURS](2026-12-18_137-FNC-2026-IMSK_431624.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
+| 18/12/2026 12:15 | HER/27/2026 | [INSTALLATION DES FLUIDES MEDICAUX](2026-12-18_HER-27-2026_431695.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 13:00 | 91/2026 | [L’acquisition et l’installation d’une nouvelle centrale d’oxygène 2*6 à la polyclinique CNSS Oujda](2026-12-18_91-2026_431457.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 
-## Clôturés (76)
+## Clôturés (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 24/2026 | [Approfondissement d'un puits a la circonscription 02](2026-12-16_24-2026_429733.md) | Commune rurale de IMI-N'TLIT | ESSAOUIRA |
+| 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 12:00 | 40/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-16_40-2026-SRERRACHIDIA-SAR-SI_429956.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 16/12/2026 11:00 | 34/2026 | [Travaux d’installation de matériels divers pour l’entretien de la station de pompage de Timoulilt à Azilal.](2026-12-16_34-2026_426854.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | AZILAL |
+| 16/12/2026 11:00 | 01/2026/DSB/GSTFM | [Fourniture et pose de deux centraux à bouteilles Oxygène et Protoxyde d’Azote – Hôpital La Marche Verte – district sanit](2026-12-16_01-2026-DSB-GSTFM_429171.md) | DISTRICT SANITAIRE BOULEMANE | BOULEMANE |
+| 16/12/2026 10:00 | 80/2026/CRRAR | [Travaux de réparation et de réfection des serres du Centre Régional de la Recherche Agronomique de Rabat](2026-12-16_80-2026-CRRAR_425053.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 16/12/2026 10:00 | consultation107/2026 | [INSTALLATION DE STORES](2026-12-16_consultation107-2026_428700.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
+| 16/12/2026 10:00 | consultation106/2026 | [INSTALLATION DE CLIMATISEURS](2026-12-16_consultation106-2026_428684.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 15/12/2026 23:10 | 40/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETL de TAOURIRT](2026-12-15_40-TA-BC-2026_429809.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
 | 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |

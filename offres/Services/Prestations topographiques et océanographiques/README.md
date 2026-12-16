@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 59/2026/HZ | [Prestations topographiques au PK 302+320 et au PK 321+270 de la RN9](2026-12-16_59-2026-HZ_429927.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
-| 16/12/2026 12:00 | 77/2026/INRH/CRA | [Prestation de plongée professionnelle pour l'installation d'une bouée océanographique au large de Sidi Ifni](2026-12-16_77-2026-INRH-CRA_429955.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | SIDI IFNI |
-| 16/12/2026 12:00 | 32/2026 | [prestations de topographie relatives a l'etude de la construction des liaisons routieres au douar tatlte commune tiqqi](2026-12-16_32-2026_429801.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 16/12/2026 14:00 | 46/INV-FBS/2026 | [ETUDES TOPOGRAPHIQUES DU TERRAIN DESTINE A LA CREATION DE L'ANNEXE LMRABTA A LA C/T OULED ZMAM RELEVANT DE LA PROVINCE D](2026-12-16_46-INV-FBS-2026_430305.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 16/12/2026 14:30 | BCN36/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-16_BCN36-2026_430320.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
 | 17/12/2026 10:00 | 27/2026-BC-AUAH | [PRESTATIONS DE PRISES DE VUES AÉRIENNES EN COULEUR PAR DRONE ET ÉTABLISSEMENT DES PLANS DE RESTITUTION ET D’ORTHOPHOTOPL](2026-12-17_27-2026-BC-AUAH_430324.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
@@ -25,10 +22,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
 
-## Clôturés (30)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 59/2026/HZ | [Prestations topographiques au PK 302+320 et au PK 321+270 de la RN9](2026-12-16_59-2026-HZ_429927.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
+| 16/12/2026 12:00 | 77/2026/INRH/CRA | [Prestation de plongée professionnelle pour l'installation d'une bouée océanographique au large de Sidi Ifni](2026-12-16_77-2026-INRH-CRA_429955.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | SIDI IFNI |
+| 16/12/2026 12:00 | 32/2026 | [prestations de topographie relatives a l'etude de la construction des liaisons routieres au douar tatlte commune tiqqi](2026-12-16_32-2026_429801.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 15/12/2026 16:00 | 68/2026/AUTTT | [Levé topographique par drone et établissement de plans planimétriques et altimétriques, et d’orthophotos plans à l’échel](2026-12-15_68-2026-AUTTT_426696.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT, TIZNIT |
 | 15/12/2026 14:00 | 60/2026 | [levé topographique du réseau électrique Basse Tension (BT) existant et des foyers à alimenter au niveau des douars de la](2026-12-15_60-2026_409743.md) | Commune AL HAOUAFATE | SIDI KACEM |
 | 15/12/2026 12:00 | DMBAT/BC17/2026 | [Etudes topographiques à l'ISHR Laayoune](2026-12-15_DMBAT-BC17-2026_427915.md) | OFPPT - DIRECTION DU PATRIMOINE | LAAYOUNE |

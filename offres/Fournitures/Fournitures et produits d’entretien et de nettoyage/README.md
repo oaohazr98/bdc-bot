@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 16/12/2026 14:00 | 10/BP/2026 | [ACHAT DE DETERGENTS ET PRODUITS DE NETTOYAGE AU PROFITE DU CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_10-BP-2026_430248.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 14:00 | BC58/2026/DMSPSE. | [ACHAT DE PRODUIT DE NETTOYAGE](2026-12-16_BC58-2026-DMSPSE_430182.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ESSAOUIRA | ESSAOUIRA |
 | 16/12/2026 14:00 | 26/2026 | [achat de matériel de nettoyage et détergent](2026-12-16_26-2026_430098.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
@@ -45,14 +44,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 04PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-18_04PN-2026_430844.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
 | 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
 | 21/12/2026 10:00 | 37/2026 | [ACHATS DE PRODUIT DE NETTOYAGE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM AR](2026-12-21_37-2026_431513.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 11:00 | 43-2026 | [Achat de Produits de Désinfection](2026-12-21_43-2026_430980.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 61-2026-CNSSDRO | [Achat produits d’entretien pour la Direction Régionale CNSS Orient et agences rattachées y compris la DCO/Perception](2026-12-21_61-2026-CNSSDRO_431471.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 
-## Clôturés (136)
+## Clôturés (137)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 15/12/2026 23:15 | 52/2026 | [achat de produits d 'entretien et de nettoyage destinés à l 'entretien des bâtiments administratifs abritant les locaux ](2026-12-15_52-2026_429807.md) | 7003 - DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION FES | FES, SEFROU |
 | 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 15/12/2026 18:00 | 22/2026 | [Achat produits de nettoyage](2026-12-15_22-2026_429750.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
@@ -152,4 +153,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:30 | 89/CHPT/2026 | [Achat des produits de décontaminations et de stérilisations Destiné au service bloc opératoire pour le Centre Hospitalie](2026-12-12_89-CHPT-2026_427357.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
 | 12/12/2026 15:30 | 127/CHPZ/2026 | [ACHAT DE PRODUITS DE DESINFECTION DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_127-CHPZ-2026_427114.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 12/12/2026 15:15 | 77/2026 | [Achat de produits d’hygiène au profit de la délégation préfectorale de la santé et de la protection sociale de Marrakech](2026-12-12_77-2026_427408.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 12/12/2026 15:00 | 90/CHPT/2026 | [Achat de produits d’hygiène destinés au service maternité pour CHP TAOURIRT](2026-12-12_90-CHPT-2026_427385.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 32/2026/AUKH | [Véhicule de Tourisme Neuf](2026-12-16_32-2026-AUKH_428016.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
-| 16/12/2026 13:00 | 15/2026 | [Acquisition d’un motocycle pour la commune territoriale de SADDINA.](2026-12-16_15-2026_424933.md) | Commune rurale de SADDINA | TETOUAN |
 | 16/12/2026 14:00 | 36/2026/ABHT | [Acquisition de deux véhicules utilitaires neufs.](2026-12-16_36-2026-ABHT_425951.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 16/12/2026 14:00 | 49/2026 | [Achat de Balayeuse Autoportée, destinée à la Délégation Préfectorale de la Promotion Nationale de Rabat;](2026-12-16_49-2026_430278.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 16/12/2026 14:00 | 34/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-16_34-2026_430064.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
@@ -23,10 +21,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 79/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-18_79-I2S-2026_431456.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 11:30 | 28/2026 | [Acquisition d’un tracteur, une lame niveleuse et un remorque à benne](2026-12-18_28-2026_431546.md) | Commune rurale de BRACHOUA | KHEMISSET |
 
-## Clôturés (29)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 15/2026 | [Acquisition d’un motocycle pour la commune territoriale de SADDINA.](2026-12-16_15-2026_424933.md) | Commune rurale de SADDINA | TETOUAN |
+| 16/12/2026 12:00 | 32/2026/AUKH | [Véhicule de Tourisme Neuf](2026-12-16_32-2026-AUKH_428016.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 15/12/2026 16:30 | 07/AUDOE/2026 | [Acquisition de Deux Véhicules Utilitaires pour le compte de l’Agence Urbaine de Dakhla Oued Eddahab.](2026-12-15_07-AUDOE-2026_428782.md) | AGENCE URBAINE DE DAKHLA - OUED ED-DAHAB | MAROC, DAKHLA |
 | 15/12/2026 16:30 | 06/AUDOE/2026 | [Acquisition d´un véhicule de tourisme pour le compte de l’Agence Urbaine de Dakhla Oued Eddahab.](2026-12-15_06-AUDOE-2026_428770.md) | AGENCE URBAINE DE DAKHLA - OUED ED-DAHAB | MAROC, DAKHLA |
 | 15/12/2026 15:30 | 31/26 | [Achat de deux véhicules de tourisme neufs au profit de l’agence urbaine de Fès, et ce, conformément aux termes de référe](2026-12-15_31-26_427897.md) | AGENCE URBAINE DE FES | FES |

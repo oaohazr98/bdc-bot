@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
-| 16/12/2026 12:00 | 72/2026 | [Achat de matériel de cuisine pour le centre national Abdelkarim Fellous relevant de la Direction préfectorale de la jeun](2026-12-16_72-2026_429988.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
-| 16/12/2026 12:00 | 150/2026/PSS/MOHAMMEDIA | [Achat polaires au profit de la polyclinique CNSS Mohammedia.](2026-12-16_150-2026-PSS-MOHAMMEDIA_429938.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 16/12/2026 12:00 | 27/2026 | [Achat des articles de sport pour organisation de tournois et manifestations sportives.](2026-12-16_27-2026_429857.md) | Commune urbaine de SIDI KACEM | SIDI KACEM |
-| 16/12/2026 12:00 | 89/ITSAIH/2026 | [Achat matériel de literie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_89-ITSAIH-2026_429841.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 16/12/2026 12:00 | 87/ITSAIH/2026 | [Achat de matériel de cuisine et de buanderie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – A](2026-12-16_87-ITSAIH-2026_429832.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 16/12/2026 12:00 | 12/2026/CRMEFCS | [Achat de literie pour Centre Régional des Métiers de l'Éducation et de la Formation Casablanca-Settat et ses annexes (Si](2026-12-16_12-2026-CRMEFCS_429964.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
-| 16/12/2026 12:00 | 149/2026/PSS/MOHAMMEDIA | [Achat de couverture au profit de la polyclinique CNSS Mohammedia.](2026-12-16_149-2026-PSS-MOHAMMEDIA_429855.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 16/12/2026 13:00 | 19-2026 | [ACHAT DES ARTICLS DE SPORT POUR LA DIRECTION PROVINCIALE DE LA JEUNESSE D’AZILAL.](2026-12-16_19-2026_430003.md) | Délégation Provinciale de la Jeunesse et des Sports d'Azilal | AZILAL |
 | 16/12/2026 15:15 | 21/TZ/2026 | [Achat d’article de sport.](2026-12-16_21-TZ-2026_430314.md) | C.T. TAZEMMOURT | TAROUDANNT |
 | 16/12/2026 15:30 | 45/2026 | [Acquisition d’articles de sport divers au profit des étudiants résidents participants aux diverses compétitions sportive](2026-12-16_45-2026_430499.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 16/12/2026 15:30 | 36/2026 | ❌ [ACHAT DE MATERIEL DE SPORT](2026-12-16_36-2026_430423.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
@@ -44,10 +35,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 
-## Clôturés (112)
+## Clôturés (121)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 19-2026 | [ACHAT DES ARTICLS DE SPORT POUR LA DIRECTION PROVINCIALE DE LA JEUNESSE D’AZILAL.](2026-12-16_19-2026_430003.md) | Délégation Provinciale de la Jeunesse et des Sports d'Azilal | AZILAL |
+| 16/12/2026 12:00 | 72/2026 | [Achat de matériel de cuisine pour le centre national Abdelkarim Fellous relevant de la Direction préfectorale de la jeun](2026-12-16_72-2026_429988.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
+| 16/12/2026 12:00 | 150/2026/PSS/MOHAMMEDIA | [Achat polaires au profit de la polyclinique CNSS Mohammedia.](2026-12-16_150-2026-PSS-MOHAMMEDIA_429938.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 16/12/2026 12:00 | 27/2026 | [Achat des articles de sport pour organisation de tournois et manifestations sportives.](2026-12-16_27-2026_429857.md) | Commune urbaine de SIDI KACEM | SIDI KACEM |
+| 16/12/2026 12:00 | 89/ITSAIH/2026 | [Achat matériel de literie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_89-ITSAIH-2026_429841.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
+| 16/12/2026 12:00 | 87/ITSAIH/2026 | [Achat de matériel de cuisine et de buanderie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – A](2026-12-16_87-ITSAIH-2026_429832.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
+| 16/12/2026 12:00 | 12/2026/CRMEFCS | [Achat de literie pour Centre Régional des Métiers de l'Éducation et de la Formation Casablanca-Settat et ses annexes (Si](2026-12-16_12-2026-CRMEFCS_429964.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
+| 16/12/2026 12:00 | 149/2026/PSS/MOHAMMEDIA | [Achat de couverture au profit de la polyclinique CNSS Mohammedia.](2026-12-16_149-2026-PSS-MOHAMMEDIA_429855.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 16/12/2026 09:00 | 19/2026/ITAT/BC | [Achat de matériel et d'articles pour internat de l’ITA de Tiflet](2026-12-16_19-2026-ITAT-BC_429815.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 15/12/2026 21:25 | AABC/33/2026/IF | [Fourniture de couvertures de lit pour les abris de neige relevant de la DPETL d’Ifrane](2026-12-15_AABC-33-2026-IF_429794.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
@@ -139,12 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:20 | 101/2026/CHR/BM | [ACHAT DES MACHINES A LAVER POUR LE CENTRE HOSPITALIER REGIONALE DE BENI MELLAL](2026-12-11_101-2026-CHR-BM_426481.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
 | 11/12/2026 16:20 | 237/2026/CHPG | [Fourniture de matériel de literie destinés aux services de soins pour CHP GUERCIF](2026-12-11_237-2026-CHPG_426427.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
 | 11/12/2026 16:20 | 100/2026/CHR/BM | [ACHAT DES MACHINES A LAVER POUR L’HOPITAL DE PROXIMITE MOULAY ISMAIL DE KASBA TADLA RELEVANT DU CHR BENI MELLAL](2026-12-11_100-2026-CHR-BM_426470.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
-| 11/12/2026 16:10 | 95/2026/GST | [Achat de linge Pour Le District Sanitaire De Ouazzane.](2026-12-11_95-2026-GST_424042.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
-| 11/12/2026 16:00 | 16/2026 | [Achat d’équipements sportifs pour le centre socio-sportif de proximité type B à la commune Sidi El Aidi relevant de la D](2026-12-11_16-2026_426363.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SETTAT | SETTAT |
-| 11/12/2026 16:00 | 58/2026 | [Achat du matériel de sport au profit des établissements de la jeunesse relevant à la direction régionale Guelmim-Oued No](2026-12-11_58-2026_426343.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
-| 11/12/2026 15:30 | 27/2026 | [Achat des équipements sportifs pour la Direction Régionale du Département de la Jeunesse et Sport de Casablanca-Settat.](2026-12-11_27-2026_426304.md) | DELEGUE PREFECTORAL DE LA JEUNESSE ET DES SPORTS - PREFECTURE D'ARRONDISSEMENT CASA ANFA | CASABLANCA |
-| 11/12/2026 15:00 | 66/2026 | [Achat d’équipements sportifs au profit des deux centres socio sportifs de proximité de Sala Al Jadida et de Said Hajji, ](2026-12-11_66-2026_426196.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
-| 11/12/2026 15:00 | 16/2026 | [Achat du matériel de cuisine destinés à la direction provinciale du Ministère délégué chargé de la jeunesse d’Es-semara.](2026-12-11_16-2026_426183.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS A SMARA | ES-SEMARA |
-| 11/12/2026 15:00 | 29/2026/INDH | [Acquisition des Equipements Et du Matériel Sportif Au Profit Du Complexe Socio Sportif Sid Zouine, Préfecture Marrakech](2026-12-11_29-2026-INDH_426063.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
-| 11/12/2026 15:00 | 236/2026 | [Achat d'une machine à laver grand format 23 kg avec support d'immobilisation pour le service de buanderie de l' hôpital ](2026-12-11_236-2026_426044.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 11/12/2026 15:00 | 01-26-BF-MO-CUISINE-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-MO-CUISINE-CMC_425208.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |

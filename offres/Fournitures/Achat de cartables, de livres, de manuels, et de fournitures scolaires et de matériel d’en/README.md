@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
-| 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
-| 16/12/2026 12:00 | 48/2026/CQA-SAT | ❌ [Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – D](2026-12-16_48-2026-CQA-SAT_428974.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
-| 16/12/2026 12:00 | 58/2026 | [Achat de brosses pour tableaux magnétiques destinées aux établissements scolaires dépendant de la Direction Provinciale ](2026-12-16_58-2026_430006.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
-| 16/12/2026 12:00 | 33/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-16_33-2026-BC-DCQANSK_429975.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
-| 16/12/2026 12:00 | 32/E/2026 | [achat de fournitures scolaires pour le compte de la direction provincial Ain chock](2026-12-16_32-E-2026_429874.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 14:00 | 17/12/fnc/2026 | [achat de matériels d’enseignement au profit de l’ENSA-Agadir 2026.](2026-12-16_17-12-fnc-2026_430047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 14:00 | 16/12/fnc/2026 | [achat de four tubulaire Carbolite Type TF1 12/60/450 1200°C](2026-12-16_16-12-fnc-2026_430033.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
@@ -38,11 +31,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | OFP/DRFM/CFSOCIAL/N06/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-17_OFP-DRFM-CFSOCIAL-N06-2026_430747.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 17/12/2026 16:00 | 44/2026 | [ACHAT DE LA MATIERE D'OEUVRE "COIFFURE" AU PROFIT DE CFPL ZAIO](2026-12-17_44-2026_431349.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 18/12/2026 10:00 | 14/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour le programme d’innovation entrepreneuriale au profit du com](2026-12-18_14-2026-CFPLKEK_431152.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
+| 18/12/2026 12:00 | 203/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-18_203-2026_431593.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 18/12/2026 12:10 | 07/2026 | [ACHAT DE FOURNITURES SCOLAIRES](2026-12-18_07-2026_431797.md) | PREFECTURE de SKHIRATE- TEMARA | SKHIRATE-TEMARA |
 
-## Clôturés (44)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
+| 16/12/2026 12:00 | 48/2026/CQA-SAT | ❌ [Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – D](2026-12-16_48-2026-CQA-SAT_428974.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
+| 16/12/2026 12:00 | 58/2026 | [Achat de brosses pour tableaux magnétiques destinées aux établissements scolaires dépendant de la Direction Provinciale ](2026-12-16_58-2026_430006.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
+| 16/12/2026 12:00 | 33/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-16_33-2026-BC-DCQANSK_429975.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
+| 16/12/2026 12:00 | 32/E/2026 | [achat de fournitures scolaires pour le compte de la direction provincial Ain chock](2026-12-16_32-E-2026_429874.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 16/12/2026 11:00 | 01/fsan/26BI | [Achat de matériel d’enseignement pour le Laboratoire MASI Equipe MA.de la faculté des sciences appliquées de Nador.](2026-12-16_01-fsan-26BI_428406.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 16/12/2026 10:00 | 34-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-16_34-2026-CFP-TETOUAN1_427320.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 15/12/2026 23:59 | BC110/2026/CROGON | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit des conseils des oulémas de la région guel](2026-12-15_BC110-2026-CROGON_429829.md) | CONSEIL REGIONAL DES OULEMA DE LA REGION GUELMIM -OUEDNOUN | GUELMIM |
 | 15/12/2026 16:30 | 13/2026/ITSAE | [Achat de fourniture pédagogique pour l Institut des Techniciens Spécialisées en Agriculture d Er-Rachidia.](2026-12-15_13-2026-ITSAE_429680.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |
 | 15/12/2026 15:00 | 50-2026 | [ACHAT DES PRODUITS D'ENTRETIEN AUX PROFITS DES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE DÉPARTEMENT DE LA ](2026-12-15_50-2026_429710.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |

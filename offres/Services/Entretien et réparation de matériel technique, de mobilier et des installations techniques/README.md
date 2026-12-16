@@ -6,11 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | AVISN46/202 | [Entretien et réparation des climatiseurs pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digita](2026-12-16_AVISN46-202_428315.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
-| 16/12/2026 12:00 | 86/VE/2026 | [Travaux de vernissage et de peinture du mobilier des amphithéâtres C et D de l’annexe Souissi](2026-12-16_86-VE-2026_428547.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 16/12/2026 12:00 | 59SP2026 | [Entretien et réparation des matériels et installations techniques DU SIEGE DE L’ADMINISTRATION DES DOUANES ET IMPOTS IND](2026-12-16_59SP2026_429907.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | RABAT, SALE, SKHIRATE-TEMARA, CASABLANCA, BENSLIMANE |
-| 16/12/2026 12:00 | HLAT/11/2026 | [Entretien et réparation des installations techniques](2026-12-16_HLAT-11-2026_429892.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 16/12/2026 12:00 | 73/2026 | [ENTRETIEN ET MAINTENANCE DES ASCENSEURS AU SIEGE DE LA DELEGATION GENERALE A L’ADMINISTRATION PENITENTIAIRE ET A LA REIN](2026-12-16_73-2026_429870.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
 | 16/12/2026 14:00 | 33/2026 | [ENTRETIEN ET REPARATION D’UNE PHOTOCOPIEUSE ET DES IMPRIMANTES.](2026-12-16_33-2026_430236.md) | Commune rurale de TARSOUAT | TIZNIT |
 | 16/12/2026 15:00 | 74/2026 | [LA MAINTENANCE PREVENTIVE ET CURATIVE Y COMPRIS FOURNITURE DES PIECES DE RECHANGE DES ASCENSEURS SELON LES CLAUSES TECHN](2026-12-16_74-2026_430410.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 16/12/2026 15:00 | 48/2026 | [Fourniture et installation de matériel pour la réparation d'une chaudière](2026-12-16_48-2026_430359.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
@@ -42,16 +37,26 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 18/12/2026 11:00 | 28/EXP-GF/2026 | [Entretien et réparation du mobilier de bureau du siège de la direction provinciale de Guercif -AREF de l’oriental.](2026-12-18_28-EXP-GF-2026_431335.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 | 18/12/2026 12:00 | 71/2026/AUTTT | [Entretien et réparation du matériel de bureau de l’Agence Urbaine de Taroudannt-Tiznit-Tata .(Avec constitution de la ca](2026-12-18_71-2026-AUTTT_431537.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
+| 18/12/2026 12:15 | 61/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-18_61-BC-2026_431316.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
+| 18/12/2026 13:00 | 41/BC/2026 | [ENTRETIEN ET REPARATION DU MATERIEL, RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI ET DE L’AREF DE CASABLANCA-S](2026-12-18_41-BC-2026_431820.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
+| 18/12/2026 14:30 | 22/2026/AUS | [Entretien et Rétablissement du Standard Téléphonique, appartenant à l’Agence Urbaine de Settat, de marque Alcatel](2026-12-18_22-2026-AUS_431758.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 15:00 | 16/2026/CRRAAGD | [Maintenance Curative du réseau informatique du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-18_16-2026-CRRAAGD_431497.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 18/12/2026 15:00 | OFPPT/DRBK/CFPGA/11/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-18_OFPPT-DRBK-CFPGA-11-2026_431803.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 09:00 | 38CFP/2026 | [Entretien et Réparation du Matériels et Outillages pour les établissements du Complexe de Formation Professionnelle Sett](2026-12-21_38CFP-2026_431332.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
+| 21/12/2026 10:00 | 63-2026-CNSSDRO | [Déplacement en toiture des unités extérieures de climatisation (18 000/24 000 BTU), remplacement des liaisons frigorifiq](2026-12-21_63-2026-CNSSDRO_431766.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
-## Clôturés (73)
+## Clôturés (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | AVISN46/202 | [Entretien et réparation des climatiseurs pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digita](2026-12-16_AVISN46-202_428315.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 16/12/2026 12:00 | 86/VE/2026 | [Travaux de vernissage et de peinture du mobilier des amphithéâtres C et D de l’annexe Souissi](2026-12-16_86-VE-2026_428547.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 16/12/2026 12:00 | 59SP2026 | [Entretien et réparation des matériels et installations techniques DU SIEGE DE L’ADMINISTRATION DES DOUANES ET IMPOTS IND](2026-12-16_59SP2026_429907.md) | DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT | RABAT, SALE, SKHIRATE-TEMARA, CASABLANCA, BENSLIMANE |
+| 16/12/2026 12:00 | HLAT/11/2026 | [Entretien et réparation des installations techniques](2026-12-16_HLAT-11-2026_429892.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 16/12/2026 12:00 | 73/2026 | [ENTRETIEN ET MAINTENANCE DES ASCENSEURS AU SIEGE DE LA DELEGATION GENERALE A L’ADMINISTRATION PENITENTIAIRE ET A LA REIN](2026-12-16_73-2026_429870.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
 | 15/12/2026 14:00 | 67/2026/TDL | [Entretien et réparation du matériel.](2026-12-15_67-2026-TDL_426239.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 15/12/2026 13:00 | 113/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-15_113-2026_428454.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 15/12/2026 12:00 | 59/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .](2026-12-15_59-2026_411921.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |

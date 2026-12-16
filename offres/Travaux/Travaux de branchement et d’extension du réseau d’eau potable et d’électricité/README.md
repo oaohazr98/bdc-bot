@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,10 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |
 | 18/12/2026 12:00 | 56GH2026 | [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_56GH2026_431569.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
 | 18/12/2026 12:00 | 55GH2026 | ❌ [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_55GH2026_431554.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
+| 18/12/2026 12:50 | 29/2026 | [: ENTRETIEN COURANT D’OUVRAGE D’ELECTRITE PUBLIQUE POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_29-2026_431610.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
+| 18/12/2026 13:00 | 57/GH/2026 | [Travaux de branchement BORNE FONTAINE au douar AOUZIENNE CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_57-GH-2026_431823.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
+| 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
+| 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
 
 ## Clôturés (22)
 

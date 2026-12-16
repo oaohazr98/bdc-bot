@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 11:00 | 26/2026 | [Achat de matériel d'entretien de l’éclairage public](2026-12-16_26-2026_429255.md) | Collectivité territoriale de SIDI ALLAL TAZI | KENITRA |
-| 16/12/2026 12:00 | 36/2026 | [AQUISITION DES LAMPES PROJECTEUR D'ENERGIE SOLAIRES.](2026-12-16_36-2026_430055.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
-| 16/12/2026 12:00 | 44/2026 | [Achat de Matériel électriques pour l'entretien courants de réseau et installation d'électricité à la commune de chouihia](2026-12-16_44-2026_429959.md) | Commune rurale de CHOUIHIYA | BERKANE |
-| 16/12/2026 12:00 | 29/2026/BC/CTN | [Achat de fourniture pour l'entretien et réparation courants de réseaux et installation électricité a la CT Tamda Noumerc](2026-12-16_29-2026-BC-CTN_429930.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
-| 16/12/2026 12:00 | 32/2026 | [Achat de fourniture électrique pour l’entretien de réseau de l’éclairage public](2026-12-16_32-2026_429896.md) | COMMUNE DE BOUGHRIBA | BERKANE |
-| 16/12/2026 12:00 | 50/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-16_50-2026_429911.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
-| 16/12/2026 12:20 | 018/2026 | [Achat de matériel d'entretien d'électricité publique](2026-12-16_018-2026_423308.md) | Commune rurale de M'HAJER | DRIOUCH |
-| 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
-| 16/12/2026 13:00 | 5/2026 | [FOURNITURE ET POSE ELECTRIQUE DESTINEESN A L'ENTRETIEN DES INSTALATIONS ELECTRIQUE](2026-12-16_5-2026_430139.md) | Commune MIKKES | MOULAY-YACOUB |
 | 16/12/2026 16:00 | 35/2026 | [Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public](2026-12-16_35-2026_429785.md) | Collectivité Territoriale de RISSANA JANOUBIA | LARACHE |
 | 16/12/2026 16:00 | 23/2026 | [Achat de matériel pour entretien courants de réseaux et installation d'éclairage public](2026-12-16_23-2026_430538.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
 | 17/12/2026 11:00 | 8/2026 | [Fournitures électriques](2026-12-17_8-2026_430082.md) | Collectivité territoriale de OULED BEN HAMMADI | SIDI SLIMANE |
@@ -32,12 +23,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:45 | 56-2026 | [Achat et Fourniture de materiel d'èclairage public à la commune de Laanoussar , Province de Séfrou](2026-12-17_56-2026_431402.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 18/12/2026 10:00 | 25/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune territorial d’Ida-Gougmar, Caïdat d’Ida-Gou](2026-12-18_25-2026_430019.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 18/12/2026 12:00 | 41/2026 | [Achat de petit matériel électrique](2026-12-18_41-2026_427796.md) | Commune BNI OUAL | SIDI KACEM |
+| 18/12/2026 12:00 | 52/2026 | [achat de matériel d’éclairage public.](2026-12-18_52-2026_431681.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
+| 18/12/2026 12:10 | 09/2026/O.G | [Achat de matériel d'entretien d'éclairage public au profil de la Commune Ouled Gouaouch](2026-12-18_09-2026-O-G_431808.md) | commune OULAD GOUAOUCH | KHOURIBGA |
+| 18/12/2026 12:30 | 19/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC POUR LA COMMUNE ZAOUIT BEN HMIDA PROVINCE ESSAOUIRA](2026-12-18_19-2026_431592.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
 | 21/12/2026 10:00 | 39/2026 | [achat matériel d’entretien pour l’éclairage public](2026-12-21_39-2026_431295.md) | Commune MOUL EL BERGUI | SAFI |
 
-## Clôturés (50)
+## Clôturés (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
+| 16/12/2026 13:00 | 5/2026 | [FOURNITURE ET POSE ELECTRIQUE DESTINEESN A L'ENTRETIEN DES INSTALATIONS ELECTRIQUE](2026-12-16_5-2026_430139.md) | Commune MIKKES | MOULAY-YACOUB |
+| 16/12/2026 12:20 | 018/2026 | [Achat de matériel d'entretien d'électricité publique](2026-12-16_018-2026_423308.md) | Commune rurale de M'HAJER | DRIOUCH |
+| 16/12/2026 12:00 | 36/2026 | [AQUISITION DES LAMPES PROJECTEUR D'ENERGIE SOLAIRES.](2026-12-16_36-2026_430055.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
+| 16/12/2026 12:00 | 44/2026 | [Achat de Matériel électriques pour l'entretien courants de réseau et installation d'électricité à la commune de chouihia](2026-12-16_44-2026_429959.md) | Commune rurale de CHOUIHIYA | BERKANE |
+| 16/12/2026 12:00 | 29/2026/BC/CTN | [Achat de fourniture pour l'entretien et réparation courants de réseaux et installation électricité a la CT Tamda Noumerc](2026-12-16_29-2026-BC-CTN_429930.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
+| 16/12/2026 12:00 | 32/2026 | [Achat de fourniture électrique pour l’entretien de réseau de l’éclairage public](2026-12-16_32-2026_429896.md) | COMMUNE DE BOUGHRIBA | BERKANE |
+| 16/12/2026 12:00 | 50/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-16_50-2026_429911.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
+| 16/12/2026 11:00 | 26/2026 | [Achat de matériel d'entretien de l’éclairage public](2026-12-16_26-2026_429255.md) | Collectivité territoriale de SIDI ALLAL TAZI | KENITRA |
 | 15/12/2026 14:00 | 18/2026 | [achat de projecteurs led au profit des douars de la commune.](2026-12-15_18-2026_428214.md) | Commune M'NABHA | MARRAKECH |
 | 15/12/2026 14:00 | 49/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-15_49-2026_428446.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 15/12/2026 14:00 | 61/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC](2026-12-15_61-2026_417664.md) | Commune AL HAOUAFATE | SIDI KACEM |

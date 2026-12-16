@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
-| 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
-| 16/12/2026 12:40 | 37/2026 | [ACHAT DE PEINTURE.](2026-12-16_37-2026_430147.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
-| 16/12/2026 13:00 | 18/2026 | [ACHAT DE PEINTURE](2026-12-16_18-2026_430162.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
-| 16/12/2026 13:00 | 52/2026 | [Achat de produits de ferronneries.](2026-12-16_52-2026_430102.md) | Collectivité Territoriale de TATOFT | LARACHE |
 | 16/12/2026 14:00 | 69/AGM/2026 | [Achat de produits de ferronnerie, regards et buses](2026-12-16_69-AGM-2026_429914.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |
 | 16/12/2026 14:00 | 14/2026 | [Achat de matériaux de construction pour les cimetières à la commune de Bni Mathar](2026-12-16_14-2026_429828.md) | Commune rurale de BNI MATHAR | JERADA |
 | 16/12/2026 14:00 | 50/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-16_50-2026-KH_430293.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
@@ -37,13 +32,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 20/2026/C.S | [ACHAT DE PEINTURE](2026-12-18_20-2026-C-S_431253.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
 | 18/12/2026 10:00 | 41/2026 | [Achat de ciment](2026-12-18_41-2026_431160.md) | Commune rurale de AIT BLAL | AZILAL |
 | 18/12/2026 10:05 | 18/2026 | [achat de tout-venant pour la commune de bouhlou](2026-12-18_18-2026_431464.md) | Commune rurale de BOUHLOU | TAZA |
+| 18/12/2026 14:00 | 24/2026 | [Achat de bois](2026-12-18_24-2026_431815.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
 | 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |
 
-## Clôturés (90)
+## Clôturés (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 18/2026 | [ACHAT DE PEINTURE](2026-12-16_18-2026_430162.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
+| 16/12/2026 13:00 | 52/2026 | [Achat de produits de ferronneries.](2026-12-16_52-2026_430102.md) | Collectivité Territoriale de TATOFT | LARACHE |
+| 16/12/2026 12:40 | 37/2026 | [ACHAT DE PEINTURE.](2026-12-16_37-2026_430147.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
+| 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
+| 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
 | 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |

@@ -2,17 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
-| 16/12/2026 12:00 | 32/DRANEF-DT/2026 | [aménagement d’un point d’eau au niveau de la pépinière relevant de la Direction Provinciale de l’Agence Nationale des Ea](2026-12-16_32-DRANEF-DT-2026_430056.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
-| 16/12/2026 12:00 | 131/2026 | [Travaux d’entretien des espaces verts de la ville de Chefchaouen.](2026-12-16_131-2026_429972.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
-| 16/12/2026 12:00 | 143/2026 | [Achat et pose de matériels d’espace de jeu](2026-12-16_143-2026_429949.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
-| 16/12/2026 12:15 | 22/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’Assa Zag](2026-12-16_22-2026-DPA-AZ_429990.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
-| 16/12/2026 13:30 | 29/BC-BG2/2026 | [Travaux d’aménagement des espaces verts pour le compte de la province de Guelmim](2026-12-16_29-BC-BG2-2026_430120.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
-| 16/12/2026 13:45 | 48/2026 | [Travaux d'aménagement des espaces vert de la CUT](2026-12-16_48-2026_430215.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 15:00 | 64/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-16_64-BG-PSS-2026_430370.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 17/12/2026 10:00 | 27/ENSSUP/2026 | [Travaux d’aménagement d'une serre agricole pédagogique au profit de l'Ecole Normale Supérieure Tétouan](2026-12-17_27-ENSSUP-2026_429484.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 17/12/2026 12:00 | 34/2026 | [ENTRETIEN DES ESPACES VERTS](2026-12-17_34-2026_430962.md) | Commune de FASK | GUELMIM |
@@ -20,13 +13,21 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 34/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-17_34-2026-DRANEF-CS_430888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
 | 18/12/2026 12:00 | 64/ONSSA/DR-RSK/2026 | [Entretien des espaces verts du Service Vétérinaire et du Service de Contrôle des Produits Végétaux et d’Origine Végétale](2026-12-18_64-ONSSA-DR-RSK-2026_430918.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | KHEMISSET |
 | 19/12/2026 12:00 | 30/2026 | [Aménagement et entretien des espaces verts de l’ISMV Derb Ghallef sur une superficie de 250 m².](2026-12-19_30-2026_431524.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 19/12/2026 12:00 | 31/2026 | [Aménagement et entretien des espaces verts de l’ISTA El Hank (110 m²) et de l’ISTA Polo (120 m²), soit 230 m² au total.](2026-12-19_31-2026_431702.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 21/12/2026 10:00 | 47/2026/OR/OZ/BC | [Aménagement et entretien des espaces verts pour divers locaux administratifs de l’ORMVAO](2026-12-21_47-2026-OR-OZ-BC_431405.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (34)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:45 | 48/2026 | [Travaux d'aménagement des espaces vert de la CUT](2026-12-16_48-2026_430215.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 16/12/2026 13:30 | 29/BC-BG2/2026 | [Travaux d’aménagement des espaces verts pour le compte de la province de Guelmim](2026-12-16_29-BC-BG2-2026_430120.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
+| 16/12/2026 12:15 | 22/2026/DPA/AZ | [Equipement des points d’eau par installation des tuyaux d’irrigation au niveau des palmeraies de la province d’Assa Zag](2026-12-16_22-2026-DPA-AZ_429990.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE ASSA-ZAG | ASSA-ZAG |
+| 16/12/2026 12:00 | 39/2026 | [TRAVAUX D'AMENAGEMENT D'UNE PLACETTE PRES DE SOCIO-CULTUREL DE LA COMMUNE RAS EL MA PROVINCE NADOR](2026-12-16_39-2026_420643.md) | Commune rurale de RAS-EL-MA | NADOR |
+| 16/12/2026 12:00 | 32/DRANEF-DT/2026 | [aménagement d’un point d’eau au niveau de la pépinière relevant de la Direction Provinciale de l’Agence Nationale des Ea](2026-12-16_32-DRANEF-DT-2026_430056.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
+| 16/12/2026 12:00 | 131/2026 | [Travaux d’entretien des espaces verts de la ville de Chefchaouen.](2026-12-16_131-2026_429972.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
+| 16/12/2026 12:00 | 143/2026 | [Achat et pose de matériels d’espace de jeu](2026-12-16_143-2026_429949.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 15/12/2026 18:00 | 43/2026 | [TRAVAUX D’ AMÉNAGEMENT DES ESPACES VERTS DE BÂTIMENTS ADMINISTRATIFS (ANNEXE DE LA COMMUNE ) .A LA COMMUNE D’IOUNANE, PR](2026-12-15_43-2026_429753.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 15/12/2026 16:00 | 43/2026 | [travaux d’aménagement et d’entretien des espaces verts de la maison de jeunes Rahal Meskini –province de Kenitra.](2026-12-15_43-2026_429712.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 15/12/2026 10:00 | 26/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-15_26-ENSSUP-2026_428579.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |

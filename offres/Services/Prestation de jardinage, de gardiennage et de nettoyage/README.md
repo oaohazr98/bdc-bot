@@ -6,11 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
-| 16/12/2026 12:00 | 1.2027 | ❌ [gardiennage des locaux de la DR Tourisme d'Agadir DU 15 Janvier 2025 AU 27 Décembre 2027](2026-12-16_1-2027_429833.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
-| 16/12/2026 12:00 | 1..2027 | [gardiennage des locaux de la DRT agadir 15 Janvier 2027 AU 27 Décembre 2027](2026-12-16_1-2027_430015.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
-| 16/12/2026 13:00 | 11-2026 | [Entretien des espaces verts du Service de la Formation Professionnelle de Tétouan](2026-12-16_11-2026_430195.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 16/12/2026 16:00 | 01/12/FNC/2026 | [Prestation de nettoyage des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_01-12-FNC-2026_430572.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
@@ -27,11 +22,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 26/EXP-GF/2026 | [Gardiennage et surveillance des établissements scolaires primaire relevant de la Direction provinciale de Guercif - Acad](2026-12-18_26-EXP-GF-2026_430924.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 | 18/12/2026 11:00 | 73/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-18_73-2026-DAAJ_431519.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 18/12/2026 12:00 | 1/2027 | [Nettoyage du bâtiment de l’inspection Régionale de l’Aménagement du Territoire National, de l’Urbanisme et de l’Architec](2026-12-18_1-2027_431422.md) | INSPECTION REGIONALE D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE DE L'ORIENTAL | OUJDA-ANGAD |
+| 18/12/2026 12:00 | 39/2026 | [Travaux de déracinement de 3 arbres implantés au niveau du logement du centre de santé sidi maarouf](2026-12-18_39-2026_431792.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 18/12/2026 12:00 | 92/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté de Médecine et de Pharmacie d’Agadir du 02/01/2027 Au 31/12/2027.](2026-12-18_92-FNC-2026_431750.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 12:00 | 91/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté de Médecine et de Pharmacie d’Agadir du 02/01/202](2026-12-18_91-FNC-2026_431737.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | BC-34/AREP-DOE/2026 | [Prestations de sécurité, de surveillance et de gardiennage du siège de l’Agence Régionale d’Exécution des Projets de la ](2026-12-18_BC-34-AREP-DOE-2026_431751.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 18/12/2026 15:00 | BC-33/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-18_BC-33-AREP-DOE-2026_431694.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 
-## Clôturés (35)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 11-2026 | [Entretien des espaces verts du Service de la Formation Professionnelle de Tétouan](2026-12-16_11-2026_430195.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
+| 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 16/12/2026 12:00 | 1.2027 | ❌ [gardiennage des locaux de la DR Tourisme d'Agadir DU 15 Janvier 2025 AU 27 Décembre 2027](2026-12-16_1-2027_429833.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 16/12/2026 12:00 | 1..2027 | [gardiennage des locaux de la DRT agadir 15 Janvier 2027 AU 27 Décembre 2027](2026-12-16_1-2027_430015.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 15/12/2026 15:00 | 14/2026 | [Prestations de nettoyage et de désinfection des différents locaux et services hospitaliers de l’Hôpital Mohamed BAOUAFI ](2026-12-15_14-2026_428997.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |

@@ -2,20 +2,20 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 16/12/2026 15:00 | 132/2026 | [Fourniture pose et installation d'un réseau de panneaux solaires LED](2026-12-16_132-2026_428371.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 16/12/2026 17:00 | 100/DMSPSD/2026 | [Travaux de branchement d’électricité -raccordement à 22 KV du dispensaire rural BM ZIANE — TSAFT relevant de la Délégati](2026-12-16_100-DMSPSD-2026_430663.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 17/12/2026 14:30 | 22/2026 | [Renforcement de réseau électrique de la cuisine de la prison locale oued laou](2026-12-17_22-2026_431209.md) | DIRECTEUR DE LA PRISON LOCALE D'OUED-LAOU TETOUAN | TETOUAN |
 | 22/12/2026 12:00 | CONS64/2026 | [Travaux de réalisation des installations électriques, d'alimentation et de distribution basse tension, ainsi que du rése](2026-12-22_CONS64-2026_431435.md) | CAISSE NATIONALE DE SECURITE SOCIALE | IFRANE |
 
-## Clôturés (6)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 10:00 | 130/ENSEM/2026 | [travaux d'électricité pour les circuits d'éclairage et de prises de courant d'une résidence d'étudiants en R+4 de 250 ch](2026-12-16_130-ENSEM-2026_426809.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 14/12/2026 12:00 | 30/2026 | [Déplacement poteaux BT situé au centre Loudaya Hay Mohammadi 2](2026-12-14_30-2026_426047.md) | Commune LOUDAYA | MARRAKECH |
 | 14/12/2026 12:00 | 68/2026/ENAAGADIR | [TRAVAUX D’ENTRETIEN ET MAINTENANCE DU RESEAU ET DES TABLEAUX ELECTRIQUE DE TOUS LES ATELIERS DE L'ECOLE NATIONALE D'ARCH](2026-12-14_68-2026-ENAAGADIR_428828.md) | ECOLE NATIONALE D'ARCHITECTURE D'AGADIR | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 13-2026 | [Installation de poteaux et cablages pour électrification en 1ére catégorie De deux classes Préscolaire CHARIKA DAHRAOUIA](2026-12-14_13-2026_425816.md) | COMMUNE SIDI HAMMADI | FQUIH BEN SALAH |

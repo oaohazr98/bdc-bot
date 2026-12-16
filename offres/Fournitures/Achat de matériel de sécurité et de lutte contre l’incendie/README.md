@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 12:30 | 40-2026 | [Recharge des extincteurs pour les etablissements relevant de la direction provinciale de ain chok hay hassani nouaceur.](2026-12-16_40-2026_429642.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
-
-## Clôturés (17)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 15/12/2026 13:30 | 30-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-15_30-2026_427941.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 14/12/2026 23:00 | 103/2026 | [ENTRETIEN ET LA REPARATION DES INSTALLATIONS DU SYSTEME DE PROTECTION CONTRE L''INCENDIE AU NIVEAU DES DIVERSES FORMATIO](2026-12-14_103-2026_429548.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 14/12/2026 19:00 | 107/2026/BG/PACA | [Achat d'extincteurs](2026-12-14_107-2026-BG-PACA_429494.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |

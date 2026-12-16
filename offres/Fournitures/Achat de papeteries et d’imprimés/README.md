@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 14:30 | 11/BP/2026 | [CONCEPTION, IMPRESSION DE DOCUMENTS AU PROFIT DE CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_11-BP-2026_430272.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 14:30 | 41/2026ESTN | [Frais d’impression pour l’enseignement](2026-12-16_41-2026ESTN_429965.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
@@ -18,12 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 70/ESTKS/2026 | [Achat de Rames de papier au profit de l’EST – El Kelâa des Sraghna.](2026-12-18_70-ESTKS-2026_431326.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 18/12/2026 12:00 | 90/2026 | [Achat des agendas et calendriers pour la Polyclinique CNSS Oujda](2026-12-18_90-2026_431452.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 18/12/2026 12:00 | 5/2026 | [ACHAT DES IMPRIMES](2026-12-18_5-2026_431712.md) | Arrondissement de AL-FIDA | CASABLANCA |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 
-## Clôturés (48)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 15/12/2026 13:00 | 255/2026 | [Fourniture et livraison des billets thermiques pour le musée Mohammed VI d'Art Moderne et Contemporain](2026-12-15_255-2026_426780.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 14/12/2026 20:00 | 36/2026 | [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_36-2026_429518.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 19:00 | 35/2026 | ❌ [Achat des imprimés médicaux destiné aux centres hospitaliers régional Oued-EDDAHAB](2026-12-14_35-2026_429503.md) | Direction Régionale de la Santé de Dakhla Oued Eddahab | OUED ED DAHAB, DAKHLA |

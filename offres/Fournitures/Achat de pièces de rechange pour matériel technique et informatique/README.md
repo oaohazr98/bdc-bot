@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
-| 16/12/2026 12:00 | 60/2026/DRSPSRO | [Achat de Fournitures informatiques destiné à la DRSPSRO](2026-12-16_60-2026-DRSPSRO_429935.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 16/12/2026 12:00 | 05/LTIA/2026 | [Achat Lampe pour vidéo projecteur destine au lycée technique al idrissi](2026-12-16_05-LTIA-2026_429860.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
-| 16/12/2026 12:00 | 43/2026 | [achat de fournitures pour matériel informatique et technique](2026-12-16_43-2026_429818.md) | Commune BNI OUAL | SIDI KACEM |
-| 16/12/2026 13:30 | 37/2026/ABHT | [Achat des accessoires et fournitures pour équipement informatique](2026-12-16_37-2026-ABHT_429982.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
-| 16/12/2026 13:30 | 48/2026 | [Fournitures pour matériel technique et informatique](2026-12-16_48-2026_430237.md) | Commune ADASSIL | CHICHAOUA |
 | 16/12/2026 14:00 | 22/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza.](2026-12-16_22-2026_430281.md) | Directeur provincial de la culture de Taza | TAZA |
 | 16/12/2026 14:00 | 27/2026 | [Fourniture pour matériel technique et informatique.](2026-12-16_27-2026_430261.md) | Commune rurale de MY BRAHIM | AL HAOUZ |
 | 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
@@ -29,11 +23,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
 | 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
+| 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
 
-## Clôturés (51)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:30 | 37/2026/ABHT | [Achat des accessoires et fournitures pour équipement informatique](2026-12-16_37-2026-ABHT_429982.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
+| 16/12/2026 13:30 | 48/2026 | [Fournitures pour matériel technique et informatique](2026-12-16_48-2026_430237.md) | Commune ADASSIL | CHICHAOUA |
+| 16/12/2026 12:00 | 60/2026/DRSPSRO | [Achat de Fournitures informatiques destiné à la DRSPSRO](2026-12-16_60-2026-DRSPSRO_429935.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 16/12/2026 12:00 | 05/LTIA/2026 | [Achat Lampe pour vidéo projecteur destine au lycée technique al idrissi](2026-12-16_05-LTIA-2026_429860.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
+| 16/12/2026 12:00 | 43/2026 | [achat de fournitures pour matériel informatique et technique](2026-12-16_43-2026_429818.md) | Commune BNI OUAL | SIDI KACEM |
+| 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
 | 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |

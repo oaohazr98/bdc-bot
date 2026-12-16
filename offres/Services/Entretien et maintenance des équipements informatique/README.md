@@ -6,9 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 16/12/2026 12:00 | 84/2026 | [Entretien de matériel informatique des services de la Province d'Assa Zag.](2026-12-16_84-2026_429918.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-| 16/12/2026 13:00 | 48/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-16_48-2026-DR4-ONSSA_409307.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 | 16/12/2026 15:00 | Bis14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-16_Bis14-fsan-26BF_429951.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 17/12/2026 09:00 | 49/DRANEF.O/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l'ANEF de l'Oriental siège et des Directio](2026-12-17_49-DRANEF-O-2026_429738.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
@@ -25,11 +22,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 35/2026 | ❌ [Entretien et réparation du matériel informatique](2026-12-18_35-2026_431194.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 18/12/2026 10:30 | 23/2026 | [Réparation de matériel Informatique au profit du Conseil de la Province de Benslimane](2026-12-18_23-2026_431196.md) | Province de BENSLIMANE | BENSLIMANE |
 | 18/12/2026 11:30 | 34-2026 | [Entretien et réparation courant de matériel informatique](2026-12-18_34-2026_431129.md) | Commune urbaine de EL MARSA | LAAYOUNE |
+| 18/12/2026 12:00 | 24/12/foc/2026 | [Entretien du matériel informatique pour la FLASH AM](2026-12-18_24-12-foc-2026_431656.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 18/12/2026 12:00 | 152/2026/PSS/MOHAMMEDIA | [Entretien et réparation des imprimantes de la polyclinique CNSS Mohammedia.](2026-12-18_152-2026-PSS-MOHAMMEDIA_431635.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 18/12/2026 12:00 | 36/2026 | [Entretien et réparation du matériel informatique](2026-12-18_36-2026_431615.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 
-## Clôturés (32)
+## Clôturés (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 13:00 | 48/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-16_48-2026-DR4-ONSSA_409307.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 16/12/2026 12:00 | 84/2026 | [Entretien de matériel informatique des services de la Province d'Assa Zag.](2026-12-16_84-2026_429918.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+| 16/12/2026 10:00 | 138/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-16_138-2026-FSO_427956.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 15/12/2026 12:30 | 19-2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-15_19-2026-DRANEF-SM-SAF_429156.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 15/12/2026 11:30 | 12INV2026 | [Maintenance préventive et corrective des dispositifs de vidéo projection des établissements scolaires pionniers relevant](2026-12-15_12INV2026_428465.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 15/12/2026 10:00 | 21/2026 | [Entretien et réparation du matériel informatique pour le Service de la Formation Professionnelle de Khouribga.](2026-12-15_21-2026_429154.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |

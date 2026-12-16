@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:30 | 30/2026/DPETZAGORA | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume : Contrôle et suivi de l](2026-12-16_30-2026-DPETZAGORA_430608.md) | CHARGE DE LA DIRECTION PROVINCIALE D'EQUIPEMENT DE ZAGORA | ZAGORA |
 | 17/12/2026 13:00 | 68/2026 | [Analyse physico-chimique du sol pour les travaux de recherche du projet : PRIMA : Agroforesteam 1ère tranche à la FST de](2026-12-17_68-2026_431018.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 17/12/2026 16:00 | 13/2026/DRANEF-BMK | [Étude et contrôle de la conformité de la composition du substrat d’élevage des plants forestiers produits dans la pépini](2026-12-17_13-2026-DRANEF-BMK_430861.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | AZILAL |
+| 18/12/2026 16:00 | 15/2026/DRANEFBMK | [Étude et contrôle de la conformité de la composition du substrat d’élevage des plants forestiers produits dans la pépini](2026-12-18_15-2026-DRANEFBMK_431701.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | AZILAL |
 
 ## Clôturés (10)
 

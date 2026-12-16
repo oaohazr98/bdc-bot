@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 36/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_36-CAN-2026_428075.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
-| 16/12/2026 12:00 | 31/2026/BC/CTN | [ACHAT D'HABILLMENT DES AGENTS.](2026-12-16_31-2026-BC-CTN_429954.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
-| 16/12/2026 12:00 | 90/ITSAIH/2026 | [Achat de casquettes personnalisées pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_90-ITSAIH-2026_429856.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
 | 16/12/2026 14:00 | 30/BC-BG2/2026 | [Achat d’habillement pour le compte de la province de Guelmim](2026-12-16_30-BC-BG2-2026_430256.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
 | 16/12/2026 15:00 | 29/2026 | [Achat d’habillement au profit de l’Agence Nationale de la Sécurité Routière.](2026-12-16_29-2026_425741.md) | AGENCE NATIONALE DE LA SECURITE ROUTIERE (NARSA) | RABAT |
 | 16/12/2026 15:00 | 15/2026/CH | [Achat d'habillement / vêtements de travail et d’équipements de protection individuelle de la Commune de Houderrane.](2026-12-16_15-2026-CH_430379.md) | Commune rurale de HOUDERRANE | KHEMISSET |
@@ -25,11 +22,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | 15/2026/CRRAAGD | [Achat de vêtements spéciaux et habillement de travail au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_15-2026-CRRAAGD_431305.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 17/12/2026 16:00 | 33/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-17_33-2026_430495.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 18/12/2026 11:30 | 20/2026 | [Achat des costumes, chemises, chaussures et cravates en faveur des chauffeurs](2026-12-18_20-2026_430964.md) | AGENCE URBAINE DE MEKNES | MEKNES |
+| 18/12/2026 12:00 | 10/2026 | [Achat des vêtements de travail](2026-12-18_10-2026_431682.md) | Commune rurale de MOQRISSAT | OUEZZANE |
+| 18/12/2026 14:00 | 21/2026/AUS | [Achat de vêtement de travail pour personnel (chauffeurs et Agent de bureau d’ordre) de l’Agence Urbaine de Settat](2026-12-18_21-2026-AUS_431747.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 
-## Clôturés (77)
+## Clôturés (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 31/2026/BC/CTN | [ACHAT D'HABILLMENT DES AGENTS.](2026-12-16_31-2026-BC-CTN_429954.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
+| 16/12/2026 12:00 | 90/ITSAIH/2026 | [Achat de casquettes personnalisées pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_90-ITSAIH-2026_429856.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
+| 16/12/2026 10:00 | 36/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_36-CAN-2026_428075.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 16/12/2026 09:00 | 25/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-16_25-2026_427649.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
 | 15/12/2026 20:20 | 25/2026 | [ACHAT D'HABILLEMENTS DESTINES AUX DIFFERENTES FORMATIONS SANITAIRES](2026-12-15_25-2026_429784.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 12:00 | 74/2026 | [Achat d'habillement des agents](2026-12-15_74-2026_428010.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |

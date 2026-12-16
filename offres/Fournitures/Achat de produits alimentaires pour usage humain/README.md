@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 165/2026/FSJES/UMI | [ACHAT DE LAIT POUR L'IMPRIMEUR](2026-12-16_165-2026-FSJES-UMI_430040.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
-| 16/12/2026 12:00 | 71/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna.](2026-12-16_71-PLT-2026_429985.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
-| 16/12/2026 12:00 | 95/2026 | [Frais de réception à l’occasion de devers cérémonies religieuses avec le tissu associatif local.](2026-12-16_95-2026_429945.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 16/12/2026 14:30 | 111/2026 | [Achat de produits alimentaires](2026-12-16_111-2026_430183.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 16:30 | BC/55/KE/2026 | [Restauration du personnel de l’entretien du réseau routier relevant de la DPETL DE KENITRA](2026-12-16_BC-55-KE-2026_429600.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
 | 16/12/2026 16:45 | BC/56/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-56-KE-2026_430211.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
@@ -24,11 +21,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 17:00 | QF04-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-17_QF04-2026_421339.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 17/12/2026 21:00 | 29/2026 | [Achats de matières et fournitures d'alimentation](2026-12-17_29-2026_431543.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 18/12/2026 10:00 | CFAZ21/2026 | [Achat de Matiere d'Oeuvre déstinée à la formation des filières de la restauration relevant de l'ISTHT EL HAOUZIA OFPPT /](2026-12-18_CFAZ21-2026_431301.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
+| 18/12/2026 14:00 | CMC-FM56/2026 | [Achat d’épicerie destinés à la formation pour la CMC Fès-Meknès](2026-12-18_CMC-FM56-2026_431216.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 
-## Clôturés (48)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 165/2026/FSJES/UMI | [ACHAT DE LAIT POUR L'IMPRIMEUR](2026-12-16_165-2026-FSJES-UMI_430040.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
+| 16/12/2026 12:00 | 71/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna.](2026-12-16_71-PLT-2026_429985.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
+| 16/12/2026 12:00 | 95/2026 | [Frais de réception à l’occasion de devers cérémonies religieuses avec le tissu associatif local.](2026-12-16_95-2026_429945.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 15/12/2026 18:00 | CFAZ19/2026 | [Achat de produits alimentaires « Pain » destinés à l'internat El Haouzia, relevant de l'Institut Spécialisé de Technolog](2026-12-15_CFAZ19-2026_426189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 15/12/2026 12:10 | 64/2026 | [Achat de produits et fournitures de pâtisserie et cuisine pour les ateliers éducatifs et professionnels de la formation ](2026-12-15_64-2026_429652.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
 | 15/12/2026 09:00 | BC/33/2026 | [Achat de produits alimentaires pour les agents de l'entretien du réseau routier de la Direction Provinciale de l’Equipem](2026-12-15_BC-33-2026_429581.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |

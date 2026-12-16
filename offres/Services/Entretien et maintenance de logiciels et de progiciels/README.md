@@ -6,14 +6,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 12:00 | 109/ISITT/2026 | [Administration de l’environnement Microsoft 365 Éducation (offre Office 365 A1) des étudiants et des enseignants au prof](2026-12-16_109-ISITT-2026_429858.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 11:00 | 38/2026/DRANEF-DT | [Entretien et réparation du matériel informatique et mise à jour des logiciels au profit de la Direction Régionale de l’A](2026-12-17_38-2026-DRANEF-DT_430274.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
+| 18/12/2026 14:00 | 43/2026 | [ENTRETIEN ET MAINTENANCE DE LOGICIELS ET DE PROGICIELS AU PROFIT DE LA COMMUNE DE ZAGORA.](2026-12-18_43-2026_431698.md) | Commune urbaine de ZAGORA | ZAGORA |
 | 21/12/2026 12:00 | 37/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-21_37-2026_431409.md) | Commune urbaine de MEKNES | MEKNES |
 
-## Clôturés (5)
+## Clôturés (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 109/ISITT/2026 | [Administration de l’environnement Microsoft 365 Éducation (offre Office 365 A1) des étudiants et des enseignants au prof](2026-12-16_109-ISITT-2026_429858.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 17:00 | 33/2026 | [Entretien , Réparation et maintenance du matériel et logiciel informatique de l'état civil ( V11.1.143 ) de la commune S](2026-12-15_33-2026_429728.md) | Commune rurale Sidi Abed | EL JADIDA |
 | 15/12/2026 11:00 | 21/2026 | [Maintenance et mise à jour de logiciel d’état civil assirah et réparation du matériel informatique de la commune SIDI RE](2026-12-15_21-2026_427978.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 10:00 | 037/2026 | [Entretien et maintenance annuelle du système d'information SageX3&Sage HRM au titre de l'Exercice 2027 (du 01/01/2027 au](2026-12-15_037-2026_428637.md) | AGENCE MAROCAINE POUR L’EFFICACITE ENERGETIQUE | RABAT, MARRAKECH |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 09:00 | 456/ENA/2026 | [Achat de consommable de laboratoire pour l'ENA de Meknès- PROJET ASTER](2026-12-18_456-ENA-2026_413017.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 18/12/2026 11:00 | 09/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire LCCA-2 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-18_09-12-PUCD-2026_431466.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 18/12/2026 11:00 | 08/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire LCCA-1 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-18_08-12-PUCD-2026_431460.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 18/12/2026 12:30 | 67/FSR/2026 | [Achat de fourniture de verrerie, petit matériel et outillage de laboratoire pour les besoins de la Faculté des Sciences ](2026-12-18_67-FSR-2026_431714.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 22/12/2026 10:00 | 54/2026/EACCE | [Achat de verrerie et accessoires divers pour les laboratoires de l’EACCE.](2026-12-22_54-2026-EACCE_430956.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | LARACHE, BERKANE, CASABLANCA, AGADIR IDA OU TANANE |
 
 ## Clôturés (37)

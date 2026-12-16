@@ -6,9 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
-| 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
-| 16/12/2026 12:00 | 36/2026 | [LOCATION DES ENGINS ET CAMIONS POUR ENTRETIEN ET REPARATION DES PISTES DANS LE CADRE DES MESURES NECESSAIRES A LA SUCERI](2026-12-16_36-2026_429926.md) | COMMUNE TAIFA | TAZA |
 | 16/12/2026 15:00 | 29/2026 | [LOCATION D'ENGINS](2026-12-16_29-2026_428245.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |
 | 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 16/12/2026 16:00 | 29/2026 | [Location de matériel de transport et d’engins de travaux publics pour l’aménagement de différentes pistes desservant les](2026-12-16_29-2026_430535.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
@@ -22,11 +19,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 17/2026 | [LOCATION DES ENGINS (AVEC CARBURANT) POUR LA COMMUNE DE BOUHLOU.](2026-12-18_17-2026_431442.md) | Commune rurale de BOUHLOU | TAZA |
 | 18/12/2026 11:00 | 31/2026/BC | [Location de matériel de transport et engins.](2026-12-18_31-2026-BC_431222.md) | Commune urbaine de SIDI IFNI | MAROC, SIDI IFNI |
 | 18/12/2026 12:00 | 37/2026 | [location d'engins pour intervention dans le territoire de ouijjane](2026-12-18_37-2026_431298.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
+| 18/12/2026 12:30 | 27/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_27-2026_431596.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
+| 18/12/2026 12:40 | 28/2026 | [: LOCATION DE MATERIEL DE TRANSPORT DES PERSONNES POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_28-2026_431602.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
+| 18/12/2026 13:00 | 30/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_30-2026_431660.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 
-## Clôturés (23)
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
+| 16/12/2026 12:00 | 36/2026 | [LOCATION DES ENGINS ET CAMIONS POUR ENTRETIEN ET REPARATION DES PISTES DANS LE CADRE DES MESURES NECESSAIRES A LA SUCERI](2026-12-16_36-2026_429926.md) | COMMUNE TAIFA | TAZA |
+| 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |
 | 15/12/2026 12:00 | 50/ESEFO/2026 | [location de véhicules utilitaires et de matériel de manutention (avec chauffeur/main-d'œuvre) en vue d'assurer le transf](2026-12-15_50-ESEFO-2026_428569.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 15/12/2026 09:00 | 47-bc/2026 | [LOCATION DE CAMION REMORQUES de 40 TONNE POUR EVACUATION DES DECHETS MENAGERS ET ASSIMILES DANS L’ENSEMBLE DE TERRITOIRE](2026-12-15_47-bc-2026_428640.md) | Commune rurale de OUHAT SIDI BRAHIM | MARRAKECH |
 | 15/12/2026 08:30 | 75/2026 | [Location matériel et engins](2026-12-15_75-2026_429210.md) | Commune de BOUMIA | MIDELT |
