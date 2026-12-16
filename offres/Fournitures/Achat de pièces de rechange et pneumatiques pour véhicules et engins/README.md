@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 17:00 | 63/2026 | [ENTRETIEN ET REPARATION LES VEHICULES ET ENGINS DE LA COMMUNE JAIDATE](2026-12-17_63-2026_431482.md) | Commune JAIDATE | REHAMNA |
 | 18/12/2026 08:00 | 21/2026 | [ACHAT DE MATIERE D’ŒUVRE ET DE PETIT OUTILLAGE « MECANIQUE AUTOMOBILE », NECESSAIRES E LA FORMATION AU PROFIT DES ETABLI](2026-12-18_21-2026_431055.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAROUDANT OULED TEIMA | TAROUDANNT |
 | 18/12/2026 13:00 | OFPPT/DRFM/CFPRI/N12/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-18_OFPPT-DRFM-CFPRI-N12-2026_431772.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
+| 18/12/2026 15:30 | BC45/2026 | [Achat de Pneus Pour Véhicules et Engins Relevant le Parc de la Commune](2026-12-18_BC45-2026_432058.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 21/12/2026 11:00 | 29/2026 | [Achat de pièces de rechange destinées à un véhicule de transport scolaire de marque Renault, type MCF8CD, modèle 2020, i](2026-12-21_29-2026_431365.md) | Commune HAD DRA | ESSAOUIRA |
 
 ## Clôturés (22)

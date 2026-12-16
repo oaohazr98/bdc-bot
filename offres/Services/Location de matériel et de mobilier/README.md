@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 17/12/2026 15:45 | 33/2026 | [Location d’engins (un chargeur et une niveleuse pour la commune d’ifrane).](2026-12-17_33-2026_431379.md) | Commune urbaine de IFRANE | IFRANE |
 | 17/12/2026 16:20 | 66/2026/CRISM | [Location de matériels d’affichage pour le centre régional d’investissement Souss Massa.](2026-12-17_66-2026-CRISM_430558.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 21/12/2026 10:00 | 107/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra](2026-12-21_107-2026_432100.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, RABAT |
 
 ## Clôturés (10)
 

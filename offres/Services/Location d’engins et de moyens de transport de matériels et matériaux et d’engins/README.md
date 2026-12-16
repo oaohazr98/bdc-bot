@@ -6,9 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 15:00 | 29/2026 | [LOCATION D'ENGINS](2026-12-16_29-2026_428245.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |
-| 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
-| 16/12/2026 16:00 | 29/2026 | [Location de matériel de transport et d’engins de travaux publics pour l’aménagement de différentes pistes desservant les](2026-12-16_29-2026_430535.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 17/12/2026 08:30 | 78/2026 | [Location matériel et engins](2026-12-17_78-2026_430793.md) | Commune de BOUMIA | MIDELT |
 | 17/12/2026 09:00 | 37/CAN/2026 | [« Location d’engin au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-17_37-CAN-2026_430144.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 17/12/2026 10:00 | 18/2026 | [LOCATION DES ENGINS AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION DE TERRASSEMEN](2026-12-17_18-2026_430344.md) | Province de EL HAJEB | EL-HAJEB |
@@ -19,14 +16,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 17/2026 | [LOCATION DES ENGINS (AVEC CARBURANT) POUR LA COMMUNE DE BOUHLOU.](2026-12-18_17-2026_431442.md) | Commune rurale de BOUHLOU | TAZA |
 | 18/12/2026 11:00 | 31/2026/BC | [Location de matériel de transport et engins.](2026-12-18_31-2026-BC_431222.md) | Commune urbaine de SIDI IFNI | MAROC, SIDI IFNI |
 | 18/12/2026 12:00 | 37/2026 | [location d'engins pour intervention dans le territoire de ouijjane](2026-12-18_37-2026_431298.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
+| 18/12/2026 12:00 | 33/2026 | [Location des engins (avec carburant et chauffeur)](2026-12-18_33-2026_431781.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
+| 18/12/2026 12:00 | 38/2026 | [Location des engins au profit de la Commune Gueznaia.](2026-12-18_38-2026_431738.md) | Commune Urbaine de GHZNAYA | TANGER-ASSILAH |
+| 18/12/2026 12:00 | 12/2026 | [LOCATION DE DEUX ENGINS ET UN CAMION AVEC CHAUFFEURS ET SANS GASOIL](2026-12-18_12-2026_431618.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 18/12/2026 12:30 | 27/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_27-2026_431596.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 18/12/2026 12:40 | 28/2026 | [: LOCATION DE MATERIEL DE TRANSPORT DES PERSONNES POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_28-2026_431602.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 18/12/2026 13:00 | 30/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_30-2026_431660.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 
-## Clôturés (26)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
+| 16/12/2026 16:00 | 29/2026 | [Location de matériel de transport et d’engins de travaux publics pour l’aménagement de différentes pistes desservant les](2026-12-16_29-2026_430535.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
+| 16/12/2026 15:00 | 29/2026 | [LOCATION D'ENGINS](2026-12-16_29-2026_428245.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |
 | 16/12/2026 12:00 | 37CTASRIR/2026 | [Location d'une voiture légère sans chauffeur au profit de la commune territoriale d’ASRIR](2026-12-16_37CTASRIR-2026_429923.md) | Commune d' ASRIR | GUELMIM |
 | 16/12/2026 12:00 | 36/2026 | [LOCATION DES ENGINS ET CAMIONS POUR ENTRETIEN ET REPARATION DES PISTES DANS LE CADRE DES MESURES NECESSAIRES A LA SUCERI](2026-12-16_36-2026_429926.md) | COMMUNE TAIFA | TAZA |
 | 16/12/2026 10:00 | 38/2026 | [LOCATION DES ENGINS POUR: - OUVERTURE PISTE AIT IKEN AU PISTE TIBREGANTE - OUVERTURE CHEMIN AIT EL ASRI - OUVERTURE PIST](2026-12-16_38-2026_428316.md) | Commune rurale de AIT M'HAMED | AZILAL |

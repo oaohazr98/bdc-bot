@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
-| 16/12/2026 14:00 | 17/12/fnc/2026 | [achat de matériels d’enseignement au profit de l’ENSA-Agadir 2026.](2026-12-16_17-12-fnc-2026_430047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 14:00 | 16/12/fnc/2026 | [achat de four tubulaire Carbolite Type TF1 12/60/450 1200°C](2026-12-16_16-12-fnc-2026_430033.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 15:50 | 76/2026 | [ACHAT DE JEUX ÉDUCATIFS DESTINÉS AUX ATELIERS ÉDUCATIFS DES GARDERIES D’ENFANTS RELEVANT DU DÉPARTEMENT DE LA JEUNESSE –](2026-12-16_76-2026_430452.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
-| 16/12/2026 16:00 | 37/FMD/2026 | [Achat de matériel d'enseignement au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-16_37-FMD-2026_430469.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
-| 16/12/2026 16:05 | 42/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_42-2026_430465.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 16/12/2026 17:00 | 105/2026 | [Fourniture et installation de tableaux magnétiques](2026-12-16_105-2026_430124.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
 | 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
 | 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
@@ -33,11 +25,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 14/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour le programme d’innovation entrepreneuriale au profit du com](2026-12-18_14-2026-CFPLKEK_431152.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 18/12/2026 12:00 | 203/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-18_203-2026_431593.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 18/12/2026 12:10 | 07/2026 | [ACHAT DE FOURNITURES SCOLAIRES](2026-12-18_07-2026_431797.md) | PREFECTURE de SKHIRATE- TEMARA | SKHIRATE-TEMARA |
+| 18/12/2026 14:00 | 14/12/FNC/2026 | [Achat de matériel de sonorisation pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_14-12-FNC-2026_431923.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 14:00 | 36/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-18_36-2026ESTN_BI_428655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
+| 18/12/2026 15:00 | 19/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_19-12-FNC-2026_432019.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | 18/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-18_18-12-FNC-2026_432009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | Consultation-107/2026 | [Acquisition de matériel scientifique pour les travaux pratiques destinés aux laboratoires des filières en industrie 4.0 ](2026-12-18_Consultation-107-2026_431920.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
+| 18/12/2026 15:15 | 3-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_3-1-12-12-INV-2026_432055.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 18/12/2026 15:20 | 48/FMD/2026 | [Acquisition des ouvrages au profit de la Faculté de Médecine Dentaire de Casablanca](2026-12-18_48-FMD-2026_432016.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
+| 18/12/2026 16:30 | 50/2026/CQA-SAT | [Achat de fournitures scolaires et pédagogiques.](2026-12-18_50-2026-CQA-SAT_432179.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
+| 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
+| 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 
-## Clôturés (51)
+## Clôturés (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
+| 16/12/2026 17:00 | 105/2026 | [Fourniture et installation de tableaux magnétiques](2026-12-16_105-2026_430124.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 16/12/2026 16:05 | 42/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_42-2026_430465.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 16/12/2026 16:00 | 37/FMD/2026 | [Achat de matériel d'enseignement au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-16_37-FMD-2026_430469.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 16/12/2026 15:50 | 76/2026 | [ACHAT DE JEUX ÉDUCATIFS DESTINÉS AUX ATELIERS ÉDUCATIFS DES GARDERIES D’ENFANTS RELEVANT DU DÉPARTEMENT DE LA JEUNESSE –](2026-12-16_76-2026_430452.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
+| 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
+| 16/12/2026 14:00 | 17/12/fnc/2026 | [achat de matériels d’enseignement au profit de l’ENSA-Agadir 2026.](2026-12-16_17-12-fnc-2026_430047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 16/12/2026 14:00 | 16/12/fnc/2026 | [achat de four tubulaire Carbolite Type TF1 12/60/450 1200°C](2026-12-16_16-12-fnc-2026_430033.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 12:00 | 48/2026/CQA-SAT | ❌ [Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – D](2026-12-16_48-2026-CQA-SAT_428974.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |
 | 16/12/2026 12:00 | 58/2026 | [Achat de brosses pour tableaux magnétiques destinées aux établissements scolaires dépendant de la Direction Provinciale ](2026-12-16_58-2026_430006.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |

@@ -2,27 +2,30 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:15 | 103/2026/DMSPST | [Achat et pose du matériel médico technique pour ESSP relevant de la délégation du ministère de la santé et de la protect](2026-12-16_103-2026-DMSPST_430322.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 16/12/2026 14:30 | 74/2026 | [Achat de petit matériel de laboratoire au profit du Laboratoire Régional de Sante Publique/S-E relevant de la Direction ](2026-12-16_74-2026_430364.md) | Directeur Régional de la Santé, région Marrakech Safi | MARRAKECH |
-| 16/12/2026 15:55 | 73/2026 | ❌ [Achat de matériel médico-technique pour le bloc opératoire du CHP Hassan II de Bouarfa.](2026-12-16_73-2026_430529.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
-| 16/12/2026 17:05 | 105/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_105-2026-DMSPST_430693.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 16/12/2026 17:15 | 106/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_106-2026-DMSPST_430702.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 16/12/2026 17:20 | 107/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_107-2026-DMSPST_430712.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 16/12/2026 17:25 | 77/2026 | [Achat de matériel médico-technique pour le bloc opératoire du CHP Hassan II -- BOUARFA.](2026-12-16_77-2026_430720.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
-| 16/12/2026 17:30 | 108/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_108-2026-DMSPST_430721.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 16/12/2026 19:10 | 98/2026 | [Achat de matériels de rééducation, de kinésithérapie et d’orthophonie au profit de l’hôpital de proximité Mhamid relevan](2026-12-16_98-2026_430775.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 16/12/2026 19:10 | 102/2026/DMSPSD | [Achat de Matériel médico-technique destiné au SRES relevant de la Délégation du Ministère de la Santé et de la Protectio](2026-12-16_102-2026-DMSPSD_430771.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 17/12/2026 12:00 | 43/2026 | [ACHAT DE MATERIEL MEDICOTECHNIQUE](2026-12-17_43-2026_431031.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
+| 18/12/2026 15:00 | 63/2026/EDST | [Acquisition d’un spectrophotomètre UV-Visible destiné au Laboratoire Régional de Diagnostic Épidémiologique et d’Hygiène](2026-12-18_63-2026-EDST_432051.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 136/CHPZ/2026 | [ACHAT D'ÉQUIPEMENTS MÉDICAUX POUR LES AMBULANCES RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-18_136-CHPZ-2026_432124.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
+| 18/12/2026 16:10 | 103/2026/GST | [Achat Et Installation D’équipement Medico-Hospitalier De District Sanitaire De Ouazzane.](2026-12-18_103-2026-GST_431544.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (53)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 17:30 | 108/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_108-2026-DMSPST_430721.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
+| 16/12/2026 17:25 | 77/2026 | [Achat de matériel médico-technique pour le bloc opératoire du CHP Hassan II -- BOUARFA.](2026-12-16_77-2026_430720.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 16/12/2026 17:20 | 107/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_107-2026-DMSPST_430712.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
+| 16/12/2026 17:15 | 106/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_106-2026-DMSPST_430702.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
+| 16/12/2026 17:05 | 105/2026/DMSPST | [Fourniture d’équipements médico-techniques pour les différentes formations sanitaires relevant de la délégation du minis](2026-12-16_105-2026-DMSPST_430693.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
+| 16/12/2026 15:55 | 73/2026 | ❌ [Achat de matériel médico-technique pour le bloc opératoire du CHP Hassan II de Bouarfa.](2026-12-16_73-2026_430529.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 16/12/2026 14:30 | 74/2026 | [Achat de petit matériel de laboratoire au profit du Laboratoire Régional de Sante Publique/S-E relevant de la Direction ](2026-12-16_74-2026_430364.md) | Directeur Régional de la Santé, région Marrakech Safi | MARRAKECH |
+| 16/12/2026 14:15 | 103/2026/DMSPST | [Achat et pose du matériel médico technique pour ESSP relevant de la délégation du ministère de la santé et de la protect](2026-12-16_103-2026-DMSPST_430322.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 16/12/2026 13:00 | 70/2026 | [Achat de matériel médico-techniques pour le CHP d’Azilal. (SONDE CARDIAQUE ESAOTE P1-5)](2026-12-16_70-2026_430106.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
 | 16/12/2026 09:00 | 68/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PRO](2026-12-16_68-2026_429758.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 15/12/2026 21:30 | 27/2026 | [ACHAT DES SPÉCULUMS VAGINAUX POUR LE CENTRE DE REFERENCE DE LA SANTE REPRODUCTIVE, RELEVANT DE LA DELEGATION DU MINISTER](2026-12-15_27-2026_429798.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |

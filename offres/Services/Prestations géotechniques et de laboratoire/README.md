@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 18:20 | 33/BP/2026 | [Suivi et contrôle de la qualité des travaux d’aménagement de la piste menant au Douar AGUERDANE sur une longueur de 1 km](2026-12-16_33-BP-2026_430731.md) | Province de TAROUDANT | TAROUDANNT |
 | 17/12/2026 10:00 | 28/2026/CTHM | [ETUDE GEOTECHNIQUE DES TRAVAUX DE CONSTRUCTION DU ROUTES SUR LE TERRITOIRE DE LA COMMUNE HEL MERBAA SUR UNE LONGUEUR DE ](2026-12-17_28-2026-CTHM_430507.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
 | 18/12/2026 10:00 | 22/2026/AREP-MS | [Prestations de contrôle extérieur et de suivi de la qualité des Travaux de signalisation routière et équipements de sécu](2026-12-18_22-2026-AREP-MS_431094.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION MARRAKECH SAFI | MARRAKECH |
+| 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
 ## Clôturés (12)
 

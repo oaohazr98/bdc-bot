@@ -6,11 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 12/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-16_12-12-fnc-2026_429647.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 15:30 | 64-ESEFB-2026 | [Acquisition d’un stéréomicroscope binoculaire grand champ destiné aux activités scientifiques, pédagogiques et de recher](2026-12-16_64-ESEFB-2026_430473.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
-| 16/12/2026 15:30 | 107/2026 | [Acquisition d’un potentiostat-galvanostat de laboratoire](2026-12-16_107-2026_430416.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 16/12/2026 16:00 | 151FCT-FSAC/2026 | [Achat de matériel scientifique (Laboratoire de Physique des Matériaux Avancés et Thermiques-FSAC)](2026-12-16_151FCT-FSAC-2026_429950.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 16/12/2026 16:00 | 108/2026 | [Acquisition de matériel scientifique](2026-12-16_108-2026_430514.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 16/12/2026 21:20 | 66-ESEFB-2026 | [Achat de matériel informatique, de matériel technique et de logiciels destinés aux activités scientifiques, pédagogiques](2026-12-16_66-ESEFB-2026_430807.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 17/12/2026 08:00 | 46/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-17_46-2026-INRH-CRC_430479.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 17/12/2026 09:00 | 474/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès ( projet CPROMA)](2026-12-17_474-ENA-2026_430377.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -27,12 +22,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 29/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Géologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_29-12-FNC-2026_430593.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 12:00 | 72/2026/TDL | [Achat de matériel scientifique.](2026-12-18_72-2026-TDL_430809.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 18/12/2026 12:15 | 32/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_32-12-FNC-2026_431488.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 18/12/2026 15:00 | BC-257-ISSS-2026 | [Achat de matériel scientifique dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la S](2026-12-18_BC-257-ISSS-2026_431982.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 18/12/2026 16:00 | 90/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_90-2026_432168.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 89/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_89-2026_432154.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 87/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_87-2026_432093.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:15 | 91/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_91-2026_432176.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (18)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:00 | 151FCT-FSAC/2026 | [Achat de matériel scientifique (Laboratoire de Physique des Matériaux Avancés et Thermiques-FSAC)](2026-12-16_151FCT-FSAC-2026_429950.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 16/12/2026 16:00 | 108/2026 | [Acquisition de matériel scientifique](2026-12-16_108-2026_430514.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 16/12/2026 15:30 | 64-ESEFB-2026 | [Acquisition d’un stéréomicroscope binoculaire grand champ destiné aux activités scientifiques, pédagogiques et de recher](2026-12-16_64-ESEFB-2026_430473.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 16/12/2026 15:30 | 107/2026 | [Acquisition d’un potentiostat-galvanostat de laboratoire](2026-12-16_107-2026_430416.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 16/12/2026 14:00 | 12/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-16_12-12-fnc-2026_429647.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 13:00 | 213/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-15_213-2026_427213.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 15/12/2026 12:00 | 047/2026 | [Acquisition d’un pH-mètre de paillasse au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Uni](2026-12-15_047-2026_429531.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 15/12/2026 10:00 | 91/2026/INRH/CRT | [Achat de Matériels pour LC-CR-TANGER (envoi des fiches techniques avants la date d’ouverture à SEDDIK@INRH.ma)](2026-12-15_91-2026-INRH-CRT_428653.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |

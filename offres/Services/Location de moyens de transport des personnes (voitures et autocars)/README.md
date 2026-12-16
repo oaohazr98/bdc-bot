@@ -2,24 +2,26 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:30 | 473/ENA/2026 | [Location de deux (2) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décemb](2026-12-16_473-ENA-2026_430079.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 16/12/2026 15:00 | 155FCT-FSAC/2026 | [location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-16_155FCT-FSAC-2026_430436.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 16/12/2026 15:00 | 475/ENA/2026 | [Location de deux (2) véhicules de cinq (5) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décem](2026-12-16_475-ENA-2026_430434.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 60/WRLSH/PT/CPT/BC/2026 | [Location de véhicules (7 SUV 4x4 et 7 Citadines) avec chauffeur et carburant inclus au profit de conseil provincial de T](2026-12-17_60-WRLSH-PT-CPT-BC-2026_431063.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 17/12/2026 14:15 | 60/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-17_60-2026_431272.md) | Commune JAIDATE | REHAMNA |
 | 17/12/2026 15:10 | AvisN79/2026 | [Location d’un autocar pour une sortie de terrain pédagogique et scientifique vers le moyen Atlas au profit des étudiant ](2026-12-17_AvisN79-2026_431307.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |
 | 18/12/2026 09:00 | 17/2026 | [Location d’un véhicule automobile pour les besoins de représentation et de déplacements institutionnels de l’établisseme](2026-12-18_17-2026_431549.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
+| 18/12/2026 12:30 | 10/12/FNC/2026 | [Location d'Autocars, pour assurer des visites pédagogiques au profit des étudiants de la FSA AM.](2026-12-18_10-12-FNC-2026_431568.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 18/12/2026 14:00 | 30/12/foc/26 | [ACHAT DE SERVICE DE TRANSPORT AU PROFIT DE LA FLASH](2026-12-18_30-12-foc-26_431951.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 15:00 | 02/GCT-CS/2026 | [Location de véhicules automobiles.](2026-12-18_02-GCT-CS-2026_431514.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
 | 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 
-## Clôturés (8)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 15:00 | 155FCT-FSAC/2026 | [location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-16_155FCT-FSAC-2026_430436.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 16/12/2026 15:00 | 475/ENA/2026 | [Location de deux (2) véhicules de cinq (5) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décem](2026-12-16_475-ENA-2026_430434.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 16/12/2026 14:30 | 473/ENA/2026 | [Location de deux (2) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 décemb](2026-12-16_473-ENA-2026_430079.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 14/12/2026 11:00 | 35/2026/CAGBMK | [Transport des membres relevant de la province de Khénifra et cadres de la CAG BMK participant au voyage d’étude à la rég](2026-12-14_35-2026-CAGBMK_427097.md) | CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, CHEFCHAOUEN, KHENIFRA |
 | 14/12/2026 09:00 | 472/ENA/2026 | [Location de quatorze (14) véhicules de six (6) places avec chauffeurs - carburant compris, pour la période du 20 au 27 d](2026-12-14_472-ENA-2026_427222.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 14/12/2026 08:30 | 95-CRORCS-2026 | [LOCATION DE MOYENS DE TRANSPORT DES PERSONNES AU PROFIT DE CONSEIL REGIONAL ET DES CONSEILS LOCAUX DES OULEMA DE LA REGI](2026-12-14_95-CRORCS-2026_426835.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION CASBLANCA SETTAT | CASABLANCA, BERRECHID |

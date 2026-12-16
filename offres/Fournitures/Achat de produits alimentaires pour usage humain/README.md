@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:30 | 111/2026 | [Achat de produits alimentaires](2026-12-16_111-2026_430183.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
-| 16/12/2026 16:30 | BC/55/KE/2026 | [Restauration du personnel de l’entretien du réseau routier relevant de la DPETL DE KENITRA](2026-12-16_BC-55-KE-2026_429600.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 16/12/2026 16:45 | BC/56/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-56-KE-2026_430211.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 16/12/2026 16:50 | BC/57/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-57-KE-2026_430246.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 16/12/2026 17:00 | BC/35/2026 | [Fourniture des produits alimentaires pour la DPETL d’Errachidia.](2026-12-16_BC-35-2026_430636.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
-| 16/12/2026 17:00 | BC/59/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-59-KE-2026_430627.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
 | 17/12/2026 10:00 | HER/23/2026 | [ACHAT DE LAIT MEDICAMENTEUX](2026-12-17_HER-23-2026_430309.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 17/12/2026 12:30 | 20/2026 | [Achat des produits alimentaires pour organisation des réceptions au profit des invités du Conseil de la Province de Bens](2026-12-17_20-2026_431085.md) | Province de BENSLIMANE | BENSLIMANE |
@@ -21,12 +15,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 17:00 | QF04-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-17_QF04-2026_421339.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 17/12/2026 21:00 | 29/2026 | [Achats de matières et fournitures d'alimentation](2026-12-17_29-2026_431543.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 18/12/2026 10:00 | CFAZ21/2026 | [Achat de Matiere d'Oeuvre déstinée à la formation des filières de la restauration relevant de l'ISTHT EL HAOUZIA OFPPT /](2026-12-18_CFAZ21-2026_431301.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
+| 18/12/2026 12:00 | 188/FONC/2026/UIT | [Achat de bouteilles d’eau au profit du centre de vie étudiante de l’Université Ibn Tofail de Kénitra.](2026-12-18_188-FONC-2026-UIT_431561.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
+| 18/12/2026 13:30 | 145/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_145-2026_431899.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 18/12/2026 14:00 | CMC-FM56/2026 | [Achat d’épicerie destinés à la formation pour la CMC Fès-Meknès](2026-12-18_CMC-FM56-2026_431216.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 18/12/2026 15:00 | 86/2026 | [Achat de produits alimentaires destinés à la réception à la Commune d’Inezgane.](2026-12-18_86-2026_432006.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
+| 18/12/2026 15:50 | 78/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-18_78-2026_432143.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
+| 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 
-## Clôturés (51)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 17:00 | BC/35/2026 | [Fourniture des produits alimentaires pour la DPETL d’Errachidia.](2026-12-16_BC-35-2026_430636.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
+| 16/12/2026 17:00 | BC/59/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-59-KE-2026_430627.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 16:50 | BC/57/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-57-KE-2026_430246.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 16:45 | BC/56/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-56-KE-2026_430211.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 16:30 | BC/55/KE/2026 | [Restauration du personnel de l’entretien du réseau routier relevant de la DPETL DE KENITRA](2026-12-16_BC-55-KE-2026_429600.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
+| 16/12/2026 14:30 | 111/2026 | [Achat de produits alimentaires](2026-12-16_111-2026_430183.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 12:00 | 165/2026/FSJES/UMI | [ACHAT DE LAIT POUR L'IMPRIMEUR](2026-12-16_165-2026-FSJES-UMI_430040.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 16/12/2026 12:00 | 71/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna.](2026-12-16_71-PLT-2026_429985.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 16/12/2026 12:00 | 95/2026 | [Frais de réception à l’occasion de devers cérémonies religieuses avec le tissu associatif local.](2026-12-16_95-2026_429945.md) | Commune urbaine de TIZNIT | TIZNIT |

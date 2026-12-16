@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 15:00 | 49/2026 | [Achat des prix et récompense pour les étudiants résidant à la CUT](2026-12-16_49-2026_430316.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
-| 16/12/2026 15:00 | 23/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_23-2026_430167.md) | Commune rurale de AMMELNE | TIZNIT |
-| 16/12/2026 15:30 | 50/2026 | [Achat drapeau officiel](2026-12-16_50-2026_430368.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE MARRAKECH - SAFI | MARRAKECH |
-| 16/12/2026 16:40 | 84/2026 | [Achat des drapeaux marocains officiels au profit de la DPEE de Meknès.](2026-12-16_84-2026_430652.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 09/2026/c/sab | [Achat de matériel fongible de décoration et de pavoisement](2026-12-17_09-2026-c-sab_430177.md) | Commune rurale de SIDI ALI BOURAKBA | TAZA |
 | 17/12/2026 13:00 | 74/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-17_74-2026_429967.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 17/12/2026 13:00 | 24/2026 | [Achat de petit Matériel fongible de décoration et de pavoisement](2026-12-17_24-2026_431173.md) | C.T. de LAKHNAFIF | TAROUDANNT |
@@ -20,12 +16,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 09:00 | 48/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-18_48-2026_431557.md) | Commune MESKALA | ESSAOUIRA |
 | 18/12/2026 10:30 | 63/ONSSA/DR-RSK/2026 | [Acquisition de portraits officiels de Sa Majesté le Roi Mohammed VI, que Dieu L’assiste, au profit de la Direction Régio](2026-12-18_63-ONSSA-DR-RSK-2026_430906.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
+| 18/12/2026 14:00 | 115/2026 | [Achat de drapeaux](2026-12-18_115-2026_431939.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | 52/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-18_52-2026_431142.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 19/12/2026 12:00 | AVISN47/2026 | [achat de portrait de pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN47-2026_431849.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 
-## Clôturés (63)
+## Clôturés (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:40 | 84/2026 | [Achat des drapeaux marocains officiels au profit de la DPEE de Meknès.](2026-12-16_84-2026_430652.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
+| 16/12/2026 15:30 | 50/2026 | [Achat drapeau officiel](2026-12-16_50-2026_430368.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE MARRAKECH - SAFI | MARRAKECH |
+| 16/12/2026 15:00 | 49/2026 | [Achat des prix et récompense pour les étudiants résidant à la CUT](2026-12-16_49-2026_430316.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 16/12/2026 15:00 | 23/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_23-2026_430167.md) | Commune rurale de AMMELNE | TIZNIT |
 | 16/12/2026 13:30 | 19/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_19-2026_430194.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
 | 16/12/2026 13:00 | 17/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-16_17-2026_430108.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
 | 16/12/2026 13:00 | 52/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-16_52-2026_430021.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |

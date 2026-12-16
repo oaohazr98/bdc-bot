@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 42/2026/PSSDGH | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS DERB GHALLEF. Lieu d’ex](2026-12-18_42-2026-PSSDGH_430109.md) | POLYCLINIQUE CNSS – DERB-GHALLEF | CASABLANCA |
 | 18/12/2026 12:00 | 105/2026 | [La prestation de collecte de traitement et de blanchissage (ramassage et livraison) du linge au profit de la polycliniqu](2026-12-18_105-2026_431207.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 18/12/2026 12:30 | 125/2026/PSSINARA | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS INARA.](2026-12-18_125-2026-PSSINARA_431415.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
+| 18/12/2026 13:00 | 126/2026 | [Achat de la prestation de traitement de linge pour la polyclinique CNSS Tanger](2026-12-18_126-2026_431858.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 15:00 | 108/2026 | [PRESTATION DE TRAITEMENT ET BLANCHISSAGE DU LINGE](2026-12-18_108-2026_430513.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 21/12/2026 11:00 | 89/2026 | [La prestation de blanchissage au profit de la polyclinique CNSS Oujda du 01/01/2027 au 28/02/2027](2026-12-21_89-2026_431376.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 

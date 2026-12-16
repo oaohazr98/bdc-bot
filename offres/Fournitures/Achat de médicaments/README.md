@@ -6,10 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 48/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-16_48-2026_430145.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 16/12/2026 15:45 | 74/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -1- DU CHP HASSAN II -- BOUARFA.](2026-12-16_74-2026_430546.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
-| 16/12/2026 15:50 | 75/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -2- DU CHP HASSAN II -- BOUARFA.](2026-12-16_75-2026_430553.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
-| 16/12/2026 17:35 | 41/2026/ITAT/BA | [Achat de produit pharmaceutique](2026-12-16_41-2026-ITAT-BA_430727.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 19:50 | 62/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-16_62-2026_430786.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 | 17/12/2026 12:00 | 50/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-17_50-2026_430373.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
@@ -27,12 +23,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | BCHPAS/26/2026 | [achat de médicaments](2026-12-18_BCHPAS-26-2026_430170.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/33/2026 | [achat de médicaments](2026-12-18_BCHPAS-33-2026_430222.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/32/2026 | [achat de médicaments](2026-12-18_BCHPAS-32-2026_430217.md) | HOPITAL ARRAZI - SALE | SALE |
+| 18/12/2026 14:30 | 116/2026 | [Achat de médicaments pour la Cité Universitaire d’Agadir.](2026-12-18_116-2026_431968.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:30 | 34/DSFA/2026 | [Achat des medicaments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_34-DSFA-2026_432094.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
+| 18/12/2026 15:30 | 55/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-18_55-2026_431719.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (51)
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 17:35 | 41/2026/ITAT/BA | [Achat de produit pharmaceutique](2026-12-16_41-2026-ITAT-BA_430727.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
+| 16/12/2026 15:50 | 75/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -2- DU CHP HASSAN II -- BOUARFA.](2026-12-16_75-2026_430553.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 16/12/2026 15:45 | 74/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -1- DU CHP HASSAN II -- BOUARFA.](2026-12-16_74-2026_430546.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 16/12/2026 14:00 | 48/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-16_48-2026_430145.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 16/12/2026 13:21 | 109/2026 | [Achat de médicaments.](2026-12-16_109-2026_429139.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 16/12/2026 12:00 | 55/2026/INSEA | [Achat de médicaments pour le besoin des étudiants de l’Institut National de Statistique et d’Economie Appliquée.](2026-12-16_55-2026-INSEA_428869.md) | INSTITUT NATIONAL DE STATISTIQUE ET D'ECONOMIE APPLIQUEE | RABAT |
 | 15/12/2026 18:05 | 02/2026/DRFM | [Achat de médicaments au profit des détenus des établissements pénitentiaires relevant de la Direction Régionale de Fès M](2026-12-15_02-2026-DRFM_429764.md) | DIRECTION REGIONALE AUPRES DE LA DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET LA REINSERTION FES-MEKNES | FES |

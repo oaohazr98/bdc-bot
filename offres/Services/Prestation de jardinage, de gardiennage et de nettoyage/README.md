@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 16:00 | 01/12/FNC/2026 | [Prestation de nettoyage des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_01-12-FNC-2026_430572.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
-| 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
-| 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 17/12/2026 10:00 | 72/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-17_72-2026-DAAJ_430770.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 17/12/2026 12:00 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Supérieure de Technologie Ouarzazate. Du 01/01/2027 Au 31/12/20](2026-12-17_01-FNC-2027_430866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 17/12/2026 12:00 | 33/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2026-12-17_33-2026_430881.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
@@ -28,10 +25,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | BC-34/AREP-DOE/2026 | [Prestations de sécurité, de surveillance et de gardiennage du siège de l’Agence Régionale d’Exécution des Projets de la ](2026-12-18_BC-34-AREP-DOE-2026_431751.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 18/12/2026 15:00 | BC-33/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-18_BC-33-AREP-DOE-2026_431694.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 
-## Clôturés (40)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
+| 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
+| 16/12/2026 16:00 | 01/12/FNC/2026 | [Prestation de nettoyage des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_01-12-FNC-2026_430572.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 13:00 | 11-2026 | [Entretien des espaces verts du Service de la Formation Professionnelle de Tétouan](2026-12-16_11-2026_430195.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 16/12/2026 12:00 | 09/CEA/2026 | [Prestation de Nettoyage du siège de Casablanca Events et Animation](2026-12-16_09-CEA-2026_429937.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 16/12/2026 12:00 | 2.2027 | [nettoyage des locaux de la DR Tourisme Agadir](2026-12-16_2-2027_429853.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |

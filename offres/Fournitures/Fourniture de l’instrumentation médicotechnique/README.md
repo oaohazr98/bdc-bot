@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,7 +12,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:30 | 22/2026 | [Achat d’instrumentation médico technique pour le bloc opératoire relevant du District Sanitaire Casa-Anfa.](2026-12-17_22-2026_430838.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 17/12/2026 13:00 | 86/2026 | [Achat de matériel et d’accessoires médicotechniques destiné à l’hôpital Mohammed VI relevant du district sanitaire Al Ho](2026-12-17_86-2026_430225.md) | ESPACE - DISTRICT SANITAIRE AL HOCEIMA | AL HOCEIMA |
 | 18/12/2026 11:00 | R1/HER/20/2026 | [ACHAT D'INSTRUMENTATION MEDICO-TECHNIQUE](2026-12-18_R1-HER-20-2026_430227.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 18/12/2026 14:10 | HER/29/2026 | [ACHAT DE FOURNITURE POUR ATELIER D'ORTHOLOPEDIE](2026-12-18_HER-29-2026_431661.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 18/12/2026 15:56 | 36/DSFA/2026 | [Achat des instruments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_36-DSFA-2026_432151.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
+| 21/12/2026 10:00 | 23/2026 | [ACHAT DE PETIT MATERIEL POUR B.C.H A LA COMMUNE HARHOURA PERFECTURE DE SKHIRAT TEMARA](2026-12-21_23-2026_431551.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 21/12/2026 11:00 | R3/BCHSR/15/2026 | [Achat d'instrumentation médico-technique](2026-12-21_R3-BCHSR-15-2026_426901.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 23/12/2026 11:00 | BCHSR/64/2026 | [Achat d'instrumentation médico-technique.](2026-12-23_BCHSR-64-2026_431897.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
 ## Clôturés (15)
 

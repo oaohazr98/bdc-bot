@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
-| 16/12/2026 14:00 | 48/FPK/2026 | [Achat de Matières premières.](2026-12-16_48-FPK-2026_429811.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
-| 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 12:00 | 06/LTIA/2026 | [Achat de matières premières destiné au lycée technique qualifiant Al Idrissi,et classes BTS Agadir.](2026-12-17_06-LTIA-2026_430828.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
 | 17/12/2026 13:00 | 11/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-17_11-FNC-2026_431154.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 17/12/2026 13:00 | 110/2026 | [Acquisition de matières premières](2026-12-17_110-2026_431092.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -18,13 +13,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 49/2026CMC | [Achat de fournitures et Consommable informatiques destinée à la formation au sein de la Cité des Métiers et des Compéten](2026-12-18_49-2026CMC_431392.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 10:00 | 39/FMD/2026 | [Achat de matière premières pour les besoins de la Faculté de Médecine Dentaire de Rabat](2026-12-18_39-FMD-2026_431086.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 18/12/2026 10:00 | CMC-FM55/2026 | [Achat de matières premières pour laboratoire et enseignement pour le pôle Artisanat de la CMC Fès-Meknès](2026-12-18_CMC-FM55-2026_431074.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 18/12/2026 12:00 | 69/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-18_69-2026_431627.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
+| 18/12/2026 12:55 | 11/12/FNC/2026 | [Achat de matière prmière, Departement Biologie](2026-12-18_11-12-FNC-2026_431866.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 14:00 | 17/fsan/26.BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-18_17-fsan-26-BF_431567.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 21/12/2026 09:00 | 349FSTM/2026 | [Achat de matières premières](2026-12-21_349FSTM-2026_431626.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 
-## Clôturés (18)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 16/12/2026 14:00 | 48/FPK/2026 | [Achat de Matières premières.](2026-12-16_48-FPK-2026_429811.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 13:00 | Consultation134-2026ENSAM | [Achat de matières premières de laboratoire de recherche au profit de L'ENSAM de Meknès](2026-12-16_Consultation134-2026ENSAM_426919.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |

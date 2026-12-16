@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 11:00 | 82/2026/INRH/SIEGE/CASABLANCA | [Réparation de matériels Auto analyseur AA3HR du Laboratoire d’océanographie.](2026-12-18_82-2026-INRH-SIEGE-CASABLANCA_430977.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 18/12/2026 12:00 | 20/2026 | [Entretien, étalonnage et vérification de matériels techniques pour certificats d’homologations des ponts bascules de la ](2026-12-18_20-2026_431785.md) | CENTRALE D'ACHAT ET DEVELOPPEMENT DE LA REGION MINIERE DU TAFILALET ET DE FIGUIG | FIGUIG, ERRACHIDIA |
 
 ## Clôturés (2)
 

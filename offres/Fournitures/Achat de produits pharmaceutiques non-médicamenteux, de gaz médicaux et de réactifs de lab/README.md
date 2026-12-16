@@ -2,26 +2,31 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | AA51/2026 | [Achat de produits pharmaceutiques pour la Direction régionale Fès Meknès](2026-12-16_AA51-2026_430004.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 16/12/2026 14:30 | 246/2026/CHPG | [Achat de dispositifs médicaux pour centre d hémodialyse du CHP Guercif](2026-12-16_246-2026-CHPG_430343.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 16/12/2026 15:00 | 51/2026/DELM/SA/CAS | [Achat de réactifs](2026-12-16_51-2026-DELM-SA-CAS_430308.md) | DIRECTEUR DE L'EPIDEMOLOGIE ET DE LUTTE CONTRE LES MALADIES RABAT | MAROC, RABAT |
-| 16/12/2026 16:20 | 76/2026 | [ACHAT DU MATERIEL MEDICAL ET PARAMEDICAL DESTINE AUX SALLES DES RESSOURCES RELEVANT DE LA DIRECTION PROVINCIALE DE L'ARE](2026-12-16_76-2026_430606.md) | Direction Provinciale du MEN FES | FES |
 | 17/12/2026 12:00 | HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_HMYR-3-2026_430386.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
 | 17/12/2026 12:00 | 65/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-17_65-2026_430268.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 17/12/2026 13:00 | 55/2026 | [Achat d’articles en produits parapharmaceutiques destinés à la direction Région Tétouan Al-Hoceima.](2026-12-17_55-2026_430745.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 17/12/2026 14:30 | R1/HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_R1-HMYR-3-2026_431059.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
 | 17/12/2026 16:30 | BC43/2026 | [Achat e de Produit de vaccination](2026-12-17_BC43-2026_431170.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 18/12/2026 10:00 | OFPPT/DRBK/CFP-BM2/11/2026 | [Achat des matières d’œuvres et d’outillages destinés à la formation, secteur : Métiers de Santé pour l’Institut de Forma](2026-12-18_OFPPT-DRBK-CFP-BM2-11-2026_431443.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
+| 18/12/2026 14:00 | AA_BC_70_2026ACD | [ACHAT DE MATIERES ET FOURNITURES D’HYGIENE POUR LES LYCEES RELEVANTS DE LA DP DU MENFP DE JERADA](2026-12-18_AA_BC_70_2026ACD_431722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 18/12/2026 15:00 | 21/2026/OFPPT/CMC-BMK | [Achat des produits pharmaceutiques pour la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_21-2026-OFPPT-CMC-BMK_431480.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 21/12/2026 09:00 | BC51/2026/91100 | [Achat de solution hydroalcoolique en gel pour la Direction Régionale CNSS Rabat-Salé et les agences rattachés, la DIC et](2026-12-21_BC51-2026-91100_431252.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 21/12/2026 09:45 | 73/BA/IAV/2026 | [Achat de réactif dans le cadre du Projet 1675](2026-12-21_73-BA-IAV-2026_432056.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 21/12/2026 10:00 | 18/2026CFRA | [Acquisition de la matière d'œuvre et du petit outillage destinés aux filières de santé et bloc opératoire, relevant de l](2026-12-21_18-2026CFRA_431654.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
+| 21/12/2026 10:15 | 74/BA/IAV/2026 | [Achat de réactif dans le cadre du Projet 1675](2026-12-21_74-BA-IAV-2026_432063.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 
-## Clôturés (46)
+## Clôturés (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:20 | 76/2026 | [ACHAT DU MATERIEL MEDICAL ET PARAMEDICAL DESTINE AUX SALLES DES RESSOURCES RELEVANT DE LA DIRECTION PROVINCIALE DE L'ARE](2026-12-16_76-2026_430606.md) | Direction Provinciale du MEN FES | FES |
+| 16/12/2026 15:00 | 51/2026/DELM/SA/CAS | [Achat de réactifs](2026-12-16_51-2026-DELM-SA-CAS_430308.md) | DIRECTEUR DE L'EPIDEMOLOGIE ET DE LUTTE CONTRE LES MALADIES RABAT | MAROC, RABAT |
+| 16/12/2026 14:30 | 246/2026/CHPG | [Achat de dispositifs médicaux pour centre d hémodialyse du CHP Guercif](2026-12-16_246-2026-CHPG_430343.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
+| 16/12/2026 14:00 | AA51/2026 | [Achat de produits pharmaceutiques pour la Direction régionale Fès Meknès](2026-12-16_AA51-2026_430004.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 16/12/2026 12:30 | 108/2026 | [Achat de produits paramédical pour le centre médical de la cité et son annexe.](2026-12-16_108-2026_430072.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 09:00 | 67/2026 | [ACHAT DE REACTIFS DES LABORATOIRES :TEST GENEXPERT MTB/RIF ULTRA POUR CDTMR RELEVANT DE LA DELEGATION DU MINISTERE DE LA](2026-12-16_67-2026_429755.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |
 | 16/12/2026 09:00 | 65/2026 | [ACHAT DE PRODUITS DE DESINFECTION DESTINE A LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROV](2026-12-16_65-2026_429751.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KHOURIBGA | KHOURIBGA |

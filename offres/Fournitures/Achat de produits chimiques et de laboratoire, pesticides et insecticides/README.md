@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 244/2026 | [ACHAT DE REACTIFS POUR AUTOMATE DE BIOCHIMIE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN.](2026-12-16_244-2026_430235.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 16/12/2026 14:00 | 169/2026 | [Achat des produits chimique pour l’Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM.](2026-12-16_169-2026_430218.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 17/12/2026 10:00 | 92/2026INRH/CRT | [Achat de produits chimiques pour LSSMM-CR-TANGER (envoi des fiches techniques avants la date d’ouverture)](2026-12-17_92-2026INRH-CRT_430485.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 17/12/2026 10:30 | 62/ONSSA/DR-RSK/2026 | [Achat de capsules de phéromones au profit des services de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-17_62-ONSSA-DR-RSK-2026_430492.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
@@ -26,13 +24,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 116/2026/CHM6M | [L’achat des réactifs au profit du service génétique au Centre de Recherche Clinique relevant du Centre Hospitalo-Univers](2026-12-18_116-2026-CHM6M_430711.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | 114/2026/CHM6M | [L’achat des réactifs au profit de laboratoire d’analyses biologiques de l’hôpital Ibn Tofail relevant du Centre Hospital](2026-12-18_114-2026-CHM6M_430646.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | OFP/DRSM/71/2026/DR | [Achat de produits chimiques et verrerie de laboratoire au profit de l’ISI Agroalimentaire Agadir](2026-12-18_OFP-DRSM-71-2026-DR_431777.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
+| 18/12/2026 14:00 | OFP/DRSM/72/2026/DR | [Achat de la matière d’œuvre et petit outillage (Microbiologie) au profit de l’ISI Agroalimentaire Agadir.](2026-12-18_OFP-DRSM-72-2026-DR_431818.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
+| 18/12/2026 14:40 | 91/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-18_91-2026_432032.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 18/12/2026 15:00 | BC-255-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la Santé de l](2026-12-18_BC-255-ISSS-2026_431795.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 18/12/2026 15:30 | 101/12/FNC/2026 | [Achat de Produits chimiques](2026-12-18_101-12-FNC-2026_432047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 18/12/2026 17:00 | 3.CPGELMIF2026 | [ACHAT DE PRODUITS CHIMIQUES ET DE LABORATOIRE](2026-12-18_3-CPGELMIF2026_429504.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 18/12/2026 17:30 | BC-258-ISSS-2026 | [Achat de consommables de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé de l’U](2026-12-18_BC-258-ISSS-2026_432119.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 36/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_36-2026_412900.md) | Commune BNI OUAL | SIDI KACEM |
+| 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (50)
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 14:00 | 244/2026 | [ACHAT DE REACTIFS POUR AUTOMATE DE BIOCHIMIE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN.](2026-12-16_244-2026_430235.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 16/12/2026 14:00 | 169/2026 | [Achat des produits chimique pour l’Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM.](2026-12-16_169-2026_430218.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 16/12/2026 12:00 | 45/ESEFO/2026 | [ACHAT DE PRODUIT DE LABORATOIRE - PHYSIQUE INDUSTRIELLE](2026-12-16_45-ESEFO-2026_427463.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 57/2026 | [Achat de produits chimiques et parachimiques pour fertilisation et enrichissement des espaces verts au niveau de la pépi](2026-12-16_57-2026_428747.md) | WALI DE LA REGION TANGER TETOUAN AL HOCEIMA ET GOUVERNEUR DE LA PREFECTURE DE TANGER ASSILAH | TANGER-ASSILAH |
 | 16/12/2026 12:00 | Consultation138-2026ENSAM | [Achat des Fournitures de laboratoires pour Département GIP au profit de L'ENSAM de Meknès](2026-12-16_Consultation138-2026ENSAM_428636.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

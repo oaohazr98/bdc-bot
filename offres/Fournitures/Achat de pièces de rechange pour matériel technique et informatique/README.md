@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 22/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza.](2026-12-16_22-2026_430281.md) | Directeur provincial de la culture de Taza | TAZA |
-| 16/12/2026 14:00 | 27/2026 | [Fourniture pour matériel technique et informatique.](2026-12-16_27-2026_430261.md) | Commune rurale de MY BRAHIM | AL HAOUZ |
-| 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
-| 16/12/2026 15:30 | 40/2026 | [ACHAT DE MATERIEL D’INFORMATIQUE POUR LA COMMUNE D'AFERKAT](2026-12-16_40-2026_430389.md) | Commune de AFERKAT | GUELMIM |
-| 16/12/2026 16:30 | 45/BG/2026 | [ACHAT DES PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE AU PROFIT DU SIEGE DU SECRETARIAT GENERAL ET DES POSTES DE COMMA](2026-12-16_45-BG-2026_430592.md) | GOUVERNEUR DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
-| 16/12/2026 18:00 | BC-30/AREP-DOE/2026 | [Achat de fourniture informatique au profit de l’AREP-DOE.](2026-12-16_BC-30-AREP-DOE-2026_430611.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 19:00 | PMP-TG-71/2026 | ❌ [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-71-2026_430765.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 19:50 | PMP-TG-72/2026 | [Achat complémentaire de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-72-2026_430789.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 13:00 | 8/FNC/2026 | [Achat de Fourniture Informatique pour le laboratoire 2GBEI](2026-12-17_8-FNC-2026_431070.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
@@ -21,14 +15,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:30 | 62FC/2026 | [Achat de fourniture informatique](2026-12-17_62FC-2026_431352.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 17/12/2026 18:30 | OFPT/DRFM/CFPALADARISSA/N08/2026 | [Achat de pièces de rechange pour matériel technique et informatique destinées à la formation au profit du Complexe de Fo](2026-12-17_OFPT-DRFM-CFPALADARISSA-N08-2026_431487.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AL ADARISSA FES | FES |
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
+| 18/12/2026 12:00 | 62/2026 | [Achat de lampes de remplacement (référence ELPLP97 / V13H010L97) pour vidéoprojecteurs Epson EB-X49 au profit des écoles](2026-12-18_62-2026_431799.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
+| 18/12/2026 12:00 | 37/2026 | [Fourniture et remplacement des flexibles haute pression de la centrale d’oxygène médical de l’Hôpital Mohamed Sekkat, re](2026-12-18_37-2026_431716.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 18/12/2026 12:00 | 114/FONC/2026/FLLA | [Achat de fournitures informatiques au profit du laboratoire de recherche Littérature, Arts et Ingénierie pédagogique](2026-12-18_114-FONC-2026-FLLA_431653.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 15:00 | BC-256-ISSS-2026 | [: Achat de fourniture informatique dans le cadre du projet APRT de l’Institut Supérieur des sciences de la santé](2026-12-18_BC-256-ISSS-2026_431976.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 18/12/2026 15:30 | 25/2026 | [Achat de fourniture pour matériel technique et informatique de la commune de Bni Lent province de Taza.](2026-12-18_25-2026_431915.md) | COMMUNE BNI LENT | TAZA |
 | 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
+| 18/12/2026 16:00 | 39/CCISCS/DAF/2026 | [Achat de fourniture pour le matériel informatique](2026-12-18_39-CCISCS-DAF-2026_431558.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |
+| 19/12/2026 12:00 | 35/ctb/2026 | ❌ [décision d'annulation du Bon de commande N° 32/CTB/2026](2026-12-19_35-ctb-2026_431754.md) | Commune de EL BORJ | KHENIFRA |
 | 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
 
-## Clôturés (57)
+## Clôturés (63)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 18:00 | BC-30/AREP-DOE/2026 | [Achat de fourniture informatique au profit de l’AREP-DOE.](2026-12-16_BC-30-AREP-DOE-2026_430611.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 16/12/2026 16:30 | 45/BG/2026 | [ACHAT DES PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE AU PROFIT DU SIEGE DU SECRETARIAT GENERAL ET DES POSTES DE COMMA](2026-12-16_45-BG-2026_430592.md) | GOUVERNEUR DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
+| 16/12/2026 15:30 | 40/2026 | [ACHAT DE MATERIEL D’INFORMATIQUE POUR LA COMMUNE D'AFERKAT](2026-12-16_40-2026_430389.md) | Commune de AFERKAT | GUELMIM |
+| 16/12/2026 15:00 | 28/ANEF/2026 | [Achat de fournitures informatiques pour le compte de l'Agence Nationale des Eaux et Forêts à Rabat.](2026-12-16_28-ANEF-2026_426046.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
+| 16/12/2026 14:00 | 22/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza.](2026-12-16_22-2026_430281.md) | Directeur provincial de la culture de Taza | TAZA |
+| 16/12/2026 14:00 | 27/2026 | [Fourniture pour matériel technique et informatique.](2026-12-16_27-2026_430261.md) | Commune rurale de MY BRAHIM | AL HAOUZ |
 | 16/12/2026 13:30 | 37/2026/ABHT | [Achat des accessoires et fournitures pour équipement informatique](2026-12-16_37-2026-ABHT_429982.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 16/12/2026 13:30 | 48/2026 | [Fournitures pour matériel technique et informatique](2026-12-16_48-2026_430237.md) | Commune ADASSIL | CHICHAOUA |
 | 16/12/2026 12:00 | 60/2026/DRSPSRO | [Achat de Fournitures informatiques destiné à la DRSPSRO](2026-12-16_60-2026-DRSPSRO_429935.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |

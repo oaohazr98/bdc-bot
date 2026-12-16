@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 15/2026/DRA/LSH | [TRAVAUX D'AMENAGEMENT DE DEUX (2) UNITES DE VALORISATION DU COUSCOUS A TARFAYA ET FOUM EL OUED , PROVINCES DE TARFAYA ET](2026-12-16_15-2026-DRA-LSH_430250.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION LAAYOUNE-SAKYA AL HAMRA | TARFAYA |
-| 16/12/2026 15:00 | 37/2026 | [Entretien du réseau d'eau du siège de la commune](2026-12-16_37-2026_430135.md) | Commune rurale de SIDI AAYAD | MIDELT |
-| 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
-| 16/12/2026 16:00 | 07/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-16_07-2026-ABR_430523.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
-| 16/12/2026 16:10 | 81/2026 | [Construction de trois niches de protection pour le compte de la DPETL de MEKNES](2026-12-16_81-2026_430599.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |
 | 17/12/2026 12:00 | 32/2026 | [Entretien courant d'ouvrage d'électricité public pour tout le territoire de la commune Ain kerma oued Rommane.](2026-12-17_32-2026_431050.md) | Commune rurale de OUED ROMMANE | MEKNES |
@@ -36,14 +31,27 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
 | 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
 | 18/12/2026 11:30 | 32/2026 | [RENFORCEMENT ET MAINTENANCE DES VOIES URBAINES DE LA COMMUNE TAMALLALT.](2026-12-18_32-2026_431259.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
+| 18/12/2026 12:00 | 069-2026 | [Aménagement des voies urbaines](2026-12-18_069-2026_431677.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
+| 18/12/2026 12:00 | 15/2026 | [TRAVAUX D'ENTRETIENS ET DE RECONSTRUCTION D'UN MUR DE CLOTURE DU CIMITIERE AU DOUAR TABIA A LA COMMUNE FOUM ZGUID PROVIN](2026-12-18_15-2026_431637.md) | Commune urbaine de FOUM-ZGUID | TATA |
 | 18/12/2026 13:00 | 16/2026 | [Travaux d'amenagement de reseau d’assainissement a la commune territoriale bradia province fquih ben salah](2026-12-18_16-2026_431801.md) | Commune de Bradia | FQUIH BEN SALAH |
 | 18/12/2026 13:00 | 28/2026 | [Travaux de Déviation des poteaux BT qui empiètent sur l'emprise de la piste située au douars Chtaiba, OULAD HASSOUNE, ZA](2026-12-18_28-2026_431629.md) | Commune CHTAIBA | MAROC, EL KELAA DES SRAGHNA |
+| 18/12/2026 13:30 | 27/2026 | [RENOUVELLEMENT DU RESEAU DE L'EAU POTABLE (protection de la conduite de distribution en traversant chaaba) au niveau de ](2026-12-18_27-2026_431908.md) | Commune territorial TIGZMERTE | TATA |
+| 18/12/2026 13:55 | 12/2026 | [Travaux et Entretien des points d'eau à la commune](2026-12-18_12-2026_431959.md) | Commune rurale de CHBIKA | TAN-TAN |
+| 18/12/2026 15:00 | 34/ctb/2026 | [aménagement des ouvrages d’arts sur piste el houmani et tizi tazougaght pour la commune elborj Province de Khénifra](2026-12-18_34-ctb-2026_431686.md) | Commune de EL BORJ | KHENIFRA |
+| 18/12/2026 15:00 | 09/2026/DPA/48/SAHA | [Réalisation des travaux d’aménagement de l’unité de transformation et de séchage du safran et des plantes aromatiques et](2026-12-18_09-2026-DPA-48-SAHA_430660.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
+| 18/12/2026 16:30 | 20/2026 | [ENTRETIEN ET REPARATION COURANTS D'ECLAIRAGE PUBLIC DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-18_20-2026_432033.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 
-## Clôturés (92)
+## Clôturés (97)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:10 | 81/2026 | [Construction de trois niches de protection pour le compte de la DPETL de MEKNES](2026-12-16_81-2026_430599.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
+| 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
+| 16/12/2026 16:00 | 07/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-16_07-2026-ABR_430523.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
+| 16/12/2026 15:00 | 37/2026 | [Entretien du réseau d'eau du siège de la commune](2026-12-16_37-2026_430135.md) | Commune rurale de SIDI AAYAD | MIDELT |
+| 16/12/2026 14:00 | 15/2026/DRA/LSH | [TRAVAUX D'AMENAGEMENT DE DEUX (2) UNITES DE VALORISATION DU COUSCOUS A TARFAYA ET FOUM EL OUED , PROVINCES DE TARFAYA ET](2026-12-16_15-2026-DRA-LSH_430250.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION LAAYOUNE-SAKYA AL HAMRA | TARFAYA |
 | 16/12/2026 13:30 | 47/2026 | [Travaux d'aménagement des allées en béton de la CUT](2026-12-16_47-2026_430179.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 13:00 | 18/2026 | [Entretien courant d’éclairage public de divers douars au niveau de la Commune de HADDADA](2026-12-16_18-2026_429097.md) | Collectivité territoriale de HADDADA | KENITRA |
 | 16/12/2026 13:00 | 39/2026 | [Travaux d’aménagement de deux Ponts au douar afrsou, commune d’Allyene.](2026-12-16_39-2026_430163.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |

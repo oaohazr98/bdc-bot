@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 16:30 | 99/DMSPSD/2026 | [Achat de fongibles médicaux destinés à l’Hôpital Provincial de Driouch](2026-12-16_99-DMSPSD-2026_430620.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 16/12/2026 21:30 | 36/2026/CHPT | [Achat de consommables médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-16_36-2026-CHPT_430814.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 17/12/2026 12:00 | BC168/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC168-2026-GST-CS_430568.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 17/12/2026 12:00 | BC167/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC167-2026-GST-CS_430559.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
@@ -16,13 +15,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | BC169/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-18_BC169-2026-GST-CS_431419.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 18/12/2026 12:00 | BCHMS-49-2026. | [ACHAT DE FONGIBLE MEDICAUX](2026-12-18_BCHMS-49-2026_431794.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 18/12/2026 12:00 | BCHMS-49-2026 | ❌ [ACHAT DE FONGIBLE MEDICAUX](2026-12-18_BCHMS-49-2026_431658.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 18/12/2026 12:00 | 38/2026 | [ACHAT DE PAPIER ECG POUR LE DISTRICT SANITAIRE AIN CHOCK](2026-12-18_38-2026_431788.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 18/12/2026 14:00 | 115/2026/CHM6M | [L’achat des consommable au profit de laboratoire d’analyses biologiques de l’Hôpital Ibn Tofail relevant du Centre Hospi](2026-12-18_115-2026-CHM6M_430690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
+| 18/12/2026 14:00 | 119/2026 | [achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-18_119-2026_431892.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
+| 18/12/2026 14:40 | 29/2026 | [Achat de fongibles médicaux pour le service des urgences de l’hôpital Ben M’Sick relevant du District sanitaire BEN M’Si](2026-12-18_29-2026_432018.md) | DISTRICT SANITAIRE BEN M'SICK | CASABLANCA |
+| 18/12/2026 15:00 | 122/2026 | [l’achat de consommable medical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-18_122-2026_431969.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 18/12/2026 15:50 | 35/DSFA/2026 | [Achat des dispositifs medicaux a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_35-DSFA-2026_432138.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
+| 18/12/2026 16:00 | 27/2026 | [Achat de consommables relevant du District Sanitaire Casa-Anfa.](2026-12-18_27-2026_432127.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 22/12/2026 13:00 | 103/2026/ESTg/GSTTTA | [Achat des dispositifs médicaux pour les différents services du district sanitaire de Tanger.](2026-12-22_103-2026-ESTg-GSTTTA_431832.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (27)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:30 | 99/DMSPSD/2026 | [Achat de fongibles médicaux destinés à l’Hôpital Provincial de Driouch](2026-12-16_99-DMSPSD-2026_430620.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 09:00 | 70/2026/INH | [Fourniture de fongibles médicaux afférents au Laboratoire](2026-12-15_70-2026-INH_428745.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 18:00 | BCE66/CHPK/2026 | [ACHAT DE FOURNITURES MÉDICALES CONSOMMABLES ET DE FILS CHIRURGICAUX POUR LE CHP EL KELAA DES SRAGHNA.](2026-12-14_BCE66-CHPK-2026_428618.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |

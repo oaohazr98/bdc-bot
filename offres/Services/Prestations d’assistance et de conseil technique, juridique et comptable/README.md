@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 16:00 | 26/2026 | [Assistance technique pour réalisation des fiches et des cartes de classification des zones selon leur niveau d’équipemen](2026-12-16_26-2026_430422.md) | Commune TAMAZOUZTE | AL HAOUZ |
-| 16/12/2026 17:00 | BC/34/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume - Contrôle topographique](2026-12-16_BC-34-2026_429880.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 17/12/2026 11:00 | 26/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-17_26-INV-DRCAFM-2026_430407.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |
 | 17/12/2026 11:00 | BC-52.26/I/DR5 | [Prestations de prospections phytosanitaires, au profit des services de la Direction Régionale de l'ONSSA -région de Draa](2026-12-17_BC-52-26-I-DR5_430191.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
@@ -19,13 +17,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 05/2026/GCTAPE | [Assistance technique à la maitrise d’ouvrage pour le suivi des travaux d'aménagement d’un casier d’enfouissement et un b](2026-12-18_05-2026-GCTAPE_431591.md) | Groupement de Communes ABDA pour la Protection de l'Environnement | SAFI |
 | 18/12/2026 14:00 | 26/BI/2026/MRK | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Ma](2026-12-18_26-BI-2026-MRK_431764.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 18/12/2026 15:00 | 53/2026/CRRAM | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Mekn](2026-12-18_53-2026-CRRAM_431760.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES, EL-HAJEB, MOULAY-YACOUB, SEFROU |
+| 18/12/2026 16:00 | 32/2026 | ❌ [Décision d'Annulation du Bon de Commande 24/2026](2026-12-18_32-2026_432157.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
+| 21/12/2026 12:00 | 50/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_50-FMD-2026_432041.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
+| 21/12/2026 12:00 | 49/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_49-FMD-2026_432038.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (16)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 17:00 | BC/34/2026 | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume - Contrôle topographique](2026-12-16_BC-34-2026_429880.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
+| 16/12/2026 16:00 | 26/2026 | [Assistance technique pour réalisation des fiches et des cartes de classification des zones selon leur niveau d’équipemen](2026-12-16_26-2026_430422.md) | Commune TAMAZOUZTE | AL HAOUZ |
 | 16/12/2026 12:00 | BC27/2026 | [CONTRÔLE TECHNIQUES ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DU BLOC PÉDAGOGIQUE DE LA PRISON LOCALE DE TAROUDANT](2026-12-16_BC27-2026_429908.md) | DIRECTEUR DE LA PRISON LOCALE DE TAROUDANT | TAROUDANNT |
 | 15/12/2026 16:00 | 07/2026/ORSM | [Certification de l'état des factures de l'ORMVA du Souss Massa, non payées dans les délais conformément à la loi 69-21: ](2026-12-15_07-2026-ORSM_425538.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 15/12/2026 12:30 | 46/2026/CAGCS | [Prestation d'assistance et de conseil technique et comptable : évaluation de la valeur vénale des immobilisations réform](2026-12-15_46-2026-CAGCS_427983.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |

@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 17/12/2026 12:00 | 56/DRANEF.O/2026 | [La fourniture d’aliments pour gibier au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de l’O](2026-12-17_56-DRANEF-O-2026_430783.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | JERADA |
+
+## Clôturés (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 18:00 | 42/2026/ITAT/BA | [achat d'alimentation pour les animaux de la ferme d'application](2026-12-16_42-2026-ITAT-BA_430736.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
-| 17/12/2026 12:00 | 56/DRANEF.O/2026 | [La fourniture d’aliments pour gibier au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de l’O](2026-12-17_56-DRANEF-O-2026_430783.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | JERADA |
-
-## Clôturés (4)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 09:30 | 43/2026/KH | [Achat des produits alimentaires pour les agents d’entretien de la Direction Provinciale de l’Equipement, du Transport et](2026-12-14_43-2026-KH_427804.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 14/12/2026 09:00 | 45/DRANEF.O/2026 | [La fourniture d’aliments pour gibier au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de l’O](2026-12-14_45-DRANEF-O-2026_427359.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 12/12/2026 13:30 | 37/2026/ITAT/BA | [Achat d'alimentation pour les animaux de la ferme d'application de L'ITA de Tiflet](2026-12-12_37-2026-ITAT-BA_424502.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |

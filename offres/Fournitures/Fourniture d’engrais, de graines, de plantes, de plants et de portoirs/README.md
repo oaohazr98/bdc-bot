@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:15 | 34/2026/DRANEF-DT | [La fourniture de 20 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-16_34-2026-DRANEF-DT_430085.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
-| 16/12/2026 15:00 | 60/2026 | [Achat d’arbres et de plantes](2026-12-16_60-2026_430149.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
-| 16/12/2026 16:00 | 10/DDA/2026 | [Fourniture des plants d’olivier au profit des agriculteurs sinistrés de la commune de Zaaroura (incendie) et des plants ](2026-12-16_10-DDA-2026_429767.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
-| 16/12/2026 16:00 | 163/2026/IAV | [Achat de plants et semences dans le cadre du projet MCRDV](2026-12-16_163-2026-IAV_430552.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 16/12/2026 16:30 | BC26/2026/CT.ELMENZEL | [Achat d’arbres et de plantes d’ornement.](2026-12-16_BC26-2026-CT-ELMENZEL_430557.md) | Commune urbaine de EL MENZEL | SEFROU |
 | 17/12/2026 12:00 | 62/2026 | [ACHAT D’ARBRES POUR LA VILLES D’AIT BAHA .](2026-12-17_62-2026_430826.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 17/12/2026 12:15 | 43/2026CMC | [Achat de la matière d'œuvre pour la ferme pédagogique destinée à la formation au sein du pôle Agriculture et Agro-indust](2026-12-17_43-2026CMC_428261.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 14:00 | 80/2026/CMY | [Achat des arbres et arbustes](2026-12-17_80-2026-CMY_431233.md) | Commune urbaine de MOULAY-YACOUB | MOULAY-YACOUB |
@@ -18,11 +13,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:00 | 41/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agriculture ) au profit de la Cité des Métiers et des compétences (CMC DAK](2026-12-17_41-2026-CMCDAK_431121.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 17/12/2026 16:30 | 32/2026 | [Achat d’arbre](2026-12-17_32-2026_431447.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 18/12/2026 12:15 | 60-2026 | [ACHAT D’ENGRAIS](2026-12-18_60-2026_431699.md) | Commune urbaine de EL OUATIA | TAN-TAN |
+| 18/12/2026 14:30 | 31/2026/SMBC/CD | [ACHAT D’ENGRAIS AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_31-2026-SMBC-CD_432012.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
+| 18/12/2026 15:00 | BC44/2026 | [ACIIAT D'ARBRES ET DE PLANTES](2026-12-18_BC44-2026_432042.md) | Commune rurale de TILEMZOUN | TAN-TAN |
+| 19/12/2026 10:00 | 14/2026/CT | [Achat d’arbres, pour le compte de la commune AIT OUKABLI](2026-12-19_14-2026-CT_431675.md) | Commune rurale de AIT OUQABLI | AZILAL |
+| 21/12/2026 09:00 | 40/2026 | [Achat de plantes au profit de la commune de Sidi Slimane Ech-cheraa](2026-12-21_40-2026_431895.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
+| 21/12/2026 10:00 | 41/2026 | [ACHAT D ARBRES ET PLANT ET CONSOMMABLE](2026-12-21_41-2026_431950.md) | Commune rurale de ER-RTEB | ERRACHIDIA |
+| 21/12/2026 11:30 | 89/2026/CRRAR | [Fourniture d’engrais pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet PROMEDRICE & N](2026-12-21_89-2026-CRRAR_432023.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (26)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:30 | BC26/2026/CT.ELMENZEL | [Achat d’arbres et de plantes d’ornement.](2026-12-16_BC26-2026-CT-ELMENZEL_430557.md) | Commune urbaine de EL MENZEL | SEFROU |
+| 16/12/2026 16:00 | 10/DDA/2026 | [Fourniture des plants d’olivier au profit des agriculteurs sinistrés de la commune de Zaaroura (incendie) et des plants ](2026-12-16_10-DDA-2026_429767.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
+| 16/12/2026 16:00 | 163/2026/IAV | [Achat de plants et semences dans le cadre du projet MCRDV](2026-12-16_163-2026-IAV_430552.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 16/12/2026 15:00 | 60/2026 | [Achat d’arbres et de plantes](2026-12-16_60-2026_430149.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
+| 16/12/2026 14:15 | 34/2026/DRANEF-DT | [La fourniture de 20 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-16_34-2026-DRANEF-DT_430085.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 15/12/2026 21:45 | 52/ITSAOA/2026 | [ACHAT DE SEMANCES POUR L'INSTITUT DES TRCHNICIENS SPECIALISEE EN AGRICULTURE D'OUED AMLIL](2026-12-15_52-ITSAOA-2026_429793.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 15/12/2026 12:00 | 19/2026 | [Fourniture des plants certifiés](2026-12-15_19-2026_427000.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 15/12/2026 11:00 | BC31/2026 | [Achat de plants d’olivier au profit des agriculteurs relevant de la zone d’action de la Direction Provinciale de l’Agric](2026-12-15_BC31-2026_428740.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |

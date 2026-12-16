@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 18/12/2026 12:00 | Consultation-028/2026 | [Aménagement et équipement du bureau de piste au sein de l'Aéroport de Guelmime](2026-12-18_Consultation-028-2026_431740.md) | ONDA - AEROPORT GUELMIM | GUELMIM |
 
 ## Clôturés (2)
 

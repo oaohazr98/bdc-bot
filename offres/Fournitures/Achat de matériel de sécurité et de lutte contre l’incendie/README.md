@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 18/12/2026 15:00 | 47/2026/CUK1 | [Acquisition des détecteurs de fumée de la Cité Universitaire Kénitra 1.](2026-12-18_47-2026-CUK1_431914.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 
 ## Clôturés (18)
 

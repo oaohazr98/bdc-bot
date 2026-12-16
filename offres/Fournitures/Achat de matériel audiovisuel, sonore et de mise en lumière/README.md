@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:30 | 49/OR2026 | [Achat de matériel audio-visuel au profit du Ministère Délégué Chargé de l'Artisanat et de l’Economie Solidaire](2026-12-16_49-OR2026_430329.md) | Minisètre de l'Artisanat | RABAT |
-| 16/12/2026 15:00 | 35/2026 | [ACHAT DE MATERIEL TECHNIQUE ET MATERIEL DE L AUDIOVISUEL](2026-12-16_35-2026_430341.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 16/12/2026 15:15 | 27/2026 | [Achat de matériels audio-visuels et accessoires pour la cité universitaire souissi 1 Rabat](2026-12-16_27-2026_430413.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 16/12/2026 15:30 | 24/TZ/2026 | [Acquisition et installation d'un système de vidéosurveillance composé de deux (02) caméras au profit du service de l'éta](2026-12-16_24-TZ-2026_430481.md) | C.T. TAZEMMOURT | TAROUDANNT |
-| 16/12/2026 16:00 | 41/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_41-2026_430456.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 16/12/2026 16:00 | 17/2026 | [ACHAT FOURNITURES,INSTALATIONET MISE ENSERVICE D'ECRANS](2026-12-16_17-2026_428578.md) | Arrondissement EL MAARIF | CASABLANCA |
 | 16/12/2026 18:30 | 52/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_52-2026_430750.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 16/12/2026 18:30 | 50/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_50-2026_430743.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 16/12/2026 19:00 | 24/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-16_24-2026_430762.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
@@ -38,12 +32,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
 | 18/12/2026 12:00 | 46/2026 | [Achat d’un poste télévision et accessoires](2026-12-18_46-2026_431748.md) | Commune rurale de RFALA | AZILAL |
+| 18/12/2026 12:00 | 118/FONC/2026/FLLA | [Achat de matériel audio-visuel au profit de la FLLA](2026-12-18_118-FONC-2026-FLLA_431728.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 12:00 | 115/FONC/2026/FLLA | [Achat d'un écran interactif au profit du Laboratoire de recherche Littérature, Arts et Ingénierie pédagogique.](2026-12-18_115-FONC-2026-FLLA_431664.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 14:00 | 25/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-18_25-BI-2026-MRK_430295.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
+| 18/12/2026 14:00 | 128/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-18_128-2026-ENSAO_431862.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 18/12/2026 14:20 | 99/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-18_99-HB-2026_432001.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
+| 18/12/2026 14:40 | 2-1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-11-12-INV-2026_432028.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 18/12/2026 15:40 | 27.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_27-FLAM-2026_432136.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 
-## Clôturés (99)
+## Clôturés (105)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:00 | 41/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_41-2026_430456.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 16/12/2026 16:00 | 17/2026 | [ACHAT FOURNITURES,INSTALATIONET MISE ENSERVICE D'ECRANS](2026-12-16_17-2026_428578.md) | Arrondissement EL MAARIF | CASABLANCA |
+| 16/12/2026 15:30 | 24/TZ/2026 | [Acquisition et installation d'un système de vidéosurveillance composé de deux (02) caméras au profit du service de l'éta](2026-12-16_24-TZ-2026_430481.md) | C.T. TAZEMMOURT | TAROUDANNT |
+| 16/12/2026 15:15 | 27/2026 | [Achat de matériels audio-visuels et accessoires pour la cité universitaire souissi 1 Rabat](2026-12-16_27-2026_430413.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
+| 16/12/2026 15:00 | 35/2026 | [ACHAT DE MATERIEL TECHNIQUE ET MATERIEL DE L AUDIOVISUEL](2026-12-16_35-2026_430341.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 16/12/2026 14:30 | 49/OR2026 | [Achat de matériel audio-visuel au profit du Ministère Délégué Chargé de l'Artisanat et de l’Economie Solidaire](2026-12-16_49-OR2026_430329.md) | Minisètre de l'Artisanat | RABAT |
 | 16/12/2026 13:15 | 97/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-16_97-HB-2026_430216.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
 | 16/12/2026 13:00 | 52/2026 | [Achat de matériels audio visuel](2026-12-16_52-2026_427086.md) | DIRECTEUR REGIONAL DE L'ARTISANAT - GUELMIM | GUELMIM |
 | 16/12/2026 12:00 | 26/2026 | [Achat du matériel audio-visuel destiné à l’équipement de centre d’accueil Assalam, relevant de la direction provinciale ](2026-12-16_26-2026_429909.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
@@ -138,8 +145,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 13:00 | 51-CADOE-2026 | [Achat Matériel Audiovisuel](2026-12-11_51-CADOE-2026_425930.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 11/12/2026 12:00 | 43/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-11_43-2026_425307.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
 | 11/12/2026 12:00 | 21/2026 | [Achat de matériel audiovisuel pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-11_21-2026_425675.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |
-| 11/12/2026 12:00 | 23/2026 | [achat de matériels Audiovisuel et sonorisation pour les établissements de la jeunesse relevant de la direction provincia](2026-12-11_23-2026_425592.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
-| 11/12/2026 12:00 | 33/2026 | [ACHAT ET INSTALLATION D’ECRAN INTERACTIF 75 POUCES AU PROFIT DE DE LA DPM DE SAFI](2026-12-11_33-2026_425461.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
-| 11/12/2026 12:00 | 037ARM/2026 | [Achat de matériel audio-visuel pour la Direction Provinciale de l’artisanat à Mohammedia](2026-12-11_037ARM-2026_425401.md) | DELEGUE DE L'ARTISANAT ET DE L'ECONOMIE SOCIALE MOHAMMADIA | MOHAMMADIA |
-| 10/12/2026 16:50 | 16/2026 | [Achat de matériel audiovisuel](2026-12-10_16-2026_425284.md) | CHAMBRE DES PECHES MARITIMES DE L'ATLANTIQUE SUD | DAKHLA |
-| 10/12/2026 16:30 | 139/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-10_139-ESTS-2026_425259.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |

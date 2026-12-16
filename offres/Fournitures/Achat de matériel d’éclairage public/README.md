@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 16:00 | 35/2026 | [Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public](2026-12-16_35-2026_429785.md) | Collectivité Territoriale de RISSANA JANOUBIA | LARACHE |
-| 16/12/2026 16:00 | 23/2026 | [Achat de matériel pour entretien courants de réseaux et installation d'éclairage public](2026-12-16_23-2026_430538.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
 | 17/12/2026 11:00 | 8/2026 | [Fournitures électriques](2026-12-17_8-2026_430082.md) | Collectivité territoriale de OULED BEN HAMMADI | SIDI SLIMANE |
 | 17/12/2026 11:00 | 33/2026 | [ACHAT DES LUMINAIRES LED 180 W POUR LE COMPTE DE LA COMMUNE TERRITORIALE BEN KHLIL - PROVINCE DE TANTAN](2026-12-17_33-2026_430032.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 17/12/2026 11:00 | 761/CAL/2026 | [entretien et réparation courant de réseau et installation d'électricité](2026-12-17_761-CAL-2026_430889.md) | CT AIN LOUH | IFRANE |
@@ -24,14 +22,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 25/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune territorial d’Ida-Gougmar, Caïdat d’Ida-Gou](2026-12-18_25-2026_430019.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 18/12/2026 12:00 | 41/2026 | [Achat de petit matériel électrique](2026-12-18_41-2026_427796.md) | Commune BNI OUAL | SIDI KACEM |
 | 18/12/2026 12:00 | 52/2026 | [achat de matériel d’éclairage public.](2026-12-18_52-2026_431681.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
+| 18/12/2026 12:00 | 27/2026 | [Achat de matériel d’éclairage public ( Projecteur Solaire Led 600w Pour Eclairage Public)](2026-12-18_27-2026_431672.md) | Commune OULED DLIM | MARRAKECH |
+| 18/12/2026 12:00 | 068-2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-18_068-2026_431663.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 18/12/2026 12:10 | 09/2026/O.G | [Achat de matériel d'entretien d'éclairage public au profil de la Commune Ouled Gouaouch](2026-12-18_09-2026-O-G_431808.md) | commune OULAD GOUAOUCH | KHOURIBGA |
 | 18/12/2026 12:30 | 19/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC POUR LA COMMUNE ZAOUIT BEN HMIDA PROVINCE ESSAOUIRA](2026-12-18_19-2026_431592.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
+| 18/12/2026 14:50 | 20/ZSBH/2026 | [Achat de luminaires de matériels électriques pour éclairage public a la commune Zaouiat Sidi Benhamdoune province Berrec](2026-12-18_20-ZSBH-2026_431725.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
+| 18/12/2026 15:00 | 25/2026 | [Achat de Matériel Electrique pour Entretien du Réseau d’Eclairage Public au profit de la commune de Safi, Province de Sa](2026-12-18_25-2026_432010.md) | Commune urbaine de SAFI | SAFI |
+| 18/12/2026 16:00 | 43/Ask/2026 | [prestation Fourniture et livraison de lampadaires solaires pour l'éclairage public au niveau des douars : Askaouen, Ifri](2026-12-18_43-Ask-2026_432115.md) | C.T. D' ASKAOUEN | TAROUDANNT |
+| 18/12/2026 16:30 | 35/2026 | [Achat de materiel d'entretien d'eclerage public au profit de la Commune Taliouine Assaka](2026-12-18_35-2026_432185.md) | Commune de TALIOUINE ASSAKA | GUELMIM |
+| 21/12/2026 09:00 | 38/2026/CTA | [ACHAT DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC DE LA COMMUNE](2026-12-21_38-2026-CTA_432022.md) | Commune AOUGUENZ | CHTOUKA-AIT BAHA |
+| 21/12/2026 09:00 | 41/2026 | [Acquisition de matériel et de fournitures électriques destinés à l’entretien et à l’équipement du réseau d’éclairage pub](2026-12-21_41-2026_431943.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 21/12/2026 10:00 | 39/2026 | [achat matériel d’entretien pour l’éclairage public](2026-12-21_39-2026_431295.md) | Commune MOUL EL BERGUI | SAFI |
+| 21/12/2026 11:00 | 45-2026 | [Achat de matériels d’entretien éclairage public](2026-12-21_45-2026_431925.md) | Commune TAGHJIJT | GUELMIM |
 
-## Clôturés (59)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:00 | 35/2026 | [Acquisition des luminaires et d’un coffret pour poteaux de l’éclairage public](2026-12-16_35-2026_429785.md) | Collectivité Territoriale de RISSANA JANOUBIA | LARACHE |
+| 16/12/2026 16:00 | 23/2026 | [Achat de matériel pour entretien courants de réseaux et installation d'éclairage public](2026-12-16_23-2026_430538.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
 | 16/12/2026 13:00 | 10/2026 | [ACHAT DE MATERIEL ET DE FOURNITURES D’ENTRETIEN](2026-12-16_10-2026_428370.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
 | 16/12/2026 13:00 | 5/2026 | [FOURNITURE ET POSE ELECTRIQUE DESTINEESN A L'ENTRETIEN DES INSTALATIONS ELECTRIQUE](2026-12-16_5-2026_430139.md) | Commune MIKKES | MOULAY-YACOUB |
 | 16/12/2026 12:20 | 018/2026 | [Achat de matériel d'entretien d'électricité publique](2026-12-16_018-2026_423308.md) | Commune rurale de M'HAJER | DRIOUCH |

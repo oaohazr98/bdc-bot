@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 15:30 | 92/2026/PSSAGADIR | [Acquisition et installation et mise en service d’unepompe à eau au profil de la polyclinique CNSS Agadir.](2026-12-16_92-2026-PSSAGADIR_430457.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 15:30 | 89/2026 | [la fourniture et pose de petit matériel de signalisation](2026-12-16_89-2026_430437.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
-| 16/12/2026 16:00 | OFPPT/DRFM/CFPRI/N11/2026 | [Fourniture et remplacement de deux (02) groupes électropompes immergés de forage (4 pouces) au profit du Complexe de For](2026-12-16_OFPPT-DRFM-CFPRI-N11-2026_430356.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
-| 16/12/2026 17:00 | 50-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et Remise en service des centrales de production d’oxygène](2026-12-16_50-2026_430669.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
-| 16/12/2026 17:00 | BC/36/2026 | [Travaux de fourniture et pose des glissières sur différentes sections de la RR706 entre PK 0+000 et 80+000 dans la Provi](2026-12-16_BC-36-2026_430656.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
-| 16/12/2026 17:35 | 15/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-16_15-12-fnc-2026_429840.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 09:00 | 74/CUT/2026 | [installation des bornes de jardin pour éclairage public de la Cité Universitaire de Tétouan.](2026-12-17_74-CUT-2026_430433.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 10:00 | 47/RH/2026/INV | [TRAVAUX DE RENOVATION DU RESEAU INFORMATIQUE DE LA DIRECTION PROVINCIALE RHAMNA.](2026-12-17_47-RH-2026-INV_430219.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 17/12/2026 12:00 | 13/2026 | [TRAVAUX D’INSTALLATION DE SYSTEME DE SECURITE DE LA BIBLIOTHEQUE DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A F](2026-12-17_13-2026_430584.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
@@ -30,13 +24,26 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 137/FNC/2026/IMSK | [TRAVAUX D’INSTALLATION DES CLIMATISEURS](2026-12-18_137-FNC-2026-IMSK_431624.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
 | 18/12/2026 12:15 | HER/27/2026 | [INSTALLATION DES FLUIDES MEDICAUX](2026-12-18_HER-27-2026_431695.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 13:00 | 91/2026 | [L’acquisition et l’installation d’une nouvelle centrale d’oxygène 2*6 à la polyclinique CNSS Oujda](2026-12-18_91-2026_431457.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 18/12/2026 14:00 | 30/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE .](2026-12-18_30-2026_431902.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
+| 18/12/2026 14:45 | 123/FONC/2026/FLLA | [Installation d'un Climatiseur au profit de la FLLA.](2026-12-18_123-FONC-2026-FLLA_431883.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 14:45 | 08/2026/DPA/48/SAHA | [Réalisation des travaux d’équipement de l’unité de transformation et de séchage du safran et des plantes aromatiques et ](2026-12-18_08-2026-DPA-48-SAHA_430541.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
+| 18/12/2026 15:00 | 13/2026ERMO | [Entretien et réparation du Matériels et outillages de la Formation (Réparation et mise en marche de tourets à meuler pou](2026-12-18_13-2026ERMO_431836.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENGUERIR | REHAMNA |
+| 18/12/2026 16:15 | 29.FLAM.2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_29-FLAM-2026_432162.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 18/12/2026 21:00 | 32/2026 | [TRAVAUX D'EXECUTION DES RALENTISSEURS EN ENROBE BITUMINEUX COLORE, DE LA SIGNALISATION HORIZONTALE ET VERTICALE A LA VIL](2026-12-18_32-2026_431975.md) | Commune urbaine de ASSA | ASSA-ZAG |
+| 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 
-## Clôturés (84)
+## Clôturés (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 17:35 | 15/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-16_15-12-fnc-2026_429840.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 16/12/2026 17:00 | 50-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et Remise en service des centrales de production d’oxygène](2026-12-16_50-2026_430669.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
+| 16/12/2026 17:00 | BC/36/2026 | [Travaux de fourniture et pose des glissières sur différentes sections de la RR706 entre PK 0+000 et 80+000 dans la Provi](2026-12-16_BC-36-2026_430656.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
+| 16/12/2026 16:00 | OFPPT/DRFM/CFPRI/N11/2026 | [Fourniture et remplacement de deux (02) groupes électropompes immergés de forage (4 pouces) au profit du Complexe de For](2026-12-16_OFPPT-DRFM-CFPRI-N11-2026_430356.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
+| 16/12/2026 15:30 | 92/2026/PSSAGADIR | [Acquisition et installation et mise en service d’unepompe à eau au profil de la polyclinique CNSS Agadir.](2026-12-16_92-2026-PSSAGADIR_430457.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 16/12/2026 15:30 | 89/2026 | [la fourniture et pose de petit matériel de signalisation](2026-12-16_89-2026_430437.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 16/12/2026 13:00 | 24/2026 | [Approfondissement d'un puits a la circonscription 02](2026-12-16_24-2026_429733.md) | Commune rurale de IMI-N'TLIT | ESSAOUIRA |
 | 16/12/2026 12:00 | 79/CL/2026 | [Achat et installation de climatiseurs Split muraux au profit de la Faculté des Sciences Juridiques, Économiques et Socia](2026-12-16_79-CL-2026_428023.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 40/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-16_40-2026-SRERRACHIDIA-SAR-SI_429956.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |

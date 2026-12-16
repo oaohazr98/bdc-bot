@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | 46/INV-FBS/2026 | [ETUDES TOPOGRAPHIQUES DU TERRAIN DESTINE A LA CREATION DE L'ANNEXE LMRABTA A LA C/T OULED ZMAM RELEVANT DE LA PROVINCE D](2026-12-16_46-INV-FBS-2026_430305.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
-| 16/12/2026 14:30 | BCN36/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-16_BCN36-2026_430320.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
 | 17/12/2026 10:00 | 27/2026-BC-AUAH | [PRESTATIONS DE PRISES DE VUES AÉRIENNES EN COULEUR PAR DRONE ET ÉTABLISSEMENT DES PLANS DE RESTITUTION ET D’ORTHOPHOTOPL](2026-12-17_27-2026-BC-AUAH_430324.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 17/12/2026 11:00 | 29/2026/CTHM | [ETUDE TOPOGRAPHIQUE DES TRAVAUX DE CONSTRUCTION DU ROUTES AU NIVEAU DE TERRITOIRE DE LA COMMUNE HEL MERBAA SUR UNE LONGU](2026-12-17_29-2026-CTHM_430532.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
 | 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
@@ -20,12 +18,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026 | [Etude de protection contre les inondations de Douar Ait Amer (Tazdayte) relevant de la commune de Bitit province d’El Ha](2026-12-18_33-2026_429989.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
+| 18/12/2026 16:00 | 12/2026 | [Réalisation des études topographiques d'un terrain (plan de situation, levé topographique et plan coté) en vue de son ac](2026-12-18_12-2026_432062.md) | Commune rurale de MOQRISSAT | OUEZZANE |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
+| 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
+| 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 
-## Clôturés (33)
+## Clôturés (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 14:30 | BCN36/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-16_BCN36-2026_430320.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
+| 16/12/2026 14:00 | 46/INV-FBS/2026 | [ETUDES TOPOGRAPHIQUES DU TERRAIN DESTINE A LA CREATION DE L'ANNEXE LMRABTA A LA C/T OULED ZMAM RELEVANT DE LA PROVINCE D](2026-12-16_46-INV-FBS-2026_430305.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 16/12/2026 12:00 | 59/2026/HZ | [Prestations topographiques au PK 302+320 et au PK 321+270 de la RN9](2026-12-16_59-2026-HZ_429927.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
 | 16/12/2026 12:00 | 77/2026/INRH/CRA | [Prestation de plongée professionnelle pour l'installation d'une bouée océanographique au large de Sidi Ifni](2026-12-16_77-2026-INRH-CRA_429955.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | SIDI IFNI |
 | 16/12/2026 12:00 | 32/2026 | [prestations de topographie relatives a l'etude de la construction des liaisons routieres au douar tatlte commune tiqqi](2026-12-16_32-2026_429801.md) | Commune de TIQQI | AGADIR IDA OU TANANE |

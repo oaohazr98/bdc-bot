@@ -2,18 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 16/12/2026 19:50 | 26/2026 | [Achat de la matières premières pour l’ISAT de Dakhla.](2026-12-16_26-2026_430787.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
+| 17/12/2026 15:20 | 52-1-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab.](2026-12-17_52-1-CADOE-2026_431308.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
+| 21/12/2026 09:00 | 25/2026 | [Achat de la matière d’œuvre et petit outillage « Coupe Couture » pour le complexe de formation professionnelle industrie](2026-12-21_25-2026_432020.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 21/12/2026 16:30 | 02/DAR/2026 | [Achat de matériel et de matières premières pour la couture et la broderie](2026-12-21_02-DAR-2026_431757.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
+
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 16:00 | CMC-FM51/2026 | [Achat de matières premières pour le textile, le cuir, la reliure des documents et autre pour le pôle artisanat de la CMC](2026-12-16_CMC-FM51-2026_430077.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 16/12/2026 19:50 | 26/2026 | [Achat de la matières premières pour l’ISAT de Dakhla.](2026-12-16_26-2026_430787.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
-| 17/12/2026 15:20 | 52-1-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab.](2026-12-17_52-1-CADOE-2026_431308.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
-
-## Clôturés (14)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 16:00 | 21/2026 | [Achat de la matières premières pour l’ISAT de Dakhla.](2026-12-14_21-2026_427860.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 14/12/2026 15:00 | QH01/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière coupe et couture ](2026-12-14_QH01-2026_429226.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 14/12/2026 14:00 | CFPOZ-BJ/PRDOZ-03/2026 | [Acquisition de la matière d’œuvre et petits outillages pour la filière de Coupe Couture au Centre de Formation Professio](2026-12-14_CFPOZ-BJ-PRDOZ-03-2026_427998.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUED-ZEM BOUJAAD | KHOURIBGA |

@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
-| 16/12/2026 14:00 | 53/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-16_53-2026_430247.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 16/12/2026 15:50 | 17/2026/CHP | [ACHAT, INSTALLATION ET CHANGEMENT DES ACCESSOIRES ET MISE EN MARCHE DE « POMPE IMMERGE » POUR LE CENTRE HOSPITALIER PROV](2026-12-16_17-2026-CHP_428368.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
-| 16/12/2026 16:10 | 21/2026 | [ACQUISITION DU MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-16_21-2026_430595.md) | COMMUNE DE BELYOUNECH | MDIQ-FNIDEQ |
-| 16/12/2026 16:25 | 48/2026 | [Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_48-2026_430630.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
-| 16/12/2026 16:25 | 39/2026Annulation | ❌ [Décision d'annulation relatif à l’Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_39-2026Annulation_430619.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 16/12/2026 20:00 | 45/jeunesse/2026 | [Achat MATERIELS ELECTRIQUES POUR COLONIES DE VACANCES RAS LMA BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PROVINCIALE DE](2026-12-16_45-jeunesse-2026_430790.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
@@ -23,11 +17,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 04/2026 | [MATERIEL TECHNIQUE ( MATERIEL DE CAPTURE ET DE RAMASSAGE DES CHIENS ERRANTS)](2026-12-18_04-2026_431180.md) | GROUPEMENT DES COMMUNES TAMLELT | FIGUIG |
 | 18/12/2026 10:30 | 12/EHTP/2026 | [Achat d’onduleurs pour le compte de l’EHTP](2026-12-18_12-EHTP-2026_431329.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
+| 18/12/2026 12:00 | 46/2026/CUK1 | [Acquisition de petits matériels au profit de la Cité Universitaire Kénitra 1.](2026-12-18_46-2026-CUK1_431800.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
+| 18/12/2026 13:15 | 34/2026 | [fourniture et installation d'une Pompe Immergée au profit de la commune d Asni.](2026-12-18_34-2026_431881.md) | Commune ASNI | AL HAOUZ |
+| 18/12/2026 16:00 | 32/2026/CD/SM | [ACHAT DE PETIT MATERIEL ELECTRIQUE AU PROFIT DE LA COMMUNE](2026-12-18_32-2026-CD-SM_432160.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
 
-## Clôturés (29)
+## Clôturés (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 16:25 | 48/2026 | [Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_48-2026_430630.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 16:25 | 39/2026Annulation | ❌ [Décision d'annulation relatif à l’Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_39-2026Annulation_430619.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 16/12/2026 16:10 | 21/2026 | [ACQUISITION DU MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-16_21-2026_430595.md) | COMMUNE DE BELYOUNECH | MDIQ-FNIDEQ |
+| 16/12/2026 15:50 | 17/2026/CHP | [ACHAT, INSTALLATION ET CHANGEMENT DES ACCESSOIRES ET MISE EN MARCHE DE « POMPE IMMERGE » POUR LE CENTRE HOSPITALIER PROV](2026-12-16_17-2026-CHP_428368.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
+| 16/12/2026 14:00 | AV09/2026/AMDL | [Les travaux d’électricité courants forts et courants faibles (CFO-CFA), la fourniture, l’installation et la mise en serv](2026-12-16_AV09-2026-AMDL_427671.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DE LA LOGISTIQUE | RABAT |
+| 16/12/2026 14:00 | 53/2026 | [Acquisition des pompes au profit de la commune Siroua](2026-12-16_53-2026_430247.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 16/12/2026 12:00 | 012/2026 | [Achat et installation des climatiseurs et caméra de surveillance pour la commune M'HAJER](2026-12-16_012-2026_423391.md) | Commune rurale de M'HAJER | DRIOUCH |
 | 16/12/2026 12:00 | 49/2026 | [ACHAT DE MOTEUR DE POMPE POUR PUIT ET EQUIPEMENTS NECESSAIRES.](2026-12-16_49-2026_429984.md) | Commune de TOUNFITE | MAROC, MIDELT |
 | 16/12/2026 07:00 | 47/2026 | [Achat de cinq (05) pompes émergées pour divers puits de la commune.](2026-12-16_47-2026_429810.md) | Commune rurale de ASSAIS | ESSAOUIRA |
