@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 16/12/2026 20:50 | 99/2026 | [ACHAT DES ARTICLES AU PROFIT DES VIEILLARDS, ADULTES ET ENFANTS INFIRMES ET INCURABLES RELEVANT DE LA DELEGATION DE LA S](2026-12-16_99-2026_430802.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-
-## Clôturés (16)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 15/12/2026 20:00 | 24/2026 | [ACHAT D’APPAREILLAGE POUR L’AIDE SOCIALE A L'ENFANCE](2026-12-15_24-2026_429779.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 15/12/2026 19:50 | 23/2026 | [ACHAT DES ARTICLES CONCERNANT LES PERSONNES A BESOINS SPECIFIQUESES](2026-12-15_23-2026_429776.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
 | 14/12/2026 16:00 | 47/2026 | [achat d’appareils et d’outilles de rééducation destinés au centre de rééducation physique d’orthophonie et d’orthoptie à](2026-12-14_47-2026_427445.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |

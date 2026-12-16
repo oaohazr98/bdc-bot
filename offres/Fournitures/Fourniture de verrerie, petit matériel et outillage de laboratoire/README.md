@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 88/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_88-2026_432135.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 18/12/2026 16:00 | 207/2026 | [Achat de l'outillage et de petit matériel au profit de l'ENSA Safi](2026-12-18_207-2026_432073.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 18/12/2026 16:30 | 119/2026 | [Acquisition des fournitures de laboratoire](2026-12-18_119-2026_432182.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 19/12/2026 11:00 | 76/BC/ENSAF/2026 | [DE PETIT OUTILLAGE ET PETIT EQUIPEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°13/2023.](2026-12-19_76-BC-ENSAF-2026_432263.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 21/12/2026 09:00 | 34/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-21_34-FMPE-2026_431937.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC |
 | 21/12/2026 09:30 | 711/BA/IAV/2026 | [Achat d’outillage de laboratoire dans le cadre du Projet 1675](2026-12-21_711-BA-IAV-2026_432043.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 10:00 | 84/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-21_84-2026-INRH-SIEGE-CASABLANCA_432021.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |

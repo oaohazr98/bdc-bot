@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
-| 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 17/12/2026 10:00 | 57/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-17_57-2026_430549.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 17/12/2026 12:00 | 83/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_83-2026_430938.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | FQUIH BEN SALAH |
@@ -35,13 +33,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:30 | 50/2026/CQA-SAT | [Achat de fournitures scolaires et pédagogiques.](2026-12-18_50-2026-CQA-SAT_432179.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 108/FSSM/2026 | [Achat de Matériel d’enseignement au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-19_108-FSSM-2026_432226.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 19/12/2026 10:30 | 75/BC/ENSAF/2026 | [ACHAT DE MATERIEL D’ENSEIGNEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°6/2023.](2026-12-19_75-BC-ENSAF-2026_432254.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 
-## Clôturés (59)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
+| 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
 | 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
 | 16/12/2026 17:00 | 105/2026 | [Fourniture et installation de tableaux magnétiques](2026-12-16_105-2026_430124.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 16/12/2026 16:05 | 42/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_42-2026_430465.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |

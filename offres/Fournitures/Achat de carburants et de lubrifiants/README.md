@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 14/2026 | [Achat de carburant](2026-12-18_14-2026_431630.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 18/12/2026 13:00 | 64/2026 | [ACHAT DE CARBURANT (GASOIL)](2026-12-18_64-2026_431845.md) | Commune rurale de BOUANANE | FIGUIG |
 | 18/12/2026 16:00 | 67/2026 | [l’Achat de Combustible ( Gasoil ) pour les groupes électrogènes au profit des établissements sanitaires relevant du Dist](2026-12-18_67-2026_432069.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 18/12/2026 19:00 | 15/2026 | [ACHAT DE CARBURANT POUR LA COMMUNE](2026-12-18_15-2026_432253.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 22/12/2026 16:00 | BC39/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-22_BC39-2026-ABHS_429765.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
 ## Clôturés (46)

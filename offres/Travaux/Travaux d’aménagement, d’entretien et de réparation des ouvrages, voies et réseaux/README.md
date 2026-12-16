@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
+| 21/12/2026 12:00 | 19/2026 | [Achat et pose des plaques d énergie solaire pour puit douar id addi](2026-12-21_19-2026_432260.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (97)

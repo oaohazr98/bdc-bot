@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (67)
+## ⏳ En cours (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 20:20 | 14/2026 | [PRESTATIONS DE PAUSE-THÉ AU PROFIT DES PARTICIPANTS À L’OCCASION DE LA CÉRÉMONIE D’OUVERTURE DE LA TROISIÈME ÉDITION DE ](2026-12-16_14-2026_430796.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
-| 16/12/2026 21:00 | 34/2026 | [Prestation de restauration au titre du programme national « ASSASSE et FORMATION A L’ADMINISTRATION ADMINISTRATIVE », au](2026-12-16_34-2026_430804.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 17/12/2026 09:00 | 50/DRANEF.O/2026 | [Hébergement, restauration et frais de réception au profit du personnel relevant de la Direction Provincial de l’Agence N](2026-12-17_50-DRANEF-O-2026_429766.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 09:00 | 51/DRANEF.O/2026 | [Frais de séminaire au profit du personnel relevant de la Direction Provincial de l’Agence Nationale des Eaux et Forêts d](2026-12-17_51-DRANEF-O-2026_429770.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 10:00 | 45.2026 | [FRAIS D'HEBERGEMENT RESTAURATION ET DE RECEPTION.](2026-12-17_45-2026_430197.md) | Commune de TANGARFA | SIDI IFNI |
@@ -68,16 +66,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 62/FNC/ESTSB/26 | [Prestations de restauration au profit des invités de l’EST-SB à Sidi Bennour.](2026-12-18_62-FNC-ESTSB-26_431992.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 18/12/2026 16:30 | 24/2026 | [Organisation de restauration et de réception au profit du Conseil de la Province de Benslimane](2026-12-18_24-2026_432200.md) | Province de BENSLIMANE | BENSLIMANE |
 | 18/12/2026 18:00 | 171/2026 | [Frais de restauration dans le cadre de l'affectation des étudiants du 7ème année et des résidants nouvellement recruté d](2026-12-18_171-2026_432242.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 18/12/2026 18:30 | 17/TOUB/2026 | [Prestations d'hébergement, de réception et de restauration dans le cadre de la contribution de la commune à la caravane ](2026-12-18_17-TOUB-2026_432247.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 19/12/2026 12:00 | FEG89/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat](2026-12-19_FEG89-2026_430027.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | 39/2026 | [FRAIS DE RECEPTION ET DE RESTAURATION AU PROFIT DE LA COMMUNE DE MASSA.](2026-12-21_39-2026_431910.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
 | 21/12/2026 10:00 | 64-2026-CNSSDRO | [Organisation d’un déjeuner de travail et d’une pause-café au profit des participants au comité de la Direction Régionale](2026-12-21_64-2026-CNSSDRO_431789.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (253)
+## Clôturés (255)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 21:00 | 34/2026 | [Prestation de restauration au titre du programme national « ASSASSE et FORMATION A L’ADMINISTRATION ADMINISTRATIVE », au](2026-12-16_34-2026_430804.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
+| 16/12/2026 20:20 | 14/2026 | [PRESTATIONS DE PAUSE-THÉ AU PROFIT DES PARTICIPANTS À L’OCCASION DE LA CÉRÉMONIE D’OUVERTURE DE LA TROISIÈME ÉDITION DE ](2026-12-16_14-2026_430796.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
 | 16/12/2026 18:00 | 15/2026/FLLAN | [Prestations de restauration à l’occasion de : ندوة وطنية: الوحي وتشكيل الوعي بالواقع: في مواجهة أسئلة العصر](2026-12-16_15-2026-FLLAN_430700.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
 | 16/12/2026 17:45 | 04/12/FNC/2026 | [Frais de réception à l’occasion du FORUM ENSIASD-Entreprise prévu le 18/12/2026 à l’ENSIASD Taroudant](2026-12-16_04-12-FNC-2026_430726.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 16/12/2026 17:10 | 100/12/FNC/2026 | [Prestations d’hébergements](2026-12-16_100-12-FNC-2026_430682.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
@@ -176,5 +177,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 01/MFDSE/FNUAP/2026 | [Organisation des Séances de concertation avec les associations de la société civile dans le cadre de la révision de la l](2026-12-14_01-MFDSE-FNUAP-2026_427429.md) | MINISTÈRE DE LA SOLIDARITÉ, DE L’INSERTION SOCIALE ET DE LA FAMILLE | RABAT |
 | 14/12/2026 14:00 | kf/bc30/2026 | [Hebergement et restauration au profit du personnel du Ministère de l'Equipement, de l'Eau et des Fôrets](2026-12-14_kf-bc30-2026_428825.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KHENIFRA | KHENIFRA |
 | 14/12/2026 14:00 | 26/2026/CSF | [FRAIS DE RESTAURATION ET RECEPTION](2026-12-14_26-2026-CSF_428243.md) | Commune STI FADMA | AL HAOUZ |
-| 14/12/2026 14:00 | 26/2026 | [Restauration et hébergement au profit du Service de l’Equipement, du transport et de la logistique de Sidi Bennour](2026-12-14_26-2026_429282.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI BENNOUR | SIDI BENNOUR |
-| 14/12/2026 14:00 | 32/2026 | [Prestation de restauration au titre du programme national « ASSASSE et FORMATION A L ADMINISTRATION ADMINISTRATIVE », au](2026-12-14_32-2026_429342.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |

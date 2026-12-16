@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (108)
+## ⏳ En cours (107)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 19:30 | 124-2026-BG | [TRAVAUX D'AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF A LA VILLE DE CHEFCHAOUEN](2026-12-16_124-2026-BG_430767.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 16/12/2026 20:00 | 47/2026 | [Travaux d’aménagement du Centre Socio-Sportif Moulay El Hassan, Centre Socio-Sportif cournich sebou, Centre Socio-Sporti](2026-12-16_47-2026_430792.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
-| 16/12/2026 20:00 | 19/2026/FLLAN | [Travaux d’agencement, d’aménagement et d’installation pour le compte de la FLLAN.](2026-12-16_19-2026-FLLAN_430756.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
 | 16/12/2026 21:27 | 80/2026 | [Travaux de peinture vinylique des façades et de peinture des garde-corps de la Direction Provinciale chargée de la Jeune](2026-12-16_80-2026_430815.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 16/12/2026 21:30 | 81/2026 | [Travaux de peinture vinylique des façades et de décapage, traitement antirouille et peinture des garde-corps métalliques](2026-12-16_81-2026_430816.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 16/12/2026 22:30 | 21/2026/ITAT/BC | [Travaux d'aménagement au magasin de l'ITA de Tiflet](2026-12-16_21-2026-ITAT-BC_430824.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
@@ -96,6 +93,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:50 | 28/INV/2026 | [Aménagement du siège de la direction provinciale du MENPS de MDIQ-FNIDEQ préfecture MDIQ-FNIDEQ, au titre de l’exercice ](2026-12-18_28-INV-2026_432212.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MDIQ-FNIDEQ | MDIQ-FNIDEQ |
 | 18/12/2026 17:30 | 124/FONC/2026/FLLA | [Travaux d’aménagement des terrasses avec mise en œuvre d’un complexe d’étanchéité](2026-12-18_124-FONC-2026-FLLA_432215.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 17:45 | 125/FONC/2026/FLLA | [Travaux d’entretien et de réparation des installations sanitaires](2026-12-18_125-FONC-2026-FLLA_432243.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 18:15 | 32/2026 | [Entretien et réparation régulière de cimetière au douarAgouidir ,commune M’ramer .](2026-12-18_32-2026_432244.md) | Commune M'RAMER | ESSAOUIRA |
 | 19/12/2026 10:00 | 109/FSSM/2026 | [Travaux d'entretien et réparation au niveau des Amphis – Faculté des Sciences Semlalia de Marrakech](2026-12-19_109-FSSM-2026_432231.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 19/12/2026 10:30 | 15/2026/CT | [TRAVAUX D’AMÉNAGEMENT, DU PARC AUTO COMMUNAL.](2026-12-19_15-2026-CT_431679.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 19/12/2026 12:00 | 11/2026/A.S.S.G | ❌ [DECISION D'ANNULATION DE BC :Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au s](2026-12-19_11-2026-A-S-S-G_431904.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
@@ -113,12 +111,16 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 12/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS RELEVANT DE LA DRCA TTH (CENTRES DU CONSEIL AGRICOLE MOKRISSATE ET D](2026-12-22_12-FONC-DRCATTH-2026_432024.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | TETOUAN, OUEZZANE |
 | 22/12/2026 12:00 | 53/2026 | [Fourniture et installation de séparations en aluminium Marrakech : Dans le cadre de l’aménagement et de l’organisation d](2026-12-22_53-2026_431088.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | AVISN49/2026 | [Fourniture et pose d’isolation pour data center pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du](2026-12-22_AVISN49-2026_431977.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 23/12/2026 09:00 | 21/2026/SAP/IMM | [Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l](2026-12-23_21-2026-SAP-IMM_432250.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (366)
+## Clôturés (369)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 20:00 | 47/2026 | [Travaux d’aménagement du Centre Socio-Sportif Moulay El Hassan, Centre Socio-Sportif cournich sebou, Centre Socio-Sporti](2026-12-16_47-2026_430792.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
+| 16/12/2026 20:00 | 19/2026/FLLAN | [Travaux d’agencement, d’aménagement et d’installation pour le compte de la FLLAN.](2026-12-16_19-2026-FLLAN_430756.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 16/12/2026 19:30 | 124-2026-BG | [TRAVAUX D'AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF A LA VILLE DE CHEFCHAOUEN](2026-12-16_124-2026-BG_430767.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 18:00 | 42/jeunesse/2026 | [TRAVAUX D’ACHEVEMENT DE L’AMENAGEMENT DES COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PR](2026-12-16_42-jeunesse-2026_430742.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 17:31 | 20/2026/ITAT/BC | [Travaux d'aménagement et d'installation au niveau des bureaux de l'ITA de Tiflet](2026-12-16_20-2026-ITAT-BC_430714.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 17:20 | 40/2026/DRSPS | [Entretien et réparation d'un local abritant la direction régionale de la santé et de la protection sociale région Beni M](2026-12-16_40-2026-DRSPS_430706.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
@@ -216,6 +218,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 09:00 | 16BC2026 | [TRAVAUX D’AMENAGEMENT DE SIEGE DE LA COMMUNE M’SEMRIR A LA COMMUNE DE M’SEMRIR PROVINCE TINGHIR.](2026-12-15_16BC2026_429506.md) | Commune rurale de MSEMRIR | TINGHIR |
 | 14/12/2026 23:50 | 13/DPTT/2026 | [Entretien et réparation du siège de la DPT à Tétouan](2026-12-14_13-DPTT-2026_429607.md) | DÉLÉGUÉ PROVINCIAL DU TOURISME DE TÉTOUAN | TETOUAN |
 | 14/12/2026 23:00 | 46/CUC/2026 | [Travaux d'aménagement à la cité universitaire casablanca](2026-12-14_46-CUC-2026_429593.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
-| 14/12/2026 20:50 | 94/2026 | [Travaux d’entretien et réparation du centre de santé MHAMID 10 et du PARC AUTO relevant de la délégation de la santé et ](2026-12-14_94-2026_429554.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 14/12/2026 20:45 | 93/2026 | ❌ [Travaux d’entretien et réparation du centre de santé MHAMID 10 et du PARC AUTO relevant de la délégation de la santé et ](2026-12-14_93-2026_429550.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 14/12/2026 20:25 | 92/2026 | [Fourniture et pose de plaques signalétiques et de signalisation au profit des établissements de santé relevant de la dél](2026-12-14_92-2026_429543.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |

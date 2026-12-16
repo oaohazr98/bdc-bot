@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (86)
+## ⏳ En cours (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 81/FONC/2026/FSHSK | [ACHAT DE PETIT OUTILLAGE](2026-12-18_81-FONC-2026-FSHSK_431955.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
 | 18/12/2026 14:00 | 15/12/FNC/2026 | [Achat d’outils d’électricité pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_15-12-FNC-2026_431947.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 14:00 | 49/2026 | [Achat des Cercueils](2026-12-18_49-2026_431911.md) | Commune de IDMINE | AGADIR IDA OU TANANE |
+| 18/12/2026 14:00 | 21/2026/C.S | [ACHAT DE PETIT MATERIEL](2026-12-18_21-2026-C-S_431633.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
 | 18/12/2026 14:30 | 44/2026/CMCDAK | [Achat de fourniture diverses destinée à la formation au profit de la Cité des Métiers et des compétences (CMC DAKHLA) re](2026-12-18_44-2026-CMCDAK_431786.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 18/12/2026 14:30 | 122/FONC/2026/FLLA | [Achat de fournitures électriques au profit de la FLLA](2026-12-18_122-FONC-2026-FLLA_431861.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 15:00 | 12/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE D’OULED BOURAHMOUNE.](2026-12-18_12-2026_432031.md) | COMMUNE OULED BOURAHMOUNE | FQUIH BEN SALAH |
@@ -81,6 +82,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 17/2026 | [Achat de Cercueil en bois pour transport de cadavres](2026-12-18_17-2026_431948.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:30 | 21/2026 | [ACHAT DE MATERIEL D’ENTRETIEN DU RESEAU D’EAU POTABLE DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-18_21-2026_432060.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 18/12/2026 18:00 | 18/2026 | [Achat des tubes PVC](2026-12-18_18-2026_432166.md) | Commune SIDI ALI LABRAHLA | REHAMNA |
+| 18/12/2026 19:00 | 18/TOUB/2026 | [Achat de petit matériel d'entretien et de maintenance](2026-12-18_18-TOUB-2026_432252.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 19/12/2026 09:00 | 15/2026/CFPLKEK | [Acquisition de la matière d’œuvre et petit outillage pour la filière « FROID et GENIE THERMIQUE » au profit du CFIP rele](2026-12-19_15-2026-CFPLKEK_431665.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 19/12/2026 12:00 | 23/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LE COMMUNE SIDI MOUSSA LAMHAYA](2026-12-19_23-2026_431260.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
 | 19/12/2026 12:00 | AVISN48/2026 | [Achat de fournitures électrique pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN48-2026_431963.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |

@@ -719561,5 +719561,2888 @@
   ],
   "fiche": "offres/Services/Études, conseil et formation/2026-12-18_28-2026_409229.md",
   "ajoute_le": "16/12/2026 19:13"
+ },
+ "432263": {
+  "id": 432263,
+  "ref": "76/BC/ENSAF/2026",
+  "objet": "DE PETIT OUTILLAGE ET PETIT EQUIPEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°13/2023.",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES",
+  "lieu": "MAROC, FES",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "16/12/2026 20:18",
+  "date_limite": "19/12/2026 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432263",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Compresseur 25L Silencieux",
+    "specs": "– Débit : 80L / min – Pression d’échappement : 0,7 Mpa – Puissance nominale : 1,2 KW – Tension nominale : 220V – Vitesse nominale : 2800r/min",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "LED Trois couleurs RGB 10mm, Anode commun",
+    "specs": "LED Trois couleurs RGB 10mm, Anode commun",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "LED Trois couleurs RGB 10mm, cathode commun",
+    "specs": "LED Trois couleurs RGB 10mm, cathode commun",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "BC546B Transistor NPN 80V 0.1A TO-92",
+    "specs": "BC546B Transistor NPN 80V 0.1A TO-92",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Module thermistance KY-013",
+    "specs": "Module thermistance KY-013",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "TCT40-16TR Transducteurs Ultrasonique 40kHz emetteur",
+    "specs": "TCT40-16TR Transducteurs Ultrasonique 40kHz emetteur",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "TCT40-16TR Transducteurs Ultrasonique 40kHz récepteur",
+    "specs": "TCT40-16TR Transducteurs Ultrasonique 40kHz récepteur",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Boite de 200 vis métaux M3 10mm tête cylindrique Fendue avec écrou",
+    "specs": "Boite de 200 vis métaux M3 10mm tête cylindrique Fendue avec écrou",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Boite de 200 vis métaux M3 20mm tête cylindrique Fendue avec écrou",
+    "specs": "Boite de 200 vis métaux M3 20mm tête cylindrique Fendue avec écrou",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Barrette mâle à souder, rangée unique, 1 × 40 picots",
+    "specs": "Barrette mâle à souder, rangée unique, 1 × 40 picots",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Buzzer Actif TMB12A05 5V",
+    "specs": "Buzzer Actif TMB12A05 5V",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Buzzer Passif 12095 – 16R / 42R",
+    "specs": "Buzzer Passif 12095 – 16R / 42R",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Résistance 220 Ω 1/2W",
+    "specs": "Résistance 220 Ω 1/2W",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Résistance 200 Ω 1/2W",
+    "specs": "Résistance 200 Ω 1/2W",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Résistance 180 Ω 1/2W",
+    "specs": "Résistance 180 Ω 1/2W",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Résistance 150 Ω 1/2W",
+    "specs": "Résistance 150 Ω 1/2W",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Potentiometre 10 KΩ",
+    "specs": "Potentiometre 10 KΩ",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Capteur de température LM35DZ TMP36 DALLAS 18B20",
+    "specs": "Capteur de température LM35DZ TMP36 DALLAS 18B20",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Fer à souder électrique 60W",
+    "specs": "Fer à souder électrique 60W",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Résine Flux de soudure SMD PCB BGA PGA 150g",
+    "specs": "Résine Flux de soudure SMD PCB BGA PGA 150g",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Étain, Fil à Soudure 1mm 100g",
+    "specs": "Étain, Fil à Soudure 1mm 100g",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "ESD-15 pince brucelles antistatique à pointe fine courbée",
+    "specs": "ESD-15 pince brucelles antistatique à pointe fine courbée",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "ESD-13 Pince à épiler universelle",
+    "specs": "ESD-13 Pince à épiler universelle",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Pince universelle isolé",
+    "specs": "Pince universelle isolé",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Led diode 10MM jaune",
+    "specs": "Led diode 10MM jaune",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Led diode 10MM verte",
+    "specs": "Led diode 10MM verte",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Led diode 10MM rouge",
+    "specs": "Led diode 10MM rouge",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Led diode 10MM bleu",
+    "specs": "Led diode 10MM bleu",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Led diode 10MM orange",
+    "specs": "Led diode 10MM orange",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Led diode 10MM blanc",
+    "specs": "Led diode 10MM blanc",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "Fusible cylindrique de Taille 6.3x32 500V 3.15A",
+    "specs": "Fusible cylindrique de Taille 6.3x32 500V 3.15A",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "Fusible cylindrique de Taille 6.3x32 500V 0,5A",
+    "specs": "Fusible cylindrique de Taille 6.3x32 500V 0,5A",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "pile VARTA LongLife 9V (6LR61)",
+    "specs": "pile VARTA LongLife 9V (6LR61)",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "Module d’alimentation pour Breadboard MB102 3,3 V à 5 V",
+    "specs": "Module d’alimentation pour Breadboard MB102 3,3 V à 5 V",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "UHU Colle Stick Classic 21 g",
+    "specs": "UHU Colle Stick Classic 21 g",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "ORGANISEUR PVC BICOULEUR ORG-7",
+    "specs": "ORGANISEUR PVC BICOULEUR ORG-7",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "ORGANISEUR BICOULEUR MANO ORG-13 326 mm x 257 mm x 48 mm",
+    "specs": "ORGANISEUR BICOULEUR MANO ORG-13 326 mm x 257 mm x 48 mm",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "Afficheur LCD 1602 avec 16 bornes non soudées",
+    "specs": "Afficheur LCD 1602 avec 16 bornes non soudées",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "Capteur à effet Hall US1881",
+    "specs": "Capteur à effet Hall US1881",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#40",
+    "designation": "Capteur de vibration Piézoélectrique",
+    "specs": "Capteur de vibration Piézoélectrique",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#41",
+    "designation": "Diode redressement 1N4001",
+    "specs": "Diode redressement 1N4001",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : l’Ecole Nationale des Sciences Appliquées - Fès.",
+   "Délai de livraison : 15 jours à compter de la date de notification du bon de commande.",
+   "Date et heure limites de réception des devis des concurrents : Samedi 19/12/2026 à 11h.",
+   "Les plis des concurrents doivent être déposés par voie électronique sur le portail des marchés publics, accessible à l’adresse www.marchespublics.gov.ma Fès, le 16/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 76-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432263/57828777"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-19_76-BC-ENSAF-2026_432263.md",
+  "ajoute_le": "16/12/2026 21:22"
+ },
+ "432261": {
+  "id": 432261,
+  "ref": "77/2026",
+  "objet": "Achat d'imprimante pour le chef de la filière de la FC : Licence d'université spécialisée en Génie électromécanique et Systèmes Industriels (PE Modificatif N° 02-2026 du PE N° : 05/2025).",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA",
+  "lieu": "KHOURIBGA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "16/12/2026 19:58",
+  "date_limite": "19/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432261",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Imprimante Multifonction Laser Monochrome HP 137fnw ou équivalent",
+    "specs": "• Impression, copie, scan, fax • Vitesse d'impression noir: 20 pages par minute (norme ISO) • Qualité d'impression noir: Jusqu’à 1 200 x 1 200 ppp • Volume de pages mensuel recommandé: 100 à 2 000 • Impression recto/verso: Manuel (avec prise en charge des pilotes) Fonctionne avec: 1 (noir) • Chargeur automatique de documents (ADF) : capacité ≥ 35 feuilles, pour la copie et la numérisation. •Connectivité: WI-FI; Port USB 2.0 haut débit; port réseau Fast Ethernet 10/100Base-TX Encres • Compatibilité : Windows 10/11 et macOS. • Consommable : cartouche de toner noir d’origine du constructeur fournie avec l’imprimante, d’un rendement ≥ 1 000 pages selon la norme ISO/IEC 19752. • Accessoires : câble d’alimentation, câble USB, pilotes et documentation d’utilisation. • Garantie : 1 Année",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "la durée de livraison doit être scrupuleusement respectée avec une conformité à la demande."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-19_77-2026_432261.md",
+  "ajoute_le": "16/12/2026 21:22"
+ },
+ "432260": {
+  "id": 432260,
+  "ref": "19/2026",
+  "objet": "Achat et pose des plaques d énergie solaire pour puit douar id addi",
+  "acheteur": "Commune rurale de SMIMOU",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux",
+  "mise_en_ligne": "16/12/2026 20:00",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432260",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et pose de Contrôleur MPPT Hybride 15Kw(variateur)",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et pose de PS 580Wc",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "20",
+    "Garanties exigées": "L’attributaire doit déposer au siège de la Commune de Smimou, au plus tard 48 heures après la confirmation et avant l’émission du bon de commande, un échantillon du produit proposé."
+   },
+   {
+    "num": "#3",
+    "designation": "Fourniture et pose de Support de fixation en structure montant perfore 0.40/0,45/2,5",
+    "specs": "avec socle en béton armé pour panneaux solaires",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Fourniture et pose de Câble électrique pour électrode de niveau 3x>1,5 mm",
+    "specs": "",
+    "Unité de mesure": "ML",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Fourniture et pose de coffret de Protection DC ( parafoudre – fusible de protection, coffre , mise a la terre…… ).",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Fourniture et pose de Câble solaire 1x6 1000V.",
+    "specs": "Ce prix rémunère la fourniture et l’installation de câble solaire 1*6 1000v y compris main d’œuvres et toutes sujétions.",
+    "Unité de mesure": "ML",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 01 Fourniture et pose de Contrôleur MPPT Hybride 15Kw(variateur) U",
+   "déposer au siège de la Commune de Smimou, au plus tard 48 heures après la confirmation et avant",
+   "échantillon du produit proposé.",
+   "Fourniture et pose de Support de fixation en structure montant perfore 0.40/0,45/2,5 Caractéristiques et spécifications avec socle en béton armé pour panneaux solaires",
+   "Ce prix rémunère la fourniture et l’installation de câble solaire 1*6 1000v y compris main d’œuvres et toutes sujétions.",
+   "Lieu d'exécution : Douar id addi Commune smimou Province d'Essaouira Délai d'exécution ou date de livraison de la prestation : 10 jour après visa du BC Date et heure limites de réception des devis des concurrents 21/12/2026 12:00 Les plis des concurrents sont déposés soit :Par voie électronique dans le portail des marchés"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis Achat de plaques d'énergie solaire pour puit douar id addi.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432260/57827754"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux/2026-12-21_19-2026_432260.md",
+  "ajoute_le": "16/12/2026 21:22"
+ },
+ "432254": {
+  "id": 432254,
+  "ref": "75/BC/ENSAF/2026",
+  "objet": "ACHAT DE MATERIEL D’ENSEIGNEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°6/2023.",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES",
+  "lieu": "MAROC, FES",
+  "categorie": "Fournitures",
+  "nature": "Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en",
+  "mise_en_ligne": "16/12/2026 19:01",
+  "date_limite": "19/12/2026 10:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432254",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Microphone sans fil UHF TTD-M09 1 canal avec micro-casque et micro-cravate ou similaire",
+    "specs": "Microphone sans fil UHF TTD-M09 1 canal avec micro-casque et micro-cravate ou similaire",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "VIDEO PROJECTEUR EPSON CO-W01 ou similaire",
+    "specs": "Résolution: WXGA 16:10 Luminosité: 3.000 lumen- 2.000 lumen (économie) UHE, 188 W, 6.000 h Longévité, 12.000 h Longévité (en mode économique) Rapport de projection: 1,27 – 1,71:1 Taille de l’image: 25 pouces – 378 pouces Système de projection: Technologie 3LCD, Obturateur RVB à cristaux liquides Haut-parleur: 5 W Connexions: HDMI 1.4, USB 2.0-A, USB 2.0 Type B",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : l’Ecole Nationale des Sciences Appliquées - Fès.",
+   "Délai de livraison : 10 jours à compter de la date de notification du bon de commande.",
+   "Date et heure limites de réception des devis des concurrents : Samedi 19/12/2026 à 10h30.",
+   "Les plis des concurrents doivent être déposés par voie électronique sur le portail des marchés publics, accessible à l’adresse www.marchespublics.gov.ma Fès, le 16/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 75-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432254/57826244"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en/2026-12-19_75-BC-ENSAF-2026_432254.md",
+  "ajoute_le": "16/12/2026 21:22"
+ },
+ "432253": {
+  "id": 432253,
+  "ref": "15/2026",
+  "objet": "ACHAT DE CARBURANT POUR LA COMMUNE",
+  "acheteur": "Commune rurale de FIFI",
+  "lieu": "CHEFCHAOUEN",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "16/12/2026 18:57",
+  "date_limite": "18/12/2026 19:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432253",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "ACHAT DE CARBURANT POUR LA COMMUNE",
+    "specs": "ACHAT DE CARBURANT POUR LA COMMUNE",
+    "Unité de mesure": "L",
+    "Quantité": "14000",
+    "TVA (%)": "10",
+    "Garanties exigées": "STATION DE VENTE DE CARBURANT DOIT ETRE INSTALLE AUX REGION LA PLUS PROCHE DE LA COMMUNE ,LIVRAISON AU SIEGE DE LA COMMUNE ET SELON LE BESOIN DE LA COMMUNE"
+   }
+  ],
+  "conditions": [
+   "PrixN°: Designation Unitede Qte Garanties exigees mesure Gasoll10ppm L 14000 Station deventecarburantdoitetre installee auxregion laplusproche dela",
+   "commune,livraison au siege de la communeetselonlebesoindela commune *Lieu d'execution : Commune FiFl, Province de Chefchaouen.",
+   "Delai de livraison:15 jours a compter du lendemain de notification du visa du present bon de commande.",
+   "Dateet heurelimitesde reception des devis des concurrents:18/12/2026A:19,15min *Les plis des concurrents sont deposes parvoie electronique dans le portail des marches publics."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS 15 CARBURANT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432253/57825837"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-18_15-2026_432253.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432252": {
+  "id": 432252,
+  "ref": "18/TOUB/2026",
+  "objet": "Achat de petit matériel d'entretien et de maintenance",
+  "acheteur": "C.T. de TOUBKAL",
+  "lieu": "TAROUDANNT",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "16/12/2026 18:48",
+  "date_limite": "18/12/2026 19:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432252",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Pioche en acier avec manche en bois",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Pelle en acier avec manche en bois",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Râteau en acier avec manche en bois",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Balai de jardin avec manche en bois",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Hache en acier avec manche en bois",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Serfouette-Houe avec manche",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Seau en plastique moyen",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "25",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Rouleau de tuyau d’arrosage 50 M",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Brouette",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Scie",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Achat de petit materiel d'entretien et de maintenance Consistance de la prestation :",
+   "Lieu d'execution:Siege CommuneTOUBKAL-province TAROUDANT",
+   "Delai d'execution ou date de livraison de la prestation : 05 jours a compter du visa du bon de commande.",
+   "Date et heure limite de réception des devis des concurrents :18/12/2026 a 19h00.",
+   "I'échantillons des articles 1,2,3,4,5, 6 et 10 sous peine d'écartement.",
+   "Adresse de depot des devis des concurrents : Les plis des concurrents doit étre déposés par voie électronique dans le portail des marchés publics www.marchéspublics.gov.ma TOUBKAL le : 16/12/2026 President de la commune"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT 18.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432252/57825654"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-18_18-TOUB-2026_432252.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432251": {
+  "id": 432251,
+  "ref": "OFP/DRSM/73/2026/DR",
+  "objet": "Acquisition et livraison d’un (1) micro-ordinateur de bureau pour les besoins du siège de la Direction Régionale de l’OFPPT Souss-Massa. Marque et modèle / référence : à préciser dans l’offre technique (fiche technique du constructeur de l’article), signée et cachetée ou signée électroniquement, et envoyée à SL-DRSM@ofppt.ma avant l’ouverture des plis (voir les conditions particulières).",
+  "acheteur": "OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "16/12/2026 18:48",
+  "date_limite": "19/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432251",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "MICRO-ORDINATEUR DE BUREAU (Marque et référence à indiquer dans l’offre technique)",
+    "specs": "• Format : tour ; • Processeur : Intel Core i5 de 13ᵉ génération, fréquence turbo de 4 GHz au minimum ; • Mémoire RAM : 8 Go DDR4-3200 MHz (1 barrette), extensible à 64 Go au minimum ; • Stockage : SSD NVMe de 512 Go au minimum ; • Carte graphique : Intel UHD intégrée ou équivalent ; • Clavier : AZERTY USB (arabe – français) ; • Souris : optique USB, 2 boutons avec molette ; • Écran : Full HD, 21 pouces au minimum, avec un port compatible avec la sortie vidéo de l’unité centrale ; • Ports avant : 2 USB Type-A 10 Gbit/s au minimum, 2 USB Type-A 5 Gbit/s, 1 USB Type-C et 1 prise combinée casque/microphone ; • Ports arrière : 2 USB 2.0 Type-A au minimum, 1 VGA, 1 HDMI ou 1 DisplayPort au minimum ; • Réseau : LAN Gigabit Ethernet (10/100/1000), Wi-Fi 802.11 a/b/g/n/ac et Bluetooth 4.2 au minimum ; • Système d’exploitation : FreeDOS ; • L’écran, le clavier et la souris sont de la même marque et de la même couleur que l’unité centrale ; • Garantie : 1 an sur site, pièces et main-d’œuvre.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 AN"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Acquisition et livraison d'un (1) micro-ordinateur de bureau pour les besoins du siege de la Direction Regionale de I'OFPPT Souss-Massa.",
+   "Marque et modele / reference : a préciser dans 1'offre technique (fiche technique du constructeur de I'article), signee et cachetée ou signee électroniquement, et envoyée a SL-DRSM@ofppt.ma avant 1'ouverture des plis (voir les conditions particulieres).",
+   "No Designation Caracteristiques etspecifications Ute Qte Garantie exigee Format:tour:",
+   "(Marque etreference Ports avant : 2 USB Type-A 10 Gbit/s au minimum, 2 aindiquer dans USB Type-A 5 Gbit/s, 1 USB Type-C et 1 prise combinee I'offretechnique) casque/microphone ;",
+   "L'écran, le clavier et la souris sont de la meme marque et delameme couleurquel'unitecentrale;",
+   "Garantie :1 an sur site.pieces et main-d’ceuvre.",
+   "Lieu de livraison : Direction Regionale Souss-Massa, route de Marrakech, pres de l'hopital Hassan II, Agadir.",
+   "Delai d'execution ou date de livraison de la prestation :Le delai d'execution des prestations relatives au bon de commande est fixe a sept (7) jours, a compter de la date de remise du bon de commande.",
+   "Date et heure limites de reception des devis des concurrents : 19/12/2026 a 10H00.",
+   "Les devis des concurrents sont deposes par voie électronique sur le portail des marches publics, a I'adresse www.marchespublics.gov.ma. Les offres techniques sont envoyées par e-mail a SL-DRSM@ofppt.ma (voir les conditions particulieres).",
+   "Conditions particulieres:",
+   "Le concurrent depose son devis sur le portail des marches publics (www.marchespublics.gov.ma). Il envoie aussi son offre technique par e-mail a SL-DRSM@ofppt.ma, avec I'objet 《 AVIS N° 73/2026/DR - OFFRE TECHNIQUE >. L'offre technique comprend la fiche technique du constructeur du micro- ordinateur propose, avec la marque et la réference exacte du produit. Chaque document est signe et cacheté",
+   "(puis scanne en PDF) ou signé électroniquement. Le devis et 1'offre technique doivent étre recus avant I'ouverture desplis,le19/12/2026a 10H00.",
+   "Le bon de commande est attribue a la societe qui presente l'offre conforme la moins-disante."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS 73.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432251/57825647"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-19_OFP-DRSM-73-2026-DR_432251.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432250": {
+  "id": 432250,
+  "ref": "21/2026/SAP/IMM",
+  "objet": "Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l’information au nivaux de la préfecture de police de Laâyoune. N.B : - tout concurrents est tenu de présenter une fiche technique des disques durs avant date et heure limite de la réception des devis des concurrents soit contre récépissé, dans le Bureau de la section Immobilière à la Préfecture de Police de Laâyoune, Sis Avenue Hassan II Laâyoune, soit par tout autre moyen permettant de donner date certaine à sa réception, ainsi qu'une caution provisoire de 1000.00 DH, 48 Heures après la confirmation de son offre), à défaut de quoi sont offre sera écartée.",
+  "acheteur": "PREFECTURE DE POLICE DE LAAYOUNE",
+  "lieu": "LAAYOUNE",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "16/12/2026 18:46",
+  "date_limite": "23/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432250",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Les disques dur externe doit avoir, les spécifications suivantes : Caractéristiques techniques : Disque dur Externe Marque : WESTERN DIGITAL MY PASSPORT « WDBYVG0020B » (ou équivalent) Désignation : disque dur externe 2,5\" Capacité : 2 to Connectivité : USB 3.2 avec câble",
+    "specs": "-",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "N.B : - tout concurrents est tenu de présenter une fiche technique des disques durs avant date et heure limite de la réception des devis des concurrents soit contre récépissé, dans le Bureau de la section Immobilière à la Préfecture de Police de Laâyoune"
+   }
+  ],
+  "conditions": [
+   "Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l'information au nivaux de la préfecture de police de Laâyoune.",
+   "N.B : - tout concurrents est tenu de présenter une fiche technique des disques durs avant date et heure limite de la réception des devis des concurrents soit contre récépissé, dans le Bureau de la section lmmobilière à la Préfecture de Police de Laâyoune, Sis Avenue Hassan ll Laâyoune, soit par tout autre moyen permettant de donner date certaine à sa réception, ainsi qu'une caution provisoire de 1000.00 DH, 48 Heures après la confirmation de son offre), à défaut",
+   "de quoi sont offre sera écartée.",
+   "L'attributaire du bon de commande est tenu de présenter une Attestation de Garantie d'un an.",
+   "Marque : WESTERN DIGITAL MY PASSPORT « WDBYVG0020B » (ou équivalent) Désignation : disque dur externe 2,5\" Capacité : 2 to",
+   "Lieu d'exécution : Le service des dossiers de sécurité et sécurité de I'information au nivaux de la préfecture de police de Laâyoune.",
+   "Date et heure limite de la réception des devis des concurrents : tel I Litf lliit à 11h00.",
+   "Délai d'exécution de la prestation : 07 jours à compter du lendemain de la date de I'attribution du bon de commande par voie électronique sur le portail des marchés publics accessibles à l,adresse suivante : www.marchespublics.gov.ma.",
+   "Les plis des concurrents doivent être déposés soit par voie électronique sur le portail des marchés publics accessibles à I'adresse suivante : www.marchespublics.gov.ma, soit contre récépissé, dans le Bureau de la section lmmobilière à la Préfecture de Police de Laâyoune, Sis Avenue Hassan ll Laâyoune."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 02.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432250/57825621"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-23_21-2026-SAP-IMM_432250.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432248": {
+  "id": 432248,
+  "ref": "33/2026",
+  "objet": "Etude Technique pour la construction d’un mur de cloture à l’école sidi Baghdadi commune M’ramer.",
+  "acheteur": "Commune M'RAMER",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "16/12/2026 18:12",
+  "date_limite": "18/12/2026 18:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432248",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Tracé en plan – plan béton armée – Fiche technique et Estimation",
+    "specs": "Tracé en plan – plan béton armée – Fiche technique et Estimation",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   }
+  ],
+  "conditions": [
+   "Fiche technique etEstimation TotalHorsTVA TVA20% Total TTC",
+   "Grantie Exige:/ -Lieu d'execution:CommuneM'RAMERP.ESSAOUIRA.",
+   "Delai d'execution ou date delivraison de la prestation:30jour.",
+   "Les plis des concurrents doivent etre deposes par voie electronique dans le portail des marches publics accessible a I'adresse www.marchespublics.gov.ma LePresidentdela commune Commune"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 33 Etude mur de cloture sidi baghdadi.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432248/57823870"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2026-12-18_33-2026_432248.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432247": {
+  "id": 432247,
+  "ref": "17/TOUB/2026",
+  "objet": "Prestations d'hébergement, de réception et de restauration dans le cadre de la contribution de la commune à la caravane médicale organisée au profit des habitants de la commune de Toubkal au titre de l'année 2026 (TRANCHE II).",
+  "acheteur": "C.T. de TOUBKAL",
+  "lieu": "TAROUDANNT",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "16/12/2026 18:11",
+  "date_limite": "18/12/2026 18:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432247",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": " Hébergement à trente 30 personne (chambre à deux personne)",
+    "specs": "(Chambre à deux personne)",
+    "Unité de mesure": "JOUR",
+    "Quantité": "4",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": " Déjeuner Restauration par table de 10 personnes : • Plat de viande de bœuf de 3kg; • plat de 03 poulets; • Dessert varié; • salade varié ; • boissons gazeuses ; • eau minérale de 1/2 litre • Thé, gâteaux Traditionnel marocain varié,  Matériel de réception y compris table, chaise, tapis et services  Serviettes papier",
+    "specs": "1er choix",
+    "Unité de mesure": "TABLE",
+    "Quantité": "40",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": " Pause-café : • Café capsule + thé • Jus naturel (Orange, Avocat ou pomme ou banane) • Viennoiseries • Gâteaux de soirée • Sablés prestige • Gâteaux marocains • Salés variés • Eau minérale (bouteille 33cl)  Mise en place avec équipement adéquat « bouquets de fleurs naturelles … » et service",
+    "specs": "1er choix",
+    "Unité de mesure": "PERSONNE",
+    "Quantité": "200",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Prestations d'hebergement, de reception et de restauration dans le cadre de la contribution de la commune a la caravane medicale organisee au profit des habitants de la commune de Toubkal au titre de l'année 2026 (TRANCHE II).",
+   "No Designation Caracteristiques et Qte Garanties exigees specifications 1 Hebergement a trente30personne (Chambre a deux JOUR 04 (chambrea deuxpersonne) personne)",
+   "varie, -Leprestatairedoit deposer > Materieldereceptionycompris table, lesmaterielsnecessairesa chaise,tapisetservices I'endroit choisi par le maitre A Serviettespapier d'ouvrage avant le",
+   "Cafécapsule+the livraison desprestations",
+   "Lieu d'execution : Siege Commune Toubkal - province Taroudant.",
+   "口 Délai d'execution des prestations : la livraison des prestations sera effectuee partiellement selon la demande de PAdministration.",
+   "Date et heure limite de reception des devis des concurrents :18/12/2026 a 18h30."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT N 17_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432247/57823867"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2026-12-18_17-TOUB-2026_432247.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432246": {
+  "id": 432246,
+  "ref": "16/TOUB/2026",
+  "objet": "ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TOUBKAL",
+  "acheteur": "C.T. de TOUBKAL",
+  "lieu": "TAROUDANNT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de",
+  "mise_en_ligne": "16/12/2026 17:59",
+  "date_limite": "18/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432246",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "PANNEAX SOLAIRES JINKO OU SIMILAIRE BIFACIAL NTYPE 620W AU MINIMUM , CADRE 30MM",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "72",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "VARIATEUR VEICHI OU SIMILAIRE 5,5 KW Équipement et système complet de régulation et en toute sécurité.",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "COFFRET DE PROTECTION EN PLASTIQUE",
+    "specs": "1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "SUPPORTS DE FIXATION POUR PANNEAUX SOLAIRES. métalique en corner 40",
+    "specs": "1er choix",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "CABLAGE ET ACCESSOIRE",
+    "specs": "1er choix",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "No Designation Caracteristiques et specifications U Qte Garanties exigees PANNEAXSOLAIRESJINKOOUSIMILAIRE 1 BIFACIALNTYPE620WAUMINIMUM, 1er choix U 72",
+   "Lieu d'exécution : Siege Commune TOUBKAL - province TAROUDANT",
+   "Délai d'execution ou date de livraison de la prestation : 05 jours a compter du visa du bon de commande.",
+   "Date et heure limite de reception des devis des concurrents : 18/12/2026 a 18h00 sd sap ansaano sueae aunsso el ap aais ne lasodap ap nuat isa suanuo al aaaixa aueies I'échantillon des articles 1 et 2 sous peine d'écartement.",
+   "Adresse de depot des devis des concurrents : Les plis des concurrents doit étre déposés par voie lectronique dans le portail des marches publics www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 16_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432246/57823474"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de/2026-12-18_16-TOUB-2026_432246.md",
+  "ajoute_le": "16/12/2026 21:23"
+ },
+ "432244": {
+  "id": 432244,
+  "ref": "32/2026",
+  "objet": "Entretien et réparation régulière de cimetière au douarAgouidir ,commune M’ramer .",
+  "acheteur": "Commune M'RAMER",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "16/12/2026 18:01",
+  "date_limite": "18/12/2026 18:15",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432244",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fouille en rigole en tout terrain naturel",
+    "specs": "Fouille en rigole en tout terrain naturel",
+    "Unité de mesure": "M3",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#2",
+    "designation": "Evacuation des déblais excédentaire ou mise enbouchages",
+    "specs": "Evacuation des déblais excédentaire ou mise enbouchages",
+    "Unité de mesure": "M3",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#3",
+    "designation": "Fourniture et pose de clôture Grillagée M50 en Filgalvanisé N° 17, la hauteur du grillage est fixée à1,5m (dimension de la maille est de 50mm/50mmtolérance +5%) y compris Fils de fer galvanisé JP16 (fils de tension) etTendeurs galvanisé N°3nécessaire pour fixation de la grille tout le long de la clôture.",
+    "specs": "Fourniture et pose de clôture Grillagée M50 en Filgalvanisé N° 17, la hauteur du grillage est fixée à1,5m (dimension de la maille est de 50mm/50mmtolérance +5%) y compris Fils de fer galvanisé JP16 (fils de tension) etTendeurs galvanisé N°3nécessaire pour fixation de la grille tout le long de la clôture.",
+    "Unité de mesure": "M2",
+    "Quantité": "450",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#4",
+    "designation": "Fourniture et pose de Bigues poteaux en Bétonarmée de hauteur 2m dont 0,50m sera encastré ausol pour fixation de la Grille l’espace entre lespoteaux est de l’ordre de 4m .",
+    "specs": "Fourniture et pose de Bigues poteaux en Bétonarmée de hauteur 2m dont 0,50m sera encastré ausol pour fixation de la Grille l’espace entre lespoteaux est de l’ordre de 4m .",
+    "Unité de mesure": "U",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#5",
+    "designation": "Béton dosé à 300/m3de ciment JPC 45y compriscoffrage et toutes sujétions de mise en place",
+    "specs": "Béton dosé à 300/m3de ciment JPC 45y compriscoffrage et toutes sujétions de mise en place",
+    "Unité de mesure": "M3",
+    "Quantité": "16",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#6",
+    "designation": "Fourniture et pose de porte métallique de 1,5m x2m .",
+    "specs": "Fourniture et pose de porte métallique de 1,5m x2m .",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution : Siege Commune M'RAMER P.ESSAOUIRA.",
+   "Delai d'execution ou date de livraison de la prestation : 30jour.",
+   "Date et heure limite de Reception des devis des concurrents : 1..8.. DEt..2026o.foHeufe 3 wim",
+   "Les plis des concurrents doivent etre deposes par voie electronique dans le portail des marches publics accessible a I'adresse www.marchespublics.gov.ma M'ramer le..1. ..DEC..2026."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 32 Entretien cimetire Agouidir.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432244/57822907"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-18_32-2026_432244.md",
+  "ajoute_le": "16/12/2026 21:24"
+ },
+ "432241": {
+  "id": 432241,
+  "ref": "80/2026/SAD/GSTTTA",
+  "objet": "L’Achat des instruments pour le service Chirurgie Pédiatrique Traumatologie-Orthopédie pour l’Hôpital Universitaire Mère et Enfant Mohammed VI-Tanger.",
+  "acheteur": "GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de l’instrumentation médicotechnique",
+  "mise_en_ligne": "16/12/2026 18:47",
+  "date_limite": "22/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432241",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Manche de bistouri n°3, standard",
+    "specs": "Long. env. 125 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Manche de bistouri n°4, standard",
+    "specs": "Long. env. 135 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Ciseaux chirurgicaux droits, pointu/mousse",
+    "specs": "Long. 140–160 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Ciseaux Mayo courbes",
+    "specs": "Long. 160–180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Ciseaux Metzenbaum courbes",
+    "specs": "Long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Ciseaux Metzenbaum courbes longs",
+    "specs": "Long. 220–230 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Pince à disséquer type Adson à griffes",
+    "specs": "Long. 120–150 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Pince à disséquer type Adson sans griffes",
+    "specs": "Long. 120–150 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Pince à disséquer type Taylor, fine, courbe/bayonette",
+    "specs": "Long. 180–200 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Pince à pansement type Potts-Smith, droite",
+    "specs": "Long. 200–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Pince à disséquer type Semken, 1×2 griffes",
+    "specs": "Long. 120–130 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Pince à disséquer longue à griffes",
+    "specs": "Long. 240–260 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Pince à disséquer longue sans griffes",
+    "specs": "Long. 240–260 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Pince hémostatique type Crile-Rankin, courbe",
+    "specs": "Long. 150–170 mm",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Pince hémostatique type Kelly-RANKIN, courbe",
+    "specs": "Long. 160–180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Pince hémostatique longue type Kelly",
+    "specs": "Long. 200–240 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Pince type Mixter, courbe à angle droit",
+    "specs": "Long. 200–230 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Pince hémostatique type Mosquito, courbe",
+    "specs": "Long. 120–140 mm",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Pince porte-champ type Backhaus",
+    "specs": "Long. 100–120 mm",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Pince porte-compresse type Rampley",
+    "specs": "Long. 240–260 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Écarteur de Farabeuf, paire",
+    "specs": "Long. 140–160 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Écarteur de Langenbeck, petit modèle",
+    "specs": "Long. 180–220 mm ; lame étroite",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Écarteur de Langenbeck, moyen modèle",
+    "specs": "Long. 200–240 mm ; lame moyenne",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Écarteur de Langenbeck, profond",
+    "specs": "Long. 220–260 mm ; lame profonde",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Écarteur type Meyerding, petit modèle",
+    "specs": "Long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Écarteur type Meyerding, profond",
+    "specs": "Long. 230–240 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Écarteur lombaire auto-statique à lames interchangeables",
+    "specs": "Long. 170–200 mm ; lames de profondeurs variables",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Écarteur auto-statique type Adson, griffes mousses",
+    "specs": "Long. 240–300 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Écarteur auto-statique type Adson, griffes pointues",
+    "specs": "Long. 240–300 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Écarteur auto-statique de laminectomie type Beckmann, articulé",
+    "specs": "Long. 300–320 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "Écarteur rachidien type Taylor, lame moyenne",
+    "specs": "Long. env. 200–240 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "Écarteur rachidien type Taylor, lame large/profonde",
+    "specs": "Long. env. 220–260 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "Rugine périostée type Cobb, étroite",
+    "specs": "Long. env. 280 mm ; largeur 10 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "Rugine périostée type Cobb, moyenne",
+    "specs": "Long. env. 280 mm ; largeur 13 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "Rugine périostée type Cobb, large",
+    "specs": "Long. env. 280 mm ; largeur 19 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "Rugine périostée type Cobb, très large",
+    "specs": "Long. env. 280 mm ; largeur 25–26 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "Rugine périostée type Lambotte, petit modèle",
+    "specs": "Long. 200–240 mm ; largeur 6–10 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "Rugine périostée type Lambotte, moyen modèle",
+    "specs": "Long. 220–260 mm ; largeur 10–15 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "Pince gouge type Leksell, double action, fine",
+    "specs": "Long. 230–250 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#40",
+    "designation": "Pince gouge type Leksell, double action, moyenne",
+    "specs": "Long. 230–250 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#41",
+    "designation": "Pince gouge type Leksell-Stille",
+    "specs": "Long. 230–250 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#42",
+    "designation": "Pince gouge type Stille-Luer",
+    "specs": "Long. 220–250 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#43",
+    "designation": "Ostéotome Lambotte droit",
+    "specs": "Larg. 4 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#44",
+    "designation": "Ostéotome Lambotte droit",
+    "specs": "Larg. 6 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#45",
+    "designation": "Ostéotome Lambotte droit",
+    "specs": "Larg. 8 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#46",
+    "designation": "Ostéotome Lambotte droit",
+    "specs": "Larg. 10 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#47",
+    "designation": "Ostéotome Lambotte droit",
+    "specs": "Larg. 12 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#48",
+    "designation": "Gouge osseuse Stille droite",
+    "specs": "Larg. 6 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#49",
+    "designation": "Gouge osseuse Stille droite",
+    "specs": "Larg. 10 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#50",
+    "designation": "Curette osseuse rachidienne Bruns, fine",
+    "specs": "Diam. /larg. env. 2 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#51",
+    "designation": "Curette osseuse rachidienne Bruns, fine",
+    "specs": "Diam. /larg. env. 3 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#52",
+    "designation": "Curette osseuse rachidienne Bruns, fine",
+    "specs": "Diam. /larg. env. 4 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#53",
+    "designation": "Curette osseuse rachidienne Bruns, fine",
+    "specs": "Diam. /larg. env. 5 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#54",
+    "designation": "Curette osseuse rachidienne Bruns, fine",
+    "specs": "Diam. /larg. env. 6 mm ; long. 180–220 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#55",
+    "designation": "Maillet chirurgical pour ostéotomes et gouges",
+    "specs": "Long. 200–260 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#56",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 90°",
+    "specs": "1 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#57",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 90°",
+    "specs": "2 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#58",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 90°",
+    "specs": "3 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#59",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 90°",
+    "specs": "4 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#60",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 90°",
+    "specs": "5 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#61",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 130°",
+    "specs": "2 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#62",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 130°",
+    "specs": "3 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#63",
+    "designation": "Pince emporte-pièce type Kerrison, coupe ascendante 130°",
+    "specs": "4 mm ; long. env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#64",
+    "designation": "Dissecteur type Penfield n°1, double extrémité",
+    "specs": "Long. 170–180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#65",
+    "designation": "Dissecteur type Penfield n°2, double extrémité",
+    "specs": "Long. 190–200 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#66",
+    "designation": "Dissecteur type Penfield n°3, double extrémité",
+    "specs": "Long. 190–200 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#67",
+    "designation": "Dissecteur type Penfield n°4, légèrement courbe",
+    "specs": "Long. 200–210 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#68",
+    "designation": "Crochet nerveux type Cushing, fin",
+    "specs": "Long. 180–200 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#69",
+    "designation": "Écarteur de racine nerveuse type Love, droit",
+    "specs": "Long. 180–210 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#70",
+    "designation": "Écarteur de racine nerveuse type Love, angulé",
+    "specs": "Angle env. 45° ; long. 170–200 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#71",
+    "designation": "Dissecteur Tonnis, extrémité mousse",
+    "specs": "Long. 200–250 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#72",
+    "designation": "Dissecteur dural double, petit modèle",
+    "specs": "Long. 180–220 mm ; lame étroite",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#73",
+    "designation": "Dissecteur dural double, moyen modèle",
+    "specs": "Long. 180–220 mm ; lame moyenne",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#74",
+    "designation": "Canule d’aspiration fine avec mandrin et contrôle digital",
+    "specs": "Ø env. 2,5 mm ; longueur utile env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#75",
+    "designation": "Canule d’aspiration fine avec mandrin et contrôle digital",
+    "specs": "Ø env. 3,0 mm ; longueur utile env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#76",
+    "designation": "Canule d’aspiration fine avec mandrin et contrôle digital",
+    "specs": "Ø env. 4,5–5,0 mm ; longueur utile env. 180 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#77",
+    "designation": "Canule d’aspiration type Yankauer",
+    "specs": "Long. 220–280 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#78",
+    "designation": "Porte-aiguille type Mayo-Hegar",
+    "specs": "Long. 170–190 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#79",
+    "designation": "Porte-aiguille type Mayo-Hegar, long",
+    "specs": "Long. 220–240 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#80",
+    "designation": "Conteneur de stérilisation rigide pour boîte d’instrumentation rachis, avec couvercle et système de fermeture sécurisé. - Panier pour container de stérilisation 540x245x50 mm.",
+    "specs": "Format grand modèle compatible avec instruments jusqu’à env. 320 mm ; dimensions extérieures indicatives 580–600 × 280–300 × 135–200 mm",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#81",
+    "designation": "Support / rack de rangement pour instruments fins et canules",
+    "specs": "Compatible avec panier ou conteneur ; longueur env. 250–300 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#82",
+    "designation": "Porte-étiquette / plaque d’identification pour conteneur de stérilisation",
+    "specs": "Compatible avec le conteneur ; réutilisable et autoclavable",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#83",
+    "designation": "CHASSE GREFFON",
+    "specs": "15.5 CM 8 MM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#84",
+    "designation": "MANCHE POUR BISTOURI N°3",
+    "specs": "12 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#85",
+    "designation": "MANCHE POUR BISTOURI N°4",
+    "specs": "13,5 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#86",
+    "designation": "CUPULE EN INOX",
+    "specs": "80x50",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#87",
+    "designation": "CUPULE EN INOX",
+    "specs": "100x50",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#88",
+    "designation": "CUPULE EN INOX FOND PLAT CAPACITE 0,4 L",
+    "specs": "Diam 111 MM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#89",
+    "designation": "CURETTE DE SIMON",
+    "specs": "240 MM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#90",
+    "designation": "PINCE A DISSEQUER CUSHING DROITE",
+    "specs": "17.5 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#91",
+    "designation": "PINCE A DISSEQUER A/G",
+    "specs": "18 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#92",
+    "designation": "PINCE A DISSEQUER STANDARD S/G",
+    "specs": "18 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#93",
+    "designation": "PINCE A DISSEQUER A/G",
+    "specs": "20 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#94",
+    "designation": "CISEAUX MAYO COURBE",
+    "specs": "17 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#95",
+    "designation": "CISEAUX MAYO DROITE",
+    "specs": "23 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#96",
+    "designation": "CISEAUX MAYO CHIRURGICAL DROITE T/C",
+    "specs": "14 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#97",
+    "designation": "CISEAUX DE METZENBAUM COURBE",
+    "specs": "25 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#98",
+    "designation": "CISEAUX DE METZENBAUM COURBE",
+    "specs": "14 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#99",
+    "designation": "PINCE A DISSECTION GEMINI",
+    "specs": "23 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#100",
+    "designation": "PINCE HEMOSTATIQUEBENGOLEA S/G COURBE",
+    "specs": "20 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#101",
+    "designation": "PINCE KOCHER (DELICCATE) SG DROITE",
+    "specs": "14 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#102",
+    "designation": "PINCE KOCHER DT AG",
+    "specs": "20 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#103",
+    "designation": "PINCE-HEMOSTATIQUE A/G DE KOCHER DROITE",
+    "specs": "16 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#104",
+    "designation": "PINCE KOCHER PEAN COURBE",
+    "specs": "16 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#105",
+    "designation": "PINCE RANKIN KELLY CBE",
+    "specs": "16 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#106",
+    "designation": "ECARTEUR DE FARABEUF (PAIRE)",
+    "specs": "15 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#107",
+    "designation": "ECARTEUR RICHARDSON",
+    "specs": "28 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#108",
+    "designation": "PINCE MUSEUX VULSELLUM DT",
+    "specs": "6 MM 24 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#109",
+    "designation": "ECARTEUR VOLKMANN 2 DENTS MOUSSE",
+    "specs": "22 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#110",
+    "designation": "PORTE AIGUILLE MAYO HEGAR AVEC PROFIL NORMAL T/C",
+    "specs": "20 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#111",
+    "designation": "ECARTEUR BECKMANN ADSON 4x4 dents",
+    "specs": "150 MM 31 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#112",
+    "designation": "ECARTEUR BECKMANN ADSON LAMINECTOMIE",
+    "specs": "7*7 32 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#113",
+    "designation": "RUGINE WILLINGER",
+    "specs": "RUGINE WILLINGER",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#114",
+    "designation": "RUGINE DE LAMBOTTE CBE",
+    "specs": "5 MM 21 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#115",
+    "designation": "POINTE CARREE PERTHES",
+    "specs": "8 MM 26 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#116",
+    "designation": "POIGNET AMERICAINE",
+    "specs": "POIGNET AMERICAINE",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#117",
+    "designation": "CISEAUX A OS OSTEOTOME (MACEVEN)",
+    "specs": "15 MM 20 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#118",
+    "designation": "CISEAUX A OS OSTEOTOME",
+    "specs": "10 MM 20 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#119",
+    "designation": "RASPATE SEDILLOT 18,5 CM",
+    "specs": "18 MM, 18,5 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#120",
+    "designation": "LEVIER EN OS HOHMANN",
+    "specs": "4,5 MM 15 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#121",
+    "designation": "LEVIER EN OS HOHMANN",
+    "specs": "23.5CM 18 MM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#122",
+    "designation": "RTEUR DE KOCHER",
+    "specs": "60 x 20MM 23 CM",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#123",
+    "designation": "PINCE DUVAL COLLIN EN COEUR",
+    "specs": "16 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#124",
+    "designation": "FIXE CHAMP BACKHAUS",
+    "specs": "15 CM",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#125",
+    "designation": "PINCE GOUGE DE STILLE -LUER DROITE",
+    "specs": "PINCE GOUGE DE STILLE -LUER DROITE",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#126",
+    "designation": "PORTE AIGUILLE DE MAYO-HEGAR",
+    "specs": "13 CM T/C",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#127",
+    "designation": "MARTEAU GERZOG",
+    "specs": "530 GM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#128",
+    "designation": "PINCE COUPANTE DE RUSKIN-LISTON 19 CM",
+    "specs": "19 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#129",
+    "designation": "PORTE AIGUILLE DE MAYO-HEGAR",
+    "specs": "13 CM T/C",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#130",
+    "designation": "HALSTED - MOSQUITO DROIT S/G",
+    "specs": "12,5 CM",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#131",
+    "designation": "HALSTED - MOSQUITO COURBE S/G",
+    "specs": "12,5 CM",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#132",
+    "designation": "WIRE CUTTING PIERS (Coupe Broche) Soft wire/Hard wire",
+    "specs": "23 CM",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#133",
+    "designation": "CONTENEUR DE STERILISATION AUTOCLAVABLE ADAPTE AUX INSTRUMENTS : avec couvercle et système de fermeture sécurisé, filtration avec barrière microbienne continu, sans utilisation de consomables (filtres)",
+    "specs": "587 x 279 x 131 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#134",
+    "designation": "PANIER POUR CONTENEUR ADAPTE AUX INSTRUMENTS",
+    "specs": "540 x 245 x 70 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#135",
+    "designation": "Support / rack de rangement pour instruments fins et canules",
+    "specs": "Compatible avec panier ou conteneur ; longueur env. 190–300 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#136",
+    "designation": "Porte-étiquette / plaque d’identification pour conteneur de stérilisation",
+    "specs": "Compatible avec le conteneur ; réutilisable et autoclavable",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "56 Pince emporte-piece type Kerrison, coupe ascendante 90° 1 mm ; long. env. 180 mm 1 57 Pince emporte-piece typeKerrison,coupe ascendante 90° 2 mm ; long. env.180 mm 2 58 Pince emporte-piece type Kerrison, coupe ascendante 90° 3 mm ; long.env.180 mm 2 59 Pince emporte-piece type Kerrison, coupe ascendante 90° 4 mm ; long.env.180 mm 1",
+   "60 Pince emporte-piece type Kerrison, coupe ascendante 90° 5mm;long.env.180 mm 1 61 Pince emporte-piece type Kerrison, coupe ascendante 130° 2 mm ;long.env.180 mm 1 62 Pince emporte-piece typeKerrison,coupe ascendante130° 3 mm ; long.env. 180 mm 1 63 Pince emporte-piece type Kerrison, coupe ascendante 1300 4 mm ; long.env.180 mm 1",
+   "N.B : “ Les Articles doivent etre livree avec Certificat d'Enregistrement ou le cas échéant Certificat de Negativite \". \" La Societé Titulaire du Bon de Commande doit livrer les instruments avec le marquage qui lui sera communique \".",
+   "■ Lieu d'execution:Tanger ■ Delaid'exécution:20Jours ■ Dateetheurelimitederemisedesdevisdesconcurrents:22/12/2026a15H00 Lesplisdesconcurrentsdoiventetredeposesparvoieélectroniqueauportaildesmarchespublics:"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHATS 80-2026-SAD-GSTTTA.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432241/57825629"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de l’instrumentation médicotechnique/2026-12-22_80-2026-SAD-GSTTTA_432241.md",
+  "ajoute_le": "16/12/2026 21:24"
+ },
+ "432198": {
+  "id": 432198,
+  "ref": "19/2026",
+  "objet": "Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide Nationale.",
+  "acheteur": "DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "16/12/2026 16:25",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432198",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Destructeur de papier",
+    "specs": "Destructeur de papier • Détruit 10 feuilles en particules de 4 x 35 mm (DIN P-4) • Coupe croisée • Corbeille de 23 litres avec tête facile à soulever pour le vidage • Détruit aussi les agrafes, trombones, cartes de crédit et CD • Garantie du fabricant Service et maintenance: 1 an",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 an +Une caution provisoire ( voir avis d'achat)"
+   },
+   {
+    "num": "#2",
+    "designation": "FP DES CLIMATISEURS 9000 BTU",
+    "specs": "FP DES CLIMATISEURS 9000 BTU Caractéristiques et spécifications • Marque : Reconnue. • Alimentation : 220-240V. • Mode économie d’énergie : Eco. • Technologie : nouvelle génération • Efficacité énergétique : Classe A ou plus. • Gaz réfrigérant : écologique. • Ventilation multi-vitesses • Minuterie programmable • Auto-restart après coupure électrique • Filtration avancée (anti-poussière, antibactérien) • Fonctions : Climatisation, chauffage, déshumidification et ventilation. • Commande sans fil. • Réglage automatique du flux d'air, • Type de compresseur ; rotatif, • Support métallique galvanise ou socle. • 30 mètres de cuivre pour la liaison entre le compresseur et l’unité. • L’évacuation du condensât des unités intérieures doit être branchée à une conduite centrale en P.V.C 32, lié au branchement le plus proche (conduite pluviale, siphon, regards.) • Fixation de l'unité intérieure, • Garantie 1 an pièces et main d'œuvres. Les liaisons frigorifiques calorifugées en mousse de caoutchouc synthétique avec habillage en feuille d'aluminium à l'extérieure et en goulotte ou conduit pvc couleur blanc y compris accessoire de raccordement raccord et collier etc.... de dimension adaptée au passage des tubes frigorifiques calorifugées.Y compris fourniture et câblage du câble électrique.",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 an +Une caution provisoire ( voir avis d'achat)"
+   },
+   {
+    "num": "#3",
+    "designation": "Photocopieur",
+    "specs": "Photocopieur : - Photocopieur numérique multifonction laser monochrome A3/A4 ; - Vitesse minimale : 22 pages/minute ; - Impression, copie et numérisation couleur ; - Chargeur automatique de documents recto verso ; - Numérisation recto verso automatique ; - Capacité papier extensible à 1 350 feuilles minimum ; - Connexion USB et Ethernet ; - Consommables : 2 toner supplémentaire original fourni, en plus de celui livré avec le photocopieur ; - Garantie minimale de 12 mois.",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "12 mois +Une caution provisoire ( voir avis d'achat)"
+   }
+  ],
+  "conditions": [
+   "No Designation Caracteristiques ct specifications 910 Prix unitaire IT Montant HT Destructeurde Destructeurdepapier papier Detrui 10feulles en paticules de4x35mm(DIN P.4） Coupe croisee",
+   "Garante du fabricant Service et maintenance:1an FPDES CLIMATISEU FPDESCLIMATISEURS9OOOBTU Caractenistiques elspeaficatons",
+   "RS9000BTU .Marque:Reconnue.",
+   "Lesllaisonsfigonfquescalonfugeesenmousse de caoutchoucsyntheuque avechabillage enfeulle Garante 1an pieces etmain dceuvres.",
+   "Garantieminimale de 12mois.",
+   "Date etheurelimites der6ception des devis des concurrents:21/12/202812h:00mln Les plis des concuments sont deposhs ar voie lectroniqgue dans le portalldes marches publlcs accessible adressewwwmarchespubies govma ScanneavecCamScanner HOYAUME DU MANOO-ENTRAIDE NATIONALE KINGDOMOFMORIOCCO.NATIONALMUTUALAID"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat 19-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432198/57817514"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-21_19-2026_432198.md",
+  "ajoute_le": "16/12/2026 21:25"
+ },
+ "432194": {
+  "id": 432194,
+  "ref": "CFPKhenifra-33/2026",
+  "objet": "Acquisition des équipements informatiques pour l’établissement de formation professionnelle ISTA Khénifra du Complexe de la Formation Professionnelle Khénifra relevant de la Direction Régionale Béni Mellal Khénifra",
+  "acheteur": "OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA",
+  "lieu": "KHENIFRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "16/12/2026 18:38",
+  "date_limite": "19/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/432194",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "ORDINATEUR DE BUREAU :",
+    "specs": "• Processeur Intel® Core™ i7-14700 (jusqu’à 5.4 GHz avec Intel® Turbo Boost Technology, 33 MB L3 cache, 20 cœurs, 28 threads) • Mémoire vive (RAM) : 32 GB DDR5-5600 MT/s • Disque dur 512 GO PCIe® NVMe™ M.2 SSD • Carte graphique : NVIDIA GeForce RTX 3050 (8 Go GDDR6) ou NVIDIA T400 (4 Go) • Ercan 21 pouces, FHD AVEC ports VGA, HDMI et display Port de la même marque que le pc. • Audio : Realtek ALC3867 codec, prise audio universelle CTIA, sortie audio arrière 3,5 mm, multi-streaming • Clavier filaire 125 USB, Français (AZERTY) • Connecteurs (avant): 2 USB-A 10 Gbps, 3 USB-A 5 Gbps, 1 USB-C, • Connecteurs (arrière) : 2 USB 2.0 Type-A, 1 HDMI, 1 DisplayPort, 1 VGA, 1 RJ-45, alimentation, 1 port série, line-in, line-out (configuration Intel Core 14e génération). • Souris filaire 125 USB • Adaptateur secteur externe 180 W, rendement jusqu’à 90 %, PFC actif • Windows 11 Professional 64 bits préinstallé • Unité centrale, écran, souris et clavier sont de même couleur et même marque",
+    "Unité de mesure": "UN",
+    "Quantité": "13",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "PC BUREAU ALL-IN-ONE",
+    "specs": "• Écran 23.8″ Full HD 100Hz – 100% sRGB • Processeur Intel Core i5-13420H (8 cœurs / 12 threads) • 16 Go RAM DDR5 haute performance • SSD NVMe 512 Go PCIe 4.0 ultra rapide • Webcam Full HD 1080p intégrée • Wi-Fi 6 + Bluetooth 5.4 + Ethernet Gigabit • Clavier + souris sans fil inclus • Design compact tout-en-un pour bureau professionnel • Windows 11 Professional 64 bits préinstallé.",
+    "Unité de mesure": "UN",
+    "Quantité": "13",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "IMPRIMANTE MULTIFONCTION LASER A3 MONOCHROME",
+    "specs": "• Imprimante A3, Imprimante laser monochrome, Multifonction LASER • Fonctions : Impression, copie et numérisation • Impression recto/verso automatique • Vitesse d'impression : 22 pages par minute • Mémoire : 512 Mo • Résolution d'impression :600 × 600 ppp (norme ISO) • Connectivité USB 2.0 (périphérique) x 1 • Volume mensuel 5 000 pages par mois * Fournie avec une cartouche de toner initiale, câble USB et accessoires nécessaires.",
+    "Unité de mesure": "UN",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Vidéoprojecteur (Data Show)",
+    "specs": "Luminosité ≥ 4000 Lumens – Résolution Full HD ou WXGA – Connectivité HDMI/VGA/USB – Technologie LCD ou DLP Accessoires: -Support plafond pour vidéoprojecteur -Câble HDMI: Longueur 10 à 15 mètres -Multiprise électrique: Multiprise avec protection surtension * Pose et mise en service inclus",
+    "Unité de mesure": "UN",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "I e Directeur de (omplexe deFormation ProfessionnelleKhenifra de I'Office de la Formation Professionnelle et de alicationdesdispositionsdeI'article91dudecretn2-22-431relatif auxmarchespublics.",
+   "LASERA3 ·Resolution d'impression:600×600ppp(normeISO) MONOCHROME: .Connectivite USB 2.0 (peripherique)x1 .Volume mensuel5000pagesparmois *Fournie avec une cartouche de toner initiale, cable USB et",
+   "Lieu d'execution:KHENIFRA Delaid'executiondeJaprestation:20Jours Date etheurelirnites dereception desdevis desconcurrents:19/12/2026a10:00 Conditionsparticulieres:",
+   "Fiches techniques ou Catalogues des PC et imprimantes doivent etre.envoyees par courrielaI'adresseMOHAMED.ATTOU@ofppt.maavant ladatelimitederemise des devis. A defaut, I'offre sera rejetee.",
+   "Les plis des concurrents sont deposes par voie electronique dans le portail des marches publies accessiblea l'adressewww.marchespublics.goy.ma Mohamed ATTOU MOOOFPPT CFPKhenifra DirecteurP!"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 33_2026 équipement informatique.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/432194/57824915"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-19_CFPKhenifra-33-2026_432194.md",
+  "ajoute_le": "16/12/2026 21:25"
+ },
+ "431964": {
+  "id": 431964,
+  "ref": "29/2025/SMBC/CD",
+  "objet": "INSTALLATION ET ENTRETIEN DES LOGICIELS DE MATÉRIELS INFORMATIQUES POUR LES BUREAUX ET LES ANNEXES DE SERVICES DE LA COMMUNE DE DAKHLA",
+  "acheteur": "Commune urbaine de ED-DAKHLA",
+  "lieu": "DAKHLA",
+  "categorie": "Services",
+  "nature": "Entretien et maintenance de logiciels et de progiciels",
+  "mise_en_ligne": "16/12/2026 13:53",
+  "date_limite": "18/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431964",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Installation Logiciel de sécurité Kaspersky Small Office Security | 20 Postes / 2 Serveurs Logiciel original avec DVD",
+    "specs": "Installation Logiciel de sécurité Kaspersky Small Office Security | 20 Postes / 2 Serveurs Logiciel original avec DVD",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Installation Microsoft Windows 11 Professionnel 64 bits Français (Licence originale + DVD)",
+    "specs": "Installation Microsoft Windows 11 Professionnel 64 bits Français (Licence originale + DVD)",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Installation Microsoft Office PRO 64BITS – Français Avec DVD original",
+    "specs": "Installation Microsoft Office PRO 64BITS – Français Avec DVD original",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Réparation et Maintenance de matériels informatiques (soufflage, dépoussiérage, résoudre des pannes)",
+    "specs": "Réparation et Maintenance de matériels informatiques (soufflage, dépoussiérage, résoudre des pannes)",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "INSTALLATIONETENTRETIENDESLOGICIELSDEMATERIELS INFORMATIQUESPOURLESBUREAUXETLESANNEXESDESERVICESDELA COMMUNEDEDAKHLA.",
+   "Installation Logiciel de securiteKaspersky Small Office Security |20Postes/2ServeursLogicieloriginalavecDVD U 50 InstallationMicrosoftWindows11Professionnel 64bitsFrancais 2 (Licenceoriginale+DvD) U 50",
+   "Installation MicrosoftOfficePRO 64BITS-FrancaisAvecDVD 3 original U 50 Reparation et Maintenance de materiels informatiques (soufflage,depoussierage,resoudre des pannes) F 01",
+   "Lieu d'execution:COMMUNEDEDAKHLA Delai d'execution:2jours.",
+   "Date etheure limites de reception des devis desconcurrents:le 18/12/2026a 14H00MN.",
+   "Lesplis contenant les devis peuvent,egalement.etre deposes sur le bureau d'ordre de la commune etaussipeuvent etre deposesparvoie electronique dans leportail des marches publics accessible a I'adresse:www.marchespublics.gov.ma Une cautionbancairelibre d’unmontant de9500.00DHSest exigee et devka",
+   "deposee au service desmarchespublics de la commune avant la date douvertur plis des concurrents. 16DEC2026 ammule Dakhla Qe LEDIRECTEUR GENERAI"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D ACHAT 29 2026 CD SMBC.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/431964/57803909"
+   }
+  ],
+  "fiche": "offres/Services/Entretien et maintenance de logiciels et de progiciels/2026-12-18_29-2025-SMBC-CD_431964.md",
+  "ajoute_le": "16/12/2026 21:25"
+ },
+ "431960": {
+  "id": 431960,
+  "ref": "30-2026",
+  "objet": "Achat et Fournitures de matériel et de mobilier de bureau pour CT Takouchte province Essaouira",
+  "acheteur": "Commune rurale de TAKOUCHTE",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "16/12/2026 13:51",
+  "date_limite": "18/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431960",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Bureau de direction : Dimensions : 1800 × 800 × 750 mm, composé d’un plateau principal, d’un meuble de retour latéral avec espace de rangement fermé et d’un caisson mobile équipé de 3 tiroirs. Fabrication en panneaux MDF haute densité, avec revêtement mélaminé résistant aux rayures et à l’usure, chants PVC et finitions soignées. Comprenant tous les accessoires nécessaires à son montage et à son utilisation.",
+    "specs": "Bureau de direction : Dimensions : 1800 × 800 × 750 mm, composé d’un plateau principal, d’un meuble de retour latéral avec espace de rangement fermé et d’un caisson mobile équipé de 3 tiroirs. Fabrication en panneaux MDF haute densité, avec revêtement mélaminé résistant aux rayures et à l’usure, chants PVC et finitions soignées. Comprenant tous les accessoires nécessaires à son montage et à son utilisation.",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "en application de l'article 37, paragraphe 2 du décret 2,-22-431: Les soumissionnaires sont tenus de présenter un dossier technique composé de le prospectus, catalogues dans un plis distinct; soit déposer au bureau d’ordre de la commune Takouchte, au p"
+   },
+   {
+    "num": "#2",
+    "designation": "Fauteuil President en tissu avec accoudoirs et sur roulette",
+    "specs": "Fauteuil President en tissu avec accoudoirs et sur roulette",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "en application de l'article 37, paragraphe 2 du décret 2,-22-431: Les soumissionnaires sont tenus de présenter un dossier technique composé de le prospectus, catalogues dans un plis distinct; soit déposer au bureau d’ordre de la commune Takouchte, au p"
+   },
+   {
+    "num": "#3",
+    "designation": "Fauteuil visiteur en tissu avec accoudoirs et sur luge",
+    "specs": "Fauteuil visiteur en tissu avec accoudoirs et sur luge",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "en application de l'article 37, paragraphe 2 du décret 2,-22-431: Les soumissionnaires sont tenus de présenter un dossier technique composé de le prospectus, catalogues dans un plis distinct; soit déposer au bureau d’ordre de la commune Takouchte, au p"
+   },
+   {
+    "num": "#4",
+    "designation": "classeur avec 4 tiroirs format administratif a 4 1310x420*625mm",
+    "specs": "classeur avec 4 tiroirs format administratif a 4 1310x420*625mm",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "en application de l'article 37, paragraphe 2 du décret 2,-22-431: Les soumissionnaires sont tenus de présenter un dossier technique composé de le prospectus, catalogues dans un plis distinct; soit déposer au bureau d’ordre de la commune Takouchte, au p"
+   },
+   {
+    "num": "#5",
+    "designation": "Armoire de rangement à trois portes. Caractéristiques et spécifications : Armoire de dimensions 2000 × 2000 × 450 mm (H × L × P), fabriquée en panneaux MDF haute densité de 18 mm d'épaisseur, avec revêtement mélaminé, chants PVC de 2 mm et panneau arrière de 8 mm. Équipée de quatre niveaux de rangement avec un espacement de 400 mm, de trois portes battantes avec poignées et serrures individuelles à clé. Finition soignée.",
+    "specs": "Armoire de rangement à trois portes. Caractéristiques et spécifications : Armoire de dimensions 2000 × 2000 × 450 mm (H × L × P), fabriquée en panneaux MDF haute densité de 18 mm d'épaisseur, avec revêtement mélaminé, chants PVC de 2 mm et panneau arrière de 8 mm. Équipée de quatre niveaux de rangement avec un espacement de 400 mm, de trois portes battantes avec poignées et serrures individuelles à clé. Finition soignée.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "en application de l'article 37, paragraphe 2 du décret 2,-22-431: Les soumissionnaires sont tenus de présenter un dossier technique composé de le prospectus, catalogues dans un plis distinct; soit déposer au bureau d’ordre de la commune Takouchte, au p"
+   }
+  ],
+  "conditions": [
+   "PRIX DESIGNATION U QTE Taux Garanties exigees Bureau de direction:Dimensions:18oox8o0×750 mm,composé d'unplateau principal,d’unmeublederetourlateralavec espace de rangementfermeet d'uncaissonmobileéquipede3tiroirs.",
+   "et a sonutilisation. presenterun dossier technique 2 FauteuilPresidententissuavecaccoudoirsetsurroulette compose deleprospectus, 3 Fauteuil visiteurentissu avec accoudoirs et surluge U 2 20% catalogues dans un plis distinct;",
+   "n 3 20% date d'ouverture des plis ou remis Armoire de rangement a trois portes. seance tenante au president dela Caracteristiquesetspecifications: commission;soit envoyeparEmail Armoire de dimensions 2000 x 2000×450 mm(H ×Lx P), aladresse",
+   "de 8mm.Equipee dequatreniveaux derangement avec un des pieces serrures individuellesa cle.Finition soignée. espacement de4oomm,detroisportesbattantes avecpoigneeset Lieud'execution:SiegedelaCommuneTakouchteProvinced'Essaouira Delaid'execution:30jour",
+   "Lesplis des concurrents sont deposessoit:"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 30-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/431960/57803772"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-18_30-2026_431960.md",
+  "ajoute_le": "16/12/2026 21:25"
+ },
+ "431940": {
+  "id": 431940,
+  "ref": "72/FSR/2026",
+  "objet": "Achat de matériel informatique dans le cadre du programme Al Khawarizmi pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.",
+  "acheteur": "FACULTE DES SCIENCES- RABAT",
+  "lieu": "RABAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "16/12/2026 13:41",
+  "date_limite": "18/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431940",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "PC portable",
+    "specs": "PC Portable : 14 pouces, équipé de la puce M5 ou similaire, avec processeur CPU 10 cœurs et GPU 10 cœurs, mémoire RAM unifiée de 16 Go et stockage SSD de 1 To. Écran Liquid Retina XDR de 14,2 pouces avec résolution de 3 024 × 1 964 pixels et technologie ProMotion jusqu’à 120 Hz. Doté de 3 ports Thunderbolt 4, d’un port HDMI, d’un lecteur de carte SDXC, d’une connexion MagSafe 3, du Wi-Fi, du Bluetooth, d’une caméra 12 MP Center Stage et du Touch ID. Autonomie pouvant atteindre 24 heures en lecture vidéo, poids d’environ 1,55 kg. Ordinateur haut de gamme, puissant et performant, idéal pour la programmation, le développement informatique, le montage vidéo, le graphisme et une utilisation professionnelle intensive.",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delai d'execution:05(Cinq)jours apresI'attributiondubon decommande.",
+   "Date etheurelimitesdereception des devisdes concurrents: 18DEC.2026 14 H1oO Lesplis desconcurrentssontdeposesparvoieelectronique dansleportaildesmarchespublics accessiblea 'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "72FSR2026_Avis d'achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/431940/57801659"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-18_72-FSR-2026_431940.md",
+  "ajoute_le": "16/12/2026 21:25"
+ },
+ "431887": {
+  "id": 431887,
+  "ref": "23/2026",
+  "objet": "ACHAT DE MATERIEL D’ENTRETIEN",
+  "acheteur": "Commune de AGHBALOU",
+  "lieu": "MIDELT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel d’éclairage public",
+  "mise_en_ligne": "16/12/2026 13:05",
+  "date_limite": "18/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431887",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Luminaire éclairage public LED",
+    "specs": "Projecteur LED de puissance 150 W, fabriqué en aluminium et polycarbonate (PC), équipé d’une source lumineuse de technologie LED 2835 SMD, avec un angle de diffusion de 70 × 150°. Fonctionnant sous une tension de 220–240 V et une fréquence de 50/60 Hz, il offre un indice de rendu des couleurs RA 70 minimum, un flux lumineux de 15 000 lumens minimum et une température de couleur blanc froid de 6500 K. Il présente une durée de vie de 30 000 heures minimum, un indice de protection IP66, une garantie de 2 ans et des dimensions de 462 mm de longueur et 141 mm de largeur.",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#2",
+    "designation": "Horloge",
+    "specs": "Horloge programmable journalière analogique 24h, électromécanique, permettant la programmation automatique de la mise en marche et de l’arrêt d’un appareil électrique sur un cycle de 24 heures. Un canal de programmation, réserve de marche de 200 heures, tension d’alimentation 230 V AC, intensité nominale 16 A, raccordement par bornes à vis, montage modulaire sur rail DIN. Dimensions approximatives : 65 × 90 × 54 mm. Prévoir l’utilisation d’un contacteur modulaire pour augmenter la durée de vie des contacts. Marque : HAGER ou similaire.",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   },
+   {
+    "num": "#3",
+    "designation": "Plaque de LED",
+    "specs": "Plaque LED COB de forme carrée, de dimensions 40 × 40 mm, avec surface électroluminescente jaune, support métallique assurant la dissipation thermique et deux bornes de raccordement (+ et −), destinée au remplacement des plaques LED des projecteurs d'éclairage, d'une puissance nominale.",
+    "Unité de mesure": "U",
+    "Quantité": "85",
+    "TVA (%)": "20",
+    "Garanties exigées": "/"
+   }
+  ],
+  "conditions": [
+   "des contacts.Marque:HAGER ou similaire.",
+   "DELAID'EXECUTION:7JOURSAPRESNOTIFICATIONDEL'ENGAGEMENTDUBC N.B:",
+   "OBLIGATOIRE,ATITREDEGARANTIEJUSQU'ARECEPTIONDESPRESTATIONSOBJET DEL'AVISETAPRESVERIFICATIONDELEURCONFORMITEENQUALITEETEN QUANTITE,AINSIQU'AURESPECTDUDELAID'EXECUTION FIXE.ELLE DOITETRE ENVOYEEPARL'EMAILSUIVANT:meoualla6p@gmail.comAVANTL'ATTRIBUTIONDU",
+   "DELAIDE48HEURESOUVRABLES.LEDEFAUTD'ENVOIDECETTEPIECECONSTITUE UNMOTIFD'ECARTEMENTOUDEREFUS."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS 1.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/431887/57797195"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel d’éclairage public/2026-12-18_23-2026_431887.md",
+  "ajoute_le": "16/12/2026 21:26"
+ },
+ "431633": {
+  "id": 431633,
+  "ref": "21/2026/C.S",
+  "objet": "ACHAT DE PETIT MATERIEL",
+  "acheteur": "COLLECTIVITE TERRITORIALE SELOUANE",
+  "lieu": "NADOR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "16/12/2026 13:04",
+  "date_limite": "18/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431633",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Scisaille à gazon",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Scie courbée",
+    "specs": "1 ER CHOIX",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Balais industriel",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Fils d’attache",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "KG",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "sappes avec manche",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "pioche avec manche",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "TUBE GORGE GRIS DIAMETRE Ø 50",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "M",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "TUBE GORGE DIAMETRE Ø 63",
+    "specs": "1ER CHOIX",
+    "Unité de mesure": "M",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Caracteristiques et UNITE QTE Garanties N° Designation specifications exigees 1er choix U 10 1 Scisailleagazon",
+   "Lieu d'execution:Siege de la Commune Selouane;Bd Mohamed V,Selouane.",
+   "Date etheure limites de reception desDevis des concurents: 18/12/2026a14h00mn Delai dexecutionou date de livraison de la prestation: 07 (SEPT) jours Les plis des concurents sont deposés par voie électronique dans le portail des marches publics accessible a I'adresse ww.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "21.2026.c.s.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/431633/57797157"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-18_21-2026-C-S_431633.md",
+  "ajoute_le": "16/12/2026 21:26"
+ },
+ "431631": {
+  "id": 431631,
+  "ref": "HER/26/2026",
+  "objet": "ACHAT DE FOURNITURE POUR ATELIER D'ORTHOPEDIE",
+  "acheteur": "GSTRSK - HOPITAL D'ENFANTS",
+  "lieu": "RABAT",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de l’instrumentation médicotechnique",
+  "mise_en_ligne": "16/12/2026 13:41",
+  "date_limite": "18/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431631",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "PLATRE DE MOULAGE EN POUDRE TRES FIN",
+    "specs": "PLATRE DE MOULAGE EN POUDRE TRES FIN",
+    "Unité de mesure": "KILOGRAMME",
+    "Quantité": "1200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "SANGLE VELCRO LARGEUR 40",
+    "specs": "SANGLE VELCRO LARGEUR 40",
+    "Unité de mesure": "UNITE",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "COLLE NEOPRENE 5 LITRES",
+    "specs": "COLLE NEOPRENE 5 LITRES",
+    "Unité de mesure": "BIDON DE 5 LITRES",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "POLYETHYLENE COULEUR CHAIR DE 4 MM",
+    "specs": "POLYETHYLENE COULEUR CHAIR DE 4 MM",
+    "Unité de mesure": "PLAQUE DE 1M*2M",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'exécution : HOPITAL DENFANT RABAT",
+   "Délai d'exécution : l0 Jours",
+   "Date et heure limites de réception des deüs : t}ltZ/2026 ,lgfl DELAI D'EXECUTION EST FD(E A IO JOURS , CE DELAI COMMENCERA LE LENDEMAIN DE LA DATE DE NOTtrICATION DU BC PAR LE PRESTATAIRE.",
+   "EN CAS DE RETARD D'EXECUTION,UNE PENALITE DE RETARD SERA APPLIQUEE AU TAUX DE I/IOOO (UN POUR MILLE )DU MONTANT DU BON DE COMMANDE POUR CHAQUE JOUR DE RETARD SANS DEPASSER 8% DU MONTANT GLOBAL DU BON DE COMMANDE.",
+   "Les plis des concurents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics. gov.ma iuÀ '):)"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS26.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/431631/57770094"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de l’instrumentation médicotechnique/2026-12-18_HER-26-2026_431631.md",
+  "ajoute_le": "16/12/2026 21:26"
  }
 }

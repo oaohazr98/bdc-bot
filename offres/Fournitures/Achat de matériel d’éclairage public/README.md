@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 068-2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-18_068-2026_431663.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 18/12/2026 12:10 | 09/2026/O.G | [Achat de matériel d'entretien d'éclairage public au profil de la Commune Ouled Gouaouch](2026-12-18_09-2026-O-G_431808.md) | commune OULAD GOUAOUCH | KHOURIBGA |
 | 18/12/2026 12:30 | 19/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC POUR LA COMMUNE ZAOUIT BEN HMIDA PROVINCE ESSAOUIRA](2026-12-18_19-2026_431592.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
+| 18/12/2026 14:00 | 23/2026 | [ACHAT DE MATERIEL D’ENTRETIEN](2026-12-18_23-2026_431887.md) | Commune de AGHBALOU | MIDELT |
 | 18/12/2026 14:50 | 20/ZSBH/2026 | [Achat de luminaires de matériels électriques pour éclairage public a la commune Zaouiat Sidi Benhamdoune province Berrec](2026-12-18_20-ZSBH-2026_431725.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
 | 18/12/2026 15:00 | 25/2026 | [Achat de Matériel Electrique pour Entretien du Réseau d’Eclairage Public au profit de la commune de Safi, Province de Sa](2026-12-18_25-2026_432010.md) | Commune urbaine de SAFI | SAFI |
 | 18/12/2026 16:00 | 43/Ask/2026 | [prestation Fourniture et livraison de lampadaires solaires pour l'éclairage public au niveau des douars : Askaouen, Ifri](2026-12-18_43-Ask-2026_432115.md) | C.T. D' ASKAOUEN | TAROUDANNT |

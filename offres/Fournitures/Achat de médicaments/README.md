@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 19:50 | 62/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-16_62-2026_430786.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 | 17/12/2026 12:00 | 50/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-17_50-2026_430373.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 17/12/2026 13:00 | 58/2026/DPLA | [Achat de médicamentS pour le soin des détenus malade au profit de prison d’Assilah](2026-12-17_58-2026-DPLA_431116.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
@@ -29,10 +28,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (55)
+## Clôturés (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 19:50 | 62/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-16_62-2026_430786.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 16/12/2026 17:35 | 41/2026/ITAT/BA | [Achat de produit pharmaceutique](2026-12-16_41-2026-ITAT-BA_430727.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 15:50 | 75/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -2- DU CHP HASSAN II -- BOUARFA.](2026-12-16_75-2026_430553.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 16/12/2026 15:45 | 74/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -1- DU CHP HASSAN II -- BOUARFA.](2026-12-16_74-2026_430546.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |

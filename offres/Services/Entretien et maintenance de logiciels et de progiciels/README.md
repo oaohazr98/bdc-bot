@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 17/12/2026 11:00 | 38/2026/DRANEF-DT | [Entretien et réparation du matériel informatique et mise à jour des logiciels au profit de la Direction Régionale de l’A](2026-12-17_38-2026-DRANEF-DT_430274.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 18/12/2026 14:00 | 43/2026 | [ENTRETIEN ET MAINTENANCE DE LOGICIELS ET DE PROGICIELS AU PROFIT DE LA COMMUNE DE ZAGORA.](2026-12-18_43-2026_431698.md) | Commune urbaine de ZAGORA | ZAGORA |
 | 18/12/2026 14:00 | 28/2026 | [Entretien du matériels informatique et logiciels](2026-12-18_28-2026_431944.md) | Commune rurale de BNI QUOLLA | OUEZZANE |
+| 18/12/2026 14:00 | 29/2025/SMBC/CD | [INSTALLATION ET ENTRETIEN DES LOGICIELS DE MATÉRIELS INFORMATIQUES POUR LES BUREAUX ET LES ANNEXES DE SERVICES DE LA COM](2026-12-18_29-2025-SMBC-CD_431964.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
 | 18/12/2026 16:00 | 164/2026/IAV | [Prestations d’impression au profit de l’Institut Agronomique et Vétérinaire Hassan II.](2026-12-18_164-2026-IAV_431922.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 11:00 | 29/2026 | [CONCEPTION, DEVELOPPEMENT, HEBERGEMENT ET MISE EN LIGNE DU PORTAIL WEB OFFICIEL DE LA COMMUNE DE TASSOULTANTE.](2026-12-21_29-2026_432065.md) | Commune TASSOULTANTE | MAROC, MARRAKECH |
 | 21/12/2026 12:00 | 37/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-21_37-2026_431409.md) | Commune urbaine de MEKNES | MEKNES |

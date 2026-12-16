@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (93)
+## ⏳ En cours (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:35 | 93/FNC/2026 | [Achat d'un scanner professionnel A3 au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_93-FNC-2026_431847.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 13:05 | 17/2026 | [Achat de mobilier de bureau au profit de la commune d’Ait yaazem.](2026-12-18_17-2026_431882.md) | Commune rurale de AIT YAAZEM | EL-HAJEB |
 | 18/12/2026 14:00 | 88/2026CUZ | [ACQUISITION DE MATERIEL ET MOBILIER DE BUREAU.](2026-12-18_88-2026CUZ_430201.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
+| 18/12/2026 14:00 | 30-2026 | [Achat et Fournitures de matériel et de mobilier de bureau pour CT Takouchte province Essaouira](2026-12-18_30-2026_431960.md) | Commune rurale de TAKOUCHTE | ESSAOUIRA |
 | 18/12/2026 14:30 | 43-2026 | [D’achat matériel et mobilier de bureau](2026-12-18_43-2026_431983.md) | Commune RAS EL AIN | YOUSSOUFIA |
 | 18/12/2026 15:00 | 41/Ask/2026 | [Equipements de dar diafa au centre de la commune Askaouen.](2026-12-18_41-Ask-2026_431927.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 18/12/2026 15:00 | 21/12/FNC/2026 | [Achat de matériel et mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_21-12-FNC-2026_432039.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -94,6 +95,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 57-2026-CNSSDRO | [Achat de pots en porcelaine ou équivalents pour plantes naturelles pour la Direction Régionale de l’Orient, Oujda, Chouh](2026-12-21_57-2026-CNSSDRO_431420.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD, BERKANE |
 | 21/12/2026 11:00 | 25/2026 | [Achat de matériel et mobilier de bureau](2026-12-21_25-2026_431965.md) | Commune rurale de TIZTOUTINE | NADOR |
 | 21/12/2026 12:00 | 38/2026 | [Achat du mobilier de bureau pour de la commune de Meknes](2026-12-21_38-2026_431479.md) | Commune urbaine de MEKNES | MEKNES |
+| 21/12/2026 12:00 | 19/2026 | [Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide N](2026-12-21_19-2026_432198.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 21/12/2026 13:00 | 43/2026/cl | [Achat de mobilier de bureau](2026-12-21_43-2026-cl_432013.md) | Commune urbaine de LARACHE | LARACHE |
 | 22/12/2026 08:00 | 21/12/FOC/26 | [Achat de mobilier du bureau pour la FLASH AM](2026-12-22_21-12-FOC-26_431601.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 22/12/2026 12:00 | 26/2026CNSSDRANFA | [Acquisition de repose-pieds ergonomiques, au profit de la Direction Régionale CNSS ANFA et les agences qui lui sont ratt](2026-12-22_26-2026CNSSDRANFA_432116.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |

@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 19:30 | 56/2026/DPJSK | [ACQUISITION DE MATERIEL DIDACTIQUE ET AUDIOVISUEL (TELEVISEURS) DESTINE AUX FORMATIONS ORGANISEES AU PROFIT DES MAISONS ](2026-12-16_56-2026-DPJSK_430781.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
-| 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
-| 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
-| 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 17/12/2026 09:45 | 27/12/FNC/2026 | [Acquisition de Matériel Audiovisuel pour le Département de Biologie de la Faculté des Sciences D’El Jadida.](2026-12-17_27-12-FNC-2026_430565.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 17/12/2026 10:00 | 75/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-17_75-I2S-2026_430301.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 17/12/2026 10:00 | 105/FSSM/2026 | [Achat de matériel audiovisuel au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-17_105-FSSM-2026_430020.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -38,10 +34,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 
-## Clôturés (109)
+## Clôturés (113)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
+| 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
+| 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 16/12/2026 19:30 | 56/2026/DPJSK | [ACQUISITION DE MATERIEL DIDACTIQUE ET AUDIOVISUEL (TELEVISEURS) DESTINE AUX FORMATIONS ORGANISEES AU PROFIT DES MAISONS ](2026-12-16_56-2026-DPJSK_430781.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
 | 16/12/2026 19:00 | 24/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-16_24-2026_430762.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 19:00 | 14/2026 | [Achat du matériel audio-visuel pour les maisons des jeunes (NAHDA-ELKECHRIENE- ZOUMI- ASJEN- MOKRISSAT- -MASMOUDA) relev](2026-12-16_14-2026_430760.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
 | 16/12/2026 18:30 | 52/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_52-2026_430750.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
@@ -138,7 +138,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 20:00 | 37/2026 | [Achat des smartphones pour la délégation des Pêches maritimes de m'diq](2026-12-11_37-2026_426635.md) | DELEGATION DES PECHES MARITIMES DE M'DIQ | MDIQ-FNIDEQ |
 | 11/12/2026 17:45 | 10/2026 | [Achat des enceintes audio Bluetooth portables pour le Complexe intégré de l’artisanat de Nador](2026-12-11_10-2026_426600.md) | Directeur de l'Artisanat de Nador | NADOR |
 | 11/12/2026 17:00 | 5/12/FNC/2026 | [Achat microphones pour l'ENCG Agadir](2026-12-11_5-12-FNC-2026_426465.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
-| 11/12/2026 16:15 | 58/2026 | [Objet de la prestation pour Achat de matériel didactique, pédagogique et audio-visuel pour la direction régionale du min](2026-12-11_58-2026_426358.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
-| 11/12/2026 16:05 | 37/2026/KH | [Devis estimatif d'installation Système audio visuel de la Salles de Réunion de la Direction Provinciale de l'Equipement ](2026-12-11_37-2026-KH_426293.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 11/12/2026 15:45 | 67/ONSSA/DRFM/2026 | [Achat de Matériel Audiovisuel destiné à la Direction régionale de l’ONSSA de Fès-Meknès.](2026-12-11_67-ONSSA-DRFM-2026_426364.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
-| 11/12/2026 15:00 | 36/2026 | [Fourniture et installation des caméras et accessoires de surveillance au siège de la commune de Ghassat](2026-12-11_36-2026_426075.md) | Commune rurale de GHASSATE | OUARZAZATE |

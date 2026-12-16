@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 20:00 | 79/2026 | [location de moyens de transport avec main-d'oeuvre nécessaire pour assurer : Le ramassage, le chargement, le transport e](2026-12-16_79-2026_430791.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 17/12/2026 10:00 | 73/2026 | [frais de transport de divers matériels (la mise en œuvre de ces prestations est liée aux demandes et aux besoins de l'ad](2026-12-17_73-2026_430852.md) | CITE UNIVERSITAIRE BENI MELLAL | MAROC, BENI MELLAL |
 | 17/12/2026 14:00 | 57/2026 | [TRANSPORT DE FOURNITURES, MOBILIERS ET MATERIELS POUR LES ECOLES PRIMAIRES ET LES LYCEES COLLEGIAUX RELEVANT DE LA DIREC](2026-12-17_57-2026_431235.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 17/12/2026 14:30 | 58/2026 | [TRANSPORT DE FOURNITURES, MOBILIERS ET MATERIELS POUR LES LES LYCEES QUALIFIANT RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-17_58-2026_431289.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
@@ -15,10 +14,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 78/FONC/2026/ESEFK | [Achat de billet d'avion pour deux personnes parcours Laâyoune → Casablanca → Laâyoune.](2026-12-18_78-FONC-2026-ESEFK_432054.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
 | 18/12/2026 15:00 | 16-12/2026 | [Achat de billet d’avion](2026-12-18_16-12-2026_431946.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 
-## Clôturés (19)
+## Clôturés (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 20:00 | 79/2026 | [location de moyens de transport avec main-d'oeuvre nécessaire pour assurer : Le ramassage, le chargement, le transport e](2026-12-16_79-2026_430791.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 16/12/2026 16:00 | 6/FNC/2026 | [Acquisition de billet d'avion.](2026-12-16_6-FNC-2026_430528.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 16/12/2026 15:00 | 13/2026/SGCLCASA | [Transport et de traitement des déchets reliquats des produits pétroliers après analyse (RPP)](2026-12-16_13-2026-SGCLCASA_430275.md) | DIRECTION DES AFFAIRES JURIDIQUES DU CONTROLE ET DE LA PREVENTION DES RISQUES | TANGER-ASSILAH, MEKNES, CASABLANCA |
 | 15/12/2026 11:00 | 101/2026/CRRATNG | [Prestation de transport de matériels agricoles](2026-12-15_101-2026-CRRATNG_427773.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | LARACHE |
