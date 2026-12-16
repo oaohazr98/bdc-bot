@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,6 +34,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 30/2026 | [Achat de buses pour centre de la commune Dar chaoui](2026-12-18_30-2026_432004.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 18/12/2026 15:00 | 27/2026 | [ACHAT DE CIMENT](2026-12-18_27-2026_431973.md) | Commune rurale de TIZTOUTINE | NADOR |
 | 18/12/2026 16:00 | 28/2026 | [Achat de produits bruts des carrières](2026-12-18_28-2026_431981.md) | Commune rurale de TIZTOUTINE | NADOR |
+| 18/12/2026 17:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-18_24-2026_431958.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
+| 18/12/2026 17:30 | 19/2026 | [ACHAT DE CIMENT.](2026-12-18_19-2026_432227.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 74/2026 | [Achat de matériel de construction](2026-12-19_74-2026_430925.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |

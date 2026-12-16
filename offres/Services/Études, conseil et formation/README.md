@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (84)
+## ⏳ En cours (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -52,10 +52,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 26/2026/BP | [ETUDES TECHNIQUES DES TRAVAUX DE CONSTRUCTION DES LIAISONS ROUTIERS RELIANT DOUAR OULED NACER AU DOUAR TACHGAGATE ET DOU](2026-12-18_26-2026-BP_431770.md) | PROVINCE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 18/12/2026 12:00 | 35/2026 | [SUIVI DES TRAVAUX DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE NATIONALE N° 1 AU DOUAR AIT SI SAID SUR UN LINEAIRE DE 90](2026-12-18_35-2026_431724.md) | Commune urbaine de TALMEST | ESSAOUIRA |
 | 18/12/2026 12:00 | 53/2026 | [CONTROLE ET SUIVI DES TRAVAUX DE MISE A NIVEAU URBAINE DU CENTRE DE LA COMMUNE ZAOUIAT SAISS.](2026-12-18_53-2026_431566.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
+| 18/12/2026 12:00 | 59-2026 | [ETUDE GEOTECHNIQUE D’UN PARC URBAIN À LA COMMUNE D’EL-OUATIA, PROVINCE DE TAN-TAN](2026-12-18_59-2026_431670.md) | Commune urbaine de EL OUATIA | TAN-TAN |
 | 18/12/2026 12:10 | 89/DPB/2026 | [Etude géotechnique du terrain abritant la création d’un Lycée Technique (8 salles de cours, 5 toilettes pour garçons et ](2026-12-18_89-DPB-2026_431655.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 18/12/2026 12:15 | 90/DPB/2026 | [Étude géotechnique pour la création d’un centre d’épanouissement sur le terrain vacant à l’intérieur de l’école Al Farab](2026-12-18_90-DPB-2026_431666.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 18/12/2026 12:20 | 91/DPB/2026 | [Étude topographique pour la création d’un centre d’épanouissement sur le terrain vacant à l’intérieur de l’école Al Fara](2026-12-18_91-DPB-2026_431671.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 18/12/2026 13:00 | 19/2026 | [Établissement par un géomètre topographe agrée du levé topographique deux (02) parcelles de terrain ainsi les parcelles ](2026-12-18_19-2026_431865.md) | Commune rurale de JAHJOUH | EL-HAJEB |
+| 18/12/2026 14:00 | 28.2026 | [ETUDE HYDRAULIQUE ET TECHNIQUE DES TRAVAUX DE CONSTRUCTION D’UN RADIER SUR OUED ISLY AU DOUAR LAGNAFDA RMAYLA COMMUNE AH](2026-12-18_28-2026_409229.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
 | 18/12/2026 14:15 | 20/2026 | [Etude de faisabilité relative au souk hebdomadaire](2026-12-18_20-2026_431987.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
 | 18/12/2026 14:30 | 51/2026 | [Etude technique, assistance technique et suivi des travaux de réaménagement du jardin 20 Aout d’une superficie ≈ 8000 m²](2026-12-18_51-2026_431891.md) | Commune de KASBAT TADLA | BENI MELLAL |
 | 18/12/2026 15:00 | 61/2026 | [Etude et conception de l’aménagement de l’espace touristique Boudilite](2026-12-18_61-2026_431778.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
@@ -68,6 +70,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 11/2026 | [Réalisation d'une étude technique pour la construction de deux (02) dalots en différents endroits du centre de Mokrisset](2026-12-18_11-2026_431828.md) | Commune rurale de MOQRISSAT | OUEZZANE |
 | 18/12/2026 16:00 | 43/2026 | [ÉTUDE TECHNIQUE D’AMÉNAGEMENT DES PISTES ET DE L’ÉCLAIRAGE PUBLIC SOLAIRE DE LA COMMUNE SIDI AL KAMEL](2026-12-18_43-2026_431952.md) | Commune SIDI AL KAMEL | SIDI KACEM |
 | 18/12/2026 16:15 | 128/2026 | [Organisation et animation d’une formation sur la gestion du matériel biomédical et les bonnes pratiques visant à prolong](2026-12-18_128-2026_432107.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 18/12/2026 16:30 | 39/2026/CT.S | [Étude technique de l'alimentation en eau potable de douar Oued el-aaraar à la commune de SAKA, P/GUERCIF](2026-12-18_39-2026-CT-S_432163.md) | Commune rurale de SAKA | GUERCIF |
 | 21/12/2026 10:00 | 13/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-21_13-2026_430425.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
 | 21/12/2026 10:00 | 42-2026 | [Etude technique et suivi du renforcement des routes aux douars : Belmsaad,Ain Zebda,Baryan,Saquia lhamra,Aazib Taylour,O](2026-12-21_42-2026_431043.md) | Commune MADAGH | BERKANE |
 | 21/12/2026 11:00 | 38/2026 | [ETUDE TECHNIQUE DES TRAVAUX D’ENTRETIEN D’UN TERRAIN DE SPORT AU DOUAR LGAADA AU PROFIT DE LA COMMUNE DAR OUM SOLTANE.](2026-12-21_38-2026_431710.md) | COMMUNE DAR OUM SOLTANE | MEKNES |

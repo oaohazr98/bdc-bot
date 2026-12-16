@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,10 +27,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 23/2026 | [Achat de matelas sur mesure pour l’internat au profit de L’École Normale Supérieure](2026-12-18_23-2026_431617.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 18/12/2026 12:00 | 22/12/foc/26 | [Achat du matériel de cuisine pour la FLASH AM](2026-12-18_22-12-foc-26_431613.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 13:00 | AV41/BC/2026 | [Achat de matériel de cuisine et de buanderie](2026-12-18_AV41-BC-2026_431178.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
+| 18/12/2026 14:00 | 53-02/PLT02/2026 | [ACHAT DES GOBLET ET DES BOLS AU PROFIT DES DETENUS DE LA PRISON LOCALE TIFLET 02.](2026-12-18_53-02-PLT02-2026_431956.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 18/12/2026 15:30 | 23/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_23-12-FNC-2026_432067.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 09:00 | 20/2026/OFPPT/CMC-BMK | [Acquisition de petits outillages et ustensiles de cuisine, de pâtisserie et de restaurant pour la formation des filières](2026-12-21_20-2026-OFPPT-CMC-BMK_431455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 21/12/2026 10:00 | BC52/2026/91100 | [Acquisition d’une machine à café en grains pour la Direction Régionale de la CNSS Rabat-Salé.](2026-12-21_BC52-2026-91100_431263.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 21/12/2026 10:00 | AA54/2026 | [Achat de matière d’œuvre et du petit outillage destinés à la formation pour le secteur THR](2026-12-21_AA54-2026_430840.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 
 ## Clôturés (128)
 

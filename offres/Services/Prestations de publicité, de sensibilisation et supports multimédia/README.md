@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 12:00 | 14/2026/DRANEFBMK | [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-18_14-2026-DRANEFBMK_431458.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 21/12/2026 10:00 | 41/2026 | [Abonnements aux Plateformes de IA au profit de la commune de Berrechid,](2026-12-21_41-2026_431632.md) | Commune urbaine de BERRECHID | BERRECHID |
 
 ## Clôturés (4)
 

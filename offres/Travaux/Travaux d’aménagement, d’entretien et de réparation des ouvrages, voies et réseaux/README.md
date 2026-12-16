@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -40,8 +40,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 34/ctb/2026 | [aménagement des ouvrages d’arts sur piste el houmani et tizi tazougaght pour la commune elborj Province de Khénifra](2026-12-18_34-ctb-2026_431686.md) | Commune de EL BORJ | KHENIFRA |
 | 18/12/2026 15:00 | 09/2026/DPA/48/SAHA | [Réalisation des travaux d’aménagement de l’unité de transformation et de séchage du safran et des plantes aromatiques et](2026-12-18_09-2026-DPA-48-SAHA_430660.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 18/12/2026 16:30 | 20/2026 | [ENTRETIEN ET REPARATION COURANTS D'ECLAIRAGE PUBLIC DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-18_20-2026_432033.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 18/12/2026 16:30 | 31/2026 | [FOURNITURE ET POSE DE MATERIEL ELECTRIQUE POUR ECLAIRAGE PUBLIC](2026-12-18_31-2026_432199.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
+| 18/12/2026 16:35 | 32/2026 | [Travaux de construction d’un caniveau en béton armé en U pour l’accotement de piste.](2026-12-18_32-2026_432205.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
+| 18/12/2026 17:00 | 55/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud](2026-12-18_55-2026_432214.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
+| 18/12/2026 17:30 | 36/CTB/2026 | [Achat de fourniture pour matériel informatique et technique](2026-12-18_36-CTB-2026_432234.md) | Commune de EL BORJ | KHENIFRA |
+| 18/12/2026 18:00 | 30/2026 | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-18_30-2026_432235.md) | Commune AKARMA | REHAMNA |
+| 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
+| 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (97)
 

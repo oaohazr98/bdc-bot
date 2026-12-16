@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | BC44/2026 | [ACIIAT D'ARBRES ET DE PLANTES](2026-12-18_BC44-2026_432042.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 19/12/2026 10:00 | 14/2026/CT | [Achat d’arbres, pour le compte de la commune AIT OUKABLI](2026-12-19_14-2026-CT_431675.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 21/12/2026 09:00 | 40/2026 | [Achat de plantes au profit de la commune de Sidi Slimane Ech-cheraa](2026-12-21_40-2026_431895.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
+| 21/12/2026 09:00 | 57/DRANEF.O/2026 | [Achat de semences au profit de la Direction Régionale de l’Agence Nationale des Eaux et forêts de l’Oriental, Préfecture](2026-12-21_57-DRANEF-O-2026_431525.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 21/12/2026 10:00 | 41/2026 | [ACHAT D ARBRES ET PLANT ET CONSOMMABLE](2026-12-21_41-2026_431950.md) | Commune rurale de ER-RTEB | ERRACHIDIA |
 | 21/12/2026 11:30 | 89/2026/CRRAR | [Fourniture d’engrais pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet PROMEDRICE & N](2026-12-21_89-2026-CRRAR_432023.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 24/2026 | [Achat de fauteuil de conférence avec accoudoir pour l’amphithéâtre de l’annexe d’Azilal du Centre Régional des Métiers d](2026-12-18_24-2026_431490.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | AZILAL |
 | 18/12/2026 12:00 | 204/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-18_204-2026_431599.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 18/12/2026 12:00 | BC87/ESTBM/26 | [Acquisition de mobilier d'enseignement au compte d'ESTBM](2026-12-18_BC87-ESTBM-26_431560.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
+| 18/12/2026 16:30 | 28/FNC/2026 | [Achat de matériel scientifique](2026-12-18_28-FNC-2026_432170.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 

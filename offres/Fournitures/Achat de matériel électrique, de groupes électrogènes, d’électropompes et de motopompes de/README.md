@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 46/2026/CUK1 | [Acquisition de petits matériels au profit de la Cité Universitaire Kénitra 1.](2026-12-18_46-2026-CUK1_431800.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 18/12/2026 13:15 | 34/2026 | [fourniture et installation d'une Pompe Immergée au profit de la commune d Asni.](2026-12-18_34-2026_431881.md) | Commune ASNI | AL HAOUZ |
 | 18/12/2026 16:00 | 32/2026/CD/SM | [ACHAT DE PETIT MATERIEL ELECTRIQUE AU PROFIT DE LA COMMUNE](2026-12-18_32-2026-CD-SM_432160.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
+| 18/12/2026 17:30 | 15/TOUB/2026 | ❌ [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_15-TOUB-2026_432238.md) | C.T. de TOUBKAL | TAROUDANNT |
 
 ## Clôturés (35)
 

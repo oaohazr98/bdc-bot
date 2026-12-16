@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,9 +18,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 26/BI/2026/MRK | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Ma](2026-12-18_26-BI-2026-MRK_431764.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 18/12/2026 15:00 | 53/2026/CRRAM | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Mekn](2026-12-18_53-2026-CRRAM_431760.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES, EL-HAJEB, MOULAY-YACOUB, SEFROU |
 | 18/12/2026 16:00 | 32/2026 | ❌ [Décision d'Annulation du Bon de Commande 24/2026](2026-12-18_32-2026_432157.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
+| 18/12/2026 18:00 | 33/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-18_33-2026_432240.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 21/12/2026 12:00 | 50/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_50-FMD-2026_432041.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 49/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_49-FMD-2026_432038.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
+| 21/12/2026 12:00 | 51/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_51-FMD-2026_432190.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 21/12/2026 16:20 | 52/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_52-FMD-2026_432202.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
 ## Clôturés (18)

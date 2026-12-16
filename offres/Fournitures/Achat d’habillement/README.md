@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,7 +19,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 21/2026/AUS | [Achat de vêtement de travail pour personnel (chauffeurs et Agent de bureau d’ordre) de l’Agence Urbaine de Settat](2026-12-18_21-2026-AUS_431747.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 16:00 | BC46/2026 | [ACHAT HABILLEMENT DES AGENTS AYANT DROIT](2026-12-18_BC46-2026_432072.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 21/12/2026 10:00 | 30/2026 | [Acquisition de vêtements de travail au profit du personnel de la Commune d’Ouled Said](2026-12-21_30-2026_431905.md) | Commune rurale de OULAD SAID | SETTAT |
+| 21/12/2026 10:00 | 26/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-21_26-2026_432221.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
 | 21/12/2026 11:00 | 14/2026 | [Achat d’habillement pour les agents de l’arrondissement El Youssoufia, Y ayant droit](2026-12-21_14-2026_431913.md) | Arrondissement de EL YOUSSOUFIA | RABAT |
+| 21/12/2026 12:00 | 19/2026 | [Achat d’habillement pour le compte des Archives du Maroc](2026-12-21_19-2026_432225.md) | ARCHIVES DU MAROC | RABAT |
 
 ## Clôturés (91)
 

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (97)
+## ⏳ En cours (98)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 18:30 | 22/DPAS/2026 | [Achat de fournitures bureau au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-16_22-DPAS-2026_430749.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
-| 16/12/2026 19:05 | N.36/DRDE/CASA/2026 | [Achat de fournitures de bureau pour le compte de la Direction Régionale des Domaines de l’Etat de Casablanca](2026-12-16_N-36-DRDE-CASA-2026_430773.md) | DIRECTEUR REGIONAL DES DOMAINES A CASA ANFA | CASABLANCA |
 | 16/12/2026 22:30 | 12-2026 | [Achat de fournitures de bureau pour les besoins du Service de la Formation Professionnelle de Tétouan](2026-12-16_12-2026_430823.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 17/12/2026 09:00 | 38/2026 | [ACQUISITION DE TAMPONS METALLIQUES POUR L’ESTAMPILLAGE SANITAIRE DES VIANDES, ET CACHETS BOITIERS, POUR LA COMMUNE DE MA](2026-12-17_38-2026_430505.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
 | 17/12/2026 09:00 | 61/2026 | [Achat des fournitures de papeterie destinées au centre provincial d’examens, aux services administratifs à la formation ](2026-12-17_61-2026_430427.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
@@ -96,6 +94,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:15 | 159FCT-FSAC/2026 | [Achat de fournitures de bureau pour (Administration-FSAC)](2026-12-18_159FCT-FSAC-2026_432174.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 18/12/2026 16:30 | 01RCS/2026 | [Achat et livraison de fournitures de bureau et toners à l'agence régionale ANAPEC Casablanca Settat](2026-12-18_01RCS-2026_414361.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION CASABLANCA SETTAT | CASABLANCA |
 | 18/12/2026 16:30 | 138/FNC/2026/IMSK | [ACHAT DE FOURNITURES DE BUREAU](2026-12-18_138-FNC-2026-IMSK_432188.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
+| 18/12/2026 16:32 | 98/DMSPSG/2026 | [ACHAT FOURNITURE DE BUREAU POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE DE GUELMIM.](2026-12-18_98-DMSPSG-2026_432203.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
+| 18/12/2026 17:15 | 05/CS-MC/2026 | [Achat de fourniture de bureau et produits d’impression](2026-12-18_05-CS-MC-2026_432097.md) | Commune urbaine de SALE | SALE |
+| 18/12/2026 18:00 | 24/GCTBKD/2026 | [Achat de fournitures de bureau au profit du groupement des collectivités territoriales Beni Mellal Khénifra de distribut](2026-12-18_24-GCTBKD-2026_432217.md) | GROUPEMENT DES COLLECTIVITES TERRITORIELLES BENI MELLAL-KHENIFRA DE DISTRIBUTION | BENI MELLAL |
 | 21/12/2026 10:00 | 25/2026/AUST | [Achat de fourniture de bureau au profit de l’Agence Urbaine de Skhirate-Témara.](2026-12-21_25-2026-AUST_431606.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
 | 21/12/2026 10:00 | 684/2026 | [FOURNITURES DE BUREAU, PRODUITS D'IMPRESSION, PAPETERIE ET IMPRIMES](2026-12-21_684-2026_397912.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 21/12/2026 10:00 | 24/2026 | [Achat de matière d'œuvre petit outillage et didactique "fourniture de bureau" pour les établissements relevant d'OFPPT /](2026-12-21_24-2026_431967.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL JADIDA | EL JADIDA |
@@ -104,10 +105,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | HPPS/6/2026 | [ACHAT PAPIER IMPRIMANTE](2026-12-21_HPPS-6-2026_431918.md) | GST - HOPITAL DE PNEUMO PHTISIO SALE | SALE |
 | 21/12/2026 12:00 | 11/2026/CM | [ACHAT DE FOURNITURE DE BUREAU](2026-12-21_11-2026-CM_431648.md) | COMMUNE M'HAYA | MEKNES |
 
-## Clôturés (323)
+## Clôturés (325)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 19:05 | N.36/DRDE/CASA/2026 | [Achat de fournitures de bureau pour le compte de la Direction Régionale des Domaines de l’Etat de Casablanca](2026-12-16_N-36-DRDE-CASA-2026_430773.md) | DIRECTEUR REGIONAL DES DOMAINES A CASA ANFA | CASABLANCA |
+| 16/12/2026 18:30 | 22/DPAS/2026 | [Achat de fournitures bureau au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-16_22-DPAS-2026_430749.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 16/12/2026 18:00 | BC-29/AREP-DOE/2026 | [Achat de fourniture de bureau au profit de l’AREP-DOE.](2026-12-16_BC-29-AREP-DOE-2026_430509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 18:00 | 32/2026/ANRUR | [Achat de fournitures de bureau au profit de l’ANRUR.](2026-12-16_32-2026-ANRUR_430381.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 16/12/2026 17:30 | 44/ENCGF/2026 | [Achat de fournitures de bureau au profit de l’Ecole Nationale de Commerce et de Gestion de Fès](2026-12-16_44-ENCGF-2026_430698.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
@@ -206,5 +209,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 01/2026 | [Achat de fourniture de bureau](2026-12-14_01-2026_426642.md) | GROUPEMENT DE COMMUNES TERRITORIALES AL BAYE AE PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 14:00 | 01/2026-ANAPEC-TTA | [Achat de fournitures de bureau](2026-12-14_01-2026-ANAPEC-TTA_426411.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
 | 14/12/2026 14:00 | 124/2026 | [Achat de fournitures de bureau pour la polyclinique CNSS Tanger](2026-12-14_124-2026_428784.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
-| 14/12/2026 14:00 | 22/20266/cz | [Fourniture De Bureau, Produits D’impression, Papeterie Et Imprimés au profit de la Commune de Zrarda dans la Province de](2026-12-14_22-20266-cz_428384.md) | COMMUNE RURALE DE ZRARDA | TAZA |
-| 14/12/2026 14:00 | 32/2026/BC/DCQANSK | [achat de fournitures de bureau, produits d'impression, papeterie et imprimés](2026-12-14_32-2026-BC-DCQANSK_429113.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |

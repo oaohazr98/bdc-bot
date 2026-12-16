@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026 | [Etude de protection contre les inondations de Douar Ait Amer (Tazdayte) relevant de la commune de Bitit province d’El Ha](2026-12-18_33-2026_429989.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
+| 18/12/2026 15:00 | 45/2026 | [ELABORATION D’UNE ETUDE TOPOGRAPHIQUE SUR LES TITRES FONCIERS SUIVANTS : UNE PARTIE DU TITRE T2755/15, T35272/C, T9452/1](2026-12-18_45-2026_431996.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 18/12/2026 16:00 | 12/2026 | [Réalisation des études topographiques d'un terrain (plan de situation, levé topographique et plan coté) en vue de son ac](2026-12-18_12-2026_432062.md) | Commune rurale de MOQRISSAT | OUEZZANE |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
 | 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |

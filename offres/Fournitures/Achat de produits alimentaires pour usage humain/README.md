@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 86/2026 | [Achat de produits alimentaires destinés à la réception à la Commune d’Inezgane.](2026-12-18_86-2026_432006.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 18/12/2026 15:50 | 78/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-18_78-2026_432143.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
 | 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 
 ## Clôturés (57)
 

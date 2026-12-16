@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 18:30 | 52/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_52-2026_430750.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 16/12/2026 18:30 | 50/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_50-2026_430743.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 16/12/2026 19:00 | 24/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-16_24-2026_430762.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
-| 16/12/2026 19:00 | 14/2026 | [Achat du matériel audio-visuel pour les maisons des jeunes (NAHDA-ELKECHRIENE- ZOUMI- ASJEN- MOKRISSAT- -MASMOUDA) relev](2026-12-16_14-2026_430760.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
 | 16/12/2026 19:30 | 56/2026/DPJSK | [ACQUISITION DE MATERIEL DIDACTIQUE ET AUDIOVISUEL (TELEVISEURS) DESTINE AUX FORMATIONS ORGANISEES AU PROFIT DES MAISONS ](2026-12-16_56-2026-DPJSK_430781.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
 | 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
@@ -39,12 +35,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:20 | 99/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-18_99-HB-2026_432001.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
 | 18/12/2026 14:40 | 2-1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-11-12-INV-2026_432028.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 15:40 | 27.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_27-FLAM-2026_432136.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 
-## Clôturés (105)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 19:00 | 24/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-16_24-2026_430762.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
+| 16/12/2026 19:00 | 14/2026 | [Achat du matériel audio-visuel pour les maisons des jeunes (NAHDA-ELKECHRIENE- ZOUMI- ASJEN- MOKRISSAT- -MASMOUDA) relev](2026-12-16_14-2026_430760.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
+| 16/12/2026 18:30 | 52/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_52-2026_430750.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 16/12/2026 18:30 | 50/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_50-2026_430743.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 16/12/2026 16:00 | 41/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_41-2026_430456.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 16/12/2026 16:00 | 17/2026 | [ACHAT FOURNITURES,INSTALATIONET MISE ENSERVICE D'ECRANS](2026-12-16_17-2026_428578.md) | Arrondissement EL MAARIF | CASABLANCA |
 | 16/12/2026 15:30 | 24/TZ/2026 | [Acquisition et installation d'un système de vidéosurveillance composé de deux (02) caméras au profit du service de l'éta](2026-12-16_24-TZ-2026_430481.md) | C.T. TAZEMMOURT | TAROUDANNT |
@@ -141,7 +142,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:05 | 37/2026/KH | [Devis estimatif d'installation Système audio visuel de la Salles de Réunion de la Direction Provinciale de l'Equipement ](2026-12-11_37-2026-KH_426293.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 11/12/2026 15:45 | 67/ONSSA/DRFM/2026 | [Achat de Matériel Audiovisuel destiné à la Direction régionale de l’ONSSA de Fès-Meknès.](2026-12-11_67-ONSSA-DRFM-2026_426364.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 11/12/2026 15:00 | 36/2026 | [Fourniture et installation des caméras et accessoires de surveillance au siège de la commune de Ghassat](2026-12-11_36-2026_426075.md) | Commune rurale de GHASSATE | OUARZAZATE |
-| 11/12/2026 14:30 | 80/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-11_80-BG-2026_426117.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
-| 11/12/2026 13:00 | 51-CADOE-2026 | [Achat Matériel Audiovisuel](2026-12-11_51-CADOE-2026_425930.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
-| 11/12/2026 12:00 | 43/2026 | [Achat du matériel audiovisuel destiné à la maison de jeunes Al marsa et la maison de jeunes Moulay Idriss I relavant de ](2026-12-11_43-2026_425307.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE, ES-SEMARA |
-| 11/12/2026 12:00 | 21/2026 | [Achat de matériel audiovisuel pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-11_21-2026_425675.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,6 +34,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 55/2026/DR4/ONSSA | [Achat de produits d'hygiène et de désinfection](2026-12-18_55-2026-DR4-ONSSA_430882.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
+| 18/12/2026 14:00 | 015/2026 | [Achat des produits desinfectant](2026-12-18_015-2026_431930.md) | Commune rurale de BNI SALAH | CHEFCHAOUEN |
+| 18/12/2026 14:30 | 30/2026/SMBC/CD | [ACHAT DE PRODUITS ET FOURNITURE DESINFECTANTS ET D'HYGIENE AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_30-2026-SMBC-CD_431984.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
+| 18/12/2026 15:00 | 21/2026 | [Achat de produit d’hygiène (Eau de Javel) pour le district sanitaire Sidi Bernoussi](2026-12-18_21-2026_431864.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 18/12/2026 15:30 | 22/2026 | [Achat de fourniture d’hygiène et de santé pour le district sanitaire Sidi Bernoussi.](2026-12-18_22-2026_431889.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 18/12/2026 16:00 | 19/2026 | [Achat de produits d'entretien ménager](2026-12-18_19-2026_432057.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:00 | 18/2026 | [Achat de produits désinfectants.](2026-12-18_18-2026_432000.md) | Commune rurale de OULAD FREIHA | SETTAT |

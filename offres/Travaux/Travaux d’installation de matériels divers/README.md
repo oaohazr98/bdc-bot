@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,12 +25,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:15 | HER/27/2026 | [INSTALLATION DES FLUIDES MEDICAUX](2026-12-18_HER-27-2026_431695.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 13:00 | 91/2026 | [L’acquisition et l’installation d’une nouvelle centrale d’oxygène 2*6 à la polyclinique CNSS Oujda](2026-12-18_91-2026_431457.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 18/12/2026 14:00 | 30/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE .](2026-12-18_30-2026_431902.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
+| 18/12/2026 14:00 | 17ERMO/2026 | [Entretien et réparation de matériel et outillage de la formation(Entretien et réparation des équipements frigorifiques) ](2026-12-18_17ERMO-2026_431860.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 | 18/12/2026 14:45 | 123/FONC/2026/FLLA | [Installation d'un Climatiseur au profit de la FLLA.](2026-12-18_123-FONC-2026-FLLA_431883.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 14:45 | 08/2026/DPA/48/SAHA | [Réalisation des travaux d’équipement de l’unité de transformation et de séchage du safran et des plantes aromatiques et ](2026-12-18_08-2026-DPA-48-SAHA_430541.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 18/12/2026 15:00 | 13/2026ERMO | [Entretien et réparation du Matériels et outillages de la Formation (Réparation et mise en marche de tourets à meuler pou](2026-12-18_13-2026ERMO_431836.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENGUERIR | REHAMNA |
+| 18/12/2026 16:00 | 20/2026 | [Stations de relevage et de pompage à douar Ouled Jilali Ben Larbi relevant de la commune Ouled Freiha Province de Settat](2026-12-18_20-2026_432084.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:15 | 29.FLAM.2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_29-FLAM-2026_432162.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 18/12/2026 16:45 | 117/2026 | [Fourniture et travaux d'installation de climatiseurs](2026-12-18_117-2026_431853.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 18/12/2026 17:00 | 191/FONC/2026/UIT | [Acquisition et installation d'un écran Led géant extérieur au profit de la Présidence de l’Université Ibn Tofail de Keni](2026-12-18_191-FONC-2026-UIT_432216.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
+| 18/12/2026 18:00 | 31/2026 | [Equipement de puit Lamhadi Par des plaques D’Energie Solaire et Accessoires au Douar LAMHADI , Commune M’ramer -](2026-12-18_31-2026_432232.md) | Commune M'RAMER | ESSAOUIRA |
 | 18/12/2026 21:00 | 32/2026 | [TRAVAUX D'EXECUTION DES RALENTISSEURS EN ENROBE BITUMINEUX COLORE, DE LA SIGNALISATION HORIZONTALE ET VERTICALE A LA VIL](2026-12-18_32-2026_431975.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 

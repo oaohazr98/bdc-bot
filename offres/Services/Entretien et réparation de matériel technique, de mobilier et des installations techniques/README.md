@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 19:00 | 71/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-16_71-2026-TDL_430692.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 17/12/2026 09:00 | 48/DRANEF.O/2026 | [Entretien et réparation du matériel de bureau de la Direction Régionale de l'ANEF de l'Oriental siège et des Directions ](2026-12-17_48-DRANEF-O-2026_429734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 10:00 | 51/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-17_51-2026-DR4-ONSSA_425541.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 17/12/2026 10:00 | 50/2026/DR4/ONSSA | [Achat de service de Maintenance et réparation d'autres matériels](2026-12-17_50-2026-DR4-ONSSA_424616.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
@@ -23,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 18:00 | 27/2026 | [Entretien et réparation du mobilier et du matériel](2026-12-17_27-2026_431470.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 17/12/2026 21:00 | 28/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-17_28-2026_431538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 18/12/2026 10:00 | 53/2026/EXP | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-18_53-2026-EXP_431124.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
+| 18/12/2026 10:00 | 009/2026CFPALFIDA | [Entretien et réparation de la machine MASSICOT PERFECTA 92 du CFP AL FIDA](2026-12-18_009-2026CFPALFIDA_431481.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL FIDA | MAROC, CASABLANCA |
 | 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 18/12/2026 11:00 | 28/EXP-GF/2026 | [Entretien et réparation du mobilier de bureau du siège de la direction provinciale de Guercif -AREF de l’oriental.](2026-12-18_28-EXP-GF-2026_431335.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 | 18/12/2026 12:00 | 71/2026/AUTTT | [Entretien et réparation du matériel de bureau de l’Agence Urbaine de Taroudannt-Tiznit-Tata .(Avec constitution de la ca](2026-12-18_71-2026-AUTTT_431537.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
@@ -38,6 +38,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | OFPPT/DRBK/CFPGA/11/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-18_OFPPT-DRBK-CFPGA-11-2026_431803.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 18/12/2026 15:00 | 20/12/FNC/2026 | [travaux d’entretien de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_20-12-FNC-2026_432030.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 16:00 | 22/2026 | [Entretien courant de matériel et mobilier de bureau](2026-12-18_22-2026_432158.md) | Commune rurale de OULAD FREIHA | SETTAT |
+| 18/12/2026 19:00 | 52/2026/CQA-SAT | [Réparation et entretien du matériel technique.](2026-12-18_52-2026-CQA-SAT_432230.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 09:00 | 38CFP/2026 | [Entretien et Réparation du Matériels et Outillages pour les établissements du Complexe de Formation Professionnelle Sett](2026-12-21_38CFP-2026_431332.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 21/12/2026 10:00 | 63-2026-CNSSDRO | [Déplacement en toiture des unités extérieures de climatisation (18 000/24 000 BTU), remplacement des liaisons frigorifiq](2026-12-21_63-2026-CNSSDRO_431766.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
@@ -47,10 +48,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | BCHSR/65/2026 | [Entretien et réparation de GERBEUR ELECTRIQUE TRANS LEVE CDD1OR de l'Hôpital des spécialités.](2026-12-22_BCHSR-65-2026_431841.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
-## Clôturés (89)
+## Clôturés (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 19:00 | 71/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-16_71-2026-TDL_430692.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 16/12/2026 18:00 | CFAZ20/2026 | [Travaux de Maintenance et de réparation des équipements de l'établissement ISTHT EL HAOUZIA relevant de OFPPT / CFP AZEM](2026-12-16_CFAZ20-2026_426774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 16/12/2026 16:30 | 18/2026/DRLD | [Entretien et réparations des biens mobiliers de la Direction Régionale de NARSA de Laâyoune Sakia EL Hamra et Dakhla Oue](2026-12-16_18-2026-DRLD_430498.md) | LA DIRECTION REGIONALE DE L’AGENCE NATIONALE DE LA SECURITE ROUTIERE DE LA REGION LAAYOUNE SAKIA ELHAMRA ET DAKHLA OUAD EDDAHAB | MAROC, LAAYOUNE, BOUJDOUR, ES-SEMARA, DAKHLA |
 | 16/12/2026 16:15 | 17/2026 | [Entretien et réparation de la machine tour parallèle conventionnelle de L’institut spécialisé Industriel Casablanca, rel](2026-12-16_17-2026_430500.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL AIN SEBAA HAY MOHAMMEDI | MAROC, CASABLANCA |

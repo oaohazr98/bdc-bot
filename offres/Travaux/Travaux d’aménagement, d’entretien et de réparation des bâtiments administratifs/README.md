@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (100)
+## ⏳ En cours (108)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -73,12 +73,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | OFP/DRSM/CFPSA/BC08/2026 | [Fourniture et pose des stores en toile dans les bureaux de CMFP AGADIR, ITA HAY EL FARAH AGADIR et ISTA ASSAKA.](2026-12-18_OFP-DRSM-CFPSA-BC08-2026_431598.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 12:00 | 84/2026 | [Fourniture et pose de fil barbelé concertina sur les divers bâtiments de La Prison Locale de bouarfa.](2026-12-18_84-2026_431647.md) | DIRECTEUR DE LA PRISON LOCALE A BOUAARFA | FIGUIG |
 | 18/12/2026 12:00 | 54/2026/DR4/ONSSA | [Travaux d’entretien et de réhabilitation des bâtiments du Service Provincial de Protection des Végétaux de Guercif et de](2026-12-18_54-2026-DR4-ONSSA_430870.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, GUERCIF |
+| 18/12/2026 12:00 | 71/2026 | [Fourniture et pose de stores enrouleurs intérieurs pour le mur-rideau vitré du nouveau bâtiment de la FST de Fès](2026-12-18_71-2026_431731.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 18/12/2026 12:30 | 35/2026 | [TRAVAUX D'AMENAGEMENT DE L’INTERNAT DU COLLEGE MOHAMED CHEIKH RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON](2026-12-18_35-2026_431501.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 18/12/2026 12:45 | 36/2026 | [TRAVAUX D'AMENAGEMENT DE DE L’ANNEXE DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON.](2026-12-18_36-2026_431505.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 18/12/2026 13:00 | 29/2026/CFPITR | [Entretien et Réparation des portes bois bâtiment du centre ISTA RA relevant au complexe de formation Professionnelle Ind](2026-12-18_29-2026-CFPITR_431404.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET DE TRANSPORT ROUTIER TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 14:00 | 19/2026 | [Travaux d’aménagement et de séparation aluminium et courant Ford/faible au niveau de la Faculté d’économie et de gestion](2026-12-18_19-2026_431834.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 14:20 | 39/2026 | [Travaux d’entretien de la salle omnisports de la ville d’Imintanout](2026-12-18_39-2026_431850.md) | Commune urbaine de IMINTANOUTE | CHICHAOUA |
 | 18/12/2026 14:30 | 194/FSK/2026 | [Fourniture et pose de stores enrouleurs intérieurs Screen pour bureaux administratifs.](2026-12-18_194-FSK-2026_431997.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 18/12/2026 14:30 | 2-1/6/12/INV/2026 | [Travaux d’entretien des bâtiments de l’Ecole supérieure de technologie Laâyoune](2026-12-18_2-1-6-12-INV-2026_431990.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 15:00 | 25/2026/DRCA-SM | [Travaux d’aménagement et de réhabilitation des bâtiments administratifs des Centres du Conseil Agricole, relevant de la ](2026-12-18_25-2026-DRCA-SM_430832.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DU SOUSS MASSA | TIZNIT, TATA |
 | 18/12/2026 15:00 | 21/2026/ABHM | [Entretien et aménagement des bâtiments administratifs de l'agence du bassin hydraulique de la Moulouya.](2026-12-18_21-2026-ABHM_431449.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 18/12/2026 15:00 | 46/2026/BC/ORTAF | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs.](2026-12-18_46-2026-BC-ORTAF_430451.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
@@ -91,12 +93,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 31/12/FNC2026 | [travaux d’aménagement (dallage) pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-18_31-12-FNC2026_432128.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 16:00 | 62/2026 | [Aménagement du terrain municipal existant de la ville de Zaouit-Cheikh ; en application des dispositions de](2026-12-18_62-2026_432095.md) | Commune urbaine de ZAOUIAT CHEIKH | MARSHALL, ÎLES, BENI MELLAL |
 | 18/12/2026 16:00 | 21/INDH/2026.. | ❌ [DECISION D'ANNULATION](2026-12-18_21-INDH-2026_432059.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |
+| 18/12/2026 16:50 | 28/INV/2026 | [Aménagement du siège de la direction provinciale du MENPS de MDIQ-FNIDEQ préfecture MDIQ-FNIDEQ, au titre de l’exercice ](2026-12-18_28-INV-2026_432212.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MDIQ-FNIDEQ | MDIQ-FNIDEQ |
+| 18/12/2026 17:30 | 124/FONC/2026/FLLA | [Travaux d’aménagement des terrasses avec mise en œuvre d’un complexe d’étanchéité](2026-12-18_124-FONC-2026-FLLA_432215.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 17:45 | 125/FONC/2026/FLLA | [Travaux d’entretien et de réparation des installations sanitaires](2026-12-18_125-FONC-2026-FLLA_432243.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 19/12/2026 10:00 | 109/FSSM/2026 | [Travaux d'entretien et réparation au niveau des Amphis – Faculté des Sciences Semlalia de Marrakech](2026-12-19_109-FSSM-2026_432231.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 19/12/2026 10:30 | 15/2026/CT | [TRAVAUX D’AMÉNAGEMENT, DU PARC AUTO COMMUNAL.](2026-12-19_15-2026-CT_431679.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 19/12/2026 12:00 | 11/2026/A.S.S.G | ❌ [DECISION D'ANNULATION DE BC :Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au s](2026-12-19_11-2026-A-S-S-G_431904.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 10:00 | 16/2026 | [Prestation complète, d'entretien et maintenance préventive et curative des 2 ascenseurs,pièces et main d'oeuvre de l'ann](2026-12-21_16-2026_431328.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 21/12/2026 10:00 | 32/12/FNC/2026 | [Entretien des bâtiments administratifs pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-21_32-12-FNC-2026_432147.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 20/2026 | [Travaux D’entretien et de réparation des bâtiments pédagogiques et administratifs de la Faculté d’économie et de gestion](2026-12-21_20-2026_431846.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
+| 21/12/2026 10:00 | 48/2026/BC/ORTAF | [Travaux d’aménagement, d’entretien et de reparation des batiments administratifs.](2026-12-21_48-2026-BC-ORTAF_432048.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 21/12/2026 11:00 | DSSK/17/2026 | [TRAVAUX D’AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF RELEVANT DU DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-17-2026_421350.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
+| 21/12/2026 11:00 | 21/2026 | [Aménagement d’un parc pour véhicules a la commune Oued Naam. ( caution provisoire obligatoire de Cinq mille dirhams 5000](2026-12-21_21-2026_432204.md) | Commune de OUED NAAM | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 10/BF/2026 | [Travaux de Plomberie, de Quincaillerie et d’Électricité au niveau du siège de la CARRSK à Kénitra et de ses annexes à Ra](2026-12-21_10-BF-2026_430404.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | RABAT, KENITRA, SIDI KACEM |
 | 21/12/2026 12:00 | 14/DRNARSA/RSK/2026 | [Réalisation de travaux d’aménagement au profit de la Direction Régionale de la NARSA de Rabat Salé Kénitra ( Travaux d’a](2026-12-21_14-DRNARSA-RSK-2026_432149.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE RABAT SALE KENITRA | RABAT, KENITRA |
 | 21/12/2026 13:00 | 40/2026 | [TRAVAUX D'AMENAGEMENT DU LYCEE QUALIFIANT ABAID ZOHRI RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON.](2026-12-21_40-2026_431773.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |

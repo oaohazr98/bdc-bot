@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (91)
+## ⏳ En cours (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 18:55 | 55/2026/DPJSK | [ACHAT DE MOBILIER DE BUREAU POUR MAISON DE JEUNES AL MADINA ET BELKSIRI RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNE](2026-12-16_55-2026-DPJSK_430764.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
-| 16/12/2026 19:00 | 19/FLLAN/2026 | [Achat mobilier de bureau: Fauteuils de direction en mesh](2026-12-16_19-FLLAN-2026_430761.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 16/12/2026 19:00 | 18/FLLAN/2026 | [photocopieurs multifonctions monochromes Ricoh A3 au equivalant](2026-12-16_18-FLLAN-2026_430740.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
 | 16/12/2026 22:10 | 43-2026 | [Achat de mobilier de bureau pour l’equipement des etablissements de la jeunesse relevant de la direction provinciale de ](2026-12-16_43-2026_430822.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 16/12/2026 22:10 | 78/2026 | [Achat de mobilier pour les établissements de jeunesse relevant de la direction régionale du département de la jeunesse B](2026-12-16_78-2026_430820.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 17/12/2026 08:00 | 12/FEGN/2026 | [Achat de mobilier de bureau pour la Faculté d’économie et de gestion de Nador.](2026-12-17_12-FEGN-2026_430800.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
@@ -76,7 +73,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:30 | 90/FNC/2026 | [Achat des photocopieurs au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_90-FNC-2026_431623.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 12:35 | 93/FNC/2026 | [Achat d'un scanner professionnel A3 au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_93-FNC-2026_431847.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 13:05 | 17/2026 | [Achat de mobilier de bureau au profit de la commune d’Ait yaazem.](2026-12-18_17-2026_431882.md) | Commune rurale de AIT YAAZEM | EL-HAJEB |
+| 18/12/2026 14:00 | 88/2026CUZ | [ACQUISITION DE MATERIEL ET MOBILIER DE BUREAU.](2026-12-18_88-2026CUZ_430201.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
+| 18/12/2026 14:30 | 43-2026 | [D’achat matériel et mobilier de bureau](2026-12-18_43-2026_431983.md) | Commune RAS EL AIN | YOUSSOUFIA |
 | 18/12/2026 15:00 | 41/Ask/2026 | [Equipements de dar diafa au centre de la commune Askaouen.](2026-12-18_41-Ask-2026_431927.md) | C.T. D' ASKAOUEN | TAROUDANNT |
+| 18/12/2026 15:00 | 21/12/FNC/2026 | [Achat de matériel et mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_21-12-FNC-2026_432039.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | 37/CCISCS/DAF/2026 | [Achat des Climatiseurs Gainable avec installation et mise en service](2026-12-18_37-CCISCS-DAF-2026_431540.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |
 | 18/12/2026 15:20 | Consultation142-2026ENSAM | [Achat de mobilier de bureau au profit de L'ENSAM de Meknès](2026-12-18_Consultation142-2026ENSAM_431378.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 18/12/2026 15:30 | 73/BC/ENSAF/2026 | [Achat de matériel et mobilier de bureau au profit de l'ENSAF P.E n°06/2023.](2026-12-18_73-BC-ENSAF-2026_432108.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 18/12/2026 15:30 | 25/12/FNC/2026 | [Achat de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_25-12-FNC-2026_432085.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -86,6 +87,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | Consultation141-2026ENSAM | [Achat de mobilier dans le cadre de laboratoire de Recherche au profit de L'ENSAM de Meknès](2026-12-18_Consultation141-2026ENSAM_431371.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 18/12/2026 16:15 | 11/2026 | [Achat de matériel et mobilier de bureaux pour la Direction Régionale de l’Environnement de la Région Béni Mellal-Khénifr](2026-12-18_11-2026_432184.md) | DIRECTION REGIONALE DE L'ENVIRONNEMENT DE LA REGION BENI MELLAL KHENIFRA | BENI MELLAL |
 | 18/12/2026 16:30 | 89/2026/AREF-BK | [Acquisition de matériel de bureau au profit de l’Académie Régionale d’Éducation et de Formation Béni Mellal-Khénifra](2026-12-18_89-2026-AREF-BK_432125.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
+| 19/12/2026 09:00 | 18/FNC/2026/FSAO | [ACHAT D’UN PHOTOCOPIEUR POUR LA FACULTE](2026-12-19_18-FNC-2026-FSAO_431842.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 19/12/2026 11:00 | 35/2026 | [Achat de photocopieur au profit de l’Administration de L’école supérieure de Technologie Khénifra.](2026-12-19_35-2026_432089.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 21/12/2026 10:00 | 59-2026-CNSSDRO | [Achat de cadres porte-affiches verrouillables pour les affiches de format 50 x 70 cm](2026-12-21_59-2026-CNSSDRO_431454.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 10:00 | 58-2026-CNSSDRO | [Achat, livraison et montage de rayonnages en acier galvanisé à 5 niveaux pour les besoins de la Direction Régionale Orie](2026-12-21_58-2026-CNSSDRO_431444.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
@@ -98,10 +100,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 54/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_54-2026_431362.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (354)
+## Clôturés (357)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 19:00 | 19/FLLAN/2026 | [Achat mobilier de bureau: Fauteuils de direction en mesh](2026-12-16_19-FLLAN-2026_430761.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 16/12/2026 19:00 | 18/FLLAN/2026 | [photocopieurs multifonctions monochromes Ricoh A3 au equivalant](2026-12-16_18-FLLAN-2026_430740.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 16/12/2026 18:55 | 55/2026/DPJSK | [ACHAT DE MOBILIER DE BUREAU POUR MAISON DE JEUNES AL MADINA ET BELKSIRI RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNE](2026-12-16_55-2026-DPJSK_430764.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
 | 16/12/2026 18:00 | 19/2026 | [Achat de mobilier de bureau pour l'équipement des établissements de jeunesse relevant de la Direction Provinciale de la ](2026-12-16_19-2026_430716.md) | DELEGUE PREFECTORAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS- PREFECTURE D'ALFIDA-MERS SULTAN | CASABLANCA |
 | 16/12/2026 18:00 | 21-2026 | [ACHAT LIVRAISON ET INSTALLATION DE MOBILIER POUR LA DIRECTION PROVINCIALE DU DEPARTEMENT DE LA JE UNESSE –AZILAL--](2026-12-16_21-2026_430697.md) | Délégation Provinciale de la Jeunesse et des Sports d'Azilal | AZILAL |
 | 16/12/2026 17:45 | 47/2026 | [Achat de matériel de bureau pour la Direction Provinciale de l'Equipement, du Transport et de la Logistique d'Agadir Ida](2026-12-16_47-2026_430732.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
@@ -199,6 +204,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 38/CMES/2026 | [Acquisition de matériel et mobilier de bureau.](2026-12-15_38-CMES-2026_428210.md) | Commune rurale de MESSASSA | TAOUNATE |
 | 15/12/2026 10:00 | 13/2026 | [Achat du mobilier de bureau destiné à la direction provinciale de la Jeunesse de Sidi Bennour](2026-12-15_13-2026_429469.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS SIDI BENNOUR | SIDI BENNOUR |
 | 15/12/2026 09:15 | 25.2026/DPSI | [ACHAT DE MATÉRIEL ET MOBILIER DE BUREAU POUR L’EQUIPEMENT DES ETABLISSEMENTS DE JEUNES RELEVANT DE LA DIRECTION PROVINCI](2026-12-15_25-2026-DPSI_429603.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
-| 15/12/2026 09:00 | 123/2026/BG | [FOURNITURE ET POSE DES STORES AUX BUREAUX DE LA PLATE FORME RÉGIONALE DE RESERVES DES PRODUITS DE PREMIERE NECESSITE A E](2026-12-15_123-2026-BG_428141.md) | WALI DE LA REGION DRAA - TAFILALET ET GOUVERNEUR DE LA PROVINCE D'ERRACHIDIA | ERRACHIDIA |
-| 15/12/2026 08:30 | BC-FC-09-ISSS-2026 | [Achat de matériel de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-09-ISSS-2026_429422.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 15/12/2026 08:30 | BC-FC-06-ISSS-2026 | [Achat de matériel de bureau pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-15_BC-FC-06-ISSS-2026_429411.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |

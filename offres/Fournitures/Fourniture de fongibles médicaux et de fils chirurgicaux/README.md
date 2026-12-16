@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 38/2026 | [ACHAT DE PAPIER ECG POUR LE DISTRICT SANITAIRE AIN CHOCK](2026-12-18_38-2026_431788.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 18/12/2026 14:00 | 115/2026/CHM6M | [L’achat des consommable au profit de laboratoire d’analyses biologiques de l’Hôpital Ibn Tofail relevant du Centre Hospi](2026-12-18_115-2026-CHM6M_430690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | 119/2026 | [achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-18_119-2026_431892.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
+| 18/12/2026 14:00 | 55/2026 | [Achat de fongibles d’anesthésie destinés au bloc opératoire](2026-12-18_55-2026_431327.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 18/12/2026 14:40 | 29/2026 | [Achat de fongibles médicaux pour le service des urgences de l’hôpital Ben M’Sick relevant du District sanitaire BEN M’Si](2026-12-18_29-2026_432018.md) | DISTRICT SANITAIRE BEN M'SICK | CASABLANCA |
 | 18/12/2026 15:00 | 122/2026 | [l’achat de consommable medical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-18_122-2026_431969.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 18/12/2026 15:50 | 35/DSFA/2026 | [Achat des dispositifs medicaux a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_35-DSFA-2026_432138.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |

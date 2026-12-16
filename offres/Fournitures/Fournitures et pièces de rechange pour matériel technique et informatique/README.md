@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 18:40 | 114/2026/BG | [ACHAT DEFOURNITURE DE TRANSMISSION AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-16_114-2026-BG_430753.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 19:15 | 23/2026 | [Achat de barrette de mémoire RAM pour Ordinateur de bureau](2026-12-16_23-2026_430772.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
 | 17/12/2026 10:00 | 48/RH/2026/EXP | [ACHAT DES LAMPES POUR VIDEOS PROJECTEURS AU PROFIT DES ETABLISSEMENTS PIONNIERS RELEVANT DE LA DIRECTION PROVINCIALE RHA](2026-12-17_48-RH-2026-EXP_430228.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 17/12/2026 10:00 | 07/12/PUCD/2026 | [Acquisition des Transceivers Modules au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-17_07-12-PUCD-2026_430741.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
@@ -47,21 +46,28 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:30 | 21/2026/DRCALSH | [Achat de fourniture pour matériel informatique au profit de la Direction Régionale du Conseil Agricole de Laayoune Sakia](2026-12-18_21-2026-DRCALSH_431814.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 18/12/2026 12:30 | 01/12/HB/2026 | [Achat de fourniture informatique au profit de la FSA Ait Melloul](2026-12-18_01-12-HB-2026_431562.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 14:00 | 26/12/foc/26 | [ACHAT DE FOURNITURE INFORMATIQUE AU PROFIT DE LA FLASH.](2026-12-18_26-12-foc-26_431787.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 18/12/2026 14:00 | 41/2026 | [Achat de fournitures pour le matériel informatique](2026-12-18_41-2026_431934.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
 | 18/12/2026 15:00 | 012/2026 | [Fournitures et pièces de rechange pour matériel informatique](2026-12-18_012-2026_431051.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 18/12/2026 15:00 | 22/12/FNC/2026 | [Achat de fourniture informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-18_22-12-FNC-2026_432049.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | BC-254-ISSS-2026 | [Achat de consommable dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-18_BC-254-ISSS-2026_431783.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 18/12/2026 15:00 | BC-253-ISSS-2026 | [Achat de fournitures informatiques dans le cadre du projet « Conception d’un système embarqué intelligent pour la classi](2026-12-18_BC-253-ISSS-2026_431703.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 16:00 | 28/12/FNC2026 | [Achat de fourniture informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-18_28-12-FNC2026_432111.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 16:00 | 158FCT-FSAC/2026 | [Achat de Fournitures informatiques pour (Formation continue-FSAC)](2026-12-18_158FCT-FSAC-2026_432110.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 18/12/2026 16:40 | 17-12/2026 | [Fourniture de toners originaux pour les imprimantes de l’École Nationale de Commerce et de Gestion de Tanger.](2026-12-18_17-12-2026_432195.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 18/12/2026 17:00 | 189/FONC/2026/UIT | [Achat de toners au profit de la présidence de l’Université Ibn Tofail de Kénitra.](2026-12-18_189-FONC-2026-UIT_432196.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 18/12/2026 18:00 | 08/2026 | [Acquisition de matière d’œuvre, consommables et petit outillage informatique destinés aux travaux pratiques de câblage r](2026-12-18_08-2026_432081.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
+| 18/12/2026 18:00 | 51/2026/CQA-SAT | [Achat de fournitures techniques, informatiques et audiovisuelles.](2026-12-18_51-2026-CQA-SAT_432213.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 18/12/2026 22:00 | AAPBCN-16-26-F.MAT/INFO | [Achat de Fournitures pour matériel technique et informatique](2026-12-18_AAPBCN-16-26-F-MAT-INFO_431087.md) | Commune territorial TLITE | TATA |
 | 19/12/2026 15:00 | 33/CC/2026 | [Achat de fournitures informatique](2026-12-19_33-CC-2026_431921.md) | CAISSE DE COMPENSATION | RABAT |
 | 21/12/2026 10:00 | 18/2026 | [Achat de toners d’imprimantes pour les services de la Commune](2026-12-21_18-2026_431804.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 668/2026 | [ACHAT DE FOURNITURE INFORMATIQUE DEPARTEMENTS](2026-12-21_668-2026_382487.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 21/12/2026 11:00 | BCHSR/62/2026 | [Achat de fongible informatique.](2026-12-21_BCHSR-62-2026_431692.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (172)
+## Clôturés (173)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 18:40 | 114/2026/BG | [ACHAT DEFOURNITURE DE TRANSMISSION AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-16_114-2026-BG_430753.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 18:00 | 21/2026 | [Achat de fournitures informatiques (clé USB) pour LA DIRECTION PREFECTORALE DE L HABITAT ET DE LA POLITIQUE DE LA VILLE ](2026-12-16_21-2026_430704.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
 | 16/12/2026 17:30 | 43/ENCGF/2026 | [Achat de fournitures informatiques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès](2026-12-16_43-ENCGF-2026_430696.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 16/12/2026 16:45 | 22/2026 | [Achat de barrette mémoire RAM pour ordinateur de bureau](2026-12-16_22-2026_430661.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
@@ -161,4 +167,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 63/2026 | [achat de fourniture pour le matériel informatique pour la dpm de Jebha](2026-12-14_63-2026_429166.md) | DELEGATION DES PECHES MARITIMES DE JEBHA | CHEFCHAOUEN |
 | 14/12/2026 10:00 | 21/2026 | [Achat de fongibles informatique relevant du District Sanitaire Casa-Anfa.](2026-12-14_21-2026_427126.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 14/12/2026 10:00 | BER/24/2026 | [Achat de fourniture informatique pour la DPETLE de Berkane.](2026-12-14_BER-24-2026_428605.md) | DIRECTION PROVINCIALE DE L'ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE BERKANE | BERKANE |
-| 14/12/2026 09:45 | 41/PT/BG/2026 | [Fourniture de matériel informatique de la province de Tan-Tan](2026-12-14_41-PT-BG-2026_428872.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |

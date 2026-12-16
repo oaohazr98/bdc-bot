@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 18/12/2026 11:00 | DP-077_FES/26 | [TRAVAUX DE REAMENAGEMENT DE LA ZONE DE TRI DECHETS - AEROPORT FES SAIS](2026-12-18_DP-077_FES-26_431427.md) | ONDA - AEROPORT FES SAIS | MAROC, FES |
 
 ## Clôturés (3)
 

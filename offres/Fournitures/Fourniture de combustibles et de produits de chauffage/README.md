@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 23/2026 | [Achat de la matière d’œuvre et petit outillage « Gaz » pour le complexe de formation professionnelle industriel OUJDA.](2026-12-17_23-2026_430884.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 17/12/2026 14:00 | AA52/2026 | [Achat de bois de chauffage pour le CF Moyen Atlas](2026-12-17_AA52-2026_431109.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
 | 17/12/2026 16:00 | 40/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE » AU PROFIT DE L’INTERNAT L’ISMTRL TAOURIRT](2026-12-17_40-2026_431425.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 18/12/2026 14:00 | 114/2026 | [Achat de Gasoil pour le groupe électrogène de la cité.](2026-12-18_114-2026_431935.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:30 | 11/2026 | [Frais de chauffage et Produits de chauffage au profit de la commune Amersid.](2026-12-18_11-2026_431343.md) | Commune de AMERSID | MIDELT |
 
 ## Clôturés (21)

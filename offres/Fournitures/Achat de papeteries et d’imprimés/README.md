@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 90/2026 | [Achat des agendas et calendriers pour la Polyclinique CNSS Oujda](2026-12-18_90-2026_431452.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 18/12/2026 12:00 | 5/2026 | [ACHAT DES IMPRIMES](2026-12-18_5-2026_431712.md) | Arrondissement de AL-FIDA | CASABLANCA |
 | 18/12/2026 12:00 | 50/2026CMC | [Achat de papiers et cartons d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cit](2026-12-18_50-2026CMC_431638.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 18/12/2026 14:00 | HER/24/2026 | [Achat des imprimés techniques](2026-12-18_HER-24-2026_431755.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 16:00 | 127/2026 | [Achat des imprimés pour la polyclinique CNSS](2026-12-18_127-2026_432104.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
