@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 13:00 | 31-2026 | [Achat de cartouche encre pour matériel informatique.](2026-12-17_31-2026_431136.md) | Commune de SIDI BOUSHAB | CHTOUKA-AIT BAHA |
 | 17/12/2026 15:00 | 47/2026CMC | [Achat de supports de découpe et de gravure destinée à la formation au sein du pôle Arts et Industries Graphiques de la C](2026-12-17_47-2026CMC_431280.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 16:00 | 48/2026CMC | [Achat de supports d’impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des Méti](2026-12-17_48-2026CMC_431359.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 11:00 | 19/2026 | [Achat des rouleaux de papiers et de calque stable](2026-12-18_19-2026_430960.md) | AGENCE URBAINE DE MEKNES | MEKNES |
@@ -14,10 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 64/2026 | [Achat d’ Agenda personnalisé avec cinq pièces au profit de l’ENCG Casablanca.](2026-12-18_64-2026_431550.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
 | 18/12/2026 13:00 | 51/2026CMC | [Achat de consommables d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des ](2026-12-18_51-2026CMC_431839.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 
-## Clôturés (45)
+## Clôturés (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 31-2026 | [Achat de cartouche encre pour matériel informatique.](2026-12-17_31-2026_431136.md) | Commune de SIDI BOUSHAB | CHTOUKA-AIT BAHA |
 | 16/12/2026 16:00 | 221/2026 | [ACHAT DES PRODUITS POUR IMPRESSION](2026-12-16_221-2026_430516.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 16/12/2026 15:30 | 36/FMD/2026 | [Achat de produits d'impression au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-16_36-FMD-2026_430420.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 16/12/2026 15:00 | 054/2026 | [Achat des consommables pour photocopieurs au profit de la faculté des lettres et des sciences humaines Ain Chock de Casa](2026-12-16_054-2026_430337.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |

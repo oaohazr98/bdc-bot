@@ -2,22 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 09:45 | 27/12/FNC/2026 | [Acquisition de Matériel Audiovisuel pour le Département de Biologie de la Faculté des Sciences D’El Jadida.](2026-12-17_27-12-FNC-2026_430565.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 17/12/2026 10:00 | 75/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-17_75-I2S-2026_430301.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 17/12/2026 10:00 | 105/FSSM/2026 | [Achat de matériel audiovisuel au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-17_105-FSSM-2026_430020.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 17/12/2026 12:00 | 84/2026 | [Achat de matériel audiovisuel pour l'ENSM:](2026-12-17_84-2026_431020.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
-| 17/12/2026 12:00 | 15/12/HB/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-17_15-12-HB-2026_431017.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 17/12/2026 12:00 | 110-BC-FSJP-2026 | [Achat de matériel audiovisuel](2026-12-17_110-BC-FSJP-2026_430993.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
-| 17/12/2026 12:00 | 109-BC-FSJP-2026 | [Achat des vidéoprojecteurs](2026-12-17_109-BC-FSJP-2026_430953.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
-| 17/12/2026 12:00 | 55F/2026 | [Achat de matériel audiovisuel](2026-12-17_55F-2026_430942.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 17/12/2026 12:00 | 79/2026 | [Achat du matériel audio-visuel-sonore et mise en lumière pour les maisons de jeunes relevant de la direction régionale d](2026-12-17_79-2026_430837.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
-| 17/12/2026 12:15 | 111-BC-FSJP-2026 | [Caméra professionnelle hybride pour captation audiovisuelle](2026-12-17_111-BC-FSJP-2026_431079.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
-| 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
-| 17/12/2026 13:00 | 88/2026/AREF-BK | [Achat de TOTEM LED au profit de l’AREF région Béni Mellal-Khenifra](2026-12-17_88-2026-AREF-BK_431030.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
 | 17/12/2026 15:30 | 07/INV-FEGA/2026 | [Achat de matériel audiovisuel au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LAREFMO](2026-12-17_07-INV-FEGA-2026_431385.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 16:00 | 1/4/12/FNC/2026 | [Achat du matériel audiovisuel pour le compte de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-17_1-4-12-FNC-2026_431353.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 17/12/2026 21:10 | 2-1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL dans le cadre du projet digital 2026](2026-12-17_2-1-9-12-INV-2026_431547.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
@@ -32,12 +20,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:40 | 2-1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-11-12-INV-2026_432028.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 15:40 | 27.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_27-FLAM-2026_432136.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
+| 21/12/2026 09:00 | 351FSTM/2026 | [Achat de matériel audiovisuel](2026-12-21_351FSTM-2026_432479.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
+| 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 
-## Clôturés (113)
+## Clôturés (125)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 21/2026 | [Achat de bacs à ordures ménagères.](2026-12-17_21-2026_427549.md) | COMMUNE AIN TIMGUENAI | SEFROU |
+| 17/12/2026 13:00 | 88/2026/AREF-BK | [Achat de TOTEM LED au profit de l’AREF région Béni Mellal-Khenifra](2026-12-17_88-2026-AREF-BK_431030.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
+| 17/12/2026 12:15 | 111-BC-FSJP-2026 | [Caméra professionnelle hybride pour captation audiovisuelle](2026-12-17_111-BC-FSJP-2026_431079.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
+| 17/12/2026 12:00 | 84/2026 | [Achat de matériel audiovisuel pour l'ENSM:](2026-12-17_84-2026_431020.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 17/12/2026 12:00 | 15/12/HB/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-17_15-12-HB-2026_431017.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 17/12/2026 12:00 | 110-BC-FSJP-2026 | [Achat de matériel audiovisuel](2026-12-17_110-BC-FSJP-2026_430993.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
+| 17/12/2026 12:00 | 109-BC-FSJP-2026 | [Achat des vidéoprojecteurs](2026-12-17_109-BC-FSJP-2026_430953.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
+| 17/12/2026 12:00 | 55F/2026 | [Achat de matériel audiovisuel](2026-12-17_55F-2026_430942.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 17/12/2026 12:00 | 79/2026 | [Achat du matériel audio-visuel-sonore et mise en lumière pour les maisons de jeunes relevant de la direction régionale d](2026-12-17_79-2026_430837.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
+| 17/12/2026 10:00 | 75/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-17_75-I2S-2026_430301.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 17/12/2026 10:00 | 105/FSSM/2026 | [Achat de matériel audiovisuel au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-17_105-FSSM-2026_430020.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 17/12/2026 09:45 | 27/12/FNC/2026 | [Acquisition de Matériel Audiovisuel pour le Département de Biologie de la Faculté des Sciences D’El Jadida.](2026-12-17_27-12-FNC-2026_430565.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
@@ -126,15 +129,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:00 | 68/2026 | [achat D’APPAREILS PHOTOS et DE CAMÉRAS VIDÉO PROFESSIONNELLES au profil des maisons des jeunes (Bouznika/Benslimane) rel](2026-12-12_68-2026_427365.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
 | 12/12/2026 15:00 | 13/DRAESL/2026 | [Achat de Mobilier de bureau pour la Direction Régionale de l'Artisanat et de l'Economie Solidaire Laayoune.](2026-12-12_13-DRAESL-2026_423084.md) | DELEGUE DE L'ARTISANAT ET L'ECONOMIE SOCIALE LAAYOUNE | LAAYOUNE, TARFAYA |
 | 12/12/2026 14:00 | 35-2026 | [Acquisition d'un téléviseur intelligent (Smart TV) 4K de 60 pouces (de type SAMSUNG ou équivalent) au profit de la Délég](2026-12-12_35-2026_427148.md) | Délégation Interministérielle aux Droits de l’Homme | RABAT |
-| 12/12/2026 13:40 | 44/BCE/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DE DEUX CENTRES D'ORIENTATION ET D'ACCOMPAGNEMENT PSYCHOLOGIQUE DES JEUNES AUX ](2026-12-12_44-BCE-2026_427220.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | CHICHAOUA, AL HAOUZ |
-| 12/12/2026 13:05 | 03/INV-FEGA/2026 | [Achat de matériel audiovisuel au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LAREFMO](2026-12-12_03-INV-FEGA-2026_427129.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
-| 12/12/2026 13:00 | 62/2026 | [ACHAT DE MATERIEL DE MUSIC AU PROFIT DES MAISONS DES JEUNES RELEVANT DE LA DIRECTION RÉGIONALE DU DÉPARTEMENT DE LA JEUN](2026-12-12_62-2026_427023.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
-| 12/12/2026 12:30 | 31CUAR2026 | [Achat de matériel audiovisuel, sonore et de mise en lumière pour la salle de sport de la cité universitaire Agdal](2026-12-12_31CUAR2026_427043.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
-| 12/12/2026 12:00 | 13bis/2026/CT/Ti | [Equipement audio visuel pour la salle de réunion de la maison communale pour la Collectivité Territoriale de Tiffert n’A](2026-12-12_13bis-2026-CT-Ti_426877.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
-| 12/12/2026 12:00 | 22/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance](2026-12-12_22-2026_426766.md) | Commune JOUAMAA | FAHS-ANJRA |
-| 12/12/2026 09:00 | 90/2026 | [ACHAT DE MATERIEL AUDIO POUR SALLE DE REUNION ISPITS MARRAKECH](2026-12-12_90-2026_426726.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - MARRAKECH | MARRAKECH |
-| 12/12/2026 09:00 | 65/2026 | [Achat d'Équipements Audiovisuels, Scéniques et Prise de Vue pour les maisons des jeunes BOUZNIKA ET BENSLIMANE relevant ](2026-12-12_65-2026_426689.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
-| 11/12/2026 22:30 | 44/DRC/2026 | [ACHAT DE MATERIEL AUDIOVISUEL AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA ET DES ETABLISSEMENTS](2026-12-11_44-DRC-2026_426701.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KHEMISSET |
-| 11/12/2026 20:00 | 37/2026 | [Achat des smartphones pour la délégation des Pêches maritimes de m'diq](2026-12-11_37-2026_426635.md) | DELEGATION DES PECHES MARITIMES DE M'DIQ | MDIQ-FNIDEQ |
-| 11/12/2026 17:45 | 10/2026 | [Achat des enceintes audio Bluetooth portables pour le Complexe intégré de l’artisanat de Nador](2026-12-11_10-2026_426600.md) | Directeur de l'Artisanat de Nador | NADOR |
-| 11/12/2026 17:00 | 5/12/FNC/2026 | [Achat microphones pour l'ENCG Agadir](2026-12-11_5-12-FNC-2026_426465.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |

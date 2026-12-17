@@ -2,18 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 17/12/2026 16:00 | 13/2026/DRANEF-BMK | [Étude et contrôle de la conformité de la composition du substrat d’élevage des plants forestiers produits dans la pépini](2026-12-17_13-2026-DRANEF-BMK_430861.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | AZILAL |
+| 18/12/2026 16:00 | 15/2026/DRANEFBMK | [Étude et contrôle de la conformité de la composition du substrat d’élevage des plants forestiers produits dans la pépini](2026-12-18_15-2026-DRANEFBMK_431701.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | AZILAL |
+
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 17/12/2026 13:00 | 68/2026 | [Analyse physico-chimique du sol pour les travaux de recherche du projet : PRIMA : Agroforesteam 1ère tranche à la FST de](2026-12-17_68-2026_431018.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
-| 17/12/2026 16:00 | 13/2026/DRANEF-BMK | [Étude et contrôle de la conformité de la composition du substrat d’élevage des plants forestiers produits dans la pépini](2026-12-17_13-2026-DRANEF-BMK_430861.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | AZILAL |
-| 18/12/2026 16:00 | 15/2026/DRANEFBMK | [Étude et contrôle de la conformité de la composition du substrat d’élevage des plants forestiers produits dans la pépini](2026-12-18_15-2026-DRANEFBMK_431701.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | AZILAL |
-
-## Clôturés (15)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 16/12/2026 16:30 | 30/2026/DPETZAGORA | [Programme de réhabilitation des zones sinistrées par les inondations dans le sud-est du Royaume : Contrôle et suivi de l](2026-12-16_30-2026-DPETZAGORA_430608.md) | CHARGE DE LA DIRECTION PROVINCIALE D'EQUIPEMENT DE ZAGORA | ZAGORA |
 | 16/12/2026 15:45 | 85/2026/CRRAR | [Réalisation de la prestation des analyses génomiques (génotypage et séquençage du génome entier) d’échantillons d’ADN d’](2026-12-16_85-2026-CRRAR_430321.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 16/12/2026 14:00 | 13/2026/INDH | [CONTRÔLE DE LA QUALITE DES TRAVAUX DE CONSTRUCTION DE DAR ATTALIB ET DAR ATTALIBA A LA COMMUNE ZERKTEN, PROVINCE D’AL HA](2026-12-16_13-2026-INDH_430166.md) | GOUVERNEUR DE LA PROVINCE D'EL HAOUZ | AL HAOUZ |

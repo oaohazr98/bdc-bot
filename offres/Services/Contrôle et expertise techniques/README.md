@@ -2,23 +2,23 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 11:00 | 39/2026 | ❌ [Étude technique pour la mise à niveau de l’éclairage public et suivi des travaux au niveau de la traversée de Sidi Boukn](2026-12-17_39-2026_430288.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
-| 17/12/2026 12:00 | 29/2026 | [SUIVI ET CONTROLE DES TRAVAUX D'AMENAGEMENT ET CONSTRUCTION DES PISTES AUX DOUARS RELEVANT DE LA COMMUNE KASBAT BEN MCHI](2026-12-17_29-2026_430978.md) | Commune rurale de KASBAT BEN MCHICH | BERRECHID |
-| 17/12/2026 13:00 | 51/CSO/2026 | [ETUDE D’EXPERTISE, ANALYSE ET CONTROLE DE LA STABILITE DES BATIMENTS DU SIEGE DE LA COMMUNE DE SIDI OUASSAY PROVINCE DE ](2026-12-17_51-CSO-2026_431151.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
 | 17/12/2026 21:00 | 27/BC/CPZ/2026 | [PRESTATIONS DE LABORATOIRE RELATIVES À L’ÉTUDE GÉOTECHNIQUE, AU CONTRÔLE DE LA QUALITÉ DES MATÉRIAUX ET AU SUIVI DES TRA](2026-12-17_27-BC-CPZ-2026_431496.md) | Province de ZAGORA | ZAGORA |
 | 18/12/2026 10:00 | BC33/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-18_BC33-2026_431531.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 18/12/2026 12:00 | 117/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du log](2026-12-18_117-2026-DRANEF-MS_431612.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
 | 18/12/2026 12:30 | 23/2026 | [Expertise technique générale du Béton des pistes relevant aux différentes douras Ain Beida.](2026-12-18_23-2026_431729.md) | Commune rurale de AIN BEIDA | OUEZZANE |
 | 21/12/2026 12:00 | 66/2026/EDST | [Suivi des travaux d'aménagement des structures sanitaires, ruraux et urbains, relevant du District Sanitaire de Tétouan](2026-12-21_66-2026-EDST_432197.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 
-## Clôturés (34)
+## Clôturés (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 51/CSO/2026 | [ETUDE D’EXPERTISE, ANALYSE ET CONTROLE DE LA STABILITE DES BATIMENTS DU SIEGE DE LA COMMUNE DE SIDI OUASSAY PROVINCE DE ](2026-12-17_51-CSO-2026_431151.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
+| 17/12/2026 12:00 | 29/2026 | [SUIVI ET CONTROLE DES TRAVAUX D'AMENAGEMENT ET CONSTRUCTION DES PISTES AUX DOUARS RELEVANT DE LA COMMUNE KASBAT BEN MCHI](2026-12-17_29-2026_430978.md) | Commune rurale de KASBAT BEN MCHICH | BERRECHID |
+| 17/12/2026 11:00 | 39/2026 | ❌ [Étude technique pour la mise à niveau de l’éclairage public et suivi des travaux au niveau de la traversée de Sidi Boukn](2026-12-17_39-2026_430288.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
 | 16/12/2026 17:30 | 22/2026/BG | [Contrôle et optimisation des études et suivi des travaux de construction poste Khalifa Sidi Amer - Province De Khénifra.](2026-12-16_22-2026-BG_430658.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | MAROC, KHENIFRA |
 | 16/12/2026 17:30 | 21/2026/BG | [Contrôle et optimisation des études et suivi des travaux de construction des Logements Administratifs De Caïd El Hammam ](2026-12-16_21-2026-BG_430598.md) | GOUVERNEUR DE LA PROVINCE DE KHENIFRA | MAROC, KHENIFRA |
 | 16/12/2026 16:30 | 40/2026 | [Étude technique pour la mise à niveau de l’éclairage public au niveau de la traversée de Sidi Bouknadel (RN1) sur 3,5 Km](2026-12-16_40-2026_430477.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |

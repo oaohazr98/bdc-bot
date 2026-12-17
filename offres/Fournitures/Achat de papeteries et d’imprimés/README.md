@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
-| 17/12/2026 10:00 | 90/2026 | [L'achat des imprimées au profit de la commune d'assilah](2026-12-17_90-2026_430624.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
-| 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |
-| 17/12/2026 12:00 | 33/2026 | [Achat de rames de papiers au profit des services de la commune d’ER-RICH](2026-12-17_33-2026_430951.md) | Commune urbaine de ER-RICH | MIDELT |
 | 17/12/2026 15:30 | BDC30/2026/CAM | [ACHAT DE Papier A5](2026-12-17_BDC30-2026-CAM_431273.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
 | 17/12/2026 15:30 | 25/2026 | [Achat des imprimés de pèlerinage relevant du District Sanitaire Casa-Anfa.](2026-12-17_25-2026_431251.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 18/12/2026 10:00 | 70/ESTKS/2026 | [Achat de Rames de papier au profit de l’EST – El Kelâa des Sraghna.](2026-12-18_70-ESTKS-2026_431326.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
@@ -20,12 +16,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | HER/24/2026 | [Achat des imprimés techniques](2026-12-18_HER-24-2026_431755.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 16:00 | 127/2026 | [Achat des imprimés pour la polyclinique CNSS](2026-12-18_127-2026_432104.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
+| 19/12/2026 12:00 | 108/2026/GST | [Achat d’imprimés Pour Le District Sanitaire De Ouazzane.](2026-12-19_108-2026-GST_432269.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
+| 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (51)
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |
+| 17/12/2026 12:00 | 33/2026 | [Achat de rames de papiers au profit des services de la commune d’ER-RICH](2026-12-17_33-2026_430951.md) | Commune urbaine de ER-RICH | MIDELT |
+| 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |
+| 17/12/2026 10:00 | 90/2026 | [L'achat des imprimées au profit de la commune d'assilah](2026-12-17_90-2026_430624.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 16/12/2026 14:30 | 11/BP/2026 | [CONCEPTION, IMPRESSION DE DOCUMENTS AU PROFIT DE CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_11-BP-2026_430272.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 16/12/2026 14:30 | 41/2026ESTN | [Frais d’impression pour l’enseignement](2026-12-16_41-2026ESTN_429965.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 16/12/2026 12:00 | 84/PA/2026 | [Achat de papier d’impression et de papier pour diplômes au profit de la Faculté des Sciences Juridiques, Économiques et ](2026-12-16_84-PA-2026_428519.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |

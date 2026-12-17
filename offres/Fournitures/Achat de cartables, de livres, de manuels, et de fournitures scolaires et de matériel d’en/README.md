@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 57/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-17_57-2026_430549.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
-| 17/12/2026 12:00 | 83/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_83-2026_430938.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | FQUIH BEN SALAH |
-| 17/12/2026 12:00 | 82/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_82-2026_430930.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHENIFRA |
-| 17/12/2026 12:00 | 13/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour la filière « AIDE EDUCATEUR EN PRESCOLAIRE » au profit du C](2026-12-17_13-2026-CFPLKEK_430929.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
-| 17/12/2026 12:00 | 81/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_81-2026_430922.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHOURIBGA |
-| 17/12/2026 12:00 | 80/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_80-2026_430916.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | AZILAL |
-| 17/12/2026 12:00 | 34/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-17_34-2026_430680.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 17/12/2026 12:30 | 08/CPGE/TAZA/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU CPGE -TAZA.](2026-12-17_08-CPGE-TAZA-2026_430415.md) | LYCEE QUALIFIANT CHARIF AL IDRISSI - CENTRE CPGE TAZA | MAROC, TAZA |
-| 17/12/2026 13:00 | 26/2026/CFPT2 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières de gestion et de commerce](2026-12-17_26-2026-CFPT2_430679.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 2 | MAROC, TANGER-ASSILAH |
 | 17/12/2026 15:00 | 26/2026 | [ACHAT FOURNITURE D'ENSEIGNEMENT](2026-12-17_26-2026_431323.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 17/12/2026 15:00 | 113/2026 | [Acquisition de matériel d'enseignement](2026-12-17_113-2026_431206.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 15:30 | OFP/DRFM/CFSOCIAL/N06/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-17_OFP-DRFM-CFSOCIAL-N06-2026_430747.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
@@ -36,11 +27,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | 4.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "KITS ARDUINO"](2026-12-19_4-CPGELMIF2026_431986.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
+| 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 
-## Clôturés (62)
+## Clôturés (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 26/2026/CFPT2 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières de gestion et de commerce](2026-12-17_26-2026-CFPT2_430679.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 2 | MAROC, TANGER-ASSILAH |
+| 17/12/2026 12:30 | 08/CPGE/TAZA/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU CPGE -TAZA.](2026-12-17_08-CPGE-TAZA-2026_430415.md) | LYCEE QUALIFIANT CHARIF AL IDRISSI - CENTRE CPGE TAZA | MAROC, TAZA |
+| 17/12/2026 12:00 | 83/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_83-2026_430938.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | FQUIH BEN SALAH |
+| 17/12/2026 12:00 | 82/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_82-2026_430930.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHENIFRA |
+| 17/12/2026 12:00 | 13/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour la filière « AIDE EDUCATEUR EN PRESCOLAIRE » au profit du C](2026-12-17_13-2026-CFPLKEK_430929.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
+| 17/12/2026 12:00 | 81/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_81-2026_430922.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHOURIBGA |
+| 17/12/2026 12:00 | 80/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_80-2026_430916.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | AZILAL |
+| 17/12/2026 12:00 | 34/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-17_34-2026_430680.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 17/12/2026 10:00 | 57/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-17_57-2026_430549.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |

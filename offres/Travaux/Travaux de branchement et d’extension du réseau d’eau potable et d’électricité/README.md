@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:30 | 24/2026 | [TRAVAUX D’ALIMENTATION EN EAU POTABLE. EQUIPEMENT D’UN (01) PUITS A LA CT DE TNINE AMELLOU.](2026-12-17_24-2026_430819.md) | Commune de TNINE AMELLOU | SIDI IFNI |
-| 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
-| 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |
-| 17/12/2026 12:00 | 26/2026 | [Adduction l’eau potable au DOUAR OULAD SALEM DHAR au profit De La Commune AIN LEGDAH.](2026-12-17_26-2026_430946.md) | Commune rurale de AIN LEGDAH | TAOUNATE |
 | 17/12/2026 21:00 | 16/2026 | [TRAVAUX DE REALISATION DES FORAGES D EXPLOITATION AUX DIVERS DOUARS RELEVANTDE LA COMMUNE DE MGARTO](2026-12-17_16-2026_431542.md) | Commune de M'GARTO | SETTAT |
 | 18/12/2026 10:00 | 59/2026 | [Modification de réseaux basse tension du bd Zrektouni tranche 2 /CT Khénifra](2026-12-18_59-2026_431040.md) | Commune urbaine de KHENIFRA | KHENIFRA |
 | 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |
@@ -21,12 +17,19 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:30 | 42/INV/2026 | [TRAVAUX DE BRANCHEMENT ET EXTENSION ET DEPLACEMENT DU RÉSEAU LOCAL ET CONDUITED'EAU POTABLE Y COMPRIS LES TRAVAUX TIERS ](2026-12-18_42-INV-2026_432036.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 16:00 | 32/LAKH/2026 | [Aménagement et réparation des canalisations d'alimentation en eau potable endommagées.](2026-12-18_32-LAKH-2026_431835.md) | Commune de LAKHZAZRA | SETTAT |
 | 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
+| 19/12/2026 12:00 | 57-2026 | [EXTENTION DE RESEAU ELECTRIQUE AU DOUAR AIT MOUSSA ,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_57-2026_432398.md) | COMMUNE LAANOUSSAR | SEFROU |
+| 19/12/2026 13:00 | 58-2026 | [EXTENSION DU RESEAU D EAU POTABLE AU DOUAR AIN JORF,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_58-2026_432517.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
+| 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 
-## Clôturés (23)
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
+| 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |
+| 17/12/2026 12:00 | 26/2026 | [Adduction l’eau potable au DOUAR OULAD SALEM DHAR au profit De La Commune AIN LEGDAH.](2026-12-17_26-2026_430946.md) | Commune rurale de AIN LEGDAH | TAOUNATE |
+| 17/12/2026 10:30 | 24/2026 | [TRAVAUX D’ALIMENTATION EN EAU POTABLE. EQUIPEMENT D’UN (01) PUITS A LA CT DE TNINE AMELLOU.](2026-12-17_24-2026_430819.md) | Commune de TNINE AMELLOU | SIDI IFNI |
 | 16/12/2026 14:00 | 24/BP/2026 | [FOURNITURE ET POSE D’UNE POMPE IMMERGEE AU PROFIT DE LA COMMUNE DE BNI SAID, PROVINCE DE TETOUAN.](2026-12-16_24-BP-2026_430299.md) | Province de TETOUAN | TETOUAN |
 | 15/12/2026 16:00 | BC119/2026/INDH/PT | [Travaux d’aménagement de Bornes Fontaines pour AEP du douar Kasbat dhar chouk Relevant de la Commune BOUHLOU de la Provi](2026-12-15_BC119-2026-INDH-PT_427665.md) | GOUVERNEUR DE LA PROVINCE DE TAZA | TAZA |
 | 15/12/2026 15:30 | 31-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-15_31-2026_428027.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |

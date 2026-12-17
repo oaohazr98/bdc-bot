@@ -2,20 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
-| 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
-| 17/12/2026 11:00 | 58/2026 | [Achat de produits de nettoyage destinés à la direction régionale du Ministère délégué auprès du Ministère de la jeunesse](2026-12-17_58-2026_430569.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
-| 17/12/2026 11:30 | 26/2026 | [Achat des produits et outils désinfectants à la commune de Tainaste](2026-12-17_26-2026_430355.md) | COMMUNE TAINASTE | TAZA |
-| 17/12/2026 12:00 | 44.2026 | [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-17_44-2026_430175.md) | Commune de TANGARFA | SIDI IFNI |
-| 17/12/2026 12:00 | 11/2026/CPN | [Achat de produits désinfectants pour le nettoyage des locaux de l'administration](2026-12-17_11-2026-CPN_429521.md) | Province de NADOR | MAROC, NADOR |
-| 17/12/2026 12:00 | 110/2026/81000 | [Achat produits & fournitures d'entretien pour la polyclinique CNSS Hay Hassani](2026-12-17_110-2026-81000_431028.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 17/12/2026 12:00 | 25/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-17_25-2026_430981.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 17/12/2026 12:00 | 23/2026 | [ACHAT DE PRODUIT MENAGER](2026-12-17_23-2026_430963.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 17/12/2026 12:15 | 72/CTAMRI/2026 | [ACHAT TUYAUX POUR ARROSAGE AU PROFIT DE LA COMMUNE](2026-12-17_72-CTAMRI-2026_431022.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 17/12/2026 14:00 | 13/12/FNC/2026 | [ACHAT DE PRODUITS D’ENTRTIEN pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-17_13-12-FNC-2026_431200.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 14:30 | 49/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_49-2026_430972.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 14:30 | 477/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-17_477-ENA-2026_431257.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -35,14 +25,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:30 | 22/2026 | [Achat de fourniture d’hygiène et de santé pour le district sanitaire Sidi Bernoussi.](2026-12-18_22-2026_431889.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 18/12/2026 16:00 | 19/2026 | [Achat de produits d'entretien ménager](2026-12-18_19-2026_432057.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:00 | 18/2026 | [Achat de produits désinfectants.](2026-12-18_18-2026_432000.md) | Commune rurale de OULAD FREIHA | SETTAT |
+| 19/12/2026 12:00 | 23/2026 | [ACHAT DE PRODUITS DÉSINFECTANTS POUR LA COMMUNE MZOUDA.](2026-12-19_23-2026_432392.md) | Commune M'ZOUDA | CHICHAOUA |
 | 21/12/2026 10:00 | 37/2026 | [ACHATS DE PRODUIT DE NETTOYAGE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM AR](2026-12-21_37-2026_431513.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 11:00 | 43-2026 | [Achat de Produits de Désinfection](2026-12-21_43-2026_430980.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 61-2026-CNSSDRO | [Achat produits d’entretien pour la Direction Régionale CNSS Orient et agences rattachées y compris la DCO/Perception](2026-12-21_61-2026-CNSSDRO_431471.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
+| 21/12/2026 11:00 | 89/MR/2026 | [Achat de produits d'hygiene et de désinfection pour la direction provinciale de Marrakech.](2026-12-21_89-MR-2026_432417.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (156)
+## Clôturés (166)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:15 | 72/CTAMRI/2026 | [ACHAT TUYAUX POUR ARROSAGE AU PROFIT DE LA COMMUNE](2026-12-17_72-CTAMRI-2026_431022.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
+| 17/12/2026 12:00 | 44.2026 | [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-17_44-2026_430175.md) | Commune de TANGARFA | SIDI IFNI |
+| 17/12/2026 12:00 | 11/2026/CPN | [Achat de produits désinfectants pour le nettoyage des locaux de l'administration](2026-12-17_11-2026-CPN_429521.md) | Province de NADOR | MAROC, NADOR |
+| 17/12/2026 12:00 | 110/2026/81000 | [Achat produits & fournitures d'entretien pour la polyclinique CNSS Hay Hassani](2026-12-17_110-2026-81000_431028.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 17/12/2026 12:00 | 25/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-17_25-2026_430981.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 17/12/2026 12:00 | 23/2026 | [ACHAT DE PRODUIT MENAGER](2026-12-17_23-2026_430963.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 17/12/2026 11:30 | 26/2026 | [Achat des produits et outils désinfectants à la commune de Tainaste](2026-12-17_26-2026_430355.md) | COMMUNE TAINASTE | TAZA |
+| 17/12/2026 11:00 | 58/2026 | [Achat de produits de nettoyage destinés à la direction régionale du Ministère délégué auprès du Ministère de la jeunesse](2026-12-17_58-2026_430569.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
+| 17/12/2026 10:30 | BCHREY/10/2026 | [Achat de produits d'hygiéne](2026-12-17_BCHREY-10-2026_427412.md) | HOPITAL AL AYACHI | SALE |
+| 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 09:00 | 17/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-17_17-2026-DRANEF-GON_429922.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 17/12/2026 09:00 | 47/DRANEF.O/2026 | [Achat de détergents et produits de nettoyage pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_47-DRANEF-O-2026_429565.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 09:00 | 18/2026 | [Achat de produit d hygiène au profit des internes des Etablissements scolaires relevant de la direction provinciale de k](2026-12-17_18-2026_428481.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
@@ -133,13 +135,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 100/2026/IMM | [ACHAT DE FOURNITURES ET DE PRODUITS D'ENTRETIEN ET DE NETTOYAGE POUR L'INSTITUT DES MINES DE MARRAKECH](2026-12-14_100-2026-IMM_429011.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:00 | 09/12/FNC/2026 | [Achat de produits de nettoyage et de désinfection](2026-12-14_09-12-FNC-2026_428404.md) | FACULTE POLYDISCIPLINAIRE SIDI BENNOUR | EL JADIDA |
 | 14/12/2026 10:00 | 51/2026 | [Achat de produits de nettoyage destinés à la direction régionale du Ministère délégué auprès du Ministère de la jeunesse](2026-12-14_51-2026_429177.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
-| 14/12/2026 09:20 | BER/22/2026 | [Achat de produits de nettoyage pour la DPETL de Berkane.](2026-12-14_BER-22-2026_428559.md) | DIRECTION PROVINCIALE DE L'ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE BERKANE | BERKANE |
-| 14/12/2026 09:00 | 15/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-14_15-2026-DRANEF-GON_427230.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
-| 14/12/2026 09:00 | 45/2026 | [Achat de produits de nettoyage destinés au cabinet du Ministre pour le compte du Ministère de l’Intelligence Artificiell](2026-12-14_45-2026_427923.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
-| 14/12/2026 09:00 | 39/2026/DMSPSSI | [ACHAT DE PRODUITS DE NETTOYAGES POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE DE SIDI IFNI](2026-12-14_39-2026-DMSPSSI_426731.md) | DELEGUE PROVINCIAL DE LA SANTE PROVINCE DE SIDI IFNI | SIDI IFNI |
-| 14/12/2026 09:00 | 14-2026 | [ACHAT DE PRODUITS D'ENTRETIEN POUR LES ETABLISSEMENTS DE JEUNES RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE DE C](2026-12-14_14-2026_428382.md) | Délégation Provinciale de la Jeunesse et Sports- Chichaoua | CHICHAOUA |
-| 14/12/2026 08:30 | BCE/GEP/68/2026 | [Achat d’articles nécessaire pour le nettoyage du siège de la Direction Provinciale de l’Équipement du Transport et de la](2026-12-14_BCE-GEP-68-2026_428969.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 14/12/2026 08:00 | DREE/42/2026 | [Achat de fourniture de détergents et Nettoyage nécessaire pour le bon fonctionnement des services relevant de la directi](2026-12-14_DREE-42-2026_426823.md) | DIRECTEUR REGIONAL D'EQUIPEMENT GRAND CASA ET DIRECTEUR PROVINCIAL D'EQUIPEMENT DU GRAND CASA | CASABLANCA |
-| 13/12/2026 22:10 | 28/2026 | [Achat de produits d'hygiène et de désinfection pour le compte de la délégation des pêches maritime de Laâyoune.](2026-12-13_28-2026_429145.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
-| 13/12/2026 19:00 | 50/2026/PLED2 | [Détergent poudre pour machine à laver marque ARIEL ou équivalent, sac de 5,6,7 kg](2026-12-13_50-2026-PLED2_429022.md) | DIRECTEUR DE LA PRISON LOCALE EDDAKHLA 2 | DAKHLA |
-| 13/12/2026 18:30 | 05/2026/BF | [Acquisition de la matière d’œuvre pour les métiers d'employé d'étage et agent de cuisine destiné à la formation au profi](2026-12-13_05-2026-BF_424145.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |

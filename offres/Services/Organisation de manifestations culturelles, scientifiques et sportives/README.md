@@ -2,18 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (5)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 17/12/2026 14:00 | 08/12/FNC/2026 | [ACHAT de bloc-notes, porte documents, chemises… en faveur d’équipe de recherche LVSD](2026-12-17_08-12-FNC-2026_431110.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 13:00 | 81/I2S/2026 | [Prestation de restauration dans le cadre d’Equipe de recherche en sciences du sport.](2026-12-18_81-I2S-2026_431833.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 19/12/2026 12:00 | 68-ESEFB-2026 | [Organisation d'un événement scientifique « EdTech Innovation Week » pour le compte de l'École Supérieure de l'Éducation ](2026-12-19_68-ESEFB-2026_432411.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 19/12/2026 12:00 | 32/12/FNC/2026 | [Restauration collective des doctorants et membres du laboratoire IRF-SIC :Journée Scientifique IRF-SIC Lab 2026](2026-12-19_32-12-FNC-2026_432363.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 14:00 | Consultation143-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-21_Consultation143-2026ENSAM_432173.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 17/12/2026 12:00 | 130/FSJESO/2026 | [Frais d’organisation de la 5ème édition du colloque international CIREM 2026 « Gouvernance de l’intelligence artificiell](2026-12-17_130-FSJESO-2026_430631.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
-| 17/12/2026 14:00 | 08/12/FNC/2026 | [ACHAT de bloc-notes, porte documents, chemises… en faveur d’équipe de recherche LVSD](2026-12-17_08-12-FNC-2026_431110.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 13:00 | 81/I2S/2026 | [Prestation de restauration dans le cadre d’Equipe de recherche en sciences du sport.](2026-12-18_81-I2S-2026_431833.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-
-## Clôturés (31)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 16/12/2026 19:00 | 55/2026 | [Organisation de la cérémonie de remise des diplômes le 28 décembre 2026 au théâtre Mohammed V Rabat.](2026-12-16_55-2026_430748.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 16/12/2026 16:30 | 156FCT-FSAC/2026 | [Journée pédagogique de la FSAC - 21/12/2026 (Administration-FSAC)](2026-12-16_156FCT-FSAC-2026_430622.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 16/12/2026 15:30 | Consultation140-2026ENSAM | [Prestations de réception et restauration pour laboratoires le 19/12/2026 au profit de L'ENSAM de Meknès](2026-12-16_Consultation140-2026ENSAM_430472.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

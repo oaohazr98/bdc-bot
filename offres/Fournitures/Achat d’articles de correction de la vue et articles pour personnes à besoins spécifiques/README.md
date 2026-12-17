@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 19/12/2026 12:30 | AA_BC_71_2026ACAD | [Achat de lunettes destinée aux établissements scolaires primaire et collégial relevant de la direction provinciale de JE](2026-12-19_AA_BC_71_2026ACAD_431727.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 
 ## Clôturés (17)
 

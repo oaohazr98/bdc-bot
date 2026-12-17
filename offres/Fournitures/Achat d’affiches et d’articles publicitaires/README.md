@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 17/12/2026 17:00 | 39/2026/CHPESS | [l’Achat plaque de signalisation pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’E](2026-12-17_39-2026-CHPESS_429184.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
+| 21/12/2026 10:00 | 57/2026/EACCE | [Fourniture, pose et habillage d’un totem](2026-12-21_57-2026-EACCE_431071.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+
+## Clôturés (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 17/12/2026 12:00 | 010/2026 | [Fourniture et pose de plaques signalétiques pour bureaux au profil de la Faculté des Sciences Appliquées de Safi](2026-12-17_010-2026_430132.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 17/12/2026 17:00 | 39/2026/CHPESS | [l’Achat plaque de signalisation pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’E](2026-12-17_39-2026-CHPESS_429184.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 21/12/2026 10:00 | 57/2026/EACCE | [Fourniture, pose et habillage d’un totem](2026-12-21_57-2026-EACCE_431071.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
-
-## Clôturés (9)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 16/12/2026 23:30 | 258/2026DMSPSNADOR | [Achat de panneaux muraux.](2026-12-16_258-2026DMSPSNADOR_430833.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 16/12/2026 23:15 | 257/2026DMSPSNADOR | [Achat de panneaux muraux](2026-12-16_257-2026DMSPSNADOR_430827.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 14/12/2026 13:00 | 10-INDH-2026 | [Achat d'affiches et imprimés et outils de communication pour recouvrement des évènements organisés dans le cadre de l’IN](2026-12-14_10-INDH-2026_425522.md) | GOUVERNEUR DE LA PROVINCE D'EL HAJEB | EL-HAJEB |

@@ -2,17 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 47/RH/2026/INV | [TRAVAUX DE RENOVATION DU RESEAU INFORMATIQUE DE LA DIRECTION PROVINCIALE RHAMNA.](2026-12-17_47-RH-2026-INV_430219.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
-| 17/12/2026 12:00 | 13/2026 | [TRAVAUX D’INSTALLATION DE SYSTEME DE SECURITE DE LA BIBLIOTHEQUE DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A F](2026-12-17_13-2026_430584.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
-| 17/12/2026 12:00 | AMG26-030 | [la réparation du fourgon de marque IVECO 2014](2026-12-17_AMG26-030_430862.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
-| 17/12/2026 12:00 | AMG26-028 | [vidange et changement des plaquettes de frein](2026-12-17_AMG26-028_430854.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
-| 17/12/2026 13:00 | 22/2026 | [Travaux d’installation de grillage des sites d’enfouissement des déchets aux divers douars à la CT Ouisselsate province ](2026-12-17_22-2026_430936.md) | Commune rurale de OUISSELSATE | OUARZAZATE |
-| 17/12/2026 13:00 | 54/2026 | [travaux pour la mise en œuvre des panneaux solaire et accessoires pour l’alimentation du château d’eau potable à partir ](2026-12-17_54-2026_431186.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 17/12/2026 13:00 | 57F/2026 | [Fourniture et installation de Huit (08) projecteurs solaires LED autonomes, présentant les caractéristiques techniques m](2026-12-17_57F-2026_431164.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 17/12/2026 14:00 | 38/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-17_38-2026_431105.md) | Commune rurale de BNI SAID | TETOUAN |
 | 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |
 | 17/12/2026 15:00 | 28/2026 | [ACHAT ET POSE DE MATERIELS D ENRETIEN DES POINTS D'EAU](2026-12-17_28-2026_431046.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
@@ -39,10 +32,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 
-## Clôturés (91)
+## Clôturés (98)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 22/2026 | [Travaux d’installation de grillage des sites d’enfouissement des déchets aux divers douars à la CT Ouisselsate province ](2026-12-17_22-2026_430936.md) | Commune rurale de OUISSELSATE | OUARZAZATE |
+| 17/12/2026 13:00 | 54/2026 | [travaux pour la mise en œuvre des panneaux solaire et accessoires pour l’alimentation du château d’eau potable à partir ](2026-12-17_54-2026_431186.md) | Commune rurale de SIROUA | OUARZAZATE |
+| 17/12/2026 13:00 | 57F/2026 | [Fourniture et installation de Huit (08) projecteurs solaires LED autonomes, présentant les caractéristiques techniques m](2026-12-17_57F-2026_431164.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 17/12/2026 12:00 | 13/2026 | [TRAVAUX D’INSTALLATION DE SYSTEME DE SECURITE DE LA BIBLIOTHEQUE DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A F](2026-12-17_13-2026_430584.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
+| 17/12/2026 12:00 | AMG26-030 | [la réparation du fourgon de marque IVECO 2014](2026-12-17_AMG26-030_430862.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 17/12/2026 12:00 | AMG26-028 | [vidange et changement des plaquettes de frein](2026-12-17_AMG26-028_430854.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 17/12/2026 10:00 | 47/RH/2026/INV | [TRAVAUX DE RENOVATION DU RESEAU INFORMATIQUE DE LA DIRECTION PROVINCIALE RHAMNA.](2026-12-17_47-RH-2026-INV_430219.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 17/12/2026 09:00 | 74/CUT/2026 | [installation des bornes de jardin pour éclairage public de la Cité Universitaire de Tétouan.](2026-12-17_74-CUT-2026_430433.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 16/12/2026 17:35 | 15/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-16_15-12-fnc-2026_429840.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 16/12/2026 17:00 | 50-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et Remise en service des centrales de production d’oxygène](2026-12-16_50-2026_430669.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |

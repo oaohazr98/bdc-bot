@@ -2,22 +2,23 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
-| 17/12/2026 11:00 | BC20/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-17_BC20-2026-ABHM_430841.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, MIDELT |
-| 17/12/2026 12:00 | 23/2026 | [Achat de la matière d’œuvre et petit outillage « Gaz » pour le complexe de formation professionnelle industriel OUJDA.](2026-12-17_23-2026_430884.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 17/12/2026 14:00 | AA52/2026 | [Achat de bois de chauffage pour le CF Moyen Atlas](2026-12-17_AA52-2026_431109.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
 | 17/12/2026 16:00 | 40/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE » AU PROFIT DE L’INTERNAT L’ISMTRL TAOURIRT](2026-12-17_40-2026_431425.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 18/12/2026 14:00 | 114/2026 | [Achat de Gasoil pour le groupe électrogène de la cité.](2026-12-18_114-2026_431935.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:30 | 11/2026 | [Frais de chauffage et Produits de chauffage au profit de la commune Amersid.](2026-12-18_11-2026_431343.md) | Commune de AMERSID | MIDELT |
+| 22/12/2026 12:00 | 119/2026/CHM6M | [Achat de fournitures de gaz propane pour les besoins du Centre de Recherche Clinique relevant du Centre Hospitalo-Univer](2026-12-22_119-2026-CHM6M_432305.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 
-## Clôturés (22)
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:00 | 23/2026 | [Achat de la matière d’œuvre et petit outillage « Gaz » pour le complexe de formation professionnelle industriel OUJDA.](2026-12-17_23-2026_430884.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 17/12/2026 11:00 | BC20/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-17_BC20-2026-ABHM_430841.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, MIDELT |
+| 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 16/12/2026 22:00 | 38/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-16_38-CTA-2026_430811.md) | Commune de ANEMZI | MIDELT |
 | 16/12/2026 16:20 | BCE55/CHPK/2026 | [ACHAT DE GAZOIL POUR LE CENTRE HOSPITALIER PROVINCIAL D'EL KELAA DES SRAGHNA.](2026-12-16_BCE55-CHPK-2026_391662.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 16:00 | 33/BG/2026 | [ACHAT DE BOIS DE CHAUFFAGE POUR DIFFERENTS POSTES DE COMMANDEMENT (CERCLE MIDELT, CERCLE ER-RICH , CERCLE BOUMIA , CERCL](2026-12-16_33-BG-2026_430504.md) | Province de Midelt | MIDELT |

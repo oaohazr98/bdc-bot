@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 12:00 | BC-247-ISSS-2026 | [Achat de petit outillage dans le cadre du projet FP au profit de l’Institut Supérieur des Sciences de la Santé de l’Univ](2026-12-17_BC-247-ISSS-2026_430470.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 17/12/2026 12:00 | BC-246-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de](2026-12-17_BC-246-ISSS-2026_430391.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 17/12/2026 12:00 | 7/FNC/2026 | [Achat de fournitures et de produits pour les travaux de terrain et de laboratoire](2026-12-17_7-FNC-2026_431054.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 17/12/2026 12:00 | 42/2026CMC | [Achat de petit matériel et outillage de laboratoire destinée à la formation au sein du pôle Agriculture et Agro-industri](2026-12-17_42-2026CMC_428192.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
-| 17/12/2026 13:00 | 13/2026 | [ACHAT DE PETIT MATERIEL DE VACCINATION.](2026-12-17_13-2026_431156.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AMIZMIZ | AL HAOUZ |
-| 17/12/2026 13:00 | 12/FNC/2026 | [Achat de petit outillage pour le laboratoire 2GBEI](2026-12-17_12-FNC-2026_431172.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 17/12/2026 14:00 | 88/2026 | [Achat d'outillage et de matériel d'atelier pour les jeunes chercheur de l'ENSM](2026-12-17_88-2026_431192.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 17/12/2026 14:30 | 1/3/12/FNC/2026 | [Achat de fournitures de laboratoire au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-17_1-3-12-FNC-2026_431279.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 17/12/2026 15:00 | 107/FSSM/2026 | [Achat de petits outillages pour la faculté des sciences Semlalia Marrakech (CAC)](2026-12-17_107-FSSM-2026_430188.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -38,10 +32,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 84/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-21_84-2026-INRH-SIEGE-CASABLANCA_432021.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 22/12/2026 10:00 | 54/2026/EACCE | [Achat de verrerie et accessoires divers pour les laboratoires de l’EACCE.](2026-12-22_54-2026-EACCE_430956.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | LARACHE, BERKANE, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (42)
+## Clôturés (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 13/2026 | [ACHAT DE PETIT MATERIEL DE VACCINATION.](2026-12-17_13-2026_431156.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AMIZMIZ | AL HAOUZ |
+| 17/12/2026 13:00 | 12/FNC/2026 | [Achat de petit outillage pour le laboratoire 2GBEI](2026-12-17_12-FNC-2026_431172.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 17/12/2026 12:00 | BC-247-ISSS-2026 | [Achat de petit outillage dans le cadre du projet FP au profit de l’Institut Supérieur des Sciences de la Santé de l’Univ](2026-12-17_BC-247-ISSS-2026_430470.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 12:00 | BC-246-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de](2026-12-17_BC-246-ISSS-2026_430391.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 12:00 | 7/FNC/2026 | [Achat de fournitures et de produits pour les travaux de terrain et de laboratoire](2026-12-17_7-FNC-2026_431054.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 17/12/2026 12:00 | 42/2026CMC | [Achat de petit matériel et outillage de laboratoire destinée à la formation au sein du pôle Agriculture et Agro-industri](2026-12-17_42-2026CMC_428192.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 16/12/2026 17:35 | 47/2026 | [Achat de matériel scientifique au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_47-2026_430723.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 16/12/2026 16:20 | 45/2026 | [Achat de petit outillage et autre matériel au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_45-2026_430583.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 16/12/2026 16:00 | 130/2026 | [FOURNITURE D'OUTILLAGE AU PROFIT DES EQUIPES D'ENTRETIEN ROUTIER DE LA DPETL DE SIDI KACEM](2026-12-16_130-2026_425235.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM | SIDI KACEM |

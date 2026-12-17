@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 27/ENSSUP/2026 | [Travaux d’aménagement d'une serre agricole pédagogique au profit de l'Ecole Normale Supérieure Tétouan](2026-12-17_27-ENSSUP-2026_429484.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
-| 17/12/2026 12:00 | 34/2026 | [ENTRETIEN DES ESPACES VERTS](2026-12-17_34-2026_430962.md) | Commune de FASK | GUELMIM |
-| 17/12/2026 12:00 | 144/20265 | [Achat de matériels d’espace de jeu](2026-12-17_144-20265_430898.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
-| 17/12/2026 12:00 | 34/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-17_34-2026-DRANEF-CS_430888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
 | 18/12/2026 12:00 | 64/ONSSA/DR-RSK/2026 | [Entretien des espaces verts du Service Vétérinaire et du Service de Contrôle des Produits Végétaux et d’Origine Végétale](2026-12-18_64-ONSSA-DR-RSK-2026_430918.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | KHEMISSET |
 | 18/12/2026 12:00 | 51/2026 | [entretien courant d’espace verts, jardins et forets.](2026-12-18_51-2026_431676.md) | Commune urbaine de ROMMANI | KHEMISSET |
 | 18/12/2026 13:30 | 38/2026 | [Travaux de Jardinage Concernant l'Espace Verts de la Commune](2026-12-18_38-2026_431909.md) | Commune de LAQSABI TAGOUST | GUELMIM |
@@ -18,14 +14,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:45 | 132/2026 | [Travaux d’entretien des espaces verts de la ville de Chefchaouen.](2026-12-18_132-2026_431830.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 19/12/2026 12:00 | 30/2026 | [Aménagement et entretien des espaces verts de l’ISMV Derb Ghallef sur une superficie de 250 m².](2026-12-19_30-2026_431524.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 19/12/2026 12:00 | 31/2026 | [Aménagement et entretien des espaces verts de l’ISTA El Hank (110 m²) et de l’ISTA Polo (120 m²), soit 230 m² au total.](2026-12-19_31-2026_431702.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
+| 19/12/2026 18:00 | 32/2026 | [Aménagement et entretien des espaces verts de l’ISMC Hermitage sur une superficie de 120 m².](2026-12-19_32-2026_432304.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 21/12/2026 10:00 | 47/2026/OR/OZ/BC | [Aménagement et entretien des espaces verts pour divers locaux administratifs de l’ORMVAO](2026-12-21_47-2026-OR-OZ-BC_431405.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 21/12/2026 10:00 | 47/2026 | [Aménagement des espaces verts (réseau d’irrigation).](2026-12-21_47-2026_432052.md) | Commune urbaine de BOUDNIB | ERRACHIDIA |
+| 21/12/2026 10:00 | 39/2026 | [ELAGAGE ET TAILLAGE DES ARBRES ET ARBUSTES](2026-12-21_39-2026_431844.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (42)
+## Clôturés (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:00 | 34/2026 | [ENTRETIEN DES ESPACES VERTS](2026-12-17_34-2026_430962.md) | Commune de FASK | GUELMIM |
+| 17/12/2026 12:00 | 144/20265 | [Achat de matériels d’espace de jeu](2026-12-17_144-20265_430898.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 17/12/2026 12:00 | 34/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-17_34-2026-DRANEF-CS_430888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
+| 17/12/2026 10:00 | 27/ENSSUP/2026 | [Travaux d’aménagement d'une serre agricole pédagogique au profit de l'Ecole Normale Supérieure Tétouan](2026-12-17_27-ENSSUP-2026_429484.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 16/12/2026 15:00 | 64/BG/PSS/2026 | [Travaux d'aménagement des espaces verts des logements de fonction relevant de la Province de Sidi Slimane, comprenant le](2026-12-16_64-BG-PSS-2026_430370.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 16/12/2026 13:45 | 48/2026 | [Travaux d'aménagement des espaces vert de la CUT](2026-12-16_48-2026_430215.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 13:30 | 29/BC-BG2/2026 | [Travaux d’aménagement des espaces verts pour le compte de la province de Guelmim](2026-12-16_29-BC-BG2-2026_430120.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |

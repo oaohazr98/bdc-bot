@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
-| 17/12/2026 12:00 | 50/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-17_50-2026_430373.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 17/12/2026 13:00 | 58/2026/DPLA | [Achat de médicamentS pour le soin des détenus malade au profit de prison d’Assilah](2026-12-17_58-2026-DPLA_431116.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
-| 17/12/2026 13:30 | 245/2026 | [ACHAT DE MEDICAMENTS POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-17_245-2026_431048.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 17/12/2026 14:00 | 52-2026 | [Achat de médicaments destinés au service de radiologie de l’Hôpital Universitaire de Laâyoune](2026-12-17_52-2026_431140.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 17/12/2026 14:00 | 51-2026 | [Achat de produits de contraste pour le service de radiologie de l’Hôpital Universitaire de Laâyoune](2026-12-17_51-2026_431126.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 17/12/2026 16:00 | 77/2026 | [Achat de médicaments pour le bureau communal d'hygiène.](2026-12-17_77-2026_431203.md) | commune de shoul | SALE |
@@ -26,13 +22,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:30 | 34/DSFA/2026 | [Achat des medicaments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_34-DSFA-2026_432094.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 15:30 | 55/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-18_55-2026_431719.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 18/12/2026 23:45 | 53/CUC/2026 | [Achat de médicament ( Les dates d’expiration des médicaments doit être plus que (2) deux ans.)](2026-12-18_53-CUC-2026_432287.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 19/12/2026 12:00 | 72/2026 | [Achat des médicaments chroniques et psychotropes au profit des détenus de la prison locale Bourkaiz](2026-12-19_72-2026_432349.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (56)
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:30 | 245/2026 | [ACHAT DE MEDICAMENTS POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-17_245-2026_431048.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 17/12/2026 13:00 | 58/2026/DPLA | [Achat de médicamentS pour le soin des détenus malade au profit de prison d’Assilah](2026-12-17_58-2026-DPLA_431116.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
+| 17/12/2026 12:00 | 50/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-17_50-2026_430373.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 17/12/2026 11:30 | BCHREY/12/2026 | [ACHATS DE MEDICAMENTS](2026-12-17_BCHREY-12-2026_427472.md) | HOPITAL AL AYACHI | SALE |
 | 16/12/2026 19:50 | 62/2026 | [Achat de médicaments pour le fonctionnement de l'Unité médico-sociale de l'ISPITS Fès](2026-12-16_62-2026_430786.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 16/12/2026 17:35 | 41/2026/ITAT/BA | [Achat de produit pharmaceutique](2026-12-16_41-2026-ITAT-BA_430727.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 15:50 | 75/2026 | [ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -2- DU CHP HASSAN II -- BOUARFA.](2026-12-16_75-2026_430553.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |

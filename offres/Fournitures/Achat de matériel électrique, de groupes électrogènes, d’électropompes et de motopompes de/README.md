@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
-| 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
-| 17/12/2026 11:00 | 43/2026/CAE/PB | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_43-2026-CAE-PB_429978.md) | Commune rurale de AIT EL MANE | BOULEMANE |
 | 17/12/2026 14:00 | 49/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_49-2026_431176.md) | Commune rurale de BNI OUNJIL TAFRAOUT | TAOUNATE |
 | 17/12/2026 14:00 | 45/2026 | [Achat de matériel de climatisation pour la cité universitaire de Safi.](2026-12-17_45-2026_431062.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 | 17/12/2026 15:00 | 13/2026/CRRAAGD | [Achat de petit outillage pour le Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_13-2026-CRRAAGD_431150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
@@ -21,11 +18,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 32/2026/CD/SM | [ACHAT DE PETIT MATERIEL ELECTRIQUE AU PROFIT DE LA COMMUNE](2026-12-18_32-2026-CD-SM_432160.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
 | 18/12/2026 17:30 | 15/TOUB/2026 | ❌ [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_15-TOUB-2026_432238.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 18/12/2026 18:00 | 16/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_16-TOUB-2026_432246.md) | C.T. de TOUBKAL | TAROUDANNT |
+| 19/12/2026 12:00 | PCAO/2026/58 | [Fourniture de matériel pour un point d’eau au Douar Ouled Mhammed Ben Slimane commune Isly](2026-12-19_PCAO-2026-58_432336.md) | Commune d'ISLY | OUJDA-ANGAD |
 
-## Clôturés (36)
+## Clôturés (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 11:00 | 43/2026/CAE/PB | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_43-2026-CAE-PB_429978.md) | Commune rurale de AIT EL MANE | BOULEMANE |
+| 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
+| 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 16/12/2026 20:00 | 45/jeunesse/2026 | [Achat MATERIELS ELECTRIQUES POUR COLONIES DE VACANCES RAS LMA BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PROVINCIALE DE](2026-12-16_45-jeunesse-2026_430790.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 16:25 | 48/2026 | [Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_48-2026_430630.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 16/12/2026 16:25 | 39/2026Annulation | ❌ [Décision d'annulation relatif à l’Achat de matériel et outillage au profit de la Cité Universitaire Settat](2026-12-16_39-2026Annulation_430619.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |

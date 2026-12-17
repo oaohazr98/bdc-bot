@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 27/2026-BC-AUAH | [PRESTATIONS DE PRISES DE VUES AÉRIENNES EN COULEUR PAR DRONE ET ÉTABLISSEMENT DES PLANS DE RESTITUTION ET D’ORTHOPHOTOPL](2026-12-17_27-2026-BC-AUAH_430324.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 17/12/2026 11:00 | 29/2026/CTHM | [ETUDE TOPOGRAPHIQUE DES TRAVAUX DE CONSTRUCTION DU ROUTES AU NIVEAU DE TERRITOIRE DE LA COMMUNE HEL MERBAA SUR UNE LONGU](2026-12-17_29-2026-CTHM_430532.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
-| 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
-| 17/12/2026 13:00 | 52/CSO/2026 | [Etablissement des plans de bornage, pour deux parcelles communales, réservées aux moussem et parking à la plage de sidi ](2026-12-17_52-CSO-2026_431162.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
-| 17/12/2026 13:00 | 24/2026 | [Réalisation du levé topographique et du relevé des plans d’intérieur, des façades et des coupes de l’état existant du si](2026-12-17_24-2026_431157.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
 | 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
 | 17/12/2026 16:00 | 72/2026 | [Réalisation d'un levé topographique de la piste reliant douar TOUDKI et la route menant à Khmiss Ait Moussa sur une long](2026-12-17_72-2026_431381.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 18/12/2026 09:00 | 11/2026 | [Réalisation des prestations topographiques relatives à l’établissement de dossier technique cadastral de morcèlement à l](2026-12-18_11-2026_431077.md) | Commune urbaine de SOUK EL ARBA | KENITRA |
@@ -24,10 +19,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 
-## Clôturés (35)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 52/CSO/2026 | [Etablissement des plans de bornage, pour deux parcelles communales, réservées aux moussem et parking à la plage de sidi ](2026-12-17_52-CSO-2026_431162.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
+| 17/12/2026 13:00 | 24/2026 | [Réalisation du levé topographique et du relevé des plans d’intérieur, des façades et des coupes de l’état existant du si](2026-12-17_24-2026_431157.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
+| 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |
+| 17/12/2026 11:00 | 29/2026/CTHM | [ETUDE TOPOGRAPHIQUE DES TRAVAUX DE CONSTRUCTION DU ROUTES AU NIVEAU DE TERRITOIRE DE LA COMMUNE HEL MERBAA SUR UNE LONGU](2026-12-17_29-2026-CTHM_430532.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |
+| 17/12/2026 10:00 | 27/2026-BC-AUAH | [PRESTATIONS DE PRISES DE VUES AÉRIENNES EN COULEUR PAR DRONE ET ÉTABLISSEMENT DES PLANS DE RESTITUTION ET D’ORTHOPHOTOPL](2026-12-17_27-2026-BC-AUAH_430324.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 16/12/2026 14:30 | BCN36/2026 | [Levé topographique de la parcelle destinée à la construction d'un point de lecture et d'une galerie d'art à Merzouga pro](2026-12-16_BCN36-2026_430320.md) | DELEGUE DU MINISTERE DES AFFAIRES CULTURELLES ERRACHIDIA | ERRACHIDIA |
 | 16/12/2026 14:00 | 46/INV-FBS/2026 | [ETUDES TOPOGRAPHIQUES DU TERRAIN DESTINE A LA CREATION DE L'ANNEXE LMRABTA A LA C/T OULED ZMAM RELEVANT DE LA PROVINCE D](2026-12-16_46-INV-FBS-2026_430305.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 16/12/2026 12:00 | 59/2026/HZ | [Prestations topographiques au PK 302+320 et au PK 321+270 de la RN9](2026-12-16_59-2026-HZ_429927.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |

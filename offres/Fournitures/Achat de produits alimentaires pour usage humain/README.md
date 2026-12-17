@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | HER/23/2026 | [ACHAT DE LAIT MEDICAMENTEUX](2026-12-17_HER-23-2026_430309.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
-| 17/12/2026 12:30 | 20/2026 | [Achat des produits alimentaires pour organisation des réceptions au profit des invités du Conseil de la Province de Bens](2026-12-17_20-2026_431085.md) | Province de BENSLIMANE | BENSLIMANE |
 | 17/12/2026 15:00 | 06MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-17_06MOPLLOUDAYA-BF-2026_431093.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 17/12/2026 15:30 | 37CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-17_37CFP-2026_431195.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 16:10 | 27/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR ACCUEIL DE DIVERS INVITES DANS LA PROVINCE.](2026-12-17_27-2026-BG_431421.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
@@ -22,11 +19,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:50 | 78/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-18_78-2026_432143.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
 | 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
+| 19/12/2026 12:00 | 339/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_339-2026_432394.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 
-## Clôturés (57)
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:30 | 20/2026 | [Achat des produits alimentaires pour organisation des réceptions au profit des invités du Conseil de la Province de Bens](2026-12-17_20-2026_431085.md) | Province de BENSLIMANE | BENSLIMANE |
+| 17/12/2026 12:00 | 18/2026 | [Fourniture de produits d'épicerie au profit du Centre Mohammadia pour la protection sociale.](2026-12-17_18-2026_427976.md) | Conseil de la Préfecture de Rabat | RABAT |
+| 17/12/2026 10:00 | HER/23/2026 | [ACHAT DE LAIT MEDICAMENTEUX](2026-12-17_HER-23-2026_430309.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 16/12/2026 17:00 | BC/35/2026 | [Fourniture des produits alimentaires pour la DPETL d’Errachidia.](2026-12-16_BC-35-2026_430636.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | ERRACHIDIA |
 | 16/12/2026 17:00 | BC/59/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-59-KE-2026_430627.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
 | 16/12/2026 16:50 | BC/57/KE/2026 | [Fourniture des produits d’alimentation pour le personnel de l’entretien du réseau routier relevant de la DPETL de KENITR](2026-12-16_BC-57-KE-2026_430246.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |

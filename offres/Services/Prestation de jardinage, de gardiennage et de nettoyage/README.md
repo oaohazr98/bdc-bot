@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 72/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-17_72-2026-DAAJ_430770.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
-| 17/12/2026 12:00 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Supérieure de Technologie Ouarzazate. Du 01/01/2027 Au 31/12/20](2026-12-17_01-FNC-2027_430866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
-| 17/12/2026 12:00 | 33/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2026-12-17_33-2026_430881.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
-| 17/12/2026 12:00 | 1/1/12/FNC/2026 | [Prestations de nettoyage des locaux de la Faculté de Médecine et de Pharmacie de Guelmim, Du 1er Janvier 2027 au 31 Déce](2026-12-17_1-1-12-FNC-2026_430506.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
-| 17/12/2026 13:00 | 34/2026 | [Prestations de nettoyage des bâtiments de la cité universitaire OUJDA.](2026-12-17_34-2026_430850.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
 | 17/12/2026 14:40 | BCENUM13-2026 | [Prestation de surveillance et gardiennage au profit de la Délégation Régionale du Tourisme à Rabat au titre de l’année b](2026-12-17_BCENUM13-2026_431239.md) | DELEGUE REGIONAL DE TOURISME RABAT | RABAT |
 | 17/12/2026 16:00 | 31/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2026-12-17_31-2026_431368.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 17/12/2026 16:00 | 05/BI/2026 | [ravaux d'entretien des jardins du siège de la CARRSK à Kénitra, y compris la fourniture de pots de plantes d'intérieur p](2026-12-17_05-BI-2026_431205.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
@@ -27,13 +22,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | BC-33/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-18_BC-33-AREP-DOE-2026_431694.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 18/12/2026 16:50 | 21/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DES DELEGATIONS PROVINCIALES DU TOURISME DE OUARZAZATE ET TATA PAR 02 AGENTS DE S](2026-12-18_21-2026_431896.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | OUARZAZATE, TATA |
 | 18/12/2026 17:30 | 22/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2026-12-18_22-2026_432236.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
+| 19/12/2026 12:00 | 25/2026 | [Prestation de nettoyage des locaux et bâtiments du siège principal du CRMEF à Beni Mellal et ses annexes à Khouribga, Kh](2026-12-19_25-2026_432422.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA, KHOURIBGA |
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 
-## Clôturés (43)
+## Clôturés (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 34/2026 | [Prestations de nettoyage des bâtiments de la cité universitaire OUJDA.](2026-12-17_34-2026_430850.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
+| 17/12/2026 12:00 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Supérieure de Technologie Ouarzazate. Du 01/01/2027 Au 31/12/20](2026-12-17_01-FNC-2027_430866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 17/12/2026 12:00 | 33/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2026-12-17_33-2026_430881.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 17/12/2026 12:00 | 1/1/12/FNC/2026 | [Prestations de nettoyage des locaux de la Faculté de Médecine et de Pharmacie de Guelmim, Du 1er Janvier 2027 au 31 Déce](2026-12-17_1-1-12-FNC-2026_430506.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
+| 17/12/2026 10:00 | 72/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-17_72-2026-DAAJ_430770.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 16/12/2026 18:00 | 21/FDAS/FDAS | [Fourniture et plantation pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-16_21-FDAS-FDAS_430362.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 16/12/2026 16:10 | 02/12/FNC/2026 | [Prestation de Gardiennage et surveillance des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_02-12-FNC-2026_430581.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |
 | 16/12/2026 16:00 | 01/12/FNC/2026 | [Prestation de nettoyage des locaux au profit de l’ENSIAB Biougra du 01/01/2027 au 30/06/2027](2026-12-16_01-12-FNC-2026_430572.md) | ECOLE NATIONALE SUPERIEURE D'INDUSTRIE ALIMENTAIRE ET BIOTECHNOLOGIES | CHTOUKA-AIT BAHA |

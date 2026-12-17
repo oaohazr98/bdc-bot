@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 22/2026 | [ACHAT DES PNEUMATIQUES ET PIÈCES DE RECHANGE POUR LES VÉHICULES DE LA COMMUNE OULED SBIH.](2026-12-17_22-2026_430530.md) | Commune OULAD SBIH | EL KELAA DES SRAGHNA |
-| 17/12/2026 10:00 | 15MO2026 | [Achat de Matières d'œuvres ,petits outillages et didactiques (Produits et Outillages de Réparateur des véhicules automob](2026-12-17_15MO2026_430346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | AL HAOUZ |
-| 17/12/2026 12:15 | 762/CAL/2026 | [Pièces de rechange et pneumatique pour les véhicules et engins](2026-12-17_762-CAL-2026_430915.md) | CT AIN LOUH | IFRANE |
 | 17/12/2026 14:00 | 34CT.SB/2026 | [Achat de pièces de rechanges pour CAMION FUSO CANTER 199066J.](2026-12-17_34CT-SB-2026_431102.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 17/12/2026 17:00 | 63/2026 | [ENTRETIEN ET REPARATION LES VEHICULES ET ENGINS DE LA COMMUNE JAIDATE](2026-12-17_63-2026_431482.md) | Commune JAIDATE | REHAMNA |
 | 18/12/2026 08:00 | 21/2026 | [ACHAT DE MATIERE D’ŒUVRE ET DE PETIT OUTILLAGE « MECANIQUE AUTOMOBILE », NECESSAIRES E LA FORMATION AU PROFIT DES ETABLI](2026-12-18_21-2026_431055.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAROUDANT OULED TEIMA | TAROUDANNT |
@@ -17,10 +14,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:30 | BC45/2026 | [Achat de Pneus Pour Véhicules et Engins Relevant le Parc de la Commune](2026-12-18_BC45-2026_432058.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 21/12/2026 11:00 | 29/2026 | [Achat de pièces de rechange destinées à un véhicule de transport scolaire de marque Renault, type MCF8CD, modèle 2020, i](2026-12-21_29-2026_431365.md) | Commune HAD DRA | ESSAOUIRA |
 
-## Clôturés (22)
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:15 | 762/CAL/2026 | [Pièces de rechange et pneumatique pour les véhicules et engins](2026-12-17_762-CAL-2026_430915.md) | CT AIN LOUH | IFRANE |
+| 17/12/2026 10:00 | 22/2026 | [ACHAT DES PNEUMATIQUES ET PIÈCES DE RECHANGE POUR LES VÉHICULES DE LA COMMUNE OULED SBIH.](2026-12-17_22-2026_430530.md) | Commune OULAD SBIH | EL KELAA DES SRAGHNA |
+| 17/12/2026 10:00 | 15MO2026 | [Achat de Matières d'œuvres ,petits outillages et didactiques (Produits et Outillages de Réparateur des véhicules automob](2026-12-17_15MO2026_430346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | AL HAOUZ |
 | 16/12/2026 13:00 | 11/2026 | [ACHAT DE LAMES DE DÉNEIGEMENT ET ACCESSOIRES DE FIXATION POUR LES ENGINS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRAC](2026-12-16_11-2026_429932.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 15/12/2026 15:00 | 109/2026/PFG/BG | [Achat de pièces de rechange pour le parc auto de la province de Figuig a Bouarfa](2026-12-15_109-2026-PFG-BG_429601.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 15/12/2026 12:00 | 35/2026 | [achat des pneus pour chariot de tracteur.](2026-12-15_35-2026_429092.md) | Collectivité territoriale de OUIJJANE | TIZNIT |

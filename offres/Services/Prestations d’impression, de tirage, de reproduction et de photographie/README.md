@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 19/2026/aut | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-17_19-2026-aut_430066.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
-| 17/12/2026 12:00 | 29/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique](2026-12-17_29-2026-BC-AUAH_430374.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 17/12/2026 12:00 | 54/2026 | [Prestations d’impression](2026-12-17_54-2026_430729.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 17/12/2026 12:00 | 74/FONC/2026/ESEFK | [Impression de Roll-up, de Programme, de de badges personnalisés, de banderole, et d’attestations pour le 21 Décembre 202](2026-12-17_74-FONC-2026-ESEFK_431052.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
-| 17/12/2026 12:00 | 84/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_84-FLSHM-MOH-2026_431013.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 17/12/2026 12:00 | 79/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_79-FLSHM-MOH-2026_425760.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 17/12/2026 13:00 | 38/FMD/2026 | [Impression de divers articles au profit de la Faculté de Médecine dentaire de Rabat.](2026-12-17_38-FMD-2026_430864.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 17/12/2026 14:00 | 83/2026 | [Impression d'un ouvrage au profit de l'ENSM dans le cadre de la recherche scientifique :](2026-12-17_83-2026_430874.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 17/12/2026 14:00 | 12/12/FNC/2026 | [Impression d’ouvrage en faveur d’équipe de recherche LVSD.](2026-12-17_12-12-FNC-2026_431184.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 14:00 | 07/12/FNC/2026 | [Impression d’ouvrage en faveur d’équipe de recherche LLCI.](2026-12-17_07-12-FNC-2026_431024.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -51,14 +44,27 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 18:00 | 11/HB/2026/IMSK | [PRESTATION D'IMPRESSION](2026-12-18_11-HB-2026-IMSK_432224.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
 | 18/12/2026 23:20 | 05/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-18_05-2026_431576.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 19/12/2026 09:00 | 12-12-2026-FNC | [Prestations d'impression des feuilles d'examens au format A3 sur papier 80g](2026-12-19_12-12-2026-FNC_432284.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 19/12/2026 12:00 | 31/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-19_31-12-FNC-2026_432350.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 19/12/2026 12:30 | 31.FLAM.2026 | [Prestations d'impressions au profit de la Faculté de Langue Arabe Marrakech ( Impression de feuilles d'examens)](2026-12-19_31-FLAM-2026_432090.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 21/12/2026 08:45 | 27/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_27-2026-CARDT_432381.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
+| 21/12/2026 09:45 | 29/2026/CARDT | [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 ème édition du salon ré](2026-12-21_29-2026-CARDT_432440.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
+| 21/12/2026 09:45 | 28/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_28-2026-CARDT_432402.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
 | 21/12/2026 10:00 | 15/DR-MARRAKECH/2026 | [Prestation d’impression des Roll up au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech –](2026-12-21_15-DR-MARRAKECH-2026_432177.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 21/12/2026 12:00 | 95/IMP/2026 | [Prestations d’impression et de personnalisation de divers supports au profit de la Faculté des Sciences Juridiques, Écon](2026-12-21_95-IMP-2026_430270.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 21/12/2026 12:00 | 64/2026 | [CONCEPTION, MISE EN PAGE ET IMPRESSION DU BILAN DES ACTIVITÉS DU CONSEIL COMMUNAL D'AIT BAHA.](2026-12-21_64-2026_432495.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (122)
+## Clôturés (129)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 38/FMD/2026 | [Impression de divers articles au profit de la Faculté de Médecine dentaire de Rabat.](2026-12-17_38-FMD-2026_430864.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 17/12/2026 12:00 | 29/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique](2026-12-17_29-2026-BC-AUAH_430374.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 17/12/2026 12:00 | 54/2026 | [Prestations d’impression](2026-12-17_54-2026_430729.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 17/12/2026 12:00 | 74/FONC/2026/ESEFK | [Impression de Roll-up, de Programme, de de badges personnalisés, de banderole, et d’attestations pour le 21 Décembre 202](2026-12-17_74-FONC-2026-ESEFK_431052.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
+| 17/12/2026 12:00 | 84/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_84-FLSHM-MOH-2026_431013.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 17/12/2026 12:00 | 79/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-17_79-FLSHM-MOH-2026_425760.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 17/12/2026 10:00 | 19/2026/aut | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-17_19-2026-aut_430066.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 17/12/2026 09:00 | 52/DRANEF.O/2026 | [Impression des dossiers pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_52-DRANEF-O-2026_430052.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 16/12/2026 22:00 | 69/2026/AUTTT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel](2026-12-16_69-2026-AUTTT_430798.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
 | 16/12/2026 18:00 | BC-31/AREP-DOE/2026 | [Impression de supports de communication pour le compte de l’AREP.](2026-12-16_BC-31-AREP-DOE-2026_430644.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
@@ -152,10 +158,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:00 | Consultation136-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-12_Consultation136-2026ENSAM_426967.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 12/12/2026 15:00 | 33/2026 | [Edition et Impression au Profit de la Direction Régionale de l’Habitat et de la Politique de la Ville de Fès-Meknès.](2026-12-12_33-2026_427345.md) | Direction Régionnale du Ministère de l'Habitat et de la Pilitique de la Ville - Région Fès Boulemane | FES |
 | 12/12/2026 14:15 | 35/2026 | [Impression des documents élaborés par l’Inspection Régionale l'Urbanisme de l’Architecture et de l’Aménagement Territoir](2026-12-12_35-2026_427264.md) | INSPECTEUR REGIONAL D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE RABAT-SALE-ZEMOR-ZAER | RABAT |
-| 12/12/2026 14:15 | 64/CAO/2026 | [Prestation d’impression et conception à l’occasion d’organisation de la foire regionale d’Artisanat à Taourirt.](2026-12-12_64-CAO-2026_427109.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
-| 12/12/2026 12:00 | 27/2026/art/larache | [conception et impression de documents](2026-12-12_27-2026-art-larache_426894.md) | DELEGUE DE L'ARTISANAT DE LARACHE | LARACHE |
-| 12/12/2026 12:00 | 80/FLSHM-MOH/2026 | [Impression de 2 ouvrages](2026-12-12_80-FLSHM-MOH-2026_425777.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 12/12/2026 12:00 | 19/DRFPM/2026 | [Impression de ROLL-UP au profit de la délégation régionale de la formation professionnelle de Marrakech.](2026-12-12_19-DRFPM-2026_426810.md) | DELEGUE REGIONAL DE LA FORMMATION PROFESSIONNELLE MARRAKECH | MARRAKECH |
-| 12/12/2026 09:00 | 21/2026 | [IMPRESSION ET CONCEPTION DE SUPPORTS DE COMMUNICATION (ROLL-UP) A L'OCCASION DE PROGRAMME PASS JEUNES AU PROFIT DE LA DI](2026-12-12_21-2026_426574.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS CHTOUKA - AIT BAHA - INEZGANE | INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA |
-| 11/12/2026 18:50 | 92/2026/DMSPSD | [Diverses impressions destinées aux SRES relevant de la Délégation de la Santé et de la Protection Sociale de la Province](2026-12-11_92-2026-DMSPSD_426643.md) | Délégation Provinciale de Driouch | DRIOUCH |
-| 11/12/2026 18:10 | 53/2026 | [prestations d'impression au profit de l'ISPITS de Fès et instituts annexes de Meknès et Taza](2026-12-11_53-2026_426595.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES, MEKNES, TAZA |

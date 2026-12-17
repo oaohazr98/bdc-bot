@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 13:00 | 8/FNC/2026 | [Achat de Fourniture Informatique pour le laboratoire 2GBEI](2026-12-17_8-FNC-2026_431070.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 17/12/2026 14:00 | 24/2026/COG | [Fournitures pour matériel technique et informatique](2026-12-17_24-2026-COG_431113.md) | COMMUNE OULED GNAOU | BENI MELLAL |
 | 17/12/2026 15:00 | 35/2026 | [Acquisition du Matériel Informatique.](2026-12-17_35-2026_431261.md) | COMMUNE DE FEZOUANE | BERKANE |
 | 17/12/2026 15:20 | 26/2026 | [Achat des fournitures informatiques relevant du District Sanitaire Casa-Anfa.](2026-12-17_26-2026_431306.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
@@ -21,13 +20,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
 | 18/12/2026 16:00 | 39/CCISCS/DAF/2026 | [Achat de fourniture pour le matériel informatique](2026-12-18_39-CCISCS-DAF-2026_431558.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |
 | 19/12/2026 12:00 | 35/ctb/2026 | ❌ [décision d'annulation du Bon de commande N° 32/CTB/2026](2026-12-19_35-ctb-2026_431754.md) | Commune de EL BORJ | KHENIFRA |
+| 21/12/2026 10:00 | 76/2026 | [ACHAT DE CIRE A OS POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_76-2026_432452.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
+| 21/12/2026 10:30 | 65/ONSSA/DR-RSK/2026 | [Acquisition de pièces de rechange destinées à la réparation et à la remise en état du matériel informatique des services](2026-12-21_65-ONSSA-DR-RSK-2026_432521.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
+| 21/12/2026 12:00 | 20/2026 | [L’acquisition du Matériel Informatique destiné à la direction régionale de l’Entraide Nationale Souss Massa et les direc](2026-12-21_20-2026_432390.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 21/12/2026 13:00 | 15/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR LE COMPTE DE LA COMMUNE LAMHARZA](2026-12-21_15-2026_432484.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
 
-## Clôturés (65)
+## Clôturés (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 8/FNC/2026 | [Achat de Fourniture Informatique pour le laboratoire 2GBEI](2026-12-17_8-FNC-2026_431070.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 16/12/2026 19:50 | PMP-TG-72/2026 | [Achat complémentaire de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-72-2026_430789.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 19:00 | PMP-TG-71/2026 | ❌ [Achat de fournitures informatiques au profit de la DPETL de Tanger](2026-12-16_PMP-TG-71-2026_430765.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
 | 16/12/2026 18:00 | BC-30/AREP-DOE/2026 | [Achat de fourniture informatique au profit de l’AREP-DOE.](2026-12-16_BC-30-AREP-DOE-2026_430611.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |

@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-| 17/12/2026 10:00 | 92/2026INRH/CRT | [Achat de produits chimiques pour LSSMM-CR-TANGER (envoi des fiches techniques avants la date d’ouverture)](2026-12-17_92-2026INRH-CRT_430485.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 17/12/2026 10:30 | 62/ONSSA/DR-RSK/2026 | [Achat de capsules de phéromones au profit des services de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-17_62-ONSSA-DR-RSK-2026_430492.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
-| 17/12/2026 11:00 | 197/FZE/2026 | [Achat des réactifs pour le laboratoire de Bactériologie](2026-12-17_197-FZE-2026_430600.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 17/12/2026 11:00 | 17/2026 | [Achat de produits chimiques, biologiques et de laboratoire, destinés au Laboratoire Régional d’Analyses et des Recherche](2026-12-17_17-2026_430387.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
-| 17/12/2026 12:00 | BC-244-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OSDS » au profit de l’Institut Supérieur des Sciences de la Sa](2026-12-17_BC-244-ISSS-2026_430303.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 17/12/2026 12:00 | 66/ESTC/2026 | [Achat de produits chimiques pour laboratoire Génie de Procédés](2026-12-17_66-ESTC-2026_424033.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
-| 17/12/2026 12:45 | 45/2026CMC | [Achat des produits chimiques destinée à la formation au sein du pôle Agriculture et Agro-industrie de la Cité des Métier](2026-12-17_45-2026CMC_428421.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 14:00 | 87/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-17_87-2026_431185.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 17/12/2026 15:30 | BC-251-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-251-ISSS-2026_431061.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 15:30 | BC-250-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-250-ISSS-2026_431023.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
@@ -31,13 +23,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:00 | 3.CPGELMIF2026 | [ACHAT DE PRODUITS CHIMIQUES ET DE LABORATOIRE](2026-12-18_3-CPGELMIF2026_429504.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
 | 18/12/2026 17:30 | BC-258-ISSS-2026 | [Achat de consommables de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé de l’U](2026-12-18_BC-258-ISSS-2026_432119.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 36/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_36-2026_412900.md) | Commune BNI OUAL | SIDI KACEM |
+| 19/12/2026 12:00 | 7/2026 | [Achat d'insecticides](2026-12-19_7-2026_432471.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
+| 19/12/2026 12:00 | 6/2026 | [Achat de raticides](2026-12-19_6-2026_432464.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
+| 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (52)
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 12:45 | 45/2026CMC | [Achat des produits chimiques destinée à la formation au sein du pôle Agriculture et Agro-industrie de la Cité des Métier](2026-12-17_45-2026CMC_428421.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 17/12/2026 12:00 | BC-244-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OSDS » au profit de l’Institut Supérieur des Sciences de la Sa](2026-12-17_BC-244-ISSS-2026_430303.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 12:00 | 66/ESTC/2026 | [Achat de produits chimiques pour laboratoire Génie de Procédés](2026-12-17_66-ESTC-2026_424033.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
+| 17/12/2026 11:00 | 197/FZE/2026 | [Achat des réactifs pour le laboratoire de Bactériologie](2026-12-17_197-FZE-2026_430600.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 17/12/2026 11:00 | 17/2026 | [Achat de produits chimiques, biologiques et de laboratoire, destinés au Laboratoire Régional d’Analyses et des Recherche](2026-12-17_17-2026_430387.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
+| 17/12/2026 10:30 | 62/ONSSA/DR-RSK/2026 | [Achat de capsules de phéromones au profit des services de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-17_62-ONSSA-DR-RSK-2026_430492.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
+| 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 17/12/2026 10:00 | 92/2026INRH/CRT | [Achat de produits chimiques pour LSSMM-CR-TANGER (envoi des fiches techniques avants la date d’ouverture)](2026-12-17_92-2026INRH-CRT_430485.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 16/12/2026 14:00 | 244/2026 | [ACHAT DE REACTIFS POUR AUTOMATE DE BIOCHIMIE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN.](2026-12-16_244-2026_430235.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 14:00 | 169/2026 | [Achat des produits chimique pour l’Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM.](2026-12-16_169-2026_430218.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 16/12/2026 12:00 | 45/ESEFO/2026 | [ACHAT DE PRODUIT DE LABORATOIRE - PHYSIQUE INDUSTRIELLE](2026-12-16_45-ESEFO-2026_427463.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |

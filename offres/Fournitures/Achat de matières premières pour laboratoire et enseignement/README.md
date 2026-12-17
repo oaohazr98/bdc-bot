@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 12:00 | 06/LTIA/2026 | [Achat de matières premières destiné au lycée technique qualifiant Al Idrissi,et classes BTS Agadir.](2026-12-17_06-LTIA-2026_430828.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
-| 17/12/2026 13:00 | 11/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-17_11-FNC-2026_431154.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 17/12/2026 13:00 | 110/2026 | [Acquisition de matières premières](2026-12-17_110-2026_431092.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 17:00 | 149/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRE ET ENSEIGNEMENT](2026-12-17_149-ESTS-2026_431426.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 18/12/2026 10:00 | 49/2026CMC | [Achat de fournitures et Consommable informatiques destinée à la formation au sein de la Cité des Métiers et des Compéten](2026-12-18_49-2026CMC_431392.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 10:00 | 39/FMD/2026 | [Achat de matière premières pour les besoins de la Faculté de Médecine Dentaire de Rabat](2026-12-18_39-FMD-2026_431086.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
@@ -17,11 +14,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:55 | 11/12/FNC/2026 | [Achat de matière prmière, Departement Biologie](2026-12-18_11-12-FNC-2026_431866.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 14:00 | 17/fsan/26.BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-18_17-fsan-26-BF_431567.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 21/12/2026 09:00 | 349FSTM/2026 | [Achat de matières premières](2026-12-21_349FSTM-2026_431626.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 21/12/2026 11:00 | 11/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de l’Eau et de l’Environnement de la Faculté des Sciences d’El Jadi](2026-12-21_11-12-PUCD-2026_432437.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 
-## Clôturés (23)
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 11/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-17_11-FNC-2026_431154.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 17/12/2026 13:00 | 110/2026 | [Acquisition de matières premières](2026-12-17_110-2026_431092.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 17/12/2026 12:00 | 06/LTIA/2026 | [Achat de matières premières destiné au lycée technique qualifiant Al Idrissi,et classes BTS Agadir.](2026-12-17_06-LTIA-2026_430828.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
 | 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |

@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 10:00 | 46.2026 | [ENTRETIEN COURANT ET REPARATION DE MATERIEL INFORMATIQUE.](2026-12-17_46-2026_430249.md) | Commune de TANGARFA | SIDI IFNI |
-| 17/12/2026 10:00 | 53/2026 | [Mise en place d’un système de synchronisation des données de pointage avec le système d’information de la CCIS-SM , y co](2026-12-17_53-2026_430187.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 17/12/2026 11:00 | 48/2026/DRDOE | [Travaux de Nettoyage et d’ étiquetage des armoires informatique de la Direction Régionale de Dakhla Oued Eddahab et agen](2026-12-17_48-2026-DRDOE_430174.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
-| 17/12/2026 12:30 | 35/2026 | [Entretien matériel informatique](2026-12-17_35-2026_430940.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
-| 17/12/2026 13:00 | 68/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-17_68-CAO-2026_431134.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 14:30 | 47/2026 | [Entretien et réparation courant de matériel informatique.](2026-12-17_47-2026_431244.md) | Commune rurale de TADDART | GUERCIF |
 | 17/12/2026 16:00 | 38/2026/DRSPS | [Entretien et réparation du matériel informatique relevant de la direction régionale de la santé et de la protection soci](2026-12-17_38-2026-DRSPS_430537.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
 | 17/12/2026 16:00 | 62/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-17_62-2026_431383.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
@@ -26,11 +21,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 28/FONC/DRCAFM/2026 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-18_28-FONC-DRCAFM-2026_432037.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
 | 18/12/2026 16:00 | OFP/DRSM/CFPSA/BC09/2026 | [Réparation des équipements informatiques en panne du CFP SOCIAL AGADIR.](2026-12-18_OFP-DRSM-CFPSA-BC09-2026_432167.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 09:00 | 26/2026 | [Entretien et réparation de matériel informatique pour le complexe de formation professionnelle industriel OUJDA.](2026-12-21_26-2026_432034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 21/12/2026 09:00 | 49/2026 | [Entretien et maintenance du matériel informatique .](2026-12-21_49-2026_432050.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
+| 21/12/2026 10:00 | 34/26 | [Fourniture, pose et mise en service d'un kit de transfert neuf pour l'Imprimante Xerox laser réseau multifonction A3 cou](2026-12-21_34-26_432396.md) | AGENCE URBAINE DE FES | FES |
+| 21/12/2026 11:00 | 25/2026 | [Prestations d’entretien, de maintenance et de réparation du matériel informatique de la Commune](2026-12-21_25-2026_432481.md) | Commune rurale de MELAAB | ERRACHIDIA |
 
-## Clôturés (38)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 68/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-17_68-CAO-2026_431134.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 17/12/2026 12:30 | 35/2026 | [Entretien matériel informatique](2026-12-17_35-2026_430940.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
+| 17/12/2026 11:00 | 48/2026/DRDOE | [Travaux de Nettoyage et d’ étiquetage des armoires informatique de la Direction Régionale de Dakhla Oued Eddahab et agen](2026-12-17_48-2026-DRDOE_430174.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
+| 17/12/2026 10:00 | 46.2026 | [ENTRETIEN COURANT ET REPARATION DE MATERIEL INFORMATIQUE.](2026-12-17_46-2026_430249.md) | Commune de TANGARFA | SIDI IFNI |
+| 17/12/2026 10:00 | 53/2026 | [Mise en place d’un système de synchronisation des données de pointage avec le système d’information de la CCIS-SM , y co](2026-12-17_53-2026_430187.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 17/12/2026 09:00 | 49/DRANEF.O/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l'ANEF de l'Oriental siège et des Directio](2026-12-17_49-DRANEF-O-2026_429738.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 | 16/12/2026 15:00 | Bis14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-16_Bis14-fsan-26BF_429951.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |

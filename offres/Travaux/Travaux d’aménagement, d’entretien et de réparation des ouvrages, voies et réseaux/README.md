@@ -2,20 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
-| 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |
-| 17/12/2026 12:00 | 32/2026 | [Entretien courant d'ouvrage d'électricité public pour tout le territoire de la commune Ain kerma oued Rommane.](2026-12-17_32-2026_431050.md) | Commune rurale de OUED ROMMANE | MEKNES |
-| 17/12/2026 12:00 | 86/2026 | [Fourniture et pose de matériel divers pour l’entretien et la réparation des terrains de sport de la Cité Universitaire M](2026-12-17_86-2026_430943.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 17/12/2026 12:00 | 30/2026 | [Fourniture des panneaux solaires pour les douars de la commune afra.](2026-12-17_30-2026_430910.md) | Commune rurale de AFRA | ZAGORA |
-| 17/12/2026 12:00 | 31/2026 | [Acquisition d’un enclos en pierres pour stabiliser le sol et prévenir les inondations dans les douars timidert tangarfa ](2026-12-17_31-2026_430935.md) | Commune rurale de AFRA | ZAGORA |
-| 17/12/2026 12:00 | 26/2026 | [Entretien des voies communales](2026-12-17_26-2026_430458.md) | Commune AGAFAY | MARRAKECH |
-| 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
-| 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
-| 17/12/2026 13:00 | 61/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-17_61-WRLSH-PT-CPT-BC-2026_431091.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 17/12/2026 14:00 | 39/Ask/2026 | [TRAVAUX D'AMÉNAGEMENT, D'ÉLARGISSEMENTET DE CLÔTURE DU TERRAIN DE SPORT AU DOUAR TISKHT NAIT BRAHIM A LA COMMUNE D’ASKAO](2026-12-17_39-Ask-2026_431243.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 17/12/2026 14:30 | 40/Ask/2026 | [Aménagement du Messala Aux Douars : TAMANART, TIMOUMNIN, AIT SMAIL Amalo Timskit Agnya Agadir Tighza ET IMIDER à la comm](2026-12-17_40-Ask-2026_431267.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 17/12/2026 15:00 | BC/CFR/24/2026 | [MISE A NIVEAU DE L’INSTALLATION ELECTRIQUE DE LA SALLE TECHNIQUE PRINCIPALE DE LA CAISSE POUR LE FINANCEMENT ROUTIER](2026-12-17_BC-CFR-24-2026_430988.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
@@ -48,16 +38,31 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 19/12/2026 09:00 | 06/2026 | [TRAVAUX DE CONSTRUCTION D’UN PONT AU DOUAR OULED HMIDA](2026-12-19_06-2026_432297.md) | Commune LAAMAMRA | SAFI |
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
+| 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
+| 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
+| 21/12/2026 11:00 | 33/2026 | [Exécution des Ralentisseur de vitesse dos d’âne en caoutchouc jaune/noir 100*35*5cm au profit de la commune de BAB MARZO](2026-12-21_33-2026_432413.md) | COMMUNE BAB MARZOUKA | TAZA |
 | 21/12/2026 12:00 | 19/2026 | [Achat et pose des plaques d énergie solaire pour puit douar id addi](2026-12-21_19-2026_432260.md) | Commune rurale de SMIMOU | ESSAOUIRA |
+| 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (97)
+## Clôturés (107)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
+| 17/12/2026 13:00 | 61/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-17_61-WRLSH-PT-CPT-BC-2026_431091.md) | PROVINCE DE TARFAYA | TARFAYA |
+| 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
+| 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
+| 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |
+| 17/12/2026 12:00 | 32/2026 | [Entretien courant d'ouvrage d'électricité public pour tout le territoire de la commune Ain kerma oued Rommane.](2026-12-17_32-2026_431050.md) | Commune rurale de OUED ROMMANE | MEKNES |
+| 17/12/2026 12:00 | 86/2026 | [Fourniture et pose de matériel divers pour l’entretien et la réparation des terrains de sport de la Cité Universitaire M](2026-12-17_86-2026_430943.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 17/12/2026 12:00 | 30/2026 | [Fourniture des panneaux solaires pour les douars de la commune afra.](2026-12-17_30-2026_430910.md) | Commune rurale de AFRA | ZAGORA |
+| 17/12/2026 12:00 | 31/2026 | [Acquisition d’un enclos en pierres pour stabiliser le sol et prévenir les inondations dans les douars timidert tangarfa ](2026-12-17_31-2026_430935.md) | Commune rurale de AFRA | ZAGORA |
+| 17/12/2026 12:00 | 26/2026 | [Entretien des voies communales](2026-12-17_26-2026_430458.md) | Commune AGAFAY | MARRAKECH |
 | 16/12/2026 16:10 | 81/2026 | [Construction de trois niches de protection pour le compte de la DPETL de MEKNES](2026-12-16_81-2026_430599.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
 | 16/12/2026 16:00 | 07/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-16_07-2026-ABR_430523.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
@@ -148,10 +153,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/12/2026 14:00 | 30/2026 | [Aménagement fossé bétonné aux differents douar au commune de bab tiouka](2026-12-11_30-2026_425974.md) | COMMUNE BAB TIOUKA | SIDI KACEM |
 | 11/12/2026 14:00 | 34/2026 | [travaux d’aménagement de la piste reliant AIT BEN BIHI et TOUMZGHAL a la commune territoriale Ida Ou Moumen](2026-12-11_34-2026_425937.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
 | 11/12/2026 14:00 | 28/2026 | [travaux d’aménagement de la piste lakouamla commune choara](2026-12-11_28-2026_425804.md) | Commune CHOARA | EL KELAA DES SRAGHNA |
-| 11/12/2026 14:00 | 54/2026 | [TRAVAUX D’INSTALATION DU MATERIEL DE SIGNALISATION ROUTIERE (RALENTISSEUR).](2026-12-11_54-2026_425650.md) | Commune urbaine de ZAIO | NADOR |
-| 11/12/2026 13:30 | 74/2026/MIC | [Travaux d’entretien et réparation des canalisations d’eaux pluviales, des vannes et des réseaux d’assainissement au sein](2026-12-11_74-2026-MIC_425980.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
-| 11/12/2026 13:25 | 43/2026 | [Equipement d'un puit à la commune d'outat el haj, Province de Boulemane.](2026-12-11_43-2026_423426.md) | Commune urbaine de OUTAT EL HAJ | BOULEMANE |
-| 11/12/2026 13:00 | 55/2026 | ❌ [ACHAT DES PRODUIS BRUTE DES CARRIERES (TOUT-VENANT :GNF2 (0/40) POUR ENTRETIE DES PISTES DE LA COMMUNE JAIDATE.](2026-12-11_55-2026_425948.md) | Commune JAIDATE | REHAMNA |
-| 11/12/2026 13:00 | 33/2026 | [travaux d’aménagement de la piste de douar AIT SIYAS a la commune territoriale Ida Ou Moumen.](2026-12-11_33-2026_425907.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
-| 11/12/2026 12:25 | 20/2026 | [Travaux de creusement d'un forage d'eau par méthode rotative au DOUAR AIT BEN AHMED, MYGOU KEROUAL ET AIT SLIMANE](2026-12-11_20-2026_423355.md) | Commune rurale de AIT MAJDEN | AZILAL |
-| 11/12/2026 12:00 | 46/2026 | [-Aménagement d’une piste au douar Anamrane sur une longeur de 95 ml - Aménagement d’une piste au douar Taguadirt sur une](2026-12-11_46-2026_425714.md) | Commune ADASSIL | CHICHAOUA |
