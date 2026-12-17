@@ -6,16 +6,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | AA52/2026 | [Achat de bois de chauffage pour le CF Moyen Atlas](2026-12-17_AA52-2026_431109.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
 | 17/12/2026 16:00 | 40/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE » AU PROFIT DE L’INTERNAT L’ISMTRL TAOURIRT](2026-12-17_40-2026_431425.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 18/12/2026 14:00 | 114/2026 | [Achat de Gasoil pour le groupe électrogène de la cité.](2026-12-18_114-2026_431935.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:30 | 11/2026 | [Frais de chauffage et Produits de chauffage au profit de la commune Amersid.](2026-12-18_11-2026_431343.md) | Commune de AMERSID | MIDELT |
+| 19/12/2026 15:00 | 77/CUT/2026 | [Achat de carburant pour de la cité universitaire Tétouan](2026-12-19_77-CUT-2026_432656.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 22/12/2026 12:00 | 119/2026/CHM6M | [Achat de fournitures de gaz propane pour les besoins du Centre de Recherche Clinique relevant du Centre Hospitalo-Univer](2026-12-22_119-2026-CHM6M_432305.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 
-## Clôturés (25)
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:00 | AA52/2026 | [Achat de bois de chauffage pour le CF Moyen Atlas](2026-12-17_AA52-2026_431109.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
 | 17/12/2026 12:00 | 23/2026 | [Achat de la matière d’œuvre et petit outillage « Gaz » pour le complexe de formation professionnelle industriel OUJDA.](2026-12-17_23-2026_430884.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 17/12/2026 11:00 | BC20/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-17_BC20-2026-ABHM_430841.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, MIDELT |
 | 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |

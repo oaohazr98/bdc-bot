@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 38/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-17_38-2026_431105.md) | Commune rurale de BNI SAID | TETOUAN |
-| 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |
-| 17/12/2026 15:00 | 28/2026 | [ACHAT ET POSE DE MATERIELS D ENRETIEN DES POINTS D'EAU](2026-12-17_28-2026_431046.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 18/12/2026 10:00 | 76/I2S/2026 | [Fourniture, livraison, pose, installation et mise en service d’équipements techniques et sanitaires : (1) Distributeurs ](2026-12-18_76-I2S-2026_431428.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 10:00 | 34/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-18_34-2026_431237.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
@@ -27,15 +24,25 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:00 | 191/FONC/2026/UIT | [Acquisition et installation d'un écran Led géant extérieur au profit de la Présidence de l’Université Ibn Tofail de Keni](2026-12-18_191-FONC-2026-UIT_432216.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 18/12/2026 18:00 | 31/2026 | [Equipement de puit Lamhadi Par des plaques D’Energie Solaire et Accessoires au Douar LAMHADI , Commune M’ramer -](2026-12-18_31-2026_432232.md) | Commune M'RAMER | ESSAOUIRA |
 | 18/12/2026 21:00 | 32/2026 | [TRAVAUX D'EXECUTION DES RALENTISSEURS EN ENROBE BITUMINEUX COLORE, DE LA SIGNALISATION HORIZONTALE ET VERTICALE A LA VIL](2026-12-18_32-2026_431975.md) | Commune urbaine de ASSA | ASSA-ZAG |
+| 19/12/2026 15:00 | 92/2026 | [Acquisition et installation de caméras de surveillance pour le compte de la Faculté des Sciences de Tétouan.](2026-12-19_92-2026_432617.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 248/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE BAB AIN )PROVINCE DE CHEFCHAOUEN](2026-12-21_248-2026_432494.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
+| 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
+| 21/12/2026 11:00 | 08/2026 | [Travaux d’aménagement des cimetières aux douars : Ait Belhcen, Ihandar, Ait laabas, ouaouamatret , Inmel , Aabari , Ait ](2026-12-21_08-2026_432672.md) | Commune rurale de EN-NZALA | MIDELT |
+| 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
+| 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 
-## Clôturés (98)
+## Clôturés (101)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |
+| 17/12/2026 15:00 | 28/2026 | [ACHAT ET POSE DE MATERIELS D ENRETIEN DES POINTS D'EAU](2026-12-17_28-2026_431046.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
+| 17/12/2026 14:00 | 38/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-17_38-2026_431105.md) | Commune rurale de BNI SAID | TETOUAN |
 | 17/12/2026 13:00 | 22/2026 | [Travaux d’installation de grillage des sites d’enfouissement des déchets aux divers douars à la CT Ouisselsate province ](2026-12-17_22-2026_430936.md) | Commune rurale de OUISSELSATE | OUARZAZATE |
 | 17/12/2026 13:00 | 54/2026 | [travaux pour la mise en œuvre des panneaux solaire et accessoires pour l’alimentation du château d’eau potable à partir ](2026-12-17_54-2026_431186.md) | Commune rurale de SIROUA | OUARZAZATE |
 | 17/12/2026 13:00 | 57F/2026 | [Fourniture et installation de Huit (08) projecteurs solaires LED autonomes, présentant les caractéristiques techniques m](2026-12-17_57F-2026_431164.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
@@ -133,4 +140,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 29/2026/DRARSK/DIAEA | [TRAVAUX DE FOURNITURE ET D’INSTALLATION D’UN RÉSERVOIR AU NIVEAU DE LA STATION DE DEMINERALISATION PEDAGOGIQUE A L’INSTI](2026-12-11_29-2026-DRARSK-DIAEA_425577.md) | Direction Régionale de l'Agriculture de Rabat - Sale - Kenitra | SALE |
 | 11/12/2026 10:00 | 64/2026 | [Travaux d’installation de matériel pour pose et renforcement des balises de signalisation des virages pour les routes su](2026-12-11_64-2026_425476.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |
 | 11/12/2026 09:00 | 64/CUT/2026 | [Travaux d’aménagement et installation des fenêtres et portes en aluminium de la Cité Universitaire de Tétouan.](2026-12-11_64-CUT-2026_425273.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 10/12/2026 16:35 | 20/2026 | [Acquisition, installation et mise en service d’un système de vidéo sur veillance pour la délégation des pêches maritime ](2026-12-10_20-2026_425269.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |

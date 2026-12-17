@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
 | 19/12/2026 12:00 | 57-2026 | [EXTENTION DE RESEAU ELECTRIQUE AU DOUAR AIT MOUSSA ,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_57-2026_432398.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 19/12/2026 13:00 | 58-2026 | [EXTENSION DU RESEAU D EAU POTABLE AU DOUAR AIN JORF,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_58-2026_432517.md) | COMMUNE LAANOUSSAR | SEFROU |
+| 19/12/2026 15:00 | 69/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-19_69-2026_432343.md) | Commune AGHBAL | BERKANE |
+| 21/12/2026 14:00 | 11/2026 | [Travaux de raccordement au réseau d'eau potable de 16 (seize) écoles primaires relevant de la direction provinciale de l](2026-12-21_11-2026_432624.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 

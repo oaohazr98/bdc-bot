@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 101/2026/DRANEF-FM | [Assistance au maitre d’ouvrage pour le suivi de l’exécution des travaux de réhabilitation et d’entretien du chemin fores](2026-12-17_101-2026-DRANEF-FM_430896.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | BOULEMANE |
 | 18/12/2026 10:00 | 35/2026 | [La tenue de la Comptabilité Générale de la CARSM pour l’exercice 2026](2026-12-18_35-2026_431290.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 18/12/2026 10:30 | 22/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune RDA](2026-12-18_22-2026_431165.md) | Province de BENSLIMANE | BENSLIMANE |
 | 18/12/2026 10:30 | 21/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune Oul](2026-12-18_21-2026_431130.md) | Province de BENSLIMANE | BENSLIMANE |
@@ -16,6 +15,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 32/2026 | ❌ [Décision d'Annulation du Bon de Commande 24/2026](2026-12-18_32-2026_432157.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 18/12/2026 18:00 | 33/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-18_33-2026_432240.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 19/12/2026 12:00 | 34/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-19_34-2026_432258.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
+| 21/12/2026 10:00 | 42/2026/CRRAO | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-21_42-2026-CRRAO_432554.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'OUJDA | OUJDA-ANGAD, NADOR, BERKANE |
 | 21/12/2026 12:00 | 50/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_50-FMD-2026_432041.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 49/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_49-FMD-2026_432038.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 51/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_51-FMD-2026_432190.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
@@ -24,10 +24,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (22)
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:00 | 101/2026/DRANEF-FM | [Assistance au maitre d’ouvrage pour le suivi de l’exécution des travaux de réhabilitation et d’entretien du chemin fores](2026-12-17_101-2026-DRANEF-FM_430896.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | BOULEMANE |
 | 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 17/12/2026 12:00 | 54/DRANEF.O/2026 | [Etude et contrôle pour l’Entretien et la réparation des logements administratifs relevant de la DRANEF de l’Oriental y c](2026-12-17_54-DRANEF-O-2026_430734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 11:00 | 26/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-17_26-INV-DRCAFM-2026_430407.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |

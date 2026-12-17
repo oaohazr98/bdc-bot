@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 15:30 | BDC30/2026/CAM | [ACHAT DE Papier A5](2026-12-17_BDC30-2026-CAM_431273.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
-| 17/12/2026 15:30 | 25/2026 | [Achat des imprimés de pèlerinage relevant du District Sanitaire Casa-Anfa.](2026-12-17_25-2026_431251.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 18/12/2026 10:00 | 70/ESTKS/2026 | [Achat de Rames de papier au profit de l’EST – El Kelâa des Sraghna.](2026-12-18_70-ESTKS-2026_431326.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 18/12/2026 12:00 | 90/2026 | [Achat des agendas et calendriers pour la Polyclinique CNSS Oujda](2026-12-18_90-2026_431452.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
@@ -18,12 +16,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 19/12/2026 12:00 | 108/2026/GST | [Achat d’imprimés Pour Le District Sanitaire De Ouazzane.](2026-12-19_108-2026-GST_432269.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
+| 21/12/2026 12:00 | 23/2026 | [achat d' imprimes EX 2026](2026-12-21_23-2026_432276.md) | Commune OULAD ZARRAD | MAROC, EL KELAA DES SRAGHNA |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (55)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:30 | BDC30/2026/CAM | [ACHAT DE Papier A5](2026-12-17_BDC30-2026-CAM_431273.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
+| 17/12/2026 15:30 | 25/2026 | [Achat des imprimés de pèlerinage relevant du District Sanitaire Casa-Anfa.](2026-12-17_25-2026_431251.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |
 | 17/12/2026 12:00 | 33/2026 | [Achat de rames de papiers au profit des services de la commune d’ER-RICH](2026-12-17_33-2026_430951.md) | Commune urbaine de ER-RICH | MIDELT |
 | 17/12/2026 10:00 | BCHREY/9/2026 | [ACHATS DES IMPRIMÉS TECHNIQUES](2026-12-17_BCHREY-9-2026_427335.md) | HOPITAL AL AYACHI | SALE |

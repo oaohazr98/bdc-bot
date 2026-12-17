@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 93/2026/PSSAGADIR | [Prestation de blanchissage avec mise à disposition du linge hospitalier au profit des polycliniques CNSS.](2026-12-17_93-2026-PSSAGADIR_431224.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 11:00 | 42/2026/PSSDGH | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS DERB GHALLEF. Lieu d’ex](2026-12-18_42-2026-PSSDGH_430109.md) | POLYCLINIQUE CNSS – DERB-GHALLEF | CASABLANCA |
 | 18/12/2026 12:00 | 105/2026 | [La prestation de collecte de traitement et de blanchissage (ramassage et livraison) du linge au profit de la polycliniqu](2026-12-18_105-2026_431207.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 18/12/2026 12:30 | 125/2026/PSSINARA | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS INARA.](2026-12-18_125-2026-PSSINARA_431415.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
@@ -14,9 +13,10 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 108/2026 | [PRESTATION DE TRAITEMENT ET BLANCHISSAGE DU LINGE](2026-12-18_108-2026_430513.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 21/12/2026 11:00 | 89/2026 | [La prestation de blanchissage au profit de la polyclinique CNSS Oujda du 01/01/2027 au 28/02/2027](2026-12-21_89-2026_431376.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 
-## Clôturés (2)
+## Clôturés (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:00 | 93/2026/PSSAGADIR | [Prestation de blanchissage avec mise à disposition du linge hospitalier au profit des polycliniques CNSS.](2026-12-17_93-2026-PSSAGADIR_431224.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 12:00 | 151/2026/PSS/MOHAMMEDIA | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS Mohammedia.](2026-12-17_151-2026-PSS-MOHAMMEDIA_430666.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 16/12/2026 12:00 | 114/2026 | [Prestation de blanchissage au profit de la polyclinique CNSS Sidi Bernoussi.](2026-12-16_114-2026_429906.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |

@@ -2,24 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:30 | 109/FONC/2026/FLLA | [Achat de tableaux magnétiques au profit de la FLLA.](2026-12-17_109-FONC-2026-FLLA_431245.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 17/12/2026 15:30 | 134/2026 | [Fourniture et pose de tableaux blancs magnétiques émaillés, effaçables à sec, au profit de la Faculté des Sciences Jurid](2026-12-17_134-2026_430067.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 18/12/2026 11:00 | 333/2026 | [Achat de matériel d’enseignement dans le cadre de la formation continue du Pr EL BIAZ.](2026-12-18_333-2026_431265.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 18/12/2026 12:00 | 24/2026 | [Achat de fauteuil de conférence avec accoudoir pour l’amphithéâtre de l’annexe d’Azilal du Centre Régional des Métiers d](2026-12-18_24-2026_431490.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | AZILAL |
 | 18/12/2026 12:00 | 204/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-18_204-2026_431599.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 18/12/2026 12:00 | BC87/ESTBM/26 | [Acquisition de mobilier d'enseignement au compte d'ESTBM](2026-12-18_BC87-ESTBM-26_431560.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 18/12/2026 16:30 | 28/FNC/2026 | [Achat de matériel scientifique](2026-12-18_28-FNC-2026_432170.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 19/12/2026 13:30 | 341/2026 | [Matériel d’enseignement pour la FMPDF.](2026-12-19_341-2026_432575.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (11)
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:30 | 134/2026 | [Fourniture et pose de tableaux blancs magnétiques émaillés, effaçables à sec, au profit de la Faculté des Sciences Jurid](2026-12-17_134-2026_430067.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 17/12/2026 14:30 | 109/FONC/2026/FLLA | [Achat de tableaux magnétiques au profit de la FLLA.](2026-12-17_109-FONC-2026-FLLA_431245.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 17/12/2026 13:30 | 145/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT](2026-12-17_145-ESTS-2026_431053.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 16/12/2026 19:30 | 35/2026 | [Achat de mobilier d’enseignement pour les établissements relevant de la direction provinciale de la jeunesse de Berrechi](2026-12-16_35-2026_430780.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 16/12/2026 09:00 | 35/CAN/2026 | [Achat de mobilier de bureauau profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-16_35-CAN-2026_428051.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |

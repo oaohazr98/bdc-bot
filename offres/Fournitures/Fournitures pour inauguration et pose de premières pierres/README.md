@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 19/12/2026 12:00 | 44/2026/OUEZZANE | [Fourniture d'un poteau en acier galvanisé à chaud.](2026-12-19_44-2026-OUEZZANE_432482.md) | Commune urbaine de OUEZZANE | OUEZZANE |
 
 ## Clôturés (3)
 

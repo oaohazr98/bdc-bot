@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:10 | 103/2026/GST | [Achat Et Installation D’équipement Medico-Hospitalier De District Sanitaire De Ouazzane.](2026-12-18_103-2026-GST_431544.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 19/12/2026 17:00 | BC-259-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-19_BC-259-ISSS-2026_432132.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 09:00 | 106/2026 | [Fourniture des petits outillages et petits équipements pour la polyclinique CNSS KENITRA](2026-12-21_106-2026_431933.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 21/12/2026 10:00 | 13/2026/CAAT | [Achat de petit matériel pour les B.M.H](2026-12-21_13-2026-CAAT_432610.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 

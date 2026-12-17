@@ -2,21 +2,24 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 15:00 | 47/2026CMC | [Achat de supports de découpe et de gravure destinée à la formation au sein du pôle Arts et Industries Graphiques de la C](2026-12-17_47-2026CMC_431280.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 16:00 | 48/2026CMC | [Achat de supports d’impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des Méti](2026-12-17_48-2026CMC_431359.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 11:00 | 19/2026 | [Achat des rouleaux de papiers et de calque stable](2026-12-18_19-2026_430960.md) | AGENCE URBAINE DE MEKNES | MEKNES |
 | 18/12/2026 12:00 | 35/E/2026 | [Achat de consommables d'impression (toners et cartouches d'encre) au profit de la Direction Provinciale d'Ain Chock.](2026-12-18_35-E-2026_431614.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 18/12/2026 12:00 | 64/2026 | [Achat d’ Agenda personnalisé avec cinq pièces au profit de l’ENCG Casablanca.](2026-12-18_64-2026_431550.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
 | 18/12/2026 13:00 | 51/2026CMC | [Achat de consommables d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des ](2026-12-18_51-2026CMC_431839.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 21/12/2026 12:00 | 106/FSTE-2026 | [Acquisition de consommables informatiques, destinés au service de tirage de la Faculté des Sciences et Techniques d’Erra](2026-12-21_106-FSTE-2026_432642.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 21/12/2026 12:00 | 105/FSTE-2026 | [Acquisition de consommables informatiques, destinés aux besoins de la Faculté des Sciences et Techniques d’Errachidia.](2026-12-21_105-FSTE-2026_432613.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 21/12/2026 12:00 | 21/2026/CRRAK | [Achat des produits d’impression](2026-12-21_21-2026-CRRAK_432420.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 
-## Clôturés (46)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:00 | 47/2026CMC | [Achat de supports de découpe et de gravure destinée à la formation au sein du pôle Arts et Industries Graphiques de la C](2026-12-17_47-2026CMC_431280.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 13:00 | 31-2026 | [Achat de cartouche encre pour matériel informatique.](2026-12-17_31-2026_431136.md) | Commune de SIDI BOUSHAB | CHTOUKA-AIT BAHA |
 | 16/12/2026 16:00 | 221/2026 | [ACHAT DES PRODUITS POUR IMPRESSION](2026-12-16_221-2026_430516.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 16/12/2026 15:30 | 36/FMD/2026 | [Achat de produits d'impression au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-16_36-FMD-2026_430420.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |

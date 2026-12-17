@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
 | 18/12/2026 15:00 | 45/2026 | [ELABORATION D’UNE ETUDE TOPOGRAPHIQUE SUR LES TITRES FONCIERS SUIVANTS : UNE PARTIE DU TITRE T2755/15, T35272/C, T9452/1](2026-12-18_45-2026_431996.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 18/12/2026 16:00 | 12/2026 | [Réalisation des études topographiques d'un terrain (plan de situation, levé topographique et plan coté) en vue de son ac](2026-12-18_12-2026_432062.md) | Commune rurale de MOQRISSAT | OUEZZANE |
+| 21/12/2026 09:00 | 17/2026 | [Réalisation d’un levé topographique détaillé du site et des ouvrages existants à la ville d’EL HAJEB](2026-12-21_17-2026_432581.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
 | 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |

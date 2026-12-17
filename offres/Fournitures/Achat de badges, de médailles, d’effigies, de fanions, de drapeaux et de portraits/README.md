@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 16:00 | 19/2026/C.S | [ACCHAT DE DRAPEAUX NATIONAL](2026-12-17_19-2026-C-S_431241.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
 | 17/12/2026 17:45 | 28-2026 | [ACHAT DE MATERIELS DU FETES ET DE PAVOISEMENT POUR FESTIVAL SELLAM.](2026-12-17_28-2026_431506.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 22:00 | AAPBCN-18-12/2026-TenteCaidale | [ACQUISITION D UNE TENTE CAIDALE EQUIPEE](2026-12-17_AAPBCN-18-12-2026-TenteCaidale_431339.md) | Commune territorial TLITE | TATA |
@@ -16,13 +15,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 115/2026 | [Achat de drapeaux](2026-12-18_115-2026_431939.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 52/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-18_52-2026_431142.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 19/12/2026 12:00 | AVISN47/2026 | [achat de portrait de pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN47-2026_431849.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 21/12/2026 08:00 | 71/FNC/2026 | [Achat des Drapeaux Nationaux](2026-12-21_71-FNC-2026_432560.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |
+| 21/12/2026 10:00 | 09/2026/FCT/DRCA-CS | [Achat de drapeau national pour le compte de la Direction Régionale du Conseil Agricole de Casablanca-Settat](2026-12-21_09-2026-FCT-DRCA-CS_432638.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 
-## Clôturés (70)
+## Clôturés (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 13:00 | 74/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-17_74-2026_429967.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 17/12/2026 13:00 | 24/2026 | [Achat de petit Matériel fongible de décoration et de pavoisement](2026-12-17_24-2026_431173.md) | C.T. de LAKHNAFIF | TAROUDANNT |
 | 17/12/2026 12:00 | 09/2026/c/sab | [Achat de matériel fongible de décoration et de pavoisement](2026-12-17_09-2026-c-sab_430177.md) | Commune rurale de SIDI ALI BOURAKBA | TAZA |

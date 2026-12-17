@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 15:00 | 26/2026 | [ACHAT FOURNITURE D'ENSEIGNEMENT](2026-12-17_26-2026_431323.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
-| 17/12/2026 15:00 | 113/2026 | [Acquisition de matériel d'enseignement](2026-12-17_113-2026_431206.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 17/12/2026 15:30 | OFP/DRFM/CFSOCIAL/N06/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-17_OFP-DRFM-CFSOCIAL-N06-2026_430747.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 17/12/2026 16:00 | 44/2026 | [ACHAT DE LA MATIERE D'OEUVRE "COIFFURE" AU PROFIT DE CFPL ZAIO](2026-12-17_44-2026_431349.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 18/12/2026 10:00 | 14/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour le programme d’innovation entrepreneuriale au profit du com](2026-12-18_14-2026-CFPLKEK_431152.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 18/12/2026 12:00 | 203/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-18_203-2026_431593.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -25,15 +22,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 10:00 | 108/FSSM/2026 | [Achat de Matériel d’enseignement au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-19_108-FSSM-2026_432226.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 19/12/2026 10:30 | 75/BC/ENSAF/2026 | [ACHAT DE MATERIEL D’ENSEIGNEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°6/2023.](2026-12-19_75-BC-ENSAF-2026_432254.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 12:00 | 4.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "KITS ARDUINO"](2026-12-19_4-CPGELMIF2026_431986.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 19/12/2026 14:00 | 160FCT-FSAC/2026 | [Achat de matériel d'enseignement pour (Laboratoire de Physique des Hautes Énergies et Matière Condensée-FSAC)](2026-12-19_160FCT-FSAC-2026_432639.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 
-## Clôturés (71)
+## Clôturés (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:30 | OFP/DRFM/CFSOCIAL/N06/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-17_OFP-DRFM-CFSOCIAL-N06-2026_430747.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 17/12/2026 15:00 | 26/2026 | [ACHAT FOURNITURE D'ENSEIGNEMENT](2026-12-17_26-2026_431323.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
+| 17/12/2026 15:00 | 113/2026 | [Acquisition de matériel d'enseignement](2026-12-17_113-2026_431206.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 13:00 | 26/2026/CFPT2 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières de gestion et de commerce](2026-12-17_26-2026-CFPT2_430679.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 2 | MAROC, TANGER-ASSILAH |
 | 17/12/2026 12:30 | 08/CPGE/TAZA/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU CPGE -TAZA.](2026-12-17_08-CPGE-TAZA-2026_430415.md) | LYCEE QUALIFIANT CHARIF AL IDRISSI - CENTRE CPGE TAZA | MAROC, TAZA |
 | 17/12/2026 12:00 | 83/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_83-2026_430938.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | FQUIH BEN SALAH |

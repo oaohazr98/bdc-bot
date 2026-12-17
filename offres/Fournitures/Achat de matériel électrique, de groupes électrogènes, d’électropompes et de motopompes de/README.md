@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 49/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_49-2026_431176.md) | Commune rurale de BNI OUNJIL TAFRAOUT | TAOUNATE |
-| 17/12/2026 14:00 | 45/2026 | [Achat de matériel de climatisation pour la cité universitaire de Safi.](2026-12-17_45-2026_431062.md) | CITE UNIVERSITAIRE SAFI | SAFI |
-| 17/12/2026 15:00 | 13/2026/CRRAAGD | [Achat de petit outillage pour le Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_13-2026-CRRAAGD_431150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
 | 18/12/2026 09:00 | 15/2026 | [Achat des motopompes au profit de la commune Ouled Azzouz](2026-12-18_15-2026_431286.md) | Commune Rurale Oulad Azzouz | NOUACEUR |
 | 18/12/2026 10:00 | 04/2026 | [MATERIEL TECHNIQUE ( MATERIEL DE CAPTURE ET DE RAMASSAGE DES CHIENS ERRANTS)](2026-12-18_04-2026_431180.md) | GROUPEMENT DES COMMUNES TAMLELT | FIGUIG |
 | 18/12/2026 10:30 | 12/EHTP/2026 | [Achat d’onduleurs pour le compte de l’EHTP](2026-12-18_12-EHTP-2026_431329.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
@@ -20,10 +17,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 18:00 | 16/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_16-TOUB-2026_432246.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 19/12/2026 12:00 | PCAO/2026/58 | [Fourniture de matériel pour un point d’eau au Douar Ouled Mhammed Ben Slimane commune Isly](2026-12-19_PCAO-2026-58_432336.md) | Commune d'ISLY | OUJDA-ANGAD |
 
-## Clôturés (39)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:00 | 13/2026/CRRAAGD | [Achat de petit outillage pour le Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_13-2026-CRRAAGD_431150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
+| 17/12/2026 14:00 | 49/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_49-2026_431176.md) | Commune rurale de BNI OUNJIL TAFRAOUT | TAOUNATE |
+| 17/12/2026 14:00 | 45/2026 | [Achat de matériel de climatisation pour la cité universitaire de Safi.](2026-12-17_45-2026_431062.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 | 17/12/2026 11:00 | 43/2026/CAE/PB | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_43-2026-CAE-PB_429978.md) | Commune rurale de AIT EL MANE | BOULEMANE |
 | 17/12/2026 10:30 | 37/2026/DRANEF-DT | [-Achat de Fournitures éléctriques au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-T](2026-12-17_37-2026-DRANEF-DT_430255.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
 | 17/12/2026 10:00 | 41/2026 | [Fourniture et installation de groupe électropompe immergée A la station de pompage CHFAG - centre ANOUAL](2026-12-17_41-2026_429677.md) | Commune rurale de BOUCHAOUENE | FIGUIG |

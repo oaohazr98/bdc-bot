@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 87/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-17_87-2026_431185.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
-| 17/12/2026 15:30 | BC-251-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-251-ISSS-2026_431061.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 17/12/2026 15:30 | BC-250-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-250-ISSS-2026_431023.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 16:00 | 42/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agroindustrie ) au profit de la Cité des Métiers et des compétences (CMC D](2026-12-17_42-2026-CMCDAK_431310.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 17/12/2026 16:25 | 50/2026 | [Achat de fourniture d'entretien et désinfection pour la Cité Universitaire de Settat](2026-12-17_50-2026_431463.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 17/12/2026 16:30 | BC-234-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-17_BC-234-ISSS-2026_425181.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
@@ -25,15 +22,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 10:00 | 36/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_36-2026_412900.md) | Commune BNI OUAL | SIDI KACEM |
 | 19/12/2026 12:00 | 7/2026 | [Achat d'insecticides](2026-12-19_7-2026_432471.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 19/12/2026 12:00 | 6/2026 | [Achat de raticides](2026-12-19_6-2026_432464.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
+| 19/12/2026 18:00 | 58/2026/CQA-SAT | [Achat de produits chimiques et de traitement.](2026-12-19_58-2026-CQA-SAT_432294.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (60)
+## Clôturés (63)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:30 | BC-251-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-251-ISSS-2026_431061.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 15:30 | BC-250-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-250-ISSS-2026_431023.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 14:00 | 87/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-17_87-2026_431185.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 17/12/2026 12:45 | 45/2026CMC | [Achat des produits chimiques destinée à la formation au sein du pôle Agriculture et Agro-industrie de la Cité des Métier](2026-12-17_45-2026CMC_428421.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 12:00 | BC-244-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OSDS » au profit de l’Institut Supérieur des Sciences de la Sa](2026-12-17_BC-244-ISSS-2026_430303.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 12:00 | 66/ESTC/2026 | [Achat de produits chimiques pour laboratoire Génie de Procédés](2026-12-17_66-ESTC-2026_424033.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |

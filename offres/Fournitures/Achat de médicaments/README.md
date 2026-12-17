@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 52-2026 | [Achat de médicaments destinés au service de radiologie de l’Hôpital Universitaire de Laâyoune](2026-12-17_52-2026_431140.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
-| 17/12/2026 14:00 | 51-2026 | [Achat de produits de contraste pour le service de radiologie de l’Hôpital Universitaire de Laâyoune](2026-12-17_51-2026_431126.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 17/12/2026 16:00 | 77/2026 | [Achat de médicaments pour le bureau communal d'hygiène.](2026-12-17_77-2026_431203.md) | commune de shoul | SALE |
 | 17/12/2026 16:30 | 73/2026 | [Achat de médicaments au profit des détenus](2026-12-17_73-2026_431292.md) | PRISON LOCALE LOUDAYA | MARRAKECH |
 | 18/12/2026 12:00 | BCHPAS/31/2026 | [achat de médicaments](2026-12-18_BCHPAS-31-2026_430206.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -26,10 +24,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (60)
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:00 | 52-2026 | [Achat de médicaments destinés au service de radiologie de l’Hôpital Universitaire de Laâyoune](2026-12-17_52-2026_431140.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
+| 17/12/2026 14:00 | 51-2026 | [Achat de produits de contraste pour le service de radiologie de l’Hôpital Universitaire de Laâyoune](2026-12-17_51-2026_431126.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 17/12/2026 13:30 | 245/2026 | [ACHAT DE MEDICAMENTS POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-17_245-2026_431048.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 17/12/2026 13:00 | 58/2026/DPLA | [Achat de médicamentS pour le soin des détenus malade au profit de prison d’Assilah](2026-12-17_58-2026-DPLA_431116.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
 | 17/12/2026 12:00 | 50/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-17_50-2026_430373.md) | CITE UNIVERSITAIRE SAISS I FES | FES |

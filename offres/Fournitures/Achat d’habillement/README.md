@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 15:00 | 15/2026/CRRAAGD | [Achat de vêtements spéciaux et habillement de travail au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_15-2026-CRRAAGD_431305.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 17/12/2026 16:00 | 33/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-17_33-2026_430495.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 18/12/2026 10:00 | 31/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-18_31-2026_431495.md) | Commune SAADA | MARRAKECH |
 | 18/12/2026 11:30 | 20/2026 | [Achat des costumes, chemises, chaussures et cravates en faveur des chauffeurs](2026-12-18_20-2026_430964.md) | AGENCE URBAINE DE MEKNES | MEKNES |
@@ -17,15 +16,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 21/2026/AUS | [Achat de vêtement de travail pour personnel (chauffeurs et Agent de bureau d’ordre) de l’Agence Urbaine de Settat](2026-12-18_21-2026-AUS_431747.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 16:00 | BC46/2026 | [ACHAT HABILLEMENT DES AGENTS AYANT DROIT](2026-12-18_BC46-2026_432072.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 19/12/2026 12:00 | 25/2026 | ❌ [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_25-2026_432428.md) | Commune M'ZOUDA | CHICHAOUA |
+| 19/12/2026 14:00 | 26/2026 | [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_26-2026_432530.md) | Commune M'ZOUDA | CHICHAOUA |
+| 19/12/2026 15:00 | 20/2026 | [ACHAT D’HABILLEMENT.](2026-12-19_20-2026_432299.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 21/12/2026 10:00 | 30/2026 | [Acquisition de vêtements de travail au profit du personnel de la Commune d’Ouled Said](2026-12-21_30-2026_431905.md) | Commune rurale de OULAD SAID | SETTAT |
 | 21/12/2026 10:00 | 26/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-21_26-2026_432221.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
+| 21/12/2026 10:00 | 38/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-21_38-CAN-2026_432329.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
+| 21/12/2026 10:30 | 28/2026 | [ACHAT de PRODUITS PHARMACEUTIQUES NON MEDICAMENTEAUX A LA COMMUNE HARHOURA PERFECTURE DE SKHIRAT TEMARA.](2026-12-21_28-2026_432208.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 21/12/2026 11:00 | 14/2026 | [Achat d’habillement pour les agents de l’arrondissement El Youssoufia, Y ayant droit](2026-12-21_14-2026_431913.md) | Arrondissement de EL YOUSSOUFIA | RABAT |
 | 21/12/2026 12:00 | 19/2026 | [Achat d’habillement pour le compte des Archives du Maroc](2026-12-21_19-2026_432225.md) | ARCHIVES DU MAROC | RABAT |
 
-## Clôturés (93)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:00 | 15/2026/CRRAAGD | [Achat de vêtements spéciaux et habillement de travail au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_15-2026-CRRAAGD_431305.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 12:00 | 28/2026 | [ACHAT D'HABILLEMENT DES AGENT Y AYANT DROIT](2026-12-17_28-2026_429994.md) | Commune rurale de FERKLA ES-SOUFLA | ERRACHIDIA |
 | 16/12/2026 18:00 | BC/TE/41/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-16_BC-TE-41-2026_430710.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |

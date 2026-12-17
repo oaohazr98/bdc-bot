@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 39/Ask/2026 | [TRAVAUX D'AMÉNAGEMENT, D'ÉLARGISSEMENTET DE CLÔTURE DU TERRAIN DE SPORT AU DOUAR TISKHT NAIT BRAHIM A LA COMMUNE D’ASKAO](2026-12-17_39-Ask-2026_431243.md) | C.T. D' ASKAOUEN | TAROUDANNT |
-| 17/12/2026 14:30 | 40/Ask/2026 | [Aménagement du Messala Aux Douars : TAMANART, TIMOUMNIN, AIT SMAIL Amalo Timskit Agnya Agadir Tighza ET IMIDER à la comm](2026-12-17_40-Ask-2026_431267.md) | C.T. D' ASKAOUEN | TAROUDANNT |
-| 17/12/2026 15:00 | BC/CFR/24/2026 | [MISE A NIVEAU DE L’INSTALLATION ELECTRIQUE DE LA SALLE TECHNIQUE PRINCIPALE DE LA CAISSE POUR LE FINANCEMENT ROUTIER](2026-12-17_BC-CFR-24-2026_430988.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
-| 17/12/2026 15:30 | 29/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-17_29-2026_431377.md) | Commune de LEHRI | KHENIFRA |
 | 17/12/2026 16:00 | 30/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-17_30-2026_431396.md) | Commune de LEHRI | KHENIFRA |
 | 17/12/2026 16:30 | 26-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRE](2026-12-17_26-2026_431395.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 19:00 | 26/BC/CPZ/2026 | [TRAVAUX D’AMÉNAGEMENT DU BÂTIMENT EXISTANT DU VILLAGE DE LA POTERIE, DANS LA PROVINCE DE ZAGORA, COMPRENANT LA RÉALISATI](2026-12-17_26-BC-CPZ-2026_431303.md) | Province de ZAGORA | ZAGORA |
@@ -40,19 +36,28 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
 | 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 19/12/2026 12:00 | 88/2026 | [Travaux d’entretien du puit situé à l’annexe de la Cité Universitaire Marrakech.](2026-12-19_88-2026_432427.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 19/12/2026 15:00 | 32/2026 | [Construction d’un Terrain à proximité au Douar EL FAIDA.](2026-12-19_32-2026_432384.md) | C.T. LAMHADI | TAROUDANNT |
+| 19/12/2026 17:00 | 38/2026CB | [Travaux d'aménagement du cimetière communal de Bejaâd par creusement de fosses funéraires.](2026-12-19_38-2026CB_432573.md) | Commune urbaine de BEJAAD | KHOURIBGA |
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
+| 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 21/12/2026 11:00 | 33/2026 | [Exécution des Ralentisseur de vitesse dos d’âne en caoutchouc jaune/noir 100*35*5cm au profit de la commune de BAB MARZO](2026-12-21_33-2026_432413.md) | COMMUNE BAB MARZOUKA | TAZA |
 | 21/12/2026 12:00 | 19/2026 | [Achat et pose des plaques d énergie solaire pour puit douar id addi](2026-12-21_19-2026_432260.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (107)
+## Clôturés (111)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:30 | 29/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-17_29-2026_431377.md) | Commune de LEHRI | KHENIFRA |
+| 17/12/2026 15:00 | BC/CFR/24/2026 | [MISE A NIVEAU DE L’INSTALLATION ELECTRIQUE DE LA SALLE TECHNIQUE PRINCIPALE DE LA CAISSE POUR LE FINANCEMENT ROUTIER](2026-12-17_BC-CFR-24-2026_430988.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
+| 17/12/2026 14:30 | 40/Ask/2026 | [Aménagement du Messala Aux Douars : TAMANART, TIMOUMNIN, AIT SMAIL Amalo Timskit Agnya Agadir Tighza ET IMIDER à la comm](2026-12-17_40-Ask-2026_431267.md) | C.T. D' ASKAOUEN | TAROUDANNT |
+| 17/12/2026 14:00 | 39/Ask/2026 | [TRAVAUX D'AMÉNAGEMENT, D'ÉLARGISSEMENTET DE CLÔTURE DU TERRAIN DE SPORT AU DOUAR TISKHT NAIT BRAHIM A LA COMMUNE D’ASKAO](2026-12-17_39-Ask-2026_431243.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
 | 17/12/2026 13:00 | 61/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-17_61-WRLSH-PT-CPT-BC-2026_431091.md) | PROVINCE DE TARFAYA | TARFAYA |
 | 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
@@ -149,7 +154,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:00 | 48/2026 | [ACHAT ET POSE D’UNE POMPE IMMERGEE AVEC EQUIPEMENTS DE COMMANDE, DE MESURE ET DE PROTECTION POUR LE REFOULEMENT DE L’EAU](2026-12-11_48-2026_425720.md) | Commune KECHOULA | ESSAOUIRA |
 | 11/12/2026 15:00 | 44/2026 | [Travaux de réparation des dégradations aux niveau du radier Amzaourou a la commune Tnine Aglou.](2026-12-11_44-2026_425784.md) | Collectivité territoriale de TNINE AGLOU | TIZNIT |
 | 11/12/2026 15:00 | 32/2026 | [AMENAGEMENT DE LA LR MENANT ENTRE LA ROUTE PRINCIPALE ET AIT BIJAOUANE AU DOUAR TADART PAR DALLAGE SUR UNE SUPERFICIE TO](2026-12-11_32-2026_425507.md) | C.T. TAFRAOUTEN | TAROUDANNT |
-| 11/12/2026 14:00 | 72/2026 | [Travaux d’entretien à la commune de Bouizakarne](2026-12-11_72-2026_426040.md) | Commune urbaine de BOUIZAKARNE | GUELMIM |
-| 11/12/2026 14:00 | 30/2026 | [Aménagement fossé bétonné aux differents douar au commune de bab tiouka](2026-12-11_30-2026_425974.md) | COMMUNE BAB TIOUKA | SIDI KACEM |
-| 11/12/2026 14:00 | 34/2026 | [travaux d’aménagement de la piste reliant AIT BEN BIHI et TOUMZGHAL a la commune territoriale Ida Ou Moumen](2026-12-11_34-2026_425937.md) | COMMUNE TERRITORIALE DE IDA OU MOUMEN | TAROUDANNT |
-| 11/12/2026 14:00 | 28/2026 | [travaux d’aménagement de la piste lakouamla commune choara](2026-12-11_28-2026_425804.md) | Commune CHOARA | EL KELAA DES SRAGHNA |

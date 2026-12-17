@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 115/2026 | [Achat de linge au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-17_115-2026_431145.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
-| 17/12/2026 14:00 | 37/2026 | [ACHAT DE MATERIEL DE SPORT](2026-12-17_37-2026_431132.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 17/12/2026 15:00 | 17/2026/OFPPT/CMC-BMK | [Achat de matériel sportif pour la formation en éducation physique pour la Cité des Métiers et des Compétences Béni Mella](2026-12-17_17-2026-OFPPT-CMC-BMK_431019.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 17/12/2026 15:30 | 48/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_48-2026_430871.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 16:00 | BC066-FSTS-2026 | [Achat de matériel, d’équipements et de tenues sportifs destinés aux activités sportives de la Faculté des Sciences et Te](2026-12-17_BC066-FSTS-2026_430912.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 17/12/2026 18:30 | 112/2026 | [ACHAT D ARTICLE DE SPORT](2026-12-17_112-2026_431520.md) | C.T. AIT IGASS | TAROUDANNT |
 | 18/12/2026 09:00 | 19/2026/OFPPT/CMC-BMK | [Fourniture des rideaux d’obscurcissement à la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_19-2026-OFPPT-CMC-BMK_431411.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
@@ -19,17 +15,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 53-02/PLT02/2026 | [ACHAT DES GOBLET ET DES BOLS AU PROFIT DES DETENUS DE LA PRISON LOCALE TIFLET 02.](2026-12-18_53-02-PLT02-2026_431956.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 18/12/2026 15:30 | 23/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_23-12-FNC-2026_432067.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 19/12/2026 12:00 | 100/2026/GST | [Achat de réfrigérateurs et de machine à laver au profit du District Sanitaire de Ouazzane.](2026-12-19_100-2026-GST_430846.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
+| 19/12/2026 13:30 | 135/2026 | [Fourniture et Acquisition d’un tapis rouge événementiel pour la Cérémonie de l’Excellence FSJESAC 2026](2026-12-19_135-2026_432511.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 19/12/2026 15:00 | 47FCN2026 | [Achat d’article de sport pour l'EST Dakhla.](2026-12-19_47FCN2026_432630.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 21/12/2026 09:00 | 20/2026/OFPPT/CMC-BMK | [Acquisition de petits outillages et ustensiles de cuisine, de pâtisserie et de restaurant pour la formation des filières](2026-12-21_20-2026-OFPPT-CMC-BMK_431455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 21/12/2026 09:00 | 247/2026 | ❌ [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-21_247-2026_432408.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 21/12/2026 10:00 | BC52/2026/91100 | [Acquisition d’une machine à café en grains pour la Direction Régionale de la CNSS Rabat-Salé.](2026-12-21_BC52-2026-91100_431263.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 10:00 | AA54/2026 | [Achat de matière d’œuvre et du petit outillage destinés à la formation pour le secteur THR](2026-12-21_AA54-2026_430840.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 21/12/2026 15:00 | 38/2026/OFPPT/DRBK | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de l’ISTHT Bén](2026-12-21_38-2026-OFPPT-DRBK_432455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
+| 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 
-## Clôturés (139)
+## Clôturés (143)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 15:30 | 48/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_48-2026_430871.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 17/12/2026 15:00 | 17/2026/OFPPT/CMC-BMK | [Achat de matériel sportif pour la formation en éducation physique pour la Cité des Métiers et des Compétences Béni Mella](2026-12-17_17-2026-OFPPT-CMC-BMK_431019.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 17/12/2026 14:00 | 115/2026 | [Achat de linge au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-17_115-2026_431145.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 17/12/2026 14:00 | 37/2026 | [ACHAT DE MATERIEL DE SPORT](2026-12-17_37-2026_431132.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 17/12/2026 13:30 | 33CUAR2026 | [Achat d’articles de sport au profit de la Cité Universitaire Agdal RABAT](2026-12-17_33CUAR2026_429718.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 17/12/2026 12:30 | 44/2026CMC | [Achat du matériel de cuisine destinée à la formation au sein du pôle Agriculture et Agro-industrie de la Cité des Métier](2026-12-17_44-2026CMC_428366.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 12:00 | 69/2026/TDL | [Achat de petit matériel et ustensiles de cuisine.](2026-12-17_69-2026-TDL_430238.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -126,7 +132,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 59/2026 | [Achat des Réchauds et bouilloires électriques au profit de la Prison Locale Tanger 2.](2026-12-13_59-2026_428173.md) | DIRECTEUR DE LA PRISON LOCALE DE TANGER 2 | TANGER-ASSILAH |
 | 13/12/2026 12:00 | 48/BCE/2026 | [ACHAT DE FOUR À PÂTISSERIE AU PROFIT DU CENTRE DE QUALIFICATION PROFESSIONNELLE AZLI À MARRAKECH](2026-12-13_48-BCE-2026_428005.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
 | 13/12/2026 10:00 | 48-2026 | [ACQUISITION ET INSTALLATION DES EQUIPEMENTS SPORTIFS EXTERIEURS AU CENTRE SOCIO-SPORTIF DE PROXIMITE ZOUHOUR RELEVANT DE](2026-12-13_48-2026_427715.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
-| 12/12/2026 20:30 | 47/2026 | [Achat de matériel de sport pour le centre sociosportif de proximité LALLA MERIAM relevant de la direction préfectorale d](2026-12-12_47-2026_427806.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
-| 12/12/2026 20:00 | 11-2026 | [ACHAT D’ÉQUIPEMENTS INDIVIDUELS DES SPORTIFS AU PROFIT DES ÉTABLISSEMENTS DE JEUNESSE RELEVANT DE LA DIRECTION PROVINCIA](2026-12-12_11-2026_427782.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
-| 12/12/2026 16:45 | 90/DMSPSG/2026 | [ACHAT DES REFRIGERATEUS DE LA DELEGATION DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE DE GUELMIM.](2026-12-12_90-DMSPSG-2026_427655.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
-| 12/12/2026 15:30 | 90/2026/GST | [Achat de caisses isothermes au profit du District Sanitaire de Ouazzane](2026-12-12_90-2026-GST_407138.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |

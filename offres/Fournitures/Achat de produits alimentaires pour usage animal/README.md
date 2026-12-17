@@ -2,9 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (2)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 19/12/2026 13:30 | 340/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_340-2026_432567.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 21/12/2026 12:00 | 43/2026 | [FRAIS DE FOURNITURE DE BETAIL ET HARNACHEMENT](2026-12-21_43-2026_432593.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 
 ## Clôturés (6)
 

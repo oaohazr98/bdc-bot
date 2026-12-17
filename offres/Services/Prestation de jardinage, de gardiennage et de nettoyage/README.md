@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:40 | BCENUM13-2026 | [Prestation de surveillance et gardiennage au profit de la Délégation Régionale du Tourisme à Rabat au titre de l’année b](2026-12-17_BCENUM13-2026_431239.md) | DELEGUE REGIONAL DE TOURISME RABAT | RABAT |
 | 17/12/2026 16:00 | 31/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2026-12-17_31-2026_431368.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 17/12/2026 16:00 | 05/BI/2026 | [ravaux d'entretien des jardins du siège de la CARRSK à Kénitra, y compris la fourniture de pots de plantes d'intérieur p](2026-12-17_05-BI-2026_431205.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
 | 17/12/2026 16:05 | 20/2026/CHPAZ | [PRESTATION DE GARDIENNAGE ET SURVEILLANCE DES LOCAUX DU CENTRE HOSPITALIER PROVINCIAL D'ASSA-ZAG](2026-12-17_20-2026-CHPAZ_431424.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
@@ -26,10 +25,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 
-## Clôturés (48)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:40 | BCENUM13-2026 | [Prestation de surveillance et gardiennage au profit de la Délégation Régionale du Tourisme à Rabat au titre de l’année b](2026-12-17_BCENUM13-2026_431239.md) | DELEGUE REGIONAL DE TOURISME RABAT | RABAT |
 | 17/12/2026 13:00 | 34/2026 | [Prestations de nettoyage des bâtiments de la cité universitaire OUJDA.](2026-12-17_34-2026_430850.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
 | 17/12/2026 12:00 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Supérieure de Technologie Ouarzazate. Du 01/01/2027 Au 31/12/20](2026-12-17_01-FNC-2027_430866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 17/12/2026 12:00 | 33/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2026-12-17_33-2026_430881.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 14/2026 | [ACHAT DE MOTOCYCLES .](2026-12-17_14-2026_431212.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AMIZMIZ | AL HAOUZ |
 | 17/12/2026 16:00 | 56/2026 | [Achat panneaux de signalisation](2026-12-17_56-2026_431394.md) | Commune rurale de GUETTAYA | MAROC, BENI MELLAL |
 | 17/12/2026 16:00 | BC42/2026 | [AQUISITION DE MOTOCYCLES](2026-12-17_BC42-2026_431153.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 18/12/2026 10:00 | 16/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda SELECTION » ou équivalent au profit de l’Agence Urbaine de Berrechi](2026-12-18_16-2026-AUBB_431526.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
@@ -16,11 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:30 | 18/2026 | [ACHAT D'UN MOTOCYCLE](2026-12-18_18-2026_431870.md) | Commune EL MARBOUH | EL KELAA DES SRAGHNA |
 | 19/12/2026 11:00 | 16/2026/CT | [ACHAT DES CHAINES NEIGES POUR VEHICULES](2026-12-19_16-2026-CT_431874.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 19/12/2026 13:00 | 26/2026 | [ACQUISITION D’UN CAMION EQUIPE D’UNE BENNE SATELLITE AU PROFIT DE LA COMMUNE Ait HANI PROVINCE DE TINGHIR](2026-12-19_26-2026_432490.md) | Commune rurale de AIT HANI | TINGHIR |
+| 21/12/2026 12:00 | 44/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-21_44-2026_432608.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 
-## Clôturés (39)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:00 | 14/2026 | [ACHAT DE MOTOCYCLES .](2026-12-17_14-2026_431212.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AMIZMIZ | AL HAOUZ |
 | 17/12/2026 11:00 | 81/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-17_81-2026-INRH-SIEGE-CASABLANCA_430454.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 17/12/2026 10:00 | 20/2026 | [ACHAT D'UN FOURGON MORTUAIRE AU PROFIT DE LA REGION FES MEKNES](2026-12-17_20-2026_430005.md) | REGION de FES - MEKNES | FES |
 | 17/12/2026 10:00 | 15/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda Superb » ou équivalent au profit de l’Agence Urbaine de Berrechid-B](2026-12-17_15-2026-AUBB_429976.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |

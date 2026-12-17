@@ -6,9 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 17/12/2026 14:00 | 30/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-17_30-2026_431181.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
-| 17/12/2026 14:30 | 0162/HB/FSK/2026 | [Achat de matériel de mesure dans le cadre de la formation continue LUS : Aménagement Hydroagricoles (LUS-AHAG 37FC/2024)](2026-12-17_0162-HB-FSK-2026_431228.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 16:40 | 150/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-17_150-ESTS-2026_431473.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -21,12 +18,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 89/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_89-2026_432154.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 18/12/2026 16:00 | 87/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_87-2026_432093.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 18/12/2026 16:15 | 91/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_91-2026_432176.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 19/12/2026 12:00 | 121/2026 | [Acquisition de matériel scientifique](2026-12-19_121-2026_432378.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 19/12/2026 12:00 | 40/2026 | ❌ [Décision d'Annulation du bon de commande N°37/2026 ayant objet : Acquisition et pose de panneaux de signalisation routiè](2026-12-19_40-2026_432320.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
+| 21/12/2026 09:30 | 19/kta/2026 | [fourniture et pose des panneaux de signalisation routière](2026-12-21_19-kta-2026_432541.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (30)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 14:30 | 0162/HB/FSK/2026 | [Achat de matériel de mesure dans le cadre de la formation continue LUS : Aménagement Hydroagricoles (LUS-AHAG 37FC/2024)](2026-12-17_0162-HB-FSK-2026_431228.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 17/12/2026 14:00 | 30/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-17_30-2026_431181.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 17/12/2026 12:10 | 09/12/FNC/2026 | [Achat de matériel scientifique département chimie](2026-12-17_09-12-FNC-2026_431090.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 17/12/2026 12:00 | 61/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-17_61-FNC-ESTSB-26_430625.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 17/12/2026 12:00 | BC-245-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-17_BC-245-ISSS-2026_430313.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
