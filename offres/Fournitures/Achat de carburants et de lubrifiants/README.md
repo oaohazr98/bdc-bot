@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 67/2026 | [l’Achat de Combustible ( Gasoil ) pour les groupes électrogènes au profit des établissements sanitaires relevant du Dist](2026-12-18_67-2026_432069.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 18/12/2026 19:00 | 15/2026 | [ACHAT DE CARBURANT POUR LA COMMUNE](2026-12-18_15-2026_432253.md) | Commune rurale de FIFI | CHEFCHAOUEN |
 | 19/12/2026 15:50 | 17/bp/2026 | [Achat de carburant](2026-12-19_17-bp-2026_432737.md) | PROVINCE DE MIDELT | MIDELT |
+| 20/12/2026 14:00 | 14/2026 | [Achat de la Matière d'œuvre (Recharge de bouteille d’oxygène, Acétylène, Argon + CO2) pour CFP Khouribga](2026-12-20_14-2026_432851.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
 | 22/12/2026 16:00 | BC39/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-22_BC39-2026-ABHS_429765.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
 ## Clôturés (55)

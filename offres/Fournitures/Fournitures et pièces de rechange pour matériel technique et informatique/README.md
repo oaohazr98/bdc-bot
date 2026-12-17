@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 14:00 | 71/BC/ENSAF/2026 | [Achat de fournitures informatiques au profit de l’ENSAF.](2026-12-19_71-BC-ENSAF-2026_431898.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 15:00 | 33/CC/2026 | [Achat de fournitures informatique](2026-12-19_33-CC-2026_431921.md) | CAISSE DE COMPENSATION | RABAT |
 | 19/12/2026 15:00 | 89/2026/DRF | [Achat de fournitures informatiques pour le compte Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire - Dé](2026-12-19_89-2026-DRF_432704.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
+| 20/12/2026 09:30 | BC-FC-11-ISSS-2026 | [Achat de fourniture informatique pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-20_BC-FC-11-ISSS-2026_432905.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 09:00 | 40/FMD/2026 | [Achat de fourniture informatique au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-21_40-FMD-2026_432369.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 21/12/2026 09:00 | 44/FMD/2026 | [Achat de fourniture informatique au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-21_44-FMD-2026_432516.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 21/12/2026 10:00 | 18/2026 | [Achat de toners d’imprimantes pour les services de la Commune](2026-12-21_18-2026_431804.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
@@ -46,6 +47,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | BCHSR/62/2026 | [Achat de fongible informatique.](2026-12-21_BCHSR-62-2026_431692.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 21/12/2026 11:00 | 7/BP/2026 | [ACHAT DE FOURNITURE POUR LE MATÉRIEL TECHNIQUE ET INFORMATIQUE](2026-12-21_7-BP-2026_432400.md) | Province de CHICHAOUA | CHICHAOUA |
 | 21/12/2026 11:00 | 22/2026 | [Achat Matériel Informatique](2026-12-21_22-2026_432430.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 21/12/2026 11:30 | 30/2026 | [Fournitures pour matériel technique et informatique](2026-12-21_30-2026_432903.md) | Commune rurale de BRACHOUA | KHEMISSET |
 | 21/12/2026 12:00 | 20/2026 | [Fournitures pour matériel technique et informatiques](2026-12-21_20-2026_432267.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 21/12/2026 12:00 | OFPT/DRFM/ISTA-MISSOUR/N06/2026 | [Achat de fournitures scolaires et de matériel d’enseignement destinés à la formation sur les modules de la culture numér](2026-12-21_OFPT-DRFM-ISTA-MISSOUR-N06-2026_432572.md) | OFPPT - INSTITUT SPECIALISE DE TECHNOLOGIE APPLIQUEE MISSOUR | BOULEMANE |
 | 22/12/2026 10:00 | 15/2026 | [Achat de Fourniture pour matériels informatiques](2026-12-22_15-2026_432675.md) | Commune urbaine de OUISLANE | MAROC, MEKNES |

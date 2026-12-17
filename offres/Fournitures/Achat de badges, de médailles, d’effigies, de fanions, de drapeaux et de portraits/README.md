@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,10 +14,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 52/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-18_52-2026_431142.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 19/12/2026 12:00 | AVISN47/2026 | [achat de portrait de pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN47-2026_431849.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 21/12/2026 08:00 | 71/FNC/2026 | [Achat des Drapeaux Nationaux](2026-12-21_71-FNC-2026_432560.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
+| 21/12/2026 09:30 | 150/FNC/2026 | [Achat de trophées](2026-12-21_150-FNC-2026_432702.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |
 | 21/12/2026 10:00 | 09/2026/FCT/DRCA-CS | [Achat de drapeau national pour le compte de la Direction Régionale du Conseil Agricole de Casablanca-Settat](2026-12-21_09-2026-FCT-DRCA-CS_432638.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 | 21/12/2026 12:00 | 14/2026/CM | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-21_14-2026-CM_431998.md) | COMMUNE M'HAYA | MEKNES |
+| 21/12/2026 12:30 | 95-BC-ENSA-2026 | [achat des drapeaux marocains au profit de l’ENSA de Berrechid](2026-12-21_95-BC-ENSA-2026_432786.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 
 ## Clôturés (73)
 

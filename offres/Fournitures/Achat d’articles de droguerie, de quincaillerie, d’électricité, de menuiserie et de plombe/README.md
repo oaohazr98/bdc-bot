@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (76)
+## ⏳ En cours (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 18:00 | PRD09BIS/2026 | [Fourniture de matière d’œuvre pour "Peintre Vitrier".](2026-12-17_PRD09BIS-2026_431493.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1 | SALE |
 | 17/12/2026 23:55 | 39/2026 | [Achat de fournitures et accessoires électriques](2026-12-17_39-2026_431580.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
 | 18/12/2026 09:00 | 09/2026-CFP-MOHAMMEDIA1 | [Achat de matière d’œuvre, petit outillage et didactique, pour les filières du secteur génie électrique destinés à la For](2026-12-18_09-2026-CFP-MOHAMMEDIA1_430991.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 1 | MAROC, MOHAMMADIA |
 | 18/12/2026 10:00 | 12/2026/CS | [Acquisition de peinture à la Commune Territoriale de Sfafaa Province de Sidi Slimane](2026-12-18_12-2026-CS_431168.md) | Collectivité territoriale de SFAFAA | SIDI SLIMANE |
@@ -74,6 +73,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 21/2026 | [Achat de fenêtres et portes pour la bibliothèque communale à la C.T de Khemis Sidi Yahia](2026-12-21_21-2026_432599.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 38/2026 | [Achat de la matière d’œuvre « ELECTRICITE et électronique » pour la filière AII pour le complexe de formation profession](2026-12-21_38-2026_432539.md) | COMPLEXE DE FORMATION PROFESSIONNELLE OUJDA - JERRADA | OUJDA-ANGAD |
 | 21/12/2026 10:00 | CRE09-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Electricité Des](2026-12-21_CRE09-2026_432809.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 21/12/2026 10:00 | QH02/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière Electricité desti](2026-12-21_QH02-2026_432845.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 21/12/2026 10:00 | CMC-FM53/2026 | [Achat de matière d’œuvre et de petit outillage destinés à la formation pour la CMC Fès-Meknès](2026-12-21_CMC-FM53-2026_432352.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 21/12/2026 10:00 | AV-46-ESTS-2026 | [Achat d’articles de plomberie](2026-12-21_AV-46-ESTS-2026_431705.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 21/12/2026 10:00 | AV-44-ESTS-2026 | [Achat de fournitures électriques](2026-12-21_AV-44-ESTS-2026_431678.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 21/12/2026 11:00 | 25/2026 | [Acquisition des crosses d’éclairage public avec luminaire et ampoule LED](2026-12-21_25-2026_432645.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
 | 21/12/2026 11:30 | 27/2026 | [Achat de peinture pour la commune de Tainaste-province de Taza.](2026-12-21_27-2026_431025.md) | COMMUNE TAINASTE | TAZA |
 | 21/12/2026 12:00 | 77/2026 | [Achat de petit matériel électrique](2026-12-21_77-2026_429881.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
@@ -83,10 +86,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | C103-2026 | [PALETTE EN BOIS.](2026-12-22_C103-2026_431597.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 23/12/2026 11:00 | R1/BCHSR/57/2026 | [Achat d'une mallette à outillage d'électronicien complète.](2026-12-23_R1-BCHSR-57-2026_431884.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (290)
+## Clôturés (291)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 18:00 | PRD09BIS/2026 | [Fourniture de matière d’œuvre pour "Peintre Vitrier".](2026-12-17_PRD09BIS-2026_431493.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1 | SALE |
 | 17/12/2026 17:30 | CRE08-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Menuiserie Dest](2026-12-17_CRE08-2026_431492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 17/12/2026 17:15 | CRE07-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Carrosserie Pei](2026-12-17_CRE07-2026_431484.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 17/12/2026 16:45 | 11/2026/CREBOUIZAKAREN-GUELMIM | [Acquisition de la matière d'œuvre et du petit outillage pour la filière Électricité de bâtiment et Plomberie Sanitaire a](2026-12-17_11-2026-CREBOUIZAKAREN-GUELMIM_431434.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
@@ -186,4 +190,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 14/2026 | [ACHAT DE FOURNITURE ELECTRIQUE AU PROFIT DE LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI](2026-12-15_14-2026_427717.md) | Commune AYIR | SAFI |
 | 15/12/2026 10:00 | 750/CAL/2026 | [Achat de petit matériel](2026-12-15_750-CAL-2026_428592.md) | CT AIN LOUH | IFRANE |
 | 15/12/2026 10:00 | 32/26 | [Fourniture et pose d'articles d'électricité au profit de l'Agence Urbaine de Fès](2026-12-15_32-26_428857.md) | AGENCE URBAINE DE FES | FES |
-| 15/12/2026 10:00 | 8/2026 | [ACHAT DE PETIT OUTILLAGE ET FOURNITURES DE QUINCAILLERIE POUR LE CENTRE CULTUREL SALA AL JADIDA](2026-12-15_8-2026_429388.md) | CENTRE CULTUREL SALA AL JADIDA | SALE |

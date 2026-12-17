@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (88)
+## ⏳ En cours (91)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 19:10 | 101/2026 | [Travaux d’entretien et réparation du siège de la délégation, centre de santé mhamid 10 et du logement de fonction releva](2026-12-17_101-2026_431522.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 18/12/2026 09:00 | 45/2026/CUK1 | [Travaux de réparation et de remise en état du portail métallique et de l'abri de débarras à la Cité Universitaire Kénitr](2026-12-18_45-2026-CUK1_431548.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 18/12/2026 09:30 | 25/2026 | [travaux de restauration et réhabilitation de divers ksour a la commune d'aoufous](2026-12-18_25-2026_430564.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
 | 18/12/2026 10:00 | 103/FST/2026 | [Travaux d’aménagement d’une buvette au profit des fonctionnaires de la FSTM (La visite des lieux est obligatoire sous pe](2026-12-18_103-FST-2026_430843.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
@@ -69,6 +68,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 20/2026 | [Travaux D’entretien et de réparation des bâtiments pédagogiques et administratifs de la Faculté d’économie et de gestion](2026-12-21_20-2026_431846.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 21/12/2026 10:00 | 48/2026/BC/ORTAF | [Travaux d’aménagement, d’entretien et de reparation des batiments administratifs.](2026-12-21_48-2026-BC-ORTAF_432048.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 21/12/2026 10:00 | 54/2026 | [Travaux de rénovation et de remise en état des installations électriques et de l'éclairage au siège de la CCIS Souss-Mas](2026-12-21_54-2026_432444.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 21/12/2026 10:00 | 34/TAG/2026 | [TRAVAUX D’AMENAGEMENT DE BATIMENTS ADMINISTRATIF ( souk hebdomadaire ) DE LA COMMUNE DE TAGOUNITE CT TAGOUNITE PROVINCE ](2026-12-21_34-TAG-2026_432770.md) | Commune rurale de TAGOUNITE | ZAGORA |
+| 21/12/2026 10:00 | 12/DR-OUJDA/2026 | [Travaux d’aménagement du complexe social de proximité Mbassou- Oujda relevant de la Direction Régionale de l’Entraide Na](2026-12-21_12-DR-OUJDA-2026_432724.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD |
 | 21/12/2026 10:15 | 20INV/2026ESTF | [TRAVAUX D’AMENAGEMENT ET REHABILITATION DU TERRAIN DE SPORT DE L’ECOLE SUPERIEURE DE TECHNOLOGIE DE FES. RUBRIQUE : (907](2026-12-21_20INV-2026ESTF_432819.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 21/12/2026 10:30 | 21/2026/aut | [Travaux de réfection de la façade du siège de l’Agence Urbaine de Tanger, (Alucobond), réparation du système d’éclairage](2026-12-21_21-2026-aut_432582.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 21/12/2026 10:30 | 13/DR-OUJDA/2026 | [Travaux d’aménagement du centre de formation par apprentissage (CFA) Bouknadel -Oujda et centre d’éducation et de format](2026-12-21_13-DR-OUJDA-2026_432758.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD, TAOURIRT |
@@ -86,19 +87,22 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 13/2026/SDR-CSD | [TRAVAUX DE REPARATION ET DE MAINTENANCE DES PORTES SECTIONNELLES MOTORISEES DES BATIMENTS INDUSTRIELS DU PARC INDUSTRIEL](2026-12-21_13-2026-SDR-CSD_431742.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 22/12/2026 10:00 | 12/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS RELEVANT DE LA DRCA TTH (CENTRES DU CONSEIL AGRICOLE MOKRISSATE ET D](2026-12-22_12-FONC-DRCATTH-2026_432024.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | TETOUAN, OUEZZANE |
 | 22/12/2026 10:00 | 1/6/12/FNC/2026 | [Installation d'une couverture de protection au profit de la Faculté de Médecine et de Pharmacie de Guelmim.(Visite des l](2026-12-22_1-6-12-FNC-2026_432459.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
+| 22/12/2026 10:00 | 17/2026/AUBB | [Fourniture, livraison, pose et installation d’équipements et de mobilier de kitchenette, y compris les travaux de finiti](2026-12-22_17-2026-AUBB_432847.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
 | 22/12/2026 12:00 | 53/2026 | [Fourniture et installation de séparations en aluminium Marrakech : Dans le cadre de l’aménagement et de l’organisation d](2026-12-22_53-2026_431088.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | AVISN49/2026 | [Fourniture et pose d’isolation pour data center pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du](2026-12-22_AVISN49-2026_431977.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 22/12/2026 12:00 | 21/DR-DAKHLA/2026 | [TRAVAUX DE COUVERTURE EN CHARPENTE METTALIQUE DU PATIO CENTRAL DU CENTRE MULTIFONCTIONNEL DES FEMMES à BIR GANDOUZ (prov](2026-12-22_21-DR-DAKHLA-2026_432748.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | AOUSSERD |
 | 22/12/2026 14:00 | 70/CF/2026 | [Travaux d'aménagement de la salle de réunion (électricité, câblage informatique, revêtement de sol) et fourniture d'un t](2026-12-22_70-CF-2026_432330.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
+| 22/12/2026 15:00 | 43/2026. | [Installation d’ascenseur - 02 nivaux (R+1) pour la nouvelle gare routière](2026-12-22_43-2026_432873.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 09:00 | 21/2026/SAP/IMM | [Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l](2026-12-23_21-2026-SAP-IMM_432250.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 23/12/2026 11:00 | 98/2026 | [Travaux d’aménagement des locaux du Centre d’Oncologie Hassan II relevant du Centre Hospitalo-Universitaire Mohammed VI ](2026-12-23_98-2026_432585.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 23/12/2026 12:00 | 39-ABHOER-2026 | [Aménagement et mise à niveau de la salle de crise et de son espace d’accueil.](2026-12-23_39-ABHOER-2026_432220.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (411)
+## Clôturés (412)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 19:10 | 101/2026 | [Travaux d’entretien et réparation du siège de la délégation, centre de santé mhamid 10 et du logement de fonction releva](2026-12-17_101-2026_431522.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 17/12/2026 16:30 | 44/2026/INRH/CSPAA | [Fourniture et pose de panel LED dans les laboratoires du CSPAA](2026-12-17_44-2026-INRH-CSPAA_431317.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 17/12/2026 16:30 | 77/2026 | [Fourniture et pose des fenêtres en grillage pour les chambres de détenus de la prison locale Tan-Tan.](2026-12-17_77-2026_431462.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
 | 17/12/2026 16:30 | 78/FONC/2026/FSHSK | [Travaux d’entretien, de réhabilitation et d’aménagement de deux blocs sanitaires](2026-12-17_78-FONC-2026-FSHSK_431446.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
@@ -198,4 +202,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 98/2026 | [AMENAGEMENT D'UNE SALLE DE TP A L'ECOLE SUPERIEURE DE TECHNOLOGIE DE MEKNES AVEC CONSTITUTION OBLIGATOIRE D’UNE CAUTION ](2026-12-16_98-2026_428563.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 17/2026 | [ENTRETIEN ET RÉPARATION COURANTS DU BÂTIMENT ADMINISTRATIF ASSAM](2026-12-16_17-2026_428456.md) | Collectivité territoriale de HADDADA | KENITRA |
 | 16/12/2026 10:00 | 17/2026 | [Travaux D’entretien et de réparation des bâtiments pédagogiques et administratifs de la Faculté d’économie et de gestion](2026-12-16_17-2026_428004.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 15/12/2026 23:00 | 34CFP/2026 | [Entretien courant et renouvellement de l'éclairage des locaux professionnels et pédagogiques au profit des établissement](2026-12-15_34CFP-2026_427473.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:30 | 22/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2026-12-18_22-2026_432236.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
 | 19/12/2026 12:00 | 25/2026 | [Prestation de nettoyage des locaux et bâtiments du siège principal du CRMEF à Beni Mellal et ses annexes à Khouribga, Kh](2026-12-19_25-2026_432422.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA, KHOURIBGA |
 | 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
+| 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 

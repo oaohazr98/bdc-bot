@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -38,6 +38,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | 166/2026/FSJES/UMI | [PRESTATION D’IMPRESSION DES FEUILLES et ENVELOPPES DES EXAMENS DE LA SESSION DU PRINTEMPS (ORDINAIRE et RATTRAPAGE 2026-](2026-12-19_166-2026-FSJES-UMI_432333.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 19/12/2026 12:30 | 31.FLAM.2026 | [Prestations d'impressions au profit de la Faculté de Langue Arabe Marrakech ( Impression de feuilles d'examens)](2026-12-19_31-FLAM-2026_432090.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 19/12/2026 16:00 | 01-2026 | [Impression feuille d’examen](2026-12-19_01-2026_432765.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 19/12/2026 16:30 | 42/2026 | [Impression des documents administratifs, ***LIRE ATTENTIVEMENT LES PIECES JOINTES : AVIS D’ACHAT SUR BON DE COMMANDE N°4](2026-12-19_42-2026_432826.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
+| 19/12/2026 19:00 | 2026/DP/13 | [Impression de l’ouvrage intitulé "مكانة الشفهي والمكتوب والبصري في البحث العلمي بالمغرب" (langue arabe)](2026-12-19_2026-DP-13_429780.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 19/12/2026 19:00 | 2026/DP/11 | [Impression des volumes 1 et 2 de l’ouvrage intitulé "صنعة التاريخ في المغرب: مسارات وتوجهات " (langue arabe)](2026-12-19_2026-DP-11_425759.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 19/12/2026 19:30 | 2026/DP/15 | [Impression de l’ouvrage intitulé "الاحزاب السياسية و النقابات العمالية الغربية في شمال افريقيا" (langue arabe)](2026-12-19_2026-DP-15_429782.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 19/12/2026 19:30 | 2026/DP/14 | [Impression de l’ouvrage intitulé "المغرب والتوجهات الجديدة لعلاقاته الدولية" (langues arabe-francais)](2026-12-19_2026-DP-14_429781.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 20/12/2026 12:00 | 19/FNC/2026/FSAO | [Prestation d’impression des actes du colloque international sur la poésie amazighe 2026.](2026-12-20_19-FNC-2026-FSAO_432820.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 21/12/2026 08:45 | 27/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_27-2026-CARDT_432381.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
 | 21/12/2026 09:30 | 147/FNC/2026 | [Travaux d'impression](2026-12-21_147-FNC-2026_432587.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
@@ -49,6 +54,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 39/12/FNC2026 | [Impression d’ouvrage pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_39-12-FNC2026_432477.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 37/12/FNC2026 | [L’impression et la livraison de sacs pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_37-12-FNC2026_432466.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 50/2026 | [Impression pour la conférence du laboratoire AIMCE 2026](2026-12-21_50-2026_432779.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
+| 21/12/2026 10:00 | AV-45-ESTS-2026 | [Impression des feuilles d’examens](2026-12-21_AV-45-ESTS-2026_431688.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 21/12/2026 11:00 | FSBM_BC_133/26 | [Prestations de publication et d'impression dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydr](2026-12-21_FSBM_BC_133-26_432371.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 11:30 | 66/ONSSA/DR-RSK/2026 | [Prestation de conception et d’impression pour le compte de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-21_66-ONSSA-DR-RSK-2026_432538.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 21/12/2026 12:00 | 95/IMP/2026 | [Prestations d’impression et de personnalisation de divers supports au profit de la Faculté des Sciences Juridiques, Écon](2026-12-21_95-IMP-2026_430270.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |

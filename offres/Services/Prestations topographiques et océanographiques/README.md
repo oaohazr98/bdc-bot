@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 43/INV/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DES BLOCS SANITAIRES AUX ETABLISSEMENTS SCOLAIRES, RELEVANT DE LA DIRE](2026-12-21_43-INV-2026_432676.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
 | 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
+| 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 
 ## Clôturés (42)

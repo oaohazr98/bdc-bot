@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:40 | 27.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_27-FLAM-2026_432136.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
 | 19/12/2026 15:00 | 129/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-19_129-2026-ENSAO_432583.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 19/12/2026 17:30 | 344/2026 | [Achat de matériel audio-visuel :Sonorisation](2026-12-19_344-2026_432867.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 20/12/2026 16:00 | 131/2026/ENSAO | [Achat de matériel audio visuel](2026-12-20_131-2026-ENSAO_432637.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 351FSTM/2026 | [Achat de matériel audiovisuel](2026-12-21_351FSTM-2026_432479.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
@@ -26,6 +27,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 225/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-21_225-2026_432561.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 

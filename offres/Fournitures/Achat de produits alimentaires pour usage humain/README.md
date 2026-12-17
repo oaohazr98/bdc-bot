@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 19/12/2026 12:00 | 339/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_339-2026_432394.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 21/12/2026 10:00 | 38/12/FNC2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_38-12-FNC2026_432473.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 11:00 | BC53/2026/91100 | [Achat des produits alimentaires pour les réceptions de la Direction Régionale CNSS Rabat Salé.](2026-12-21_BC53-2026-91100_432650.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 12:00 | 59/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-21_59-2026_431957.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 

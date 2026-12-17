@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:30 | 15/TOUB/2026 | ❌ [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_15-TOUB-2026_432238.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 18/12/2026 18:00 | 16/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_16-TOUB-2026_432246.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 19/12/2026 12:00 | PCAO/2026/58 | [Fourniture de matériel pour un point d’eau au Douar Ouled Mhammed Ben Slimane commune Isly](2026-12-19_PCAO-2026-58_432336.md) | Commune d'ISLY | OUJDA-ANGAD |
+| 21/12/2026 09:30 | 35/2026 | [Acquisition de deux systèmes de pompage solaire au profit de deux puits au douar AGAFAY à la Commune d'Amskroud](2026-12-21_35-2026_431573.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 
 ## Clôturés (42)
 

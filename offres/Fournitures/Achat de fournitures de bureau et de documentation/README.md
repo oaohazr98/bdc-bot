@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (87)
+## ⏳ En cours (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -60,6 +60,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 15:00 | 89/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-19_89-FLSHM-MOH-2026_432606.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 19/12/2026 15:35 | 343/2026 | [Achat de des Store pour la FMPDF](2026-12-19_343-2026_432767.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 16:15 | 03-2026 | [Achat Fourniture Bureau](2026-12-19_03-2026_432797.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 20/12/2026 12:00 | 01/SM/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Régionale Souss Massa](2026-12-20_01-SM-2026_432557.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE |
+| 20/12/2026 16:00 | 13/2026 | [Achat de la fourniture de bureau pour Prison Locale Khouribga](2026-12-20_13-2026_432842.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 21/12/2026 08:30 | 124/2026 | [Achat de produits d’entretien au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_124-2026_432393.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 08:30 | 123/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_123-2026_432388.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 09:00 | 120/2026 | [l’achat des toners des imprimantes au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_120-2026_432367.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
@@ -76,6 +78,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 10/12/PUCD/2026 | [Achat de fournitures de bureau au profit du Pôle des Etudes Doctorales de l’Université Chouaib Doukkali d’El Jadida](2026-12-21_10-12-PUCD-2026_432377.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 21/12/2026 10:00 | 126/2026 | [l'achat des toners original des imprimantes au profit de la polyclinique CNSS Sidi Bernoussi.](2026-12-21_126-2026_432376.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 10:00 | 49/RH/2026/EXP | [ACHAT DE FOURNITURE DE BUREAU AU PROFIT DES SERVICES ADMINISTRATIFS ET LES LYCEES COLLEGIAUX RELEVANT DE LA DIRECTION PR](2026-12-21_49-RH-2026-EXP_432327.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
+| 21/12/2026 10:00 | 39/2026/ABHT | [Achat de fournitures de bureau pour l’ABHT](2026-12-21_39-2026-ABHT_432855.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 21/12/2026 10:15 | 38/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_38-2026_431515.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 10:15 | 116/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_116-2026_432345.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 10:30 | 25/2026 | [Achat de fourniture de bureau pour le compte de la commun Ain Jemaa](2026-12-21_25-2026_432272.md) | COMMUNE AIN JEMAA | MEKNES |
@@ -91,6 +94,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 14/2026 | [ACHAT DE FOURNITURES DE BUREAU ET DE PAPETERIE POUR LE COMPTE DE LA COMMUNE LAMHARZA ESSAHEL.](2026-12-21_14-2026_432446.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
 | 21/12/2026 14:00 | 51/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL GUERCIF](2026-12-21_51-2026_432448.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 14:00 | 49/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL TAOURIRT](2026-12-21_49-2026_432434.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 21/12/2026 14:00 | 03/2026 | [Achat de fourniture de bureau](2026-12-21_03-2026_432841.md) | GROUPEMENT DE COMMUNES TERRITORIALES AL BAYE AE PROVINCE D'IFRANE | IFRANE |
+| 22/12/2026 10:00 | 155/2026/FSO | [Achat de fourniture bureautique pour la Faculté des Sciences d’Oujda](2026-12-22_155-2026-FSO_432859.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:00 | 154/2026/FSO | [Achat de fourniture bureautique pour la Faculté des Sciences d’Oujda](2026-12-22_154-2026-FSO_432853.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:00 | 153/2026/FSO | [Achat de fourniture bureautique pour la Faculté des Sciences d’Oujda](2026-12-22_153-2026-FSO_432843.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 22/12/2026 11:00 | 118/2026 | [l’achat des imprimés de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-22_118-2026_432386.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 22/12/2026 12:00 | BC41/2026/ABHBC | [Achat de fournitures pour le matériel informatique pour l’Agence du Bassin Hydraulique du Bouregreg et de la Chaouia.](2026-12-22_BC41-2026-ABHBC_432662.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
 

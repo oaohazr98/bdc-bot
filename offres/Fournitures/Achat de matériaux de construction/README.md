@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:30 | 28/2026 | [Achat de ciments trottoirs et carreaux](2026-12-21_28-2026_432537.md) | Commune rurale de TIOULI | JERADA |
 | 21/12/2026 11:00 | 46-2026 | [ACHAT DE MATERIEL DE CONSTRUCTION](2026-12-21_46-2026_431974.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 33/2026/BKH | [ACHAT GNF ET GNA ET Matériau sélectionné](2026-12-21_33-2026-BKH_432828.md) | Commune rurale de BNI KHLOUG | SETTAT |
+| 21/12/2026 11:00 | 24/2026 | [ACHAT DE CHAUX](2026-12-21_24-2026_432796.md) | Commune MEJJI | ESSAOUIRA |
 | 21/12/2026 12:00 | 45/2026/CAM | [achat de peinture pour les besoins du bureau de la maintenance relevant de la commune Ait Melloul](2026-12-21_45-2026-CAM_432766.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
 ## Clôturés (117)

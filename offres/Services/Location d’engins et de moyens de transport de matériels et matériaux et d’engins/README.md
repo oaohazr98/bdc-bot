@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 11/2026 | [Location d’un Porte Char](2026-12-21_11-2026_432425.md) | Commune LALLA AAZIZA | CHICHAOUA |
 | 21/12/2026 12:00 | 15/2026 | [LOCATION DE DEUX ENGINS ET UN CAMION AVEC CHAUFFEURS ET SANS GASOIL](2026-12-21_15-2026_432580.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 21/12/2026 15:20 | 09/2026/CTBM | [LOCATION DE CAMIONS ET D’ENGINS POUR L’AMENAGEMENT D’UNE PISTE RELIANT DOUAR TRIFA A LA ROCADE MEDITERRANNEEENE SUR LE T](2026-12-21_09-2026-CTBM_432416.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
+| 22/12/2026 11:00 | 15/2026 | [Location des engins pour aménagement des pistes au territoire de la commune Moulay Aissa Ben Driss .](2026-12-22_15-2026_432854.md) | Commune rurale de MY AISSA BEN DRISS | AZILAL |
 
 ## Clôturés (36)
 

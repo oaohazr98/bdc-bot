@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | BC87/ESTBM/26 | [Acquisition de mobilier d'enseignement au compte d'ESTBM](2026-12-18_BC87-ESTBM-26_431560.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 18/12/2026 16:30 | 28/FNC/2026 | [Achat de matériel scientifique](2026-12-18_28-FNC-2026_432170.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 19/12/2026 13:30 | 341/2026 | [Matériel d’enseignement pour la FMPDF.](2026-12-19_341-2026_432575.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 19/12/2026 17:00 | 210/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-19_210-2026_432339.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 21/12/2026 10:30 | 95/2026ESTF | [ACHAT DE MOBILIER D'ENSEIGNEMENT POUR LE COMPTE DU DEPARTEMNT G.INF RUBRIQUE :ACHAT DE MOBILIER D'ENSEIGNEMENT ET DE LAB](2026-12-21_95-2026ESTF_432839.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 

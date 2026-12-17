@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 15/2026 | [achat des matériel d'éclairage public](2026-12-21_15-2026_432609.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
 | 21/12/2026 12:00 | 89/2026CUZ | [ACHAT DE MATERIEL D'ENTRETIEN.(eclairage public)](2026-12-21_89-2026CUZ_432698.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
 | 21/12/2026 12:00 | 21/2026 | [Achat de matériel d'entretien au profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_21-2026_432649.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
+| 21/12/2026 13:30 | 32/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-21_32-2026_432892.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 22/12/2026 12:00 | 20/2026 | [Achat de matériel d'entretien](2026-12-22_20-2026_432749.md) | Commune ICHAMRAREN | CHICHAOUA |
 
 ## Clôturés (74)

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 18:30 | OFPT/DRFM/CFPALADARISSA/N08/2026 | [Achat de pièces de rechange pour matériel technique et informatique destinées à la formation au profit du Complexe de Fo](2026-12-17_OFPT-DRFM-CFPALADARISSA-N08-2026_431487.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AL ADARISSA FES | FES |
 | 18/12/2026 11:30 | BCHPAS/34/2026 | [ACHAT DE FONGIBLE INFORMATIQUES](2026-12-18_BCHPAS-34-2026_430426.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | 62/2026 | [Achat de lampes de remplacement (référence ELPLP97 / V13H010L97) pour vidéoprojecteurs Epson EB-X49 au profit des écoles](2026-12-18_62-2026_431799.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
 | 18/12/2026 12:00 | 37/2026 | [Fourniture et remplacement des flexibles haute pression de la centrale d’oxygène médical de l’Hôpital Mohamed Sekkat, re](2026-12-18_37-2026_431716.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
@@ -22,16 +21,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 10:30 | 65/ONSSA/DR-RSK/2026 | [Acquisition de pièces de rechange destinées à la réparation et à la remise en état du matériel informatique des services](2026-12-21_65-ONSSA-DR-RSK-2026_432521.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 21/12/2026 11:00 | FSBM_BC_134/26 | [Achat de fournitures informatiques pour le laboratoire LPMC de la FSBM](2026-12-21_FSBM_BC_134-26_432460.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 21/12/2026 11:00 | FSBM_BC_132/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-21_FSBM_BC_132-26_432344.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
 | 21/12/2026 12:00 | 20/2026 | [L’acquisition du Matériel Informatique destiné à la direction régionale de l’Entraide Nationale Souss Massa et les direc](2026-12-21_20-2026_432390.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 21/12/2026 12:00 | 75/2026 | [Achat de Toner 59A pour l'hôpital azzamouri de Kenitra](2026-12-21_75-2026_432424.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 13:00 | 15/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR LE COMPTE DE LA COMMUNE LAMHARZA](2026-12-21_15-2026_432484.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 
-## Clôturés (70)
+## Clôturés (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 18:30 | OFPT/DRFM/CFPALADARISSA/N08/2026 | [Achat de pièces de rechange pour matériel technique et informatique destinées à la formation au profit du Complexe de Fo](2026-12-17_OFPT-DRFM-CFPALADARISSA-N08-2026_431487.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AL ADARISSA FES | FES |
 | 17/12/2026 15:30 | 62FC/2026 | [Achat de fourniture informatique](2026-12-17_62FC-2026_431352.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 17/12/2026 15:20 | 26/2026 | [Achat des fournitures informatiques relevant du District Sanitaire Casa-Anfa.](2026-12-17_26-2026_431306.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 17/12/2026 15:00 | 35/2026 | [Acquisition du Matériel Informatique.](2026-12-17_35-2026_431261.md) | COMMUNE DE FEZOUANE | BERKANE |

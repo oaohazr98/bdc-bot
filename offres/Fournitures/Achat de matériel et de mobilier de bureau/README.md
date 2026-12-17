@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (87)
+## ⏳ En cours (86)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 18:00 | BC-32/AREP-DOE/2026 | [Achat de mobilier de bureau au profit de l’AREP-DOE](2026-12-17_BC-32-AREP-DOE-2026_431400.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
-| 17/12/2026 18:00 | 10/fsan/26BI | [Achat de Mobilier de bureau pour le Laboratoire LCM2E de la faculté des sciences appliquées de Nador.](2026-12-17_10-fsan-26BI_431312.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 17/12/2026 18:00 | 58/2026/ISPITSRABAT | [Achat de mobilier de bureau au profit de l'ISPITS de Rabat.](2026-12-17_58-2026-ISPITSRABAT_431143.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
-| 17/12/2026 18:05 | 47/INV-FBS/2026 | [Achat de mobilier de bureau au profit siège de la direction provinciale et les établissements scolaire relevant de la di](2026-12-17_47-INV-FBS-2026_431517.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 18/12/2026 00:50 | 2-1/10/12/INV/2026 | [Achat de matériel de bureau de l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-10-12-INV-2026_431585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 09:00 | 23/RABAT/2026 | [Acquisition de matériel de bureau pour les centres relevant de la direction Régionale de l'Entraide Nationale de la régi](2026-12-18_23-RABAT-2026_431036.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 18/12/2026 09:00 | 478/ENA/2026 | [Acquisition de mobilier de bureau pour l'ENA de Meknès](2026-12-18_478-ENA-2026_431278.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -68,11 +64,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 36/2026 | [Acquisition d’une déchiqueteuse de documents (destructeur de feuilles).](2026-12-21_36-2026_432421.md) | Commune territorial AGUINANE | TATA |
 | 21/12/2026 10:00 | 20/2026/AUT | [Achat de mobilier de bureau](2026-12-21_20-2026-AUT_432552.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 21/12/2026 10:00 | 24/2026 | [équipement nouveau siège communal.](2026-12-21_24-2026_432540.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
+| 21/12/2026 10:00 | 78/BC/ENSAF/2026 | [Achat de mobilier de bureau au profit de l’ENSAF](2026-12-21_78-BC-ENSAF-2026_432909.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 21/12/2026 11:00 | 25/2026 | [Achat de matériel et mobilier de bureau](2026-12-21_25-2026_431965.md) | Commune rurale de TIZTOUTINE | NADOR |
 | 21/12/2026 11:00 | 24/2026 | [Achat de Matériel de bureau](2026-12-21_24-2026_432458.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 21/12/2026 11:00 | 23/2026 | ❌ [Décision d’annulation de l’avis d’achat relatif au bon de commande n° 11/2026, ayant pour objet l’acquisition de matérie](2026-12-21_23-2026_432439.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 21/12/2026 11:00 | 224/2026 | [Achat d'un duplicopieur](2026-12-21_224-2026_432550.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 11:00 | 07/2028 | [L’ACHAT DE MOBILIERS ET MATERIELS DE BUREAU POUR LE COMPTE DE LA COMMUNE TERRITORIALE OULED SBAITA](2026-12-21_07-2028_431825.md) | Commune rurale de OULAD SBAITA | SIDI BENNOUR |
+| 21/12/2026 11:00 | 40/CMES/2025 | [Acquisition de matériel et mobilier de bureau.](2026-12-21_40-CMES-2025_432831.md) | Commune rurale de MESSASSA | TAOUNATE |
 | 21/12/2026 12:00 | 38/2026 | [Achat du mobilier de bureau pour de la commune de Meknes](2026-12-21_38-2026_431479.md) | Commune urbaine de MEKNES | MEKNES |
 | 21/12/2026 12:00 | 19/2026 | [Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide N](2026-12-21_19-2026_432198.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 21/12/2026 12:00 | 42/2026 | [ACHAT DE MATERIEL ET MOBILIER](2026-12-21_42-2026_432564.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
@@ -88,16 +86,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 56/2026 | [Installation et mise en service des climatiseurs au profit de la Chambre de Commerce d’Industrie et des Services Souss M](2026-12-22_56-2026_432529.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | 26/2026CNSSDRANFA | [Acquisition de repose-pieds ergonomiques, au profit de la Direction Régionale CNSS ANFA et les agences qui lui sont ratt](2026-12-22_26-2026CNSSDRANFA_432116.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
 | 22/12/2026 12:00 | 121/2026/CHM6M | [Acquisition de compteuses de billets de banque pour les besoins de l’hôpital Arrazi relevant du Centre Hospitalier Unive](2026-12-22_121-2026-CHM6M_432308.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 22/12/2026 12:00 | 22/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-22_22-2026_432838.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 22/12/2026 14:00 | 54/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_54-2026_431362.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 15:00 | 81/2026/SAD/GSTTA | [L'Achat Mobilier de Bureau pour les besoins de l’Hôpital Universitaire Ahmed Bin Zayed Al Nahyan d’Oncologie relevant du](2026-12-22_81-2026-SAD-GSTTA_432502.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 23/12/2026 10:00 | 99/2026 | [Acquisition des photocopieurs multifonctions A3 monochromes, destinés aux services administratifs du CHU Mohammed VI d'O](2026-12-23_99-2026_432592.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 23/12/2026 12:00 | 14/2026 | [Achat de Téléphones portables](2026-12-23_14-2026_432493.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (400)
+## Clôturés (404)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 18:05 | 47/INV-FBS/2026 | [Achat de mobilier de bureau au profit siège de la direction provinciale et les établissements scolaire relevant de la di](2026-12-17_47-INV-FBS-2026_431517.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
+| 17/12/2026 18:00 | BC-32/AREP-DOE/2026 | [Achat de mobilier de bureau au profit de l’AREP-DOE](2026-12-17_BC-32-AREP-DOE-2026_431400.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 17/12/2026 18:00 | 10/fsan/26BI | [Achat de Mobilier de bureau pour le Laboratoire LCM2E de la faculté des sciences appliquées de Nador.](2026-12-17_10-fsan-26BI_431312.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 17/12/2026 18:00 | 58/2026/ISPITSRABAT | [Achat de mobilier de bureau au profit de l'ISPITS de Rabat.](2026-12-17_58-2026-ISPITSRABAT_431143.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
 | 17/12/2026 17:00 | BC67/2026/BG | [Achat de matériel de bureau au profit des services de la province de Berkane](2026-12-17_BC67-2026-BG_431475.md) | GOUVERNEUR DE BERKANE | BERKANE |
 | 17/12/2026 16:00 | 17/2026 | [Achat d'équipements, d'électroménager et d'articles de signalétique pour le compte du Programme de Valorisation Durable ](2026-12-17_17-2026_431345.md) | DIRECTEUR NATIONAL DU PROGRAMME DE VALORISATION DURABLE DES KSOUR ET KASBAH | RABAT, ERRACHIDIA |
 | 17/12/2026 16:00 | 45/2026/INRH/CSPAA | [Fourniture et installation de TV SMART pour CSPAA-TANGER](2026-12-17_45-2026-INRH-CSPAA_431322.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
@@ -194,7 +197,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 87/CA/2026 | [Acquisition de mobilier au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_87-CA-2026_428561.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 16/12/2026 12:00 | 25/2026 | [FOURNITURE, LIVRAISON ET INSTALLATION D’ÉQUIPEMENTS ET DE MOBILIER POUR LES SALLES D’ÉCOUTE DE LA MAISON DES JEUNES DE B](2026-12-16_25-2026_430069.md) | DELEGUE PROVINCIAL JEUNESSE ET SPORT D’ERRACHIDIA | MIDELT, ZAGORA |
 | 16/12/2026 12:00 | 65/2026 | [ACHAT DE MOBILIER DE BUREAU POUR LE CENTRE HOSPITALIER PROVINCIAL DE SAFI](2026-12-16_65-2026_430046.md) | CENTRE HOSPITALIER PROVINCIAL DE SAFI | MAROC, SAFI |
-| 16/12/2026 12:00 | 50/2026/SMAT | [Achat de matériel de bureau au profit de la Préfecture de Police de Rabat Salé Temara Khemisset.](2026-12-16_50-2026-SMAT_430031.md) | PREFET DE LA POLICE RABAT-SALE | RABAT |
-| 16/12/2026 12:00 | 10/2026 | [Achat des chaises semi-métalliques au profit de l’Inspection Générale des Forces Auxiliaires Zone Sud Agadir.](2026-12-16_10-2026_430017.md) | INSPECTION GENERALE DES FORCES AUXILIAIRES - ZONE SUD | AGADIR IDA OU TANANE |
-| 16/12/2026 12:00 | 48/2026 | [Achat de mobilier de bureau pour le Service Transport Routier de la DPETL de Tiznit.](2026-12-16_48-2026_430007.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TIZNIT | TIZNIT |
-| 16/12/2026 12:00 | 53/BCE/2026 | [ACHAT DE MOBILIERS DE BUREAU AU PROFIT DU CENTRE D’ACCUEIL MARRAKECH.](2026-12-16_53-BCE-2026_429946.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |

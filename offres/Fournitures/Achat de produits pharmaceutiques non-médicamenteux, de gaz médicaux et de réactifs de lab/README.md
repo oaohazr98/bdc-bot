@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 14:15 | 41/2026 | [Achat de Réactif pour le district sanitaire Ain Chock](2026-12-19_41-2026_432654.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 17:30 | BC-262-ISSS-2026 | [Achat de réactif de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université](2026-12-19_BC-262-ISSS-2026_432505.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 17:30 | BC-263-ISSS-2026 | [Achat de réactifs de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Universit](2026-12-19_BC-263-ISSS-2026_432527.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 19/12/2026 18:00 | 050/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-19_050-2026_432834.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 21/12/2026 09:00 | BC51/2026/91100 | [Achat de solution hydroalcoolique en gel pour la Direction Régionale CNSS Rabat-Salé et les agences rattachés, la DIC et](2026-12-21_BC51-2026-91100_431252.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 09:00 | 68/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-21_68-2026_432615.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 21/12/2026 09:45 | 73/BA/IAV/2026 | [Achat de réactif dans le cadre du Projet 1675](2026-12-21_73-BA-IAV-2026_432056.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |

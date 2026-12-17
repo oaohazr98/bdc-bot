@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 117/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du log](2026-12-18_117-2026-DRANEF-MS_431612.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
 | 18/12/2026 12:30 | 23/2026 | [Expertise technique générale du Béton des pistes relevant aux différentes douras Ain Beida.](2026-12-18_23-2026_431729.md) | Commune rurale de AIN BEIDA | OUEZZANE |
 | 21/12/2026 12:00 | 66/2026/EDST | [Suivi des travaux d'aménagement des structures sanitaires, ruraux et urbains, relevant du District Sanitaire de Tétouan](2026-12-21_66-2026-EDST_432197.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 22/12/2026 15:00 | 47/2026/AREP-CS | [CONTROLE ET EXPERTISE TECHNIQUES DES INSTALLATIONS ET EQUIPEMENTS ELECTRIQUE AU SIEGE DE L’AGENCE REGIONALE D’EXECUTION ](2026-12-22_47-2026-AREP-CS_432818.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 
 ## Clôturés (37)
 
