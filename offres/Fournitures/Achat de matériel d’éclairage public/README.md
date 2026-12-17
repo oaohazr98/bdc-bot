@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 43/Ask/2026 | [prestation Fourniture et livraison de lampadaires solaires pour l'éclairage public au niveau des douars : Askaouen, Ifri](2026-12-18_43-Ask-2026_432115.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 18/12/2026 16:30 | 35/2026 | [Achat de materiel d'entretien d'eclerage public au profit de la Commune Taliouine Assaka](2026-12-18_35-2026_432185.md) | Commune de TALIOUINE ASSAKA | GUELMIM |
 | 18/12/2026 17:00 | 57/2026 | [Achat des Plaques d’énergie Solaire pour éclairage Public](2026-12-18_57-2026_432201.md) | Commune rurale de SIDI AHMED CHERIF | OUEZZANE |
+| 19/12/2026 10:00 | 45/2026 | [ACHAT DE PETIT MATERIEL ELECTRIC](2026-12-19_45-2026_432288.md) | Commune BNI OUAL | SIDI KACEM |
 | 21/12/2026 09:00 | 38/2026/CTA | [ACHAT DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC DE LA COMMUNE](2026-12-21_38-2026-CTA_432022.md) | Commune AOUGUENZ | CHTOUKA-AIT BAHA |
 | 21/12/2026 09:00 | 41/2026 | [Acquisition de matériel et de fournitures électriques destinés à l’entretien et à l’équipement du réseau d’éclairage pub](2026-12-21_41-2026_431943.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 21/12/2026 10:00 | 39/2026 | [achat matériel d’entretien pour l’éclairage public](2026-12-21_39-2026_431295.md) | Commune MOUL EL BERGUI | SAFI |

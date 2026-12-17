@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -57,10 +57,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 18:00 | 08/2026 | [Acquisition de matière d’œuvre, consommables et petit outillage informatique destinés aux travaux pratiques de câblage r](2026-12-18_08-2026_432081.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
 | 18/12/2026 18:00 | 51/2026/CQA-SAT | [Achat de fournitures techniques, informatiques et audiovisuelles.](2026-12-18_51-2026-CQA-SAT_432213.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 18/12/2026 22:00 | AAPBCN-16-26-F.MAT/INFO | [Achat de Fournitures pour matériel technique et informatique](2026-12-18_AAPBCN-16-26-F-MAT-INFO_431087.md) | Commune territorial TLITE | TATA |
+| 19/12/2026 09:00 | 11-12-2026-FNC | [ACHAT DE FOURNITURES POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-19_11-12-2026-FNC_432282.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 19/12/2026 15:00 | 33/CC/2026 | [Achat de fournitures informatique](2026-12-19_33-CC-2026_431921.md) | CAISSE DE COMPENSATION | RABAT |
 | 21/12/2026 10:00 | 18/2026 | [Achat de toners d’imprimantes pour les services de la Commune](2026-12-21_18-2026_431804.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 668/2026 | [ACHAT DE FOURNITURE INFORMATIQUE DEPARTEMENTS](2026-12-21_668-2026_382487.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 21/12/2026 11:00 | BCHSR/62/2026 | [Achat de fongible informatique.](2026-12-21_BCHSR-62-2026_431692.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 21/12/2026 12:00 | 20/2026 | [Fournitures pour matériel technique et informatiques](2026-12-21_20-2026_432267.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 
 ## Clôturés (174)
 

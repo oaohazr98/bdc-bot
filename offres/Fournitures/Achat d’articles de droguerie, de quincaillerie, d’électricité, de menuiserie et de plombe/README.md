@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (88)
+## ⏳ En cours (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 09:00 | 6/2026 | [achat de petit materiel](2026-12-17_6-2026_430634.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
-| 17/12/2026 09:00 | 72/CUT/2026 | [Achat des articles de plomberie pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-17_72-CUT-2026_430408.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 10:00 | 48/2026 | [achat et pose de polyéthylène (les travaux de pose de polyéthylène seront exécutés par la fédération des associations de](2026-12-17_48-2026_429924.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
 | 17/12/2026 10:00 | 011/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages destinées à la formation Fabrication Mécanique pour les établissements ](2026-12-17_011-2026CFPBENMSIK_430543.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
 | 17/12/2026 10:00 | 010/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages électriques destinées à la formation Génie électrique pour les établiss](2026-12-17_010-2026CFPBENMSIK_430468.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
@@ -83,6 +81,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:30 | 21/2026 | [ACHAT DE MATERIEL D’ENTRETIEN DU RESEAU D’EAU POTABLE DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-18_21-2026_432060.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 18/12/2026 18:00 | 18/2026 | [Achat des tubes PVC](2026-12-18_18-2026_432166.md) | Commune SIDI ALI LABRAHLA | REHAMNA |
 | 18/12/2026 19:00 | 18/TOUB/2026 | [Achat de petit matériel d'entretien et de maintenance](2026-12-18_18-TOUB-2026_432252.md) | C.T. de TOUBKAL | TAROUDANNT |
+| 18/12/2026 22:15 | 19/TOUB/2026 | [Achat de petit matériel d'entretien et de maintenance](2026-12-18_19-TOUB-2026_432281.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 19/12/2026 09:00 | 15/2026/CFPLKEK | [Acquisition de la matière d’œuvre et petit outillage pour la filière « FROID et GENIE THERMIQUE » au profit du CFIP rele](2026-12-19_15-2026-CFPLKEK_431665.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 19/12/2026 12:00 | 23/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LE COMMUNE SIDI MOUSSA LAMHAYA](2026-12-19_23-2026_431260.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
 | 19/12/2026 12:00 | AVISN48/2026 | [Achat de fournitures électrique pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN48-2026_431963.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
@@ -95,10 +94,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | C103-2026 | [PALETTE EN BOIS.](2026-12-22_C103-2026_431597.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 23/12/2026 11:00 | R1/BCHSR/57/2026 | [Achat d'une mallette à outillage d'électronicien complète.](2026-12-23_R1-BCHSR-57-2026_431884.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (253)
+## Clôturés (255)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 09:00 | 6/2026 | [achat de petit materiel](2026-12-17_6-2026_430634.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
+| 17/12/2026 09:00 | 72/CUT/2026 | [Achat des articles de plomberie pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-17_72-CUT-2026_430408.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 16/12/2026 19:10 | 96/DMSPSG/2026 | [ACHAT D’OUTILLAGE POUR L’UNITE IONFORMATIQUE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIA](2026-12-16_96-DMSPSG-2026_430769.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 16/12/2026 19:00 | 43/jeunesse/2026 | [ACHAT DES ARTICLES DE PLOMBERIE-SANITAIRE ET PROTECTION CONTRE INCENDIEDES COLONIES DES VACANCES RAS LMA , BENSMIM ET OU](2026-12-16_43-jeunesse-2026_430766.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 19:00 | 17/2026/FLLAN | [Achat d’articles de plomberie et sanitaire pour le compte de la FLLAN.](2026-12-16_17-2026-FLLAN_430735.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
@@ -197,5 +198,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 01/CFPAZLI/BF/ERI/26 | [Entretien et réparation des immeubles : Fourniture des articles d'électricité pour la remise en état des bâtiments des E](2026-12-14_01-CFPAZLI-BF-ERI-26_427935.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 14/12/2026 12:00 | BC14/2026 | [Achat de fournitures pour ateliers relevant du service de logistique et de matériel de fés.](2026-12-14_BC14-2026_429123.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL DE FES | FES |
 | 14/12/2026 12:00 | HMYR/2/2026 | [Achat d’articles de quincaillerie](2026-12-14_HMYR-2-2026_428206.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
-| 14/12/2026 12:00 | 42/2026/CHPESS | [sur l’Achat de Produits de Peinture pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah](2026-12-14_42-2026-CHPESS_429204.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 14/12/2026 12:00 | 40/2026/CHPESS | [l’Achat d’Articles de Plomberie pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdellah d’E](2026-12-14_40-2026-CHPESS_429189.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |

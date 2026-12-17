@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 09:00 | 49/DRANEF.O/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l'ANEF de l'Oriental siège et des Directio](2026-12-17_49-DRANEF-O-2026_429738.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 10:00 | 46.2026 | [ENTRETIEN COURANT ET REPARATION DE MATERIEL INFORMATIQUE.](2026-12-17_46-2026_430249.md) | Commune de TANGARFA | SIDI IFNI |
 | 17/12/2026 10:00 | 53/2026 | [Mise en place d’un système de synchronisation des données de pointage avec le système d’information de la CCIS-SM , y co](2026-12-17_53-2026_430187.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 17/12/2026 11:00 | 48/2026/DRDOE | [Travaux de Nettoyage et d’ étiquetage des armoires informatique de la Direction Régionale de Dakhla Oued Eddahab et agen](2026-12-17_48-2026-DRDOE_430174.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
@@ -28,10 +27,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | OFP/DRSM/CFPSA/BC09/2026 | [Réparation des équipements informatiques en panne du CFP SOCIAL AGADIR.](2026-12-18_OFP-DRSM-CFPSA-BC09-2026_432167.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 09:00 | 26/2026 | [Entretien et réparation de matériel informatique pour le complexe de formation professionnelle industriel OUJDA.](2026-12-21_26-2026_432034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 
-## Clôturés (37)
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 09:00 | 49/DRANEF.O/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l'ANEF de l'Oriental siège et des Directio](2026-12-17_49-DRANEF-O-2026_429738.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 15:00 | 28/2026 | [Entretien et réparation courant de matériel informatique au profit du Conseil Provincial de Taza.](2026-12-16_28-2026_428178.md) | Province de TAZA | TAZA |
 | 16/12/2026 15:00 | Bis14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-16_Bis14-fsan-26BF_429951.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 16/12/2026 13:00 | 48/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-16_48-2026-DR4-ONSSA_409307.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |

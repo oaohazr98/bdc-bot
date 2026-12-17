@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | BC-33/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-18_BC-33-AREP-DOE-2026_431694.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 18/12/2026 16:50 | 21/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DES DELEGATIONS PROVINCIALES DU TOURISME DE OUARZAZATE ET TATA PAR 02 AGENTS DE S](2026-12-18_21-2026_431896.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | OUARZAZATE, TATA |
 | 18/12/2026 17:30 | 22/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2026-12-18_22-2026_432236.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
+| 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
+| 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 
 ## Clôturés (43)
 

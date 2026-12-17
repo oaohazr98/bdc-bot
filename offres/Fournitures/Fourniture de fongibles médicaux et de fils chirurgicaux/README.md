@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 21:30 | 36/2026/CHPT | [Achat de consommables médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-16_36-2026-CHPT_430814.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 17/12/2026 12:00 | BC168/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC168-2026-GST-CS_430568.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 17/12/2026 12:00 | BC167/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC167-2026-GST-CS_430559.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 17/12/2026 12:00 | BC166/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-17_BC166-2026-GST-CS_430547.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
@@ -26,10 +25,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 13:00 | 103/2026/ESTg/GSTTTA | [Achat des dispositifs médicaux pour les différents services du district sanitaire de Tanger.](2026-12-22_103-2026-ESTg-GSTTTA_431832.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (28)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 21:30 | 36/2026/CHPT | [Achat de consommables médicaux et chirurgicaux au profit du centre hospitalier provincial de Tinghir](2026-12-16_36-2026-CHPT_430814.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 16/12/2026 16:30 | 99/DMSPSD/2026 | [Achat de fongibles médicaux destinés à l’Hôpital Provincial de Driouch](2026-12-16_99-DMSPSD-2026_430620.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 15/12/2026 12:00 | 35/2026/CHPESS | [l’Achat de Fongibles Medico chirurgicaux pour le Centre Hospitalier Provincial d'Essaouira](2026-12-15_35-2026-CHPESS_428920.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 15/12/2026 09:00 | 70/2026/INH | [Fourniture de fongibles médicaux afférents au Laboratoire](2026-12-15_70-2026-INH_428745.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |

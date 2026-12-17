@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:30 | 36/CTB/2026 | [Achat de fourniture pour matériel informatique et technique](2026-12-18_36-CTB-2026_432234.md) | Commune de EL BORJ | KHENIFRA |
 | 18/12/2026 18:00 | 30/2026 | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-18_30-2026_432235.md) | Commune AKARMA | REHAMNA |
 | 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
+| 19/12/2026 09:00 | 06/2026 | [TRAVAUX DE CONSTRUCTION D’UN PONT AU DOUAR OULED HMIDA](2026-12-19_06-2026_432297.md) | Commune LAAMAMRA | SAFI |
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |

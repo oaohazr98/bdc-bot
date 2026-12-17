@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 17/12/2026 10:00 | 57/2026 | [Achat de produits et fournitures pour la branche couture et la branche couture au profit des centres de formation par ap](2026-12-17_57-2026_430549.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION LAAYOUNE - SAKIA HAMRA | LAAYOUNE |
 | 17/12/2026 12:00 | 83/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_83-2026_430938.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | FQUIH BEN SALAH |
 | 17/12/2026 12:00 | 82/2026 | [Achat de fournitures d'enseignement pour les ateliers éducatifs pour les foyers féminins relevant de la Direction provin](2026-12-17_82-2026_430930.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | KHENIFRA |
@@ -34,13 +33,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 108/FSSM/2026 | [Achat de Matériel d’enseignement au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-19_108-FSSM-2026_432226.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 19/12/2026 10:30 | 75/BC/ENSAF/2026 | [ACHAT DE MATERIEL D’ENSEIGNEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°6/2023.](2026-12-19_75-BC-ENSAF-2026_432254.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
+| 19/12/2026 12:00 | 4.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "KITS ARDUINO"](2026-12-19_4-CPGELMIF2026_431986.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 
-## Clôturés (61)
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
 | 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |

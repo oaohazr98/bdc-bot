@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (66)
+## ⏳ En cours (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 09:00 | 50/DRANEF.O/2026 | [Hébergement, restauration et frais de réception au profit du personnel relevant de la Direction Provincial de l’Agence N](2026-12-17_50-DRANEF-O-2026_429766.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
-| 17/12/2026 09:00 | 51/DRANEF.O/2026 | [Frais de séminaire au profit du personnel relevant de la Direction Provincial de l’Agence Nationale des Eaux et Forêts d](2026-12-17_51-DRANEF-O-2026_429770.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 10:00 | 45.2026 | [FRAIS D'HEBERGEMENT RESTAURATION ET DE RECEPTION.](2026-12-17_45-2026_430197.md) | Commune de TANGARFA | SIDI IFNI |
 | 17/12/2026 10:00 | 49-2026 | [prestations de réception; restauration et d’hébergement du personnel et des invitées pour l'organisation de séminaire, e](2026-12-17_49-2026_430715.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 17/12/2026 10:00 | 23/2026 | [FRAIS D’HEBERGEMENT RESTAURATION ET DE RECEPTION.](2026-12-17_23-2026_430818.md) | Commune de TNINE AMELLOU | SIDI IFNI |
@@ -67,16 +65,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:30 | 24/2026 | [Organisation de restauration et de réception au profit du Conseil de la Province de Benslimane](2026-12-18_24-2026_432200.md) | Province de BENSLIMANE | BENSLIMANE |
 | 18/12/2026 18:00 | 171/2026 | [Frais de restauration dans le cadre de l'affectation des étudiants du 7ème année et des résidants nouvellement recruté d](2026-12-18_171-2026_432242.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 18/12/2026 18:30 | 17/TOUB/2026 | [Prestations d'hébergement, de réception et de restauration dans le cadre de la contribution de la commune à la caravane ](2026-12-18_17-TOUB-2026_432247.md) | C.T. de TOUBKAL | TAROUDANNT |
+| 18/12/2026 21:00 | BC-114/2026 | [Frais d’hébergement au profit du personnel, des professeurs, des invités, des participants aux séminaires, colloques , e](2026-12-18_BC-114-2026_432266.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 18/12/2026 21:00 | BC-113/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-18_BC-113-2026_432264.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 18/12/2026 22:30 | 35/2026 | [Frais de restauration à l'occasion des événements organisés par le conseil communal , pour les invités et membres du con](2026-12-18_35-2026_432270.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 19/12/2026 12:00 | FEG89/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat](2026-12-19_FEG89-2026_430027.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | 39/2026 | [FRAIS DE RECEPTION ET DE RESTAURATION AU PROFIT DE LA COMMUNE DE MASSA.](2026-12-21_39-2026_431910.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
 | 21/12/2026 10:00 | 64-2026-CNSSDRO | [Organisation d’un déjeuner de travail et d’une pause-café au profit des participants au comité de la Direction Régionale](2026-12-21_64-2026-CNSSDRO_431789.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (255)
+## Clôturés (257)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 09:00 | 50/DRANEF.O/2026 | [Hébergement, restauration et frais de réception au profit du personnel relevant de la Direction Provincial de l’Agence N](2026-12-17_50-DRANEF-O-2026_429766.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 17/12/2026 09:00 | 51/DRANEF.O/2026 | [Frais de séminaire au profit du personnel relevant de la Direction Provincial de l’Agence Nationale des Eaux et Forêts d](2026-12-17_51-DRANEF-O-2026_429770.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 21:00 | 34/2026 | [Prestation de restauration au titre du programme national « ASSASSE et FORMATION A L’ADMINISTRATION ADMINISTRATIVE », au](2026-12-16_34-2026_430804.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 16/12/2026 20:20 | 14/2026 | [PRESTATIONS DE PAUSE-THÉ AU PROFIT DES PARTICIPANTS À L’OCCASION DE LA CÉRÉMONIE D’OUVERTURE DE LA TROISIÈME ÉDITION DE ](2026-12-16_14-2026_430796.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
 | 16/12/2026 18:00 | 15/2026/FLLAN | [Prestations de restauration à l’occasion de : ندوة وطنية: الوحي وتشكيل الوعي بالواقع: في مواجهة أسئلة العصر](2026-12-16_15-2026-FLLAN_430700.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
@@ -175,5 +178,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:30 | 91/2026/CRRATNG | [Prestations d’hébergement en hôtel dans le cadre du projet PRIMA](2026-12-14_91-2026-CRRATNG_427336.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN, OUEZZANE, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE, BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA, ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA, GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 14/12/2026 14:00 | 10/2026 | [Frais de réception de la restauration a l’occasion de diverses fêtes au titre de l’année 2026 pour le compte de la commu](2026-12-14_10-2026_426775.md) | C.T. de TASSOUSFI | TAROUDANNT |
 | 14/12/2026 14:00 | 01/MFDSE/FNUAP/2026 | [Organisation des Séances de concertation avec les associations de la société civile dans le cadre de la révision de la l](2026-12-14_01-MFDSE-FNUAP-2026_427429.md) | MINISTÈRE DE LA SOLIDARITÉ, DE L’INSERTION SOCIALE ET DE LA FAMILLE | RABAT |
-| 14/12/2026 14:00 | kf/bc30/2026 | [Hebergement et restauration au profit du personnel du Ministère de l'Equipement, de l'Eau et des Fôrets](2026-12-14_kf-bc30-2026_428825.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KHENIFRA | KHENIFRA |
-| 14/12/2026 14:00 | 26/2026/CSF | [FRAIS DE RESTAURATION ET RECEPTION](2026-12-14_26-2026-CSF_428243.md) | Commune STI FADMA | AL HAOUZ |

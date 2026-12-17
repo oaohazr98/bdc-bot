@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 08:30 | 78/2026 | [Location matériel et engins](2026-12-17_78-2026_430793.md) | Commune de BOUMIA | MIDELT |
-| 17/12/2026 09:00 | 37/CAN/2026 | [« Location d’engin au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-17_37-CAN-2026_430144.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 17/12/2026 10:00 | 18/2026 | [LOCATION DES ENGINS AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION DE TERRASSEMEN](2026-12-17_18-2026_430344.md) | Province de EL HAJEB | EL-HAJEB |
 | 17/12/2026 12:00 | 63/2026 | [LOCATION D’UN CAMION BENNE POUR LE TRANSPORT DE MATÉRIAUX DE CONSTRUCTION ET TOUT VENANT A LA VILLE D’AIT BAHA .](2026-12-17_63-2026_430829.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 17/12/2026 12:00 | 19/2026/CR | [Location des Engins pour Aménagement des pistes des douars de la Commune](2026-12-17_19-2026-CR_430985.md) | Commune rurale de RGHIOUA | TAOUNATE |
@@ -22,11 +20,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:30 | 27/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_27-2026_431596.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 18/12/2026 12:40 | 28/2026 | [: LOCATION DE MATERIEL DE TRANSPORT DES PERSONNES POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_28-2026_431602.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 18/12/2026 13:00 | 30/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_30-2026_431660.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
+| 21/12/2026 10:00 | 36/2026 | [Location d’engin avec gasoil et chauffeur pour l’aménagement de piste du Douar Tilioua au centre Aglagal dans la Commune](2026-12-21_36-2026_432285.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
+| 21/12/2026 11:00 | 34/2026/annulation | ❌ [décision d'annulation avis d'achat sur BC N° : 34/2026 relatif à : Location d’engin avec gasoil et chauffeur pour l’amén](2026-12-21_34-2026-annulation_432283.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 
-## Clôturés (29)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 09:00 | 37/CAN/2026 | [« Location d’engin au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-17_37-CAN-2026_430144.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
+| 17/12/2026 08:30 | 78/2026 | [Location matériel et engins](2026-12-17_78-2026_430793.md) | Commune de BOUMIA | MIDELT |
 | 16/12/2026 16:00 | 81/2026 | [location des moyens de transports et engins](2026-12-16_81-2026_429768.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 16/12/2026 16:00 | 29/2026 | [Location de matériel de transport et d’engins de travaux publics pour l’aménagement de différentes pistes desservant les](2026-12-16_29-2026_430535.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 16/12/2026 15:00 | 29/2026 | [LOCATION D'ENGINS](2026-12-16_29-2026_428245.md) | Commune SIDI AMEUR AL HADI | SIDI KACEM |

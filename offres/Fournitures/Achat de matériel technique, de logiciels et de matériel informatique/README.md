@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (212)
+## ⏳ En cours (209)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 22:00 | 77/2026 | [Achat de matériel informatique et de logiciel pour les établissements relevant de la direction régionale du département ](2026-12-16_77-2026_430812.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
-| 16/12/2026 22:00 | 26/2026 | [ACHAT DE LOGICIELS INFORMATIQUES AU PROFIT DE L'ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN.](2026-12-16_26-2026_430490.md) | ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN | TETOUAN |
-| 17/12/2026 08:00 | 01/FEGN/2026BI. | [Achat de matériel informatique pour laboratoire de recherche](2026-12-17_01-FEGN-2026BI_430797.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
-| 17/12/2026 09:00 | 53/DRANEF/2026 | [Acquisition d’une licence d’utilisation d’une solution numérique d’intelligence artificielle pour le traitement et l’ana](2026-12-17_53-DRANEF-2026_430279.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
-| 17/12/2026 09:00 | 75/CUT/2026 | [Achat de Matériel technique et didactique pour la Cité Universitaire de Tétouan.](2026-12-17_75-CUT-2026_430439.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 09:30 | 19/2026 | [Fourniture de lampes pour les Vidéoprojecteurs des salles de classe des Etablissements scolaires dans Le cadre du progra](2026-12-17_19-2026_428489.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 17/12/2026 10:00 | 51/2026 | [Achat de Matériel Informatique au profit de l’Agence Urbaine d’El Jadida - Sidi Bennour.](2026-12-17_51-2026_429367.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 17/12/2026 10:00 | 50/202 | [chat de Matériel Technique au Profit de l’Agence Urbaine d’El Jadida - Sidi Bennour.](2026-12-17_50-202_429356.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
@@ -195,6 +190,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 10:00 | OFP/DRSM/73/2026/DR | [Acquisition et livraison d’un (1) micro-ordinateur de bureau pour les besoins du siège de la Direction Régionale de l’OF](2026-12-19_OFP-DRSM-73-2026-DR_432251.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
 | 19/12/2026 10:00 | CFPKhenifra-33/2026 | [Acquisition des équipements informatiques pour l’établissement de formation professionnelle ISTA Khénifra du Complexe de](2026-12-19_CFPKhenifra-33-2026_432194.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 | 19/12/2026 12:00 | 77/2026 | [Achat d'imprimante pour le chef de la filière de la FC : Licence d'université spécialisée en Génie électromécanique et S](2026-12-19_77-2026_432261.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 19/12/2026 12:00 | 74/2026 | [Acquisition du matériel informatique pour les chefs des filières de la FC: Licence d'université Professionnelle en Ingén](2026-12-19_74-2026_431413.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
 | 21/12/2026 09:30 | 70/BA/IAV/2026 | [Achat de matériel scientifique dans le cadre du Projet 1670](2026-12-21_70-BA-IAV-2026_432027.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 09:30 | 55/2026 | [Achat de matériel informatique](2026-12-21_55-2026_432228.md) | Commune urbaine de AZROU | IFRANE |
@@ -206,6 +202,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 12/2026/SDR-CSD | [ACQUISITION DE MATERIEL INFORMATIQUE POUR LE COMPTE DE LA SOCIETE DE DEVELOPPEMENT REGIONAL CASABLANCA-SETTAT DEVELOPPEM](2026-12-21_12-2026-SDR-CSD_431533.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 21/12/2026 12:00 | 10/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE AU PROFIT DU CONSEIL PROVINCE DE BOULEMANE](2026-12-21_10-2026_432192.md) | Province de BOULEMANE | BOULEMANE |
 | 21/12/2026 12:00 | 16/2026 | [Fourniture et pose de deux horloges professionnelles avec station de gestion pour le compte de la Chambre des Représenta](2026-12-21_16-2026_432210.md) | CHAMBRE DES REPRESENTANTS | MAROC, RABAT |
+| 21/12/2026 12:00 | 17/2026 | [Achat et installation de climatiseurs pour les bureaux de la Commune RMILAT](2026-12-21_17-2026_432298.md) | Commune RMILAT | SIDI KACEM |
 | 21/12/2026 13:00 | 10/2026 | [ACHAT PC PORTABLE](2026-12-21_10-2026_431837.md) | Commune rurale de OULAD ALI TOUALAA | BENSLIMANE |
 | 21/12/2026 13:00 | 18/DR-ERRACHIDIA/2026 | [Achat et fourniture et pose de Matériel de séparation en aluminium double vitrage pour la Direction Régionale de l'Entra](2026-12-21_18-DR-ERRACHIDIA-2026_432175.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 21/12/2026 15:00 | 42/2026 | ❌ [la fourniture, la livraison et la mise en service de tablettes professionnelles destinées aux besoins de l’Office des Ch](2026-12-21_42-2026_431341.md) | OFFICE DES CHANGES | RABAT |
@@ -219,10 +216,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 49/2026 | [Acquisition de pack Adobe Creative Cloud pour l’Entraide Nationale](2026-12-23_49-2026_431713.md) | ENTRAIDE NATIONALE | RABAT |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (667)
+## Clôturés (672)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 09:00 | 53/DRANEF/2026 | [Acquisition d’une licence d’utilisation d’une solution numérique d’intelligence artificielle pour le traitement et l’ana](2026-12-17_53-DRANEF-2026_430279.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
+| 17/12/2026 09:00 | 75/CUT/2026 | [Achat de Matériel technique et didactique pour la Cité Universitaire de Tétouan.](2026-12-17_75-CUT-2026_430439.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 17/12/2026 08:00 | 01/FEGN/2026BI. | [Achat de matériel informatique pour laboratoire de recherche](2026-12-17_01-FEGN-2026BI_430797.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
+| 16/12/2026 22:00 | 77/2026 | [Achat de matériel informatique et de logiciel pour les établissements relevant de la direction régionale du département ](2026-12-16_77-2026_430812.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
+| 16/12/2026 22:00 | 26/2026 | [ACHAT DE LOGICIELS INFORMATIQUES AU PROFIT DE L'ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN.](2026-12-16_26-2026_430490.md) | ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN | TETOUAN |
 | 16/12/2026 20:00 | 56/2026 | [Acquisition de station de montage au profit de l'annexe de l 'ISMAC à Dakhla.](2026-12-16_56-2026_430757.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
 | 16/12/2026 19:45 | 44/jeunesse/2026 | [Achat MATERIELS TECHNIQUES POUR COLONIES DE VACANCES RAS LMA BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-16_44-jeunesse-2026_430782.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 19:30 | 25/2026 | [Achat de matériel technique au profit de la direction régionale de l’artisanat Dakhla Oued Eddahab.](2026-12-16_25-2026_430776.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
@@ -318,8 +320,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 95/2026/CJ | [Achat de barrettes de mémoire vive (RAM) PC BUREAU et de Stockage SSD au profit de la Commune de Jerada](2026-12-16_95-2026-CJ_429886.md) | Commune urbaine de JERADA | JERADA |
 | 16/12/2026 12:00 | 242/2026 | [ACHAT DES PC PORTABLES (i7) POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-16_242-2026_429883.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 12:00 | 241/2026 | [ACHAT DES IMPRIMANTES ET SCANNERS DE PC POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-16_241-2026_429879.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 16/12/2026 12:00 | 28/2026 | ❌ [Achat de petit matériel de signalisation](2026-12-16_28-2026_429863.md) | Commune urbaine de SIDI KACEM | SIDI KACEM |
-| 16/12/2026 12:00 | 44/2026 | [ACHAT MATERIELS INFORMATIQUES AU PROFIT DE LA DPM DE MOHAMMEDIA](2026-12-16_44-2026_429852.md) | DELEGATION DES PECHES MARITIMES DE MOHAMMADIA | MOHAMMADIA |
-| 16/12/2026 12:00 | 48/2026/CHPESS | [l’Achat de Matériel informatique pour le Centre Hospitalier Provincial d'Essaouira](2026-12-16_48-2026-CHPESS_429848.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 16/12/2026 12:00 | 109/2026/BG/PACA | [Achat d’onduleur compact avec multiprise secourue pour le siège de la Préfecture d’Arrondissements de Casablanca-Anfa](2026-12-16_109-2026-BG-PACA_429847.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-| 16/12/2026 12:00 | 47/2026/CHPESS | [l’Achat de Fourniture informatique pour le Centre Hospitalier Provincial d'Essaouira](2026-12-16_47-2026-CHPESS_429845.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |

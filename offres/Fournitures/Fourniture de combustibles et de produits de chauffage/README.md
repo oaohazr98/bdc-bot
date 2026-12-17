@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 22:00 | 38/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-16_38-CTA-2026_430811.md) | Commune de ANEMZI | MIDELT |
 | 17/12/2026 10:00 | 52/2026/DR4/ONSSA | [Achat de combustible et de gaz](2026-12-17_52-2026-DR4-ONSSA_425594.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 17/12/2026 11:00 | BC20/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-17_BC20-2026-ABHM_430841.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, MIDELT |
 | 17/12/2026 12:00 | 23/2026 | [Achat de la matière d’œuvre et petit outillage « Gaz » pour le complexe de formation professionnelle industriel OUJDA.](2026-12-17_23-2026_430884.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
@@ -15,10 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 114/2026 | [Achat de Gasoil pour le groupe électrogène de la cité.](2026-12-18_114-2026_431935.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:30 | 11/2026 | [Frais de chauffage et Produits de chauffage au profit de la commune Amersid.](2026-12-18_11-2026_431343.md) | Commune de AMERSID | MIDELT |
 
-## Clôturés (21)
+## Clôturés (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 16/12/2026 22:00 | 38/CTA/2026 | [FRAIS DE CHAUFFAGE ET PRODUITS DE CHAUFFAGE](2026-12-16_38-CTA-2026_430811.md) | Commune de ANEMZI | MIDELT |
 | 16/12/2026 16:20 | BCE55/CHPK/2026 | [ACHAT DE GAZOIL POUR LE CENTRE HOSPITALIER PROVINCIAL D'EL KELAA DES SRAGHNA.](2026-12-16_BCE55-CHPK-2026_391662.md) | CENTRE HOSPITALIER PROVINCIAL DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 16/12/2026 16:00 | 33/BG/2026 | [ACHAT DE BOIS DE CHAUFFAGE POUR DIFFERENTS POSTES DE COMMANDEMENT (CERCLE MIDELT, CERCLE ER-RICH , CERCLE BOUMIA , CERCL](2026-12-16_33-BG-2026_430504.md) | Province de Midelt | MIDELT |
 | 16/12/2026 16:00 | 62/2026 | [Achat de bois de chauffage destinée aux établissements scolaires primaires, lycées collégiaux et qualifiants relevant de](2026-12-16_62-2026_430503.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |

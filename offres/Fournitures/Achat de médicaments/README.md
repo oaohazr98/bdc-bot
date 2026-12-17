@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:30 | 116/2026 | [Achat de médicaments pour la Cité Universitaire d’Agadir.](2026-12-18_116-2026_431968.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:30 | 34/DSFA/2026 | [Achat des medicaments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_34-DSFA-2026_432094.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 15:30 | 55/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-18_55-2026_431719.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
+| 18/12/2026 23:45 | 53/CUC/2026 | [Achat de médicament ( Les dates d’expiration des médicaments doit être plus que (2) deux ans.)](2026-12-18_53-CUC-2026_432287.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 

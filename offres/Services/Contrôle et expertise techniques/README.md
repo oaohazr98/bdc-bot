@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | BC33/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-18_BC33-2026_431531.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 18/12/2026 12:00 | 117/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du log](2026-12-18_117-2026-DRANEF-MS_431612.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
 | 18/12/2026 12:30 | 23/2026 | [Expertise technique générale du Béton des pistes relevant aux différentes douras Ain Beida.](2026-12-18_23-2026_431729.md) | Commune rurale de AIN BEIDA | OUEZZANE |
+| 21/12/2026 12:00 | 66/2026/EDST | [Suivi des travaux d'aménagement des structures sanitaires, ruraux et urbains, relevant du District Sanitaire de Tétouan](2026-12-21_66-2026-EDST_432197.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 
 ## Clôturés (34)
 

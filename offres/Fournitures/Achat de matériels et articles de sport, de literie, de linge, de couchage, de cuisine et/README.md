@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 16/12/2026 23:35 | 69/2026 | [ACHAT DE MATÉRIEL DE LITERIE ET DE COUCHAGE](2026-12-16_69-2026_430836.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
-| 17/12/2026 09:00 | 71/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-17_71-CUT-2026_430401.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 10:00 | 106/FSSM/2026 | [ACHAT D'ARTICLE DE SPORT au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-17_106-FSSM-2026_430048.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 17/12/2026 10:00 | 100/2026 | [Achat d'articles de sport pour les activités sportives de l'École Supérieure de Technologie de Meknès ( Dépôt obligatoir](2026-12-17_100-2026_429912.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 17/12/2026 11:00 | 49/2026/DRDOE | [Acquisition de deux chariots de manutention à plateforme pour le transport de charge lourde au profit de la Direction Ré](2026-12-17_49-2026-DRDOE_430205.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
@@ -34,10 +32,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | BC52/2026/91100 | [Acquisition d’une machine à café en grains pour la Direction Régionale de la CNSS Rabat-Salé.](2026-12-21_BC52-2026-91100_431263.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 10:00 | AA54/2026 | [Achat de matière d’œuvre et du petit outillage destinés à la formation pour le secteur THR](2026-12-21_AA54-2026_430840.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 
-## Clôturés (129)
+## Clôturés (131)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 09:00 | 71/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-17_71-CUT-2026_430401.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 16/12/2026 23:35 | 69/2026 | [ACHAT DE MATÉRIEL DE LITERIE ET DE COUCHAGE](2026-12-16_69-2026_430836.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 20:20 | 46/jeunesse/2026 | [Achat de matériels de laiterie et de couchage pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA](2026-12-16_46-jeunesse-2026_430795.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 16:30 | 71/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-16_71-2026_430576.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
 | 16/12/2026 16:00 | 41/2026 | [Achat d’articles de sport pour la FEG USMS.](2026-12-16_41-2026_430298.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
@@ -136,5 +136,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 18:15 | 22.2026/DPSI | [ACHAT DE MATÉRIEL DE SPORTS AU PROFIT DES C.S.P ALFATH, MIR LEFT ET LAKHSSAS RELEVANT DE LA DIRECTION PROVINCIALE DU MIN](2026-12-11_22-2026-DPSI_426619.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
 | 11/12/2026 18:00 | 28/2026 | [Achat de matériels de sport au profit des établissements relevant de la direction provinciale du ministère délégué auprè](2026-12-11_28-2026_426051.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
 | 11/12/2026 17:15 | 21.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-11_21-2026-DPSI_426560.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
-| 11/12/2026 17:15 | 28/2026 | [ACQUISITION DU MATERIEL DE COUCHAGE (MATELAS) POUR LES FORMATIONS SANITAIRES](2026-12-11_28-2026_426553.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE EL HAOUZ | AL HAOUZ |
-| 11/12/2026 17:00 | 20/2026 | [ACQUISITION ET INSTALLATION DES EQUIPEMENTS SPORTIFS EXTERIEURS AU CENTRE SOCIO-SPORTIF DE PROXIMITE LALLA HASSNA COMMUN](2026-12-11_20-2026_426539.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS CHTOUKA - AIT BAHA - INEZGANE | INEZGANE-AIT MELLOUL |
