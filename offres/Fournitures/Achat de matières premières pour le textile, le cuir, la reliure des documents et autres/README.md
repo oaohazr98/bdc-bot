@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 09:00 | 25/2026 | [Achat de la matière d’œuvre et petit outillage « Coupe Couture » pour le complexe de formation professionnelle industrie](2026-12-21_25-2026_432020.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-04PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coupe et Couture destinée à la formation au niveau de](2026-12-21_OFPPT-DRBK-CFP-BM2-04PL-2026_432794.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 21/12/2026 16:30 | 02/DAR/2026 | [Achat de matériel et de matières premières pour la couture et la broderie](2026-12-21_02-DAR-2026_431757.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 
 ## Clôturés (17)

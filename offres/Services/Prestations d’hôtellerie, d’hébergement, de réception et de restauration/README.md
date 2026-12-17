@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (63)
+## ⏳ En cours (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 73/2026 | [PRESTATION DE RESTAURATION COLLECTIVE AU SEIN DE LA PRESENTATION DU BILAN ANNUEL DE LA DIRECTION DE LA JEUNESSE AU CENTR](2026-12-17_73-2026_431399.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
-| 17/12/2026 16:00 | 44/CUC/2026. | [Frais d'organisation pour la participation aux manifestations culturels et sportifs des résidents](2026-12-17_44-CUC-2026_431277.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
-| 17/12/2026 16:00 | BC79/ESTBM/26 | [Prestation de restauration au compte d'ESTBM](2026-12-17_BC79-ESTBM-26_426320.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
-| 17/12/2026 16:20 | 17/2025 | [prestation de restauration et de réception pause café et déjeuner (selon la demande de l'administration) au profit du pe](2026-12-17_17-2025_431450.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
-| 17/12/2026 16:30 | 06/2026 | [Prestation de restauration au profit Des surveillants d’examen au titre d’une journée d’examen du district sanitaire Ain](2026-12-17_06-2026_431441.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 17/12/2026 18:00 | 29/2026/AREPO | [Réception et restauration au profit de l’Agence Régionale d’Exécution des Projets de l’Oriental.](2026-12-17_29-2026-AREPO_431208.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 18/12/2026 10:00 | 70/2026/AUTTT | [Organisation d’une Rencontre du personnel de l’Agence urbaine de Taroudannt -Tiznit-Tata](2026-12-18_70-2026-AUTTT_431518.md) | AGENCE URBAINE DE TAROUDANNT | AGADIR IDA OU TANANE |
 | 18/12/2026 12:00 | 38/2026 | [frais de restauration](2026-12-18_38-2026_431451.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
@@ -56,24 +51,38 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 19/12/2026 13:00 | 1/11/FNC/2026 | [Prestations de restauration (Pause-café et déjeuner) au profit de la FSHS Es-semara, dès le 21/12/2026 au 26/12/2026](2026-12-19_1-11-FNC-2026_432546.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
 | 19/12/2026 13:00 | 018/FLLAS/2026 | [Hébergement en hôtel au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-19_018-FLLAS-2026_432533.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 19/12/2026 14:00 | 05/12/FNC/2026 | [Frais de réception et restauration dans la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_05-12-FNC-2026_432601.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 19/12/2026 15:00 | 80/FONC/2026/ESEFK | [Réception pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le thème](2026-12-19_80-FONC-2026-ESEFK_432683.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
+| 19/12/2026 15:00 | 79/FONC/2026/ESEFK | [Restauration pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le th](2026-12-19_79-FONC-2026-ESEFK_432679.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
+| 19/12/2026 15:30 | 15/bp/2026 | [Frais d'Hébergement, de Restauration et de Réception A L’occasion Des Missions De Service Et réunions au profit de conse](2026-12-19_15-bp-2026_432727.md) | PROVINCE DE MIDELT | MIDELT |
+| 19/12/2026 16:05 | 02-2026 | [Achat de produit d'alimentation générale Dans le Cadre des examens de la session d'automne 2027](2026-12-19_02-2026_432773.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 19/12/2026 16:30 | 172/2026 | [Frais de restauration des jurys dans le cadre du concours de recrutement des maîtres de conférences le le 21 Décembre 20](2026-12-19_172-2026_432753.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | 39/2026 | [FRAIS DE RECEPTION ET DE RESTAURATION AU PROFIT DE LA COMMUNE DE MASSA.](2026-12-21_39-2026_431910.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
 | 21/12/2026 10:00 | 64-2026-CNSSDRO | [Organisation d’un déjeuner de travail et d’une pause-café au profit des participants au comité de la Direction Régionale](2026-12-21_64-2026-CNSSDRO_431789.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 10:00 | 88/MR/2026 | [Service de restauration en matière de pause café améliorée au profit des bénéficiaires et des participants aux diverses ](2026-12-21_88-MR-2026_432326.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 | 21/12/2026 10:00 | 21/12/2026 | ❌ [Service de restauration en matière de pause café améliorée au profit des bénéficiaires et des participants aux diverses ](2026-12-21_21-12-2026_432317.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
+| 21/12/2026 10:00 | 52/2026 | [Restauration pour la conférence du laboratoire AIMCE 2026](2026-12-21_52-2026_432788.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 21/12/2026 11:00 | 008/2026 | [Prestation de restauration au profit de la Faculté d'Economie et de Gestion de Safi](2026-12-21_008-2026_432335.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |
 | 21/12/2026 11:00 | 41/2026 | [Réception destinée aux différentes réunions des directeurs, des inspecteurs, des chefs de service et des cadres de l’ARE](2026-12-21_41-2026_432669.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
 | 21/12/2026 12:00 | 009/2026 | [Hébergement en hôtel au profit de la Faculté d'Economie et de Gestion de Safi](2026-12-21_009-2026_432347.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |
 | 21/12/2026 12:00 | 20/2026 | [FRAIS DE RESTAURATION ET RECEPTION](2026-12-21_20-2026_432409.md) | Commune rurale de OULAD MASSAO | EL KELAA DES SRAGHNA |
+| 21/12/2026 12:00 | 02/2026/BP | [Frais de réception et restauration au profit du conseil provincial de Safi à la commune de Safi, province de Safi, régio](2026-12-21_02-2026-BP_432442.md) | Province de SAFI | SAFI |
+| 21/12/2026 12:00 | 35/2026 | [Prestations de restauration (Réceptions, fêtes, réunions, séances du conseil communal, cérémonies, etc.) à la commune de](2026-12-21_35-2026_432405.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 12:00 | 39/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_39-2026_432663.md) | COMMUNE MAJJATE | MEKNES |
+| 24/12/2026 10:00 | 22/BCE/2026/ABHSHOD | [Prestations de restauration des membres et des invités aux réunions des instances de l'Agence du Bassin Hydraulique de S](2026-12-24_22-BCE-2026-ABHSHOD_426751.md) | AGENCE DU BASSIN HYDRAULIQUE DE SAKIA EL HAMRA & OUED EDDAHAB | BOUJDOUR, ES-SEMARA |
 
-## Clôturés (281)
+## Clôturés (286)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:30 | 06/2026 | [Prestation de restauration au profit Des surveillants d’examen au titre d’une journée d’examen du district sanitaire Ain](2026-12-17_06-2026_431441.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 17/12/2026 16:20 | 17/2025 | [prestation de restauration et de réception pause café et déjeuner (selon la demande de l'administration) au profit du pe](2026-12-17_17-2025_431450.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
+| 17/12/2026 16:00 | 73/2026 | [PRESTATION DE RESTAURATION COLLECTIVE AU SEIN DE LA PRESENTATION DU BILAN ANNUEL DE LA DIRECTION DE LA JEUNESSE AU CENTR](2026-12-17_73-2026_431399.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
+| 17/12/2026 16:00 | 44/CUC/2026. | [Frais d'organisation pour la participation aux manifestations culturels et sportifs des résidents](2026-12-17_44-CUC-2026_431277.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 17/12/2026 16:00 | BC79/ESTBM/26 | [Prestation de restauration au compte d'ESTBM](2026-12-17_BC79-ESTBM-26_426320.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 17/12/2026 15:35 | 64FC/2026 | [Prestation de restauration](2026-12-17_64FC-2026_431386.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 17/12/2026 15:20 | BC17/2026 | [ALIMENTATION DU PERSONNEL PARTICIPANT A LA SURVEILLANCE DES EAP DU 20/12/2026](2026-12-17_BC17-2026_431357.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 17/12/2026 15:00 | 19/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DU CONSEIL DE LA REGION DE L’ORIENTAL.](2026-12-17_19-2026_430847.md) | REGION de ORIENTAL | OUJDA-ANGAD |
@@ -169,8 +178,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 18/2026/DRANEF-SM/SAF | [Prestations d’hébergement et de restauration au profit du personnel de la Direction Régionale de l’Agence Nationale des ](2026-12-15_18-2026-DRANEF-SM-SAF_429137.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
 | 15/12/2026 12:00 | 33/2026 | [restauration des participants à la rencontre d‘évaluation du programme "vacances et loisirs" 2026 à la maison des jeunes](2026-12-15_33-2026_429630.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 15/12/2026 12:00 | 28/2026 | [ORGANISATION D’UNE RECEPTION (PAUSE CAFE - BUFFET -) A L’OCCASION DE LA CLÔTURE DU PROGRAMME : ASSASS ET L’ADMINISTRATIO](2026-12-15_28-2026_429629.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
-| 15/12/2026 11:00 | 16/2026/DRANEF-SM/SAF | [Frais d’organisation d’un atelier (hébergement, restauration, pause-café et location de salle) pour le compte de la Dire](2026-12-15_16-2026-DRANEF-SM-SAF_429105.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 15/12/2026 10:30 | 100/2026/CRRATNG | [Hébergement pour le projet PRIMA](2026-12-15_100-2026-CRRATNG_427560.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
-| 15/12/2026 10:00 | 68/2026/DPETLOA | [Organisation d’une réception à l’occasion des sessions de formation au profit du personnel de la DPETLE d’Oujda-Angad](2026-12-15_68-2026-DPETLOA_429062.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
-| 15/12/2026 10:00 | 68/LAB/2025 | [Prestation de restauration pour le colloque du 19/12/2026](2026-12-15_68-LAB-2025_429205.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
-| 15/12/2026 10:00 | 158/2026 | [Prestation de restauration Pause-café (matin ; après-midi) et déjeuner avec service à l’occasion de l’organisation par l](2026-12-15_158-2026_429536.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |

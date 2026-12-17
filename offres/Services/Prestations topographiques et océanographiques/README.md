@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
-| 17/12/2026 16:00 | 72/2026 | [Réalisation d'un levé topographique de la piste reliant douar TOUDKI et la route menant à Khmiss Ait Moussa sur une long](2026-12-17_72-2026_431381.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 18/12/2026 09:00 | 11/2026 | [Réalisation des prestations topographiques relatives à l’établissement de dossier technique cadastral de morcèlement à l](2026-12-18_11-2026_431077.md) | Commune urbaine de SOUK EL ARBA | KENITRA |
 | 18/12/2026 10:00 | 34/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Douars situés à la commune de Majmaa Tolb](2026-12-18_34-2026-AUKH_428710.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
@@ -16,14 +14,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 45/2026 | [ELABORATION D’UNE ETUDE TOPOGRAPHIQUE SUR LES TITRES FONCIERS SUIVANTS : UNE PARTIE DU TITRE T2755/15, T35272/C, T9452/1](2026-12-18_45-2026_431996.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 18/12/2026 16:00 | 12/2026 | [Réalisation des études topographiques d'un terrain (plan de situation, levé topographique et plan coté) en vue de son ac](2026-12-18_12-2026_432062.md) | Commune rurale de MOQRISSAT | OUEZZANE |
 | 21/12/2026 09:00 | 17/2026 | [Réalisation d’un levé topographique détaillé du site et des ouvrages existants à la ville d’EL HAJEB](2026-12-21_17-2026_432581.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
+| 21/12/2026 09:00 | 43/INV/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DES BLOCS SANITAIRES AUX ETABLISSEMENTS SCOLAIRES, RELEVANT DE LA DIRE](2026-12-21_43-INV-2026_432676.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
 | 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 
-## Clôturés (40)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
+| 17/12/2026 16:00 | 72/2026 | [Réalisation d'un levé topographique de la piste reliant douar TOUDKI et la route menant à Khmiss Ait Moussa sur une long](2026-12-17_72-2026_431381.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 17/12/2026 13:00 | 52/CSO/2026 | [Etablissement des plans de bornage, pour deux parcelles communales, réservées aux moussem et parking à la plage de sidi ](2026-12-17_52-CSO-2026_431162.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
 | 17/12/2026 13:00 | 24/2026 | [Réalisation du levé topographique et du relevé des plans d’intérieur, des façades et des coupes de l’état existant du si](2026-12-17_24-2026_431157.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
 | 17/12/2026 12:00 | 39/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-17_39-2026-AUBM_428212.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, KHOURIBGA |

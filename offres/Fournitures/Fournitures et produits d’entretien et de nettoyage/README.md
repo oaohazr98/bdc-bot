@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:10 | 49/2026 | [Achat de détergents et produits de nettoyage pour le service lingerie et des services administratifs de la Cité Universi](2026-12-17_49-2026_431440.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 18/12/2026 10:00 | 48/2026/OR/OZ/BC | [Achat de détergents, de produits de nettoyage et d'hygiène pour le compte de l’ORMVAO.](2026-12-18_48-2026-OR-OZ-BC_431432.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 18/12/2026 10:00 | 04PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-18_04PN-2026_430844.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
@@ -23,19 +22,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 18/2026 | [Achat de produits désinfectants.](2026-12-18_18-2026_432000.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 19/12/2026 12:00 | 23/2026 | [ACHAT DE PRODUITS DÉSINFECTANTS POUR LA COMMUNE MZOUDA.](2026-12-19_23-2026_432392.md) | Commune M'ZOUDA | CHICHAOUA |
 | 19/12/2026 15:00 | 16/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_16-2026-CPA_432643.md) | Province de AOUSSERD | AOUSSERD |
+| 19/12/2026 15:15 | CPA/16/2026 | [ACHAT DES PRODUITS D’ENTRETIEN MÉNAGER](2026-12-19_CPA-16-2026_432709.md) | Province de AOUSSERD | AOUSSERD |
 | 21/12/2026 09:00 | 40/2026 | [Achat de produits Désinfectants](2026-12-21_40-2026_432536.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
+| 21/12/2026 09:00 | 480/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-21_480-ENA-2026_431780.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 10:00 | 37/2026 | [ACHATS DE PRODUIT DE NETTOYAGE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM AR](2026-12-21_37-2026_431513.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 10:00 | 14/2026 | [Achat de Produits d’Entretien Ménager.](2026-12-21_14-2026_432664.md) | Commune urbaine de OUISLANE | MAROC, MEKNES |
 | 21/12/2026 10:00 | 21/2026/CR | [Achat de Produits Désinfectants](2026-12-21_21-2026-CR_432632.md) | Commune rurale de RGHIOUA | TAOUNATE |
+| 21/12/2026 10:00 | 23/2026 | [ACHAT DES PRODUITS DESINFECTANT](2026-12-21_23-2026_432789.md) | Commune MEJJI | ESSAOUIRA |
 | 21/12/2026 11:00 | 43-2026 | [Achat de Produits de Désinfection](2026-12-21_43-2026_430980.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 61-2026-CNSSDRO | [Achat produits d’entretien pour la Direction Régionale CNSS Orient et agences rattachées y compris la DCO/Perception](2026-12-21_61-2026-CNSSDRO_431471.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 11:00 | 89/MR/2026 | [Achat de produits d'hygiene et de désinfection pour la direction provinciale de Marrakech.](2026-12-21_89-MR-2026_432417.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
+| 21/12/2026 12:00 | 13/2026/CM | [Achat de produits de nettoyage](2026-12-21_13-2026-CM_431912.md) | COMMUNE M'HAYA | MEKNES |
 | 22/12/2026 10:00 | 33/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-22_33-2026_432571.md) | COMMUNE OULED YAICH | BENI MELLAL |
 
-## Clôturés (170)
+## Clôturés (171)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:10 | 49/2026 | [Achat de détergents et produits de nettoyage pour le service lingerie et des services administratifs de la Cité Universi](2026-12-17_49-2026_431440.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 17/12/2026 15:30 | 26/2026 | [Achat de produits désinfectants](2026-12-17_26-2026_431242.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
 | 17/12/2026 14:30 | 49/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_49-2026_430972.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 17/12/2026 14:30 | 477/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-17_477-ENA-2026_431257.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -135,4 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 16-2026DMSPSAZ | [ACHAT DE PRODUITS D YGIENE ET DE DESINFECTION POUR DMSPS ASSA ZAG](2026-12-14_16-2026DMSPSAZ_428717.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |
 | 14/12/2026 10:00 | 41/2026 | [Achat d'article d'entretien et de désinfection pour service stérilisation](2026-12-14_41-2026_428589.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 14/12/2026 10:00 | 18/2026 | [ACHAT DE PRODUITS DE NETTOYAGE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_18-2026_427526.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 106/2026 | [Achat de papier hygiénique](2026-12-14_106-2026_428490.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |

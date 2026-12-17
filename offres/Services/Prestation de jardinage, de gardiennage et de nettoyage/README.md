@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 31/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2026-12-17_31-2026_431368.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
-| 17/12/2026 16:00 | 05/BI/2026 | [ravaux d'entretien des jardins du siège de la CARRSK à Kénitra, y compris la fourniture de pots de plantes d'intérieur p](2026-12-17_05-BI-2026_431205.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
-| 17/12/2026 16:05 | 20/2026/CHPAZ | [PRESTATION DE GARDIENNAGE ET SURVEILLANCE DES LOCAUX DU CENTRE HOSPITALIER PROVINCIAL D'ASSA-ZAG](2026-12-17_20-2026-CHPAZ_431424.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
 | 17/12/2026 23:55 | 2-1/13/12/FNC/2026 | [Prestations de maintenance de propreté des locaux de L’Ecole Supérieure de Technologie Laâyoune du 01/01/2027 au 31/12/2](2026-12-17_2-1-13-12-FNC-2026_431581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 10:00 | 26/EXP-GF/2026 | [Gardiennage et surveillance des établissements scolaires primaire relevant de la Direction provinciale de Guercif - Acad](2026-12-18_26-EXP-GF-2026_430924.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 | 18/12/2026 11:00 | 73/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-18_73-2026-DAAJ_431519.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
@@ -22,13 +19,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:50 | 21/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DES DELEGATIONS PROVINCIALES DU TOURISME DE OUARZAZATE ET TATA PAR 02 AGENTS DE S](2026-12-18_21-2026_431896.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | OUARZAZATE, TATA |
 | 18/12/2026 17:30 | 22/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2026-12-18_22-2026_432236.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
 | 19/12/2026 12:00 | 25/2026 | [Prestation de nettoyage des locaux et bâtiments du siège principal du CRMEF à Beni Mellal et ses annexes à Khouribga, Kh](2026-12-19_25-2026_432422.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA, KHOURIBGA |
+| 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 
-## Clôturés (49)
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:05 | 20/2026/CHPAZ | [PRESTATION DE GARDIENNAGE ET SURVEILLANCE DES LOCAUX DU CENTRE HOSPITALIER PROVINCIAL D'ASSA-ZAG](2026-12-17_20-2026-CHPAZ_431424.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
+| 17/12/2026 16:00 | 31/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2026-12-17_31-2026_431368.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
+| 17/12/2026 16:00 | 05/BI/2026 | [ravaux d'entretien des jardins du siège de la CARRSK à Kénitra, y compris la fourniture de pots de plantes d'intérieur p](2026-12-17_05-BI-2026_431205.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
 | 17/12/2026 14:40 | BCENUM13-2026 | [Prestation de surveillance et gardiennage au profit de la Délégation Régionale du Tourisme à Rabat au titre de l’année b](2026-12-17_BCENUM13-2026_431239.md) | DELEGUE REGIONAL DE TOURISME RABAT | RABAT |
 | 17/12/2026 13:00 | 34/2026 | [Prestations de nettoyage des bâtiments de la cité universitaire OUJDA.](2026-12-17_34-2026_430850.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
 | 17/12/2026 12:00 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Supérieure de Technologie Ouarzazate. Du 01/01/2027 Au 31/12/20](2026-12-17_01-FNC-2027_430866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |

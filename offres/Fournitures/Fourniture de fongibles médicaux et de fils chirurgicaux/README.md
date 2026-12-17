@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:50 | 35/DSFA/2026 | [Achat des dispositifs medicaux a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_35-DSFA-2026_432138.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 16:00 | 27/2026 | [Achat de consommables relevant du District Sanitaire Casa-Anfa.](2026-12-18_27-2026_432127.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 19/12/2026 13:00 | 40/2026 | [Achat de dispositifs médicaux pour le district sanitaire Ain Chock](2026-12-19_40-2026_432543.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 19/12/2026 16:15 | 42/2026 | [Achat de dispositif médicaux destines au district sanitaire AIN CHOCK](2026-12-19_42-2026_432804.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 21/12/2026 09:00 | BCDSR/19/2026 | [Achat de fongibles médicaux.](2026-12-21_BCDSR-19-2026_432798.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 21/12/2026 11:00 | 105/2026/ESTg/GSTTTA | [Achat de trocart de biopsie pour district sanitaire de Tanger.](2026-12-21_105-2026-ESTg-GSTTTA_432153.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 22/12/2026 13:00 | 103/2026/ESTg/GSTTTA | [Achat des dispositifs médicaux pour les différents services du district sanitaire de Tanger.](2026-12-22_103-2026-ESTg-GSTTTA_431832.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |

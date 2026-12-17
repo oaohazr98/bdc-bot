@@ -2,12 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 12:00 | 14/2026/DRANEFBMK | [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-18_14-2026-DRANEFBMK_431458.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 10:00 | 41/2026 | [Abonnements aux Plateformes de IA au profit de la commune de Berrechid,](2026-12-21_41-2026_431632.md) | Commune urbaine de BERRECHID | BERRECHID |
+| 21/12/2026 11:00 | 55/2026 | [Conception graphique, fabrication, impression, finition et installation de deux (02) banderoles grand format destinées à](2026-12-21_55-2026_432526.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 23/12/2026 16:00 | BC36/2026/ABHS | [Conception, la réalisation et la pose des panneaux de signalisation (sensibilisation et information) aux alentours des r](2026-12-23_BC36-2026-ABHS_429742.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | BOULEMANE, TAZA, KENITRA, KHEMISSET, SIDI KACEM |
 
 ## Clôturés (4)
 

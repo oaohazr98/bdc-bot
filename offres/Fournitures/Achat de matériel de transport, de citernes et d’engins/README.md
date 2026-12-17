@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 56/2026 | [Achat panneaux de signalisation](2026-12-17_56-2026_431394.md) | Commune rurale de GUETTAYA | MAROC, BENI MELLAL |
-| 17/12/2026 16:00 | BC42/2026 | [AQUISITION DE MOTOCYCLES](2026-12-17_BC42-2026_431153.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 18/12/2026 10:00 | 16/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda SELECTION » ou équivalent au profit de l’Agence Urbaine de Berrechi](2026-12-18_16-2026-AUBB_431526.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
 | 18/12/2026 10:00 | 79/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-18_79-I2S-2026_431456.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 11:30 | 28/2026 | [Acquisition d’un tracteur, une lame niveleuse et un remorque à benne](2026-12-18_28-2026_431546.md) | Commune rurale de BRACHOUA | KHEMISSET |
@@ -16,11 +14,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 11:00 | 16/2026/CT | [ACHAT DES CHAINES NEIGES POUR VEHICULES](2026-12-19_16-2026-CT_431874.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 19/12/2026 13:00 | 26/2026 | [ACQUISITION D’UN CAMION EQUIPE D’UNE BENNE SATELLITE AU PROFIT DE LA COMMUNE Ait HANI PROVINCE DE TINGHIR](2026-12-19_26-2026_432490.md) | Commune rurale de AIT HANI | TINGHIR |
 | 21/12/2026 12:00 | 44/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-21_44-2026_432608.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 21/12/2026 15:00 | 42/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-21_42-2026_432623.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
+| 21/12/2026 16:00 | 11/2026 | [Acquisition d’un (01) véhicule utilitaire au profit de l’Agence Urbaine de khénifra.](2026-12-21_11-2026_432729.md) | AGENCE URBAINE DE KHENIFRA | KHENIFRA |
+| 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (40)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:00 | 56/2026 | [Achat panneaux de signalisation](2026-12-17_56-2026_431394.md) | Commune rurale de GUETTAYA | MAROC, BENI MELLAL |
+| 17/12/2026 16:00 | BC42/2026 | [AQUISITION DE MOTOCYCLES](2026-12-17_BC42-2026_431153.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 17/12/2026 14:00 | 14/2026 | [ACHAT DE MOTOCYCLES .](2026-12-17_14-2026_431212.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AMIZMIZ | AL HAOUZ |
 | 17/12/2026 11:00 | 81/2026/INRH/SIEGE/CASABLANCA | [Acquisition d’une embarcation pneumatique semi-rigide pour le renforcement de la flotte de prospection côtière de l’INRH](2026-12-17_81-2026-INRH-SIEGE-CASABLANCA_430454.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 17/12/2026 10:00 | 20/2026 | [ACHAT D'UN FOURGON MORTUAIRE AU PROFIT DE LA REGION FES MEKNES](2026-12-17_20-2026_430005.md) | REGION de FES - MEKNES | FES |

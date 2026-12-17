@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:30 | 31/2026 | [Achat de peinture](2026-12-17_31-2026_431439.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 18/12/2026 10:00 | 10/2026 | [Achat de ciment](2026-12-18_10-2026_431258.md) | Commune rurale de BOUCHABEL | TAOUNATE |
 | 18/12/2026 10:00 | 20/2026/C.S | [ACHAT DE PEINTURE](2026-12-18_20-2026-C-S_431253.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
 | 18/12/2026 10:00 | 41/2026 | [Achat de ciment](2026-12-18_41-2026_431160.md) | Commune rurale de AIT BLAL | AZILAL |
@@ -24,16 +23,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:30 | 19/2026 | [ACHAT DE CIMENT.](2026-12-18_19-2026_432227.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 74/2026 | [Achat de matériel de construction](2026-12-19_74-2026_430925.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 19/12/2026 16:00 | 18/bp/2026 | [Achat de materiaux de construction](2026-12-19_18-bp-2026_432746.md) | PROVINCE DE MIDELT | MIDELT |
+| 20/12/2026 13:00 | 30-2026 | [ACHAT DE PEINTURE](2026-12-20_30-2026_432823.md) | Commune LABKHATI | SAFI |
+| 21/12/2026 09:00 | 52/2026 | [Achat de produits bruts provenant des carrières, Ciment et produits de ferronnerie destinés aux travaux d'aménagement, d](2026-12-21_52-2026_432777.md) | Commune BOUABOUT AMDLANE | CHICHAOUA |
+| 21/12/2026 09:00 | 33/2026/CA | [FOURNITURE ET POSE DE MUR DE CLOTURE POUR LA NOUVELLE CIMETIERE DU DOUAR TIRGA ET CIMETIERE TIMATDITE, COMMUNE ASSOUL.](2026-12-21_33-2026-CA_432712.md) | Commune rurale de ASSOUL | TINGHIR |
 | 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |
 | 21/12/2026 10:00 | 31/2026 | [Achat de matériaux de construction](2026-12-21_31-2026_432648.md) | Commune rurale de TEROUAL | OUEZZANE |
 | 21/12/2026 10:00 | 20/2026 | [achat de tout –venant 0/40 pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopér](2026-12-21_20-2026_432515.md) | Commune rurale de JAHJOUH | EL-HAJEB |
 | 21/12/2026 10:30 | 28/2026 | [Achat de ciments trottoirs et carreaux](2026-12-21_28-2026_432537.md) | Commune rurale de TIOULI | JERADA |
 | 21/12/2026 11:00 | 46-2026 | [ACHAT DE MATERIEL DE CONSTRUCTION](2026-12-21_46-2026_431974.md) | Commune TAGHJIJT | GUELMIM |
+| 21/12/2026 11:00 | 33/2026/BKH | [ACHAT GNF ET GNA ET Matériau sélectionné](2026-12-21_33-2026-BKH_432828.md) | Commune rurale de BNI KHLOUG | SETTAT |
+| 21/12/2026 12:00 | 45/2026/CAM | [achat de peinture pour les besoins du bureau de la maintenance relevant de la commune Ait Melloul](2026-12-21_45-2026-CAM_432766.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (116)
+## Clôturés (117)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:30 | 31/2026 | [Achat de peinture](2026-12-17_31-2026_431439.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 17/12/2026 15:15 | 51/CUC/2026 | [Achat de matériaux de construction](2026-12-17_51-CUC-2026_431270.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 17/12/2026 15:10 | 37/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION](2026-12-17_37-2026_431338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 17/12/2026 14:30 | 51/2026 | [Achat des Buses pour la commune de TIGRIGRA](2026-12-17_51-2026_431293.md) | CT TIGRIGRA | IFRANE |
@@ -133,4 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 18:00 | 59/IM/2026 | [Achat de fil pour gabions au profit de la Commune Territoriale d’Imoulass, Province de Taroudant](2026-12-11_59-IM-2026_426565.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
 | 11/12/2026 18:00 | 58/IM/2026 | [ACHAT DE PRODUITS BRUTS DES CARRIERES AU PROFIT DE LA COMMUNE D’IMOULASS PROVINCE TAROUDANT](2026-12-11_58-IM-2026_426564.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
 | 11/12/2026 18:00 | 57/IM/2026 | [ACHAT DES SACS DE CIMENT CPJ45 AU PROFIT DE LA COMMUNE D’IMOULASS PROVINCE TAROUDANT](2026-12-11_57-IM-2026_426562.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
-| 11/12/2026 16:45 | 40/2026/PB/DFM/BG | [Achat de matériaux de constructions pour entretien et réparation des logements administratifs relevant de la Province de](2026-12-11_40-2026-PB-DFM-BG_426517.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |

@@ -2,19 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (91)
+## ⏳ En cours (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 16/fsan | [Travaux d'aménagement et installation d'une séparation en aluminium](2026-12-17_16-fsan_427482.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 17/12/2026 16:00 | 77/2026 | [Fourniture et Pose d’équipements d’aménagement et de contrôle d’accès au profit de la direction provinciale de l’AREF FM](2026-12-17_77-2026_430971.md) | Direction Provinciale du MEN FES | FES |
-| 17/12/2026 16:00 | 31/2026 | [ENTRETIEN ET REPARATION COURANTS DE CIMETIERE DE LA VILLE D'IFRANE.](2026-12-17_31-2026_431406.md) | Commune urbaine de IFRANE | IFRANE |
-| 17/12/2026 16:00 | 140/2006 | [Fourniture et pose de plinthes et carrelage au sol et plinthes de la mosquée de l’ENCG d’Oujda](2026-12-17_140-2006_431401.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
-| 17/12/2026 16:00 | 25/2026 | [Fourniture et pose d’une clôture métallique pour le terrain de football du douar EL BGHOULA, y compris un portail métall](2026-12-17_25-2026_431366.md) | Commune OULAD IMLOUL | REHAMNA |
-| 17/12/2026 16:00 | 21/INDH/2026. | [TRAVAUX D'AMENAGEMENT DE L'ANNEXE DE LA PLATEFORME DES JEUNES D'AOUSSERD A DAKHLA](2026-12-17_21-INDH-2026_431337.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | MAROC |
-| 17/12/2026 16:30 | 44/2026/INRH/CSPAA | [Fourniture et pose de panel LED dans les laboratoires du CSPAA](2026-12-17_44-2026-INRH-CSPAA_431317.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 17/12/2026 16:30 | 77/2026 | [Fourniture et pose des fenêtres en grillage pour les chambres de détenus de la prison locale Tan-Tan.](2026-12-17_77-2026_431462.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
-| 17/12/2026 16:30 | 78/FONC/2026/FSHSK | [Travaux d’entretien, de réhabilitation et d’aménagement de deux blocs sanitaires](2026-12-17_78-FONC-2026-FSHSK_431446.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
 | 17/12/2026 19:10 | 101/2026 | [Travaux d’entretien et réparation du siège de la délégation, centre de santé mhamid 10 et du logement de fonction releva](2026-12-17_101-2026_431522.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 18/12/2026 09:00 | 45/2026/CUK1 | [Travaux de réparation et de remise en état du portail métallique et de l'abri de débarras à la Cité Universitaire Kénitr](2026-12-18_45-2026-CUK1_431548.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 18/12/2026 09:30 | 25/2026 | [travaux de restauration et réhabilitation de divers ksour a la commune d'aoufous](2026-12-18_25-2026_430564.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
@@ -78,30 +69,45 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 20/2026 | [Travaux D’entretien et de réparation des bâtiments pédagogiques et administratifs de la Faculté d’économie et de gestion](2026-12-21_20-2026_431846.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 21/12/2026 10:00 | 48/2026/BC/ORTAF | [Travaux d’aménagement, d’entretien et de reparation des batiments administratifs.](2026-12-21_48-2026-BC-ORTAF_432048.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 21/12/2026 10:00 | 54/2026 | [Travaux de rénovation et de remise en état des installations électriques et de l'éclairage au siège de la CCIS Souss-Mas](2026-12-21_54-2026_432444.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 21/12/2026 10:15 | 20INV/2026ESTF | [TRAVAUX D’AMENAGEMENT ET REHABILITATION DU TERRAIN DE SPORT DE L’ECOLE SUPERIEURE DE TECHNOLOGIE DE FES. RUBRIQUE : (907](2026-12-21_20INV-2026ESTF_432819.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 21/12/2026 10:30 | 21/2026/aut | [Travaux de réfection de la façade du siège de l’Agence Urbaine de Tanger, (Alucobond), réparation du système d’éclairage](2026-12-21_21-2026-aut_432582.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
+| 21/12/2026 10:30 | 13/DR-OUJDA/2026 | [Travaux d’aménagement du centre de formation par apprentissage (CFA) Bouknadel -Oujda et centre d’éducation et de format](2026-12-21_13-DR-OUJDA-2026_432758.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD, TAOURIRT |
 | 21/12/2026 11:00 | DSSK/17/2026 | [TRAVAUX D’AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF RELEVANT DU DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-17-2026_421350.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
 | 21/12/2026 11:00 | 21/2026 | [Aménagement d’un parc pour véhicules a la commune Oued Naam. ( caution provisoire obligatoire de Cinq mille dirhams 5000](2026-12-21_21-2026_432204.md) | Commune de OUED NAAM | MAROC, ERRACHIDIA |
 | 21/12/2026 11:00 | 20/2026 | [Travaux de peinture du local de la commune KSAR SGHIR.](2026-12-21_20-2026_432265.md) | Commune KSAR SGHIR | FAHS-ANJRA |
 | 21/12/2026 12:00 | 10/BF/2026 | [Travaux de Plomberie, de Quincaillerie et d’Électricité au niveau du siège de la CARRSK à Kénitra et de ses annexes à Ra](2026-12-21_10-BF-2026_430404.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | RABAT, KENITRA, SIDI KACEM |
 | 21/12/2026 12:00 | 14/DRNARSA/RSK/2026 | [Réalisation de travaux d’aménagement au profit de la Direction Régionale de la NARSA de Rabat Salé Kénitra ( Travaux d’a](2026-12-21_14-DRNARSA-RSK-2026_432149.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE RABAT SALE KENITRA | RABAT, KENITRA |
+| 21/12/2026 12:00 | 22/ANEF/2026 | [Travaux d’aménagement d’entretien et de réparation du bureau de la Direction du Patrimoine Forestier et de la Police des](2026-12-21_22-ANEF-2026_432775.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 | 21/12/2026 13:00 | 40/2026 | [TRAVAUX D'AMENAGEMENT DU LYCEE QUALIFIANT ABAID ZOHRI RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON.](2026-12-21_40-2026_431773.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
+| 21/12/2026 13:00 | 12/2026 | [Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au siège de la Commune](2026-12-21_12-2026_432311.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 15:00 | 18/2026 | [Travaux d'aménagement du siège de la commune Beni Guemil Maksouline](2026-12-21_18-2026_431065.md) | Commune BNI GMIL MAKSOULINE | MAROC, AL HOCEIMA |
 | 21/12/2026 15:00 | 93/2026 | [Rafraichissement de la peinture des couloirs plafond et locaux, pare-chocs et marquage des places de parking](2026-12-21_93-2026_432470.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 21/12/2026 15:10 | 47/2026 | [TRAVAUX D' ASSAINISSEMENT DE L'ECOLE GHDIR DAFLA A LA PROVINCE FAHS ANJRA](2026-12-21_47-2026_432733.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 21/12/2026 16:00 | 13/2026/SDR-CSD | [TRAVAUX DE REPARATION ET DE MAINTENANCE DES PORTES SECTIONNELLES MOTORISEES DES BATIMENTS INDUSTRIELS DU PARC INDUSTRIEL](2026-12-21_13-2026-SDR-CSD_431742.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 22/12/2026 10:00 | 12/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS RELEVANT DE LA DRCA TTH (CENTRES DU CONSEIL AGRICOLE MOKRISSATE ET D](2026-12-22_12-FONC-DRCATTH-2026_432024.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | TETOUAN, OUEZZANE |
 | 22/12/2026 10:00 | 1/6/12/FNC/2026 | [Installation d'une couverture de protection au profit de la Faculté de Médecine et de Pharmacie de Guelmim.(Visite des l](2026-12-22_1-6-12-FNC-2026_432459.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 22/12/2026 12:00 | 53/2026 | [Fourniture et installation de séparations en aluminium Marrakech : Dans le cadre de l’aménagement et de l’organisation d](2026-12-22_53-2026_431088.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | AVISN49/2026 | [Fourniture et pose d’isolation pour data center pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du](2026-12-22_AVISN49-2026_431977.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 22/12/2026 12:00 | 21/DR-DAKHLA/2026 | [TRAVAUX DE COUVERTURE EN CHARPENTE METTALIQUE DU PATIO CENTRAL DU CENTRE MULTIFONCTIONNEL DES FEMMES à BIR GANDOUZ (prov](2026-12-22_21-DR-DAKHLA-2026_432748.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | AOUSSERD |
 | 22/12/2026 14:00 | 70/CF/2026 | [Travaux d'aménagement de la salle de réunion (électricité, câblage informatique, revêtement de sol) et fourniture d'un t](2026-12-22_70-CF-2026_432330.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 23/12/2026 09:00 | 21/2026/SAP/IMM | [Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l](2026-12-23_21-2026-SAP-IMM_432250.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 23/12/2026 11:00 | 98/2026 | [Travaux d’aménagement des locaux du Centre d’Oncologie Hassan II relevant du Centre Hospitalo-Universitaire Mohammed VI ](2026-12-23_98-2026_432585.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 23/12/2026 12:00 | 39-ABHOER-2026 | [Aménagement et mise à niveau de la salle de crise et de son espace d’accueil.](2026-12-23_39-ABHOER-2026_432220.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (402)
+## Clôturés (411)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:30 | 44/2026/INRH/CSPAA | [Fourniture et pose de panel LED dans les laboratoires du CSPAA](2026-12-17_44-2026-INRH-CSPAA_431317.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
+| 17/12/2026 16:30 | 77/2026 | [Fourniture et pose des fenêtres en grillage pour les chambres de détenus de la prison locale Tan-Tan.](2026-12-17_77-2026_431462.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
+| 17/12/2026 16:30 | 78/FONC/2026/FSHSK | [Travaux d’entretien, de réhabilitation et d’aménagement de deux blocs sanitaires](2026-12-17_78-FONC-2026-FSHSK_431446.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
+| 17/12/2026 16:00 | 16/fsan | [Travaux d'aménagement et installation d'une séparation en aluminium](2026-12-17_16-fsan_427482.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 17/12/2026 16:00 | 77/2026 | [Fourniture et Pose d’équipements d’aménagement et de contrôle d’accès au profit de la direction provinciale de l’AREF FM](2026-12-17_77-2026_430971.md) | Direction Provinciale du MEN FES | FES |
+| 17/12/2026 16:00 | 31/2026 | [ENTRETIEN ET REPARATION COURANTS DE CIMETIERE DE LA VILLE D'IFRANE.](2026-12-17_31-2026_431406.md) | Commune urbaine de IFRANE | IFRANE |
+| 17/12/2026 16:00 | 140/2006 | [Fourniture et pose de plinthes et carrelage au sol et plinthes de la mosquée de l’ENCG d’Oujda](2026-12-17_140-2006_431401.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
+| 17/12/2026 16:00 | 25/2026 | [Fourniture et pose d’une clôture métallique pour le terrain de football du douar EL BGHOULA, y compris un portail métall](2026-12-17_25-2026_431366.md) | Commune OULAD IMLOUL | REHAMNA |
+| 17/12/2026 16:00 | 21/INDH/2026. | [TRAVAUX D'AMENAGEMENT DE L'ANNEXE DE LA PLATEFORME DES JEUNES D'AOUSSERD A DAKHLA](2026-12-17_21-INDH-2026_431337.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | MAROC |
 | 17/12/2026 15:30 | 21/FEGKS/2026 | [Travaux d’installation avec Fourniture et pose de stores pour L’administration de la Faculté d’Economie et de Gestion El](2026-12-17_21-FEGKS-2026_430350.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 17/12/2026 15:15 | OFP/DRFM/CFSOCIAL/N05/2026 | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs; Travaux destinés au Complexe de Format](2026-12-17_OFP-DRFM-CFSOCIAL-N05-2026_430746.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 17/12/2026 15:00 | 41/2026 | [Travaux d’installation et de mise en service du système de climatisation de la salle de conférence, dans le cadre de l’a](2026-12-17_41-2026_430976.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
@@ -193,12 +199,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 17/2026 | [ENTRETIEN ET RÉPARATION COURANTS DU BÂTIMENT ADMINISTRATIF ASSAM](2026-12-16_17-2026_428456.md) | Collectivité territoriale de HADDADA | KENITRA |
 | 16/12/2026 10:00 | 17/2026 | [Travaux D’entretien et de réparation des bâtiments pédagogiques et administratifs de la Faculté d’économie et de gestion](2026-12-16_17-2026_428004.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 15/12/2026 23:00 | 34CFP/2026 | [Entretien courant et renouvellement de l'éclairage des locaux professionnels et pédagogiques au profit des établissement](2026-12-15_34CFP-2026_427473.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
-| 15/12/2026 19:30 | 25/2026 | [Travaux d’entretien de réparation et de remise en état des lits de couchage](2026-12-15_25-2026_429774.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 15/12/2026 18:00 | 45/2026 | [Travaux de clôture des cimetières aux douars suivants AOULLASSEN - ICHOUKEN ETTIGHSSAIEN (JAMOUNEN) à la commune d’Iouna](2026-12-15_45-2026_429757.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
-| 15/12/2026 17:40 | 76/2026 | [Fourniture et installation de fenêtres en aluminium et de portes métalliques au profit de la Maison des Jeunes de Bouzni](2026-12-15_76-2026_429762.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
-| 15/12/2026 17:15 | 219/2026 | [Travaux et fournitures de peinture pour des locaux pédagogiques de la FST Tanger.](2026-12-15_219-2026_429482.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 15/12/2026 17:10 | 48/CUC/2026 | [Aménagement des pavillons résidentiels des étudiant à CUC](2026-12-15_48-CUC-2026_429746.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
-| 15/12/2026 16:30 | 46/2026/CHPESS | [Travaux d’aménagement des services hospitaliers du Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben A](2026-12-15_46-2026-CHPESS_429648.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 15/12/2026 16:25 | 44/2026/CHPESS | [Travaux peinture des couloirs , services Hospitaliers et murs externes du bâtiment du Centre Hospitalier Provincial d'Es](2026-12-15_44-2026-CHPESS_429644.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 15/12/2026 16:00 | 148FCT-FSAC/2026 | [Travaux d’installation et de mise à niveau des infrastructures informatiques et réseaux, y compris le câblage et l’inter](2026-12-15_148FCT-FSAC-2026_427894.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 15/12/2026 16:00 | 147FCT-FSAC/2026 | [Travaux d’aménagement et d’entretien des salles de Master à la FSAC](2026-12-15_147FCT-FSAC-2026_427843.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |

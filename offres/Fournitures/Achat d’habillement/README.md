@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 33/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-17_33-2026_430495.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 18/12/2026 10:00 | 31/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-18_31-2026_431495.md) | Commune SAADA | MARRAKECH |
 | 18/12/2026 11:30 | 20/2026 | [Achat des costumes, chemises, chaussures et cravates en faveur des chauffeurs](2026-12-18_20-2026_430964.md) | AGENCE URBAINE DE MEKNES | MEKNES |
 | 18/12/2026 12:00 | 10/2026 | [Achat des vêtements de travail](2026-12-18_10-2026_431682.md) | Commune rurale de MOQRISSAT | OUEZZANE |
@@ -25,10 +24,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 14/2026 | [Achat d’habillement pour les agents de l’arrondissement El Youssoufia, Y ayant droit](2026-12-21_14-2026_431913.md) | Arrondissement de EL YOUSSOUFIA | RABAT |
 | 21/12/2026 12:00 | 19/2026 | [Achat d’habillement pour le compte des Archives du Maroc](2026-12-21_19-2026_432225.md) | ARCHIVES DU MAROC | RABAT |
 
-## Clôturés (94)
+## Clôturés (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:00 | 33/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-17_33-2026_430495.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 17/12/2026 15:00 | 15/2026/CRRAAGD | [Achat de vêtements spéciaux et habillement de travail au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_15-2026-CRRAAGD_431305.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 12:00 | 28/2026 | [ACHAT D'HABILLEMENT DES AGENT Y AYANT DROIT](2026-12-17_28-2026_429994.md) | Commune rurale de FERKLA ES-SOUFLA | ERRACHIDIA |

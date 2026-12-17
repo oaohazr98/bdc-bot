@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 19/2026/C.S | [ACCHAT DE DRAPEAUX NATIONAL](2026-12-17_19-2026-C-S_431241.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
-| 17/12/2026 17:45 | 28-2026 | [ACHAT DE MATERIELS DU FETES ET DE PAVOISEMENT POUR FESTIVAL SELLAM.](2026-12-17_28-2026_431506.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 22:00 | AAPBCN-18-12/2026-TenteCaidale | [ACQUISITION D UNE TENTE CAIDALE EQUIPEE](2026-12-17_AAPBCN-18-12-2026-TenteCaidale_431339.md) | Commune territorial TLITE | TATA |
 | 18/12/2026 09:00 | 48/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-18_48-2026_431557.md) | Commune MESKALA | ESSAOUIRA |
 | 18/12/2026 10:30 | 63/ONSSA/DR-RSK/2026 | [Acquisition de portraits officiels de Sa Majesté le Roi Mohammed VI, que Dieu L’assiste, au profit de la Direction Régio](2026-12-18_63-ONSSA-DR-RSK-2026_430906.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
@@ -19,11 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |
 | 21/12/2026 10:00 | 09/2026/FCT/DRCA-CS | [Achat de drapeau national pour le compte de la Direction Régionale du Conseil Agricole de Casablanca-Settat](2026-12-21_09-2026-FCT-DRCA-CS_432638.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
+| 21/12/2026 12:00 | 14/2026/CM | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-21_14-2026-CM_431998.md) | COMMUNE M'HAYA | MEKNES |
 
-## Clôturés (71)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 17:45 | 28-2026 | [ACHAT DE MATERIELS DU FETES ET DE PAVOISEMENT POUR FESTIVAL SELLAM.](2026-12-17_28-2026_431506.md) | Commune OULAD IMLOUL | REHAMNA |
+| 17/12/2026 16:00 | 19/2026/C.S | [ACCHAT DE DRAPEAUX NATIONAL](2026-12-17_19-2026-C-S_431241.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
 | 17/12/2026 15:00 | 31/2026 | [achat de petit matériel fongible de décorations et de pavoisement](2026-12-17_31-2026_427979.md) | Commune rurale de BITIT | EL-HAJEB |
 | 17/12/2026 13:00 | 74/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-17_74-2026_429967.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 17/12/2026 13:00 | 24/2026 | [Achat de petit Matériel fongible de décoration et de pavoisement](2026-12-17_24-2026_431173.md) | C.T. de LAKHNAFIF | TAROUDANNT |

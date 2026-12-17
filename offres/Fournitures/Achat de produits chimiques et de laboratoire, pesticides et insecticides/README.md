@@ -6,9 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 42/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agroindustrie ) au profit de la Cité des Métiers et des compétences (CMC D](2026-12-17_42-2026-CMCDAK_431310.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
-| 17/12/2026 16:25 | 50/2026 | [Achat de fourniture d'entretien et désinfection pour la Cité Universitaire de Settat](2026-12-17_50-2026_431463.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
-| 17/12/2026 16:30 | BC-234-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-17_BC-234-ISSS-2026_425181.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 11:00 | 84/2026/CRRAR | [Achat de produits chimiques, de matières fertilisantes et de produits phytosanitaires pour le Centre Régional de la Rech](2026-12-18_84-2026-CRRAR_426980.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 18/12/2026 14:00 | 116/2026/CHM6M | [L’achat des réactifs au profit du service génétique au Centre de Recherche Clinique relevant du Centre Hospitalo-Univers](2026-12-18_116-2026-CHM6M_430711.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | 114/2026/CHM6M | [L’achat des réactifs au profit de laboratoire d’analyses biologiques de l’hôpital Ibn Tofail relevant du Centre Hospital](2026-12-18_114-2026-CHM6M_430646.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
@@ -24,14 +21,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | 6/2026 | [Achat de raticides](2026-12-19_6-2026_432464.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 19/12/2026 18:00 | 58/2026/CQA-SAT | [Achat de produits chimiques et de traitement.](2026-12-19_58-2026-CQA-SAT_432294.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 21/12/2026 09:00 | BCDSR/18/2026 | [Achat de produits chimiques](2026-12-21_BCDSR-18-2026_432792.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 21/12/2026 12:00 | 90/2026/CRRAR | [Achat de produit chimique dans le cadre de Projet PROMEDRICE & NPP SOL](2026-12-21_90-2026-CRRAR_432102.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 21/12/2026 12:00 | 75/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_75-FSR-2026_431954.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (63)
+## Clôturés (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:30 | BC-234-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-17_BC-234-ISSS-2026_425181.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 17/12/2026 16:25 | 50/2026 | [Achat de fourniture d'entretien et désinfection pour la Cité Universitaire de Settat](2026-12-17_50-2026_431463.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 17/12/2026 16:00 | 42/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agroindustrie ) au profit de la Cité des Métiers et des compétences (CMC D](2026-12-17_42-2026-CMCDAK_431310.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 | 17/12/2026 15:30 | BC-251-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-251-ISSS-2026_431061.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 15:30 | BC-250-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-17_BC-250-ISSS-2026_431023.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 14:00 | 87/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-17_87-2026_431185.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |

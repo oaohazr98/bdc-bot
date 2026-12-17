@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (86)
+## ⏳ En cours (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | 47/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL NADOR.](2026-12-17_47-2026_431387.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
-| 17/12/2026 16:00 | 35.2026 | [achat de fournitures de bureau au profit des sessions des formations organisées par la dp D’es-smara](2026-12-17_35-2026_431255.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ES-SMARA | MAROC |
-| 17/12/2026 16:30 | 27/2026/Menara | [Achat de cachets professionnels.](2026-12-17_27-2026-Menara_431300.md) | Arrondissement MENARA | MAROC, MARRAKECH |
-| 17/12/2026 16:30 | 45/2026 | [Achat de fourniture de bureau au profit des établissements relevant de la DR Casa-Settat.](2026-12-17_45-2026_431417.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC |
 | 17/12/2026 23:55 | 112/2026 | [achat de Fournitures pour le matériel de transmission pour le Secrétariat Général de -Province de Figuig.](2026-12-17_112-2026_431583.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
 | 17/12/2026 23:58 | 40/2026 | [Achat de fournitures de bureau destinées à la Délégation des Pêches Maritimes de Safi.](2026-12-17_40-2026_431584.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
 | 18/12/2026 09:00 | 46/2026/INRH/CSPAA | [Achat de fourniture de bureau pour CSPAA-TANGER (envoi des fiches techniques avants date d’ouverture à SEDDIK@INRH.MA)](2026-12-18_46-2026-INRH-CSPAA_431333.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
@@ -61,10 +57,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 13:00 | 1/12/FNC/2026 | [Achat de fourniture de bureau « cachets » pour le compte de la FSHS ES-SEMARA](2026-12-19_1-12-FNC-2026_432559.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
 | 19/12/2026 13:45 | 77/BC/ENSAF/2026 | [Achat de fournitures de bureau au profit de L'ENSAF.](2026-12-19_77-BC-ENSAF-2026_432407.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 14:00 | 63FC/2026 | [Achat de fourniture du bureau, papeterie et imprimés](2026-12-19_63FC-2026_432391.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 19/12/2026 15:00 | 89/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-19_89-FLSHM-MOH-2026_432606.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 19/12/2026 15:35 | 343/2026 | [Achat de des Store pour la FMPDF](2026-12-19_343-2026_432767.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 19/12/2026 16:15 | 03-2026 | [Achat Fourniture Bureau](2026-12-19_03-2026_432797.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 21/12/2026 08:30 | 124/2026 | [Achat de produits d’entretien au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_124-2026_432393.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 08:30 | 123/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_123-2026_432388.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 09:00 | 120/2026 | [l’achat des toners des imprimantes au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_120-2026_432367.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 09:00 | 001/2026 | [Achats de fournitures de bureau de reprographie, informatique et audio-visuelles.](2026-12-21_001-2026_432359.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
+| 21/12/2026 09:00 | 483/ENA/2026 | [Achat des Coffrets, Blocs Notes et Notebook pour l’ENA de Meknès](2026-12-21_483-ENA-2026_432075.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 10:00 | 25/2026/AUST | [Achat de fourniture de bureau au profit de l’Agence Urbaine de Skhirate-Témara.](2026-12-21_25-2026-AUST_431606.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
 | 21/12/2026 10:00 | 684/2026 | [FOURNITURES DE BUREAU, PRODUITS D'IMPRESSION, PAPETERIE ET IMPRIMES](2026-12-21_684-2026_397912.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 21/12/2026 10:00 | 24/2026 | [Achat de matière d'œuvre petit outillage et didactique "fourniture de bureau" pour les établissements relevant d'OFPPT /](2026-12-21_24-2026_431967.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL JADIDA | EL JADIDA |
@@ -92,11 +92,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | 51/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL GUERCIF](2026-12-21_51-2026_432448.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 14:00 | 49/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL TAOURIRT](2026-12-21_49-2026_432434.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 22/12/2026 11:00 | 118/2026 | [l’achat des imprimés de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-22_118-2026_432386.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 22/12/2026 12:00 | BC41/2026/ABHBC | [Achat de fournitures pour le matériel informatique pour l’Agence du Bassin Hydraulique du Bouregreg et de la Chaouia.](2026-12-22_BC41-2026-ABHBC_432662.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
 
-## Clôturés (365)
+## Clôturés (369)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:30 | 27/2026/Menara | [Achat de cachets professionnels.](2026-12-17_27-2026-Menara_431300.md) | Arrondissement MENARA | MAROC, MARRAKECH |
+| 17/12/2026 16:30 | 45/2026 | [Achat de fourniture de bureau au profit des établissements relevant de la DR Casa-Settat.](2026-12-17_45-2026_431417.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC |
+| 17/12/2026 16:00 | 47/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL NADOR.](2026-12-17_47-2026_431387.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 17/12/2026 16:00 | 35.2026 | [achat de fournitures de bureau au profit des sessions des formations organisées par la dp D’es-smara](2026-12-17_35-2026_431255.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ES-SMARA | MAROC |
 | 17/12/2026 15:15 | 81/ENSATE/2026 | [Achat de fournitures de bureau - départements de l'ENSA de Tétouan](2026-12-17_81-ENSATE-2026_431108.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 17/12/2026 15:00 | 56/2026 | [Achat de fournitures de bureau au profit de la cité des Métiers et Compétences Tanger Tétouan Al-Hoceima.](2026-12-17_56-2026_430758.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 17/12/2026 15:00 | 22/2026 | [Achat de fournitures de bureau, papeterie et imprimés au profit de la Direction Régionale de l'Habitat et de la Politiqu](2026-12-17_22-2026_431281.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE OUJDA | OUJDA-ANGAD |
@@ -193,7 +198,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 330/2026 | [Achat de matériel et mobilier de bureau pour la FMPDF](2026-12-16_330-2026_428802.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 16/12/2026 10:00 | 329/2026 | [Achat de matériel de bureautique pour la FMPDF](2026-12-16_329-2026_428771.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 16/12/2026 09:00 | 35/2026 | [ACHAT DE FOURNITURE DE BUREAU POUR LA DELEGATION REGIONAL DE TOURISME DE MARRAKECH](2026-12-16_35-2026_429795.md) | DELEGUE REGIONAL DE TOURISME MARRAKECH-SAFI | MARRAKECH |
-| 16/12/2026 09:00 | 08/2026 | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-16_08-2026_429817.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA |
-| 16/12/2026 08:30 | 9/12/FNC/2026 | [Achat de fournitures de bureau pour l'ENCG Agadir](2026-12-16_9-12-FNC-2026_429535.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
-| 15/12/2026 19:30 | 41-2026 | [Achat de fourniture de bureau pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur .](2026-12-15_41-2026_429775.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
-| 15/12/2026 18:30 | 16/2026/ITSAE | [Achat de Fournitures de bureau au profit du bloc administaratif de l’Institut des Techniciens Spécialisées en Agricultur](2026-12-15_16-2026-ITSAE_429696.md) | DIRECTEUR DE L'INSTITUT DE TECHNOLOGIE AGRICOLE ERRACHIDIA | MAROC, ERRACHIDIA |

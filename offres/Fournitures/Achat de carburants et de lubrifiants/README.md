@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
-| 17/12/2026 16:00 | 82/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-17_82-2026_430685.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 18/12/2026 09:00 | 51/CARLSH/2026 | [Achat de carburants](2026-12-18_51-CARLSH-2026_431232.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 18/12/2026 09:00 | 49/2026 | [ACHAT DE CARBURANTS POUR LE FONCTIONNEMENT DES VEHICULES DU PARC COMMUNAL.](2026-12-18_49-2026_431575.md) | Commune ADASSIL | CHICHAOUA |
 | 18/12/2026 10:00 | 14/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-18_14-2026_431384.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
@@ -16,12 +14,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 13:00 | 64/2026 | [ACHAT DE CARBURANT (GASOIL)](2026-12-18_64-2026_431845.md) | Commune rurale de BOUANANE | FIGUIG |
 | 18/12/2026 16:00 | 67/2026 | [l’Achat de Combustible ( Gasoil ) pour les groupes électrogènes au profit des établissements sanitaires relevant du Dist](2026-12-18_67-2026_432069.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 18/12/2026 19:00 | 15/2026 | [ACHAT DE CARBURANT POUR LA COMMUNE](2026-12-18_15-2026_432253.md) | Commune rurale de FIFI | CHEFCHAOUEN |
+| 19/12/2026 15:50 | 17/bp/2026 | [Achat de carburant](2026-12-19_17-bp-2026_432737.md) | PROVINCE DE MIDELT | MIDELT |
 | 22/12/2026 16:00 | BC39/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-22_BC39-2026-ABHS_429765.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 
-## Clôturés (53)
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 16:00 | BC37/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-17_BC37-2026-ABHS_429168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
+| 17/12/2026 16:00 | 82/2026 | [Achat DU CARBURANT COMMUNE D’AIT YAHYA PROVINCE DE MIDELT](2026-12-17_82-2026_430685.md) | Commune rurale de AIT-YAHYA | MIDELT |
 | 17/12/2026 15:40 | 70/2026 | [ACHAT DE CARBURANTS](2026-12-17_70-2026_430859.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 17/12/2026 14:30 | 03/PN/PTA/2026 | [Achat de carburant destiné au fonctionnement des véhicules de la promotion Nationale à la province de Tata.](2026-12-17_03-PN-PTA-2026_430996.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 17/12/2026 14:15 | 14/BC/2026 | [ACHAT DE LUBRIFIANTS AU PROFIT DU PARC AUTOMOBILES](2026-12-17_14-BC-2026_431266.md) | COMMUNE TICHLA | AOUSSERD |

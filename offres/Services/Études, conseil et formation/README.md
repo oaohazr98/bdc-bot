@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (74)
+## ⏳ En cours (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 40/2026 | [Étude technique des projets : - Reconstruction du pont de l’avenue Mohamed V sur Oued IMINTANOUT. - Reconstruction du po](2026-12-21_40-2026_432500.md) | Commune urbaine de IMINTANOUTE | CHICHAOUA |
 | 21/12/2026 12:00 | 16/2026 | [Réalisation d'une étude de faisabilité technique et économique relative au projet de collecte, traitement et valorisatio](2026-12-21_16-2026_432303.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 21/12/2026 12:00 | 45/2026 | [ETUDE ARCHITECTURAL ET TECHNIQUE DETAILLE ET SUIVI DES TRAVAUX RELATIFS AU PROJET DE CONSTRUCTION D’UNE PORTION DE MUR D](2026-12-21_45-2026_432492.md) | Commune rurale de SIDI EL RHANDOUR | KHEMISSET |
+| 21/12/2026 12:00 | 22/2026 | [ETUDES TECHNIQUES DE HUIT PISTES ( 41.78 KM ) RELEVANT A CT LAMSABIH PROVINCE DE SAFI.](2026-12-21_22-2026_432741.md) | Commune LAMSABIH | SAFI |
 | 21/12/2026 13:00 | 09/2026 | [Etude, Suivi Et Contrôle Des Travaux Construction D’un Abri En Charpente Métallique Au Niveau De l’administration de La ](2026-12-21_09-2026_430084.md) | Commune rurale de OULAD ALI TOUALAA | BENSLIMANE |
 | 21/12/2026 14:00 | 46/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430601.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 14:00 | 46/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430414.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
@@ -71,6 +72,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:30 | 50/2026/EACCE | [Réalisation de formation sur les principes et la mise en œuvre de la norme ISO 37001](2026-12-21_50-2026-EACCE_430638.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 16:30 | 26/2026 | [Etudes topographiques pour l’électrification en 1er catégorie de 10 foyers dans les différents quartiers de la Commune d](2026-12-21_26-2026_432324.md) | Commune urbaine de EL HANCHANE | ESSAOUIRA |
 | 22/12/2026 10:00 | 34/2026 | [Suivi des Travaux d’aménagement et construction du piste reliant RN6 au point laknater lbouyad via douar masdoura et dou](2026-12-22_34-2026_432568.md) | COMMUNE BAB MARZOUKA | TAZA |
+| 22/12/2026 12:00 | 19/2026 | [Levé topographique de la parcelle du terrain collectif située à kaouane haut de la commune bouhlou province de TAZA.](2026-12-22_19-2026_432811.md) | Commune rurale de BOUHLOU | TAZA |
+| 22/12/2026 12:00 | 19/2026 | [Réalisation d'une étude technique complète pour la construction d'un terrain de proximité en gazon synthétique.](2026-12-22_19-2026_432722.md) | Commune DAR JAMAA | AL HAOUZ |
 | 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
 | 23/12/2026 10:00 | 55/CNESTEN/2026 | [Prestation de formation dans le domaine de calcul du budget d’incertitude de mesure selon l’approche GUM au profit du pe](2026-12-23_55-CNESTEN-2026_431390.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 54/CNESTEN/2026 | [Prestation des formations au profit du personnel du CNESTEN](2026-12-23_54-CNESTEN-2026_431380.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |

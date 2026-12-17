@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 16:10 | 27/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR ACCUEIL DE DIVERS INVITES DANS LA PROVINCE.](2026-12-17_27-2026-BG_431421.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
-| 17/12/2026 17:00 | QF04-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-17_QF04-2026_421339.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 17/12/2026 21:00 | 29/2026 | [Achats de matières et fournitures d'alimentation](2026-12-17_29-2026_431543.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
 | 18/12/2026 10:00 | CFAZ21/2026 | [Achat de Matiere d'Oeuvre déstinée à la formation des filières de la restauration relevant de l'ISTHT EL HAOUZIA OFPPT /](2026-12-18_CFAZ21-2026_431301.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 18/12/2026 12:00 | 188/FONC/2026/UIT | [Achat de bouteilles d’eau au profit du centre de vie étudiante de l’Université Ibn Tofail de Kénitra.](2026-12-18_188-FONC-2026-UIT_431561.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
@@ -22,10 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 59/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-21_59-2026_431957.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 
-## Clôturés (62)
+## Clôturés (64)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 17:00 | QF04-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-17_QF04-2026_421339.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 17/12/2026 16:10 | 27/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR ACCUEIL DE DIVERS INVITES DANS LA PROVINCE.](2026-12-17_27-2026-BG_431421.md) | GOUVERNEUR DE LA PROVINCE DE DRIOUECH | DRIOUCH |
 | 17/12/2026 15:30 | 37CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-17_37CFP-2026_431195.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 15:00 | 06MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-17_06MOPLLOUDAYA-BF-2026_431093.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 17/12/2026 12:30 | 20/2026 | [Achat des produits alimentaires pour organisation des réceptions au profit des invités du Conseil de la Province de Bens](2026-12-17_20-2026_431085.md) | Province de BENSLIMANE | BENSLIMANE |

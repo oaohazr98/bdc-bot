@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 23/2026 | [Entretien du logiciel *ASSIRAH Version 3.5* pour la gestion des données des bureaux D’état civil central de la commune d](2026-12-21_23-2026_432506.md) | Commune rurale de BNI SNOUS | TAOUNATE |
 | 21/12/2026 11:00 | 29/2026 | [CONCEPTION, DEVELOPPEMENT, HEBERGEMENT ET MISE EN LIGNE DU PORTAIL WEB OFFICIEL DE LA COMMUNE DE TASSOULTANTE.](2026-12-21_29-2026_432065.md) | Commune TASSOULTANTE | MAROC, MARRAKECH |
 | 21/12/2026 12:00 | 37/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-21_37-2026_431409.md) | Commune urbaine de MEKNES | MEKNES |
+| 23/12/2026 12:00 | BC40/2026/ABHBC | [Mise à niveau technique et corrections du site web de l'ABHBC développé sous Drupal.](2026-12-23_BC40-2026-ABHBC_432655.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
 
 ## Clôturés (7)
 

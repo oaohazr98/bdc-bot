@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 12:00 | CONS64/2026 | [Travaux de réalisation des installations électriques, d'alimentation et de distribution basse tension, ainsi que du rése](2026-12-22_CONS64-2026_431435.md) | CAISSE NATIONALE DE SECURITE SOCIALE | IFRANE |
+| 24/12/2026 10:00 | AMG26-031 | [Fourniture et main d'œuvre pour les travaux d'installation des équipements solaires pour l'alimentation en électricité d](2026-12-24_AMG26-031_432760.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
 ## Clôturés (10)
 

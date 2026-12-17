@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | 78/FONC/2026/ESEFK | [Achat de billet d'avion pour deux personnes parcours Laâyoune → Casablanca → Laâyoune.](2026-12-18_78-FONC-2026-ESEFK_432054.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
 | 18/12/2026 15:00 | 16-12/2026 | [Achat de billet d’avion](2026-12-18_16-12-2026_431946.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 19/12/2026 14:05 | 18-12/2026 | [Achat de billets d’avion et de billets de train](2026-12-19_18-12-2026_432636.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 21/12/2026 09:00 | 29/2026 | [Achat de Billet d'avion Aller-Retour TANGER-BERLIN-TANGER.](2026-12-21_29-2026_431201.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | LARACHE |
 | 21/12/2026 09:30 | 54/2026/CRRAM | [Achat de billet d’avion (ClimGenOlive)](2026-12-21_54-2026-CRRAM_430914.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 
 ## Clôturés (23)

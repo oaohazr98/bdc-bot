@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 51/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-21_51-2026_432418.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 21/12/2026 12:00 | 68/2026 | [ACQUISITION DES LAMPES POUR ÉCLAIRAGE DES RUES ET CENTRE ANBAJ ET DOUAR OULAD ALI ET PERIPHERIES.](2026-12-21_68-2026_432523.md) | Commune rurale de BOUANANE | FIGUIG |
 | 21/12/2026 12:00 | 15/2026 | [achat des matériel d'éclairage public](2026-12-21_15-2026_432609.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
+| 21/12/2026 12:00 | 89/2026CUZ | [ACHAT DE MATERIEL D'ENTRETIEN.(eclairage public)](2026-12-21_89-2026CUZ_432698.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
+| 21/12/2026 12:00 | 21/2026 | [Achat de matériel d'entretien au profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_21-2026_432649.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
+| 22/12/2026 12:00 | 20/2026 | [Achat de matériel d'entretien](2026-12-22_20-2026_432749.md) | Commune ICHAMRAREN | CHICHAOUA |
 
 ## Clôturés (74)
 
