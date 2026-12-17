@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:30 | 30/2026 | [Fournitures pour matériel technique et informatique](2026-12-21_30-2026_432903.md) | Commune rurale de BRACHOUA | KHEMISSET |
 | 21/12/2026 12:00 | 20/2026 | [Fournitures pour matériel technique et informatiques](2026-12-21_20-2026_432267.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 21/12/2026 12:00 | OFPT/DRFM/ISTA-MISSOUR/N06/2026 | [Achat de fournitures scolaires et de matériel d’enseignement destinés à la formation sur les modules de la culture numér](2026-12-21_OFPT-DRFM-ISTA-MISSOUR-N06-2026_432572.md) | OFPPT - INSTITUT SPECIALISE DE TECHNOLOGIE APPLIQUEE MISSOUR | BOULEMANE |
+| 21/12/2026 12:00 | 18/BC/2026 | [Achat de fournitures pour le matériel informatique du Conseil Provincial d'Al-Hoceima](2026-12-21_18-BC-2026_432887.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 22/12/2026 10:00 | 15/2026 | [Achat de Fourniture pour matériels informatiques](2026-12-22_15-2026_432675.md) | Commune urbaine de OUISLANE | MAROC, MEKNES |
 
 ## Clôturés (201)

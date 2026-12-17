@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 50/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_50-FMD-2026_432041.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 49/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_49-FMD-2026_432038.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 51/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_51-FMD-2026_432190.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 21/12/2026 12:00 | 42/2026 | [Etablissement de l’état des lieux pour le compte de la Commune de Berrechid a la bibliothèque municipale Hay hassani.](2026-12-21_42-2026_432858.md) | Commune urbaine de BERRECHID | BERRECHID |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 21/12/2026 16:20 | 52/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_52-FMD-2026_432202.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |

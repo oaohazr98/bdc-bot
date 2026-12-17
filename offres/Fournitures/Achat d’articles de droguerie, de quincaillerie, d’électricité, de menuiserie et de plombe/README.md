@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (79)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -77,9 +77,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | CMC-FM53/2026 | [Achat de matière d’œuvre et de petit outillage destinés à la formation pour la CMC Fès-Meknès](2026-12-21_CMC-FM53-2026_432352.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 21/12/2026 10:00 | AV-46-ESTS-2026 | [Achat d’articles de plomberie](2026-12-21_AV-46-ESTS-2026_431705.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 21/12/2026 10:00 | AV-44-ESTS-2026 | [Achat de fournitures électriques](2026-12-21_AV-44-ESTS-2026_431678.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 21/12/2026 10:00 | 36/2026/OFPPT/DRBK | [Achat de matière d’œuvre pour la formation en génie climatique pour le Complexe de Formation Professionnel Béni Mellal 1](2026-12-21_36-2026-OFPPT-DRBK_432852.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 11:00 | 25/2026 | [Acquisition des crosses d’éclairage public avec luminaire et ampoule LED](2026-12-21_25-2026_432645.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
 | 21/12/2026 11:30 | 27/2026 | [Achat de peinture pour la commune de Tainaste-province de Taza.](2026-12-21_27-2026_431025.md) | COMMUNE TAINASTE | TAZA |
 | 21/12/2026 12:00 | 77/2026 | [Achat de petit matériel électrique](2026-12-21_77-2026_429881.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
+| 21/12/2026 12:00 | 94-BC-ENSA-2026 | [achat des rallonges au profit de l’ENSA de Berrechid](2026-12-21_94-BC-ENSA-2026_432782.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 21/12/2026 14:00 | 50/2026 | [ACHAT DE LA MATIERE D'OEUVRE "QUINCAILLERIE" AU PROFIT DE CFPL GUERCIF](2026-12-21_50-2026_432441.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 14:00 | 48/2026 | [ACHAT DE LA MATIERE D'OEUVRE "ELECTRICITE DE BATIMENT" AU PROFIT DE CFPL TAOURIRT](2026-12-21_48-2026_432379.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 22/12/2026 12:00 | 19/ON/2026 | [Achat de fournitures électrique pour entretien du réseau d'éclairage publique a la commune ouneine gestion 2026.](2026-12-22_19-ON-2026_432419.md) | C.T. de OUNEINE | MAROC, TAROUDANNT |

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 21:00 | 16/2026 | [TRAVAUX DE REALISATION DES FORAGES D EXPLOITATION AUX DIVERS DOUARS RELEVANTDE LA COMMUNE DE MGARTO](2026-12-17_16-2026_431542.md) | Commune de M'GARTO | SETTAT |
 | 18/12/2026 10:00 | 59/2026 | [Modification de réseaux basse tension du bd Zrektouni tranche 2 /CT Khénifra](2026-12-18_59-2026_431040.md) | Commune urbaine de KHENIFRA | KHENIFRA |
 | 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |
 | 18/12/2026 12:00 | 56GH2026 | [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_56GH2026_431569.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
@@ -24,10 +23,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 
-## Clôturés (27)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 17/12/2026 21:00 | 16/2026 | [TRAVAUX DE REALISATION DES FORAGES D EXPLOITATION AUX DIVERS DOUARS RELEVANTDE LA COMMUNE DE MGARTO](2026-12-17_16-2026_431542.md) | Commune de M'GARTO | SETTAT |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |
 | 17/12/2026 12:00 | 26/2026 | [Adduction l’eau potable au DOUAR OULAD SALEM DHAR au profit De La Commune AIN LEGDAH.](2026-12-17_26-2026_430946.md) | Commune rurale de AIN LEGDAH | TAOUNATE |

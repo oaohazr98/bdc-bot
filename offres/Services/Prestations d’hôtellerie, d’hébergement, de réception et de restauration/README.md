@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (71)
+## ⏳ En cours (72)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -71,6 +71,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 02/2026/BP | [Frais de réception et restauration au profit du conseil provincial de Safi à la commune de Safi, province de Safi, régio](2026-12-21_02-2026-BP_432442.md) | Province de SAFI | SAFI |
 | 21/12/2026 12:00 | 35/2026 | [Prestations de restauration (Réceptions, fêtes, réunions, séances du conseil communal, cérémonies, etc.) à la commune de](2026-12-21_35-2026_432405.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 21/12/2026 12:00 | 26/2026 | [Frais de Restauration et de Réception à l’occasion des Réunion des Membre Communal et des Commission communal et provinc](2026-12-21_26-2026_432860.md) | Commune SIDI KAOUKI | ESSAOUIRA |
+| 21/12/2026 12:00 | 21/BC/2026 | [Prestation de réception à l’occasion de l’organisation du 1er congrès provincial concernant le transport scolaire à la P](2026-12-21_21-BC-2026_432893.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |

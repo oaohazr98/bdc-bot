@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 10:00 | 19/2026 | [ACHAT DE FOURNITURE GAINE TPC ROUGE AU PROFILE DE LA COMMUNE H’SSYIA](2026-12-21_19-2026_432884.md) | Commune rurale de H'SSYIA | TINGHIR |
 
 ## Clôturés (5)
 

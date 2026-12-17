@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (94)
+## ⏳ En cours (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -67,6 +67,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 120/2026 | [l’achat des toners des imprimantes au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_120-2026_432367.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 09:00 | 001/2026 | [Achats de fournitures de bureau de reprographie, informatique et audio-visuelles.](2026-12-21_001-2026_432359.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 483/ENA/2026 | [Achat des Coffrets, Blocs Notes et Notebook pour l’ENA de Meknès](2026-12-21_483-ENA-2026_432075.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 21/12/2026 09:00 | consultation01/2026 | [Achat de Papier au profit de la faculté des langues, lettres et des arts d'Errachidia](2026-12-21_consultation01-2026_432844.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 10:00 | 25/2026/AUST | [Achat de fourniture de bureau au profit de l’Agence Urbaine de Skhirate-Témara.](2026-12-21_25-2026-AUST_431606.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
 | 21/12/2026 10:00 | 684/2026 | [FOURNITURES DE BUREAU, PRODUITS D'IMPRESSION, PAPETERIE ET IMPRIMES](2026-12-21_684-2026_397912.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 21/12/2026 10:00 | 24/2026 | [Achat de matière d'œuvre petit outillage et didactique "fourniture de bureau" pour les établissements relevant d'OFPPT /](2026-12-21_24-2026_431967.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL JADIDA | EL JADIDA |

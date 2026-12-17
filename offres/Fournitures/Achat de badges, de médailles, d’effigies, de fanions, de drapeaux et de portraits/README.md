@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 115/2026 | [Achat de drapeaux](2026-12-18_115-2026_431939.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 52/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-18_52-2026_431142.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 19/12/2026 12:00 | AVISN47/2026 | [achat de portrait de pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN47-2026_431849.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 19/12/2026 22:00 | 38/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-19_38-2026_432885.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 21/12/2026 08:00 | 71/FNC/2026 | [Achat des Drapeaux Nationaux](2026-12-21_71-FNC-2026_432560.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 21/12/2026 09:30 | 150/FNC/2026 | [Achat de trophées](2026-12-21_150-FNC-2026_432702.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |

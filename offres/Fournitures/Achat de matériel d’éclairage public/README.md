@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 10:00 | 45/2026 | [ACHAT DE PETIT MATERIEL ELECTRIC](2026-12-19_45-2026_432288.md) | Commune BNI OUAL | SIDI KACEM |
 | 21/12/2026 09:00 | 38/2026/CTA | [ACHAT DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC DE LA COMMUNE](2026-12-21_38-2026-CTA_432022.md) | Commune AOUGUENZ | CHTOUKA-AIT BAHA |
 | 21/12/2026 09:00 | 41/2026 | [Acquisition de matériel et de fournitures électriques destinés à l’entretien et à l’équipement du réseau d’éclairage pub](2026-12-21_41-2026_431943.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
+| 21/12/2026 09:00 | 17/2026 | [Achat de matériel d’entretien de l’éclairage public au profit la Commune Tnine Aday](2026-12-21_17-2026_432883.md) | Collectivité territoriale de TNINE ADAY | TIZNIT |
 | 21/12/2026 10:00 | 39/2026 | [achat matériel d’entretien pour l’éclairage public](2026-12-21_39-2026_431295.md) | Commune MOUL EL BERGUI | SAFI |
 | 21/12/2026 11:00 | 45-2026 | [Achat de matériels d’entretien éclairage public](2026-12-21_45-2026_431925.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 28/2026 | [Achat de matériel d’entretien d’éclairage public au profit de la commune de Tainaste-prvince de Taza.](2026-12-21_28-2026_432449.md) | COMMUNE TAINASTE | TAZA |

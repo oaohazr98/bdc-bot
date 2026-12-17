@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:30 | 28/2026 | [ACHAT de PRODUITS PHARMACEUTIQUES NON MEDICAMENTEAUX A LA COMMUNE HARHOURA PERFECTURE DE SKHIRAT TEMARA.](2026-12-21_28-2026_432208.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 21/12/2026 11:00 | 14/2026 | [Achat d’habillement pour les agents de l’arrondissement El Youssoufia, Y ayant droit](2026-12-21_14-2026_431913.md) | Arrondissement de EL YOUSSOUFIA | RABAT |
 | 21/12/2026 12:00 | 19/2026 | [Achat d’habillement pour le compte des Archives du Maroc](2026-12-21_19-2026_432225.md) | ARCHIVES DU MAROC | RABAT |
+| 21/12/2026 12:00 | 25/BC/2026 | [Achat de vêtements professionnels destinés aux femmes de ménage et aux agents de sécurité relevant de la Province d’Al-H](2026-12-21_25-BC-2026_432908.md) | Province de AL HOCEIMA | AL HOCEIMA |
 
 ## Clôturés (95)
 
