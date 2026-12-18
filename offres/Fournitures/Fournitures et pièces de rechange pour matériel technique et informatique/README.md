@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 37/2026 | [Achat de disque dur externe portable pour le compte de l'Arrondissement Yacoub EL Mansour](2026-12-21_37-2026_433156.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
 | 21/12/2026 09:00 | 85/12/FNC/2026 | [Achat de fournitures informatiques](2026-12-21_85-12-FNC-2026_432825.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 09:00 | 84/12/FNC/2026 | [Achat de fournitures informatiques](2026-12-21_84-12-FNC-2026_432810.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 21/12/2026 09:00 | 020/FLLAS/2026 | [Achat de fourniture informatique au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-21_020-FLLAS-2026_433660.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 21/12/2026 10:00 | 18/2026 | [Achat de toners d’imprimantes pour les services de la Commune](2026-12-21_18-2026_431804.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 668/2026 | [ACHAT DE FOURNITURE INFORMATIQUE DEPARTEMENTS](2026-12-21_668-2026_382487.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 21/12/2026 10:00 | 5/12/FNC/2026 | [Achat fournitures de bureau au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-21_5-12-FNC-2026_432366.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |

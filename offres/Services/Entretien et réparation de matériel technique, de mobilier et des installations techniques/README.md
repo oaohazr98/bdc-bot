@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 16:30 | 17/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga](2026-12-21_17-2026_433161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 22/12/2026 09:00 | 51-2026 | [Remise en étatet Réparation de 4 échographes de l'HOPITAL LALLA MARIEM relavant de district sanitaire hôpital Lalla Meri](2026-12-22_51-2026_433448.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 28/BI/2026/MRK | [entretien et réparation du matériel et installations techniques pour le Centre Régional de la Recherche Agronomique (CRR](2026-12-22_28-BI-2026-MRK_433553.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 11:00 | BCHSR/63/2026 | [Entretien et réparation des caméras de surveillance, l'éclairage de l'Hôpital des spécialités, pour une durée d'exécutio](2026-12-22_BCHSR-63-2026_431863.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |

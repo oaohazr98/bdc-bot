@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 20/12/2026 14:00 | 14/2026 | [Achat de la Matière d'œuvre (Recharge de bouteille d’oxygène, Acétylène, Argon + CO2) pour CFP Khouribga](2026-12-20_14-2026_432851.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 21/12/2026 10:00 | 04/2026 | [Achat de carburants.](2026-12-21_04-2026_432682.md) | Commune rurale de ANERGUI | MAROC |
 | 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
+| 21/12/2026 12:00 | 18/2026 | [Achat de carburant nécessaires au fonctionnement de tout le matériel, véhicules, engins et porte-engins pour le chantier](2026-12-21_18-2026_433668.md) | Province de ES-SEMARA | ES-SEMARA |
 | 21/12/2026 12:30 | 07/2026 | [ACHAT DE CARBURANT ET LUBRIFIANT AU PROFIT GROUPEMENT C.T AL WAHA](2026-12-21_07-2026_433181.md) | GROUPEMENTS DES COLLECTIVITES TERRITORIALES AL WAHA | TINGHIR |
 | 21/12/2026 16:00 | 21/2026 | [Achat du carburant pour les petits matériels du service des espaces verts et du BCH de la commune de Bouznika .](2026-12-21_21-2026_433443.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
 | 22/12/2026 08:30 | 39/2026 | [Achat de carburants et lubrifiants](2026-12-22_39-2026_433686.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |

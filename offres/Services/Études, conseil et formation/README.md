@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 21:37 | 36/BP/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION D'UN OUVRAGE HYDRAULIQUE AU DOUAR TAZARINE A LA C.T ASSAKI PROVINCE DE TAROUDANT.](2026-12-18_36-BP-2026_432273.md) | Province de TAROUDANT | TAROUDANNT |
 | 19/12/2026 12:00 | 34/2026 | [Etude Technique pour l'ouverture , l'aménagement et la construction des voies d'aménagement n°: 05 , 09 , 10 , 11 , 12 ,](2026-12-19_34-2026_432300.md) | Commune rurale Sidi Abed | EL JADIDA |
 | 19/12/2026 12:00 | 15/2026 | ❌ [Réalisation d'une étude de faisabilité technique et économique relative au projet de collecte, traitement et valorisatio](2026-12-19_15-2026_432301.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 19/12/2026 14:30 | 10/2026 | [ETUDES TECHNIQUES RELATIVES AUX TRAVAUX D'AMENAGEMENT DES PISTES A LA COMMUNE SOUK KDIM, POUR UNE LONGUEUR DE 9.3 Km](2026-12-19_10-2026_432640.md) | Commune rurale de SOUK KDIM | TETOUAN |
@@ -35,6 +34,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | ACH26-0042 | [Demande de devis pour l’étude et le suivi des travaux d’aménagement paysager de l’extension de la place Dar El Barrad, A](2026-12-21_ACH26-0042_432827.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 21/12/2026 12:00 | 69/2026/CM | [SUIVI ET CONTROLE DES TRAVAUX DE RENOUVELLEMENT DU RESEAU D’ECLAIRAGE PUBLIC - DU BOULEVARD HASSAN II – A LA COMMUNE DE ](2026-12-21_69-2026-CM_432953.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 21/12/2026 12:00 | 49/2026 | [ETUDE TECHNIQUE DES PISTES](2026-12-21_49-2026_432955.md) | Commune BNI OUAL | SIDI KACEM |
+| 21/12/2026 12:00 | 67/ONSSA/DR-RSK/2026 | [Étude de diagnostic de l’état des bâtiments administratifs, étude technique de l’installation de deux chambres froides, ](2026-12-21_67-ONSSA-DR-RSK-2026_433585.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 21/12/2026 12:10 | 37/2026 | [Etudes techniques et suivi des travaux d’aménagement de neuf établissements primaires pionnières relevant de la directio](2026-12-21_37-2026_433195.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
 | 21/12/2026 12:15 | 38/2026 | [Etudes techniques et suivi des travaux d’aménagement de quatorze établissements primaires (écoles satellites) pionnières](2026-12-21_38-2026_433200.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
 | 21/12/2026 12:20 | 39/2026 | [Etudes techniques et suivi des travaux d’aménagement de trois lycées collégiales pionnières relevant de la direction pro](2026-12-21_39-2026_433202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
@@ -87,10 +87,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (200)
+## Clôturés (201)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 21:37 | 36/BP/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION D'UN OUVRAGE HYDRAULIQUE AU DOUAR TAZARINE A LA C.T ASSAKI PROVINCE DE TAROUDANT.](2026-12-18_36-BP-2026_432273.md) | Province de TAROUDANT | TAROUDANNT |
 | 18/12/2026 18:30 | 33/2026 | [Etude Technique pour la construction d’un mur de cloture à l’école sidi Baghdadi commune M’ramer.](2026-12-18_33-2026_432248.md) | Commune M'RAMER | ESSAOUIRA |
 | 18/12/2026 16:30 | 39/2026/CT.S | [Étude technique de l'alimentation en eau potable de douar Oued el-aaraar à la commune de SAKA, P/GUERCIF](2026-12-18_39-2026-CT-S_432163.md) | Commune rurale de SAKA | GUERCIF |
 | 18/12/2026 16:15 | 128/2026 | [Organisation et animation d’une formation sur la gestion du matériel biomédical et les bonnes pratiques visant à prolong](2026-12-18_128-2026_432107.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
@@ -190,4 +191,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 20/2026 | [ETUDE D’AMENAGEMENT DE DEUX PISTES A LA CT AYIR PROVINCE DE SAFI REGION DE MARRAKECH SAFI - PISTE DOUAR TAOURIRTE SUR 10](2026-12-16_20-2026_429094.md) | Commune AYIR | SAFI |
 | 15/12/2026 23:52 | 67/2026 | [ETUDE TRAVAUX AMENAGEMENT ESPACE VERT](2026-12-15_67-2026_429826.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 15/12/2026 23:00 | 29/2026 | [Elaboration et actualisation des études techniques de (construction -dallage)des rues des quartiers cités à la commune T](2026-12-15_29-2026_429797.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
-| 15/12/2026 14:00 | 61/2026 | [• optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_61-2026_429649.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |

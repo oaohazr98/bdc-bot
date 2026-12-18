@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | R3/BCHSR/15/2026 | [Achat d'instrumentation médico-technique](2026-12-21_R3-BCHSR-15-2026_426901.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 21/12/2026 12:00 | 200/AE/2026 | [Acquisition d’un distributeur en boîtes de petri automatisé](2026-12-21_200-AE-2026_433115.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 21/12/2026 12:00 | 198/AE/2026 | [Acquisition d'une centrifugeuse de paillasse réfrigérée 15 000 RPM](2026-12-21_198-AE-2026_433100.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 22/12/2026 12:00 | 53/2026 | [Achat de matières d’œuvre et fournitures d’instruments médicotechniques.](2026-12-22_53-2026_433038.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 22/12/2026 15:00 | 80/2026/SAD/GSTTTA | [L’Achat des instruments pour le service Chirurgie Pédiatrique Traumatologie-Orthopédie pour l’Hôpital Universitaire Mère](2026-12-22_80-2026-SAD-GSTTTA_432241.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 23/12/2026 11:00 | BCHSR/64/2026 | [Achat d'instrumentation médico-technique.](2026-12-23_BCHSR-64-2026_431897.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 

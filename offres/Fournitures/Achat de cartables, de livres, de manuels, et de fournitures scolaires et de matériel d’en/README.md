@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 03/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-21_03-12-INV-2026_433104.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 68FC/2026 | [Achat de matériel d'enseignement](2026-12-21_68FC-2026_433380.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 21/12/2026 10:00 | 67FC/2026 | [Achat de matériel d'enseignement](2026-12-21_67FC-2026_433371.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 21/12/2026 10:00 | 86/I2S/2026 | [Achat d’ouvrages pour l’Institut des Sciences du Sport Settat.](2026-12-21_86-I2S-2026_433276.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |

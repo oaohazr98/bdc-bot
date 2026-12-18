@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 20/12/2026 17:00 | 48/2026/CUK1 | [prestations de restauration légère et de réception destinées à accompagner les manifestations culturelles et sportives o](2026-12-20_48-2026-CUK1_433584.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 21/12/2026 09:00 | 128/2026 | [Organisation de manifestations culturelles et sportives](2026-12-21_128-2026_433244.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 21/12/2026 12:00 | 24/BC/2026 | [Prestation d’animation, de sonorisation, d’audiovisuel et d’accueil à l’occasion de l’organisation du 1er Congrès provin](2026-12-21_24-BC-2026_432904.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 12:00 | 65/2026 | [FRAIS D'ANIMATION ARTISTIQUE ET CULTURELLE A L’OCCASION DE LA CÉLÉBRATION DE ANNELÉE AMAZIGH 2977 A LA COMMUNE D’AIT BAH](2026-12-21_65-2026_432535.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 21/12/2026 14:00 | Consultation143-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-21_Consultation143-2026ENSAM_432173.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 22/12/2026 12:00 | 48/2026/FLSHO | [Frais d'organisation des colloques scientifiques](2026-12-22_48-2026-FLSHO_433205.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 23/12/2026 13:00 | 40/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_40-2026_432671.md) | COMMUNE MAJJATE | MEKNES |

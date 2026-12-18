@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 14/2026/CAAT | [Achat de produits désinfectants au profit de la commune Ain Attig.](2026-12-21_14-2026-CAAT_432644.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 051/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-21_051-2026_432837.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 87/2026 | [Achat des sacs de prélèvement pour les besoins des formations sanitaires relevant du District Sanitaire Al-Hoceima.](2026-12-21_87-2026_432478.md) | ESPACE - DISTRICT SANITAIRE AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 12:00 | 57/2026 | [Achat d’oxygène médical](2026-12-21_57-2026_433560.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |
 | 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 

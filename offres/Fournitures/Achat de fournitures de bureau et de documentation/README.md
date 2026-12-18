@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (83)
+## ⏳ En cours (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -64,6 +64,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 28/2026 | [Achat de fourniture de bureau](2026-12-21_28-2026_432454.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 21/12/2026 12:00 | 14/2026 | [ACHAT DE FOURNITURES DE BUREAU ET DE PAPETERIE POUR LE COMPTE DE LA COMMUNE LAMHARZA ESSAHEL.](2026-12-21_14-2026_432446.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
 | 21/12/2026 12:00 | 46/2026 | [Achat de fourniture de bureau](2026-12-21_46-2026_433075.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 21/12/2026 12:00 | 55/26 | [Achat de fournitures de bureaux](2026-12-21_55-26_433655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 21/12/2026 12:00 | 48/2026 | [Achat de fournitures de bureau au profit de l’École Nationale Supérieure d’Arts et Métiers de Casablanca](2026-12-21_48-2026_433537.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
+| 21/12/2026 12:00 | 20/BC/2026 | [Achat de fournitures de bureau au profit du Conseil Provincial d'Al Hoceima](2026-12-21_20-BC-2026_432913.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 12:05 | 36/2026 | [Acquisition des outils pour le projet pédagogique selon le niveau approprié TARL relevant de la Direction Provinciale de](2026-12-21_36-2026_433189.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
 | 21/12/2026 13:30 | 13/2026 | [Achat de fourniture de bureau , papeterie et imprimés](2026-12-21_13-2026_433601.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 14:00 | 51/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL GUERCIF](2026-12-21_51-2026_432448.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
@@ -84,10 +87,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | BCINOGST/26/2026 | [Achat de cachet.](2026-12-22_BCINOGST-26-2026_433295.md) | GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH | RABAT |
 | 22/12/2026 11:30 | 04/12/FNC/2026 | [Achat de Ramette de Papier.](2026-12-22_04-12-FNC-2026_433044.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | BC41/2026/ABHBC | [Achat de fournitures pour le matériel informatique pour l’Agence du Bassin Hydraulique du Bouregreg et de la Chaouia.](2026-12-22_BC41-2026-ABHBC_432662.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
+| 22/12/2026 12:00 | 12/2026 | [Achat de fourniture de bureau pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_12-2026_433634.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 22/12/2026 13:00 | 72/FMPM/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_72-FMPM-2026_432738.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 14:00 | 72/CF/2026 | [Acquisition de fournitures de bureau pour la Faculté des Sciences de l'Éducation – Rabat](2026-12-22_72-CF-2026_433009.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 23/12/2026 10:00 | BCHREY/13/2026 | [ACHAT DE CACHETS DESTINÉS À L’HÔPITAL DE RHUMATOLOGIE EL AYACHI, RELEVANT DE GST-RSK](2026-12-23_BCHREY-13-2026_433192.md) | HOPITAL AL AYACHI | SALE |
 | 23/12/2026 10:00 | 22-FCA-2026 | [Achat de fournitures de bureau](2026-12-23_22-FCA-2026_433523.md) | Fédération des Chambres d'Artisanat | RABAT |
+| 23/12/2026 11:00 | 15/12/PUCD/2026 | [Achat d’agenda au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-23_15-12-PUCD-2026_433669.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 23/12/2026 23:00 | DSS/1/2026 | [Achat de fournitures de bureau et produits d'impression destinés aux différentes formations sanitaires relevant du Distr](2026-12-23_DSS-1-2026_431972.md) | DISTRICT SANITAIRE SALE | SALE |
 
 ## Clôturés (416)

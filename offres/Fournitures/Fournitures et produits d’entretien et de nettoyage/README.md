@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 108/FSTE-2026 | [Entretien et réparation des bâtiments administratifs, au profit de : Département de Sciences de l'ingénieur de la FST Er](2026-12-21_108-FSTE-2026_433249.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 118/2026/DRANEF-MS | [Achat de détergent et produit de nettoyage au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts ](2026-12-21_118-2026-DRANEF-MS_433326.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
 | 21/12/2026 12:00 | 47/2026 | [Achat de produits d’entretien ménager](2026-12-21_47-2026_433246.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 21/12/2026 12:00 | 26/RABAT/2026 | [Achat de produits d'entretien pour la direction Régionale de l'Entraide Nationale à RABAT](2026-12-21_26-RABAT-2026_433309.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 22/12/2026 10:00 | 33/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-22_33-2026_432571.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 22/12/2026 11:00 | 61/2026 | [Achat de matières et fournitures d’hygiène et de santé pour les lycées qualifiant relevant de la direction provinciale d](2026-12-22_61-2026_433322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 23/12/2026 10:00 | BC55/2026/91100 | [Achat de fournitures d’entretien pour la Direction Régionale de la CNSS Rabat Salé et les agences qui lui sont rattachée](2026-12-23_BC55-2026-91100_433463.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |

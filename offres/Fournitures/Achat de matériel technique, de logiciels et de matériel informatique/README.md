@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (194)
+## ⏳ En cours (195)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -146,6 +146,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | 72/ONSSA/DRFM/2026 | [Achat des imprimantes au profit de la direction régionale de l’ONSSA Fès-Meknès.](2026-12-21_72-ONSSA-DRFM-2026_433307.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 21/12/2026 14:00 | 93/DPB/2026 | [ACQUISITION D'UN ÉCRAN INTERACTIF TACTILE POUR SALLE DE RÉUNION AU PROFIT DE LA DIRECTION PROVINCIALE DE BOULEMANE.](2026-12-21_93-DPB-2026_433667.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 21/12/2026 14:00 | 33/2026/Y | [ACHAT DE MATÉRIELS TECHNIQUES (ÉLECTRIQUE - MENUISERIE ALUMINIUM ET COIFFURE) POUR ÉQUIPER LE CENTRE DE LA DEUXIÈME CHAN](2026-12-21_33-2026-Y_433296.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
+| 21/12/2026 14:00 | 14/2026 | [Achat de fourniture de pour matériel technique et informatique](2026-12-21_14-2026_433617.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 15:00 | 42/2026 | ❌ [la fourniture, la livraison et la mise en service de tablettes professionnelles destinées aux besoins de l’Office des Ch](2026-12-21_42-2026_431341.md) | OFFICE DES CHANGES | RABAT |
 | 21/12/2026 15:00 | 43/2026 | [la fourniture, la livraison et la mise en service de tablettes professionnelles destinées aux besoins de l’Office des Ch](2026-12-21_43-2026_431468.md) | OFFICE DES CHANGES | RABAT |
 | 21/12/2026 15:00 | 44/2026 | [la fourniture, la livraison et la mise en service de tablettes professionnelles destinées aux besoins de l’Office des Ch](2026-12-21_44-2026_432169.md) | OFFICE DES CHANGES | RABAT |

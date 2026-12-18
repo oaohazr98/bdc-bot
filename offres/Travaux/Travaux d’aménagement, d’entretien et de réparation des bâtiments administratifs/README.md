@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (101)
+## ⏳ En cours (105)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -64,6 +64,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 15/2026 | [FOURNITURE ET POSE DE PANNEAUX SIGNALETIQUES AU SEIN DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES A FES. NB: L’en](2026-12-21_15-2026_433048.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 | 21/12/2026 12:00 | 30/2026 | [TRAVAUX D'AMENAGEMENT ET MAINTENANCE DU SIEGE COMMUNE EL OUED RELEVANT DE LA PROVINCE DE TETOUAN.](2026-12-21_30-2026_433633.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
 | 21/12/2026 12:00 | 17/DR-CASABLANCA/2026 | [TRAVAUX D’AMENAGEMENT DU SIEGE DE LA DIRECTION PREFECTORALE DE L'ENTRAIDE NATIONALE A AIN CHOCK RELEVANT DE LA DIRECTION](2026-12-21_17-DR-CASABLANCA-2026_433619.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
+| 21/12/2026 12:00 | 12/2026 | [Travaux de couverture de deux (2) abris de la buvette de la Faculté de l'Economie et de Gestion de Fès (charpente métall](2026-12-21_12-2026_433681.md) | FACULTE D'ECONOMIE ET DE GESTION-FES | FES |
+| 21/12/2026 12:00 | 27/2026 | [Travaux d’aménagement de l’annexe du Centre Régional des Métiers de l’Education et de la Formation à Khouribga.](2026-12-21_27-2026_433661.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | KHOURIBGA |
 | 21/12/2026 13:00 | 40/2026 | [TRAVAUX D'AMENAGEMENT DU LYCEE QUALIFIANT ABAID ZOHRI RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON.](2026-12-21_40-2026_431773.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 13:00 | 12/2026 | [Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au siège de la Commune](2026-12-21_12-2026_432311.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 14:45 | 74/ONSSA/DRFM/2026 | [Travaux d’aménagement du mur de clôture de siège de service du contrôle et de la protection des végétaux de Taza relevan](2026-12-21_74-ONSSA-DRFM-2026_433512.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TAZA |
@@ -77,6 +79,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:10 | 47/2026 | [TRAVAUX D' ASSAINISSEMENT DE L'ECOLE GHDIR DAFLA A LA PROVINCE FAHS ANJRA](2026-12-21_47-2026_432733.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 21/12/2026 16:00 | 13/2026/SDR-CSD | [TRAVAUX DE REPARATION ET DE MAINTENANCE DES PORTES SECTIONNELLES MOTORISEES DES BATIMENTS INDUSTRIELS DU PARC INDUSTRIEL](2026-12-21_13-2026-SDR-CSD_431742.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 22/12/2026 09:00 | 12/SB/2026 | [Travaux de reconstruction de mur de clôture de l'Ecole NAJAH AL AMIR relevant de la direction provinciale de Safi AREF M](2026-12-22_12-SB-2026_433406.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SAFI | SAFI |
+| 22/12/2026 09:00 | 49-2026 | [Fourniture et installation et mise en service d'un système de vidéosurveillance IP – 10 cameras avec audio et vidéo pour](2026-12-22_49-2026_433223.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 12/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS RELEVANT DE LA DRCA TTH (CENTRES DU CONSEIL AGRICOLE MOKRISSATE ET D](2026-12-22_12-FONC-DRCATTH-2026_432024.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | TETOUAN, OUEZZANE |
 | 22/12/2026 10:00 | 1/6/12/FNC/2026 | [Installation d'une couverture de protection au profit de la Faculté de Médecine et de Pharmacie de Guelmim.(Visite des l](2026-12-22_1-6-12-FNC-2026_432459.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 22/12/2026 10:00 | 17/2026/AUBB | [Fourniture, livraison, pose et installation d’équipements et de mobilier de kitchenette, y compris les travaux de finiti](2026-12-22_17-2026-AUBB_432847.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
@@ -92,6 +95,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 70/CF/2026 | [Travaux d'aménagement de la salle de réunion (électricité, câblage informatique, revêtement de sol) et fourniture d'un t](2026-12-22_70-CF-2026_432330.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 22/12/2026 14:00 | 17-2026 | [Travaux d’entretien et de remise en état du sol de l’atelier de fabrication mécanique de l’ISTA Berrechid, relevant du C](2026-12-22_17-2026_433005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
 | 22/12/2026 14:00 | 75/PLTA/BC/26 | [Travaux d’aménagement un locale technique de groupe électrogène au sein de La Prison Locale de Taounate.](2026-12-22_75-PLTA-BC-26_432249.md) | DIRECTEUR DE LA PRISON LOCALE DE TAOUNATE | TAOUNATE |
+| 22/12/2026 14:00 | 29/DR-MARRAKECH/2026 | [Travaux de peinture de Dar Al Mouatin et du siège de la Direction Provinciale de l’Entraide Nationale d’Essaouira.](2026-12-22_29-DR-MARRAKECH-2026_433604.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | ESSAOUIRA |
 | 22/12/2026 15:00 | 43/2026. | [Installation d’ascenseur - 02 nivaux (R+1) pour la nouvelle gare routière](2026-12-22_43-2026_432873.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 22/12/2026 15:30 | 16/2026 | [Travaux d’aménagement du Centre d’Orientation Professionnelle (COP) au sein de l’ITA de Figuig. NB : Une visite des lieu](2026-12-22_16-2026_433437.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BOUARFA | FIGUIG |
 | 23/12/2026 09:00 | 21/2026/SAP/IMM | [Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l](2026-12-23_21-2026-SAP-IMM_432250.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |

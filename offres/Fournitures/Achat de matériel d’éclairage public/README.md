@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 41/2026 | [Acquisition de matériel et de fournitures électriques destinés à l’entretien et à l’équipement du réseau d’éclairage pub](2026-12-21_41-2026_431943.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
 | 21/12/2026 09:00 | 17/2026 | [Achat de matériel d’entretien de l’éclairage public au profit la Commune Tnine Aday](2026-12-21_17-2026_432883.md) | Collectivité territoriale de TNINE ADAY | TIZNIT |
 | 21/12/2026 10:00 | 39/2026 | [achat matériel d’entretien pour l’éclairage public](2026-12-21_39-2026_431295.md) | Commune MOUL EL BERGUI | SAFI |
+| 21/12/2026 10:30 | 09/2026 | [Achat de matériel d’éclairage public](2026-12-21_09-2026_433505.md) | Commune urbaine de AGOURAI | EL-HAJEB |
 | 21/12/2026 11:00 | 45-2026 | [Achat de matériels d’entretien éclairage public](2026-12-21_45-2026_431925.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 28/2026 | [Achat de matériel d’entretien d’éclairage public au profit de la commune de Tainaste-prvince de Taza.](2026-12-21_28-2026_432449.md) | COMMUNE TAINASTE | TAZA |
 | 21/12/2026 11:00 | 51/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-21_51-2026_432418.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |

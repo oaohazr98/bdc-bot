@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (107)
+## ⏳ En cours (111)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 87/12/FNC/2026 | [achat de mobilier de bureau : fourniture et pose de tapis](2026-12-21_87-12-FNC-2026_432832.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 09:00 | 352FSTM/2026 | [Achat de mobilier de bureau](2026-12-21_352FSTM-2026_432522.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 09:00 | 015/2026 | [Achat de matériel de bureau au profit de la Faculté des Sciences Humaines et Sociales de Safi](2026-12-21_015-2026_433659.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
+| 21/12/2026 09:00 | 14/DR-CASABLANCA/2026 | [l’acquisition de matériel de bureau pour la Direction Régionale, les directions provinciales relevant de la Direction Ré](2026-12-21_14-DR-CASABLANCA-2026_433558.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA, BENSLIMANE |
 | 21/12/2026 09:10 | 55-2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE L'AREFSM A TAROUDANT](2026-12-21_55-2026_433178.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 21/12/2026 09:30 | 64/2026 | [Achat et Fourniture des chaises du bureau de l'administration de la commune.](2026-12-21_64-2026_433289.md) | CT TIMAHDITE | MAROC, IFRANE |
 | 21/12/2026 09:30 | 23/2026 | [Achat de deux Photocopieurs multifonctions.](2026-12-21_23-2026_433285.md) | COMMUNE DKHISSA | MEKNES |
@@ -70,6 +71,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 92/DPB/2026 | [L'ACQUISITION DE MATÉRIEL INFORMATIQUE AU PROFIT DES ETABLISSEMENTS SCOLAIRES DE L’EDUCATION NON FORMELLE RELEVANT LA DI](2026-12-21_92-DPB-2026_432966.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 21/12/2026 12:00 | 111/2026/81000 | [Achat des Fauteuil d’accueil individuel au profit de la Polyclinique CNSS Hay Hassani.](2026-12-21_111-2026-81000_433400.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 21/12/2026 12:00 | 48/2026 | [Achat de Photocopieur](2026-12-21_48-2026_433325.md) | Commune rurale de TOUALET | SETTAT |
+| 21/12/2026 12:00 | 16/DR-OUJDA/2026 | [Achat du Matériel de bureau pour la Direction Régionale de l’Entraide Nationale de la Région de l’Oriental et la Directi](2026-12-21_16-DR-OUJDA-2026_433664.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD, NADOR |
 | 21/12/2026 12:30 | 26/2026 | [ACHAT DES COFFRES FORTS BLINDES](2026-12-21_26-2026_432963.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
 | 21/12/2026 13:00 | 43/2026/cl | [Achat de mobilier de bureau](2026-12-21_43-2026-cl_432013.md) | Commune urbaine de LARACHE | LARACHE |
 | 21/12/2026 13:45 | 20/DR-MARRAKECH/2026 | [Acquisition de matériel de bureau au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech-Saf](2026-12-21_20-DR-MARRAKECH-2026_433486.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
@@ -99,6 +101,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 03/GCT-CS/2026 | [Achat de mobilier de bureau](2026-12-22_03-GCT-CS-2026_432068.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
 | 22/12/2026 12:00 | 82/FSR/2026 | [Achat de matériel et mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_82-FSR-2026_433454.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 22/12/2026 12:00 | 25/ENCGM/2026 | [Achat de coffres-forts et d'armoires à clés pour l'ENCG de Marrakech](2026-12-22_25-ENCGM-2026_433419.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 22/12/2026 12:00 | 59/26 | [achat de matériels et de mobilier de bureau](2026-12-22_59-26_433680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 22/12/2026 12:00 | 58/26 | [achat de matériels et de mobiliers de bureaux](2026-12-22_58-26_433676.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 13:30 | 19/DR-ERRACHIDIA/2026 | [l’Acquisition de Mobilier de Bureau destiné à la Direction Régionale de l’Entraide Nationale Draa-Tafilalet et La Direct](2026-12-22_19-DR-ERRACHIDIA-2026_433012.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA, OUARZAZATE |
 | 22/12/2026 14:00 | 54/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_54-2026_431362.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 14:00 | 20/DR-ERRACHIDIA/2026 | [L’acquisition du Mobilier de Bureau destiné au Centre D’Education et de Formation Tissagdelt , relevant de la Direction ](2026-12-22_20-DR-ERRACHIDIA-2026_433041.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
