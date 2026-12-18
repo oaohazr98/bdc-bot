@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 15:40 | 16/bp/2026 | [Location de matériel de transport et engins](2026-12-19_16-bp-2026_432734.md) | PROVINCE DE MIDELT | MIDELT |
+| 21/12/2026 09:00 | 22/2026 | [Location de deux (02) camions.](2026-12-21_22-2026_433279.md) | COMMUNE DKHISSA | MEKNES |
 | 21/12/2026 10:00 | 36/2026 | [Location d’engin avec gasoil et chauffeur pour l’aménagement de piste du Douar Tilioua au centre Aglagal dans la Commune](2026-12-21_36-2026_432285.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 21/12/2026 10:00 | 40/2026 | [LOCATION D UN PICK UP NACELLE EQUIPE AVEC CHAUFFEUR](2026-12-21_40-2026_431857.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 21/12/2026 10:00 | 21/2026 | [location des engins pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopérative t](2026-12-21_21-2026_432549.md) | Commune rurale de JAHJOUH | EL-HAJEB |
@@ -15,6 +16,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 11/2026 | [Location d’un Porte Char](2026-12-21_11-2026_432425.md) | Commune LALLA AAZIZA | CHICHAOUA |
 | 21/12/2026 11:00 | 48-2026 | [LOCATION DE MATERIEL DE TRANSPORT ET ENGINS](2026-12-21_48-2026_432870.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 12:00 | 15/2026 | [LOCATION DE DEUX ENGINS ET UN CAMION AVEC CHAUFFEURS ET SANS GASOIL](2026-12-21_15-2026_432580.md) | Commune IMINDOUNIT | CHICHAOUA |
+| 21/12/2026 13:00 | 14/2026 | [LOCATION D’ENGINS POUR LE NETTOIEMENT LES PLAGES A LA COMMUNE CHBIKA](2026-12-21_14-2026_433293.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 21/12/2026 15:20 | 09/2026/CTBM | [LOCATION DE CAMIONS ET D’ENGINS POUR L’AMENAGEMENT D’UNE PISTE RELIANT DOUAR TRIFA A LA ROCADE MEDITERRANNEEENE SUR LE T](2026-12-21_09-2026-CTBM_432416.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
 | 22/12/2026 11:00 | 15/2026 | [Location des engins pour aménagement des pistes au territoire de la commune Moulay Aissa Ben Driss .](2026-12-22_15-2026_432854.md) | Commune rurale de MY AISSA BEN DRISS | AZILAL |
 

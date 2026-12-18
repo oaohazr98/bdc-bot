@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 25/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-18_25-BI-2026-MRK_430295.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
-| 18/12/2026 14:00 | 128/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-18_128-2026-ENSAO_431862.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 18/12/2026 14:20 | 99/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-18_99-HB-2026_432001.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
-| 18/12/2026 14:40 | 2-1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-11-12-INV-2026_432028.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 15:40 | 27.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_27-FLAM-2026_432136.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
 | 19/12/2026 15:00 | 129/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-19_129-2026-ENSAO_432583.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
@@ -27,13 +23,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
+| 22/12/2026 09:00 | 66/2026 | [Achat de microphones cravate sans fil rechargeables destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_66-2026_433242.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (133)
+## Clôturés (137)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 14:40 | 2-1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-11-12-INV-2026_432028.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 18/12/2026 14:20 | 99/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-18_99-HB-2026_432001.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
+| 18/12/2026 14:00 | 25/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-18_25-BI-2026-MRK_430295.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
+| 18/12/2026 14:00 | 128/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-18_128-2026-ENSAO_431862.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
 | 18/12/2026 12:00 | 46/2026 | [Achat d’un poste télévision et accessoires](2026-12-18_46-2026_431748.md) | Commune rurale de RFALA | AZILAL |
@@ -130,7 +131,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 22/2026 | [Achat de matériel technique et audio-visuel au profit de la direction régionale de l’artisanat de la région dakhla oued ](2026-12-13_22-2026_427870.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 13/12/2026 09:00 | 26/2026 | [ACHAT DE MATERIEL AUDIO-VISUEL AU PROFIT DU CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TI](2026-12-13_26-2026_427855.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
 | 12/12/2026 19:55 | 1/11/12/INV/2026 | [Achat de matériel audiovisuel pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-11-12-INV-2026_427786.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
-| 12/12/2026 19:15 | 2/2026 | [ACHAT D'UN TELEVISION AU PROFIT DE LA DIRECTION REGIONALE DE L'ENERGIE ET DES MINES DE TANGER.](2026-12-12_2-2026_427744.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH |
-| 12/12/2026 19:00 | 1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL](2026-12-12_1-9-12-INV-2026_427762.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
-| 12/12/2026 18:15 | 71/2026 | [Fourniture et installation de materiel audiovisuel pour la salle de conférence de la direction régionale de l'artisanat ](2026-12-12_71-2026_427726.md) | DELEGUE DE L'ARTISANAT AGADIR-IDA OU TANANE | AGADIR IDA OU TANANE |
-| 12/12/2026 18:00 | 122/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-12_122-2026-ENSAO_427644.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |

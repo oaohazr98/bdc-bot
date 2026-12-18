@@ -2,12 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 23:00 | 33/2026 | [Pose d'un panneau publicitaire y/c compris fourniture a isk commune tiqqi](2026-12-19_33-2026_400429.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 57/2026/EACCE | [Fourniture, pose et habillage d’un totem](2026-12-21_57-2026-EACCE_431071.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 21/12/2026 15:00 | 013/2026 | [Fourniture et pose de plaques signalétiques pour bureaux au profit de la Faculté des Sciences Appliquées de Safi](2026-12-21_013-2026_433288.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 22/12/2026 11:00 | 31/2026 | [Conception, Fourniture et pose d’enseigne lumineuse extérieur en Alucobond, Panneaux publicitaires Forex et Plexiglas, e](2026-12-22_31-2026_433050.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (11)
 

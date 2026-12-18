@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 14/12/FNC/2026 | [Achat de matériel de sonorisation pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_14-12-FNC-2026_431923.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 14:00 | 36/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-18_36-2026ESTN_BI_428655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
-| 18/12/2026 15:00 | 19/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_19-12-FNC-2026_432019.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | 18/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-18_18-12-FNC-2026_432009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | Consultation-107/2026 | [Acquisition de matériel scientifique pour les travaux pratiques destinés aux laboratoires des filières en industrie 4.0 ](2026-12-18_Consultation-107-2026_431920.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
-| 18/12/2026 15:15 | 3-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_3-1-12-12-INV-2026_432055.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
-| 18/12/2026 15:20 | 48/FMD/2026 | [Acquisition des ouvrages au profit de la Faculté de Médecine Dentaire de Casablanca](2026-12-18_48-FMD-2026_432016.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 18/12/2026 16:30 | 50/2026/CQA-SAT | [Achat de fournitures scolaires et pédagogiques.](2026-12-18_50-2026-CQA-SAT_432179.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 108/FSSM/2026 | [Achat de Matériel d’enseignement au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-19_108-FSSM-2026_432226.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -21,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 14:00 | 160FCT-FSAC/2026 | [Achat de matériel d'enseignement pour (Laboratoire de Physique des Hautes Énergies et Matière Condensée-FSAC)](2026-12-19_160FCT-FSAC-2026_432639.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 19/12/2026 20:00 | 1/7/12/FNC/2026 | [Achat de matériel d’enseignement au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-19_1-7-12-FNC-2026_432849.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 20/12/2026 09:00 | 124/2026 | [Acquisition de matériel d'enseignement](2026-12-20_124-2026_432850.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 20/12/2026 14:00 | BC-116/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel de la FST BM](2026-12-20_BC-116-2026_433101.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 10:00 | 002/2026 | [Achat de matière, Fournitures d’enseignement et pièces de rechange](2026-12-21_002-2026_432784.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
@@ -30,10 +24,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 
-## Clôturés (78)
+## Clôturés (85)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:20 | 48/FMD/2026 | [Acquisition des ouvrages au profit de la Faculté de Médecine Dentaire de Casablanca](2026-12-18_48-FMD-2026_432016.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
+| 18/12/2026 15:15 | 3-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_3-1-12-12-INV-2026_432055.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
+| 18/12/2026 15:00 | 19/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_19-12-FNC-2026_432019.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | 18/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-18_18-12-FNC-2026_432009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 15:00 | Consultation-107/2026 | [Acquisition de matériel scientifique pour les travaux pratiques destinés aux laboratoires des filières en industrie 4.0 ](2026-12-18_Consultation-107-2026_431920.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
+| 18/12/2026 14:00 | 14/12/FNC/2026 | [Achat de matériel de sonorisation pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_14-12-FNC-2026_431923.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 14:00 | 36/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-18_36-2026ESTN_BI_428655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 18/12/2026 12:10 | 07/2026 | [ACHAT DE FOURNITURES SCOLAIRES](2026-12-18_07-2026_431797.md) | PREFECTURE de SKHIRATE- TEMARA | SKHIRATE-TEMARA |
 | 18/12/2026 12:00 | 203/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-18_203-2026_431593.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 18/12/2026 10:00 | 14/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour le programme d’innovation entrepreneuriale au profit du com](2026-12-18_14-2026-CFPLKEK_431152.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |

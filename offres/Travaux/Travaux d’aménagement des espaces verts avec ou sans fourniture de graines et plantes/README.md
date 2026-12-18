@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:30 | 16/12/FNC/2026 | [Aménagement des espaces verts (système d’irrigation goutte à goutte ) pour le compte de la faculté des lettres et des sc](2026-12-18_16-12-FNC-2026_431989.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | 17/12/FNC/2026 | [Fourniture et installation de fontaines en zellige beldi marocain avec socles en marbre au sol, pour le compte de la fac](2026-12-18_17-12-FNC-2026_432003.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:45 | 132/2026 | [Travaux d’entretien des espaces verts de la ville de Chefchaouen.](2026-12-18_132-2026_431830.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 19/12/2026 12:00 | 30/2026 | [Aménagement et entretien des espaces verts de l’ISMV Derb Ghallef sur une superficie de 250 m².](2026-12-19_30-2026_431524.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 19/12/2026 12:00 | 31/2026 | [Aménagement et entretien des espaces verts de l’ISTA El Hank (110 m²) et de l’ISTA Polo (120 m²), soit 230 m² au total.](2026-12-19_31-2026_431702.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
@@ -20,12 +18,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 26/2026 | [Travaux d’aménagement des espaces verts au Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – K](2026-12-21_26-2026_432940.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 21/12/2026 12:00 | 19/2026/CTT | [AMENAGEMENT D'UNE PLACE DEVANT UNE ECOLE A KSAR MOUY LA COMMUNE TERRITORIALE TADIGHOUST](2026-12-21_19-2026-CTT_432614.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
 | 21/12/2026 12:00 | 78/2026 | [Aménagement de l’espace vert au centre Al Arjat par construction d'une clôture](2026-12-21_78-2026_432547.md) | commune de shoul | SALE |
+| 22/12/2026 10:00 | 22/2026 | [TRAVAUX D’AMENAGEMENT DES ESPACES VERTS A LA COMMUNE LAHRAOUINE](2026-12-22_22-2026_433310.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (49)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 17/12/FNC/2026 | [Fourniture et installation de fontaines en zellige beldi marocain avec socles en marbre au sol, pour le compte de la fac](2026-12-18_17-12-FNC-2026_432003.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 14:30 | 16/12/FNC/2026 | [Aménagement des espaces verts (système d’irrigation goutte à goutte ) pour le compte de la faculté des lettres et des sc](2026-12-18_16-12-FNC-2026_431989.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 13:30 | 38/2026 | [Travaux de Jardinage Concernant l'Espace Verts de la Commune](2026-12-18_38-2026_431909.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 18/12/2026 12:00 | 64/ONSSA/DR-RSK/2026 | [Entretien des espaces verts du Service Vétérinaire et du Service de Contrôle des Produits Végétaux et d’Origine Végétale](2026-12-18_64-ONSSA-DR-RSK-2026_430918.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | KHEMISSET |
 | 18/12/2026 12:00 | 51/2026 | [entretien courant d’espace verts, jardins et forets.](2026-12-18_51-2026_431676.md) | Commune urbaine de ROMMANI | KHEMISSET |

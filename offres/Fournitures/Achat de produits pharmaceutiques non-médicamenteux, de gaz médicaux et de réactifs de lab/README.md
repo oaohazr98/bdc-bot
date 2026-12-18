@@ -6,14 +6,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | AA_BC_70_2026ACD | [ACHAT DE MATIERES ET FOURNITURES D’HYGIENE POUR LES LYCEES RELEVANTS DE LA DP DU MENFP DE JERADA](2026-12-18_AA_BC_70_2026ACD_431722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 18/12/2026 15:00 | 21/2026/OFPPT/CMC-BMK | [Achat des produits pharmaceutiques pour la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_21-2026-OFPPT-CMC-BMK_431480.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 19/12/2026 12:00 | 30/12/FNC/2026 | [matière première pour laboratoire LBCGM](2026-12-19_30-12-FNC-2026_432318.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 14:15 | 41/2026 | [Achat de Réactif pour le district sanitaire Ain Chock](2026-12-19_41-2026_432654.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 17:30 | BC-262-ISSS-2026 | [Achat de réactif de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université](2026-12-19_BC-262-ISSS-2026_432505.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 17:30 | BC-263-ISSS-2026 | [Achat de réactifs de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Universit](2026-12-19_BC-263-ISSS-2026_432527.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 18:00 | 050/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-19_050-2026_432834.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 20/12/2026 10:00 | 46/2026 | [AC HAT DE DESINFECTANT](2026-12-20_46-2026_432289.md) | Commune BNI OUAL | SIDI KACEM |
+| 20/12/2026 13:00 | BC-269-ISSS-2026 | [Achat de réactifs et de consommable pour le département SS de l’Institut Supérieur des sciences de la santé](2026-12-20_BC-269-ISSS-2026_433108.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 09:00 | BC51/2026/91100 | [Achat de solution hydroalcoolique en gel pour la Direction Régionale CNSS Rabat-Salé et les agences rattachés, la DIC et](2026-12-21_BC51-2026-91100_431252.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 09:00 | 68/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-21_68-2026_432615.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 21/12/2026 09:00 | 154/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES NON - MEDICAMENTEUX](2026-12-21_154-ESTS-2026_432866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -23,11 +22,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:15 | 74/BA/IAV/2026 | [Achat de réactif dans le cadre du Projet 1675](2026-12-21_74-BA-IAV-2026_432063.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 12:00 | 14/2026/CAAT | [Achat de produits désinfectants au profit de la commune Ain Attig.](2026-12-21_14-2026-CAAT_432644.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 051/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-21_051-2026_432837.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |
 
-## Clôturés (56)
+## Clôturés (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 21/2026/OFPPT/CMC-BMK | [Achat des produits pharmaceutiques pour la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_21-2026-OFPPT-CMC-BMK_431480.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 18/12/2026 14:00 | AA_BC_70_2026ACD | [ACHAT DE MATIERES ET FOURNITURES D’HYGIENE POUR LES LYCEES RELEVANTS DE LA DP DU MENFP DE JERADA](2026-12-18_AA_BC_70_2026ACD_431722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 18/12/2026 10:00 | OFPPT/DRBK/CFP-BM2/11/2026 | [Achat des matières d’œuvres et d’outillages destinés à la formation, secteur : Métiers de Santé pour l’Institut de Forma](2026-12-18_OFPPT-DRBK-CFP-BM2-11-2026_431443.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 17/12/2026 16:30 | BC43/2026 | [Achat e de Produit de vaccination](2026-12-17_BC43-2026_431170.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 17/12/2026 14:30 | R1/HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_R1-HMYR-3-2026_431059.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |

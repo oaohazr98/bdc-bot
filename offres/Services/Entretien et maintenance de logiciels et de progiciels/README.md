@@ -2,24 +2,25 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (7)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 18/12/2026 16:00 | 164/2026/IAV | [Prestations d’impression au profit de l’Institut Agronomique et Vétérinaire Hassan II.](2026-12-18_164-2026-IAV_431922.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 20/12/2026 12:00 | 019/2026 | ❌ [ANNULATION DE L AVIS DE BON COMMANDE N 19/2026 POUR VICE DE PROCÉDURE](2026-12-20_019-2026_432631.md) | Commune TAMESLOHTE | AL HAOUZ |
+| 21/12/2026 09:00 | 23/2026 | [Entretien du logiciel *ASSIRAH Version 3.5* pour la gestion des données des bureaux D’état civil central de la commune d](2026-12-21_23-2026_432506.md) | Commune rurale de BNI SNOUS | TAOUNATE |
+| 21/12/2026 11:00 | 29/2026 | [CONCEPTION, DEVELOPPEMENT, HEBERGEMENT ET MISE EN LIGNE DU PORTAIL WEB OFFICIEL DE LA COMMUNE DE TASSOULTANTE.](2026-12-21_29-2026_432065.md) | Commune TASSOULTANTE | MAROC, MARRAKECH |
+| 21/12/2026 12:00 | 37/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-21_37-2026_431409.md) | Commune urbaine de MEKNES | MEKNES |
+| 23/12/2026 10:00 | 37/CNESTEN/2026 | [Renouvellement d’une (01) année de la licence Veeam Backup & Replication Enterprise Plus (30 instances) pour le CNESTEN](2026-12-23_37-CNESTEN-2026_433306.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
+| 23/12/2026 12:00 | BC40/2026/ABHBC | [Mise à niveau technique et corrections du site web de l'ABHBC développé sous Drupal.](2026-12-23_BC40-2026-ABHBC_432655.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
+
+## Clôturés (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 14:00 | 43/2026 | [ENTRETIEN ET MAINTENANCE DE LOGICIELS ET DE PROGICIELS AU PROFIT DE LA COMMUNE DE ZAGORA.](2026-12-18_43-2026_431698.md) | Commune urbaine de ZAGORA | ZAGORA |
 | 18/12/2026 14:00 | 28/2026 | [Entretien du matériels informatique et logiciels](2026-12-18_28-2026_431944.md) | Commune rurale de BNI QUOLLA | OUEZZANE |
 | 18/12/2026 14:00 | 29/2025/SMBC/CD | [INSTALLATION ET ENTRETIEN DES LOGICIELS DE MATÉRIELS INFORMATIQUES POUR LES BUREAUX ET LES ANNEXES DE SERVICES DE LA COM](2026-12-18_29-2025-SMBC-CD_431964.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
-| 18/12/2026 16:00 | 164/2026/IAV | [Prestations d’impression au profit de l’Institut Agronomique et Vétérinaire Hassan II.](2026-12-18_164-2026-IAV_431922.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 20/12/2026 12:00 | 019/2026 | ❌ [ANNULATION DE L AVIS DE BON COMMANDE N 19/2026 POUR VICE DE PROCÉDURE](2026-12-20_019-2026_432631.md) | Commune TAMESLOHTE | AL HAOUZ |
-| 21/12/2026 09:00 | 23/2026 | [Entretien du logiciel *ASSIRAH Version 3.5* pour la gestion des données des bureaux D’état civil central de la commune d](2026-12-21_23-2026_432506.md) | Commune rurale de BNI SNOUS | TAOUNATE |
-| 21/12/2026 11:00 | 29/2026 | [CONCEPTION, DEVELOPPEMENT, HEBERGEMENT ET MISE EN LIGNE DU PORTAIL WEB OFFICIEL DE LA COMMUNE DE TASSOULTANTE.](2026-12-21_29-2026_432065.md) | Commune TASSOULTANTE | MAROC, MARRAKECH |
-| 21/12/2026 12:00 | 37/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-21_37-2026_431409.md) | Commune urbaine de MEKNES | MEKNES |
-| 23/12/2026 12:00 | BC40/2026/ABHBC | [Mise à niveau technique et corrections du site web de l'ABHBC développé sous Drupal.](2026-12-23_BC40-2026-ABHBC_432655.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
-
-## Clôturés (7)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 17/12/2026 11:00 | 38/2026/DRANEF-DT | [Entretien et réparation du matériel informatique et mise à jour des logiciels au profit de la Direction Régionale de l’A](2026-12-17_38-2026-DRANEF-DT_430274.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 16/12/2026 12:00 | 109/ISITT/2026 | [Administration de l’environnement Microsoft 365 Éducation (offre Office 365 A1) des étudiants et des enseignants au prof](2026-12-16_109-ISITT-2026_429858.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 17:00 | 33/2026 | [Entretien , Réparation et maintenance du matériel et logiciel informatique de l'état civil ( V11.1.143 ) de la commune S](2026-12-15_33-2026_429728.md) | Commune rurale Sidi Abed | EL JADIDA |

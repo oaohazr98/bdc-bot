@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 53-02/PLT02/2026 | [ACHAT DES GOBLET ET DES BOLS AU PROFIT DES DETENUS DE LA PRISON LOCALE TIFLET 02.](2026-12-18_53-02-PLT02-2026_431956.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
-| 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 18/12/2026 15:30 | 23/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_23-12-FNC-2026_432067.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 12:00 | 100/2026/GST | [Achat de réfrigérateurs et de machine à laver au profit du District Sanitaire de Ouazzane.](2026-12-19_100-2026-GST_430846.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 19/12/2026 13:30 | 135/2026 | [Fourniture et Acquisition d’un tapis rouge événementiel pour la Cérémonie de l’Excellence FSJESAC 2026](2026-12-19_135-2026_432511.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
@@ -17,11 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 20/2026/OFPPT/CMC-BMK | [Acquisition de petits outillages et ustensiles de cuisine, de pâtisserie et de restaurant pour la formation des filières](2026-12-21_20-2026-OFPPT-CMC-BMK_431455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 09:00 | 247/2026 | ❌ [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-21_247-2026_432408.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 09:00 | 153/ESTS/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-21_153-ESTS-2026_432666.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 21/12/2026 09:45 | 15/DR-GUELMIM/2026 | [Acquisition du matériel de cuisine au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued](2026-12-21_15-DR-GUELMIM-2026_433265.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 21/12/2026 10:00 | BC52/2026/91100 | [Acquisition d’une machine à café en grains pour la Direction Régionale de la CNSS Rabat-Salé.](2026-12-21_BC52-2026-91100_431263.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 10:00 | AA54/2026 | [Achat de matière d’œuvre et du petit outillage destinés à la formation pour le secteur THR](2026-12-21_AA54-2026_430840.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 21/12/2026 10:00 | 39/2026 | [Achat de la matière d’œuvre « SPORT » pour le complexe de formation professionnelle Oujda Jerrada)](2026-12-21_39-2026_432584.md) | COMPLEXE DE FORMATION PROFESSIONNELLE OUJDA - JERRADA | OUJDA-ANGAD |
 | 21/12/2026 10:00 | 40/2026 | [Achat de munition](2026-12-21_40-2026_432912.md) | Commune rurale de RAS-EL-MA | NADOR |
+| 21/12/2026 10:00 | 54/2026 | [Achat d'articles de sport pour cite universitaire sais 1 Fès.](2026-12-21_54-2026_432993.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 12:00 | 39/2026/OFPPT/DRBK | [Acquisition de petits outillages de cuisine et de restaurant au profit de l'ISTHT de Béni Mellal, lot : pâtisserie, de c](2026-12-21_39-2026-OFPPT-DRBK_432687.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 12:00 | 251/2026 | [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-21_251-2026_433121.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 15:00 | 38/2026/OFPPT/DRBK | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de l’ISTHT Bén](2026-12-21_38-2026-OFPPT-DRBK_432455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
@@ -31,10 +31,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 
-## Clôturés (149)
+## Clôturés (151)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
+| 18/12/2026 14:00 | 53-02/PLT02/2026 | [ACHAT DES GOBLET ET DES BOLS AU PROFIT DES DETENUS DE LA PRISON LOCALE TIFLET 02.](2026-12-18_53-02-PLT02-2026_431956.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 18/12/2026 13:00 | AV41/BC/2026 | [Achat de matériel de cuisine et de buanderie](2026-12-18_AV41-BC-2026_431178.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
 | 18/12/2026 12:00 | 23/2026 | [Achat de matelas sur mesure pour l’internat au profit de L’École Normale Supérieure](2026-12-18_23-2026_431617.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 18/12/2026 12:00 | 22/12/foc/26 | [Achat du matériel de cuisine pour la FLASH AM](2026-12-18_22-12-foc-26_431613.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
@@ -133,5 +135,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 28/2026 | [ACHAT DE MATÉRIEL DE CUISINE POUR LE CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TIZNIT DU](2026-12-14_28-2026_429150.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |
 | 14/12/2026 08:00 | 131/2026 | [Acquisition des équipements pour un projet de Café au profit de l’autoentrepreneur HICHAM BENDAG](2026-12-14_131-2026_426441.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 08:00 | 129/2026 | [Acquisition des équipements pour un projet de boulangerie au profit de l’autoentrepreneur AICHA OUMANSOUR](2026-12-14_129-2026_426410.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 13/12/2026 18:15 | 25s/2026 | [achat de matériel de sport pour les établissements relevant de la direction Provinciale de la Jeunesse de Taza](2026-12-13_25s-2026_429012.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORT TAZA | TAZA |
-| 13/12/2026 16:00 | 66/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-13_66-2026_428794.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |

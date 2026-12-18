@@ -2,24 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:30 | 116/2026 | [Achat de médicaments pour la Cité Universitaire d’Agadir.](2026-12-18_116-2026_431968.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:30 | 34/DSFA/2026 | [Achat des medicaments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_34-DSFA-2026_432094.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 15:30 | 55/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-18_55-2026_431719.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 18/12/2026 23:45 | 53/CUC/2026 | [Achat de médicament ( Les dates d’expiration des médicaments doit être plus que (2) deux ans.)](2026-12-18_53-CUC-2026_432287.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 72/2026 | [Achat des médicaments chroniques et psychotropes au profit des détenus de la prison locale Bourkaiz](2026-12-19_72-2026_432349.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 19/12/2026 16:00 | 88/2026 | [Achat de médicaments au profit des détenus de la Prison Locale de Tétouan](2026-12-19_88-2026_432736.md) | DIRECTEUR DE LA PRISON CIVILE DE TETOUAN | TETOUAN |
 | 21/12/2026 10:00 | 109/2026 | [Achat des médicaments au profit de la polyclinique CNSS Kenitra](2026-12-21_109-2026_432155.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 21/12/2026 10:00 | 120/2026 | [Achat de médicaments pour le centre hospitalier provincial de khenifra](2026-12-21_120-2026_433207.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
+| 21/12/2026 10:00 | 59/2026/DPLA | [Achat de médicaments pour le soin des detenus malade au profit de prison locale d'assilah](2026-12-21_59-2026-DPLA_433003.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
+| 21/12/2026 10:00 | -58/2026/DPLA | ❌ [Decision d'annulation de bon de commande n 58/2026/DPLA relatif à l'achat de médicament pour le soin des detenus malade ](2026-12-21_58-2026-DPLA_432988.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (72)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 14:30 | 116/2026 | [Achat de médicaments pour la Cité Universitaire d’Agadir.](2026-12-18_116-2026_431968.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 12:00 | BCHPAS/31/2026 | [achat de médicaments](2026-12-18_BCHPAS-31-2026_430206.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/30/2026 | [achat de médicaments](2026-12-18_BCHPAS-30-2026_430202.md) | HOPITAL ARRAZI - SALE | SALE |
 | 18/12/2026 12:00 | BCHPAS/29/2026 | [achat de médicaments](2026-12-18_BCHPAS-29-2026_430189.md) | HOPITAL ARRAZI - SALE | SALE |

@@ -2,29 +2,30 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 115/2026/CHM6M | [L’achat des consommable au profit de laboratoire d’analyses biologiques de l’Hôpital Ibn Tofail relevant du Centre Hospi](2026-12-18_115-2026-CHM6M_430690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
-| 18/12/2026 14:00 | 119/2026 | [achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-18_119-2026_431892.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
-| 18/12/2026 14:00 | 55/2026 | [Achat de fongibles d’anesthésie destinés au bloc opératoire](2026-12-18_55-2026_431327.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
-| 18/12/2026 14:40 | 29/2026 | [Achat de fongibles médicaux pour le service des urgences de l’hôpital Ben M’Sick relevant du District sanitaire BEN M’Si](2026-12-18_29-2026_432018.md) | DISTRICT SANITAIRE BEN M'SICK | CASABLANCA |
-| 18/12/2026 15:00 | 122/2026 | [l’achat de consommable medical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-18_122-2026_431969.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 18/12/2026 15:50 | 35/DSFA/2026 | [Achat des dispositifs medicaux a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_35-DSFA-2026_432138.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 16:00 | 27/2026 | [Achat de consommables relevant du District Sanitaire Casa-Anfa.](2026-12-18_27-2026_432127.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 19/12/2026 13:00 | 40/2026 | [Achat de dispositifs médicaux pour le district sanitaire Ain Chock](2026-12-19_40-2026_432543.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 16:15 | 42/2026 | [Achat de dispositif médicaux destines au district sanitaire AIN CHOCK](2026-12-19_42-2026_432804.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 21/12/2026 09:00 | BCDSR/19/2026 | [Achat de fongibles médicaux.](2026-12-21_BCDSR-19-2026_432798.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 21/12/2026 10:00 | 121/2026 | [Achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-21_121-2026_433271.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 | 21/12/2026 11:00 | 105/2026/ESTg/GSTTTA | [Achat de trocart de biopsie pour district sanitaire de Tanger.](2026-12-21_105-2026-ESTg-GSTTTA_432153.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 22/12/2026 13:00 | 103/2026/ESTg/GSTTTA | [Achat des dispositifs médicaux pour les différents services du district sanitaire de Tanger.](2026-12-22_103-2026-ESTg-GSTTTA_431832.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 23/12/2026 11:00 | BCDGST/9/2026 | [ACHAT DE KITS DE PRELEVEMENT DANS LE CADRE DE LA RIPOSTE ANT-DIPHTERIE](2026-12-23_BCDGST-9-2026_433025.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (38)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 122/2026 | [l’achat de consommable medical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-18_122-2026_431969.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 18/12/2026 14:40 | 29/2026 | [Achat de fongibles médicaux pour le service des urgences de l’hôpital Ben M’Sick relevant du District sanitaire BEN M’Si](2026-12-18_29-2026_432018.md) | DISTRICT SANITAIRE BEN M'SICK | CASABLANCA |
+| 18/12/2026 14:00 | 115/2026/CHM6M | [L’achat des consommable au profit de laboratoire d’analyses biologiques de l’Hôpital Ibn Tofail relevant du Centre Hospi](2026-12-18_115-2026-CHM6M_430690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
+| 18/12/2026 14:00 | 119/2026 | [achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-18_119-2026_431892.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
+| 18/12/2026 14:00 | 55/2026 | [Achat de fongibles d’anesthésie destinés au bloc opératoire](2026-12-18_55-2026_431327.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 18/12/2026 12:00 | BC169/2026/GST-CS | [ACHATS DE DISPOSITIFS MEDICAUX](2026-12-18_BC169-2026-GST-CS_431419.md) | GST - HOPITAL UNIVERSITAIRE IBN ROCHD | CASABLANCA |
 | 18/12/2026 12:00 | BCHMS-49-2026. | [ACHAT DE FONGIBLE MEDICAUX](2026-12-18_BCHMS-49-2026_431794.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 18/12/2026 12:00 | BCHMS-49-2026 | ❌ [ACHAT DE FONGIBLE MEDICAUX](2026-12-18_BCHMS-49-2026_431658.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |

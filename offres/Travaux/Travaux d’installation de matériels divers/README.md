@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 30/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE .](2026-12-18_30-2026_431902.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
-| 18/12/2026 14:00 | 17ERMO/2026 | [Entretien et réparation de matériel et outillage de la formation(Entretien et réparation des équipements frigorifiques) ](2026-12-18_17ERMO-2026_431860.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
-| 18/12/2026 14:45 | 123/FONC/2026/FLLA | [Installation d'un Climatiseur au profit de la FLLA.](2026-12-18_123-FONC-2026-FLLA_431883.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 14:45 | 08/2026/DPA/48/SAHA | [Réalisation des travaux d’équipement de l’unité de transformation et de séchage du safran et des plantes aromatiques et ](2026-12-18_08-2026-DPA-48-SAHA_430541.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
-| 18/12/2026 15:00 | 13/2026ERMO | [Entretien et réparation du Matériels et outillages de la Formation (Réparation et mise en marche de tourets à meuler pou](2026-12-18_13-2026ERMO_431836.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENGUERIR | REHAMNA |
 | 18/12/2026 16:00 | 20/2026 | [Stations de relevage et de pompage à douar Ouled Jilali Ben Larbi relevant de la commune Ouled Freiha Province de Settat](2026-12-18_20-2026_432084.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:15 | 29.FLAM.2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_29-FLAM-2026_432162.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 18/12/2026 16:45 | 117/2026 | [Fourniture et travaux d'installation de climatiseurs](2026-12-18_117-2026_431853.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -23,11 +18,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 09:00 | 248/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE BAB AIN )PROVINCE DE CHEFCHAOUEN](2026-12-21_248-2026_432494.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 169/2026/FSJES/UMI | [TRAVAUX D'EXTENSION ET DE CENTRALISATION DES CAMÉRAS DE SURVEILLANCE DANS LES LOCAUX DE LA FSJES MEKNES](2026-12-21_169-2026-FSJES-UMI_433064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 11:00 | 08/2026 | [Travaux d’aménagement des cimetières aux douars : Ait Belhcen, Ihandar, Ait laabas, ouaouamatret , Inmel , Aabari , Ait ](2026-12-21_08-2026_432672.md) | Commune rurale de EN-NZALA | MIDELT |
 | 21/12/2026 12:00 | 15-2026 | [Fourniture et installation de climatiseurs et d'un système de sonorisation au profit du CRMEF SOUSS MASSA-siège principa](2026-12-21_15-2026_433034.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
+| 21/12/2026 12:00 | 56F/2026 | [Fourniture et pose d’une installation solaire photovoltaïque hybride pour le grand bâtiment administratif de la Faculté ](2026-12-21_56F-2026_433053.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
@@ -35,10 +32,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
 
-## Clôturés (108)
+## Clôturés (113)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 13/2026ERMO | [Entretien et réparation du Matériels et outillages de la Formation (Réparation et mise en marche de tourets à meuler pou](2026-12-18_13-2026ERMO_431836.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENGUERIR | REHAMNA |
+| 18/12/2026 14:45 | 123/FONC/2026/FLLA | [Installation d'un Climatiseur au profit de la FLLA.](2026-12-18_123-FONC-2026-FLLA_431883.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 14:45 | 08/2026/DPA/48/SAHA | [Réalisation des travaux d’équipement de l’unité de transformation et de séchage du safran et des plantes aromatiques et ](2026-12-18_08-2026-DPA-48-SAHA_430541.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
+| 18/12/2026 14:00 | 30/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE .](2026-12-18_30-2026_431902.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
+| 18/12/2026 14:00 | 17ERMO/2026 | [Entretien et réparation de matériel et outillage de la formation(Entretien et réparation des équipements frigorifiques) ](2026-12-18_17ERMO-2026_431860.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 | 18/12/2026 13:00 | 91/2026 | [L’acquisition et l’installation d’une nouvelle centrale d’oxygène 2*6 à la polyclinique CNSS Oujda](2026-12-18_91-2026_431457.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 18/12/2026 12:15 | HER/27/2026 | [INSTALLATION DES FLUIDES MEDICAUX](2026-12-18_HER-27-2026_431695.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 12:00 | 17/2026 | [Fourniture et installation d’un réseau informatique, électrique et d’un système de vidéosurveillance et de contrôle d’ac](2026-12-18_17-2026_431732.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
@@ -134,8 +136,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/12/2026 19:20 | 15/2026 | ❌ [Travaux d'entretien électrique, fourniture et pose d'équipements sanitaires et de quincaillerie.](2026-12-11_15-2026_426652.md) | Directeur du Centre de Qualification Professionnelle Maritime D'Essaouira | ESSAOUIRA |
 | 11/12/2026 19:00 | 68/PLT/2026 | [Fourniture , installation complète et mise en service de ventilateur mural (Inox) avec télécommande au profit de la pris](2026-12-11_68-PLT-2026_426627.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 11/12/2026 16:30 | 79/2026/INRH/SIEGE/CASABLANCA | [Conception, fabrication, aménagement et équipement du stand de l’Institut National de Recherche Halieutique(Clé en main)](2026-12-11_79-2026-INRH-SIEGE-CASABLANCA_425902.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
-| 11/12/2026 16:20 | 31/TIG/2026. | [CLOTURE GRILLAGEE DE LA CIMETIERE AU DOUAR AIT SLIMANE ET GHERDAIT ET AMENDAR DE LA COMMUNE DE TIGOUGA PROVINCE DE TAROU](2026-12-11_31-TIG-2026_426460.md) | C.T. de TIGOUGA | TAROUDANNT |
-| 11/12/2026 16:15 | 68/AGM/2026 | [ACHAT ET POSE DE TYAUX ET SES ACCESSOIRES AU PROFIT DE LA CT AGADIR MELLOUL PROVINCE DE TAROUDANT](2026-12-11_68-AGM-2026_426024.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |
-| 11/12/2026 16:00 | AA_BC_60_2026ACAD | [INSTALLATION DES PLAQUES SOLAIRES POUR L’UNITE SCOLAIRTE OULED KARI SECTEUR SCOLAIRE OULED MAAMAR COMMUNE TIOULI RELEVAN](2026-12-11_AA_BC_60_2026ACAD_426237.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 11/12/2026 15:30 | 23/2026 | [Installation d’une enseigne bilingue.](2026-12-11_23-2026_426250.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
-| 11/12/2026 15:30 | 19/2026 | [entretien d’éclairages publics.](2026-12-11_19-2026_426133.md) | Commune AIT AADEL | AL HAOUZ |

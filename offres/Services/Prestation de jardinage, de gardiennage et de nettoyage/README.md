@@ -2,27 +2,31 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 46/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du CRI à Marrakech et ](2026-12-18_46-CRIMS-2026_431848.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
-| 18/12/2026 15:00 | BC-34/AREP-DOE/2026 | [Prestations de sécurité, de surveillance et de gardiennage du siège de l’Agence Régionale d’Exécution des Projets de la ](2026-12-18_BC-34-AREP-DOE-2026_431751.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
-| 18/12/2026 15:00 | BC-33/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-18_BC-33-AREP-DOE-2026_431694.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 18/12/2026 16:50 | 21/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DES DELEGATIONS PROVINCIALES DU TOURISME DE OUARZAZATE ET TATA PAR 02 AGENTS DE S](2026-12-18_21-2026_431896.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | OUARZAZATE, TATA |
 | 18/12/2026 17:30 | 22/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2026-12-18_22-2026_432236.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
 | 19/12/2026 12:00 | 25/2026 | [Prestation de nettoyage des locaux et bâtiments du siège principal du CRMEF à Beni Mellal et ses annexes à Khouribga, Kh](2026-12-19_25-2026_432422.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA, KHOURIBGA |
+| 20/12/2026 15:00 | 17/CEA-CATHEDRALE/2026 | [Prestation de Nettoyage de l’espace Sacré Cœur](2026-12-20_17-CEA-CATHEDRALE-2026_433203.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 21/12/2026 09:00 | 5/12/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027 Au 31/12/2027.](2026-12-21_5-12-FNC-2026_432928.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
+| 22/12/2026 12:00 | 359FSTM/2026 | [Nettoyage, Collecte, conditionnement, transport et traitement et des déchets chimiques issus des laboratoires de la FSTM](2026-12-22_359FSTM-2026_433214.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 23/12/2026 10:00 | OFP/DAL/DAG/SL/N03/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-23_OFP-DAL-DAG-SL-N03-2026_433158.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 23/12/2026 11:00 | 0033-2026 | [Nettoyage des locaux de l’ONSSA-DR12](2026-12-23_0033-2026_433068.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 
-## Clôturés (59)
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | BC-34/AREP-DOE/2026 | [Prestations de sécurité, de surveillance et de gardiennage du siège de l’Agence Régionale d’Exécution des Projets de la ](2026-12-18_BC-34-AREP-DOE-2026_431751.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 18/12/2026 15:00 | BC-33/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-18_BC-33-AREP-DOE-2026_431694.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 18/12/2026 14:00 | 46/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du CRI à Marrakech et ](2026-12-18_46-CRIMS-2026_431848.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
 | 18/12/2026 12:00 | 1/2027 | [Nettoyage du bâtiment de l’inspection Régionale de l’Aménagement du Territoire National, de l’Urbanisme et de l’Architec](2026-12-18_1-2027_431422.md) | INSPECTION REGIONALE D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE DE L'ORIENTAL | OUJDA-ANGAD |
 | 18/12/2026 12:00 | 39/2026 | [Travaux de déracinement de 3 arbres implantés au niveau du logement du centre de santé sidi maarouf](2026-12-18_39-2026_431792.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 18/12/2026 12:00 | 92/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté de Médecine et de Pharmacie d’Agadir du 02/01/2027 Au 31/12/2027.](2026-12-18_92-FNC-2026_431750.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |

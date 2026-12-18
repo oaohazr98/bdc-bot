@@ -2,24 +2,26 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 17/fsan/26.BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-18_17-fsan-26-BF_431567.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 21/12/2026 09:00 | 349FSTM/2026 | [Achat de matières premières](2026-12-21_349FSTM-2026_431626.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 21/12/2026 09:00 | 125/2026 | [Acquisition de matières premières](2026-12-21_125-2026_433063.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 21/12/2026 11:00 | 11/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de l’Eau et de l’Environnement de la Faculté des Sciences d’El Jadi](2026-12-21_11-12-PUCD-2026_432437.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 21/12/2026 11:00 | 226/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-21_226-2026_432590.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 11:00 | 71/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-21_71-FMPM-2026_432404.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 21/12/2026 11:00 | 218/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-21_218-2026_428823.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 11:00 | 81/BC/ENSAF/2026 | [Achat de vidéoprojecteurs au profit du laboratoire LISA - ENSAF.](2026-12-21_81-BC-ENSAF-2026_432926.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
+| 21/12/2026 12:00 | 107/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-21_107-FSTE-2026_433232.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 
-## Clôturés (32)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 14:00 | 17/fsan/26.BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-18_17-fsan-26-BF_431567.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 18/12/2026 12:55 | 11/12/FNC/2026 | [Achat de matière prmière, Departement Biologie](2026-12-18_11-12-FNC-2026_431866.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 12:00 | 69/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-18_69-2026_431627.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 18/12/2026 10:00 | 49/2026CMC | [Achat de fournitures et Consommable informatiques destinée à la formation au sein de la Cité des Métiers et des Compéten](2026-12-18_49-2026CMC_431392.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |

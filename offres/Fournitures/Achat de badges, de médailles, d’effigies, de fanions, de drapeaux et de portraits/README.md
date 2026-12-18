@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 115/2026 | [Achat de drapeaux](2026-12-18_115-2026_431939.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | 52/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-18_52-2026_431142.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 19/12/2026 12:00 | AVISN47/2026 | [achat de portrait de pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN47-2026_431849.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 19/12/2026 22:00 | 38/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-19_38-2026_432885.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 21/12/2026 08:00 | 71/FNC/2026 | [Achat des Drapeaux Nationaux](2026-12-21_71-FNC-2026_432560.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
@@ -15,14 +13,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |
 | 21/12/2026 10:00 | 09/2026/FCT/DRCA-CS | [Achat de drapeau national pour le compte de la Direction Régionale du Conseil Agricole de Casablanca-Settat](2026-12-21_09-2026-FCT-DRCA-CS_432638.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA |
 | 21/12/2026 10:30 | 79/BC/ENSAF/2026 | [Achat de portraits de SA MAJESTE et de drapeaux au profit de l’ENSAF.](2026-12-21_79-BC-ENSAF-2026_432918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
+| 21/12/2026 11:00 | 14/2026 | [Achat de cadeaux pour le compte de l'Arrondissement Sidi Youssef Ben Ali](2026-12-21_14-2026_433228.md) | Arrondissement SIDI YOUSSEF BEN ALI | MARRAKECH |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 | 21/12/2026 12:00 | 14/2026/CM | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-21_14-2026-CM_431998.md) | COMMUNE M'HAYA | MEKNES |
+| 21/12/2026 12:00 | 35/2026 | [Achat des trophées pour la direction provinciale du M.E.N.P.S à Benslimane.](2026-12-21_35-2026_433173.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
 | 21/12/2026 12:30 | 95-BC-ENSA-2026 | [achat des drapeaux marocains au profit de l’ENSA de Berrechid](2026-12-21_95-BC-ENSA-2026_432786.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 
-## Clôturés (77)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 52/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-18_52-2026_431142.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 18/12/2026 14:00 | 115/2026 | [Achat de drapeaux](2026-12-18_115-2026_431939.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 11:00 | 17/2026 | [achat de drapeaux nationaux](2026-12-18_17-2026_429337.md) | COMMUNE TAZOUTA | SEFROU |
 | 18/12/2026 10:30 | 63/ONSSA/DR-RSK/2026 | [Acquisition de portraits officiels de Sa Majesté le Roi Mohammed VI, que Dieu L’assiste, au profit de la Direction Régio](2026-12-18_63-ONSSA-DR-RSK-2026_430906.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 18/12/2026 09:00 | 48/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-18_48-2026_431557.md) | Commune MESKALA | ESSAOUIRA |

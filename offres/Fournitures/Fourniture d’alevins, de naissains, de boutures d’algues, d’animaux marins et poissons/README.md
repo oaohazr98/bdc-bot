@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 20/12/2026 12:00 | 45/2026/CMCDAK | [Acquisition de matière d’œuvre pour le secteur pêche destinés à la CMC DAKHLA : MATIÈRE VIVANTE.](2026-12-20_45-2026-CMCDAK_432994.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |
 
 ## Clôturés (1)
 

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:00 | 63/2026/EDST | [Acquisition d’un spectrophotomètre UV-Visible destiné au Laboratoire Régional de Diagnostic Épidémiologique et d’Hygiène](2026-12-18_63-2026-EDST_432051.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 18/12/2026 16:00 | 136/CHPZ/2026 | [ACHAT D'ÉQUIPEMENTS MÉDICAUX POUR LES AMBULANCES RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-18_136-CHPZ-2026_432124.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 18/12/2026 16:10 | 103/2026/GST | [Achat Et Installation D’équipement Medico-Hospitalier De District Sanitaire De Ouazzane.](2026-12-18_103-2026-GST_431544.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 19/12/2026 17:00 | BC-259-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-19_BC-259-ISSS-2026_432132.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
@@ -17,12 +16,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 08/2026 | [Achat de matériels medico-hospitalier pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_08-2026_433086.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 15:00 | 07/2026 | [Achat de materiels medico-technique pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_07-2026_433078.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 22/12/2026 14:00 | 204/AE/2026 | [Acquisition de l' Extension du secours électrique à l'ensemble du nouveau bâtiment](2026-12-22_204-AE-2026_433151.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (64)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 63/2026/EDST | [Acquisition d’un spectrophotomètre UV-Visible destiné au Laboratoire Régional de Diagnostic Épidémiologique et d’Hygiène](2026-12-18_63-2026-EDST_432051.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 12:00 | 43/2026 | [ACHAT DE MATERIEL MEDICOTECHNIQUE](2026-12-17_43-2026_431031.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 16/12/2026 19:10 | 98/2026 | [Achat de matériels de rééducation, de kinésithérapie et d’orthophonie au profit de l’hôpital de proximité Mhamid relevan](2026-12-16_98-2026_430775.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 16/12/2026 19:10 | 102/2026/DMSPSD | [Achat de Matériel médico-technique destiné au SRES relevant de la Délégation du Ministère de la Santé et de la Protectio](2026-12-16_102-2026-DMSPSD_430771.md) | Délégation Provinciale de Driouch | DRIOUCH |

@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 30/12/foc/26 | [ACHAT DE SERVICE DE TRANSPORT AU PROFIT DE LA FLASH](2026-12-18_30-12-foc-26_431951.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 18/12/2026 15:00 | 02/GCT-CS/2026 | [Location de véhicules automobiles.](2026-12-18_02-GCT-CS-2026_431514.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
 | 19/12/2026 16:15 | 161FCT-FSAC/2026 | [Location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-19_161FCT-FSAC-2026_432814.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 09:30 | 26/2026/CARDT | [Prestation de Transport du Salon Régional Des Produits de Terroir à Zagora.](2026-12-21_26-2026-CARDT_432337.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 21/12/2026 10:00 | 72/ESTKS/2026 | [Location de moyen de Transport au Profil de l’Ecole Supérieure de Technologie – El Kelâa des Sraghna.](2026-12-21_72-ESTKS-2026_432755.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
@@ -15,10 +13,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 | 24/12/2026 09:00 | 22/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira.](2026-12-24_22-2026_432652.md) | Commune TAFETACHTE | ESSAOUIRA |
 
-## Clôturés (16)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 02/GCT-CS/2026 | [Location de véhicules automobiles.](2026-12-18_02-GCT-CS-2026_431514.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
+| 18/12/2026 14:00 | 30/12/foc/26 | [ACHAT DE SERVICE DE TRANSPORT AU PROFIT DE LA FLASH](2026-12-18_30-12-foc-26_431951.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 12:30 | 10/12/FNC/2026 | [Location d'Autocars, pour assurer des visites pédagogiques au profit des étudiants de la FSA AM.](2026-12-18_10-12-FNC-2026_431568.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 09:00 | 17/2026 | [Location d’un véhicule automobile pour les besoins de représentation et de déplacements institutionnels de l’établisseme](2026-12-18_17-2026_431549.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 17/12/2026 15:10 | AvisN79/2026 | [Location d’un autocar pour une sortie de terrain pédagogique et scientifique vers le moyen Atlas au profit des étudiant ](2026-12-17_AvisN79-2026_431307.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |

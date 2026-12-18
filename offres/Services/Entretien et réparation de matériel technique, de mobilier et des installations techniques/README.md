@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 121/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-18_121-2026_431917.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
-| 18/12/2026 14:30 | 22/2026/AUS | [Entretien et Rétablissement du Standard Téléphonique, appartenant à l’Agence Urbaine de Settat, de marque Alcatel](2026-12-18_22-2026-AUS_431758.md) | AGENCE URBAINE DE SETTAT | SETTAT |
-| 18/12/2026 15:00 | 16/2026/CRRAAGD | [Maintenance Curative du réseau informatique du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-18_16-2026-CRRAAGD_431497.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
-| 18/12/2026 15:00 | OFPPT/DRBK/CFPGA/11/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-18_OFPPT-DRBK-CFPGA-11-2026_431803.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
-| 18/12/2026 15:00 | 20/12/FNC/2026 | [travaux d’entretien de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_20-12-FNC-2026_432030.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 16:00 | 22/2026 | [Entretien courant de matériel et mobilier de bureau](2026-12-18_22-2026_432158.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 19:00 | 52/2026/CQA-SAT | [Réparation et entretien du matériel technique.](2026-12-18_52-2026-CQA-SAT_432230.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
@@ -28,6 +23,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 30/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-21_30-2026-BC-AUAH_432485.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 21/12/2026 11:00 | 22/2026/aut | [Entretien et la maintenance de l’ascenseur installé au bâtiment du siège l’Agence Urbaine de Tanger.](2026-12-21_22-2026-aut_432597.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 21/12/2026 12:00 | 37/E/2026 | [Entretien curatif, fourniture des pièces de rechange d’origine constructeur ou équivalent et matières consommables pour ](2026-12-21_37-E-2026_432451.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 21/12/2026 12:00 | 118/2026 | [Entretien des postes transformateurs et groupe électrogène de la Cité universitaire d’Agadir et de son annexe.](2026-12-21_118-2026_433300.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 12:00 | 95/2026/PSSAGADIR | [la maintenance des installations d’électricité et de plomberie et de menuiserie avec mise à disposition d’un technicien ](2026-12-21_95-2026-PSSAGADIR_433142.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
@@ -40,10 +37,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | 50/2026 | [ENTRETIEN ET REPARATION DE L'ASCENSEUR installé à l’Annexe du siège central de l’Entraide Nationale sis : n° 58, Avenue ](2026-12-23_50-2026_432374.md) | ENTRAIDE NATIONALE | RABAT |
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 
-## Clôturés (116)
+## Clôturés (121)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 16/2026/CRRAAGD | [Maintenance Curative du réseau informatique du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-18_16-2026-CRRAAGD_431497.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 18/12/2026 15:00 | OFPPT/DRBK/CFPGA/11/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-18_OFPPT-DRBK-CFPGA-11-2026_431803.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
+| 18/12/2026 15:00 | 20/12/FNC/2026 | [travaux d’entretien de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_20-12-FNC-2026_432030.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 18/12/2026 14:30 | 22/2026/AUS | [Entretien et Rétablissement du Standard Téléphonique, appartenant à l’Agence Urbaine de Settat, de marque Alcatel](2026-12-18_22-2026-AUS_431758.md) | AGENCE URBAINE DE SETTAT | SETTAT |
+| 18/12/2026 14:00 | 121/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-18_121-2026_431917.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 18/12/2026 13:00 | 41/BC/2026 | [ENTRETIEN ET REPARATION DU MATERIEL, RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI ET DE L’AREF DE CASABLANCA-S](2026-12-18_41-BC-2026_431820.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 18/12/2026 12:15 | 61/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-18_61-BC-2026_431316.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 18/12/2026 12:00 | 71/2026/AUTTT | [Entretien et réparation du matériel de bureau de l’Agence Urbaine de Taroudannt-Tiznit-Tata .(Avec constitution de la ca](2026-12-18_71-2026-AUTTT_431537.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
@@ -139,8 +141,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:00 | 62/2026 | [Recharge et entretien des extincteurs aux bâtiments](2026-12-12_62-2026_427248.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 12/12/2026 14:00 | 14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-12_14-fsan-26BF_425217.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 12/12/2026 13:15 | 66/2026 | [ENTRETIEN ET REPARATION DES EQUIPEMENTS DE CUISINE ET BUANDERIE du centre d'estivage Bouznika plage relevant de la direc](2026-12-12_66-2026_427153.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
-| 12/12/2026 12:30 | 07_2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de SFP kénitra](2026-12-12_07_2026_426917.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE KENITRA | KENITRA |
-| 12/12/2026 12:00 | 26/2026 | [Entretien courant de Matériel et Mobilier de Bureau](2026-12-12_26-2026_427015.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 12/12/2026 12:00 | 17/2026 | [Entretien et réparation du mobilier et du matériel de bureau du Service de la Formation Professionnelle de Béni Mellal](2026-12-12_17-2026_426788.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
-| 11/12/2026 18:30 | CBC/DPMESSA/22-26 | [ENTRETIEN ET REPARATION DU MATERIEL TECHNIQUE](2026-12-11_CBC-DPMESSA-22-26_425969.md) | DELEGUE DES PECHES MARITIMES D'ESSAOUIRA | ESSAOUIRA |
-| 11/12/2026 18:00 | 108/2026/BG | [ENTRETIEN DE LA PLATEFORME TELEPHONIQUE ALCATEL LUCENT ET MAIN D’ŒUVRE DE LA PROVINCE](2026-12-11_108-2026-BG_425353.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |

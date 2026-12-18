@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:30 | 31/2026/SMBC/CD | [ACHAT D’ENGRAIS AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_31-2026-SMBC-CD_432012.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
-| 18/12/2026 15:00 | BC44/2026 | [ACIIAT D'ARBRES ET DE PLANTES](2026-12-18_BC44-2026_432042.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 19/12/2026 10:00 | 14/2026/CT | [Achat d’arbres, pour le compte de la commune AIT OUKABLI](2026-12-19_14-2026-CT_431675.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 19/12/2026 12:00 | 31/BC/CPZ/2026 | [FOURNITURE DES PLANTES TYPES EUCALIPTUS TORQUATA](2026-12-19_31-BC-CPZ-2026_432315.md) | Province de ZAGORA | ZAGORA |
 | 19/12/2026 15:00 | 63/2026 | [Achat d’arbres et de plantes](2026-12-19_63-2026_432633.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
@@ -19,10 +17,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 28/2026 | [Achat d’arbres et de plantes](2026-12-21_28-2026_432711.md) | Arrondissement de SOUISSI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 21/12/2026 11:30 | 89/2026/CRRAR | [Fourniture d’engrais pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet PROMEDRICE & N](2026-12-21_89-2026-CRRAR_432023.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (38)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | BC44/2026 | [ACIIAT D'ARBRES ET DE PLANTES](2026-12-18_BC44-2026_432042.md) | Commune rurale de TILEMZOUN | TAN-TAN |
+| 18/12/2026 14:30 | 31/2026/SMBC/CD | [ACHAT D’ENGRAIS AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_31-2026-SMBC-CD_432012.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
 | 18/12/2026 12:15 | 60-2026 | [ACHAT D’ENGRAIS](2026-12-18_60-2026_431699.md) | Commune urbaine de EL OUATIA | TAN-TAN |
 | 17/12/2026 16:30 | 32/2026 | [Achat d’arbre](2026-12-17_32-2026_431447.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 17/12/2026 16:00 | OFP/DRSM/CFPSA/BC07/2026 | [Achat de la matière d'œuvre et petit outillage destinés à la formation, pour la filière Aide Jardinier.](2026-12-17_OFP-DRSM-CFPSA-BC07-2026_431350.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |

@@ -6,11 +6,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 21/2026/AUS | [Achat de vêtement de travail pour personnel (chauffeurs et Agent de bureau d’ordre) de l’Agence Urbaine de Settat](2026-12-18_21-2026-AUS_431747.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 16:00 | BC46/2026 | [ACHAT HABILLEMENT DES AGENTS AYANT DROIT](2026-12-18_BC46-2026_432072.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 19/12/2026 12:00 | 25/2026 | ❌ [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_25-2026_432428.md) | Commune M'ZOUDA | CHICHAOUA |
 | 19/12/2026 14:00 | 26/2026 | [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_26-2026_432530.md) | Commune M'ZOUDA | CHICHAOUA |
 | 19/12/2026 15:00 | 20/2026 | [ACHAT D’HABILLEMENT.](2026-12-19_20-2026_432299.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 20/12/2026 12:10 | 20/WRLSH/PT/CRT/2026 | [Achat d’habillement des agents y ayant droit pour le compte de la commune de TAH.](2026-12-20_20-WRLSH-PT-CRT-2026_433176.md) | Commune rurale de TAH | TARFAYA |
 | 21/12/2026 10:00 | 30/2026 | [Acquisition de vêtements de travail au profit du personnel de la Commune d’Ouled Said](2026-12-21_30-2026_431905.md) | Commune rurale de OULAD SAID | SETTAT |
 | 21/12/2026 10:00 | 26/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-21_26-2026_432221.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
 | 21/12/2026 10:00 | 38/CAN/2026 | [Achat d'habillement des agents au profit de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-21_38-CAN-2026_432329.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
@@ -21,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 38/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-21_38-2026-INRH-CRDAKHLA_433188.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
 | 21/12/2026 12:00 | 35/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-21_35-2026_432622.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 
-## Clôturés (101)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 14:00 | 21/2026/AUS | [Achat de vêtement de travail pour personnel (chauffeurs et Agent de bureau d’ordre) de l’Agence Urbaine de Settat](2026-12-18_21-2026-AUS_431747.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 12:00 | 10/2026 | [Achat des vêtements de travail](2026-12-18_10-2026_431682.md) | Commune rurale de MOQRISSAT | OUEZZANE |
 | 18/12/2026 12:00 | 18/2026 | [Achat des tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane.](2026-12-18_18-2026_431744.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 18/12/2026 12:00 | 29/2026 | [HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-18_29-2026_431735.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
@@ -124,4 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 77/2026/PN | [Achat d’habillement au profit des plantons de la Délégation de la Promotion Nationale de la Province d'El Jadida.](2026-12-11_77-2026-PN_425707.md) | GOUVERNEUR D'EL JADIDA | EL JADIDA |
 | 11/12/2026 12:00 | 17/BC/2026 | [Achat de vêtements professionnels destinés aux femmes de ménage et aux agents de sécurité relevant de la Province d’Al-H](2026-12-11_17-BC-2026_425454.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 11/12/2026 10:00 | 35/2026/KH | [l’Achat et Fourniture d'habillement pour le personnel du Service Provincial de l'Eau relevant de la DPETL de Khémisset.](2026-12-11_35-2026-KH_425312.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 10/12/2026 20:00 | 106/2026/BG | [ACHAT D'HABILLEMENT POUR LES AGENTS Y AYANT DROIT AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN](2026-12-10_106-2026-BG_425324.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |

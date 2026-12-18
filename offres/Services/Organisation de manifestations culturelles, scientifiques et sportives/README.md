@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 12:00 | 68-ESEFB-2026 | [Organisation d'un événement scientifique « EdTech Innovation Week » pour le compte de l'École Supérieure de l'Éducation ](2026-12-19_68-ESEFB-2026_432411.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 19/12/2026 12:00 | 32/12/FNC/2026 | [Restauration collective des doctorants et membres du laboratoire IRF-SIC :Journée Scientifique IRF-SIC Lab 2026](2026-12-19_32-12-FNC-2026_432363.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 14:30 | 144/2026 | [Impression pour l'organisation d'une manifistation scientifique](2026-12-19_144-2026_432667.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
+| 21/12/2026 09:00 | 128/2026 | [Organisation de manifestations culturelles et sportives](2026-12-21_128-2026_433244.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 21/12/2026 12:00 | 24/BC/2026 | [Prestation d’animation, de sonorisation, d’audiovisuel et d’accueil à l’occasion de l’organisation du 1er Congrès provin](2026-12-21_24-BC-2026_432904.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 14:00 | Consultation143-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-21_Consultation143-2026ENSAM_432173.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 22/12/2026 12:00 | 48/2026/FLSHO | [Frais d'organisation des colloques scientifiques](2026-12-22_48-2026-FLSHO_433205.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |

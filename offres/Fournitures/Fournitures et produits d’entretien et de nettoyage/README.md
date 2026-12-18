@@ -6,10 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
-| 18/12/2026 14:00 | 015/2026 | [Achat des produits desinfectant](2026-12-18_015-2026_431930.md) | Commune rurale de BNI SALAH | CHEFCHAOUEN |
-| 18/12/2026 14:30 | 30/2026/SMBC/CD | [ACHAT DE PRODUITS ET FOURNITURE DESINFECTANTS ET D'HYGIENE AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_30-2026-SMBC-CD_431984.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
-| 18/12/2026 15:00 | 21/2026 | [Achat de produit d’hygiène (Eau de Javel) pour le district sanitaire Sidi Bernoussi](2026-12-18_21-2026_431864.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 18/12/2026 15:30 | 22/2026 | [Achat de fourniture d’hygiène et de santé pour le district sanitaire Sidi Bernoussi.](2026-12-18_22-2026_431889.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 18/12/2026 16:00 | 19/2026 | [Achat de produits d'entretien ménager](2026-12-18_19-2026_432057.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:00 | 18/2026 | [Achat de produits désinfectants.](2026-12-18_18-2026_432000.md) | Commune rurale de OULAD FREIHA | SETTAT |
@@ -18,6 +14,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 15:15 | CPA/16/2026 | [ACHAT DES PRODUITS D’ENTRETIEN MÉNAGER](2026-12-19_CPA-16-2026_432709.md) | Province de AOUSSERD | AOUSSERD |
 | 19/12/2026 22:00 | 37/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_37-2026_432880.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 19/12/2026 22:00 | 79/2026 | [entretien et renouvellement de petit matériel](2026-12-19_79-2026_432891.md) | Commune de BOUMIA | MIDELT |
+| 20/12/2026 12:00 | 15/2026 | [Achat de produits d’entretien et de nettoyage](2026-12-20_15-2026_415069.md) | Commune EL GANTOUR | YOUSSOUFIA |
+| 20/12/2026 13:00 | 27/CTAAI/2026 | [Achat de produits désinfectants](2026-12-20_27-CTAAI-2026_433224.md) | Commune rurale de AIT AISSI IHAHANE | ESSAOUIRA |
+| 20/12/2026 14:00 | 44-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 39-bc-2026 Le Président de la commune de boumalne dades d](2026-12-20_44-bc-2026_433087.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
 | 21/12/2026 09:00 | 40/2026 | [Achat de produits Désinfectants](2026-12-21_40-2026_432536.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
 | 21/12/2026 09:00 | 480/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-21_480-ENA-2026_431780.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 10:00 | 37/2026 | [ACHATS DE PRODUIT DE NETTOYAGE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM AR](2026-12-21_37-2026_431513.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
@@ -31,12 +30,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 13/2026/CM | [Achat de produits de nettoyage](2026-12-21_13-2026-CM_431912.md) | COMMUNE M'HAYA | MEKNES |
 | 21/12/2026 12:00 | 19/BC/2026 | [Achat de produits de nettoyages au profit du Conseil Provincial d'Al Hoceima](2026-12-21_19-BC-2026_432890.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 12:00 | 26/2026 | [Acquisition de bacs d’ordures.](2026-12-21_26-2026_433109.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
+| 21/12/2026 12:00 | 108/FSTE-2026 | [Entretien et réparation des bâtiments administratifs, au profit de : Département de Sciences de l'ingénieur de la FST Er](2026-12-21_108-FSTE-2026_433249.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 22/12/2026 10:00 | 33/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-22_33-2026_432571.md) | COMMUNE OULED YAICH | BENI MELLAL |
 
-## Clôturés (178)
+## Clôturés (182)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 15:00 | 21/2026 | [Achat de produit d’hygiène (Eau de Javel) pour le district sanitaire Sidi Bernoussi](2026-12-18_21-2026_431864.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 18/12/2026 14:30 | 30/2026/SMBC/CD | [ACHAT DE PRODUITS ET FOURNITURE DESINFECTANTS ET D'HYGIENE AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_30-2026-SMBC-CD_431984.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
+| 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
+| 18/12/2026 14:00 | 015/2026 | [Achat des produits desinfectant](2026-12-18_015-2026_431930.md) | Commune rurale de BNI SALAH | CHEFCHAOUEN |
 | 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
 | 18/12/2026 12:00 | 67/2026/CM | [Achat de Produits Désinfectants.](2026-12-18_67-2026-CM_431684.md) | COMMUNE MSILA | TAZA |
@@ -133,7 +137,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:30 | 34/2026/CAGBMK | [Achat de détergent et produit de nettoyage](2026-12-14_34-2026-CAGBMK_426456.md) | CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA | BENI MELLAL |
 | 14/12/2026 10:30 | 39/EXP/2026 | [ACHAT DE MATIÈRES ET FOURNITURES DE NETTOYAGE, D’HYGIÈNE ET DE SANTÉ POUR LES ÉLÈVES INTERNES DE CYCLE QUALIFIANT RELEVA](2026-12-14_39-EXP-2026_426153.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 14/12/2026 10:30 | 25/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-14_25-SB-BC-2026_427244.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
-| 14/12/2026 10:20 | 38/2026 | [Achat de produits de nettoyage pour La Direction Provinciale de l’Equipement, du Transport et de la Logistique d’Ouarzaz](2026-12-14_38-2026_427577.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
-| 14/12/2026 10:00 | BC88/2026 | [L’achat de fourniture d’entretien pour la direction régionale CNSS Guelmim Oued Noun.](2026-12-14_BC88-2026_425372.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
-| 14/12/2026 10:00 | 10/2026 | [PRODUITS D’ENTRETIEN MENAGER.](2026-12-14_10-2026_427237.md) | Province de Youssoufia | YOUSSOUFIA |
-| 14/12/2026 10:00 | 17/2026/CFRA | [Achat des produits alimentaires pour usage humain «produits de nettoyage » pour les internats de l’ISTA Route Agouray Me](2026-12-14_17-2026-CFRA_426974.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
