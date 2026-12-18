@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 37/2026 | [Entretien et réparation de matériel informatique « Ordinateur de bureau » à l’administration de CFMNTIOE OUJDA](2026-12-18_37-2026_430939.md) | COMPLEXE DE FORMATION PROFESSIONNELLE OUJDA - JERRADA | OUJDA-ANGAD |
-| 18/12/2026 10:00 | 35/2026 | ❌ [Entretien et réparation du matériel informatique](2026-12-18_35-2026_431194.md) | Commune rurale de BEN KHLIL | TAN-TAN |
-| 18/12/2026 10:30 | 23/2026 | [Réparation de matériel Informatique au profit du Conseil de la Province de Benslimane](2026-12-18_23-2026_431196.md) | Province de BENSLIMANE | BENSLIMANE |
-| 18/12/2026 11:30 | 34-2026 | [Entretien et réparation courant de matériel informatique](2026-12-18_34-2026_431129.md) | Commune urbaine de EL MARSA | LAAYOUNE |
-| 18/12/2026 12:00 | 24/12/foc/2026 | [Entretien du matériel informatique pour la FLASH AM](2026-12-18_24-12-foc-2026_431656.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 18/12/2026 12:00 | 152/2026/PSS/MOHAMMEDIA | [Entretien et réparation des imprimantes de la polyclinique CNSS Mohammedia.](2026-12-18_152-2026-PSS-MOHAMMEDIA_431635.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 18/12/2026 12:00 | 36/2026 | [Entretien et réparation du matériel informatique](2026-12-18_36-2026_431615.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 18/12/2026 15:00 | 41/EXP/2026 | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-18_41-EXP-2026_431929.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 15:00 | 28/FONC/DRCAFM/2026 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-18_28-FONC-DRCAFM-2026_432037.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
 | 18/12/2026 16:00 | OFP/DRSM/CFPSA/BC09/2026 | [Réparation des équipements informatiques en panne du CFP SOCIAL AGADIR.](2026-12-18_OFP-DRSM-CFPSA-BC09-2026_432167.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
@@ -20,13 +13,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 26/2026 | [Entretien et réparation de matériel informatique pour le complexe de formation professionnelle industriel OUJDA.](2026-12-21_26-2026_432034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 49/2026 | [Entretien et maintenance du matériel informatique .](2026-12-21_49-2026_432050.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
 | 21/12/2026 10:00 | 34/26 | [Fourniture, pose et mise en service d'un kit de transfert neuf pour l'Imprimante Xerox laser réseau multifonction A3 cou](2026-12-21_34-26_432396.md) | AGENCE URBAINE DE FES | FES |
+| 21/12/2026 10:00 | 37/2026 | [Entretien et réparation du matériel informatique .](2026-12-21_37-2026_433157.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 21/12/2026 11:00 | 25/2026 | [Prestations d’entretien, de maintenance et de réparation du matériel informatique de la Commune](2026-12-21_25-2026_432481.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 21/12/2026 13:00 | 91/2026/CRRAR | [Entretien et réparation du matériel informatique du Centre Régional de la Recherche Agronomique de Rabat, dans le cadre ](2026-12-21_91-2026-CRRAR_432510.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (47)
+## Clôturés (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 24/12/foc/2026 | [Entretien du matériel informatique pour la FLASH AM](2026-12-18_24-12-foc-2026_431656.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 18/12/2026 12:00 | 152/2026/PSS/MOHAMMEDIA | [Entretien et réparation des imprimantes de la polyclinique CNSS Mohammedia.](2026-12-18_152-2026-PSS-MOHAMMEDIA_431635.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 18/12/2026 12:00 | 36/2026 | [Entretien et réparation du matériel informatique](2026-12-18_36-2026_431615.md) | Commune rurale de BEN KHLIL | TAN-TAN |
+| 18/12/2026 11:30 | 34-2026 | [Entretien et réparation courant de matériel informatique](2026-12-18_34-2026_431129.md) | Commune urbaine de EL MARSA | LAAYOUNE |
+| 18/12/2026 10:30 | 23/2026 | [Réparation de matériel Informatique au profit du Conseil de la Province de Benslimane](2026-12-18_23-2026_431196.md) | Province de BENSLIMANE | BENSLIMANE |
+| 18/12/2026 10:00 | 37/2026 | [Entretien et réparation de matériel informatique « Ordinateur de bureau » à l’administration de CFMNTIOE OUJDA](2026-12-18_37-2026_430939.md) | COMPLEXE DE FORMATION PROFESSIONNELLE OUJDA - JERRADA | OUJDA-ANGAD |
+| 18/12/2026 10:00 | 35/2026 | ❌ [Entretien et réparation du matériel informatique](2026-12-18_35-2026_431194.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 18/12/2026 09:00 | 79/FONC/2026/FSHSK | [ENTRETIEN DES PHOTOCOPIEURS](2026-12-18_79-FONC-2026-FSHSK_431472.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
 | 17/12/2026 16:00 | 38/2026/DRSPS | [Entretien et réparation du matériel informatique relevant de la direction régionale de la santé et de la protection soci](2026-12-17_38-2026-DRSPS_430537.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
 | 17/12/2026 16:00 | 62/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-17_62-2026_431383.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |

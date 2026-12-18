@@ -2,25 +2,28 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 11:00 | 333/2026 | [Achat de matériel d’enseignement dans le cadre de la formation continue du Pr EL BIAZ.](2026-12-18_333-2026_431265.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 18/12/2026 12:00 | 24/2026 | [Achat de fauteuil de conférence avec accoudoir pour l’amphithéâtre de l’annexe d’Azilal du Centre Régional des Métiers d](2026-12-18_24-2026_431490.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | AZILAL |
-| 18/12/2026 12:00 | 204/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-18_204-2026_431599.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 18/12/2026 12:00 | BC87/ESTBM/26 | [Acquisition de mobilier d'enseignement au compte d'ESTBM](2026-12-18_BC87-ESTBM-26_431560.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 18/12/2026 16:30 | 28/FNC/2026 | [Achat de matériel scientifique](2026-12-18_28-FNC-2026_432170.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 19/12/2026 13:30 | 341/2026 | [Matériel d’enseignement pour la FMPDF.](2026-12-19_341-2026_432575.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 17:00 | 210/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-19_210-2026_432339.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 21/12/2026 10:30 | 95/2026ESTF | [ACHAT DE MOBILIER D'ENSEIGNEMENT POUR LE COMPTE DU DEPARTEMNT G.INF RUBRIQUE :ACHAT DE MOBILIER D'ENSEIGNEMENT ET DE LAB](2026-12-21_95-2026ESTF_432839.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 22/12/2026 10:00 | 156/2026/FSO | [Achat de mobilier d'enseignement pour la Faculté des Sciences d'Oujda](2026-12-22_156-2026-FSO_433098.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:30 | 91/MR/2026 | [Achat de Mobilier d'enseignement des salles de ressources pour la qualification et le soutien au profit des élèves en si](2026-12-22_91-MR-2026_433196.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
+| 23/12/2026 11:00 | 36/DRHAG/2026 | [Acquisition et pose de moquettes et tapis destinés aux salles de conférence, salles VIP et bureaux du siège et de l’anne](2026-12-23_36-DRHAG-2026_428430.md) | HAUT COMMISSARIAT AU PLAN | RABAT |
 
-## Clôturés (13)
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 24/2026 | [Achat de fauteuil de conférence avec accoudoir pour l’amphithéâtre de l’annexe d’Azilal du Centre Régional des Métiers d](2026-12-18_24-2026_431490.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | AZILAL |
+| 18/12/2026 12:00 | 204/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-18_204-2026_431599.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 18/12/2026 12:00 | BC87/ESTBM/26 | [Acquisition de mobilier d'enseignement au compte d'ESTBM](2026-12-18_BC87-ESTBM-26_431560.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
+| 18/12/2026 11:00 | 333/2026 | [Achat de matériel d’enseignement dans le cadre de la formation continue du Pr EL BIAZ.](2026-12-18_333-2026_431265.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 17/12/2026 15:30 | 134/2026 | [Fourniture et pose de tableaux blancs magnétiques émaillés, effaçables à sec, au profit de la Faculté des Sciences Jurid](2026-12-17_134-2026_430067.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 17/12/2026 14:30 | 109/FONC/2026/FLLA | [Achat de tableaux magnétiques au profit de la FLLA.](2026-12-17_109-FONC-2026-FLLA_431245.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 17/12/2026 13:30 | 145/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT](2026-12-17_145-ESTS-2026_431053.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |

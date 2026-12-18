@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 31/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-18_31-2026_431495.md) | Commune SAADA | MARRAKECH |
-| 18/12/2026 11:30 | 20/2026 | [Achat des costumes, chemises, chaussures et cravates en faveur des chauffeurs](2026-12-18_20-2026_430964.md) | AGENCE URBAINE DE MEKNES | MEKNES |
-| 18/12/2026 12:00 | 10/2026 | [Achat des vêtements de travail](2026-12-18_10-2026_431682.md) | Commune rurale de MOQRISSAT | OUEZZANE |
-| 18/12/2026 12:00 | 18/2026 | [Achat des tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane.](2026-12-18_18-2026_431744.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
-| 18/12/2026 12:00 | 29/2026 | [HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-18_29-2026_431735.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 18/12/2026 12:00 | 116/2026 | [Acquisition d'habillement pour les agents de l'ENSAM - Rabat](2026-12-18_116-2026_431659.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 18/12/2026 14:00 | 21/2026/AUS | [Achat de vêtement de travail pour personnel (chauffeurs et Agent de bureau d’ordre) de l’Agence Urbaine de Settat](2026-12-18_21-2026-AUS_431747.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 16:00 | BC46/2026 | [ACHAT HABILLEMENT DES AGENTS AYANT DROIT](2026-12-18_BC46-2026_432072.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 19/12/2026 12:00 | 25/2026 | ❌ [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_25-2026_432428.md) | Commune M'ZOUDA | CHICHAOUA |
@@ -24,11 +18,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 14/2026 | [Achat d’habillement pour les agents de l’arrondissement El Youssoufia, Y ayant droit](2026-12-21_14-2026_431913.md) | Arrondissement de EL YOUSSOUFIA | RABAT |
 | 21/12/2026 12:00 | 19/2026 | [Achat d’habillement pour le compte des Archives du Maroc](2026-12-21_19-2026_432225.md) | ARCHIVES DU MAROC | RABAT |
 | 21/12/2026 12:00 | 25/BC/2026 | [Achat de vêtements professionnels destinés aux femmes de ménage et aux agents de sécurité relevant de la Province d’Al-H](2026-12-21_25-BC-2026_432908.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 12:00 | 38/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-21_38-2026-INRH-CRDAKHLA_433188.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
+| 21/12/2026 12:00 | 35/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-21_35-2026_432622.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 
-## Clôturés (95)
+## Clôturés (101)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 10/2026 | [Achat des vêtements de travail](2026-12-18_10-2026_431682.md) | Commune rurale de MOQRISSAT | OUEZZANE |
+| 18/12/2026 12:00 | 18/2026 | [Achat des tenues vestimentaires destinées aux chauffeurs de l’Agence urbaine de Larache-Ouezzane.](2026-12-18_18-2026_431744.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
+| 18/12/2026 12:00 | 29/2026 | [HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-18_29-2026_431735.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
+| 18/12/2026 12:00 | 116/2026 | [Acquisition d'habillement pour les agents de l'ENSAM - Rabat](2026-12-18_116-2026_431659.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 18/12/2026 11:30 | 20/2026 | [Achat des costumes, chemises, chaussures et cravates en faveur des chauffeurs](2026-12-18_20-2026_430964.md) | AGENCE URBAINE DE MEKNES | MEKNES |
+| 18/12/2026 10:00 | 31/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-18_31-2026_431495.md) | Commune SAADA | MARRAKECH |
 | 17/12/2026 16:00 | 33/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-17_33-2026_430495.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 17/12/2026 15:00 | 15/2026/CRRAAGD | [Achat de vêtements spéciaux et habillement de travail au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_15-2026-CRRAAGD_431305.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 17/12/2026 12:00 | 29/2026 | [Achat d'habillement des agents y ayant droits pour le compte de la commune de Bitit](2026-12-17_29-2026_427931.md) | Commune rurale de BITIT | EL-HAJEB |
@@ -123,4 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 17/BC/2026 | [Achat de vêtements professionnels destinés aux femmes de ménage et aux agents de sécurité relevant de la Province d’Al-H](2026-12-11_17-BC-2026_425454.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 11/12/2026 10:00 | 35/2026/KH | [l’Achat et Fourniture d'habillement pour le personnel du Service Provincial de l'Eau relevant de la DPETL de Khémisset.](2026-12-11_35-2026-KH_425312.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 10/12/2026 20:00 | 106/2026/BG | [ACHAT D'HABILLEMENT POUR LES AGENTS Y AYANT DROIT AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN](2026-12-10_106-2026-BG_425324.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 10/12/2026 16:40 | BC/54/2026/CH | [FOURNITURE D’HABILLEMENT POUR LE PERSONNEL CHARGE DE L’ENTRETIEN DU RESEAU ROUTIER DE LA DPETL DE CHEFCHAOUEN /PROVINCE ](2026-12-10_BC-54-2026-CH_425257.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |

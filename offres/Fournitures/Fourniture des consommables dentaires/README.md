@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 10:00 | 67/2026/EDST | [Achat des produits consommables dentaires relevant du District Sanitaire de Tétouan](2026-12-21_67-2026-EDST_433065.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 
 ## Clôturés (5)
 

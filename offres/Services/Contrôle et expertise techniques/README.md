@@ -2,20 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | BC33/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-18_BC33-2026_431531.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
-| 18/12/2026 12:00 | 117/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du log](2026-12-18_117-2026-DRANEF-MS_431612.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
-| 18/12/2026 12:30 | 23/2026 | [Expertise technique générale du Béton des pistes relevant aux différentes douras Ain Beida.](2026-12-18_23-2026_431729.md) | Commune rurale de AIN BEIDA | OUEZZANE |
 | 21/12/2026 12:00 | 66/2026/EDST | [Suivi des travaux d'aménagement des structures sanitaires, ruraux et urbains, relevant du District Sanitaire de Tétouan](2026-12-21_66-2026-EDST_432197.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 22/12/2026 11:00 | 03RGON/2026 | [Contrôle, vérification, testes et validation des notes de calcules, plans, et travaux d'aménagement de l’Agence ANAPEC p](2026-12-22_03RGON-2026_433027.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 22/12/2026 15:00 | 47/2026/AREP-CS | [CONTROLE ET EXPERTISE TECHNIQUES DES INSTALLATIONS ET EQUIPEMENTS ELECTRIQUE AU SIEGE DE L’AGENCE REGIONALE D’EXECUTION ](2026-12-22_47-2026-AREP-CS_432818.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 
-## Clôturés (38)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:30 | 23/2026 | [Expertise technique générale du Béton des pistes relevant aux différentes douras Ain Beida.](2026-12-18_23-2026_431729.md) | Commune rurale de AIN BEIDA | OUEZZANE |
+| 18/12/2026 12:00 | 117/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du log](2026-12-18_117-2026-DRANEF-MS_431612.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
+| 18/12/2026 10:00 | BC33/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-18_BC33-2026_431531.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 17/12/2026 21:00 | 27/BC/CPZ/2026 | [PRESTATIONS DE LABORATOIRE RELATIVES À L’ÉTUDE GÉOTECHNIQUE, AU CONTRÔLE DE LA QUALITÉ DES MATÉRIAUX ET AU SUIVI DES TRA](2026-12-17_27-BC-CPZ-2026_431496.md) | Province de ZAGORA | ZAGORA |
 | 17/12/2026 13:00 | 51/CSO/2026 | [ETUDE D’EXPERTISE, ANALYSE ET CONTROLE DE LA STABILITE DES BATIMENTS DU SIEGE DE LA COMMUNE DE SIDI OUASSAY PROVINCE DE ](2026-12-17_51-CSO-2026_431151.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |
 | 17/12/2026 12:00 | 29/2026 | [SUIVI ET CONTROLE DES TRAVAUX D'AMENAGEMENT ET CONSTRUCTION DES PISTES AUX DOUARS RELEVANT DE LA COMMUNE KASBAT BEN MCHI](2026-12-17_29-2026_430978.md) | Commune rurale de KASBAT BEN MCHICH | BERRECHID |

@@ -2,20 +2,20 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (3)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 19/12/2026 12:00 | 107/2026/GST | [Recharge des extincteurs des différents locaux Pour le District Sanitaire De Ouazzane.](2026-12-19_107-2026-GST_432262.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
+| 21/12/2026 10:30 | 08/2026/BF/CFP | [L'entretien et réparation du matériel et outillage " Recharge, Vérification et Entretien des Extincteurs" des EFP releva](2026-12-21_08-2026-BF-CFP_432355.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
+| 21/12/2026 14:00 | 41/2026 | [Entretien, vérification, maintenance et réparation des installations de sécurité incendie, notamment des Robinets d’Ince](2026-12-21_41-2026_431901.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
+
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 13:00 | 39CFP/2026 | [Vérification, entretien et recharge des extincteurs installés dans les locaux des établissements relevant du CFP Settat.](2026-12-18_39CFP-2026_431652.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 18/12/2026 13:00 | 21CBA/2026 | [Vérification, entretien et recharge des extincteurs installés dans les locaux des établissements relevant du CFP Ben Ahm](2026-12-18_21CBA-2026_431605.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN AHMED | MAROC, SETTAT |
-| 19/12/2026 12:00 | 107/2026/GST | [Recharge des extincteurs des différents locaux Pour le District Sanitaire De Ouazzane.](2026-12-19_107-2026-GST_432262.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
-| 21/12/2026 10:30 | 08/2026/BF/CFP | [L'entretien et réparation du matériel et outillage " Recharge, Vérification et Entretien des Extincteurs" des EFP releva](2026-12-21_08-2026-BF-CFP_432355.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
-| 21/12/2026 14:00 | 41/2026 | [Entretien, vérification, maintenance et réparation des installations de sécurité incendie, notamment des Robinets d’Ince](2026-12-21_41-2026_431901.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
-
-## Clôturés (23)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 17/12/2026 14:00 | 46/2026 | [Vérification et recharge des extincteurs de la cité Universitaire de Safi.](2026-12-17_46-2026_431106.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 | 17/12/2026 12:00 | 18/2026 | [Remise en état et recharge d’extincteurs](2026-12-17_18-2026_430160.md) | ARCHIVES DU MAROC | RABAT |
 | 17/12/2026 09:30 | 30/12/FNC/2026 | [Entretien, vérification et recharge des extincteurs de la Faculté des Sciences d'El Jadida.](2026-12-17_30-12-FNC-2026_430616.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |

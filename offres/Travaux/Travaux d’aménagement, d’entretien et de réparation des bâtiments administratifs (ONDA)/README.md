@@ -2,15 +2,14 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 12:00 | Consultation-028/2026 | [Aménagement et équipement du bureau de piste au sein de l'Aéroport de Guelmime](2026-12-18_Consultation-028-2026_431740.md) | ONDA - AEROPORT GUELMIM | GUELMIM |
-
-## Clôturés (2)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 15/12/2026 11:00 | 0044/DP/EUN/2026 | [Entretien et Création des Bureaux à l'aéroport Laayoune Hassan Ier](2026-12-15_0044-DP-EUN-2026_429136.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
 | 14/12/2026 12:00 | 28/DP/AHU/2026 | [Travaux d'entretien des bâtiments et plateforme de l’Aéroport d’Al Hoceima Chérif El Idrissi](2026-12-14_28-DP-AHU-2026_427206.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |

@@ -2,17 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 59/2026 | [Modification de réseaux basse tension du bd Zrektouni tranche 2 /CT Khénifra](2026-12-18_59-2026_431040.md) | Commune urbaine de KHENIFRA | KHENIFRA |
-| 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |
-| 18/12/2026 12:00 | 56GH2026 | [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_56GH2026_431569.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
-| 18/12/2026 12:00 | 55GH2026 | ❌ [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_55GH2026_431554.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
-| 18/12/2026 12:00 | 79/2026/CT | [EXTENSION ET BRANCHEMENT DE RÉSEAU D'EAU POTABLE AU PARC COMMUNAL SITUÉ À DOUAR BOUZOUG À TEMSIA](2026-12-18_79-2026-CT_431611.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
-| 18/12/2026 12:50 | 29/2026 | [: ENTRETIEN COURANT D’OUVRAGE D’ELECTRITE PUBLIQUE POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_29-2026_431610.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
-| 18/12/2026 13:00 | 57/GH/2026 | [Travaux de branchement BORNE FONTAINE au douar AOUZIENNE CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_57-GH-2026_431823.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
 | 18/12/2026 15:30 | 42/INV/2026 | [TRAVAUX DE BRANCHEMENT ET EXTENSION ET DEPLACEMENT DU RÉSEAU LOCAL ET CONDUITED'EAU POTABLE Y COMPRIS LES TRAVAUX TIERS ](2026-12-18_42-INV-2026_432036.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 16:00 | 32/LAKH/2026 | [Aménagement et réparation des canalisations d'alimentation en eau potable endommagées.](2026-12-18_32-LAKH-2026_431835.md) | Commune de LAKHZAZRA | SETTAT |
 | 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
@@ -20,15 +13,23 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 19/12/2026 13:00 | 58-2026 | [EXTENSION DU RESEAU D EAU POTABLE AU DOUAR AIN JORF,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_58-2026_432517.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 19/12/2026 15:00 | 69/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-19_69-2026_432343.md) | Commune AGHBAL | BERKANE |
 | 21/12/2026 12:00 | 79/DPSS/2026 | [BRANCHEMENT EN ELECTRICITE DE TROIS (03) ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI SLIMANE.](2026-12-21_79-DPSS-2026_432933.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |
+| 21/12/2026 12:00 | 33-2026 | ❌ [ANNULATION D'AVIS D'ACHAT N°31/2026 -Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune I](2026-12-21_33-2026_433105.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 21/12/2026 12:05 | 80/DPSS/2026 | [BRANCHEMENT EN EAU DE QUATRE (04) ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI SLIMANE.](2026-12-21_80-DPSS-2026_432950.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |
 | 21/12/2026 14:00 | 11/2026 | [Travaux de raccordement au réseau d'eau potable de 16 (seize) écoles primaires relevant de la direction provinciale de l](2026-12-21_11-2026_432624.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 
-## Clôturés (28)
+## Clôturés (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 13:00 | 57/GH/2026 | [Travaux de branchement BORNE FONTAINE au douar AOUZIENNE CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_57-GH-2026_431823.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
+| 18/12/2026 12:50 | 29/2026 | [: ENTRETIEN COURANT D’OUVRAGE D’ELECTRITE PUBLIQUE POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_29-2026_431610.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
+| 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |
+| 18/12/2026 12:00 | 56GH2026 | [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_56GH2026_431569.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
+| 18/12/2026 12:00 | 55GH2026 | ❌ [Travaux de branchement BORNE FONTAINE au douar THAOUCHA CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_55GH2026_431554.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
+| 18/12/2026 12:00 | 79/2026/CT | [EXTENSION ET BRANCHEMENT DE RÉSEAU D'EAU POTABLE AU PARC COMMUNAL SITUÉ À DOUAR BOUZOUG À TEMSIA](2026-12-18_79-2026-CT_431611.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
+| 18/12/2026 10:00 | 59/2026 | [Modification de réseaux basse tension du bd Zrektouni tranche 2 /CT Khénifra](2026-12-18_59-2026_431040.md) | Commune urbaine de KHENIFRA | KHENIFRA |
 | 17/12/2026 21:00 | 16/2026 | [TRAVAUX DE REALISATION DES FORAGES D EXPLOITATION AUX DIVERS DOUARS RELEVANTDE LA COMMUNE DE MGARTO](2026-12-17_16-2026_431542.md) | Commune de M'GARTO | SETTAT |
 | 17/12/2026 12:00 | 19/2026 | [Extension du réseau électrique au douars Ait Hmmi .](2026-12-17_19-2026_428085.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Électrification BT d'un puis et de quelques logements à travers la CT TABIA par des compteur 2F (Province Azilal).](2026-12-17_31-2026_430718.md) | Commune rurale de TABIA | AZILAL |

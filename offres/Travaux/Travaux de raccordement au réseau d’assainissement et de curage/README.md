@@ -2,12 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 09:00 | 46/2026 | [Fourniture, mise en service et pose d'une unité de traitement des eaux usées SBR capacité 50 m3/j](2026-12-21_46-2026_432863.md) | Commune de TIOUGHZA | SIDI IFNI |
 | 21/12/2026 12:00 | 69/2026 | [TRAVAUX DE BRANCHEMENT AU RÉSEAU D'EAU POTABLE ET D'ASSAINISSEMENT DU LYCEE COLLEGIAL SALEK RAMDAN ALOUAT A LAAYOUNE](2026-12-21_69-2026_432338.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 21/12/2026 12:00 | 47/2026 | [Aménagement des canalisations du réseau au Douar Oulad Said](2026-12-21_47-2026_432920.md) | Commune LABRIKIYNE | REHAMNA |
 | 24/12/2026 15:00 | 42/2026 | [Travaux de raccordement au réseau d’assainissement de Cinq Etablissements qui sont : Lycée Qualifiant Abou Bakr Siddiq, ](2026-12-24_42-2026_431202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 
 ## Clôturés (8)

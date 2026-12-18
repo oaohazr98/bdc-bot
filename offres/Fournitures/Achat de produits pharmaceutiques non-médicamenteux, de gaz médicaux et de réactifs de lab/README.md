@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | OFPPT/DRBK/CFP-BM2/11/2026 | [Achat des matières d’œuvres et d’outillages destinés à la formation, secteur : Métiers de Santé pour l’Institut de Forma](2026-12-18_OFPPT-DRBK-CFP-BM2-11-2026_431443.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 18/12/2026 14:00 | AA_BC_70_2026ACD | [ACHAT DE MATIERES ET FOURNITURES D’HYGIENE POUR LES LYCEES RELEVANTS DE LA DP DU MENFP DE JERADA](2026-12-18_AA_BC_70_2026ACD_431722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 18/12/2026 15:00 | 21/2026/OFPPT/CMC-BMK | [Achat des produits pharmaceutiques pour la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_21-2026-OFPPT-CMC-BMK_431480.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 19/12/2026 12:00 | 30/12/FNC/2026 | [matière première pour laboratoire LBCGM](2026-12-19_30-12-FNC-2026_432318.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -25,10 +24,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 14/2026/CAAT | [Achat de produits désinfectants au profit de la commune Ain Attig.](2026-12-21_14-2026-CAAT_432644.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 051/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-21_051-2026_432837.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 
-## Clôturés (55)
+## Clôturés (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 10:00 | OFPPT/DRBK/CFP-BM2/11/2026 | [Achat des matières d’œuvres et d’outillages destinés à la formation, secteur : Métiers de Santé pour l’Institut de Forma](2026-12-18_OFPPT-DRBK-CFP-BM2-11-2026_431443.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 17/12/2026 16:30 | BC43/2026 | [Achat e de Produit de vaccination](2026-12-17_BC43-2026_431170.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 17/12/2026 14:30 | R1/HMYR/3/2026 | [achat d’oxygène médical bouteille et liquide](2026-12-17_R1-HMYR-3-2026_431059.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
 | 17/12/2026 13:00 | 55/2026 | [Achat d’articles en produits parapharmaceutiques destinés à la direction Région Tétouan Al-Hoceima.](2026-12-17_55-2026_430745.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |

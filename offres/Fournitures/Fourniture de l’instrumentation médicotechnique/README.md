@@ -2,23 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 11:00 | R1/HER/20/2026 | [ACHAT D'INSTRUMENTATION MEDICO-TECHNIQUE](2026-12-18_R1-HER-20-2026_430227.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 14:00 | HER/26/2026 | [ACHAT DE FOURNITURE POUR ATELIER D'ORTHOPEDIE](2026-12-18_HER-26-2026_431631.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 14:10 | HER/29/2026 | [ACHAT DE FOURNITURE POUR ATELIER D'ORTHOLOPEDIE](2026-12-18_HER-29-2026_431661.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 15:56 | 36/DSFA/2026 | [Achat des instruments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_36-DSFA-2026_432151.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 21/12/2026 10:00 | 23/2026 | [ACHAT DE PETIT MATERIEL POUR B.C.H A LA COMMUNE HARHOURA PERFECTURE DE SKHIRAT TEMARA](2026-12-21_23-2026_431551.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 21/12/2026 11:00 | R3/BCHSR/15/2026 | [Achat d'instrumentation médico-technique](2026-12-21_R3-BCHSR-15-2026_426901.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 21/12/2026 12:00 | 200/AE/2026 | [Acquisition d’un distributeur en boîtes de petri automatisé](2026-12-21_200-AE-2026_433115.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 21/12/2026 12:00 | 198/AE/2026 | [Acquisition d'une centrifugeuse de paillasse réfrigérée 15 000 RPM](2026-12-21_198-AE-2026_433100.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 22/12/2026 15:00 | 80/2026/SAD/GSTTTA | [L’Achat des instruments pour le service Chirurgie Pédiatrique Traumatologie-Orthopédie pour l’Hôpital Universitaire Mère](2026-12-22_80-2026-SAD-GSTTTA_432241.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 23/12/2026 11:00 | BCHSR/64/2026 | [Achat d'instrumentation médico-technique.](2026-12-23_BCHSR-64-2026_431897.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (20)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 11:00 | R1/HER/20/2026 | [ACHAT D'INSTRUMENTATION MEDICO-TECHNIQUE](2026-12-18_R1-HER-20-2026_430227.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 17/12/2026 13:00 | 86/2026 | [Achat de matériel et d’accessoires médicotechniques destiné à l’hôpital Mohammed VI relevant du district sanitaire Al Ho](2026-12-17_86-2026_430225.md) | ESPACE - DISTRICT SANITAIRE AL HOCEIMA | AL HOCEIMA |
 | 17/12/2026 12:30 | 22/2026 | [Achat d’instrumentation médico technique pour le bloc opératoire relevant du District Sanitaire Casa-Anfa.](2026-12-17_22-2026_430838.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 17/12/2026 12:00 | 37/2026 | [Fourniture de petit matériel médicotechnique pour le B.C.H.](2026-12-17_37-2026_431001.md) | Commune Urbaine de GHZNAYA | TANGER-ASSILAH |

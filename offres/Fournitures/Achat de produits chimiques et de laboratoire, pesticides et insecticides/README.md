@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 11:00 | 84/2026/CRRAR | [Achat de produits chimiques, de matières fertilisantes et de produits phytosanitaires pour le Centre Régional de la Rech](2026-12-18_84-2026-CRRAR_426980.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 18/12/2026 14:00 | 116/2026/CHM6M | [L’achat des réactifs au profit du service génétique au Centre de Recherche Clinique relevant du Centre Hospitalo-Univers](2026-12-18_116-2026-CHM6M_430711.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | 114/2026/CHM6M | [L’achat des réactifs au profit de laboratoire d’analyses biologiques de l’hôpital Ibn Tofail relevant du Centre Hospital](2026-12-18_114-2026-CHM6M_430646.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | OFP/DRSM/71/2026/DR | [Achat de produits chimiques et verrerie de laboratoire au profit de l’ISI Agroalimentaire Agadir](2026-12-18_OFP-DRSM-71-2026-DR_431777.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
@@ -28,10 +27,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (66)
+## Clôturés (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 11:00 | 84/2026/CRRAR | [Achat de produits chimiques, de matières fertilisantes et de produits phytosanitaires pour le Centre Régional de la Rech](2026-12-18_84-2026-CRRAR_426980.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 17/12/2026 16:30 | BC-234-ISSS-2026 | [Achat de réactifs chimiques dans le cadre du projet VPMA4, Institut Supérieur des Sciences de la Santé Université Hassan](2026-12-17_BC-234-ISSS-2026_425181.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 16:25 | 50/2026 | [Achat de fourniture d'entretien et désinfection pour la Cité Universitaire de Settat](2026-12-17_50-2026_431463.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 17/12/2026 16:00 | 42/2026/CMCDAK | [Acquisition de MO&PO destinée à la formation (Agroindustrie ) au profit de la Cité des Métiers et des compétences (CMC D](2026-12-17_42-2026-CMCDAK_431310.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | DAKHLA |

@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 70/ESTKS/2026 | [Achat de Rames de papier au profit de l’EST – El Kelâa des Sraghna.](2026-12-18_70-ESTKS-2026_431326.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
-| 18/12/2026 12:00 | 90/2026 | [Achat des agendas et calendriers pour la Polyclinique CNSS Oujda](2026-12-18_90-2026_431452.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 18/12/2026 12:00 | 5/2026 | [ACHAT DES IMPRIMES](2026-12-18_5-2026_431712.md) | Arrondissement de AL-FIDA | CASABLANCA |
-| 18/12/2026 12:00 | 50/2026CMC | [Achat de papiers et cartons d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cit](2026-12-18_50-2026CMC_431638.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 14:00 | HER/24/2026 | [Achat des imprimés techniques](2026-12-18_HER-24-2026_431755.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 18/12/2026 16:00 | 127/2026 | [Achat des imprimés pour la polyclinique CNSS](2026-12-18_127-2026_432104.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
@@ -22,12 +17,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 23/2026 | [achat d' imprimes EX 2026](2026-12-21_23-2026_432276.md) | Commune OULAD ZARRAD | MAROC, EL KELAA DES SRAGHNA |
 | 21/12/2026 12:00 | 79/2026 | [Achat des fournitures et impressions](2026-12-21_79-2026_432691.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 21/12/2026 12:00 | 07-2026 | [Fournitures de bureau, produits d'impression, papeterie et imprimés Pour LA Commune de SIDI ALI](2026-12-21_07-2026_432931.md) | Commune de SIDI ALI | ERRACHIDIA |
+| 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
-## Clôturés (57)
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 90/2026 | [Achat des agendas et calendriers pour la Polyclinique CNSS Oujda](2026-12-18_90-2026_431452.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 18/12/2026 12:00 | 5/2026 | [ACHAT DES IMPRIMES](2026-12-18_5-2026_431712.md) | Arrondissement de AL-FIDA | CASABLANCA |
+| 18/12/2026 12:00 | 50/2026CMC | [Achat de papiers et cartons d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cit](2026-12-18_50-2026CMC_431638.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 18/12/2026 11:00 | 26JZN0074 | [Achat de papier thermique](2026-12-18_26JZN0074_426756.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 18/12/2026 10:00 | 70/ESTKS/2026 | [Achat de Rames de papier au profit de l’EST – El Kelâa des Sraghna.](2026-12-18_70-ESTKS-2026_431326.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 17/12/2026 15:30 | BDC30/2026/CAM | [ACHAT DE Papier A5](2026-12-17_BDC30-2026-CAM_431273.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
 | 17/12/2026 15:30 | 25/2026 | [Achat des imprimés de pèlerinage relevant du District Sanitaire Casa-Anfa.](2026-12-17_25-2026_431251.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 17/12/2026 12:00 | 08/eciom/2026 | [Achat de consommables d'impression ( toners pour imprimantes)](2026-12-17_08-eciom-2026_425059.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE OUED EL MAKHAZINE | MAROC, LARACHE |

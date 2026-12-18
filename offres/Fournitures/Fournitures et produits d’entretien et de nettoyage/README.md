@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 48/2026/OR/OZ/BC | [Achat de détergents, de produits de nettoyage et d'hygiène pour le compte de l’ORMVAO.](2026-12-18_48-2026-OR-OZ-BC_431432.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
-| 18/12/2026 10:00 | 04PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-18_04PN-2026_430844.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
-| 18/12/2026 12:00 | 67/2026/CM | [Achat de Produits Désinfectants.](2026-12-18_67-2026-CM_431684.md) | COMMUNE MSILA | TAZA |
-| 18/12/2026 12:00 | 22/2026-CRMEFDT | [Achat de Produits d’Hygiène et de désinfection](2026-12-18_22-2026-CRMEFDT_431459.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DRAA TAFILALET | ERRACHIDIA, OUARZAZATE |
-| 18/12/2026 12:00 | 55/2026/DR4/ONSSA | [Achat de produits d'hygiène et de désinfection](2026-12-18_55-2026-DR4-ONSSA_430882.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
 | 18/12/2026 14:00 | 015/2026 | [Achat des produits desinfectant](2026-12-18_015-2026_431930.md) | Commune rurale de BNI SALAH | CHEFCHAOUEN |
 | 18/12/2026 14:30 | 30/2026/SMBC/CD | [ACHAT DE PRODUITS ET FOURNITURE DESINFECTANTS ET D'HYGIENE AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_30-2026-SMBC-CD_431984.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
@@ -31,17 +24,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 14/2026 | [Achat de Produits d’Entretien Ménager.](2026-12-21_14-2026_432664.md) | Commune urbaine de OUISLANE | MAROC, MEKNES |
 | 21/12/2026 10:00 | 21/2026/CR | [Achat de Produits Désinfectants](2026-12-21_21-2026-CR_432632.md) | Commune rurale de RGHIOUA | TAOUNATE |
 | 21/12/2026 10:00 | 23/2026 | [ACHAT DES PRODUITS DESINFECTANT](2026-12-21_23-2026_432789.md) | Commune MEJJI | ESSAOUIRA |
+| 21/12/2026 10:00 | 31/2026 | [Achat de détergent et produit de nettoyage](2026-12-21_31-2026_433043.md) | Commune rurale de OULAD SAID | SETTAT |
 | 21/12/2026 11:00 | 43-2026 | [Achat de Produits de Désinfection](2026-12-21_43-2026_430980.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 61-2026-CNSSDRO | [Achat produits d’entretien pour la Direction Régionale CNSS Orient et agences rattachées y compris la DCO/Perception](2026-12-21_61-2026-CNSSDRO_431471.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 11:00 | 89/MR/2026 | [Achat de produits d'hygiene et de désinfection pour la direction provinciale de Marrakech.](2026-12-21_89-MR-2026_432417.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 | 21/12/2026 12:00 | 13/2026/CM | [Achat de produits de nettoyage](2026-12-21_13-2026-CM_431912.md) | COMMUNE M'HAYA | MEKNES |
 | 21/12/2026 12:00 | 19/BC/2026 | [Achat de produits de nettoyages au profit du Conseil Provincial d'Al Hoceima](2026-12-21_19-BC-2026_432890.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 12:00 | 26/2026 | [Acquisition de bacs d’ordures.](2026-12-21_26-2026_433109.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
 | 22/12/2026 10:00 | 33/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-22_33-2026_432571.md) | COMMUNE OULED YAICH | BENI MELLAL |
 
-## Clôturés (171)
+## Clôturés (178)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
+| 18/12/2026 12:00 | 67/2026/CM | [Achat de Produits Désinfectants.](2026-12-18_67-2026-CM_431684.md) | COMMUNE MSILA | TAZA |
+| 18/12/2026 12:00 | 22/2026-CRMEFDT | [Achat de Produits d’Hygiène et de désinfection](2026-12-18_22-2026-CRMEFDT_431459.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DRAA TAFILALET | ERRACHIDIA, OUARZAZATE |
+| 18/12/2026 12:00 | 55/2026/DR4/ONSSA | [Achat de produits d'hygiène et de désinfection](2026-12-18_55-2026-DR4-ONSSA_430882.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 18/12/2026 10:00 | 48/2026/OR/OZ/BC | [Achat de détergents, de produits de nettoyage et d'hygiène pour le compte de l’ORMVAO.](2026-12-18_48-2026-OR-OZ-BC_431432.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
+| 18/12/2026 10:00 | 04PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-18_04PN-2026_430844.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 17/12/2026 16:10 | 49/2026 | [Achat de détergents et produits de nettoyage pour le service lingerie et des services administratifs de la Cité Universi](2026-12-17_49-2026_431440.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 17/12/2026 15:30 | 26/2026 | [Achat de produits désinfectants](2026-12-17_26-2026_431242.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
 | 17/12/2026 14:30 | 49/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_49-2026_430972.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
@@ -135,10 +137,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | BC88/2026 | [L’achat de fourniture d’entretien pour la direction régionale CNSS Guelmim Oued Noun.](2026-12-14_BC88-2026_425372.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 14/12/2026 10:00 | 10/2026 | [PRODUITS D’ENTRETIEN MENAGER.](2026-12-14_10-2026_427237.md) | Province de Youssoufia | YOUSSOUFIA |
 | 14/12/2026 10:00 | 17/2026/CFRA | [Achat des produits alimentaires pour usage humain «produits de nettoyage » pour les internats de l’ISTA Route Agouray Me](2026-12-14_17-2026-CFRA_426974.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
-| 14/12/2026 10:00 | 06/2026 | [ACHAT DE PRODUITS D’ENTRETIEN MENAGERES](2026-12-14_06-2026_426136.md) | Commune rurale de TABANT | AZILAL |
-| 14/12/2026 10:00 | 42/2026/CBD | [Achat de petit matériel](2026-12-14_42-2026-CBD_425751.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 65/2026/DPETLOA | [Achat de produits de nettoyage et d’hygiène destinés aux locaux de la Direction Provinciale de l'Equipement, du Transpor](2026-12-14_65-2026-DPETLOA_427573.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 03PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-14_03PN-2026_425975.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 14/12/2026 10:00 | 16-2026DMSPSAZ | [ACHAT DE PRODUITS D YGIENE ET DE DESINFECTION POUR DMSPS ASSA ZAG](2026-12-14_16-2026DMSPSAZ_428717.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |
-| 14/12/2026 10:00 | 41/2026 | [Achat d'article d'entretien et de désinfection pour service stérilisation](2026-12-14_41-2026_428589.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
-| 14/12/2026 10:00 | 18/2026 | [ACHAT DE PRODUITS DE NETTOYAGE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT, REGION DE SOUS MASSA.](2026-12-14_18-2026_427526.md) | Commune rurale de AIT OUAFQA | TIZNIT |

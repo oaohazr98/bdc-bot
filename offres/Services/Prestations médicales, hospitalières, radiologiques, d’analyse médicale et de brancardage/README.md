@@ -2,17 +2,16 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 113/2026 | [:Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca ](2026-12-18_113-2026_431029.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 18/12/2026 12:00 | 25JZN0075 | [Prestation médicale ( Parage orthopédique des éléphants).](2026-12-18_25JZN0075_431098.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
-
-## Clôturés (3)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 18/12/2026 10:00 | 113/2026 | [:Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca ](2026-12-18_113-2026_431029.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 16/12/2026 12:00 | 37/2026 | [Analyses Medicales au profit des detenus malades de la prison locale Mohammedia](2026-12-16_37-2026_430083.md) | DIRECTEUR DE LAPRISON LOCALE MOHAMMADIA | MAROC, CASABLANCA, MOHAMMADIA |
 | 14/12/2026 12:30 | 101/2026/ESTg/GSTTTA | [prestation de Brancardage à l’intérieur des hôpitaux du district sanitaire de Tanger](2026-12-14_101-2026-ESTg-GSTTTA_428066.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 12/12/2026 16:00 | 68/2026/PL-KENITRA | [Analyses médicales au profit des détenus de la prison locale de Kénitra](2026-12-12_68-2026-PL-KENITRA_425624.md) | DIRECTEUR DE LA PRISON LOCALE DE KENITRA | KENITRA |

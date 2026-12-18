@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
-| 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
-| 18/12/2026 12:00 | 46/2026 | [Achat d’un poste télévision et accessoires](2026-12-18_46-2026_431748.md) | Commune rurale de RFALA | AZILAL |
-| 18/12/2026 12:00 | 118/FONC/2026/FLLA | [Achat de matériel audio-visuel au profit de la FLLA](2026-12-18_118-FONC-2026-FLLA_431728.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 115/FONC/2026/FLLA | [Achat d'un écran interactif au profit du Laboratoire de recherche Littérature, Arts et Ingénierie pédagogique.](2026-12-18_115-FONC-2026-FLLA_431664.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 14:00 | 25/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-18_25-BI-2026-MRK_430295.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | 128/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-18_128-2026-ENSAO_431862.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 18/12/2026 14:20 | 99/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-18_99-HB-2026_432001.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
@@ -24,17 +19,26 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 351FSTM/2026 | [Achat de matériel audiovisuel](2026-12-21_351FSTM-2026_432479.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 10:00 | 76/2026 | [Achat d'un écran LED intérieur (pitch ≤ 2,5 mm) pour l'amphithéâtre de l'École Nationale des Sciences Appliquées de Khou](2026-12-21_76-2026_432207.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 21/12/2026 10:30 | 105/FSTM/2026 | [Achat de matériel audiovisuel (Solution de visioconférence) pour la FSTM](2026-12-21_105-FSTM-2026_432899.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 21/12/2026 11:00 | 225/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-21_225-2026_432561.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 21/12/2026 11:00 | 43/FMD/2026 | [Achat de matériel audio-visuel au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-21_43-FMD-2026_432982.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 21/12/2026 11:00 | 21/2026 | [achat de matériel audiovisuel, sonore et de mise en lumiére](2026-12-21_21-2026_432445.md) | Commune rurale de TAFERSIT | DRIOUCH |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
+| 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (128)
+## Clôturés (133)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
+| 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
+| 18/12/2026 12:00 | 46/2026 | [Achat d’un poste télévision et accessoires](2026-12-18_46-2026_431748.md) | Commune rurale de RFALA | AZILAL |
+| 18/12/2026 12:00 | 118/FONC/2026/FLLA | [Achat de matériel audio-visuel au profit de la FLLA](2026-12-18_118-FONC-2026-FLLA_431728.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
+| 18/12/2026 12:00 | 115/FONC/2026/FLLA | [Achat d'un écran interactif au profit du Laboratoire de recherche Littérature, Arts et Ingénierie pédagogique.](2026-12-18_115-FONC-2026-FLLA_431664.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 17/12/2026 21:10 | 2-1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL dans le cadre du projet digital 2026](2026-12-17_2-1-9-12-INV-2026_431547.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 17/12/2026 16:00 | 1/4/12/FNC/2026 | [Achat du matériel audiovisuel pour le compte de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-17_1-4-12-FNC-2026_431353.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 17/12/2026 15:30 | 07/INV-FEGA/2026 | [Achat de matériel audiovisuel au profit de la faculté d’économie et de gestion d’Agadir « Achat pour Laboratoire LAREFMO](2026-12-17_07-INV-FEGA-2026_431385.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
@@ -130,8 +134,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 19:00 | 1/9/12/INV/2026 | [Achat de matériel de sonorisation pour l’ESTL](2026-12-12_1-9-12-INV-2026_427762.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 18:15 | 71/2026 | [Fourniture et installation de materiel audiovisuel pour la salle de conférence de la direction régionale de l'artisanat ](2026-12-12_71-2026_427726.md) | DELEGUE DE L'ARTISANAT AGADIR-IDA OU TANANE | AGADIR IDA OU TANANE |
 | 12/12/2026 18:00 | 122/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-12_122-2026-ENSAO_427644.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 12/12/2026 16:30 | 77/2026/MIC | [Achat de matériel audiovisuel](2026-12-12_77-2026-MIC_427614.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
-| 12/12/2026 16:30 | 81/BG/2026 | [ACHAT DE MATERIEL AUDIOVISUEL POUR LA PROVINCE DE BERRECHID](2026-12-12_81-BG-2026_427344.md) | GOUVERNEUR DE LA PROVINCE DE BERRECHID | BERRECHID |
-| 12/12/2026 16:10 | 128/INDH/2026 | [Achat des vidéoprojecteurs professionnels au profit de la province de Settat](2026-12-12_128-INDH-2026_427582.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 16:00 | 127/BG/2026 | [Achat de matériels photographique et audiovisuel au profit de la Province de Settat.](2026-12-12_127-BG-2026_427546.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 15:50 | 125/INDH/2026 | [Achat d’imprimante au profit de la province de Settat.](2026-12-12_125-INDH-2026_427505.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |

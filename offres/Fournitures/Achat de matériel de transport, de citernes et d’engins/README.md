@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 16/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda SELECTION » ou équivalent au profit de l’Agence Urbaine de Berrechi](2026-12-18_16-2026-AUBB_431526.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
-| 18/12/2026 10:00 | 79/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-18_79-I2S-2026_431456.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 18/12/2026 11:30 | 28/2026 | [Acquisition d’un tracteur, une lame niveleuse et un remorque à benne](2026-12-18_28-2026_431546.md) | Commune rurale de BRACHOUA | KHEMISSET |
 | 18/12/2026 14:00 | 13/2026 | [Acquisition d'une voiture utilitaire](2026-12-18_13-2026_431907.md) | Commune JOUALA | EL KELAA DES SRAGHNA |
 | 18/12/2026 14:30 | 18/2026 | [ACHAT D'UN MOTOCYCLE](2026-12-18_18-2026_431870.md) | Commune EL MARBOUH | EL KELAA DES SRAGHNA |
 | 19/12/2026 11:00 | 16/2026/CT | [ACHAT DES CHAINES NEIGES POUR VEHICULES](2026-12-19_16-2026-CT_431874.md) | Commune rurale de AIT OUQABLI | AZILAL |
@@ -20,10 +17,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 11/2026 | [Acquisition d’un (01) véhicule utilitaire au profit de l’Agence Urbaine de khénifra.](2026-12-21_11-2026_432729.md) | AGENCE URBAINE DE KHENIFRA | KHENIFRA |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (42)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 11:30 | 28/2026 | [Acquisition d’un tracteur, une lame niveleuse et un remorque à benne](2026-12-18_28-2026_431546.md) | Commune rurale de BRACHOUA | KHEMISSET |
+| 18/12/2026 10:00 | 16/2026/AUBB | [Achat d’un (01) véhicule de tourisme de type « Škoda SELECTION » ou équivalent au profit de l’Agence Urbaine de Berrechi](2026-12-18_16-2026-AUBB_431526.md) | AGENCE URBAINE DE BERRECHID | BERRECHID |
+| 18/12/2026 10:00 | 79/I2S/2026 | [Acquisition d’un Véhicule utilitaire neuf au profit de l’Institut des Sciences du Sport de Settat.](2026-12-18_79-I2S-2026_431456.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 17/12/2026 16:00 | 56/2026 | [Achat panneaux de signalisation](2026-12-17_56-2026_431394.md) | Commune rurale de GUETTAYA | MAROC, BENI MELLAL |
 | 17/12/2026 16:00 | BC42/2026 | [AQUISITION DE MOTOCYCLES](2026-12-17_BC42-2026_431153.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 17/12/2026 14:00 | 14/2026 | [ACHAT DE MOTOCYCLES .](2026-12-17_14-2026_431212.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AMIZMIZ | AL HAOUZ |

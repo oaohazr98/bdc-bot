@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 25/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune territorial d’Ida-Gougmar, Caïdat d’Ida-Gou](2026-12-18_25-2026_430019.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
-| 18/12/2026 12:00 | 41/2026 | [Achat de petit matériel électrique](2026-12-18_41-2026_427796.md) | Commune BNI OUAL | SIDI KACEM |
-| 18/12/2026 12:00 | 52/2026 | [achat de matériel d’éclairage public.](2026-12-18_52-2026_431681.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
-| 18/12/2026 12:00 | 27/2026 | [Achat de matériel d’éclairage public ( Projecteur Solaire Led 600w Pour Eclairage Public)](2026-12-18_27-2026_431672.md) | Commune OULED DLIM | MARRAKECH |
-| 18/12/2026 12:00 | 068-2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-18_068-2026_431663.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
-| 18/12/2026 12:10 | 09/2026/O.G | [Achat de matériel d'entretien d'éclairage public au profil de la Commune Ouled Gouaouch](2026-12-18_09-2026-O-G_431808.md) | commune OULAD GOUAOUCH | KHOURIBGA |
-| 18/12/2026 12:30 | 19/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC POUR LA COMMUNE ZAOUIT BEN HMIDA PROVINCE ESSAOUIRA](2026-12-18_19-2026_431592.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
 | 18/12/2026 14:00 | 23/2026 | [ACHAT DE MATERIEL D’ENTRETIEN](2026-12-18_23-2026_431887.md) | Commune de AGHBALOU | MIDELT |
 | 18/12/2026 14:50 | 20/ZSBH/2026 | [Achat de luminaires de matériels électriques pour éclairage public a la commune Zaouiat Sidi Benhamdoune province Berrec](2026-12-18_20-ZSBH-2026_431725.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
 | 18/12/2026 15:00 | 25/2026 | [Achat de Matériel Electrique pour Entretien du Réseau d’Eclairage Public au profit de la commune de Safi, Province de Sa](2026-12-18_25-2026_432010.md) | Commune urbaine de SAFI | SAFI |
@@ -27,18 +20,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 45-2026 | [Achat de matériels d’entretien éclairage public](2026-12-21_45-2026_431925.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 28/2026 | [Achat de matériel d’entretien d’éclairage public au profit de la commune de Tainaste-prvince de Taza.](2026-12-21_28-2026_432449.md) | COMMUNE TAINASTE | TAZA |
 | 21/12/2026 11:00 | 51/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune d’Ait Issafen](2026-12-21_51-2026_432418.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
+| 21/12/2026 11:00 | 08/BCMNI/2026 | [Achat de matériel d’éclairage public](2026-12-21_08-BCMNI-2026_433135.md) | Commune de M'NIAA | MAROC, SETTAT |
 | 21/12/2026 12:00 | 68/2026 | [ACQUISITION DES LAMPES POUR ÉCLAIRAGE DES RUES ET CENTRE ANBAJ ET DOUAR OULAD ALI ET PERIPHERIES.](2026-12-21_68-2026_432523.md) | Commune rurale de BOUANANE | FIGUIG |
 | 21/12/2026 12:00 | 15/2026 | [achat des matériel d'éclairage public](2026-12-21_15-2026_432609.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
 | 21/12/2026 12:00 | 89/2026CUZ | [ACHAT DE MATERIEL D'ENTRETIEN.(eclairage public)](2026-12-21_89-2026CUZ_432698.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
 | 21/12/2026 12:00 | 21/2026 | [Achat de matériel d'entretien au profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_21-2026_432649.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 21/12/2026 13:30 | 32/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-21_32-2026_432892.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 22/12/2026 11:00 | 08/2026 | [Fourniture de projecteurs solaires pour l’éclairage public à la commune de Bigoudine](2026-12-22_08-2026_432602.md) | C.T. de BIGOUDINE | TAROUDANNT |
 | 22/12/2026 12:00 | 20/2026 | [Achat de matériel d'entretien](2026-12-22_20-2026_432749.md) | Commune ICHAMRAREN | CHICHAOUA |
 | 23/12/2026 12:00 | 11/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-23_11-2026_432921.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 
-## Clôturés (74)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:30 | 19/2026 | [ACHAT DE MATERIEL D'ECLAIRAGE PUBLIC POUR LA COMMUNE ZAOUIT BEN HMIDA PROVINCE ESSAOUIRA](2026-12-18_19-2026_431592.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
+| 18/12/2026 12:10 | 09/2026/O.G | [Achat de matériel d'entretien d'éclairage public au profil de la Commune Ouled Gouaouch](2026-12-18_09-2026-O-G_431808.md) | commune OULAD GOUAOUCH | KHOURIBGA |
+| 18/12/2026 12:00 | 41/2026 | [Achat de petit matériel électrique](2026-12-18_41-2026_427796.md) | Commune BNI OUAL | SIDI KACEM |
+| 18/12/2026 12:00 | 52/2026 | [achat de matériel d’éclairage public.](2026-12-18_52-2026_431681.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
+| 18/12/2026 12:00 | 27/2026 | [Achat de matériel d’éclairage public ( Projecteur Solaire Led 600w Pour Eclairage Public)](2026-12-18_27-2026_431672.md) | Commune OULED DLIM | MARRAKECH |
+| 18/12/2026 12:00 | 068-2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-18_068-2026_431663.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
+| 18/12/2026 10:00 | 25/2026 | [Achat de plaques d’énergies solaires avec projecteur au profit de la commune territorial d’Ida-Gougmar, Caïdat d’Ida-Gou](2026-12-18_25-2026_430019.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 17/12/2026 15:45 | 56-2026 | [Achat et Fourniture de materiel d'èclairage public à la commune de Laanoussar , Province de Séfrou](2026-12-17_56-2026_431402.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 17/12/2026 15:00 | 33/SM/2024 | [Achat de matériel d’entretien pour l'éclairage public au profit de la pole urbain a la commune de tarmigt province d’oua](2026-12-17_33-SM-2024_430851.md) | Commune rurale de TARMIGT | OUARZAZATE |
 | 17/12/2026 14:00 | 30/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-17_30-2026_427964.md) | Commune rurale de BITIT | EL-HAJEB |

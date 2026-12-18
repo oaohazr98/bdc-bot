@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 11:00 | 19/2026 | [Achat des rouleaux de papiers et de calque stable](2026-12-18_19-2026_430960.md) | AGENCE URBAINE DE MEKNES | MEKNES |
-| 18/12/2026 12:00 | 35/E/2026 | [Achat de consommables d'impression (toners et cartouches d'encre) au profit de la Direction Provinciale d'Ain Chock.](2026-12-18_35-E-2026_431614.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
-| 18/12/2026 12:00 | 64/2026 | [Achat d’ Agenda personnalisé avec cinq pièces au profit de l’ENCG Casablanca.](2026-12-18_64-2026_431550.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
-| 18/12/2026 13:00 | 51/2026CMC | [Achat de consommables d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des ](2026-12-18_51-2026CMC_431839.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 21/12/2026 09:00 | 60/BC/2026 | [Achat de papier pour le centre provincial des examens relevant de la direction provinciale de l’Académie Régionale de l’](2026-12-21_60-BC-2026_432714.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 09:30 | 61/BC/2026 | [Achat de papier pour les établissements scolaires primaires et collégiaux relevant de la direction provinciale de l’Acad](2026-12-21_61-BC-2026_432720.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 10:00 | 29/2026 | [Achat de produits d’impression de reproduction et de photographie](2026-12-21_29-2026_432562.md) | Commune rurale de AIT YADINE | KHEMISSET |
@@ -17,10 +13,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 105/FSTE-2026 | [Acquisition de consommables informatiques, destinés aux besoins de la Faculté des Sciences et Techniques d’Errachidia.](2026-12-21_105-FSTE-2026_432613.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 21/2026/CRRAK | [Achat des produits d’impression](2026-12-21_21-2026-CRRAK_432420.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 
-## Clôturés (48)
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 13:00 | 51/2026CMC | [Achat de consommables d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des ](2026-12-18_51-2026CMC_431839.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 18/12/2026 12:00 | 35/E/2026 | [Achat de consommables d'impression (toners et cartouches d'encre) au profit de la Direction Provinciale d'Ain Chock.](2026-12-18_35-E-2026_431614.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 18/12/2026 12:00 | 64/2026 | [Achat d’ Agenda personnalisé avec cinq pièces au profit de l’ENCG Casablanca.](2026-12-18_64-2026_431550.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
+| 18/12/2026 11:00 | 19/2026 | [Achat des rouleaux de papiers et de calque stable](2026-12-18_19-2026_430960.md) | AGENCE URBAINE DE MEKNES | MEKNES |
 | 17/12/2026 16:00 | 48/2026CMC | [Achat de supports d’impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des Méti](2026-12-17_48-2026CMC_431359.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 15:00 | 47/2026CMC | [Achat de supports de découpe et de gravure destinée à la formation au sein du pôle Arts et Industries Graphiques de la C](2026-12-17_47-2026CMC_431280.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 17/12/2026 13:00 | 31-2026 | [Achat de cartouche encre pour matériel informatique.](2026-12-17_31-2026_431136.md) | Commune de SIDI BOUSHAB | CHTOUKA-AIT BAHA |

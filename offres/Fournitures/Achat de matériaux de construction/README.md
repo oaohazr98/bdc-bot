@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 10/2026 | [Achat de ciment](2026-12-18_10-2026_431258.md) | Commune rurale de BOUCHABEL | TAOUNATE |
-| 18/12/2026 10:00 | 20/2026/C.S | [ACHAT DE PEINTURE](2026-12-18_20-2026-C-S_431253.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
-| 18/12/2026 10:00 | 41/2026 | [Achat de ciment](2026-12-18_41-2026_431160.md) | Commune rurale de AIT BLAL | AZILAL |
-| 18/12/2026 10:05 | 18/2026 | [achat de tout-venant pour la commune de bouhlou](2026-12-18_18-2026_431464.md) | Commune rurale de BOUHLOU | TAZA |
-| 18/12/2026 12:00 | 25BC2026 | [Achat de produits bruts des carrières (Sable)](2026-12-18_25BC2026_431741.md) | Commune rurale de TILOUGGUITE | AZILAL |
-| 18/12/2026 12:00 | 06-FC-2026 | [Achat de matériaux de construction destinés aux travaux d'entretien et d'aménagement de l'Institut Prince Sidi Mohammed ](2026-12-18_06-FC-2026_431556.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 18/12/2026 14:00 | 24/2026 | [Achat de bois](2026-12-18_24-2026_431815.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
 | 18/12/2026 14:00 | 26/2026 | [ACHAT DE BRIQUES](2026-12-18_26-2026_431970.md) | Commune rurale de TIZTOUTINE | NADOR |
 | 18/12/2026 14:30 | 25/2026 | [Achat de bitume (étanchéités bitumineuses des toitures)](2026-12-18_25-2026_431840.md) | Commune rurale de ZAOUIAT SIDI KACEM | TETOUAN |
@@ -30,16 +24,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |
 | 21/12/2026 10:00 | 31/2026 | [Achat de matériaux de construction](2026-12-21_31-2026_432648.md) | Commune rurale de TEROUAL | OUEZZANE |
 | 21/12/2026 10:00 | 20/2026 | [achat de tout –venant 0/40 pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopér](2026-12-21_20-2026_432515.md) | Commune rurale de JAHJOUH | EL-HAJEB |
+| 21/12/2026 10:00 | 117/2026 | [Achat de ciment.](2026-12-21_117-2026_432962.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 10:00 | 83/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-21_83-2026-CT_432525.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
 | 21/12/2026 10:30 | 28/2026 | [Achat de ciments trottoirs et carreaux](2026-12-21_28-2026_432537.md) | Commune rurale de TIOULI | JERADA |
 | 21/12/2026 11:00 | 46-2026 | [ACHAT DE MATERIEL DE CONSTRUCTION](2026-12-21_46-2026_431974.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 33/2026/BKH | [ACHAT GNF ET GNA ET Matériau sélectionné](2026-12-21_33-2026-BKH_432828.md) | Commune rurale de BNI KHLOUG | SETTAT |
 | 21/12/2026 11:00 | 24/2026 | [ACHAT DE CHAUX](2026-12-21_24-2026_432796.md) | Commune MEJJI | ESSAOUIRA |
 | 21/12/2026 12:00 | 45/2026/CAM | [achat de peinture pour les besoins du bureau de la maintenance relevant de la commune Ait Melloul](2026-12-21_45-2026-CAM_432766.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 21/12/2026 12:00 | 90/2026CUZ | [ACHAT DE CIMENT TROTTOIRES ET CARREAUX.](2026-12-21_90-2026CUZ_433052.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
 
-## Clôturés (117)
+## Clôturés (123)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 25BC2026 | [Achat de produits bruts des carrières (Sable)](2026-12-18_25BC2026_431741.md) | Commune rurale de TILOUGGUITE | AZILAL |
+| 18/12/2026 12:00 | 06-FC-2026 | [Achat de matériaux de construction destinés aux travaux d'entretien et d'aménagement de l'Institut Prince Sidi Mohammed ](2026-12-18_06-FC-2026_431556.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
+| 18/12/2026 10:05 | 18/2026 | [achat de tout-venant pour la commune de bouhlou](2026-12-18_18-2026_431464.md) | Commune rurale de BOUHLOU | TAZA |
+| 18/12/2026 10:00 | 10/2026 | [Achat de ciment](2026-12-18_10-2026_431258.md) | Commune rurale de BOUCHABEL | TAOUNATE |
+| 18/12/2026 10:00 | 20/2026/C.S | [ACHAT DE PEINTURE](2026-12-18_20-2026-C-S_431253.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
+| 18/12/2026 10:00 | 41/2026 | [Achat de ciment](2026-12-18_41-2026_431160.md) | Commune rurale de AIT BLAL | AZILAL |
 | 17/12/2026 16:30 | 31/2026 | [Achat de peinture](2026-12-17_31-2026_431439.md) | Collectivité Territoriale de BNI GARFETT | LARACHE |
 | 17/12/2026 15:15 | 51/CUC/2026 | [Achat de matériaux de construction](2026-12-17_51-CUC-2026_431270.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 17/12/2026 15:10 | 37/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION](2026-12-17_37-2026_431338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
@@ -134,9 +137,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:30 | 21/BC/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE TIOUT](2026-12-12_21-BC-2026_427459.md) | C.T. TIOUT | MAROC, TAROUDANNT |
 | 12/12/2026 15:00 | 18/BC/2026 | [achat de ciment](2026-12-12_18-BC-2026_427364.md) | C.T. TIOUT | MAROC, TAROUDANNT |
 | 12/12/2026 15:00 | 77/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION POUR LA CLÔTURE DU CIMETIÈRE DE TIZZA .](2026-12-12_77-2026_427210.md) | Commune territorial ISSAFEN | TATA |
-| 12/12/2026 12:00 | 57/WRLSH/PT/CPT/BC/2026 | [Fourniture des sachets de chaux pour le compte de conseil provincial de Tarfaya](2026-12-12_57-WRLSH-PT-CPT-BC-2026_426930.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 12:00 | 54/WRLSH/PT/CPT/BC/2026 | [Achat d’enduit et de peinture au profit de conseil provincial de Tarfaya](2026-12-12_54-WRLSH-PT-CPT-BC-2026_426860.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 09:00 | 32/TA/BC/2026 | [Achat de matériaux de construction pour l’entretien du réseau routier relevant de la DPETL de Taourirt (Province de Taou](2026-12-12_32-TA-BC-2026_426697.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
-| 11/12/2026 18:00 | 59/IM/2026 | [Achat de fil pour gabions au profit de la Commune Territoriale d’Imoulass, Province de Taroudant](2026-12-11_59-IM-2026_426565.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
-| 11/12/2026 18:00 | 58/IM/2026 | [ACHAT DE PRODUITS BRUTS DES CARRIERES AU PROFIT DE LA COMMUNE D’IMOULASS PROVINCE TAROUDANT](2026-12-11_58-IM-2026_426564.md) | C.T. IMOULASS | MAROC, TAROUDANNT |
-| 11/12/2026 18:00 | 57/IM/2026 | [ACHAT DES SACS DE CIMENT CPJ45 AU PROFIT DE LA COMMUNE D’IMOULASS PROVINCE TAROUDANT](2026-12-11_57-IM-2026_426562.md) | C.T. IMOULASS | MAROC, TAROUDANNT |

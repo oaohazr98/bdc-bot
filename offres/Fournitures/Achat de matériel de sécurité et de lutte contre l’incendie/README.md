@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 18/12/2026 15:00 | 47/2026/CUK1 | [Acquisition des détecteurs de fumée de la Cité Universitaire Kénitra 1.](2026-12-18_47-2026-CUK1_431914.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
+| 22/12/2026 13:30 | 32-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-22_32-2026_433039.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 
 ## Clôturés (18)
 

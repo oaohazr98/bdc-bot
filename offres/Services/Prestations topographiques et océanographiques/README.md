@@ -2,7 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (9)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 18/12/2026 15:00 | 45/2026 | [ELABORATION D’UNE ETUDE TOPOGRAPHIQUE SUR LES TITRES FONCIERS SUIVANTS : UNE PARTIE DU TITRE T2755/15, T35272/C, T9452/1](2026-12-18_45-2026_431996.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
+| 18/12/2026 16:00 | 12/2026 | [Réalisation des études topographiques d'un terrain (plan de situation, levé topographique et plan coté) en vue de son ac](2026-12-18_12-2026_432062.md) | Commune rurale de MOQRISSAT | OUEZZANE |
+| 21/12/2026 09:00 | 17/2026 | [Réalisation d’un levé topographique détaillé du site et des ouvrages existants à la ville d’EL HAJEB](2026-12-21_17-2026_432581.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
+| 21/12/2026 09:00 | 43/INV/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DES BLOCS SANITAIRES AUX ETABLISSEMENTS SCOLAIRES, RELEVANT DE LA DIRE](2026-12-21_43-INV-2026_432676.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
+| 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
+| 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
+| 21/12/2026 10:00 | 35/2026 | [ETUDE TOPOGRAPHIQUE POUR L'AMENAGEMENT DES PISTES A LA COMMUNE OULED AISSA](2026-12-21_35-2026_433106.md) | Commune rurale de OULAD AISSA | EL JADIDA |
+| 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
+
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,19 +24,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026 | [Etude de protection contre les inondations de Douar Ait Amer (Tazdayte) relevant de la commune de Bitit province d’El Ha](2026-12-18_33-2026_429989.md) | Commune rurale de BITIT | EL-HAJEB |
 | 18/12/2026 10:00 | 42/2026 | [Etude topographique du quartier existant FERCH AADI – CENTE ANOUAL -](2026-12-18_42-2026_430131.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
-| 18/12/2026 15:00 | 45/2026 | [ELABORATION D’UNE ETUDE TOPOGRAPHIQUE SUR LES TITRES FONCIERS SUIVANTS : UNE PARTIE DU TITRE T2755/15, T35272/C, T9452/1](2026-12-18_45-2026_431996.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
-| 18/12/2026 16:00 | 12/2026 | [Réalisation des études topographiques d'un terrain (plan de situation, levé topographique et plan coté) en vue de son ac](2026-12-18_12-2026_432062.md) | Commune rurale de MOQRISSAT | OUEZZANE |
-| 21/12/2026 09:00 | 17/2026 | [Réalisation d’un levé topographique détaillé du site et des ouvrages existants à la ville d’EL HAJEB](2026-12-21_17-2026_432581.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
-| 21/12/2026 09:00 | 43/INV/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DES BLOCS SANITAIRES AUX ETABLISSEMENTS SCOLAIRES, RELEVANT DE LA DIRE](2026-12-21_43-INV-2026_432676.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
-| 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
-| 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
-| 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
-
-## Clôturés (43)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 18/12/2026 09:00 | 11/2026 | [Réalisation des prestations topographiques relatives à l’établissement de dossier technique cadastral de morcèlement à l](2026-12-18_11-2026_431077.md) | Commune urbaine de SOUK EL ARBA | KENITRA |
 | 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
 | 17/12/2026 16:00 | 72/2026 | [Réalisation d'un levé topographique de la piste reliant douar TOUDKI et la route menant à Khmiss Ait Moussa sur une long](2026-12-17_72-2026_431381.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |

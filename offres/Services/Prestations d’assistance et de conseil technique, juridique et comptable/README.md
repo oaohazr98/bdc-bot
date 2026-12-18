@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 35/2026 | [La tenue de la Comptabilité Générale de la CARSM pour l’exercice 2026](2026-12-18_35-2026_431290.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 18/12/2026 10:30 | 22/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune RDA](2026-12-18_22-2026_431165.md) | Province de BENSLIMANE | BENSLIMANE |
-| 18/12/2026 10:30 | 21/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune Oul](2026-12-18_21-2026_431130.md) | Province de BENSLIMANE | BENSLIMANE |
-| 18/12/2026 12:00 | 05/2026/GCTAPE | [Assistance technique à la maitrise d’ouvrage pour le suivi des travaux d'aménagement d’un casier d’enfouissement et un b](2026-12-18_05-2026-GCTAPE_431591.md) | Groupement de Communes ABDA pour la Protection de l'Environnement | SAFI |
 | 18/12/2026 14:00 | 26/BI/2026/MRK | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Ma](2026-12-18_26-BI-2026-MRK_431764.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 18/12/2026 15:00 | 53/2026/CRRAM | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Mekn](2026-12-18_53-2026-CRRAM_431760.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES, EL-HAJEB, MOULAY-YACOUB, SEFROU |
 | 18/12/2026 16:00 | 32/2026 | ❌ [Décision d'Annulation du Bon de Commande 24/2026](2026-12-18_32-2026_432157.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
@@ -23,14 +19,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 42/2026 | [Etablissement de l’état des lieux pour le compte de la Commune de Berrechid a la bibliothèque municipale Hay hassani.](2026-12-21_42-2026_432858.md) | Commune urbaine de BERRECHID | BERRECHID |
 | 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 21/12/2026 16:20 | 52/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_52-FMD-2026_432202.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 22/12/2026 13:00 | 29/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-22_29-INV-DRCAFM-2026_433051.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |
+| 23/12/2026 12:00 | 0034-2026 | [Assistance technique et administrative à la Direction Régionale de l’ONSSA de Dakhla-Oued Eddahab](2026-12-23_0034-2026_433199.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 | 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (23)
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 12:00 | 05/2026/GCTAPE | [Assistance technique à la maitrise d’ouvrage pour le suivi des travaux d'aménagement d’un casier d’enfouissement et un b](2026-12-18_05-2026-GCTAPE_431591.md) | Groupement de Communes ABDA pour la Protection de l'Environnement | SAFI |
+| 18/12/2026 10:30 | 22/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune RDA](2026-12-18_22-2026_431165.md) | Province de BENSLIMANE | BENSLIMANE |
+| 18/12/2026 10:30 | 21/2026 | [Achèvement de l’assistance technique et suivi des travaux d’adduction en eau potable de certains Douars à la Commune Oul](2026-12-18_21-2026_431130.md) | Province de BENSLIMANE | BENSLIMANE |
+| 18/12/2026 10:00 | 35/2026 | [La tenue de la Comptabilité Générale de la CARSM pour l’exercice 2026](2026-12-18_35-2026_431290.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 17/12/2026 14:00 | 101/2026/DRANEF-FM | [Assistance au maitre d’ouvrage pour le suivi de l’exécution des travaux de réhabilitation et d’entretien du chemin fores](2026-12-17_101-2026-DRANEF-FM_430896.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | BOULEMANE |
 | 17/12/2026 12:00 | 60/2026 | [Assistance technique: *Soudeur professionnel pour Le démontage ,le retrait d'une toiture existante en zinc et l'installa](2026-12-17_60-2026_419420.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 17/12/2026 12:00 | 54/DRANEF.O/2026 | [Etude et contrôle pour l’Entretien et la réparation des logements administratifs relevant de la DRANEF de l’Oriental y c](2026-12-17_54-DRANEF-O-2026_430734.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |

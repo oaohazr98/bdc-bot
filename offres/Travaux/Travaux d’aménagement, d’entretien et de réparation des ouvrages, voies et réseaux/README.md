@@ -2,20 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
-| 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
-| 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
-| 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
-| 18/12/2026 11:30 | 32/2026 | [RENFORCEMENT ET MAINTENANCE DES VOIES URBAINES DE LA COMMUNE TAMALLALT.](2026-12-18_32-2026_431259.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
-| 18/12/2026 12:00 | 069-2026 | [Aménagement des voies urbaines](2026-12-18_069-2026_431677.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
-| 18/12/2026 12:00 | 15/2026 | [TRAVAUX D'ENTRETIENS ET DE RECONSTRUCTION D'UN MUR DE CLOTURE DU CIMITIERE AU DOUAR TABIA A LA COMMUNE FOUM ZGUID PROVIN](2026-12-18_15-2026_431637.md) | Commune urbaine de FOUM-ZGUID | TATA |
-| 18/12/2026 13:00 | 16/2026 | [Travaux d'amenagement de reseau d’assainissement a la commune territoriale bradia province fquih ben salah](2026-12-18_16-2026_431801.md) | Commune de Bradia | FQUIH BEN SALAH |
-| 18/12/2026 13:00 | 28/2026 | [Travaux de Déviation des poteaux BT qui empiètent sur l'emprise de la piste située au douars Chtaiba, OULAD HASSOUNE, ZA](2026-12-18_28-2026_431629.md) | Commune CHTAIBA | MAROC, EL KELAA DES SRAGHNA |
-| 18/12/2026 13:30 | 27/2026 | [RENOUVELLEMENT DU RESEAU DE L'EAU POTABLE (protection de la conduite de distribution en traversant chaaba) au niveau de ](2026-12-18_27-2026_431908.md) | Commune territorial TIGZMERTE | TATA |
 | 18/12/2026 13:55 | 12/2026 | [Travaux et Entretien des points d'eau à la commune](2026-12-18_12-2026_431959.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 18/12/2026 15:00 | 34/ctb/2026 | [aménagement des ouvrages d’arts sur piste el houmani et tizi tazougaght pour la commune elborj Province de Khénifra](2026-12-18_34-ctb-2026_431686.md) | Commune de EL BORJ | KHENIFRA |
 | 18/12/2026 15:00 | 09/2026/DPA/48/SAHA | [Réalisation des travaux d’aménagement de l’unité de transformation et de séchage du safran et des plantes aromatiques et](2026-12-18_09-2026-DPA-48-SAHA_430660.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
@@ -46,15 +36,27 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 52/2026 | [TRAVAUX D'AMENAGEMENT DE DALLAGE AU CENTRE AIT BEN ATTOU A LA COMMUNE TIGRIGRA](2026-12-21_52-2026_432723.md) | CT TIGRIGRA | IFRANE |
 | 21/12/2026 11:00 | 33/2026 | [Exécution des Ralentisseur de vitesse dos d’âne en caoutchouc jaune/noir 100*35*5cm au profit de la commune de BAB MARZO](2026-12-21_33-2026_432413.md) | COMMUNE BAB MARZOUKA | TAZA |
 | 21/12/2026 12:00 | 19/2026 | [Achat et pose des plaques d énergie solaire pour puit douar id addi](2026-12-21_19-2026_432260.md) | Commune rurale de SMIMOU | ESSAOUIRA |
+| 21/12/2026 12:30 | 33/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_33-2026_433162.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 21/12/2026 13:00 | 222/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-21_222-2026_430678.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
+| 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (117)
+## Clôturés (127)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 13:30 | 27/2026 | [RENOUVELLEMENT DU RESEAU DE L'EAU POTABLE (protection de la conduite de distribution en traversant chaaba) au niveau de ](2026-12-18_27-2026_431908.md) | Commune territorial TIGZMERTE | TATA |
+| 18/12/2026 13:00 | 16/2026 | [Travaux d'amenagement de reseau d’assainissement a la commune territoriale bradia province fquih ben salah](2026-12-18_16-2026_431801.md) | Commune de Bradia | FQUIH BEN SALAH |
+| 18/12/2026 13:00 | 28/2026 | [Travaux de Déviation des poteaux BT qui empiètent sur l'emprise de la piste située au douars Chtaiba, OULAD HASSOUNE, ZA](2026-12-18_28-2026_431629.md) | Commune CHTAIBA | MAROC, EL KELAA DES SRAGHNA |
+| 18/12/2026 12:00 | 069-2026 | [Aménagement des voies urbaines](2026-12-18_069-2026_431677.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
+| 18/12/2026 12:00 | 15/2026 | [TRAVAUX D'ENTRETIENS ET DE RECONSTRUCTION D'UN MUR DE CLOTURE DU CIMITIERE AU DOUAR TABIA A LA COMMUNE FOUM ZGUID PROVIN](2026-12-18_15-2026_431637.md) | Commune urbaine de FOUM-ZGUID | TATA |
+| 18/12/2026 11:30 | 32/2026 | [RENFORCEMENT ET MAINTENANCE DES VOIES URBAINES DE LA COMMUNE TAMALLALT.](2026-12-18_32-2026_431259.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
+| 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
+| 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
+| 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
+| 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
 | 18/12/2026 09:00 | 27/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar ait ali , à la commune de Mezguiuta province de z](2026-12-18_27-MEZ-2026_431504.md) | Commune rurale de MEZGUITA | ZAGORA |
 | 18/12/2026 09:00 | 26/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar zaouit essouk , à la commune de Mezguiuta provinc](2026-12-18_26-MEZ-2026_431500.md) | Commune rurale de MEZGUITA | ZAGORA |
 | 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
@@ -145,13 +147,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 52/2026 | [Travaux d’entretien et d’aménagements des pistes au sien de la Commune zaouiat saiss](2026-12-14_52-2026_427790.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
 | 14/12/2026 09:00 | 4/2026 | [FORAGE DE PUITS](2026-12-14_4-2026_427961.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 13/12/2026 14:00 | 42/2026 | [travaux d' entretien des equippement d' alimentation en eau potable des douars: BOUADOU , TABIA , AIT BOUHYA et AIT LAHC](2026-12-13_42-2026_426350.md) | Commune BOUABOUT | CHICHAOUA |
-| 13/12/2026 12:00 | 29/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-13_29-2026_428121.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 13/12/2026 12:00 | 18/CQAOB/2026 | [Travaux de pavage du CQA Ouled Bougrine](2026-12-13_18-CQAOB-2026_427901.md) | CHARGE DE FONCTION DU CENTRE QUALIFICATION AGRICOLE OULAD BOUKRINE A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
-| 12/12/2026 14:00 | 10/26 | [TRAVAUX DE REFECTION MUR DE CLOTURE DE 1,40 M DE HAUTEUR EN ENDUIT ET PEINTURE DE LA FAÇADE EXTERIEURE POUR CIMETIERE NK](2026-12-12_10-26_426895.md) | Commune DAR SI AISSA | SAFI |
-| 12/12/2026 12:10 | 27/2026 | [ENTRETIEN COURANT DE RESEAUX TELEPHONIQUES ELECTRIQUES ET D'EAU](2026-12-12_27-2026_427035.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 12/12/2026 12:00 | 21BC2026/2 | [Entretien d'installations d'eau publique](2026-12-12_21BC2026-2_426976.md) | Commune rurale de TILOUGGUITE | AZILAL |
-| 12/12/2026 12:00 | 48/2026 | [APPROFONDISSEMENT DE DEUX PUITS CLASSIQUE CREUSES MANUELLEMENT AU DOUAR TAGANT CT TISRASSE GESTION 2026](2026-12-12_48-2026_426975.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
-| 12/12/2026 12:00 | 59/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-12_59-WRLSH-PT-CPT-BC-2026_426972.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 12:00 | 20/2026 | [Aménagement piste Sahel Chamali](2026-12-12_20-2026_426871.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
-| 12/12/2026 12:00 | BCN53/2026 | [TRAVAUX DE CLÔTURE EN GRILLAGE SIMPLE TORSION GALVANISÉ POUR BASSINS D’EAU AUX DOUARS ZENTOU ET IRS Y COMPRIS FOURNITURE](2026-12-12_BCN53-2026_426743.md) | Commune de TADRART | AGADIR IDA OU TANANE |
-| 12/12/2026 12:00 | 64/2026 | [Travaux d'entretien et réparation au sein du lycée collégial HASSAN I](2026-12-12_64-2026_423215.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |

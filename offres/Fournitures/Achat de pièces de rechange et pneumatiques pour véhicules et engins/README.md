@@ -6,15 +6,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 12:00 | 47/2026 | [Acquisition d’un motocycle](2026-12-18_47-2026_431774.md) | Commune rurale de RFALA | AZILAL |
-| 18/12/2026 13:00 | OFPPT/DRFM/CFPRI/N12/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-18_OFPPT-DRFM-CFPRI-N12-2026_431772.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
 | 18/12/2026 15:30 | BC45/2026 | [Achat de Pneus Pour Véhicules et Engins Relevant le Parc de la Commune](2026-12-18_BC45-2026_432058.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 21/12/2026 11:00 | 29/2026 | [Achat de pièces de rechange destinées à un véhicule de transport scolaire de marque Renault, type MCF8CD, modèle 2020, i](2026-12-21_29-2026_431365.md) | Commune HAD DRA | ESSAOUIRA |
+| 22/12/2026 12:00 | 29/2026 | [Achat des pneus pour véhicule de service, marque Hyundai Tucson modèle : 2022 numéro châssis TMAJB81AGNJ142421 Immatricu](2026-12-22_29-2026_433152.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
+| 23/12/2026 10:00 | 20/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULES ET ENGINS](2026-12-23_20-2026_433017.md) | Commune rurale de CHTOUKA | EL JADIDA |
 
-## Clôturés (28)
+## Clôturés (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 13:00 | OFPPT/DRFM/CFPRI/N12/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-18_OFPPT-DRFM-CFPRI-N12-2026_431772.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
+| 18/12/2026 12:00 | 47/2026 | [Acquisition d’un motocycle](2026-12-18_47-2026_431774.md) | Commune rurale de RFALA | AZILAL |
 | 18/12/2026 08:00 | 21/2026 | [ACHAT DE MATIERE D’ŒUVRE ET DE PETIT OUTILLAGE « MECANIQUE AUTOMOBILE », NECESSAIRES E LA FORMATION AU PROFIT DES ETABLI](2026-12-18_21-2026_431055.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAROUDANT OULED TEIMA | TAROUDANNT |
 | 17/12/2026 17:00 | 63/2026 | [ENTRETIEN ET REPARATION LES VEHICULES ET ENGINS DE LA COMMUNE JAIDATE](2026-12-17_63-2026_431482.md) | Commune JAIDATE | REHAMNA |
 | 17/12/2026 14:00 | 34CT.SB/2026 | [Achat de pièces de rechanges pour CAMION FUSO CANTER 199066J.](2026-12-17_34CT-SB-2026_431102.md) | C.T. SIDI BORJA | TAROUDANNT |
