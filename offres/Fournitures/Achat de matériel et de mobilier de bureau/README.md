@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (86)
+## ⏳ En cours (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 00:50 | 2-1/10/12/INV/2026 | [Achat de matériel de bureau de l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-10-12-INV-2026_431585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
-| 18/12/2026 09:00 | 23/RABAT/2026 | [Acquisition de matériel de bureau pour les centres relevant de la direction Régionale de l'Entraide Nationale de la régi](2026-12-18_23-RABAT-2026_431036.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT |
-| 18/12/2026 09:00 | 478/ENA/2026 | [Acquisition de mobilier de bureau pour l'ENA de Meknès](2026-12-18_478-ENA-2026_431278.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 18/12/2026 09:00 | 17/FSJPKS/2026 | [Achat d’un photocopieur au profit de la FSJPKS](2026-12-18_17-FSJPKS-2026_431494.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 18/12/2026 10:00 | 14/CK/2026 | [ACHAT MATERIEL ET MOBILIER DE BUREAU](2026-12-18_14-CK-2026_430944.md) | Collectivité territoriale de KCEIBYA | SIDI SLIMANE |
 | 18/12/2026 10:00 | 77/I2S/2026 | [Acquisition et installation d’armoires fortes blindées pour l'archivage sécurisé de l'Institut des Sciences du Sport de ](2026-12-18_77-I2S-2026_431429.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 10:00 | 83/2026/INRH/SIEGE/CASABLANCA | [Acquisition de mobilier de bureau.](2026-12-18_83-2026-INRH-SIEGE-CASABLANCA_431284.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
@@ -55,6 +51,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 16:00 | 130/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-19_130-2026-ENSAO_432618.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 19/12/2026 16:15 | 97/2026/INRH/CRT | [Achat de Smartphone Android destiné à la collecte de données en milieu maritime pour La pêche sentinelle-CR-TANGER](2026-12-19_97-2026-INRH-CRT_432816.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 19/12/2026 17:30 | BC-261-ISSS-2026 | [Achat de mobilier de bureau au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Has](2026-12-19_BC-261-ISSS-2026_432491.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 19/12/2026 22:30 | 78/2026 | [FOURNITURE ET POSE DU RAYONNAGE MÉTALLIQUE.](2026-12-19_78-2026_432934.md) | Commune territorial ISSAFEN | TATA |
+| 20/12/2026 09:30 | BC-FC-15-ISSS-2026 | [Achat de mobilier de bureau destiné à l’aménagement de l’espace de la salle de l’unité de recherche PISAN dans le cadre ](2026-12-20_BC-FC-15-ISSS-2026_432945.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 08:00 | 72/FNC/2026 | [Achat de duplicateur numérique haute vitesse conçu pour les gros volumes (A3 et A4) avec accessoires](2026-12-21_72-FNC-2026_432790.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 21/12/2026 09:00 | BCDSR/17/2026 | [Achat du matériel de bureau.](2026-12-21_BCDSR-17-2026_432783.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 21/12/2026 09:00 | BCDSR/16/2026 | [Achat du mobilier de bureau.](2026-12-21_BCDSR-16-2026_432780.md) | DISTRICT SANITAIRE RABAT | RABAT |
@@ -93,10 +91,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 14/2026 | [Achat de Téléphones portables](2026-12-23_14-2026_432493.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (404)
+## Clôturés (408)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 23/RABAT/2026 | [Acquisition de matériel de bureau pour les centres relevant de la direction Régionale de l'Entraide Nationale de la régi](2026-12-18_23-RABAT-2026_431036.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT |
+| 18/12/2026 09:00 | 478/ENA/2026 | [Acquisition de mobilier de bureau pour l'ENA de Meknès](2026-12-18_478-ENA-2026_431278.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 18/12/2026 09:00 | 17/FSJPKS/2026 | [Achat d’un photocopieur au profit de la FSJPKS](2026-12-18_17-FSJPKS-2026_431494.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 18/12/2026 00:50 | 2-1/10/12/INV/2026 | [Achat de matériel de bureau de l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_2-1-10-12-INV-2026_431585.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 17/12/2026 18:05 | 47/INV-FBS/2026 | [Achat de mobilier de bureau au profit siège de la direction provinciale et les établissements scolaire relevant de la di](2026-12-17_47-INV-FBS-2026_431517.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 17/12/2026 18:00 | BC-32/AREP-DOE/2026 | [Achat de mobilier de bureau au profit de l’AREP-DOE](2026-12-17_BC-32-AREP-DOE-2026_431400.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 17/12/2026 18:00 | 10/fsan/26BI | [Achat de Mobilier de bureau pour le Laboratoire LCM2E de la faculté des sciences appliquées de Nador.](2026-12-17_10-fsan-26BI_431312.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
@@ -193,7 +195,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:30 | 43/2026 | [Achat de fourniture pour matériel informatique](2026-12-16_43-2026_429824.md) | Commune rurale de SIDI GHANEME | ESSAOUIRA |
 | 16/12/2026 12:00 | 20/2026 | [Achat de mobilier de bureau](2026-12-16_20-2026_427215.md) | COMMUNE AIN TIMGUENAI | SEFROU |
 | 16/12/2026 12:00 | 94/TC/2026 | [Acquisition de mobilier au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_94-TC-2026_428693.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 16/12/2026 12:00 | 93/FA/2026 | [Acquisition de fauteuils de travail au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_93-FA-2026_428673.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 16/12/2026 12:00 | 87/CA/2026 | [Acquisition de mobilier au profit de la Faculté des Sciences Juridiques, Économiques et Sociales-Agdal](2026-12-16_87-CA-2026_428561.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 16/12/2026 12:00 | 25/2026 | [FOURNITURE, LIVRAISON ET INSTALLATION D’ÉQUIPEMENTS ET DE MOBILIER POUR LES SALLES D’ÉCOUTE DE LA MAISON DES JEUNES DE B](2026-12-16_25-2026_430069.md) | DELEGUE PROVINCIAL JEUNESSE ET SPORT D’ERRACHIDIA | MIDELT, ZAGORA |
-| 16/12/2026 12:00 | 65/2026 | [ACHAT DE MOBILIER DE BUREAU POUR LE CENTRE HOSPITALIER PROVINCIAL DE SAFI](2026-12-16_65-2026_430046.md) | CENTRE HOSPITALIER PROVINCIAL DE SAFI | MAROC, SAFI |

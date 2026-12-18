@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,7 +36,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 14:00 | 71/BC/ENSAF/2026 | [Achat de fournitures informatiques au profit de l’ENSAF.](2026-12-19_71-BC-ENSAF-2026_431898.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 15:00 | 33/CC/2026 | [Achat de fournitures informatique](2026-12-19_33-CC-2026_431921.md) | CAISSE DE COMPENSATION | RABAT |
 | 19/12/2026 15:00 | 89/2026/DRF | [Achat de fournitures informatiques pour le compte Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire - Dé](2026-12-19_89-2026-DRF_432704.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
+| 19/12/2026 22:50 | 79/2026 | [ACHAT DE FOURNITURE POUR MATÉRIEL TECHNIQUE EXERCICE 2026.](2026-12-19_79-2026_432937.md) | Commune territorial ISSAFEN | TATA |
+| 20/12/2026 09:00 | 164FCT-FSAC/2026 | [Achat de fournitures informatiques pour (Laboratoire d'Informatique et des Systèmese-FSAC)](2026-12-20_164FCT-FSAC-2026_432938.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 20/12/2026 09:30 | BC-FC-11-ISSS-2026 | [Achat de fourniture informatique pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-20_BC-FC-11-ISSS-2026_432905.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 20/12/2026 09:30 | BC-FC-12-ISSS-2026 | [Achat de fourniture informatique pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-20_BC-FC-12-ISSS-2026_432906.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 20/12/2026 10:00 | 47/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE](2026-12-20_47-2026_432296.md) | Commune BNI OUAL | SIDI KACEM |
 | 21/12/2026 09:00 | 40/FMD/2026 | [Achat de fourniture informatique au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-21_40-FMD-2026_432369.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 21/12/2026 09:00 | 44/FMD/2026 | [Achat de fourniture informatique au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-21_44-FMD-2026_432516.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 21/12/2026 10:00 | 18/2026 | [Achat de toners d’imprimantes pour les services de la Commune](2026-12-21_18-2026_431804.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |

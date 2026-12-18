@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
+| 22/12/2026 10:00 | 25/2026 | [Fourniture et installation matériel de pompage](2026-12-22_25-2026_432916.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
 | 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 
 ## Clôturés (101)

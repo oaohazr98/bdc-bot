@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (91)
+## ⏳ En cours (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 09:00 | 45/2026/CUK1 | [Travaux de réparation et de remise en état du portail métallique et de l'abri de débarras à la Cité Universitaire Kénitr](2026-12-18_45-2026-CUK1_431548.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 18/12/2026 09:30 | 25/2026 | [travaux de restauration et réhabilitation de divers ksour a la commune d'aoufous](2026-12-18_25-2026_430564.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
 | 18/12/2026 10:00 | 103/FST/2026 | [Travaux d’aménagement d’une buvette au profit des fonctionnaires de la FSTM (La visite des lieux est obligatoire sous pe](2026-12-18_103-FST-2026_430843.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 18/12/2026 10:00 | 113/2026/CHM6M | [la réalisation des travaux de fourniture et pose des stores au niveau des locaux de la Direction du Centre Hospitalo-Uni](2026-12-18_113-2026-CHM6M_431115.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
@@ -62,6 +61,10 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 19/12/2026 13:30 | 10/12/FNC/2026 | [Travaux de signalétique des salles de cours de l’EST de Guelmim.](2026-12-19_10-12-FNC-2026_429406.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 19/12/2026 14:00 | 15INV/2026 | [Revêtement de sol en carrelage pour la FMPDF](2026-12-19_15INV-2026_432641.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 16:00 | 54/2026/CQA-SAT | [Entretien et réparation des bâtiments administratifs.](2026-12-19_54-2026-CQA-SAT_432290.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
+| 19/12/2026 22:00 | 82/2026 | [entretient courant de logements](2026-12-19_82-2026_432901.md) | Commune de BOUMIA | MIDELT |
+| 19/12/2026 23:00 | 34/2026 | [Travaux d'aménagement de batiment administratif a commune tiqqi(isk) préfecture Ida outanane.](2026-12-19_34-2026_432943.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
+| 20/12/2026 09:30 | BC-FC-14-ISSS-2026 | [Fourniture et pose de revêtement mural et du sol de la salle d’unité de recherche PISAN dans le cadre de la FC RMTR de l](2026-12-20_BC-FC-14-ISSS-2026_432952.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 20/12/2026 09:30 | BC-FC-13-ISSS-2026 | [Pose et fourniture de climatiseurs dans le cadre de la FC RMTR de l’Institut Supérieur des sciences de la santé, Univers](2026-12-20_BC-FC-13-ISSS-2026_432948.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 09:30 | 18/2026 | [Acquisition et Installation DES CLIMATISEUR AU PROFIT DE LA COMMUNE D’EL HAJEB.](2026-12-21_18-2026_432591.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
 | 21/12/2026 10:00 | 16/2026 | [Prestation complète, d'entretien et maintenance préventive et curative des 2 ascenseurs,pièces et main d'oeuvre de l'ann](2026-12-21_16-2026_431328.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 21/12/2026 10:00 | 32/12/FNC/2026 | [Entretien des bâtiments administratifs pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-21_32-12-FNC-2026_432147.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -79,6 +82,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 10/BF/2026 | [Travaux de Plomberie, de Quincaillerie et d’Électricité au niveau du siège de la CARRSK à Kénitra et de ses annexes à Ra](2026-12-21_10-BF-2026_430404.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | RABAT, KENITRA, SIDI KACEM |
 | 21/12/2026 12:00 | 14/DRNARSA/RSK/2026 | [Réalisation de travaux d’aménagement au profit de la Direction Régionale de la NARSA de Rabat Salé Kénitra ( Travaux d’a](2026-12-21_14-DRNARSA-RSK-2026_432149.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE RABAT SALE KENITRA | RABAT, KENITRA |
 | 21/12/2026 12:00 | 22/ANEF/2026 | [Travaux d’aménagement d’entretien et de réparation du bureau de la Direction du Patrimoine Forestier et de la Police des](2026-12-21_22-ANEF-2026_432775.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
+| 21/12/2026 12:00 | 68/2026 | [travaux d entretien et reparation de reseau d'assainissement et d eau potable au lycee qualifiant hay elkassam](2026-12-21_68-2026_431571.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 21/12/2026 13:00 | 40/2026 | [TRAVAUX D'AMENAGEMENT DU LYCEE QUALIFIANT ABAID ZOHRI RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM-AREF GON.](2026-12-21_40-2026_431773.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 13:00 | 12/2026 | [Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au siège de la Commune](2026-12-21_12-2026_432311.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 15:00 | 18/2026 | [Travaux d'aménagement du siège de la commune Beni Guemil Maksouline](2026-12-21_18-2026_431065.md) | Commune BNI GMIL MAKSOULINE | MAROC, AL HOCEIMA |
@@ -98,10 +102,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 39-ABHOER-2026 | [Aménagement et mise à niveau de la salle de crise et de son espace d’accueil.](2026-12-23_39-ABHOER-2026_432220.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (412)
+## Clôturés (413)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 45/2026/CUK1 | [Travaux de réparation et de remise en état du portail métallique et de l'abri de débarras à la Cité Universitaire Kénitr](2026-12-18_45-2026-CUK1_431548.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 17/12/2026 19:10 | 101/2026 | [Travaux d’entretien et réparation du siège de la délégation, centre de santé mhamid 10 et du logement de fonction releva](2026-12-17_101-2026_431522.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 17/12/2026 16:30 | 44/2026/INRH/CSPAA | [Fourniture et pose de panel LED dans les laboratoires du CSPAA](2026-12-17_44-2026-INRH-CSPAA_431317.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
 | 17/12/2026 16:30 | 77/2026 | [Fourniture et pose des fenêtres en grillage pour les chambres de détenus de la prison locale Tan-Tan.](2026-12-17_77-2026_431462.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
@@ -201,4 +206,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 139/2026/FSO | [Frais d’aménagement de la salle des serveurs du département informatique de la Faculté des Sciences d'Oujda](2026-12-16_139-2026-FSO_427960.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 16/12/2026 10:00 | 98/2026 | [AMENAGEMENT D'UNE SALLE DE TP A L'ECOLE SUPERIEURE DE TECHNOLOGIE DE MEKNES AVEC CONSTITUTION OBLIGATOIRE D’UNE CAUTION ](2026-12-16_98-2026_428563.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 16/12/2026 10:00 | 17/2026 | [ENTRETIEN ET RÉPARATION COURANTS DU BÂTIMENT ADMINISTRATIF ASSAM](2026-12-16_17-2026_428456.md) | Collectivité territoriale de HADDADA | KENITRA |
-| 16/12/2026 10:00 | 17/2026 | [Travaux D’entretien et de réparation des bâtiments pédagogiques et administratifs de la Faculté d’économie et de gestion](2026-12-16_17-2026_428004.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |

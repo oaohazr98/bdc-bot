@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
-| 18/12/2026 09:00 | 27/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar ait ali , à la commune de Mezguiuta province de z](2026-12-18_27-MEZ-2026_431504.md) | Commune rurale de MEZGUITA | ZAGORA |
-| 18/12/2026 09:00 | 26/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar zaouit essouk , à la commune de Mezguiuta provinc](2026-12-18_26-MEZ-2026_431500.md) | Commune rurale de MEZGUITA | ZAGORA |
 | 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
 | 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
 | 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
@@ -41,6 +38,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
+| 21/12/2026 09:00 | 54/2026 | [Travaux d’aménagement du mur de clôture des cimetières au sien de la commune](2026-12-21_54-2026_432941.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
 | 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
@@ -53,10 +51,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (114)
+## Clôturés (117)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 27/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar ait ali , à la commune de Mezguiuta province de z](2026-12-18_27-MEZ-2026_431504.md) | Commune rurale de MEZGUITA | ZAGORA |
+| 18/12/2026 09:00 | 26/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar zaouit essouk , à la commune de Mezguiuta provinc](2026-12-18_26-MEZ-2026_431500.md) | Commune rurale de MEZGUITA | ZAGORA |
+| 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
 | 17/12/2026 19:00 | 26/BC/CPZ/2026 | [TRAVAUX D’AMÉNAGEMENT DU BÂTIMENT EXISTANT DU VILLAGE DE LA POTERIE, DANS LA PROVINCE DE ZAGORA, COMPRENANT LA RÉALISATI](2026-12-17_26-BC-CPZ-2026_431303.md) | Province de ZAGORA | ZAGORA |
 | 17/12/2026 16:30 | 26-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRE](2026-12-17_26-2026_431395.md) | Commune OULAD IMLOUL | REHAMNA |
 | 17/12/2026 16:00 | 30/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-17_30-2026_431396.md) | Commune de LEHRI | KHENIFRA |
@@ -154,6 +155,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 12/12/2026 12:00 | 20/2026 | [Aménagement piste Sahel Chamali](2026-12-12_20-2026_426871.md) | Commune rurale de SAHEL CHAMALI | TANGER-ASSILAH |
 | 12/12/2026 12:00 | BCN53/2026 | [TRAVAUX DE CLÔTURE EN GRILLAGE SIMPLE TORSION GALVANISÉ POUR BASSINS D’EAU AUX DOUARS ZENTOU ET IRS Y COMPRIS FOURNITURE](2026-12-12_BCN53-2026_426743.md) | Commune de TADRART | AGADIR IDA OU TANANE |
 | 12/12/2026 12:00 | 64/2026 | [Travaux d'entretien et réparation au sein du lycée collégial HASSAN I](2026-12-12_64-2026_423215.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 11/12/2026 18:00 | 57/2026 | [ACHAT DES PRODUIS BRUTE DES CARRIERES (TOUT-VENANT :GNF2 (0/40) POUR ENTRETIE DES PISTES DE LA COMMUNE JAIDATE.](2026-12-11_57-2026_426606.md) | Commune JAIDATE | REHAMNA |
-| 11/12/2026 16:00 | 04/2026 | [DALLAGE DE LA PISTE DU DOUAR AGHERD N’TGHZOUT DE LA COMMUNE DE TABIA PROVINCE DE TAROUDANT.](2026-12-11_04-2026_426141.md) | Commune rurale de TABIA | TAROUDANNT |
-| 11/12/2026 16:00 | 09bis/2026/CT/Ti | [Travaux d’aménagement d’un bassin à ciel ouvert ‘’Matfia’’ à Iminwakka, sise à la CT de Tiffert n’Ait Hamza, Province d’](2026-12-11_09bis-2026-CT-Ti_426039.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |

@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (191)
+## ⏳ En cours (188)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 23:00 | 36CFP/2026 | [Approvisionnement en postes informatiques (Fourniture, installation et mise en service) pour les filières Développement ](2026-12-17_36CFP-2026_431147.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
-| 18/12/2026 09:00 | 348FSTM/2026 | [Achat de matériel informatique](2026-12-18_348FSTM-2026_430917.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 18/12/2026 09:00 | 78/I2S/2026 | [Achat des tablettes dans le cadre du projet DICTECH (distribution des prix).](2026-12-18_78-I2S-2026_431433.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 18/12/2026 09:00 | BCDSR/15/2026 | [Achat de matériel technique.](2026-12-18_BCDSR-15-2026_431414.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 18/12/2026 09:30 | 02-26-BI-MI | [Achat de matériels informatiques destinés aux Unités Mobiles de Formation : UMF N°07, UMF N°08, UMF N°13, UMF N°15 et UM](2026-12-18_02-26-BI-MI_431453.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 18/12/2026 10:00 | 18-BCN-2026-CRIRSK | [Achat de matériel informatique au profit du Centre Régional d’Investissement de la Région Rabat-Salé-Kénitra](2026-12-18_18-BCN-2026-CRIRSK_428555.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT |
 | 18/12/2026 10:00 | 28/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-18_28-2026_430875.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
@@ -128,6 +124,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
 | 19/12/2026 20:00 | 24/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_24-2026-FDAS_432882.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 19/12/2026 21:00 | 23/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_23-2026-FDAS_432888.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
+| 20/12/2026 12:00 | 69/2026/FSTBM | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-20_69-2026-FSTBM_432957.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 21/12/2026 08:30 | 10/12/FNC/2026 | [Achat de matériel informatique pour l'ENCG Agadir](2026-12-21_10-12-FNC-2026_432817.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 09:00 | 019/2026 | [Achat de matériel informatique au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-21_019-2026_432619.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 21/12/2026 09:00 | Inv02/2026 | [Achat de matériel informatique.](2026-12-21_Inv02-2026_432808.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
@@ -198,10 +195,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 36/2026/AUKH | [Achat de Matériel Informatique](2026-12-24_36-2026-AUKH_432718.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (764)
+## Clôturés (768)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 348FSTM/2026 | [Achat de matériel informatique](2026-12-18_348FSTM-2026_430917.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 18/12/2026 09:00 | 78/I2S/2026 | [Achat des tablettes dans le cadre du projet DICTECH (distribution des prix).](2026-12-18_78-I2S-2026_431433.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 18/12/2026 09:00 | BCDSR/15/2026 | [Achat de matériel technique.](2026-12-18_BCDSR-15-2026_431414.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 17/12/2026 23:00 | 36CFP/2026 | [Approvisionnement en postes informatiques (Fourniture, installation et mise en service) pour les filières Développement ](2026-12-17_36CFP-2026_431147.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 18:00 | 100/2026 | [Achat de matériel informatiques au profit de la délégation de la santé et de la protection sociale Marrakech.](2026-12-17_100-2026_431512.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 17/12/2026 18:00 | 1/14/12/FNC/2026 | [: Achat de matériel informatique pour L’Ecole Supérieure de Technologie Laâyoune.](2026-12-17_1-14-12-FNC-2026_431503.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 17/12/2026 18:00 | 57/2026/ISPITSRABAT | [Achat de matériel informatique au profit de l'ISPITS de Rabat et son annexe de Kenitra.](2026-12-17_57-2026-ISPITSRABAT_431103.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET TECHNIQUE DE SANTE - RABAT | RABAT |
@@ -298,7 +299,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 75/CUT/2026 | [Achat de Matériel technique et didactique pour la Cité Universitaire de Tétouan.](2026-12-17_75-CUT-2026_430439.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 08:00 | 01/FEGN/2026BI. | [Achat de matériel informatique pour laboratoire de recherche](2026-12-17_01-FEGN-2026BI_430797.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 16/12/2026 22:00 | 77/2026 | [Achat de matériel informatique et de logiciel pour les établissements relevant de la direction régionale du département ](2026-12-16_77-2026_430812.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
-| 16/12/2026 22:00 | 26/2026 | [ACHAT DE LOGICIELS INFORMATIQUES AU PROFIT DE L'ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN.](2026-12-16_26-2026_430490.md) | ECOLE NATIONALE D'ARCHITECTURE DE TETOUAN | TETOUAN |
-| 16/12/2026 20:00 | 56/2026 | [Acquisition de station de montage au profit de l'annexe de l 'ISMAC à Dakhla.](2026-12-16_56-2026_430757.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
-| 16/12/2026 19:45 | 44/jeunesse/2026 | [Achat MATERIELS TECHNIQUES POUR COLONIES DE VACANCES RAS LMA BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-16_44-jeunesse-2026_430782.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 16/12/2026 19:30 | 25/2026 | [Achat de matériel technique au profit de la direction régionale de l’artisanat Dakhla Oued Eddahab.](2026-12-16_25-2026_430776.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |

@@ -2,10 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 23:00 | 33/2026 | [Pose d'un panneau publicitaire y/c compris fourniture a isk commune tiqqi](2026-12-19_33-2026_400429.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 57/2026/EACCE | [Fourniture, pose et habillage d’un totem](2026-12-21_57-2026-EACCE_431071.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
 ## Clôturés (11)

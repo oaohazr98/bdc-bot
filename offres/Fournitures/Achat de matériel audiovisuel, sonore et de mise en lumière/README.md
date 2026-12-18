@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
 | 19/12/2026 15:00 | 129/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-19_129-2026-ENSAO_432583.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 19/12/2026 17:30 | 344/2026 | [Achat de matériel audio-visuel :Sonorisation](2026-12-19_344-2026_432867.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 20/12/2026 09:00 | 80/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_80-2026_432947.md) | Commune territorial ISSAFEN | TATA |
 | 20/12/2026 16:00 | 131/2026/ENSAO | [Achat de matériel audio visuel](2026-12-20_131-2026-ENSAO_432637.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 351FSTM/2026 | [Achat de matériel audiovisuel](2026-12-21_351FSTM-2026_432479.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |

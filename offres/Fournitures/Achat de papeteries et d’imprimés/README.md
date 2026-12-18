@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,11 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 127/2026 | [Achat des imprimés pour la polyclinique CNSS](2026-12-18_127-2026_432104.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 19/12/2026 12:00 | 108/2026/GST | [Achat d’imprimés Pour Le District Sanitaire De Ouazzane.](2026-12-19_108-2026-GST_432269.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
+| 20/12/2026 09:00 | 163FCT-FSAC/2026 | [Achat de papeteries pour (Administration-FSAC)](2026-12-20_163FCT-FSAC-2026_432936.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 11:00 | 39/2026 | [Fourniture de registre de légalisation des signatures et de papier au profit de la Commune Gueznaia.](2026-12-21_39-2026_432801.md) | Commune Urbaine de GHZNAYA | TANGER-ASSILAH |
 | 21/12/2026 11:00 | HLAT/12/2026 | [ACHAT DES ORDONNANCES ET AGENDAS](2026-12-21_HLAT-12-2026_432341.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 21/12/2026 12:00 | 23/2026 | [achat d' imprimes EX 2026](2026-12-21_23-2026_432276.md) | Commune OULAD ZARRAD | MAROC, EL KELAA DES SRAGHNA |
 | 21/12/2026 12:00 | 79/2026 | [Achat des fournitures et impressions](2026-12-21_79-2026_432691.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
+| 21/12/2026 12:00 | 07-2026 | [Fournitures de bureau, produits d'impression, papeterie et imprimés Pour LA Commune de SIDI ALI](2026-12-21_07-2026_432931.md) | Commune de SIDI ALI | ERRACHIDIA |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 
 ## Clôturés (57)

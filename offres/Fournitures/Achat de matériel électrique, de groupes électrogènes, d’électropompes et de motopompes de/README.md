@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 09:00 | 15/2026 | [Achat des motopompes au profit de la commune Ouled Azzouz](2026-12-18_15-2026_431286.md) | Commune Rurale Oulad Azzouz | NOUACEUR |
 | 18/12/2026 10:00 | 04/2026 | [MATERIEL TECHNIQUE ( MATERIEL DE CAPTURE ET DE RAMASSAGE DES CHIENS ERRANTS)](2026-12-18_04-2026_431180.md) | GROUPEMENT DES COMMUNES TAMLELT | FIGUIG |
 | 18/12/2026 10:30 | 12/EHTP/2026 | [Achat d’onduleurs pour le compte de l’EHTP](2026-12-18_12-EHTP-2026_431329.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 18/12/2026 11:00 | 18/2026 | [Fourniture et pose d’armoires électriques d’arrivée et armoire de commande complètes BT pour le Forage De Tagnanait à la](2026-12-18_18-2026_429351.md) | COMMUNE TAZOUTA | SEFROU |
@@ -18,10 +17,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | PCAO/2026/58 | [Fourniture de matériel pour un point d’eau au Douar Ouled Mhammed Ben Slimane commune Isly](2026-12-19_PCAO-2026-58_432336.md) | Commune d'ISLY | OUJDA-ANGAD |
 | 21/12/2026 09:30 | 35/2026 | [Acquisition de deux systèmes de pompage solaire au profit de deux puits au douar AGAFAY à la Commune d'Amskroud](2026-12-21_35-2026_431573.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 
-## Clôturés (42)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 15/2026 | [Achat des motopompes au profit de la commune Ouled Azzouz](2026-12-18_15-2026_431286.md) | Commune Rurale Oulad Azzouz | NOUACEUR |
 | 17/12/2026 15:00 | 13/2026/CRRAAGD | [Achat de petit outillage pour le Centre Régional de la Recherche Agronomique d’Agadir](2026-12-17_13-2026-CRRAAGD_431150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
 | 17/12/2026 14:00 | 49/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-17_49-2026_431176.md) | Commune rurale de BNI OUNJIL TAFRAOUT | TAOUNATE |
 | 17/12/2026 14:00 | 45/2026 | [Achat de matériel de climatisation pour la cité universitaire de Safi.](2026-12-17_45-2026_431062.md) | CITE UNIVERSITAIRE SAFI | SAFI |

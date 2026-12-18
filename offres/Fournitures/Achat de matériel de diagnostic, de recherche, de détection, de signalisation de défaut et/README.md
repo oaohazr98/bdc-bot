@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 18/12/2026 10:00 | 29/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Géologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_29-12-FNC-2026_430593.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 12:00 | 72/2026/TDL | [Achat de matériel scientifique.](2026-12-18_72-2026-TDL_430809.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 18/12/2026 12:15 | 32/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_32-12-FNC-2026_431488.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -20,16 +19,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | 40/2026 | ❌ [Décision d'Annulation du bon de commande N°37/2026 ayant objet : Acquisition et pose de panneaux de signalisation routiè](2026-12-19_40-2026_432320.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
 | 19/12/2026 17:00 | 66/2026/FSTBM | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-19_66-2026-FSTBM_432830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 19/12/2026 17:00 | 18/2026 | [FOURNITURE DES PANNEAUX DE SIGNALISATION POUR LE COMPTE DU GROUPEMENT DES COLLECTIVITES TERRITORIALES AL WAHDA](2026-12-19_18-2026_429395.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 20/12/2026 09:00 | 07INV-FSAC/2026 | [Achat de matériel scientifique pour (Département de Géologie-FSAC)](2026-12-20_07INV-FSAC-2026_432922.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 09:30 | 19/kta/2026 | [fourniture et pose des panneaux de signalisation routière](2026-12-21_19-kta-2026_432541.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 11:00 | FSBM_BC_131/26 | [Achat de matériel de recherche dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen storage](2026-12-21_FSBM_BC_131-26_432334.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 21/12/2026 12:00 | 76/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_76-FSR-2026_432717.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 21/12/2026 12:00 | 70/FSR/2026 | [Achat de matériel scientifique dans le cadre du programme Al Khawarizmi pour les besoins de la Faculté des Sciences 4 Av](2026-12-21_70-FSR-2026_431838.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (35)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 16:40 | 150/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-17_150-ESTS-2026_431473.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 14:30 | 0162/HB/FSK/2026 | [Achat de matériel de mesure dans le cadre de la formation continue LUS : Aménagement Hydroagricoles (LUS-AHAG 37FC/2024)](2026-12-17_0162-HB-FSK-2026_431228.md) | FACULTE DES SCIENCES KENITRA | KENITRA |

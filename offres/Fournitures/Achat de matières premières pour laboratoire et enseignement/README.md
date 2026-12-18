@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 226/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-21_226-2026_432590.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 11:00 | 71/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-21_71-FMPM-2026_432404.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 21/12/2026 11:00 | 218/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-21_218-2026_428823.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 21/12/2026 11:00 | 81/BC/ENSAF/2026 | [Achat de vidéoprojecteurs au profit du laboratoire LISA - ENSAF.](2026-12-21_81-BC-ENSAF-2026_432926.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 
 ## Clôturés (27)
 

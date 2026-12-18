@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 23:30 | 37/2026 | [Prestation de conception et impression au profit de la DPM de Safi](2026-12-17_37-2026_431577.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
-| 17/12/2026 23:50 | 38/2026 | [Impression de documents techniques au profit de la Délégation des Pêches Maritimes de Safi](2026-12-17_38-2026_431578.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
-| 18/12/2026 09:00 | 80/12/FNC/2026 | [Conception et Impression des livres](2026-12-18_80-12-FNC-2026_431403.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 18/12/2026 10:00 | 29-FONCT-2026 | [Impression des Agendas 2027 et Accessoires au profit de l'Agence Urbaine d'Agadir](2026-12-18_29-FONCT-2026_428107.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 11:30 | 86/2026/CRRAR | [Consultation pour conception, impression et multiplication des supports de communication pour l’Atelier du Projet MCRDV.](2026-12-18_86-2026-CRRAR_431344.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 18/12/2026 12:00 | 14/2026 | [Impression des dossiers au profit de la Faculté des Sciences Juridiques et politiques de Fès.](2026-12-18_14-2026_430891.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
@@ -57,15 +54,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | AV-45-ESTS-2026 | [Impression des feuilles d’examens](2026-12-21_AV-45-ESTS-2026_431688.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 21/12/2026 11:00 | FSBM_BC_133/26 | [Prestations de publication et d'impression dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydr](2026-12-21_FSBM_BC_133-26_432371.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 21/12/2026 11:30 | 66/ONSSA/DR-RSK/2026 | [Prestation de conception et d’impression pour le compte de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-21_66-ONSSA-DR-RSK-2026_432538.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
+| 21/12/2026 11:30 | 82/BC/ENSAF/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE L’ENSAF.](2026-12-21_82-BC-ENSAF-2026_432932.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 21/12/2026 12:00 | 95/IMP/2026 | [Prestations d’impression et de personnalisation de divers supports au profit de la Faculté des Sciences Juridiques, Écon](2026-12-21_95-IMP-2026_430270.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 21/12/2026 12:00 | 64/2026 | [CONCEPTION, MISE EN PAGE ET IMPRESSION DU BILAN DES ACTIVITÉS DU CONSEIL COMMUNAL D'AIT BAHA.](2026-12-21_64-2026_432495.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 23/12/2026 16:00 | BC38/2026/ABHS | [Conception et l’impression des supports de communication de l’Agence du bassin du Sebou.](2026-12-23_BC38-2026-ABHS_429761.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (139)
+## Clôturés (142)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 80/12/FNC/2026 | [Conception et Impression des livres](2026-12-18_80-12-FNC-2026_431403.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 17/12/2026 23:50 | 38/2026 | [Impression de documents techniques au profit de la Délégation des Pêches Maritimes de Safi](2026-12-17_38-2026_431578.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
+| 17/12/2026 23:30 | 37/2026 | [Prestation de conception et impression au profit de la DPM de Safi](2026-12-17_37-2026_431577.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
 | 17/12/2026 16:00 | 43/2026/CMCLSH | [Edition, impression des Agendas et note book de bureau 2027 et conception, impression numérique et habillage de panneau ](2026-12-17_43-2026-CMCLSH_431318.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 17/12/2026 16:00 | 36.2026 | [impression des documents et des attestations au profit des sessions des formations organisées par la dp D’es-smara.](2026-12-17_36-2026_431262.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ES-SMARA | MAROC |
 | 17/12/2026 16:00 | 83/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-17_83-FLSHM-MOH-2026_431008.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -163,6 +164,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 13/12/2026 20:00 | 93/2026/DMSPSG | [MPRESSION DES IMPRIMES STANDARDS POUR L’APPUI AUX MISSIONS DES PROGRAMMES DE SANTE AU PROFIT DE SRES ET DE LA COMMISSION](2026-12-13_93-2026-DMSPSG_429032.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 13/12/2026 17:00 | 06/2026 | [Impression, conception, fourniture et installation d'une enseigne institutionnelle pour le compte du Service de la Forma](2026-12-13_06-2026_428934.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
 | 13/12/2026 17:00 | 18/DRFPO/2026 | [Impression et personnalisation de coffrets et d’agendas pour le compte de la Délégation Régionale de la Formation Profes](2026-12-13_18-DRFPO-2026_428933.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
-| 13/12/2026 17:00 | 20/2026 | [Frais d'impression pour le compte du Service de la Formation Professionnelle de Béni Mellal](2026-12-13_20-2026_428930.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE BENIMELLAL | BENI MELLAL |
-| 13/12/2026 15:00 | 12/DPMNADOR/2026 | [Impression d'imprimés et documents techniques pour le compte de la Délégation des pêches Maritimes de Nador](2026-12-13_12-DPMNADOR-2026_428544.md) | DELEGUE REGIONAL DES AFFAIRES MARITIMES NADOR | NADOR |
-| 13/12/2026 15:00 | 11/12/FNC/2026 | [frais d'impression pour le compte de la Faculte des sciences agadir ((congrés international sur les géosiences)](2026-12-13_11-12-FNC-2026_428529.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |

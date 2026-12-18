@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 21/2026 | [Achat de matériel d'entretien au profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_21-2026_432649.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 21/12/2026 13:30 | 32/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-21_32-2026_432892.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 22/12/2026 12:00 | 20/2026 | [Achat de matériel d'entretien](2026-12-22_20-2026_432749.md) | Commune ICHAMRAREN | CHICHAOUA |
+| 23/12/2026 12:00 | 11/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-23_11-2026_432921.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 
 ## Clôturés (74)
 

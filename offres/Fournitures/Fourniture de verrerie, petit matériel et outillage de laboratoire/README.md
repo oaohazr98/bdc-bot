@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 09:00 | 456/ENA/2026 | [Achat de consommable de laboratoire pour l'ENA de Meknès- PROJET ASTER](2026-12-18_456-ENA-2026_413017.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 18/12/2026 11:00 | 09/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire LCCA-2 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-18_09-12-PUCD-2026_431466.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 18/12/2026 11:00 | 08/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire LCCA-1 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-18_08-12-PUCD-2026_431460.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 18/12/2026 12:00 | 53/2026/DR4/ONSSA | [Fourniture technique pour laboratoire](2026-12-18_53-2026-DR4-ONSSA_430159.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
@@ -32,10 +31,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:05 | 104/12/FNC/2026 | [Achat de Petit Outillage](2026-12-21_104-12-FNC-2026_432508.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 22/12/2026 10:00 | 54/2026/EACCE | [Achat de verrerie et accessoires divers pour les laboratoires de l’EACCE.](2026-12-22_54-2026-EACCE_430956.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | LARACHE, BERKANE, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (56)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 456/ENA/2026 | [Achat de consommable de laboratoire pour l'ENA de Meknès- PROJET ASTER](2026-12-18_456-ENA-2026_413017.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 16:25 | 148/ESTS/2026 | [ACHAT DE PETIT MATERIEL POUR LABORATOIRE](2026-12-17_148-ESTS-2026_431418.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 17/12/2026 16:00 | 114/2026 | [Acquisition des fournitures de laboratoire](2026-12-17_114-2026_431407.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 15:30 | 47/2026/INRH/CRC | [Achat de petits matériels (Flacons en verre).](2026-12-17_47-2026-INRH-CRC_431084.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |

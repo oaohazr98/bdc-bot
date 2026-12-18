@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 09:00 | 11/2026 | [Réalisation des prestations topographiques relatives à l’établissement de dossier technique cadastral de morcèlement à l](2026-12-18_11-2026_431077.md) | Commune urbaine de SOUK EL ARBA | KENITRA |
 | 18/12/2026 10:00 | 34/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Douars situés à la commune de Majmaa Tolb](2026-12-18_34-2026-AUKH_428710.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026/AUKH | [Etablissement des Plans cotés et Plans et Etats Parcellaires (Levé au sol) des Quartiers Nekhla 1 et 2, Quartiers Doum 1](2026-12-18_33-2026-AUKH_428654.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 18/12/2026 10:00 | 33/2026 | [Etude de protection contre les inondations de Douar Ait Amer (Tazdayte) relevant de la commune de Bitit province d’El Ha](2026-12-18_33-2026_429989.md) | Commune rurale de BITIT | EL-HAJEB |
@@ -20,10 +19,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 
-## Clôturés (42)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 11/2026 | [Réalisation des prestations topographiques relatives à l’établissement de dossier technique cadastral de morcèlement à l](2026-12-18_11-2026_431077.md) | Commune urbaine de SOUK EL ARBA | KENITRA |
 | 17/12/2026 16:00 | 42-2026 | [Etude Topographique des travaux de construction des pistes et travaux d’aménagement des projets dans la Commune Territor](2026-12-17_42-2026_429997.md) | Commune TAGHJIJT | GUELMIM |
 | 17/12/2026 16:00 | 72/2026 | [Réalisation d'un levé topographique de la piste reliant douar TOUDKI et la route menant à Khmiss Ait Moussa sur une long](2026-12-17_72-2026_431381.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 17/12/2026 13:00 | 52/CSO/2026 | [Etablissement des plans de bornage, pour deux parcelles communales, réservées aux moussem et parking à la plage de sidi ](2026-12-17_52-CSO-2026_431162.md) | Commune de SIDI OUASSAY | CHTOUKA-AIT BAHA |

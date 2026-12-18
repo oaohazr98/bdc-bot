@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 09:00 | 79/FONC/2026/FSHSK | [ENTRETIEN DES PHOTOCOPIEURS](2026-12-18_79-FONC-2026-FSHSK_431472.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
 | 18/12/2026 10:00 | 37/2026 | [Entretien et réparation de matériel informatique « Ordinateur de bureau » à l’administration de CFMNTIOE OUJDA](2026-12-18_37-2026_430939.md) | COMPLEXE DE FORMATION PROFESSIONNELLE OUJDA - JERRADA | OUJDA-ANGAD |
 | 18/12/2026 10:00 | 35/2026 | ❌ [Entretien et réparation du matériel informatique](2026-12-18_35-2026_431194.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 18/12/2026 10:30 | 23/2026 | [Réparation de matériel Informatique au profit du Conseil de la Province de Benslimane](2026-12-18_23-2026_431196.md) | Province de BENSLIMANE | BENSLIMANE |
@@ -24,10 +23,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 25/2026 | [Prestations d’entretien, de maintenance et de réparation du matériel informatique de la Commune](2026-12-21_25-2026_432481.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 21/12/2026 13:00 | 91/2026/CRRAR | [Entretien et réparation du matériel informatique du Centre Régional de la Recherche Agronomique de Rabat, dans le cadre ](2026-12-21_91-2026-CRRAR_432510.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (46)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 79/FONC/2026/FSHSK | [ENTRETIEN DES PHOTOCOPIEURS](2026-12-18_79-FONC-2026-FSHSK_431472.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
 | 17/12/2026 16:00 | 38/2026/DRSPS | [Entretien et réparation du matériel informatique relevant de la direction régionale de la santé et de la protection soci](2026-12-17_38-2026-DRSPS_430537.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
 | 17/12/2026 16:00 | 62/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-17_62-2026_431383.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 14:30 | 47/2026 | [Entretien et réparation courant de matériel informatique.](2026-12-17_47-2026_431244.md) | Commune rurale de TADDART | GUERCIF |

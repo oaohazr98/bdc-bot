@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 47/2026/OR/OZ/BC | [Aménagement et entretien des espaces verts pour divers locaux administratifs de l’ORMVAO](2026-12-21_47-2026-OR-OZ-BC_431405.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 21/12/2026 10:00 | 47/2026 | [Aménagement des espaces verts (réseau d’irrigation).](2026-12-21_47-2026_432052.md) | Commune urbaine de BOUDNIB | ERRACHIDIA |
 | 21/12/2026 10:00 | 39/2026 | [ELAGAGE ET TAILLAGE DES ARBRES ET ARBUSTES](2026-12-21_39-2026_431844.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 21/12/2026 11:00 | 26/2026 | [Travaux d’aménagement des espaces verts au Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – K](2026-12-21_26-2026_432940.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 21/12/2026 12:00 | 19/2026/CTT | [AMENAGEMENT D'UNE PLACE DEVANT UNE ECOLE A KSAR MOUY LA COMMUNE TERRITORIALE TADIGHOUST](2026-12-21_19-2026-CTT_432614.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
 | 21/12/2026 12:00 | 78/2026 | [Aménagement de l’espace vert au centre Al Arjat par construction d'une clôture](2026-12-21_78-2026_432547.md) | commune de shoul | SALE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |

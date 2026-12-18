@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 17/12/2026 22:00 | 28BC/CPZ/2026 | [CONTRÔLE DES ÉTUDES D’EXÉCUTION, ASSISTANCE TECHNIQUE AU MAÎTRE D’OUVRAGE ET SUIVI DES TRAVAUX D’ALIMENTATION EN EAU POT](2026-12-17_28BC-CPZ-2026_431509.md) | Province de ZAGORA | ZAGORA |
-| 18/12/2026 09:00 | 39/2026 | [Réalisation d’une Étude Technique pour la construction des pistes suivantes : - piste reliant Bouydighane à Ksirt Chérif](2026-12-18_39-2026_430908.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 18/12/2026 10:00 | 57/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS AUX C](2026-12-18_57-BC-2026_430997.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 18/12/2026 10:00 | 41-2026 | [Etude technique et suivi des travaux pour aménagement et entretien d'un jardin à Hay PAM MADAGH centre.](2026-12-18_41-2026_430872.md) | Commune MADAGH | BERKANE |
 | 18/12/2026 10:00 | 24/RABAT/2026 | [Elaboration des études techniques et suivi des travaux d'aménagement du centre d'éducation et de formation Tamesna à Skh](2026-12-18_24-RABAT-2026_431309.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | SKHIRATE-TEMARA |
@@ -50,6 +48,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 19/12/2026 17:00 | 192/FONC/2026/UIT | [Etudes techniques, diagnostic et suivi de la maintenance préventive et corrective des postes de transformation électriqu](2026-12-19_192-FONC-2026-UIT_432833.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 20/12/2026 12:00 | 03/2026 | [Étude technique d’assainissement liquide des douars de la commune d’Abadou, province d’Al Haouz](2026-12-20_03-2026_432877.md) | Commune ABADOU | AL HAOUZ |
 | 21/12/2026 09:00 | 21/ZSBH/2026 | [Réalisation d’une étude technique et architecturale relative à la réhabilitation et à la mise à niveau du siège de la Co](2026-12-21_21-ZSBH-2026_432370.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
+| 21/12/2026 09:30 | 17/2026/BP | [Études topographiques et géotechniques relatives au projet de construction de deux Centres de proximité de la Protection](2026-12-21_17-2026-BP_432914.md) | Province de ASSA-ZAG | ASSA-ZAG |
 | 21/12/2026 10:00 | 13/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-21_13-2026_430425.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
 | 21/12/2026 10:00 | 42-2026 | [Etude technique et suivi du renforcement des routes aux douars : Belmsaad,Ain Zebda,Baryan,Saquia lhamra,Aazib Taylour,O](2026-12-21_42-2026_431043.md) | Commune MADAGH | BERKANE |
 | 21/12/2026 10:00 | 37/2026 | [Etude technique et suivi des travaux d’ aménagements et protection contre les inondation de 02 (deux) terrains de proxim](2026-12-21_37-2026_432429.md) | Commune territorial AGUINANE | TATA |
@@ -62,6 +61,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 45/2026 | [ETUDE ARCHITECTURAL ET TECHNIQUE DETAILLE ET SUIVI DES TRAVAUX RELATIFS AU PROJET DE CONSTRUCTION D’UNE PORTION DE MUR D](2026-12-21_45-2026_432492.md) | Commune rurale de SIDI EL RHANDOUR | KHEMISSET |
 | 21/12/2026 12:00 | 22/2026 | [ETUDES TECHNIQUES DE HUIT PISTES ( 41.78 KM ) RELEVANT A CT LAMSABIH PROVINCE DE SAFI.](2026-12-21_22-2026_432741.md) | Commune LAMSABIH | SAFI |
 | 21/12/2026 12:00 | ACH26-0042 | [Demande de devis pour l’étude et le suivi des travaux d’aménagement paysager de l’extension de la place Dar El Barrad, A](2026-12-21_ACH26-0042_432827.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 21/12/2026 12:00 | 69/2026/CM | [SUIVI ET CONTROLE DES TRAVAUX DE RENOUVELLEMENT DU RESEAU D’ECLAIRAGE PUBLIC - DU BOULEVARD HASSAN II – A LA COMMUNE DE ](2026-12-21_69-2026-CM_432953.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 21/12/2026 13:00 | 09/2026 | [Etude, Suivi Et Contrôle Des Travaux Construction D’un Abri En Charpente Métallique Au Niveau De l’administration de La ](2026-12-21_09-2026_430084.md) | Commune rurale de OULAD ALI TOUALAA | BENSLIMANE |
 | 21/12/2026 14:00 | 46/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430601.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 14:00 | 46/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430414.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
@@ -88,10 +88,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 36/2026 | [ÉTUDE TECHNIQUE RELATIVE AUX TRAVAUX DE CONSTRUCTION D’UN MUR DE CLÔTURE AUTOUR D’UN TERRAIN DE SPORT AU SOUK HEBDOMADAI](2026-12-24_36-2026_432497.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (163)
+## Clôturés (165)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 09:00 | 39/2026 | [Réalisation d’une Étude Technique pour la construction des pistes suivantes : - piste reliant Bouydighane à Ksirt Chérif](2026-12-18_39-2026_430908.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
+| 17/12/2026 22:00 | 28BC/CPZ/2026 | [CONTRÔLE DES ÉTUDES D’EXÉCUTION, ASSISTANCE TECHNIQUE AU MAÎTRE D’OUVRAGE ET SUIVI DES TRAVAUX D’ALIMENTATION EN EAU POT](2026-12-17_28BC-CPZ-2026_431509.md) | Province de ZAGORA | ZAGORA |
 | 17/12/2026 15:30 | 14/2026 | [Etude et assistance technique pour l’adduction des douars de la commune en eau potable.](2026-12-17_14-2026_431355.md) | COMMUNE DE EL FOQRA | KHOURIBGA |
 | 17/12/2026 15:30 | 34/2026 | [SUIVI DES TRAVAUX DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE NATIONALE N° 1 AU DOUAR AIT SI SAID SUR UN LINEAIRE DE 90](2026-12-17_34-2026_431311.md) | Commune urbaine de TALMEST | ESSAOUIRA |
 | 17/12/2026 14:00 | 21/2026 | [ETUDE TECHNIQUE POUR LA REALISATION DES PLANS PARCELLAIRES ET ETATS PARCELLAIRES RELATIVES AUX VOIES D'AMENAGEMENT LA64 ](2026-12-17_21-2026_431250.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
@@ -190,5 +192,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 108/ISITT/2026 | [Étude technique et suivi des travaux de réalisation d’un réseau informatique, téléphonique et d’un système de vidéosurve](2026-12-14_108-ISITT-2026_429288.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 28-2026 | [Etudes techniques des travaux de construction des liaisons routières et étude technique des travaux de construction d’un](2026-12-14_28-2026_426484.md) | Commune de SIDI BOUSHAB | CHTOUKA-AIT BAHA |
 | 14/12/2026 11:00 | 35/2026/CMB | [Etude topographique et établissement du dossier technique de morcellement du terrain de souk khmiss bridia, objet du tit](2026-12-14_35-2026-CMB_427246.md) | Commune rurale de MOULAY BOUCHTA | MAROC, TAOUNATE |
-| 14/12/2026 11:00 | 45/INDH/2026 | [Réalisation d’une session de formation au profit des associations gestionnaires des Dar Talib et Dar Taliba et des centr](2026-12-14_45-INDH-2026_426801.md) | GOUVERNEUR DE LA PROVINCE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 14/12/2026 11:00 | 29/2026 | [Etude Technique des Pistes de la Commune d’amizmiz au titre de l’année 2026.](2026-12-14_29-2026_428665.md) | Commune Amizmiz | AL HAOUZ |
