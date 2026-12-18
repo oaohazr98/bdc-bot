@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 23/12/2026 12:00 | DP_047/NDR/26 | [La maintenance préventive et corrective des systèmes de climatisation de l’Aéroport de Nador el Aroui](2026-12-23_DP_047-NDR-26_433360.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
 
 ## Clôturés (1)
 

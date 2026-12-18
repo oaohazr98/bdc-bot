@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 16:00 | 28/2026 | [Achat de produits bruts des carrières](2026-12-18_28-2026_431981.md) | Commune rurale de TIZTOUTINE | NADOR |
-| 18/12/2026 17:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-18_24-2026_431958.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
-| 18/12/2026 17:30 | 19/2026 | [ACHAT DE CIMENT.](2026-12-18_19-2026_432227.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 74/2026 | [Achat de matériel de construction](2026-12-19_74-2026_430925.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 19/12/2026 16:00 | 18/bp/2026 | [Achat de materiaux de construction](2026-12-19_18-bp-2026_432746.md) | PROVINCE DE MIDELT | MIDELT |
@@ -23,18 +20,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 20/2026 | [achat de tout –venant 0/40 pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopér](2026-12-21_20-2026_432515.md) | Commune rurale de JAHJOUH | EL-HAJEB |
 | 21/12/2026 10:00 | 117/2026 | [Achat de ciment.](2026-12-21_117-2026_432962.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 83/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-21_83-2026-CT_432525.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
+| 21/12/2026 10:00 | 80/2026/CT | [ACHAT DE BITUME AU PROFIT DE LA COMMUNE TEMSIA](2026-12-21_80-2026-CT_432472.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
 | 21/12/2026 10:30 | 28/2026 | [Achat de ciments trottoirs et carreaux](2026-12-21_28-2026_432537.md) | Commune rurale de TIOULI | JERADA |
 | 21/12/2026 11:00 | 46-2026 | [ACHAT DE MATERIEL DE CONSTRUCTION](2026-12-21_46-2026_431974.md) | Commune TAGHJIJT | GUELMIM |
 | 21/12/2026 11:00 | 33/2026/BKH | [ACHAT GNF ET GNA ET Matériau sélectionné](2026-12-21_33-2026-BKH_432828.md) | Commune rurale de BNI KHLOUG | SETTAT |
 | 21/12/2026 11:00 | 24/2026 | [ACHAT DE CHAUX](2026-12-21_24-2026_432796.md) | Commune MEJJI | ESSAOUIRA |
+| 21/12/2026 11:00 | ASS24/2026 | [Achat de ciment](2026-12-21_ASS24-2026_433290.md) | C.T. d'ASSADS | TAROUDANNT |
+| 21/12/2026 11:00 | 36/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIN TAOUJDATE province el hajeb NB: L’attributaire Du bon de commande doit pré](2026-12-21_36-2026_431197.md) | Commune urbaine de AIN TAOUJDATE | MAROC, EL-HAJEB |
 | 21/12/2026 12:00 | 45/2026/CAM | [achat de peinture pour les besoins du bureau de la maintenance relevant de la commune Ait Melloul](2026-12-21_45-2026-CAM_432766.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 90/2026CUZ | [ACHAT DE CIMENT TROTTOIRES ET CARREAUX.](2026-12-21_90-2026CUZ_433052.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
 | 21/12/2026 13:00 | 13/2026 | [ACHAT DE PEINTURE POUR LES BESOINS DE LA COMMUNE](2026-12-21_13-2026_433227.md) | Commune rurale de CHBIKA | TAN-TAN |
+| 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
-## Clôturés (129)
+## Clôturés (132)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 17:30 | 19/2026 | [ACHAT DE CIMENT.](2026-12-18_19-2026_432227.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 18/12/2026 17:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-18_24-2026_431958.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
+| 18/12/2026 16:00 | 28/2026 | [Achat de produits bruts des carrières](2026-12-18_28-2026_431981.md) | Commune rurale de TIZTOUTINE | NADOR |
 | 18/12/2026 15:00 | 40/2026 | [Achat de ciment au profit de la commune D’Imsouane](2026-12-18_40-2026_432044.md) | Commune de IMSOUANE | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 30/2026 | [Achat de buses pour centre de la commune Dar chaoui](2026-12-18_30-2026_432004.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 18/12/2026 15:00 | 27/2026 | [ACHAT DE CIMENT](2026-12-18_27-2026_431973.md) | Commune rurale de TIZTOUTINE | NADOR |
@@ -132,6 +136,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 16:30 | BC/58/2026/CH | [Acquisition de la chaux et du plâtre nécessaires à l'entretien routier du réseau relevant de la DPETL de Chefchaouen, Pr](2026-12-13_BC-58-2026-CH_428860.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
 | 13/12/2026 13:00 | 23/2026 | [ACHAT ET LIVRAISON DE PEINTURE](2026-12-13_23-2026_427011.md) | Commune rurale de OUTERBAT | MIDELT |
-| 12/12/2026 21:00 | PMP-TG-65/2026 | [Fourniture d’émulsion de bitume de répandage et d’enrobage nécessaire pour les travaux d’entretien du réseau routier de ](2026-12-12_PMP-TG-65-2026_427819.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
-| 12/12/2026 20:00 | 113-2026-BG | [ACHAT DE PEINTURE AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-12_113-2026-BG_427700.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 12/12/2026 17:00 | 45/2026 | [Fourniture de matériaux de construction pour l'entretien du Réseau routier relevant de la DPETL de Benslimane](2026-12-12_45-2026_427668.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |

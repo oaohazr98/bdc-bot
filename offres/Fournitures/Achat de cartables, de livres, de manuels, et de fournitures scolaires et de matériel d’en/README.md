@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 16:30 | 50/2026/CQA-SAT | [Achat de fournitures scolaires et pédagogiques.](2026-12-18_50-2026-CQA-SAT_432179.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
-| 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 108/FSSM/2026 | [Achat de Matériel d’enseignement au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-19_108-FSSM-2026_432226.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 19/12/2026 10:30 | 75/BC/ENSAF/2026 | [ACHAT DE MATERIEL D’ENSEIGNEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°6/2023.](2026-12-19_75-BC-ENSAF-2026_432254.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 12:00 | 4.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "KITS ARDUINO"](2026-12-19_4-CPGELMIF2026_431986.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
@@ -15,19 +13,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 20:00 | 1/7/12/FNC/2026 | [Achat de matériel d’enseignement au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-19_1-7-12-FNC-2026_432849.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 20/12/2026 09:00 | 124/2026 | [Acquisition de matériel d'enseignement](2026-12-20_124-2026_432850.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 20/12/2026 14:00 | BC-116/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel de la FST BM](2026-12-20_BC-116-2026_433101.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 21/12/2026 09:00 | 49/EXP-FBS/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-21_49-EXP-FBS-2026_433424.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
+| 21/12/2026 09:00 | 08/2026/PRDASSILAH | [Acquisition de la Matière D’œuvre et du Petit Outillage Pour Les filières du secteur coiffure au profit de centre PRD de](2026-12-21_08-2026-PRDASSILAH_431971.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 10:00 | 002/2026 | [Achat de matière, Fournitures d’enseignement et pièces de rechange](2026-12-21_002-2026_432784.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
 | 21/12/2026 10:00 | 03/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-21_03-12-INV-2026_433104.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 10:00 | 68FC/2026 | [Achat de matériel d'enseignement](2026-12-21_68FC-2026_433380.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 21/12/2026 10:00 | 67FC/2026 | [Achat de matériel d'enseignement](2026-12-21_67FC-2026_433371.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 
-## Clôturés (85)
+## Clôturés (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 18/12/2026 16:30 | 50/2026/CQA-SAT | [Achat de fournitures scolaires et pédagogiques.](2026-12-18_50-2026-CQA-SAT_432179.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 18/12/2026 15:20 | 48/FMD/2026 | [Acquisition des ouvrages au profit de la Faculté de Médecine Dentaire de Casablanca](2026-12-18_48-FMD-2026_432016.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 18/12/2026 15:15 | 3-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_3-1-12-12-INV-2026_432055.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 18/12/2026 15:00 | 19/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_19-12-FNC-2026_432019.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

@@ -2,11 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 16:00 | 82/2026/INRH/CRA | [Etalonnage de micropipette du LSSMM du Centre Régional de l’INRH à Agadir.](2026-12-19_82-2026-INRH-CRA_432693.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
+| 21/12/2026 11:00 | 57/2026/DR4/ONSSA | [Etalonnage et vérification métrologiques des équipements de mesure](2026-12-21_57-2026-DR4-ONSSA_433040.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 21/12/2026 14:30 | 73/ONSSA/DRFM/2026 | [Opération d’étalonnage de matériel technique de la direction régionale de l’ONSSA de Fès-Meknès.](2026-12-21_73-ONSSA-DRFM-2026_433427.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 
 ## Clôturés (4)
 

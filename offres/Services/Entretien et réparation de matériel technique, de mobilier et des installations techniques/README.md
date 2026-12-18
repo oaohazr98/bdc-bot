@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 16:00 | 22/2026 | [Entretien courant de matériel et mobilier de bureau](2026-12-18_22-2026_432158.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 19:00 | 52/2026/CQA-SAT | [Réparation et entretien du matériel technique.](2026-12-18_52-2026-CQA-SAT_432230.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 19/12/2026 12:00 | 104/2026/GST | [Entretien et maintenance du groupe électrogène de l’hôpital abou kacem zahraoui relevant du district sanitaire de ouazza](2026-12-19_104-2026-GST_432256.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
@@ -21,26 +20,37 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 10/2026/CFPT1 | [Prestation de réparation des équipements didactiques au profit des établissements de l’OFPPT / DRTTA / CFP Tanger 1](2026-12-21_10-2026-CFPT1_431374.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 21/12/2026 10:00 | 01/2026/HIB | [Recharge, entretien et vérification des extincteurs de l’Hôpital Ibn Baja, Province de TAZA](2026-12-21_01-2026-HIB_432553.md) | DISTRICT SANITAIRE TAZA | TAZA |
 | 21/12/2026 10:00 | 30/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-21_30-2026-BC-AUAH_432485.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 21/12/2026 10:00 | 111/FSSM/2026 | [Entretien et réparation du Matériel scientifique pour la faculté des sciences Semlalia Marrakech](2026-12-21_111-FSSM-2026_432935.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 21/12/2026 11:00 | 22/2026/aut | [Entretien et la maintenance de l’ascenseur installé au bâtiment du siège l’Agence Urbaine de Tanger.](2026-12-21_22-2026-aut_432597.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
 | 21/12/2026 12:00 | 37/E/2026 | [Entretien curatif, fourniture des pièces de rechange d’origine constructeur ou équivalent et matières consommables pour ](2026-12-21_37-E-2026_432451.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 21/12/2026 12:00 | 118/2026 | [Entretien des postes transformateurs et groupe électrogène de la Cité universitaire d’Agadir et de son annexe.](2026-12-21_118-2026_433300.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 12:00 | 95/2026/PSSAGADIR | [la maintenance des installations d’électricité et de plomberie et de menuiserie avec mise à disposition d’un technicien ](2026-12-21_95-2026-PSSAGADIR_433142.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 21/12/2026 16:30 | 17/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga](2026-12-21_17-2026_433161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
+| 22/12/2026 10:00 | 28/BI/2026/MRK | [entretien et réparation du matériel et installations techniques pour le Centre Régional de la Recherche Agronomique (CRR](2026-12-22_28-BI-2026-MRK_433553.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 11:00 | BCHSR/63/2026 | [Entretien et réparation des caméras de surveillance, l'éclairage de l'Hôpital des spécialités, pour une durée d'exécutio](2026-12-22_BCHSR-63-2026_431863.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 11:00 | BCHSR/65/2026 | [Entretien et réparation de GERBEUR ELECTRIQUE TRANS LEVE CDD1OR de l'Hôpital des spécialités.](2026-12-22_BCHSR-65-2026_431841.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 22/12/2026 11:00 | BCHMS/47/2026 | [Réparation et mise en état de quatre autoclaves sur paillasse de l'hôpital](2026-12-22_BCHMS-47-2026_433061.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 22/12/2026 12:00 | 33/12/FNC/2026 | [Entretien et réparation de matériel scientifique pour EBME](2026-12-22_33-12-FNC-2026_433083.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 15:00 | 75/FMPM/2026 | [Prestation d’entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de la ](2026-12-22_75-FMPM-2026_433097.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 22/12/2026 15:00 | 03/2026CFA | [Entretien et réparation d’une guillotine de la marque HACO (LI : 15357)](2026-12-22_03-2026CFA_433509.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
+| 22/12/2026 15:00 | 02/2026CFA | [Entretien et réparation du photocopieur Konica Minolta Bizhub 367 ( LI 5956)](2026-12-22_02-2026CFA_433493.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
+| 23/12/2026 09:00 | BC22/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DE TABLE DE RADIOLOGIE RELEVANT DU DISTRICT SANITAIRE EL JADIDA](2026-12-23_BC22-2026_433543.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 23/12/2026 10:00 | BC23/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DU LAVEUR DESINFECTEUR DU SERVICE DE L’EXPLORATION RELEVANT DU DISTRICT S](2026-12-23_BC23-2026_433550.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 23/12/2026 10:00 | BC19/20256 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DE QUATRE (04) GENERATEURS D’HEMODIALYSE DU CHP RELEVANT DU DISTRICT SANI](2026-12-23_BC19-20256_433519.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 23/12/2026 10:30 | BC24/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DE DEUX SCYALITIQUES DU BLOC OPERATOIRE DU CHP RELEVANT DU DISTRICT SANIT](2026-12-23_BC24-2026_433556.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 23/12/2026 10:30 | BC20/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DES COMPRESSEURS D’AIR DU CHP RELEVANT DU DISTRICT SANITAIRE EL JADIDA](2026-12-23_BC20-2026_433527.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 23/12/2026 11:00 | 50/2026 | [ENTRETIEN ET REPARATION DE L'ASCENSEUR installé à l’Annexe du siège central de l’Entraide Nationale sis : n° 58, Avenue ](2026-12-23_50-2026_432374.md) | ENTRAIDE NATIONALE | RABAT |
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 
-## Clôturés (121)
+## Clôturés (122)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:00 | 22/2026 | [Entretien courant de matériel et mobilier de bureau](2026-12-18_22-2026_432158.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 15:00 | 16/2026/CRRAAGD | [Maintenance Curative du réseau informatique du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-18_16-2026-CRRAAGD_431497.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 18/12/2026 15:00 | OFPPT/DRBK/CFPGA/11/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-18_OFPPT-DRBK-CFPGA-11-2026_431803.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 18/12/2026 15:00 | 20/12/FNC/2026 | [travaux d’entretien de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_20-12-FNC-2026_432030.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -140,4 +150,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:10 | 104/2026/CHR/BM | [maintenance préventive et corrective des générateurs d’hémodialyse marque BIOLIGHT installés au centre régional de dialy](2026-12-12_104-2026-CHR-BM_427403.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
 | 12/12/2026 15:00 | 62/2026 | [Recharge et entretien des extincteurs aux bâtiments](2026-12-12_62-2026_427248.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 12/12/2026 14:00 | 14/fsan/26BF | [Entretien et réparation du matériel et installations techniques à la faculté des sciences appliquées de Nador.](2026-12-12_14-fsan-26BF_425217.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 12/12/2026 13:15 | 66/2026 | [ENTRETIEN ET REPARATION DES EQUIPEMENTS DE CUISINE ET BUANDERIE du centre d'estivage Bouznika plage relevant de la direc](2026-12-12_66-2026_427153.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |

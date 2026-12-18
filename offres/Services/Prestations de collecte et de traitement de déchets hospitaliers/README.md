@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 23/12/2026 10:00 | 60/CNESTEN/2026 | [prestation d’enlèvement et traitement des déchets chimiques liquides stockés dans les cuves du CNESTEN](2026-12-23_60-CNESTEN-2026_433330.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 
 ## Clôturés (4)
 

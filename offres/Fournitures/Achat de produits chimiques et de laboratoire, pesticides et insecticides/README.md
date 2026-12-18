@@ -2,30 +2,32 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:30 | 101/12/FNC/2026 | [Achat de Produits chimiques](2026-12-18_101-12-FNC-2026_432047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 18/12/2026 17:00 | 3.CPGELMIF2026 | [ACHAT DE PRODUITS CHIMIQUES ET DE LABORATOIRE](2026-12-18_3-CPGELMIF2026_429504.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
-| 18/12/2026 17:30 | BC-258-ISSS-2026 | [Achat de consommables de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé de l’U](2026-12-18_BC-258-ISSS-2026_432119.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 10:00 | 36/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_36-2026_412900.md) | Commune BNI OUAL | SIDI KACEM |
 | 19/12/2026 12:00 | 7/2026 | [Achat d'insecticides](2026-12-19_7-2026_432471.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 19/12/2026 12:00 | 6/2026 | [Achat de raticides](2026-12-19_6-2026_432464.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 19/12/2026 18:00 | 58/2026/CQA-SAT | [Achat de produits chimiques et de traitement.](2026-12-19_58-2026-CQA-SAT_432294.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 20/12/2026 13:00 | BC-235-ISSS-2026 | [Achat de consommable pour le département SS de l’Institut Supérieur des sciences de la santé](2026-12-20_BC-235-ISSS-2026_425250.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 20/12/2026 16:00 | 68/2026/INRH/CSVTPM | [Achat de produits chimiques pour LCQ-Qualipole Drarga](2026-12-20_68-2026-INRH-CSVTPM_433403.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
 | 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 09:00 | BCDSR/18/2026 | [Achat de produits chimiques](2026-12-21_BCDSR-18-2026_432792.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 21/12/2026 10:00 | 57/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-21_57-2026_433035.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 12:00 | 90/2026/CRRAR | [Achat de produit chimique dans le cadre de Projet PROMEDRICE & NPP SOL](2026-12-21_90-2026-CRRAR_432102.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 12:00 | 75/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_75-FSR-2026_431954.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 
-## Clôturés (73)
+## Clôturés (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 17:30 | BC-258-ISSS-2026 | [Achat de consommables de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé de l’U](2026-12-18_BC-258-ISSS-2026_432119.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 18/12/2026 17:00 | 3.CPGELMIF2026 | [ACHAT DE PRODUITS CHIMIQUES ET DE LABORATOIRE](2026-12-18_3-CPGELMIF2026_429504.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 18/12/2026 15:30 | 101/12/FNC/2026 | [Achat de Produits chimiques](2026-12-18_101-12-FNC-2026_432047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 15:00 | BC-255-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la Santé de l](2026-12-18_BC-255-ISSS-2026_431795.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 14:40 | 91/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-18_91-2026_432032.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 18/12/2026 14:00 | 116/2026/CHM6M | [L’achat des réactifs au profit du service génétique au Centre de Recherche Clinique relevant du Centre Hospitalo-Univers](2026-12-18_116-2026-CHM6M_430711.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |

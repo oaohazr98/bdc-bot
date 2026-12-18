@@ -6,21 +6,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:50 | 78/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-18_78-2026_432143.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
-| 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
-| 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 19/12/2026 12:00 | 339/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_339-2026_432394.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 21/12/2026 09:00 | 86/12/FNC/2026 | [Achat de produits alimentaire pour les invités de la faculté](2026-12-21_86-12-FNC-2026_432829.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 38/12/FNC2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_38-12-FNC2026_432473.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 09MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Consommables d'emballage alimentaire et papier de cuisson) pour la formation des filières a](2026-12-21_09MOPLLOUDAYA-BF-2026_433036.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 21/12/2026 11:00 | BC53/2026/91100 | [Achat des produits alimentaires pour les réceptions de la Direction Régionale CNSS Rabat Salé.](2026-12-21_BC53-2026-91100_432650.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 21/12/2026 11:00 | 34/2026/BKH | [Frais de Réceptions et restauration](2026-12-21_34-2026-BKH_433575.md) | Commune rurale de BNI KHLOUG | SETTAT |
 | 21/12/2026 12:00 | 59/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-21_59-2026_431957.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 21/12/2026 15:00 | 20/2026 | [Achats de produits alimentaires au profit du Centre Régional d’Investissement de la Région de Tanger – Tétouan – Al Hoce](2026-12-21_20-2026_433433.md) | CENTRE REGIONAL D'INVESTISSEMENT - TANGER- TETOUAN – AL-HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 22/12/2026 10:00 | 18MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation (Produits alimentaires à usage humain : Viande](2026-12-22_18MO-2026_433030.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 
-## Clôturés (70)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
+| 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 18/12/2026 15:50 | 78/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-18_78-2026_432143.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
 | 18/12/2026 15:00 | 86/2026 | [Achat de produits alimentaires destinés à la réception à la Commune d’Inezgane.](2026-12-18_86-2026_432006.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 18/12/2026 14:00 | CMC-FM56/2026 | [Achat d’épicerie destinés à la formation pour la CMC Fès-Meknès](2026-12-18_CMC-FM56-2026_431216.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 18/12/2026 13:30 | 145/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_145-2026_431899.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |

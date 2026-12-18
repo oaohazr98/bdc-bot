@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 16:00 | 088/ONDA/TNG/26 | [FOURNITURE DE RUBAN D’IMPRESSION POUR BADGES ET DES CARTES MIFARE](2026-12-21_088-ONDA-TNG-26_433500.md) | ONDA - AEROPORT TANGER IBN BATOUTA | MAROC, TANGER-ASSILAH |
 
 ## Clôturés (1)
 

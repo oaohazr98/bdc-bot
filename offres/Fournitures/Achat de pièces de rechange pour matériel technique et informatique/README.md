@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:30 | 25/2026 | [Achat de fourniture pour matériel technique et informatique de la commune de Bni Lent province de Taza.](2026-12-18_25-2026_431915.md) | COMMUNE BNI LENT | TAZA |
-| 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
-| 18/12/2026 16:00 | 39/CCISCS/DAF/2026 | [Achat de fourniture pour le matériel informatique](2026-12-18_39-CCISCS-DAF-2026_431558.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |
 | 19/12/2026 12:00 | 35/ctb/2026 | ❌ [décision d'annulation du Bon de commande N° 32/CTB/2026](2026-12-19_35-ctb-2026_431754.md) | Commune de EL BORJ | KHENIFRA |
 | 19/12/2026 16:00 | 79/2026/INRH/CRA | [Achat de petit outillage pour le LSSMM/CR/INRH/AGADIR.](2026-12-19_79-2026-INRH-CRA_432513.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 20/12/2026 12:00 | 14/2026 | [Achat de pièce de rechange pour matériel informatique](2026-12-20_14-2026_415051.md) | Commune EL GANTOUR | YOUSSOUFIA |
@@ -24,13 +21,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 75/2026 | [Achat de Toner 59A pour l'hôpital azzamouri de Kenitra](2026-12-21_75-2026_432424.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 12:00 | 22/2026 | [ACHAT FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-21_22-2026_432965.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 | 21/12/2026 13:00 | 15/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR LE COMPTE DE LA COMMUNE LAMHARZA](2026-12-21_15-2026_432484.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
+| 22/12/2026 10:00 | 11-2026-PRD-TETOUAN | [Achat de matières d’œuvres et petit outillage (Informatique) destinés à la formation en faveur du centre de formation si](2026-12-22_11-2026-PRD-TETOUAN_433565.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 22/12/2026 11:00 | 37/2026 | [Achat de fourniture informatique et de logiciels au profit de l'école supérieure de Technologie Khénifra.](2026-12-22_37-2026_433190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 
-## Clôturés (76)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
+| 18/12/2026 16:00 | 39/CCISCS/DAF/2026 | [Achat de fourniture pour le matériel informatique](2026-12-18_39-CCISCS-DAF-2026_431558.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |
+| 18/12/2026 15:30 | 25/2026 | [Achat de fourniture pour matériel technique et informatique de la commune de Bni Lent province de Taza.](2026-12-18_25-2026_431915.md) | COMMUNE BNI LENT | TAZA |
 | 18/12/2026 15:00 | BC-256-ISSS-2026 | [: Achat de fourniture informatique dans le cadre du projet APRT de l’Institut Supérieur des sciences de la santé](2026-12-18_BC-256-ISSS-2026_431976.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 12:00 | 62/2026 | [Achat de lampes de remplacement (référence ELPLP97 / V13H010L97) pour vidéoprojecteurs Epson EB-X49 au profit des écoles](2026-12-18_62-2026_431799.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
 | 18/12/2026 12:00 | 37/2026 | [Fourniture et remplacement des flexibles haute pression de la centrale d’oxygène médical de l’Hôpital Mohamed Sekkat, re](2026-12-18_37-2026_431716.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |

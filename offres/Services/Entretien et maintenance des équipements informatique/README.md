@@ -2,23 +2,29 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 16:00 | OFP/DRSM/CFPSA/BC09/2026 | [Réparation des équipements informatiques en panne du CFP SOCIAL AGADIR.](2026-12-18_OFP-DRSM-CFPSA-BC09-2026_432167.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 17:00 | 070-2026 | [Entretien et réparation courant de matériel informatique .](2026-12-19_070-2026_432848.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 21/12/2026 09:00 | 26/2026 | [Entretien et réparation de matériel informatique pour le complexe de formation professionnelle industriel OUJDA.](2026-12-21_26-2026_432034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 49/2026 | [Entretien et maintenance du matériel informatique .](2026-12-21_49-2026_432050.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
 | 21/12/2026 10:00 | 34/26 | [Fourniture, pose et mise en service d'un kit de transfert neuf pour l'Imprimante Xerox laser réseau multifonction A3 cou](2026-12-21_34-26_432396.md) | AGENCE URBAINE DE FES | FES |
 | 21/12/2026 10:00 | 37/2026 | [Entretien et réparation du matériel informatique .](2026-12-21_37-2026_433157.md) | Commune rurale de BEN KHLIL | TAN-TAN |
+| 21/12/2026 10:00 | 20/2026 | [Entretien et réparation courant de matériel informatique de la commune Sidi Mhamed Akhdim](2026-12-21_20-2026_433028.md) | Commune rurale de SIDI M'HAMED AKDIM | EL JADIDA |
 | 21/12/2026 11:00 | 25/2026 | [Prestations d’entretien, de maintenance et de réparation du matériel informatique de la Commune](2026-12-21_25-2026_432481.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 21/12/2026 13:00 | 91/2026/CRRAR | [Entretien et réparation du matériel informatique du Centre Régional de la Recherche Agronomique de Rabat, dans le cadre ](2026-12-21_91-2026-CRRAR_432510.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 21/12/2026 13:00 | 25/BP/2026 | [Maintenance et réparation de matériels informatique au profit du Conseil Provincial de Tétouan](2026-12-21_25-BP-2026_433372.md) | Province de TETOUAN | TETOUAN |
+| 22/12/2026 09:00 | 51/2026 | [Service de maintenance et de réparation du matériel informatique et des systèmes d’information](2026-12-22_51-2026_433291.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |
+| 22/12/2026 11:00 | 62/2026 | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-22_62-2026_433381.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
+| 22/12/2026 15:30 | 32/2026 | [Entretien et réparation de matériel informatique](2026-12-22_32-2026_433367.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
+| 23/12/2026 10:00 | 23-FCA-2026 | [Entretien et maintenance des équipements informatique](2026-12-23_23-FCA-2026_433535.md) | Fédération des Chambres d'Artisanat | RABAT |
 
-## Clôturés (56)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:00 | OFP/DRSM/CFPSA/BC09/2026 | [Réparation des équipements informatiques en panne du CFP SOCIAL AGADIR.](2026-12-18_OFP-DRSM-CFPSA-BC09-2026_432167.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 41/EXP/2026 | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-18_41-EXP-2026_431929.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 15:00 | 28/FONC/DRCAFM/2026 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-18_28-FONC-DRCAFM-2026_432037.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
 | 18/12/2026 12:00 | 24/12/foc/2026 | [Entretien du matériel informatique pour la FLASH AM](2026-12-18_24-12-foc-2026_431656.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |

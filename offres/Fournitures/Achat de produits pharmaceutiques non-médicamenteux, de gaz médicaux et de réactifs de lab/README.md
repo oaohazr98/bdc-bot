@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,13 +16,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | BC51/2026/91100 | [Achat de solution hydroalcoolique en gel pour la Direction Régionale CNSS Rabat-Salé et les agences rattachés, la DIC et](2026-12-21_BC51-2026-91100_431252.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 09:00 | 68/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-21_68-2026_432615.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 21/12/2026 09:00 | 154/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES NON - MEDICAMENTEUX](2026-12-21_154-ESTS-2026_432866.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 21/12/2026 09:00 | 51/2026 | [Achat de produits pharmaceutique au profit du centre de santé de la cité universitaire de Settat](2026-12-21_51-2026_433544.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 21/12/2026 09:45 | 73/BA/IAV/2026 | [Achat de réactif dans le cadre du Projet 1675](2026-12-21_73-BA-IAV-2026_432056.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 10:00 | 18/2026CFRA | [Acquisition de la matière d'œuvre et du petit outillage destinés aux filières de santé et bloc opératoire, relevant de l](2026-12-21_18-2026CFRA_431654.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
 | 21/12/2026 10:00 | 63/2026 | [Achat de produits d’hygiène et de santé destinés aux établissements scolaires de l’enseignement et service administratif](2026-12-21_63-2026_432423.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 21/12/2026 10:15 | 74/BA/IAV/2026 | [Achat de réactif dans le cadre du Projet 1675](2026-12-21_74-BA-IAV-2026_432063.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 12:00 | 14/2026/CAAT | [Achat de produits désinfectants au profit de la commune Ain Attig.](2026-12-21_14-2026-CAAT_432644.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 051/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-21_051-2026_432837.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 21/12/2026 12:00 | 87/2026 | [Achat des sacs de prélèvement pour les besoins des formations sanitaires relevant du District Sanitaire Al-Hoceima.](2026-12-21_87-2026_432478.md) | ESPACE - DISTRICT SANITAIRE AL HOCEIMA | AL HOCEIMA |
 | 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |
+| 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 
 ## Clôturés (58)
 

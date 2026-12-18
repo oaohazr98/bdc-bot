@@ -2,16 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (67)
+## ⏳ En cours (72)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:30 | 17/2026 | [Etude géotechnique du projet de construction d’un centre d’accueil et de protection des animaux.](2026-12-18_17-2026_431723.md) | C.T.de MACHRAA EL AIN | TAROUDANNT |
-| 18/12/2026 15:30 | 42/BC/2026 | [ÉTUDE TOPOGRAPHIQUE AVEC RELEVÉ DE L’EXISTANT, INCLUANT LES NIVEAUX ET LES FAÇADES, EN VUE DE LA RÉGULARISATION ET DE L’](2026-12-18_42-BC-2026_431872.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
-| 18/12/2026 16:00 | 11/2026 | [Réalisation d'une étude technique pour la construction de deux (02) dalots en différents endroits du centre de Mokrisset](2026-12-18_11-2026_431828.md) | Commune rurale de MOQRISSAT | OUEZZANE |
-| 18/12/2026 16:00 | 43/2026 | [ÉTUDE TECHNIQUE D’AMÉNAGEMENT DES PISTES ET DE L’ÉCLAIRAGE PUBLIC SOLAIRE DE LA COMMUNE SIDI AL KAMEL](2026-12-18_43-2026_431952.md) | Commune SIDI AL KAMEL | SIDI KACEM |
-| 18/12/2026 16:15 | 128/2026 | [Organisation et animation d’une formation sur la gestion du matériel biomédical et les bonnes pratiques visant à prolong](2026-12-18_128-2026_432107.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
-| 18/12/2026 16:30 | 39/2026/CT.S | [Étude technique de l'alimentation en eau potable de douar Oued el-aaraar à la commune de SAKA, P/GUERCIF](2026-12-18_39-2026-CT-S_432163.md) | Commune rurale de SAKA | GUERCIF |
 | 18/12/2026 18:30 | 33/2026 | [Etude Technique pour la construction d’un mur de cloture à l’école sidi Baghdadi commune M’ramer.](2026-12-18_33-2026_432248.md) | Commune M'RAMER | ESSAOUIRA |
 | 18/12/2026 21:37 | 36/BP/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION D'UN OUVRAGE HYDRAULIQUE AU DOUAR TAZARINE A LA C.T ASSAKI PROVINCE DE TAROUDANT.](2026-12-18_36-BP-2026_432273.md) | Province de TAROUDANT | TAROUDANNT |
 | 19/12/2026 12:00 | 34/2026 | [Etude Technique pour l'ouverture , l'aménagement et la construction des voies d'aménagement n°: 05 , 09 , 10 , 11 , 12 ,](2026-12-19_34-2026_432300.md) | Commune rurale Sidi Abed | EL JADIDA |
@@ -28,6 +22,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 20/2026/INV/DRCA-CS | [Assistance technique, encadrement et accompagnement par le conseil agricole privé à travers l’animation des journées de ](2026-12-21_20-2026-INV-DRCA-CS_432647.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | SIDI BENNOUR |
 | 21/12/2026 10:00 | 036/2026 | [ETUDE RELATIVE AUX TRAVAUX D'EXTENSION DU RESEAU AEP AUX DOUARS COMME SUIT : DOUAR (BOUYAAKOUBAT) OULIJET SAYAD/GUETARA/](2026-12-21_036-2026_433292.md) | Commune rurale de LAMRIJA | GUERCIF |
 | 21/12/2026 10:00 | 35/2026 | [ETUDES TOPOGRAPHIQUE.](2026-12-21_35-2026_433026.md) | Commune urbaine de CHEMAIA | YOUSSOUFIA |
+| 21/12/2026 10:00 | 27/2026 | [ETUDE TECHNIQUES RELATIF AUX TRAVAUX D'AMMENAGEMENT DES PISTES EN BICOUCHE (11.7 km) A LA COMMUNE SI HSAIEN BEN ABDERRAH](2026-12-21_27-2026_433440.md) | Commune rurale de SI HSAIEN B.ABDERRAHMAME | EL JADIDA |
+| 21/12/2026 10:00 | 12/2026 | [Suivi pilotage et coordination des travaux: 1- Marché n°04/2026 relative aux travaux d’extension du réseau d’assainissem](2026-12-21_12-2026_432964.md) | Commune rurale de S. ABDELLAH ALKHAYAT | MEKNES |
 | 21/12/2026 11:00 | 38/2026 | [ETUDE TECHNIQUE DES TRAVAUX D’ENTRETIEN D’UN TERRAIN DE SPORT AU DOUAR LGAADA AU PROFIT DE LA COMMUNE DAR OUM SOLTANE.](2026-12-21_38-2026_431710.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
 | 21/12/2026 11:00 | SODEP/S/32/2026 | [Vérification, actualisation et achèvement des études techniques relatives à la construction de six (06) pistes rurales, ](2026-12-21_SODEP-S-32-2026_432172.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 21/12/2026 11:00 | 44/2026/CMAC | [Etude Technique et suivi des travaux de construction des boutiques d’exposition à la commune territoriale Moulay Ali che](2026-12-21_44-2026-CMAC_431763.md) | Commune urbaine de MY ALI CHERIF | ERRACHIDIA |
@@ -45,6 +41,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | 46/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430601.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 14:00 | 46/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE (Maitrise des analyses approfondies des huiles d'olive : Bio ](2026-12-21_46-2026-EACCE_430414.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 14:00 | 74/2026/TDL | [Enquête sur perception, intentions d’adaptation et interactions stratégiques des producteurs de luzerne face au changeme](2026-12-21_74-2026-TDL_433020.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 21/12/2026 14:15 | 15/2026 | [Réalisation des études techniques, élaboration des dossiers de consultation des entreprises et suivi des travaux relatif](2026-12-21_15-2026_433358.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 21/12/2026 15:00 | 47/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE : Maitrise des évolutions réglementaires internationales (Eur](2026-12-21_47-2026-EACCE_430585.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 15:00 | 48/2026/EACCE- | [Réalisation de formation au profit du personnel de l’EACCE : Formation sur les exigences techniques et réglementaires re](2026-12-21_48-2026-EACCE_430562.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 21/12/2026 15:00 | 48/2026/EACCE | ❌ [Réalisation de formation au profit du personnel de l’EACCE : Formation sur les exigences techniques et réglementaires re](2026-12-21_48-2026-EACCE_430444.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
@@ -61,23 +58,37 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 87/2026 | [Etude technique relative à la Préparation des documents pour les arrêtés de l'alignement des voies du quartier OUED EDDA](2026-12-22_87-2026_433183.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 22/12/2026 12:00 | 19/2026 | [Levé topographique de la parcelle du terrain collectif située à kaouane haut de la commune bouhlou province de TAZA.](2026-12-22_19-2026_432811.md) | Commune rurale de BOUHLOU | TAZA |
 | 22/12/2026 12:00 | 19/2026 | [Réalisation d'une étude technique complète pour la construction d'un terrain de proximité en gazon synthétique.](2026-12-22_19-2026_432722.md) | Commune DAR JAMAA | AL HAOUZ |
+| 22/12/2026 12:00 | 24/2026 | [ETUDES TECHNIQUES POUR LES LOTS SUIVANTES :  Etude technique des travaux d’aménagement des pistes relevant de la commun](2026-12-22_24-2026_433559.md) | Commune rurale de S. MOHAMMED BEN RAHAL | SETTAT |
+| 22/12/2026 12:00 | 57/2026 | [Organisation d’un Team Building au profit de la Chambre de Commerce d’Industrie et de Services Souss Massa](2026-12-22_57-2026_433303.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 22/12/2026 15:30 | 17/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE :TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PAS](2026-12-22_17-2026_433352.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
 | 23/12/2026 10:00 | 55/CNESTEN/2026 | [Prestation de formation dans le domaine de calcul du budget d’incertitude de mesure selon l’approche GUM au profit du pe](2026-12-23_55-CNESTEN-2026_431390.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 54/CNESTEN/2026 | [Prestation des formations au profit du personnel du CNESTEN](2026-12-23_54-CNESTEN-2026_431380.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 53/CNESTEN/2026 | [Prestation de formations dans différents domaines au profit du personnel du CNESTEN.](2026-12-23_53-CNESTEN-2026_431336.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 31-INV-2026 | [ETUDE DU PLAN D’AMENAGEMENT D’IMI OUADDAR SIS COMMUNE DE TAMRI, PREFECTURE AGADIR IDA OUTANANE](2026-12-23_31-INV-2026_432122.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 10:00 | 21/2026 | [Etudes techniques et suivi des travaux d'aménagement du Siége et Annexe Administratif de la Direction Provinciale de l'E](2026-12-23_21-2026_432321.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | TAROUDANNT |
+| 23/12/2026 13:00 | 12/2026 | [▪ ACTULISATION L’ETUDE TECHNIQUE DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE PROVINCIALE P2213 ET LA PISTE MENANT A TNI](2026-12-23_12-2026_433382.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
+| 23/12/2026 15:00 | 120/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation de la ](2026-12-23_120-2026-DRANEF-MS_433401.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | AL HAOUZ |
+| 23/12/2026 15:00 | 119/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du Bât](2026-12-23_119-2026-DRANEF-MS_433392.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
 | 24/12/2026 10:00 | 56/CNESTEN/2026 | [Prestation de formation en suite de logiciel Arc GIS au profit du personnel du CNESTEN](2026-12-24_56-CNESTEN-2026_431644.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 24/12/2026 10:00 | 33/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-24_33-12-FNC-2026_432751.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 12:00 | 36/2026 | [ÉTUDE TECHNIQUE RELATIVE AUX TRAVAUX DE CONSTRUCTION D’UN MUR DE CLÔTURE AUTOUR D’UN TERRAIN DE SPORT AU SOUK HEBDOMADAI](2026-12-24_36-2026_432497.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 24/12/2026 12:00 | 35/2026 | [ACTUALISATION D’ETUDE TECHNIQUE DE CONSTRUCTION DE LA LIAISON ROUTIERE NON CLASSEE RELIANT LA ROUTE NATIONALE N°8 A LA R](2026-12-24_35-2026_433089.md) | Commune LAHSINATE | ESSAOUIRA |
+| 24/12/2026 12:00 | 11/BC/ANPME/2026 | [Élaboration du bilan social de l’ANPME au titre de l’exercice 2026.](2026-12-24_11-BC-ANPME-2026_433472.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
+| 24/12/2026 12:00 | 10/BC/ANPME/2026 | [Mise à jour du manuel des procédures de la Direction Administrative et Financière (DAF) de l’ANPME.](2026-12-24_10-BC-ANPME-2026_433449.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (193)
+## Clôturés (199)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:30 | 39/2026/CT.S | [Étude technique de l'alimentation en eau potable de douar Oued el-aaraar à la commune de SAKA, P/GUERCIF](2026-12-18_39-2026-CT-S_432163.md) | Commune rurale de SAKA | GUERCIF |
+| 18/12/2026 16:15 | 128/2026 | [Organisation et animation d’une formation sur la gestion du matériel biomédical et les bonnes pratiques visant à prolong](2026-12-18_128-2026_432107.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 18/12/2026 16:00 | 11/2026 | [Réalisation d'une étude technique pour la construction de deux (02) dalots en différents endroits du centre de Mokrisset](2026-12-18_11-2026_431828.md) | Commune rurale de MOQRISSAT | OUEZZANE |
+| 18/12/2026 16:00 | 43/2026 | [ÉTUDE TECHNIQUE D’AMÉNAGEMENT DES PISTES ET DE L’ÉCLAIRAGE PUBLIC SOLAIRE DE LA COMMUNE SIDI AL KAMEL](2026-12-18_43-2026_431952.md) | Commune SIDI AL KAMEL | SIDI KACEM |
+| 18/12/2026 15:30 | 17/2026 | [Etude géotechnique du projet de construction d’un centre d’accueil et de protection des animaux.](2026-12-18_17-2026_431723.md) | C.T.de MACHRAA EL AIN | TAROUDANNT |
+| 18/12/2026 15:30 | 42/BC/2026 | [ÉTUDE TOPOGRAPHIQUE AVEC RELEVÉ DE L’EXISTANT, INCLUANT LES NIVEAUX ET LES FAÇADES, EN VUE DE LA RÉGULARISATION ET DE L’](2026-12-18_42-BC-2026_431872.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 18/12/2026 15:10 | 46/2026 | [Etudes techniques et suivi des Travaux d'aménagement des salles de préscolaire relevant de la direction provinciale de l](2026-12-18_46-2026_432074.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 15:00 | 61/2026 | [Etude et conception de l’aménagement de l’espace touristique Boudilite](2026-12-18_61-2026_431778.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
 | 18/12/2026 15:00 | 16/2026 | [Etude topographique dune parcelle de terrain support le projet de construction d’un centre d’accueil et de protection de](2026-12-18_16-2026_431721.md) | C.T.de MACHRAA EL AIN | TAROUDANNT |
@@ -172,9 +183,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 23:00 | 29/2026 | [Elaboration et actualisation des études techniques de (construction -dallage)des rues des quartiers cités à la commune T](2026-12-15_29-2026_429797.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 15/12/2026 14:00 | 61/2026 | [• optimisation des études techniques, contrôle technique et suivi des travaux de : - Construction d’un centre socio-spor](2026-12-15_61-2026_429649.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 15/12/2026 14:00 | 42/2026 | [Étude hydrologique et hydraulique de trente (30) zones de franchissement et points de coupure situés sur la RN5 entre le](2026-12-15_42-2026_429678.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
-| 15/12/2026 12:30 | 41/jeunesse/2026 | [Prestation de restauration de 120 bénéficiaires des journées de formation des formateurs renforcement des capacités au c](2026-12-15_41-jeunesse-2026_429654.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 15/12/2026 12:00 | 54/2026 | [Étude technique de deux pistes rurales – Commune de BNI SELMANE – Province de CHEFCHAOUEN A PISTE N° 1 Piste Amazar : de](2026-12-15_54-2026_427680.md) | Commune rurale de BNI SELMANE | CHEFCHAOUEN |
-| 15/12/2026 12:00 | 7/CPL/2026 | [Formation au Profit des Fonctionnaires Relevant de la Province de Laâyoune Ex 2026 .](2026-12-15_7-CPL-2026_427142.md) | Province de LAAYOUNE | MAROC |
-| 15/12/2026 12:00 | DMBAT/BC14/2026 | [Etudes techniques et suivi des travaux d’aménagement et d’extension du CQP Maarif - Casablanca](2026-12-15_DMBAT-BC14-2026_427885.md) | OFPPT - DIRECTION DU PATRIMOINE | CASABLANCA |
-| 15/12/2026 12:00 | 45/2026/BC/ORTAF | [ÉTUDE GEOTECHNIQUE DU SEUIL DE DERIVATION DE MERZOUGA (CT TAOUS, PROVINCE D’ERRACHIDIA).](2026-12-15_45-2026-BC-ORTAF_425884.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
-| 15/12/2026 12:00 | 14/2026 | [RECEPTION DES FONDS DE FOUILLES ET CONTROLE DE QUALITE DES TRAVAUX DE CONSTRUCTION D’UN STADE COMMUNAL DE FOOTBALL DE BN](2026-12-15_14-2026_429159.md) | Commune rurale de BNI ZOLI | ZAGORA |

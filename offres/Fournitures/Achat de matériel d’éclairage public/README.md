@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 16:00 | 43/Ask/2026 | [prestation Fourniture et livraison de lampadaires solaires pour l'éclairage public au niveau des douars : Askaouen, Ifri](2026-12-18_43-Ask-2026_432115.md) | C.T. D' ASKAOUEN | TAROUDANNT |
-| 18/12/2026 16:30 | 35/2026 | [Achat de materiel d'entretien d'eclerage public au profit de la Commune Taliouine Assaka](2026-12-18_35-2026_432185.md) | Commune de TALIOUINE ASSAKA | GUELMIM |
-| 18/12/2026 17:00 | 57/2026 | [Achat des Plaques d’énergie Solaire pour éclairage Public](2026-12-18_57-2026_432201.md) | Commune rurale de SIDI AHMED CHERIF | OUEZZANE |
 | 19/12/2026 10:00 | 45/2026 | [ACHAT DE PETIT MATERIEL ELECTRIC](2026-12-19_45-2026_432288.md) | Commune BNI OUAL | SIDI KACEM |
 | 20/12/2026 13:00 | 21/2026 | [Achat de matériel d’éclairage public](2026-12-20_21-2026_433148.md) | Commune Rurale de M'Talssa | DRIOUCH |
 | 21/12/2026 09:00 | 38/2026/CTA | [ACHAT DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC DE LA COMMUNE](2026-12-21_38-2026-CTA_432022.md) | Commune AOUGUENZ | CHTOUKA-AIT BAHA |
@@ -30,10 +27,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 19/2026 | [achat de projecteurs led au profit des douars de la commune.](2026-12-22_19-2026_433257.md) | Commune M'NABHA | MARRAKECH |
 | 23/12/2026 12:00 | 11/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-23_11-2026_432921.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 
-## Clôturés (84)
+## Clôturés (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 17:00 | 57/2026 | [Achat des Plaques d’énergie Solaire pour éclairage Public](2026-12-18_57-2026_432201.md) | Commune rurale de SIDI AHMED CHERIF | OUEZZANE |
+| 18/12/2026 16:30 | 35/2026 | [Achat de materiel d'entretien d'eclerage public au profit de la Commune Taliouine Assaka](2026-12-18_35-2026_432185.md) | Commune de TALIOUINE ASSAKA | GUELMIM |
+| 18/12/2026 16:00 | 43/Ask/2026 | [prestation Fourniture et livraison de lampadaires solaires pour l'éclairage public au niveau des douars : Askaouen, Ifri](2026-12-18_43-Ask-2026_432115.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 18/12/2026 15:00 | 25/2026 | [Achat de Matériel Electrique pour Entretien du Réseau d’Eclairage Public au profit de la commune de Safi, Province de Sa](2026-12-18_25-2026_432010.md) | Commune urbaine de SAFI | SAFI |
 | 18/12/2026 14:50 | 20/ZSBH/2026 | [Achat de luminaires de matériels électriques pour éclairage public a la commune Zaouiat Sidi Benhamdoune province Berrec](2026-12-18_20-ZSBH-2026_431725.md) | Commune rurale de ZAOUIT S. BENHAMDOUNE | BERRECHID |
 | 18/12/2026 14:00 | 23/2026 | [ACHAT DE MATERIEL D’ENTRETIEN](2026-12-18_23-2026_431887.md) | Commune de AGHBALOU | MIDELT |

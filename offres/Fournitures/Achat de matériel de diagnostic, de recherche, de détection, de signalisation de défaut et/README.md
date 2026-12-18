@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 16:00 | 90/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_90-2026_432168.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 18/12/2026 16:00 | 89/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_89-2026_432154.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 18/12/2026 16:00 | 87/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_87-2026_432093.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 18/12/2026 16:15 | 91/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_91-2026_432176.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 19/12/2026 12:00 | 121/2026 | [Acquisition de matériel scientifique](2026-12-19_121-2026_432378.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 19/12/2026 12:00 | 40/2026 | ❌ [Décision d'Annulation du bon de commande N°37/2026 ayant objet : Acquisition et pose de panneaux de signalisation routiè](2026-12-19_40-2026_432320.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
 | 19/12/2026 17:00 | 66/2026/FSTBM | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-19_66-2026-FSTBM_432830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -25,10 +21,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 103/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-22_103-2026-CRRATNG_432255.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 09:30 | 104/2026/CRRATNG | [Acquisition de matériel scientifique pour projet PRIMA](2026-12-22_104-2026-CRRATNG_432970.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 
-## Clôturés (41)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:15 | 91/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_91-2026_432176.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 90/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_90-2026_432168.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 89/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_89-2026_432154.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 87/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_87-2026_432093.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 18/12/2026 15:00 | BC-257-ISSS-2026 | [Achat de matériel scientifique dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la S](2026-12-18_BC-257-ISSS-2026_431982.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 14:30 | 48/2026/INRH/CRC | [Achat d’un congélateur au profit du laboratoire de pêche du CR-Casablanca](2026-12-18_48-2026-INRH-CRC_431886.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 18/12/2026 12:15 | 32/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_32-12-FNC-2026_431488.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |

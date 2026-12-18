@@ -2,28 +2,29 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:30 | 42/INV/2026 | [TRAVAUX DE BRANCHEMENT ET EXTENSION ET DEPLACEMENT DU RÉSEAU LOCAL ET CONDUITED'EAU POTABLE Y COMPRIS LES TRAVAUX TIERS ](2026-12-18_42-INV-2026_432036.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
-| 18/12/2026 16:00 | 32/LAKH/2026 | [Aménagement et réparation des canalisations d'alimentation en eau potable endommagées.](2026-12-18_32-LAKH-2026_431835.md) | Commune de LAKHZAZRA | SETTAT |
 | 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
 | 19/12/2026 12:00 | 57-2026 | [EXTENTION DE RESEAU ELECTRIQUE AU DOUAR AIT MOUSSA ,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_57-2026_432398.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 19/12/2026 13:00 | 58-2026 | [EXTENSION DU RESEAU D EAU POTABLE AU DOUAR AIN JORF,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_58-2026_432517.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 19/12/2026 15:00 | 69/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-19_69-2026_432343.md) | Commune AGHBAL | BERKANE |
 | 21/12/2026 12:00 | 79/DPSS/2026 | [BRANCHEMENT EN ELECTRICITE DE TROIS (03) ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI SLIMANE.](2026-12-21_79-DPSS-2026_432933.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |
 | 21/12/2026 12:00 | 33-2026 | ❌ [ANNULATION D'AVIS D'ACHAT N°31/2026 -Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune I](2026-12-21_33-2026_433105.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
+| 21/12/2026 12:00 | 47/2026 | [Alimentation en eau potable des douars Od Lahcen-Sbabha-Od Haddou par liaison avec le réseau du centre Toualet Commune T](2026-12-21_47-2026_432951.md) | Commune rurale de TOUALET | SETTAT |
 | 21/12/2026 12:05 | 80/DPSS/2026 | [BRANCHEMENT EN EAU DE QUATRE (04) ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI SLIMANE.](2026-12-21_80-DPSS-2026_432950.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |
 | 21/12/2026 14:00 | 11/2026 | [Travaux de raccordement au réseau d'eau potable de 16 (seize) écoles primaires relevant de la direction provinciale de l](2026-12-21_11-2026_432624.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 22/12/2026 15:00 | 34-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-22_34-2026_433174.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 
-## Clôturés (35)
+## Clôturés (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:00 | 32/LAKH/2026 | [Aménagement et réparation des canalisations d'alimentation en eau potable endommagées.](2026-12-18_32-LAKH-2026_431835.md) | Commune de LAKHZAZRA | SETTAT |
+| 18/12/2026 15:30 | 42/INV/2026 | [TRAVAUX DE BRANCHEMENT ET EXTENSION ET DEPLACEMENT DU RÉSEAU LOCAL ET CONDUITED'EAU POTABLE Y COMPRIS LES TRAVAUX TIERS ](2026-12-18_42-INV-2026_432036.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 13:00 | 57/GH/2026 | [Travaux de branchement BORNE FONTAINE au douar AOUZIENNE CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_57-GH-2026_431823.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
 | 18/12/2026 12:50 | 29/2026 | [: ENTRETIEN COURANT D’OUVRAGE D’ELECTRITE PUBLIQUE POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_29-2026_431610.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 18/12/2026 12:00 | 42-2026 | [travaux d’Adduction d’eau potable (branchement individuel par eau des maisons des douars : (el dhamna – el mssaada (abid](2026-12-18_42-2026_431285.md) | Commune RAS EL AIN | YOUSSOUFIA |

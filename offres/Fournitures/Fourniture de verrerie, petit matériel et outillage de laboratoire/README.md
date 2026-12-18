@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:30 | 102/11/FNC/2026 | [Achat Petit outillage](2026-12-18_102-11-FNC-2026_432079.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 18/12/2026 15:45 | 103/11/FNC/2026 | [Achat de Petits outillages](2026-12-18_103-11-FNC-2026_432123.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 18/12/2026 16:00 | 88/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_88-2026_432135.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 18/12/2026 16:00 | 207/2026 | [Achat de l'outillage et de petit matériel au profit de l'ENSA Safi](2026-12-18_207-2026_432073.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 18/12/2026 16:30 | 119/2026 | [Acquisition des fournitures de laboratoire](2026-12-18_119-2026_432182.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 19/12/2026 11:00 | 76/BC/ENSAF/2026 | [DE PETIT OUTILLAGE ET PETIT EQUIPEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°13/2023.](2026-12-19_76-BC-ENSAF-2026_432263.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 15:15 | 33/2026 | [Achat de petit matériel](2026-12-19_33-2026_432607.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 19/12/2026 15:30 | 122/2026 | [Acquisition des fournitures de laboratoire](2026-12-19_122-2026_432412.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -25,13 +20,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 84/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-21_84-2026-INRH-SIEGE-CASABLANCA_432021.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 21/12/2026 10:05 | 104/12/FNC/2026 | [Achat de Petit Outillage](2026-12-21_104-12-FNC-2026_432508.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 21/12/2026 11:00 | 229/2026 | [Achat de petit outillage et petit équipement](2026-12-21_229-2026_433172.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 21/12/2026 12:00 | BC-264-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-264-ISSS-2026_433324.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 21/12/2026 12:00 | BC-265-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-265-ISSS-2026_433317.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 21/12/2026 12:00 | BC-266-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-266-ISSS-2026_433312.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 21/12/2026 12:00 | BC-267-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-267-ISSS-2026_433305.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 21/12/2026 14:00 | 1/9/12/FNC/2026 | [Achat de fournitures de laboratoire au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-21_1-9-12-FNC-2026_433522.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 22/12/2026 10:00 | 54/2026/EACCE | [Achat de verrerie et accessoires divers pour les laboratoires de l’EACCE.](2026-12-22_54-2026-EACCE_430956.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | LARACHE, BERKANE, CASABLANCA, AGADIR IDA OU TANANE |
+| 22/12/2026 10:00 | AVBC78/ENSC/2026 | [Achat de petit outillage](2026-12-22_AVBC78-ENSC-2026_433256.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 22/12/2026 12:00 | FSBM_BC_135/26 | [Achat de petit matériel et outillage dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen s](2026-12-22_FSBM_BC_135-26_432984.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 22/12/2026 12:00 | 79/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_79-FSR-2026_433417.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (63)
+## Clôturés (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:30 | 119/2026 | [Acquisition des fournitures de laboratoire](2026-12-18_119-2026_432182.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 18/12/2026 16:00 | 88/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_88-2026_432135.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 18/12/2026 16:00 | 207/2026 | [Achat de l'outillage et de petit matériel au profit de l'ENSA Safi](2026-12-18_207-2026_432073.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 18/12/2026 15:45 | 103/11/FNC/2026 | [Achat de Petits outillages](2026-12-18_103-11-FNC-2026_432123.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 18/12/2026 15:30 | 102/11/FNC/2026 | [Achat Petit outillage](2026-12-18_102-11-FNC-2026_432079.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 15:00 | BC-252-ISSS-2026 | [Achat de petit outillage technique dans le cadre du projet « Conception d’un système embarqué intelligent pour la classi](2026-12-18_BC-252-ISSS-2026_431669.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 12:30 | 67/FSR/2026 | [Achat de fourniture de verrerie, petit matériel et outillage de laboratoire pour les besoins de la Faculté des Sciences ](2026-12-18_67-FSR-2026_431714.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 18/12/2026 12:00 | 53/2026/DR4/ONSSA | [Fourniture technique pour laboratoire](2026-12-18_53-2026-DR4-ONSSA_430159.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |

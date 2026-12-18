@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 23/12/2026 12:00 | DP_048/NDR/26 | [Externalisation des prestations rendues au niveau des comptoirs d’information, de gestion des flux et d’orientation des ](2026-12-23_DP_048-NDR-26_433368.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
 
 ## Clôturés (1)
 

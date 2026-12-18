@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,10 +10,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:30 | 61/BC/2026 | [Achat de papier pour les établissements scolaires primaires et collégiaux relevant de la direction provinciale de l’Acad](2026-12-21_61-BC-2026_432720.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 10:00 | 29/2026 | [Achat de produits d’impression de reproduction et de photographie](2026-12-21_29-2026_432562.md) | Commune rurale de AIT YADINE | KHEMISSET |
 | 21/12/2026 10:00 | 56/2026 | [Achat de produits d’impression, de reproduction et de photographie pour la cité universitaire sais 1 Fès](2026-12-21_56-2026_433014.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 21/12/2026 10:30 | 72-EXP-2026 | [ACHAT DE FOURNITURES DE REPROGRAPHIE DESTINEES AUX SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE NADOR](2026-12-21_72-EXP-2026_433361.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE NADOR | NADOR |
 | 21/12/2026 12:00 | 106/FSTE-2026 | [Acquisition de consommables informatiques, destinés au service de tirage de la Faculté des Sciences et Techniques d’Erra](2026-12-21_106-FSTE-2026_432642.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 105/FSTE-2026 | [Acquisition de consommables informatiques, destinés aux besoins de la Faculté des Sciences et Techniques d’Errachidia.](2026-12-21_105-FSTE-2026_432613.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 21/2026/CRRAK | [Achat des produits d’impression](2026-12-21_21-2026-CRRAK_432420.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 21/12/2026 13:00 | 50/2026 | [Acquisition de toners et de consommables d’impression au profit de la Direction provinciale de Fahs-Anjra, relevant de l](2026-12-21_50-2026_433235.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
+| 21/12/2026 14:00 | 93/2026/CRRAR | [Fourniture de bureau produits d’impression papeterie et imprimés pour le Centre Régional De La Recherche Agronomique De ](2026-12-21_93-2026-CRRAR_432566.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 22/12/2026 11:30 | 11/2026 | [Achat l’achat des produits d’impression pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_11-2026_433545.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
+| 22/12/2026 16:00 | 44/DR11/2026 | ❌ [Conception et impression des articles et des affiches publicitaires au profit de la Direction Régionale de l’ONSSA, régi](2026-12-22_44-DR11-2026_433287.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 
 ## Clôturés (52)
 

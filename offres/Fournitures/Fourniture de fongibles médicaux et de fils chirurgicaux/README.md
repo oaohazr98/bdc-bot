@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 15:50 | 35/DSFA/2026 | [Achat des dispositifs medicaux a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_35-DSFA-2026_432138.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
-| 18/12/2026 16:00 | 27/2026 | [Achat de consommables relevant du District Sanitaire Casa-Anfa.](2026-12-18_27-2026_432127.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 19/12/2026 13:00 | 40/2026 | [Achat de dispositifs médicaux pour le district sanitaire Ain Chock](2026-12-19_40-2026_432543.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 16:15 | 42/2026 | [Achat de dispositif médicaux destines au district sanitaire AIN CHOCK](2026-12-19_42-2026_432804.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 21/12/2026 09:00 | BCDSR/19/2026 | [Achat de fongibles médicaux.](2026-12-21_BCDSR-19-2026_432798.md) | DISTRICT SANITAIRE RABAT | RABAT |
@@ -17,10 +15,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | BCDGST/9/2026 | [ACHAT DE KITS DE PRELEVEMENT DANS LE CADRE DE LA RIPOSTE ANT-DIPHTERIE](2026-12-23_BCDGST-9-2026_433025.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (43)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 16:00 | 27/2026 | [Achat de consommables relevant du District Sanitaire Casa-Anfa.](2026-12-18_27-2026_432127.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 18/12/2026 15:50 | 35/DSFA/2026 | [Achat des dispositifs medicaux a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_35-DSFA-2026_432138.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 15:00 | 122/2026 | [l’achat de consommable medical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-18_122-2026_431969.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 18/12/2026 14:40 | 29/2026 | [Achat de fongibles médicaux pour le service des urgences de l’hôpital Ben M’Sick relevant du District sanitaire BEN M’Si](2026-12-18_29-2026_432018.md) | DISTRICT SANITAIRE BEN M'SICK | CASABLANCA |
 | 18/12/2026 14:00 | 115/2026/CHM6M | [L’achat des consommable au profit de laboratoire d’analyses biologiques de l’Hôpital Ibn Tofail relevant du Centre Hospi](2026-12-18_115-2026-CHM6M_430690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |

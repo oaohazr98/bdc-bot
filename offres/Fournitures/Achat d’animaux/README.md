@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 22/12/2026 14:00 | 39/2026/DRANEF-DT | [La fourniture de ruches au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Tafilalet](2026-12-22_39-2026-DRANEF-DT_433521.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 
 ## Clôturés (6)
 
