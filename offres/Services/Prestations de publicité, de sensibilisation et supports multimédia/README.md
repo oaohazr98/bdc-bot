@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 10:00 | 41/2026 | [Abonnements aux Plateformes de IA au profit de la commune de Berrechid,](2026-12-21_41-2026_431632.md) | Commune urbaine de BERRECHID | BERRECHID |
 | 21/12/2026 10:00 | 110/FSSM/2026 | [Réalisation et production d'un film institutionnel (support multimédia) pour la faculté des sciences Semlalia Marrakech](2026-12-21_110-FSSM-2026_432233.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 21/12/2026 10:30 | 31/2026 | [Réalisation d’un film institutionnel au profit de l’Université Sidi Mohamed Ben Abdellah de Fès.](2026-12-21_31-2026_433501.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
 | 21/12/2026 11:00 | 55/2026 | [Conception graphique, fabrication, impression, finition et installation de deux (02) banderoles grand format destinées à](2026-12-21_55-2026_432526.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 23/12/2026 16:00 | BC36/2026/ABHS | [Conception, la réalisation et la pose des panneaux de signalisation (sensibilisation et information) aux alentours des r](2026-12-23_BC36-2026-ABHS_429742.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | BOULEMANE, TAZA, KENITRA, KHEMISSET, SIDI KACEM |
 

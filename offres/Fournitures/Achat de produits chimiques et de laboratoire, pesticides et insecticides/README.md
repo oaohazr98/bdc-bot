@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 18:00 | 58/2026/CQA-SAT | [Achat de produits chimiques et de traitement.](2026-12-19_58-2026-CQA-SAT_432294.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 20/12/2026 13:00 | BC-235-ISSS-2026 | [Achat de consommable pour le département SS de l’Institut Supérieur des sciences de la santé](2026-12-20_BC-235-ISSS-2026_425250.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 20/12/2026 16:00 | 68/2026/INRH/CSVTPM | [Achat de produits chimiques pour LCQ-Qualipole Drarga](2026-12-20_68-2026-INRH-CSVTPM_433403.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
+| 20/12/2026 17:05 | 05/2026 | [ACHAT PECTICIDES ET INSECTICIDES](2026-12-20_05-2026_433622.md) | GROUPEMENT DES COMMUNES TERRITORIALES DIR POUR LA GESTION DU SERVICE HYGIENE | BENI MELLAL |
+| 20/12/2026 19:30 | 56/2026/CRRAE | [Achat des produits chimique de biologie moléculaire au profit de l’Unité de recherche du Centre Régional de la Recherche](2026-12-20_56-2026-CRRAE_433682.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 09:00 | BCDSR/18/2026 | [Achat de produits chimiques](2026-12-21_BCDSR-18-2026_432792.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 21/12/2026 10:00 | 57/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-21_57-2026_433035.md) | CITE UNIVERSITAIRE SAISS I FES | FES |

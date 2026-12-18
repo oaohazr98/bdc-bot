@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 40/2026 | [Achat de munition](2026-12-21_40-2026_432912.md) | Commune rurale de RAS-EL-MA | NADOR |
 | 21/12/2026 10:00 | 54/2026 | [Achat d'articles de sport pour cite universitaire sais 1 Fès.](2026-12-21_54-2026_432993.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 10:00 | 49-2026 | [Achat D'Articles De Sport](2026-12-21_49-2026_433204.md) | Commune de IMI M'QOURNE | CHTOUKA-AIT BAHA |
+| 21/12/2026 10:00 | 40/2026 | [Achat d’articles de sport](2026-12-21_40-2026_433564.md) | Commune urbaine de AIT IAAZA | TAROUDANNT |
 | 21/12/2026 10:30 | 17/2026/CFSK | [Achat de petits outillages destinés à la cuisine pédagogique de l’Institut Spécialisé de Technologie Appliquée Sidi Kace](2026-12-21_17-2026-CFSK_433489.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SIDI KACEM | SIDI KACEM |
 | 21/12/2026 12:00 | 39/2026/OFPPT/DRBK | [Acquisition de petits outillages de cuisine et de restaurant au profit de l'ISTHT de Béni Mellal, lot : pâtisserie, de c](2026-12-21_39-2026-OFPPT-DRBK_432687.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 12:00 | 251/2026 | [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-21_251-2026_433121.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -32,8 +33,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 38/2026/OFPPT/DRBK | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de l’ISTHT Bén](2026-12-21_38-2026-OFPPT-DRBK_432455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 15:00 | OFP/DAL/DAL/SAE/N378/2026 | [l’acquisition de petits outillages de cuisine et restaurant destinés à l’internat de la Cité des Métiers et des Compéten](2026-12-21_OFP-DAL-DAL-SAE-N378-2026_433194.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | GUELMIM |
 | 22/12/2026 09:00 | ENSA/BC0072/2026 | [ACHAT DE MINIBAR ET CAFETIERE AU PROFIT DE L’ECOLE NATIONALE DES SCIENCES APPLIQUEES DE KENITRA](2026-12-22_ENSA-BC0072-2026_433193.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES KENITRA | KENITRA |
+| 22/12/2026 11:30 | 26/DR-Marrakech/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Youssoufia-Errhamna-Kala](2026-12-22_26-DR-Marrakech-2026_433580.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
 | 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
 | 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
+| 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
 | 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 

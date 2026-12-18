@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 74/2026 | [Achat de matériel de construction](2026-12-19_74-2026_430925.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 19/12/2026 16:00 | 18/bp/2026 | [Achat de materiaux de construction](2026-12-19_18-bp-2026_432746.md) | PROVINCE DE MIDELT | MIDELT |
 | 20/12/2026 12:00 | 39/CTASRIR/2026 | [Achat de chaux](2026-12-20_39-CTASRIR-2026_432961.md) | Commune d' ASRIR | GUELMIM |
@@ -29,13 +28,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 36/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIN TAOUJDATE province el hajeb NB: L’attributaire Du bon de commande doit pré](2026-12-21_36-2026_431197.md) | Commune urbaine de AIN TAOUJDATE | MAROC, EL-HAJEB |
 | 21/12/2026 12:00 | 45/2026/CAM | [achat de peinture pour les besoins du bureau de la maintenance relevant de la commune Ait Melloul](2026-12-21_45-2026-CAM_432766.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 90/2026CUZ | [ACHAT DE CIMENT TROTTOIRES ET CARREAUX.](2026-12-21_90-2026CUZ_433052.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
+| 21/12/2026 12:00 | 66/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION :ACHAT DE BRIQUES POUR LE PATRIMOINE COMMUNAL.](2026-12-21_66-2026_433684.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 21/12/2026 13:00 | 13/2026 | [ACHAT DE PEINTURE POUR LES BESOINS DE LA COMMUNE](2026-12-21_13-2026_433227.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
-## Clôturés (132)
+## Clôturés (133)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 18/12/2026 17:30 | 19/2026 | [ACHAT DE CIMENT.](2026-12-18_19-2026_432227.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 18/12/2026 17:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-18_24-2026_431958.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 18/12/2026 16:00 | 28/2026 | [Achat de produits bruts des carrières](2026-12-18_28-2026_431981.md) | Commune rurale de TIZTOUTINE | NADOR |
@@ -135,4 +136,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 16:34 | 107/2026 | [Achat de verre.](2026-12-13_107-2026_426777.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 13/12/2026 16:30 | BC/58/2026/CH | [Acquisition de la chaux et du plâtre nécessaires à l'entretien routier du réseau relevant de la DPETL de Chefchaouen, Pr](2026-12-13_BC-58-2026-CH_428860.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 13/12/2026 13:00 | 20/2026 | [ACHAT DE MATERIEUX DE CONSTRUCTION POUR LE CIMETIERE D'ALLOUSSE](2026-12-13_20-2026_427893.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
-| 13/12/2026 13:00 | 23/2026 | [ACHAT ET LIVRAISON DE PEINTURE](2026-12-13_23-2026_427011.md) | Commune rurale de OUTERBAT | MIDELT |

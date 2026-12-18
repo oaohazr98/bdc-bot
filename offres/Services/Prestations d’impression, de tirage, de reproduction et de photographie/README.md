@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 18:00 | 11/HB/2026/IMSK | [PRESTATION D'IMPRESSION](2026-12-18_11-HB-2026-IMSK_432224.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
 | 18/12/2026 23:20 | 05/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-18_05-2026_431576.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 19/12/2026 09:00 | 12-12-2026-FNC | [Prestations d'impression des feuilles d'examens au format A3 sur papier 80g](2026-12-19_12-12-2026-FNC_432284.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 19/12/2026 12:00 | 31/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-19_31-12-FNC-2026_432350.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -38,22 +37,28 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | AV-45-ESTS-2026 | [Impression des feuilles d’examens](2026-12-21_AV-45-ESTS-2026_431688.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 21/12/2026 10:00 | 49/12/FNC/2026 | [impression de chevalet pour le compte de la faculté des lettres et des Sciences Humaines d’Agadir](2026-12-21_49-12-FNC-2026_433226.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 11:00 | FSBM_BC_133/26 | [Prestations de publication et d'impression dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydr](2026-12-21_FSBM_BC_133-26_432371.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 21/12/2026 11:00 | 16/12/PUCD/2026 | [Prestation d’impression au profit de la Faculté des Sciences d’El Jadida, dans le cadre de la journée scientifique porta](2026-12-21_16-12-PUCD-2026_433672.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 21/12/2026 11:30 | 66/ONSSA/DR-RSK/2026 | [Prestation de conception et d’impression pour le compte de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-21_66-ONSSA-DR-RSK-2026_432538.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 21/12/2026 11:30 | 82/BC/ENSAF/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE L’ENSAF.](2026-12-21_82-BC-ENSAF-2026_432932.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 21/12/2026 12:00 | 95/IMP/2026 | [Prestations d’impression et de personnalisation de divers supports au profit de la Faculté des Sciences Juridiques, Écon](2026-12-21_95-IMP-2026_430270.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 21/12/2026 12:00 | 64/2026 | [CONCEPTION, MISE EN PAGE ET IMPRESSION DU BILAN DES ACTIVITÉS DU CONSEIL COMMUNAL D'AIT BAHA.](2026-12-21_64-2026_432495.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 21/12/2026 12:00 | 11/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026](2026-12-21_11-2026_433211.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
 | 21/12/2026 12:00 | 23/BC/2026 | [Conception, impression et fourniture de supports de communication et d’imprimés nécessaires à l’organisation du 1er Cong](2026-12-21_23-BC-2026_432900.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 13:00 | 20/2026 | [L’organisation d’une compagne de sensibilisation du programme TAHFIZ-NISWA sur l’ensemble de la préfecture et des provin](2026-12-21_20-2026_433588.md) | REGION de ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 22/12/2026 10:00 | 12/12/PUCD/2026 | [Prestation d’impression d’un ouvrage au profit de la Présidence de l’UCD dans le cadre du Projet Covid-19 (PE n°5/2023).](2026-12-22_12-12-PUCD-2026_433652.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 22/12/2026 10:00 | BC-145-PR-2026 | [Prestations d’impressions des agenda et cartes de vœux pour l’université.](2026-12-22_BC-145-PR-2026_433610.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 22/12/2026 10:00 | AV-48-ESTS-2026 | [Coffrets notebook avec impression du logo de l’École.](2026-12-22_AV-48-ESTS-2026_433343.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 23/12/2026 16:00 | BC38/2026/ABHS | [Conception et l’impression des supports de communication de l’Agence du bassin du Sebou.](2026-12-23_BC38-2026-ABHS_429761.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (164)
+## Clôturés (165)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 18:00 | 11/HB/2026/IMSK | [PRESTATION D'IMPRESSION](2026-12-18_11-HB-2026-IMSK_432224.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
 | 18/12/2026 17:30 | 85/FLSHM-MOH/2026 | [Impression de 3 ouvrages](2026-12-18_85-FLSHM-MOH-2026_431856.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 18/12/2026 17:00 | 190/FONC/2026/UIT | [Impression au profit du centre de vie étudiante de l’Université Ibn Tofail de Kenitra.](2026-12-18_190-FONC-2026-UIT_432191.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 18/12/2026 17:00 | 87/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-18_87-FLSHM-MOH-2026_432223.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC |
@@ -153,4 +158,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 92/2026/BG | [Conception, Impression, confection, livraison et pose de panneaux d’identification du cercle Jamaa El Fna et Annexe admi](2026-12-14_92-2026-BG_428994.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 10:30 | 54/2026 | [PRESTATION DE CONCEPTION ET D'IMPRESSION AU PROFIT DE LA CARAVANE COMMUNAUTAIRE DE SOUTIEN DE LA SCOLARISATION « DE L’EN](2026-12-14_54-2026_427433.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 14/12/2026 10:10 | 37/2026 | [Impression de banderoles pour la célébration des fêtes nationales au profit de la Direction Provinciale de l’Équipement,](2026-12-14_37-2026_426659.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
-| 14/12/2026 10:10 | 50/2026/INDH | [Conception et impression des dossiers de Formation Soft Skills dans le cadre de la mise en œuvre de l'INDH (60 bénéficia](2026-12-14_50-2026-INDH_426771.md) | GOUVERNEUR DE JERADA | JERADA |

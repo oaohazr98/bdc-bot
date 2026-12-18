@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 107/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-21_107-FSTE-2026_433232.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 19/12/fnc/2026 | [achat de matière première et consommable pour le compte de l’ENSAA 2026.](2026-12-21_19-12-fnc-2026_433102.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 10:00 | AVBC79/ENSC/2026 | [Achat des Produits chimiques](2026-12-22_AVBC79-ENSC-2026_433284.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 22/12/2026 10:00 | 13/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de chimie organique, bioorganique et environnement de la Faculté de](2026-12-22_13-12-PUCD-2026_433662.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 22/12/2026 10:30 | OFPPT/DRBK/CFP-BM2/13/2026 | [Achat des matières d’œuvres et petits outillages pour les filières : Assistante Dentaire et Analyse Médical pour l’Insti](2026-12-22_OFPPT-DRBK-CFP-BM2-13-2026_433637.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 22/12/2026 12:00 | 51/2026 | [Achat de matières d’œuvre et de matières premières pour laboratoire et enseignement.](2026-12-22_51-2026_432973.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |

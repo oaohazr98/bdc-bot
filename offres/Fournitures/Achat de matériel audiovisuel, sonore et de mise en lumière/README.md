@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,14 +21,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 225/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-21_225-2026_432561.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 11:00 | 43/FMD/2026 | [Achat de matériel audio-visuel au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-21_43-FMD-2026_432982.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 21/12/2026 11:00 | 21/2026 | [achat de matériel audiovisuel, sonore et de mise en lumiére](2026-12-21_21-2026_432445.md) | Commune rurale de TAFERSIT | DRIOUCH |
+| 21/12/2026 11:00 | 32/2026 | [Achat de matériel audiovisuel au profit de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_32-2026_433515.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 22/12/2026 09:00 | 66/2026 | [Achat de microphones cravate sans fil rechargeables destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_66-2026_433242.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 12:00 | 24/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-22_24-ENCGM-2026_433399.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 22/12/2026 12:30 | 13/2026 | [Achat de matériel didactique, pédagogique et audio-visuel pour le compte de la Direction Régionale de l’ONSSA de Souss M](2026-12-22_13-2026_433641.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
+| 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
 ## Clôturés (139)

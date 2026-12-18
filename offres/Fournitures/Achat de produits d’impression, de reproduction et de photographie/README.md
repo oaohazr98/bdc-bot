@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | 93/2026/CRRAR | [Fourniture de bureau produits d’impression papeterie et imprimés pour le Centre Régional De La Recherche Agronomique De ](2026-12-21_93-2026-CRRAR_432566.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 11:30 | 11/2026 | [Achat l’achat des produits d’impression pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_11-2026_433545.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 22/12/2026 16:00 | 44/DR11/2026 | ❌ [Conception et impression des articles et des affiches publicitaires au profit de la Direction Régionale de l’ONSSA, régi](2026-12-22_44-DR11-2026_433287.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
+| 22/12/2026 16:00 | 45/DR11/2026 | [prestations de frais d'impression d'article de papeterie pour le compte de la direction régionale de l’ONSSA, région de ](2026-12-22_45-DR11-2026_433481.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 
 ## Clôturés (52)
 

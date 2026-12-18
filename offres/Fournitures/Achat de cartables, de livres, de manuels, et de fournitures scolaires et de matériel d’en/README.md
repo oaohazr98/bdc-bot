@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (87)
 

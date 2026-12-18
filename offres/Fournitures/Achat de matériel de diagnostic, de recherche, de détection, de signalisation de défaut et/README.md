@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,8 +11,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 17:00 | 66/2026/FSTBM | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-19_66-2026-FSTBM_432830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 19/12/2026 17:00 | 18/2026 | [FOURNITURE DES PANNEAUX DE SIGNALISATION POUR LE COMPTE DU GROUPEMENT DES COLLECTIVITES TERRITORIALES AL WAHDA](2026-12-19_18-2026_429395.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 20/12/2026 09:00 | 07INV-FSAC/2026 | [Achat de matériel scientifique pour (Département de Géologie-FSAC)](2026-12-20_07INV-FSAC-2026_432922.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 20/12/2026 17:00 | 41/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-20_41-2026_433577.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
+| 21/12/2026 09:00 | 455/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - projet ASTER](2026-12-21_455-ENA-2026_412722.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 09:30 | 19/kta/2026 | [fourniture et pose des panneaux de signalisation routière](2026-12-21_19-kta-2026_432541.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 11:00 | FSBM_BC_131/26 | [Achat de matériel de recherche dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen storage](2026-12-21_FSBM_BC_131-26_432334.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 21/12/2026 11:00 | 350/2026 | [Achat de matériel d'enseignement](2026-12-21_350-2026_433612.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 21/12/2026 12:00 | 76/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_76-FSR-2026_432717.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 21/12/2026 12:00 | 70/FSR/2026 | [Achat de matériel scientifique dans le cadre du programme Al Khawarizmi pour les besoins de la Faculté des Sciences 4 Av](2026-12-21_70-FSR-2026_431838.md) | FACULTE DES SCIENCES- RABAT | RABAT |

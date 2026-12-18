@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 35/2026 | [ETUDE TOPOGRAPHIQUE POUR L'AMENAGEMENT DES PISTES A LA COMMUNE OULED AISSA](2026-12-21_35-2026_433106.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 21/12/2026 13:00 | 19/DR-MARRAKECH/2026 | [Réalisation des études topographiques relatives à l’établissement des dossiers techniques cadastraux, de morcellement et](2026-12-21_19-DR-MARRAKECH-2026_433457.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | YOUSSOUFIA |
 | 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 22/12/2026 14:00 | 33/2026 | [Suivi Topographique des travaux de construction et d'aménagement des pistes aux douars Lekrima,Ouled Ahmed Sahal,Koudia,](2026-12-22_33-2026_433643.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
+| 22/12/2026 15:00 | 44/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE](2026-12-22_44-2026_432878.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
+| 22/12/2026 15:30 | 36/2026 | [Études parcellaires et relevés topographiques au douar Laâyoune](2026-12-22_36-2026_433658.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 | 23/12/2026 12:00 | 14/2026/CT | [PROJET DE MORCELLEMENT D'UN TERRAIN DE SUPERFICIE DE 4 Ha EXTRAIT D’UN TERRAIN COLLECTIF " AIT YAAKOUB " au profit de la](2026-12-23_14-2026-CT_433453.md) | Commune rurale de TANOUGHA | MAROC, BENI MELLAL |
 

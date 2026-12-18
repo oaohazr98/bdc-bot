@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 13-12-2026-FNC | [Réalisation des prestations de réception relatives à l’organisation d'un colloque scientifique à FSJP Ait Melloul](2026-12-21_13-12-2026-FNC_432286.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 15:00 | 30/2026/DRANEFRSK | [Etude et contrôle des caractéristiques des substrats d’élevages des plants élevés en pépinière conformément aux termes d](2026-12-21_30-2026-DRANEFRSK_433363.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | SALE, KENITRA, KHEMISSET |
 | 22/12/2026 12:00 | 98/2026/CRRAR | [Réalisation de la prestation de séquençage du génome entier d’échantillons d’ADN de bovins, d’ovins et de poulets pour l](2026-12-22_98-2026-CRRAR_433240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 12:00 | 97/2026/CRRAR | [Réalisation de la prestation de génotypage d’échantillons d’ADN d’ovins sur puce à SNP pour le Centre Régional de la Rec](2026-12-22_97-2026-CRRAR_433230.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |

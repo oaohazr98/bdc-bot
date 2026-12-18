@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 18:00 | 33/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-18_33-2026_432240.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 19/12/2026 12:00 | 34/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-19_34-2026_432258.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 21/12/2026 10:00 | 42/2026/CRRAO | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-21_42-2026-CRRAO_432554.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'OUJDA | OUJDA-ANGAD, NADOR, BERKANE |
 | 21/12/2026 10:00 | 29/2026 | [ASSISTANCE TECHNIQUE ET SUIVI DES TRAVAUX RELATIFS A L’AMENAGEMENT DE LA TRAVERSEE 2 SUR LA RN1 RELIANT LA RP3404 ET LE ](2026-12-21_29-2026_432861.md) | Commune rurale de S. ALI BEN HAMDOUCHE | MAROC, EL JADIDA |
@@ -25,10 +24,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (30)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 18:00 | 33/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-18_33-2026_432240.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 18/12/2026 16:00 | 32/2026 | ❌ [Décision d'Annulation du Bon de Commande 24/2026](2026-12-18_32-2026_432157.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 18/12/2026 15:00 | 53/2026/CRRAM | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Mekn](2026-12-18_53-2026-CRRAM_431760.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES, EL-HAJEB, MOULAY-YACOUB, SEFROU |
 | 18/12/2026 14:00 | 26/BI/2026/MRK | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Ma](2026-12-18_26-BI-2026-MRK_431764.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |

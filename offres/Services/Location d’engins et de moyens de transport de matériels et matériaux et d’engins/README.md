@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 40/2026 | [LOCATION D UN PICK UP NACELLE EQUIPE AVEC CHAUFFEUR](2026-12-21_40-2026_431857.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 21/12/2026 10:00 | 21/2026 | [location des engins pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopérative t](2026-12-21_21-2026_432549.md) | Commune rurale de JAHJOUH | EL-HAJEB |
 | 21/12/2026 10:00 | 32/2026/BKH | [Location des engins pour l’aménagement des pistes de divers douars relevant de la commune Bni Khloug.](2026-12-21_32-2026-BKH_432785.md) | Commune rurale de BNI KHLOUG | SETTAT |
+| 21/12/2026 10:00 | 34/2026 | [Location de voiture de service pour la commune de M’ramer.](2026-12-21_34-2026_433632.md) | Commune M'RAMER | ESSAOUIRA |
 | 21/12/2026 11:00 | 34/2026/annulation | ❌ [décision d'annulation avis d'achat sur BC N° : 34/2026 relatif à : Location d’engin avec gasoil et chauffeur pour l’amén](2026-12-21_34-2026-annulation_432283.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 21/12/2026 11:00 | 11/2026 | [Location d’un Porte Char](2026-12-21_11-2026_432425.md) | Commune LALLA AAZIZA | CHICHAOUA |
 | 21/12/2026 11:00 | 48-2026 | [LOCATION DE MATERIEL DE TRANSPORT ET ENGINS](2026-12-21_48-2026_432870.md) | Commune TAGHJIJT | GUELMIM |

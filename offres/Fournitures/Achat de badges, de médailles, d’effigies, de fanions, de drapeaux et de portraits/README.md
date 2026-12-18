@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 35/2026 | [Achat des trophées pour la direction provinciale du M.E.N.P.S à Benslimane.](2026-12-21_35-2026_433173.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
 | 21/12/2026 12:30 | 95-BC-ENSA-2026 | [achat des drapeaux marocains au profit de l’ENSA de Berrechid](2026-12-21_95-BC-ENSA-2026_432786.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 22/12/2026 09:00 | 70/2026 | [Achat de drapeaux au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_70-2026_433355.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 10:00 | AVBC81/ENSC/2026 | [ACHAT DES PRIX](2026-12-22_AVBC81-ENSC-2026_433614.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 
 ## Clôturés (79)
 

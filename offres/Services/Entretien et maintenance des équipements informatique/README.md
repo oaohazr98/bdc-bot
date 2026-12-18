@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 17:00 | 070-2026 | [Entretien et réparation courant de matériel informatique .](2026-12-19_070-2026_432848.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 21/12/2026 09:00 | 26/2026 | [Entretien et réparation de matériel informatique pour le complexe de formation professionnelle industriel OUJDA.](2026-12-21_26-2026_432034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 49/2026 | [Entretien et maintenance du matériel informatique .](2026-12-21_49-2026_432050.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
+| 21/12/2026 09:00 | 89/12/FNC/2026 | [entretien et réparation des matériels informatiques](2026-12-21_89-12-FNC-2026_433439.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 34/26 | [Fourniture, pose et mise en service d'un kit de transfert neuf pour l'Imprimante Xerox laser réseau multifonction A3 cou](2026-12-21_34-26_432396.md) | AGENCE URBAINE DE FES | FES |
 | 21/12/2026 10:00 | 37/2026 | [Entretien et réparation du matériel informatique .](2026-12-21_37-2026_433157.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 21/12/2026 10:00 | 20/2026 | [Entretien et réparation courant de matériel informatique de la commune Sidi Mhamed Akhdim](2026-12-21_20-2026_433028.md) | Commune rurale de SIDI M'HAMED AKDIM | EL JADIDA |
@@ -16,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 13:00 | 91/2026/CRRAR | [Entretien et réparation du matériel informatique du Centre Régional de la Recherche Agronomique de Rabat, dans le cadre ](2026-12-21_91-2026-CRRAR_432510.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 13:00 | 25/BP/2026 | [Maintenance et réparation de matériels informatique au profit du Conseil Provincial de Tétouan](2026-12-21_25-BP-2026_433372.md) | Province de TETOUAN | TETOUAN |
 | 22/12/2026 09:00 | 51/2026 | [Service de maintenance et de réparation du matériel informatique et des systèmes d’information](2026-12-22_51-2026_433291.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |
+| 22/12/2026 10:00 | 44/EXP/2026 | [: ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVAN](2026-12-22_44-EXP-2026_433606.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 22/12/2026 11:00 | 62/2026 | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-22_62-2026_433381.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 22/12/2026 15:30 | 32/2026 | [Entretien et réparation de matériel informatique](2026-12-22_32-2026_433367.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 23/12/2026 10:00 | 23-FCA-2026 | [Entretien et maintenance des équipements informatique](2026-12-23_23-FCA-2026_433535.md) | Fédération des Chambres d'Artisanat | RABAT |

@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 20/12/2026 13:15 | 41/2026 | [ACHAT DE PIÈCES DE RECHANGE ET PNEUMATIQUES POUR LES VÉHICULES ET ENGINS](2026-12-20_41-2026_433277.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 21/12/2026 08:00 | 22/2026 | [ACHAT DE MATIERE D’ŒUVRE ET DE PETIT OUTILLAGE « MECANIQUE AUTOMOBILE », NECESSAIRES E LA FORMATION AU PROFIT DES ETABLI](2026-12-21_22-2026_433021.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAROUDANT OULED TEIMA | TAROUDANNT |
+| 21/12/2026 10:00 | 16/2026/CFSK | [Achat de la Matière D’ouvres et Petits Outillages destinées à la formation des filières « Réparation des Véhicules Autom](2026-12-21_16-2026-CFSK_433331.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SIDI KACEM | SIDI KACEM |
 | 21/12/2026 11:00 | 29/2026 | [Achat de pièces de rechange destinées à un véhicule de transport scolaire de marque Renault, type MCF8CD, modèle 2020, i](2026-12-21_29-2026_431365.md) | Commune HAD DRA | ESSAOUIRA |
 | 22/12/2026 12:00 | 29/2026 | [Achat des pneus pour véhicule de service, marque Hyundai Tucson modèle : 2022 numéro châssis TMAJB81AGNJ142421 Immatricu](2026-12-22_29-2026_433152.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 22/12/2026 12:00 | 58/2026 | [ACHAT DES PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES DE SERVICE ( NISSAN QUASHQAI J199305 )](2026-12-22_58-2026_433479.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 19/12/2026 12:00 | 32/12/FNC/2026 | [Restauration collective des doctorants et membres du laboratoire IRF-SIC :Journée Scientifique IRF-SIC Lab 2026](2026-12-19_32-12-FNC-2026_432363.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 14:30 | 144/2026 | [Impression pour l'organisation d'une manifistation scientifique](2026-12-19_144-2026_432667.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 20/12/2026 14:00 | 43/2026 | [Organisation d'une réception ( location de matériel et de mobilier ) au sein de la Cité Universitaire Kénitra 2](2026-12-20_43-2026_433308.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
+| 20/12/2026 17:00 | 48/2026/CUK1 | [prestations de restauration légère et de réception destinées à accompagner les manifestations culturelles et sportives o](2026-12-20_48-2026-CUK1_433584.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 21/12/2026 09:00 | 128/2026 | [Organisation de manifestations culturelles et sportives](2026-12-21_128-2026_433244.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 21/12/2026 12:00 | 24/BC/2026 | [Prestation d’animation, de sonorisation, d’audiovisuel et d’accueil à l’occasion de l’organisation du 1er Congrès provin](2026-12-21_24-BC-2026_432904.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 14:00 | Consultation143-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-21_Consultation143-2026ENSAM_432173.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

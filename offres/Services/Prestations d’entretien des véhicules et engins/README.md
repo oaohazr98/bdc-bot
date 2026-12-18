@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 18:00 | 36CT.SB/2026 | [Entretien et réparation des véhicules, camion fuso canter J199066 (Montage et démontage de moteur).](2026-12-18_36CT-SB-2026_432209.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 21/12/2026 12:00 | 47/2026 | [MAINTENANCE ET REPARATION "AUTO CAR IVECO" DE L'ISMTRL TAOURIRT](2026-12-21_47-2026_432113.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 12:00 | 46/2026 | [MAINTENANCE ET REPARATION "CAMION IVECO 2" DE L'ISMTRL TAOURIRT](2026-12-21_46-2026_432096.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 12:00 | 45/2026 | [MAINTENANCE ET REPARATION "CAMION IVECO 1" DE L'ISMTRL TAOURIRT](2026-12-21_45-2026_432086.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
@@ -16,10 +15,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 18/2026 | [Entretien et réparation du véhicules C.T H’SSYIA PROVINCE DE TINGHIR](2026-12-21_18-2026_432881.md) | Commune rurale de H'SSYIA | TINGHIR |
 | 21/12/2026 13:30 | 08/2026 | [ENTRETIEN ET REPARATION DES VHEICULES ET ENGIN AU PROFIT DE GROUPEMENT AL WAHA](2026-12-21_08-2026_433280.md) | GROUPEMENTS DES COLLECTIVITES TERRITORIALES AL WAHA | TINGHIR |
 
-## Clôturés (15)
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 18:00 | 36CT.SB/2026 | [Entretien et réparation des véhicules, camion fuso canter J199066 (Montage et démontage de moteur).](2026-12-18_36CT-SB-2026_432209.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 18/12/2026 14:00 | 91/2026 | [réparation et entretien de camion Mitsubishi M: 185068j](2026-12-18_91-2026_431852.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 18/12/2026 12:30 | 56/2026 | [RÉPARATION D’UN CAMION ET D’UNE AMBULANCE RELEVANT DU PARC AUTOMOBILE DE LA COMMUNE EL GANZRA.](2026-12-18_56-2026_431532.md) | Commune rurale de EL GANZRA | KHEMISSET |
 | 18/12/2026 12:00 | 79/2026 | [Réparation carrosserie voiture de service DACIA DOKKER de la perception Régionale Marrakech Safi](2026-12-18_79-2026_431081.md) | CNSS DIRECTION REGIONALE TENSIFT ATLANTIQUE | MARRAKECH |

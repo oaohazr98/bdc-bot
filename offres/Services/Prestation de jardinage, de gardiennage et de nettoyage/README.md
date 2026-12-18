@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 12:00 | 25/2026 | [Prestation de nettoyage des locaux et bâtiments du siège principal du CRMEF à Beni Mellal et ses annexes à Khouribga, Kh](2026-12-19_25-2026_432422.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA, KHOURIBGA |
 | 20/12/2026 15:00 | 17/CEA-CATHEDRALE/2026 | [Prestation de Nettoyage de l’espace Sacré Cœur](2026-12-20_17-CEA-CATHEDRALE-2026_433203.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 20/12/2026 16:05 | 70/2026 | [Opération de nettoyage des divers locaux de la prison locale Ain Sebaa 1](2026-12-20_70-2026_433294.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
+| 20/12/2026 17:00 | 3-1/13/12/FNC/2026 | [Prestations de maintenance de propreté des locaux de L’Ecole Supérieure de Technologie Laâyoune du 01/01/2027 au 31/12/2](2026-12-20_3-1-13-12-FNC-2026_433587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 21/12/2026 09:00 | 5/12/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027 Au 31/12/2027.](2026-12-21_5-12-FNC-2026_432928.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 21/12/2026 09:00 | 13/12/2026 | [Prestations de maintenance de propreté pour les locaux administratifs et pédagogiques de l’EST Guelmim](2026-12-21_13-12-2026_433476.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 21/12/2026 09:00 | 18/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-21_18-2026_433251.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |

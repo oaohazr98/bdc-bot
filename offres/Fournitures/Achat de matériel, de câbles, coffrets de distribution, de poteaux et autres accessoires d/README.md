@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 10:00 | 19/2026 | [ACHAT DE FOURNITURE GAINE TPC ROUGE AU PROFILE DE LA COMMUNE H’SSYIA](2026-12-21_19-2026_432884.md) | Commune rurale de H'SSYIA | TINGHIR |
 | 21/12/2026 10:00 | 74/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-21_74-2026-EDST_433387.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 21/12/2026 12:00 | 12/2026 | [Achats de petit outillage et petit équipement.](2026-12-21_12-2026_433627.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 
 ## Clôturés (5)
 

@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 18:00 | 30/2026 | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-18_30-2026_432235.md) | Commune AKARMA | REHAMNA |
-| 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 19/12/2026 09:00 | 06/2026 | [TRAVAUX DE CONSTRUCTION D’UN PONT AU DOUAR OULED HMIDA](2026-12-19_06-2026_432297.md) | Commune LAAMAMRA | SAFI |
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
@@ -43,15 +41,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | 47/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE](2026-12-21_47-2026-DRPS_433487.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 21/12/2026 14:00 | 014/2025 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-21_014-2025_433298.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 21/12/2026 16:15 | 34/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_34-2026_433561.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
+| 22/12/2026 09:00 | 47-2026 | [Fourniture et pose de câbles du réseau local pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_47-2026_433084.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
 | 22/12/2026 10:00 | 29/2026 | [Travaux d’aménagement des sources d’eau aux douars au profit de la commune de Tainaste-province de Taza.  Ain Onsardabr](2026-12-22_29-2026_433264.md) | COMMUNE TAINASTE | TAZA |
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (135)
+## Clôturés (137)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 18:00 | 30/2026 | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-18_30-2026_432235.md) | Commune AKARMA | REHAMNA |
+| 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 18/12/2026 17:30 | 36/CTB/2026 | [Achat de fourniture pour matériel informatique et technique](2026-12-18_36-CTB-2026_432234.md) | Commune de EL BORJ | KHENIFRA |
 | 18/12/2026 17:00 | 55/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud](2026-12-18_55-2026_432214.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
 | 18/12/2026 16:35 | 32/2026 | [Travaux de construction d’un caniveau en béton armé en U pour l’accotement de piste.](2026-12-18_32-2026_432205.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
@@ -150,5 +151,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 16/2026 | [Travaux d&#39;aménagement des ouvrages aux douars AL GHRABA ET OULED KADDOUR à laCommune Ouled Ayad, Province de Taounat](2026-12-14_16-2026_427315.md) | Commune rurale de OULAD AYYAD | TAOUNATE |
 | 14/12/2026 10:00 | 41/CTBS/2026 | [ENTRETIEN D'INSTALLATION D’ÉCLAIRAGE PUBLIC.](2026-12-14_41-CTBS-2026_429102.md) | CT BEN SMIM | IFRANE |
 | 14/12/2026 10:00 | 18/2026/INDH | [Aménagement d'un radier entre les douars El mers ou ali et Boufrah– Province d'Ifrane](2026-12-14_18-2026-INDH_428976.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
-| 14/12/2026 09:30 | 36/2026 | [TRAVAUX D'AMENAGEMENT ET DE CONSTRUCTION DES VOIES AU CENTRE IGHREM LAALAM ( IGHREM LAALAM ET DOUAR TISSI N'AIT IKKOU ) ](2026-12-14_36-2026_427132.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
-| 14/12/2026 09:30 | 15/IDA/2026 | [TRAVAUX D'AMENAGEMENT DES PLACES PUBLIQUES AU PROFIT DOUAR BOUERGH A LA CT IDAOUGMAD PROVINCE DE TAROUDANT](2026-12-14_15-IDA-2026_428586.md) | C.T. de IDA OUGOUMMAD | MAROC, TAROUDANNT |

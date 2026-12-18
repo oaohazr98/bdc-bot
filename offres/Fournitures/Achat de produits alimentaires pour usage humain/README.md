@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,11 +10,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 86/12/FNC/2026 | [Achat de produits alimentaire pour les invités de la faculté](2026-12-21_86-12-FNC-2026_432829.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 38/12/FNC2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_38-12-FNC2026_432473.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 09MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Consommables d'emballage alimentaire et papier de cuisson) pour la formation des filières a](2026-12-21_09MOPLLOUDAYA-BF-2026_433036.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 21/12/2026 10:00 | 13/2026 | [Recharge de bouteilles de gaz propane combustible de 34 kg, au profit de l’Internat de l’ISTA Errachidia (Mohamed El Fas](2026-12-21_13-2026_433530.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ERRACHIDIA | ERRACHIDIA |
+| 21/12/2026 10:30 | 14/2026 | [Recharge de bouteilles de gaz propane combustible de 34 kg, au profit de l’Internat de l’ISTA Goulmima – CFP Errachidia ](2026-12-21_14-2026_433547.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ERRACHIDIA | ERRACHIDIA |
 | 21/12/2026 11:00 | BC53/2026/91100 | [Achat des produits alimentaires pour les réceptions de la Direction Régionale CNSS Rabat Salé.](2026-12-21_BC53-2026-91100_432650.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 21/12/2026 11:00 | 34/2026/BKH | [Frais de Réceptions et restauration](2026-12-21_34-2026-BKH_433575.md) | Commune rurale de BNI KHLOUG | SETTAT |
 | 21/12/2026 12:00 | 59/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-21_59-2026_431957.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 15:00 | 20/2026 | [Achats de produits alimentaires au profit du Centre Régional d’Investissement de la Région de Tanger – Tétouan – Al Hoce](2026-12-21_20-2026_433433.md) | CENTRE REGIONAL D'INVESTISSEMENT - TANGER- TETOUAN – AL-HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 22/12/2026 09:00 | BC54/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-22_BC54-2026-91100_433444.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 22/12/2026 10:00 | 18MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation (Produits alimentaires à usage humain : Viande](2026-12-22_18MO-2026_433030.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 
 ## Clôturés (73)
