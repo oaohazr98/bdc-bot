@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 28/2026 | [Achat d’arbres et de plantes](2026-12-21_28-2026_432711.md) | Arrondissement de SOUISSI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 21/12/2026 11:30 | 89/2026/CRRAR | [Fourniture d’engrais pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet PROMEDRICE & N](2026-12-21_89-2026-CRRAR_432023.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 10:00 | 96/2026/CRRAR | [Fourniture de plantes pour le Domaine Expérimental Jardin d'Essais Botaniques relevant du Centre Régional de la Recherch](2026-12-22_96-2026-CRRAR_432949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 22/12/2026 10:00 | 26-INV-2026 | [Fourniture de plants ornementaux destinés au polygone pédagogique de production végétale de l’IPSM de Mohammedia.](2026-12-22_26-INV-2026_433807.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 22/12/2026 14:15 | 40/2026/DRANEF-DT | [La fourniture de 21 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-22_40-2026-DRANEF-DT_433548.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 
 ## Clôturés (45)

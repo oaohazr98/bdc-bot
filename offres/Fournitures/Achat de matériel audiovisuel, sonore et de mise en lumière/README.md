@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 014/2026 | [Achat de matériel audiovisuel au profit de la faculté des sciences appliquées de Safi.](2026-12-21_014-2026_433694.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 21/12/2026 18:00 | 015/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-21_015-2026_433699.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
+| 21/12/2026 18:00 | 22/2026 | [Acquisition et installation de matériel divers au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_22-2026_433844.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 22/12/2026 09:00 | 66/2026 | [Achat de microphones cravate sans fil rechargeables destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_66-2026_433242.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 12:00 | 24/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-22_24-ENCGM-2026_433399.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 28-INV-2026 | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-22_28-INV-2026_433813.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |

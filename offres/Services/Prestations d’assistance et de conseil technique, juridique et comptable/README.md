@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 | 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
+| 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
 ## Clôturés (32)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (87)
+## ⏳ En cours (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -87,6 +87,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:30 | 04/12/FNC/2026 | [Achat de Ramette de Papier.](2026-12-22_04-12-FNC-2026_433044.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | BC41/2026/ABHBC | [Achat de fournitures pour le matériel informatique pour l’Agence du Bassin Hydraulique du Bouregreg et de la Chaouia.](2026-12-22_BC41-2026-ABHBC_432662.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
 | 22/12/2026 12:00 | 12/2026 | [Achat de fourniture de bureau pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_12-2026_433634.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
+| 22/12/2026 12:30 | 25/2026/DRANEF-SM/SAF | [Fournitures de bureau, produits d’impression destinés aux besoins de la Direction Régionale de l’Agence Nationale des Ea](2026-12-22_25-2026-DRANEF-SM-SAF_433826.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 22/12/2026 13:00 | 72/FMPM/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_72-FMPM-2026_432738.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 14:00 | 72/CF/2026 | [Acquisition de fournitures de bureau pour la Faculté des Sciences de l'Éducation – Rabat](2026-12-22_72-CF-2026_433009.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 23/12/2026 10:00 | BCHREY/13/2026 | [ACHAT DE CACHETS DESTINÉS À L’HÔPITAL DE RHUMATOLOGIE EL AYACHI, RELEVANT DE GST-RSK](2026-12-23_BCHREY-13-2026_433192.md) | HOPITAL AL AYACHI | SALE |

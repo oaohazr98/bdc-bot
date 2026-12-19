@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 40/2026 | [Transport des colis de CASABLANCA vers SALE-HAY SALAM.](2026-12-21_40-2026_432745.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
 | 21/12/2026 09:30 | 54/2026/CRRAM | [Achat de billet d’avion (ClimGenOlive)](2026-12-21_54-2026-CRRAM_430914.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 | 21/12/2026 12:30 | 68/ONSSA/DR-RSK/2026 | [Ramassage des prélèvements et des échantillons effectués par les services d’inspection relevant de la Direction Régional](2026-12-21_68-ONSSA-DR-RSK-2026_433629.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 21/12/2026 16:30 | 46/BC/2026 | [Transport, Charge et décharge des Kits pédagogiques et livrets, des fournitures scolaires, des divers dépôts au profit d](2026-12-21_46-BC-2026_433822.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 22/12/2026 10:00 | 59/2026 | [TRANSPORT DE FOURNITURES, MOBILIERS ET MATERIELS POUR LES ECOLES PRIMAIRES ET LES LYCEES COLLEGIAUX RELEVANT DE LA DIREC](2026-12-22_59-2026_433198.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 22/12/2026 10:30 | 60/2026 | [TRANSPORT DE FOURNITURES, MOBILIERS ET MATERIELS POUR LES LES LYCEES QUALIFIANT RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-22_60-2026_433213.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 

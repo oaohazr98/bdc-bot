@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 71/CF/2026 | [Acquisition de fournitures informatiques pour la Faculté des Sciences de l'Éducation – Rabat ;](2026-12-22_71-CF-2026_432969.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 22/12/2026 15:00 | EQUIP-UMF01/26 | [Acquisition de matériel informatique pour l’Unité mobile de formation N°10 relevant de la DRDT-OFPPT](2026-12-22_EQUIP-UMF01-26_430158.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | OUARZAZATE |
 | 23/12/2026 10:00 | 61/CNESTEN/2026 | [Acquisition et livraison de toners et de cartouches pour les imprimantes du CNESTEN](2026-12-23_61-CNESTEN-2026_433337.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
+| 24/12/2026 10:30 | 07/2026/AUESS | [Achat de Fournitures pour matériel technique et informatique.](2026-12-24_07-2026-AUESS_433823.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
 ## Clôturés (231)
 

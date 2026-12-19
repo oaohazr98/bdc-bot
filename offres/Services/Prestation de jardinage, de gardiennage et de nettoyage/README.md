@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 12/12/FNC/2026 | [Tavaux d’entretien pour le paysagisme d’intérieur de l’EST Guelmim](2026-12-21_12-12-FNC-2026_432929.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 21/12/2026 09:00 | 4/12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027](2026-12-21_4-12-FNC-2026_432927.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 21/12/2026 16:00 | 22/2026/CAGOR | [Prestation de gardiennage et de surveillance des locaux administratifs, techniques et dépendances de la Chambre d’Agricu](2026-12-21_22-2026-CAGOR_433415.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
+| 21/12/2026 19:00 | 2/2027 | [Nettoyage des locaux administratifs de la délégation régionale du tourisme Agadir pour la période allant pour une affect](2026-12-21_2-2027_433850.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 21/12/2026 19:00 | 1/2027 | [PRESTATION DE GARDIENNAGE DES LOCAUX DE LA DELEGATION REGIONALE DU TOURISME AGADIR ET SES ANNEXES](2026-12-21_1-2027_433848.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |

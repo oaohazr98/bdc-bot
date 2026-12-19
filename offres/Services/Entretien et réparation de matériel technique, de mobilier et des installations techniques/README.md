@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 16:30 | 17/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga](2026-12-21_17-2026_433161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 21/12/2026 19:00 | 48/BC/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit des établissements ](2026-12-21_48-BC-2026_433857.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 22/12/2026 09:00 | 51-2026 | [Remise en étatet Réparation de 4 échographes de l'HOPITAL LALLA MARIEM relavant de district sanitaire hôpital Lalla Meri](2026-12-22_51-2026_433448.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 28/BI/2026/MRK | [entretien et réparation du matériel et installations techniques pour le Centre Régional de la Recherche Agronomique (CRR](2026-12-22_28-BI-2026-MRK_433553.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
@@ -49,6 +50,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | BC21/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DE DEUX AUTOMATES DE BIOCHEMIE RELEVANT DU DISTRICT SANITAIRE EL JADIDA](2026-12-23_BC21-2026_433534.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 23/12/2026 14:00 | 73/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .au profit des etablissements scolaires et les ](2026-12-23_73-2026_433747.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
 ## Clôturés (127)
 

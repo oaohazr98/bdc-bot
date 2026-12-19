@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,8 +16,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 59/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-21_59-2026_431957.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 15:00 | 20/2026 | [Achats de produits alimentaires au profit du Centre Régional d’Investissement de la Région de Tanger – Tétouan – Al Hoce](2026-12-21_20-2026_433433.md) | CENTRE REGIONAL D'INVESTISSEMENT - TANGER- TETOUAN – AL-HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 21/12/2026 19:00 | 83/2026 | [FOURNITURE DE PRODUITS DE RÉCEPTION POUR LA COMMUNE ISSAFEN.](2026-12-21_83-2026_433858.md) | Commune territorial ISSAFEN | TATA |
 | 22/12/2026 09:00 | BC54/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-22_BC54-2026-91100_433444.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 22/12/2026 10:00 | 18MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation (Produits alimentaires à usage humain : Viande](2026-12-22_18MO-2026_433030.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
+| 22/12/2026 12:00 | 26/2026 | [Acquisition d’équipement d de maison de médecin d’Aghbalou n’Kerdous Errachidia .](2026-12-22_26-2026_433723.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
 | 23/12/2026 10:00 | 102/2026 | [Achat de Capsules de café et d'Eau minérale ( Constitution obligatoire d’une caution de 500,00 DH au nom de l’EST de Mek](2026-12-23_102-2026_433029.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 
 ## Clôturés (74)

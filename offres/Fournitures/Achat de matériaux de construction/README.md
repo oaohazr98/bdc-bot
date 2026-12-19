@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 90/2026CUZ | [ACHAT DE CIMENT TROTTOIRES ET CARREAUX.](2026-12-21_90-2026CUZ_433052.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
 | 21/12/2026 12:00 | 66/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION :ACHAT DE BRIQUES POUR LE PATRIMOINE COMMUNAL.](2026-12-21_66-2026_433684.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 21/12/2026 13:00 | 13/2026 | [ACHAT DE PEINTURE POUR LES BESOINS DE LA COMMUNE](2026-12-21_13-2026_433227.md) | Commune rurale de CHBIKA | TAN-TAN |
+| 21/12/2026 17:25 | 16/2026/CBS | [Achat de sacs de ciment CPJ 45](2026-12-21_16-2026-CBS_433835.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
+| 21/12/2026 17:30 | 17/2026/CBS | [Fourniture de brique rouge de 6 trous](2026-12-21_17-2026-CBS_433838.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
 ## Clôturés (135)

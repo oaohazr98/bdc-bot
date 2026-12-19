@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (114)
+## ⏳ En cours (116)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 40/2026/OFPPT/DRBK | [Travaux d’aménagement dédiés aux COP de L’ISTA KHOURIBGA](2026-12-21_40-2026-OFPPT-DRBK_433344.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | KHOURIBGA |
 | 21/12/2026 15:00 | 23/2026 | [Travaux d’entretien et réparation de bâtiment au niveau des établissements du CFP-AP.](2026-12-21_23-2026_433691.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
 | 21/12/2026 15:00 | 20/2026 | [Avis d’achat sur Bon de Commande N° 20/2026](2026-12-21_20-2026_433738.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
+| 21/12/2026 15:00 | 26/BP/2026 | [Travaux d'aménagement et d'entretien du siège du Conseil Provincial de Tétouan.](2026-12-21_26-BP-2026_433790.md) | Province de TETOUAN | TETOUAN |
 | 21/12/2026 15:10 | 47/2026 | [TRAVAUX D' ASSAINISSEMENT DE L'ECOLE GHDIR DAFLA A LA PROVINCE FAHS ANJRA](2026-12-21_47-2026_432733.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 21/12/2026 15:30 | BC38/DR-FES/2026 | [Travaux d’aménagement du siège de la Direction Régionale de l’Entraide Nationale à Fès](2026-12-21_BC38-DR-FES-2026_433799.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 21/12/2026 16:00 | 13/2026/SDR-CSD | [TRAVAUX DE REPARATION ET DE MAINTENANCE DES PORTES SECTIONNELLES MOTORISEES DES BATIMENTS INDUSTRIELS DU PARC INDUSTRIEL](2026-12-21_13-2026-SDR-CSD_431742.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
@@ -100,6 +101,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 17-2026 | [Travaux d'aménagement au profit du CRMEF SOUSS MASSA-siège principal à inezgane.](2026-12-22_17-2026_433819.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
 | 22/12/2026 12:00 | 232/2026 | [Fourniture et pose d’arceau range moto au Parking de la FSTT.](2026-12-22_232-2026_433815.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 22/12/2026 12:00 | 231/2026 | [Fournitures et travaux de peinture pour des locaux pédagogiques de la FSTT.](2026-12-22_231-2026_433808.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 22/12/2026 12:00 | 233/2026 | [Fourniture et pose de rideaux pour des salles et des laboratoires de la FSTT.](2026-12-22_233-2026_433836.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 22/12/2026 14:00 | 70/CF/2026 | [Travaux d'aménagement de la salle de réunion (électricité, câblage informatique, revêtement de sol) et fourniture d'un t](2026-12-22_70-CF-2026_432330.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 22/12/2026 14:00 | 17-2026 | [Travaux d’entretien et de remise en état du sol de l’atelier de fabrication mécanique de l’ISTA Berrechid, relevant du C](2026-12-22_17-2026_433005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
 | 22/12/2026 14:00 | 75/PLTA/BC/26 | [Travaux d’aménagement un locale technique de groupe électrogène au sein de La Prison Locale de Taounate.](2026-12-22_75-PLTA-BC-26_432249.md) | DIRECTEUR DE LA PRISON LOCALE DE TAOUNATE | TAOUNATE |

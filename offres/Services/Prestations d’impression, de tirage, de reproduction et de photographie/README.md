@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 19:00 | 2026/DP/13 | [Impression de l’ouvrage intitulé "مكانة الشفهي والمكتوب والبصري في البحث العلمي بالمغرب" (langue arabe)](2026-12-19_2026-DP-13_429780.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 19/12/2026 19:00 | 2026/DP/11 | [Impression des volumes 1 et 2 de l’ouvrage intitulé "صنعة التاريخ في المغرب: مسارات وتوجهات " (langue arabe)](2026-12-19_2026-DP-11_425759.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 19/12/2026 19:30 | 2026/DP/15 | [Impression de l’ouvrage intitulé "الاحزاب السياسية و النقابات العمالية الغربية في شمال افريقيا" (langue arabe)](2026-12-19_2026-DP-15_429782.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 19/12/2026 19:30 | 2026/DP/14 | [Impression de l’ouvrage intitulé "المغرب والتوجهات الجديدة لعلاقاته الدولية" (langues arabe-francais)](2026-12-19_2026-DP-14_429781.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 20/12/2026 12:00 | 19/FNC/2026/FSAO | [Prestation d’impression des actes du colloque international sur la poésie amazighe 2026.](2026-12-20_19-FNC-2026-FSAO_432820.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 20/12/2026 12:00 | 019/FLLAS/2026 | [Produits d’impression au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-20_019-FLLAS-2026_432991.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 20/12/2026 12:00 | 91/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-20_91-FLSHM-MOH-2026_432990.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -54,10 +50,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (172)
+## Clôturés (176)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 19:30 | 2026/DP/15 | [Impression de l’ouvrage intitulé "الاحزاب السياسية و النقابات العمالية الغربية في شمال افريقيا" (langue arabe)](2026-12-19_2026-DP-15_429782.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 19/12/2026 19:30 | 2026/DP/14 | [Impression de l’ouvrage intitulé "المغرب والتوجهات الجديدة لعلاقاته الدولية" (langues arabe-francais)](2026-12-19_2026-DP-14_429781.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 19/12/2026 19:00 | 2026/DP/13 | [Impression de l’ouvrage intitulé "مكانة الشفهي والمكتوب والبصري في البحث العلمي بالمغرب" (langue arabe)](2026-12-19_2026-DP-13_429780.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 19/12/2026 19:00 | 2026/DP/11 | [Impression des volumes 1 et 2 de l’ouvrage intitulé "صنعة التاريخ في المغرب: مسارات وتوجهات " (langue arabe)](2026-12-19_2026-DP-11_425759.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 19/12/2026 16:30 | 42/2026 | [Impression des documents administratifs, ***LIRE ATTENTIVEMENT LES PIECES JOINTES : AVIS D’ACHAT SUR BON DE COMMANDE N°4](2026-12-19_42-2026_432826.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
 | 19/12/2026 16:00 | 01-2026 | [Impression feuille d’examen](2026-12-19_01-2026_432765.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 19/12/2026 12:30 | 31.FLAM.2026 | [Prestations d'impressions au profit de la Faculté de Langue Arabe Marrakech ( Impression de feuilles d'examens)](2026-12-19_31-FLAM-2026_432090.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
@@ -154,7 +154,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 129/ENSEM/2026 | [Prestation d'impression .Une caution bancaire de 3000 DH doit être déposé au bureau d'ordre avant l'ouverture des plis .](2026-12-14_129-ENSEM-2026_425502.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 14/12/2026 12:00 | BC09-2026INSAP | [Conception et Impression des agendas et notebook 2027 Au profit de l’Institut National des Sciences de l’Archéologie et ](2026-12-14_BC09-2026INSAP_429023.md) | DIRECTEUR DE L'INSTITUT NATIONAL DES SCIENCES DE L' ARCHEOLOGIE ET DU PATRIMOINE RABAT | RABAT |
 | 14/12/2026 12:00 | BC/29/2026 | [Achat de documentation et de prestations d’impression pour le compte de la DRETL de Drâa-Tafilale](2026-12-14_BC-29-2026_429018.md) | LA DIRECTION REGIONALE DE L’EQUIPEMENT, DU TRANSPORT DE LA LOGISTIQUE ET DE L’EAU DE DRAA TAFILALT | ERRACHIDIA |
-| 14/12/2026 12:00 | 43/2026 | [Prestation d'impression au profit de la Bibliothèque Nationale du Royaume du Maroc](2026-12-14_43-2026_428896.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
-| 14/12/2026 12:00 | BC36/2026 | [Conception et impression des supports de communication et d'information du projet PADERMO pour la DRAO à Oujda](2026-12-14_BC36-2026_429274.md) | M4 / CDRAOO - DIRECTION REGIONALE D'AGRICULTURE DE LA REGION ORIENTAL | OUJDA-ANGAD |
-| 14/12/2026 12:00 | 16/12/FOC/26 | [Achat d'impression pour la FLASH AM](2026-12-14_16-12-FOC-26_429232.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 14/12/2026 12:00 | 50/2026 | [Fournitures de produits d’impression au profit de l’ISMAC à l'occasion de la cérémonie de remise des diplômes le 28 déce](2026-12-14_50-2026_429249.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 18:00 | 58/2026/CQA-SAT | [Achat de produits chimiques et de traitement.](2026-12-19_58-2026-CQA-SAT_432294.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 20/12/2026 13:00 | BC-235-ISSS-2026 | [Achat de consommable pour le département SS de l’Institut Supérieur des sciences de la santé](2026-12-20_BC-235-ISSS-2026_425250.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 20/12/2026 16:00 | 68/2026/INRH/CSVTPM | [Achat de produits chimiques pour LCQ-Qualipole Drarga](2026-12-20_68-2026-INRH-CSVTPM_433403.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |
 | 20/12/2026 17:05 | 05/2026 | [ACHAT PECTICIDES ET INSECTICIDES](2026-12-20_05-2026_433622.md) | GROUPEMENT DES COMMUNES TERRITORIALES DIR POUR LA GESTION DU SERVICE HYGIENE | BENI MELLAL |
@@ -22,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 | 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
 
-## Clôturés (79)
+## Clôturés (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 18:00 | 58/2026/CQA-SAT | [Achat de produits chimiques et de traitement.](2026-12-19_58-2026-CQA-SAT_432294.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 12:00 | 7/2026 | [Achat d'insecticides](2026-12-19_7-2026_432471.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 19/12/2026 12:00 | 6/2026 | [Achat de raticides](2026-12-19_6-2026_432464.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES SIDI KACEM | SIDI KACEM |
 | 19/12/2026 10:00 | 36/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_36-2026_412900.md) | Commune BNI OUAL | SIDI KACEM |

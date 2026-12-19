@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 18:00 | 40-ABHOER-2026 | [Hébergement, réception et restauration des invités et du personnel de l’Agence](2026-12-19_40-ABHOER-2026_432872.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
-| 19/12/2026 18:00 | 37CT.SB/2026 | [FRAIS DE RÉCEPTION ET DE RESTAURATION (ENVENIMEMENT DE OUVERTURE OFFICIELLE DU COMPLEXE SOCIO-SPORTIF CT SIDI BOURJA).](2026-12-19_37CT-SB-2026_432793.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 20/12/2026 12:00 | 48/2026 | [Service de réception à l’occasion du lancement du projet AWMI à l’Ecole Supérieure Roi Fahd de Traduction](2026-12-20_48-2026_433008.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 20/12/2026 12:00 | 47/2026 | [Service de réception à l’occasion du lancement du projet AWMI à L'Ecole Supérieure Roi Fahd de Traduction](2026-12-20_47-2026_433007.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 20/12/2026 13:00 | 16/2026 | [prestation de réception](2026-12-20_16-2026_425433.md) | Commune EL GANTOUR | YOUSSOUFIA |
@@ -59,6 +57,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:16 | ANNULATION/BC-35/2026 | ❌ [Décision d'annulation d'avis d'achat sur bon de commande N° : 35/2026 relatif à : Frais de restauration à l'occasion des](2026-12-21_ANNULATION-BC-35-2026_433791.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 16:00 | 11/2026 | [Prestation de restauration au profit Du personnel chargé de la surveillance d’examen d’aptitude professionnelle au sein ](2026-12-21_11-2026_433414.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 21/12/2026 19:00 | 82/2026 | [PRESTATION DE RESTAURATION ET PAUSES-CAFÉ AVEC SERVICE POUR LA COMMUNE ISSAFEN.](2026-12-21_82-2026_433853.md) | Commune territorial ISSAFEN | TATA |
+| 22/12/2026 10:00 | BC27/2026 | [PRESTATIONS D’ACCUEIL ET D’ORIENTATION POUR LES HOPITAUX RELEVANT DU DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC27-2026_433810.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 22/12/2026 12:00 | 25/2026 | [FRAIS DE RECEPTION (pause-cafe) au profit de la commune d’Aghbalou n’kerdous tinjdad Errachidia .](2026-12-22_25-2026_433640.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
 | 22/12/2026 12:00 | 24/2026 | [FRAIS D'HEBERGEMENT ET DE RESTAURATION AU PROFIT DE LA CT AGHBALOU N'KERDOUS](2026-12-22_24-2026_433628.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
@@ -72,10 +72,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (336)
+## Clôturés (338)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 18:00 | 40-ABHOER-2026 | [Hébergement, réception et restauration des invités et du personnel de l’Agence](2026-12-19_40-ABHOER-2026_432872.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
+| 19/12/2026 18:00 | 37CT.SB/2026 | [FRAIS DE RÉCEPTION ET DE RESTAURATION (ENVENIMEMENT DE OUVERTURE OFFICIELLE DU COMPLEXE SOCIO-SPORTIF CT SIDI BOURJA).](2026-12-19_37CT-SB-2026_432793.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 19/12/2026 16:30 | 172/2026 | [Frais de restauration des jurys dans le cadre du concours de recrutement des maîtres de conférences le le 21 Décembre 20](2026-12-19_172-2026_432753.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 19/12/2026 16:05 | 02-2026 | [Achat de produit d'alimentation générale Dans le Cadre des examens de la session d'automne 2027](2026-12-19_02-2026_432773.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 19/12/2026 15:30 | 15/bp/2026 | [Frais d'Hébergement, de Restauration et de Réception A L’occasion Des Missions De Service Et réunions au profit de conse](2026-12-19_15-bp-2026_432727.md) | PROVINCE DE MIDELT | MIDELT |
@@ -174,5 +176,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:30 | 45/2026ESTN | [Frais de restauration dans le cadre de l’organisation d’un séminaire.](2026-12-16_45-2026ESTN_430292.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 16/12/2026 15:30 | 24/2026 | [PRESTATION D'HÉBERGEMENT AU PROFIT DE LA COMMUNE AMMELNE](2026-12-16_24-2026_430240.md) | Commune rurale de AMMELNE | TIZNIT |
 | 16/12/2026 15:00 | 56/FSJESS/2026 | [RESTAURATION DANS LE CADRE D'UN EVENEMENT](2026-12-16_56-FSJESS-2026_430442.md) | FACULTE DES SCIENCES JURIDIQUES,ECONOMIQUES ET SOCIALE – SOUISSI | MAROC, RABAT |
-| 16/12/2026 15:00 | 47/2026 | [Organisation d’une réception au profit des invités de la DPETL de TanTan](2026-12-16_47-2026_430397.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT TRANSPORT ET LOGISTIQUE A TANTAN | TAN-TAN |
-| 16/12/2026 15:00 | 140/2026 | [Prestation de réception améliorée](2026-12-16_140-2026_430392.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
