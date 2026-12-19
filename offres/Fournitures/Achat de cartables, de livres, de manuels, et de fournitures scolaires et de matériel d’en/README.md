@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 21/12/2026 15:00 | QH03/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière ODAO destinés à l](2026-12-21_QH03-2026_433708.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |

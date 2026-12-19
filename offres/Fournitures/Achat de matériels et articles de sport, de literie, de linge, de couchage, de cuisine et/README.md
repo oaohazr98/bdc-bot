@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
 | 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
+| 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 
 ## Clôturés (152)
 

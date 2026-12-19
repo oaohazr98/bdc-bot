@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 15:50 | 17/bp/2026 | [Achat de carburant](2026-12-19_17-bp-2026_432737.md) | PROVINCE DE MIDELT | MIDELT |
 | 20/12/2026 14:00 | 14/2026 | [Achat de la Matière d'œuvre (Recharge de bouteille d’oxygène, Acétylène, Argon + CO2) pour CFP Khouribga](2026-12-20_14-2026_432851.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 21/12/2026 09:00 | 50/2026 | [ACHAT DE CARBURANTS POUR LE FONCTIONNEMENT DES VÉHICULES DU PARC COMMUNAL.](2026-12-21_50-2026_433705.md) | Commune ADASSIL | CHICHAOUA |
 | 21/12/2026 10:00 | 04/2026 | [Achat de carburants.](2026-12-21_04-2026_432682.md) | Commune rurale de ANERGUI | MAROC |
 | 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
 | 21/12/2026 12:00 | 18/2026 | [Achat de carburant nécessaires au fonctionnement de tout le matériel, véhicules, engins et porte-engins pour le chantier](2026-12-21_18-2026_433668.md) | Province de ES-SEMARA | ES-SEMARA |
@@ -15,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 21/2026 | [Achat du carburant pour les petits matériels du service des espaces verts et du BCH de la commune de Bouznika .](2026-12-21_21-2026_433443.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
 | 22/12/2026 08:30 | 39/2026 | [Achat de carburants et lubrifiants](2026-12-22_39-2026_433686.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 22/12/2026 10:30 | 09/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-22_09-2026_433455.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
+| 22/12/2026 11:00 | 33/2026 | [Achat de carburants](2026-12-22_33-2026_433695.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 | 22/12/2026 15:00 | 31/2026 | [Achat de Carburant et Lubrifiant](2026-12-22_31-2026_433231.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 22/12/2026 16:00 | BC39/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-22_BC39-2026-ABHS_429765.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 22/12/2026 16:00 | 69/26 | [ACHAT DE CARBURANT -GASOIL- POUR LA COMMUNE DE BOUANANE](2026-12-22_69-26_433656.md) | Commune rurale de BOUANANE | FIGUIG |

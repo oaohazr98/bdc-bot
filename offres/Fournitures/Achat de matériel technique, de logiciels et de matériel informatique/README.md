@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (195)
+## ⏳ En cours (202)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | BC89/ESTBM/26 | [Achat de matériel informatique destinés à la recherche scientifique au profit du Laboratoire d'Ingénierie et Technologie](2026-12-21_BC89-ESTBM-26_433332.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 21/12/2026 09:00 | 12/DR-GUELMIM/2026 | [Achat de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued Nou](2026-12-21_12-DR-GUELMIM-2026_433177.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 21/12/2026 09:00 | 72/2026 | [Achat de materiel médicale pour le compte de la Prison Locale de Rommani](2026-12-21_72-2026_433605.md) | DIRECTION DE LA PRISON LOCALE DE ROMMANI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 21/12/2026 09:00 | 50/2026 | [Acquisition de matériel informatique au profit de la Commune d’Ain El Aouda.](2026-12-21_50-2026_433697.md) | Commune urbaine de AIN AOUDA | SKHIRATE-TEMARA |
 | 21/12/2026 09:15 | 13/DR-GUELMIM/2026 | [Acquisition du matériel de confection au profit de Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued](2026-12-21_13-DR-GUELMIM-2026_433201.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 21/12/2026 09:30 | 70/BA/IAV/2026 | [Achat de matériel scientifique dans le cadre du Projet 1670](2026-12-21_70-BA-IAV-2026_432027.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 09:30 | 55/2026 | [Achat de matériel informatique](2026-12-21_55-2026_432228.md) | Commune urbaine de AZROU | IFRANE |
@@ -134,6 +135,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 26/IFR-EXP/2026 | [Acquisition de matériel informatique et matériel technique au profit des services administratifs , relevant de la direct](2026-12-21_26-IFR-EXP-2026_431769.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'IFRANE | IFRANE |
 | 21/12/2026 12:00 | 40/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-21_40-2026_431680.md) | Commune Rurale d'Ameur | SALE |
 | 21/12/2026 12:00 | 78/2026 | [ACHAT DE MATERIEL INFORMATIQUE POUR L HOPITAL AZZAMOURI DE KENITRA](2026-12-21_78-2026_433573.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 21/12/2026 12:00 | 49/2026/CARLSH | [Acquisition de machines à coudre industrielles destinées aux travaux de maroquinerie pour le compte de la Chambre d'Arti](2026-12-21_49-2026-CARLSH_433212.md) | Chambre de l'Artisanat de la Région Laâyoune Sakia El Hamra | LAAYOUNE |
 | 21/12/2026 12:15 | 18/DR-Marrakech/2026 | [Acquisition de matériel informatique au profit des Directions Provinciales Youssoufia - Errhamna - Kalâa des Sraghna ; r](2026-12-21_18-DR-Marrakech-2026_433418.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
 | 21/12/2026 12:30 | 63/BC/2026 | [Achat du PC Bureau et d’Imprimantes Multifonction pour le renouvellement du matériel informatique des établissements sco](2026-12-21_63-BC-2026_432735.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 13:00 | 10/2026 | [ACHAT PC PORTABLE](2026-12-21_10-2026_431837.md) | Commune rurale de OULAD ALI TOUALAA | BENSLIMANE |
@@ -182,10 +184,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | SI26-00062 | [Demande de devis pour l’achat de clé USB](2026-12-22_SI26-00062_433150.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 22/12/2026 12:00 | 01/12/FNC/2026 | [Achat de matériel technique dans le cadre de la dotation de la structure de la recherche scientifique LABO LASIME](2026-12-22_01-12-FNC-2026_432981.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | 122/2026/CHM6M | [Acquisition et installation de soudeuses à défilement au niveau de l'Hôpital Arrazi, relevant du Centre Hospitalo-Univer](2026-12-22_122-2026-CHM6M_433496.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 22/12/2026 12:00 | 58/2026 | [Achat d'un PC portable au profit du commune territoriale el ganzra a la province de khemisset](2026-12-22_58-2026_433696.md) | Commune rurale de EL GANZRA | KHEMISSET |
+| 22/12/2026 12:00 | 57/26 | [Achat de matériels informatiques](2026-12-22_57-26_433671.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 12:15 | 03/12/FNC/2026 | [Achat de matériel d'enseignement pour le compte de l’Ecole Supérieure de Technologie d’Agadir](2026-12-22_03-12-FNC-2026_433016.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 13:00 | 95/2026/CRRAR | [Achat de climatiseurs dans le cadre de projet SOIL4MED](2026-12-22_95-2026-CRRAR_433031.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 13:15 | 28/DR-Marrakech/2026 | [Achat du matériel technique au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech-Safi et d](2026-12-22_28-DR-Marrakech-2026_433603.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 22/12/2026 15:00 | 13-2026 | [Achat de matériel informatique pour les établissements scolaires et pour la Direction Provinciale de l'académie régional](2026-12-22_13-2026_433524.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
+| 22/12/2026 15:00 | CFPOZ/BJ-12/2026 | [Acquisition des équipements informatiques pour le complexe de formation professionnelle Oued Zem-Boujaad relevant de la ](2026-12-22_CFPOZ-BJ-12-2026_433701.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUED-ZEM BOUJAAD | KHOURIBGA |
 | 22/12/2026 15:15 | 23/DR-DAKHLA/2026 | [Acquisition de matériel informatique destiné à la direction régionale de l’entraide nationale de la région de DAKHLA OUE](2026-12-22_23-DR-DAKHLA-2026_433273.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | DAKHLA |
 | 22/12/2026 15:50 | 07/2026 | [Acquisition de divers matériel informatique ( 12 Micro-Ordinateur ; 02 Scanners ; 02 :Imprimantes) au profit de l'AULSH.](2026-12-22_07-2026_432229.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 22/12/2026 16:00 | 18/2026 | [Acquisition et mise en service d’un dispositif d’étiquetage et de gestion de l’inventaire physique des biens mobiliers e](2026-12-22_18-2026_431824.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, TAOURIRT |
@@ -197,6 +202,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 49/2026/BC/ORTAF | [Achat de tronçonneuses au profit des agriculteurs de la zone d’action de l’ORMVA/TF.](2026-12-23_49-2026-BC-ORTAF_433058.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 23/12/2026 10:30 | 21/2026 | [Achat Matériel informatique](2026-12-23_21-2026_433004.md) | AGENCE URBAINE DE MEKNES | MEKNES |
 | 23/12/2026 12:00 | ASI26-00061 | [Demande de devis pour l’achat de téléphone Samsung Galaxy S26](2026-12-23_ASI26-00061_433141.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 23/12/2026 15:40 | 19/DR-LAAYOUNE/2026 | [Acquisition de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la région de Laâyoun](2026-12-23_19-DR-LAAYOUNE-2026_433340.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
+| 23/12/2026 16:00 | 23/DR-LAAYOUNE/2026 | [Acquisition de matériel de coiffure destiné aux centres sociaux relevant de la Direction régionale de l’Entraide nationa](2026-12-23_23-DR-LAAYOUNE-2026_433413.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 24/12/2026 13:00 | 24/2026 | [L’acquisition du Matériel Informatique destiné à la direction régionale Souss Massa et les directions provinciales de l’](2026-12-24_24-2026_433080.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 24/12/2026 15:00 | 36/2026/AUKH | [Achat de Matériel Informatique](2026-12-24_36-2026-AUKH_432718.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |

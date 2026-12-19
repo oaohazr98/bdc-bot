@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 09:00 | 06/2026 | [TRAVAUX DE CONSTRUCTION D’UN PONT AU DOUAR OULED HMIDA](2026-12-19_06-2026_432297.md) | Commune LAAMAMRA | SAFI |
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
 | 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
@@ -35,6 +34,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 33/CTCSG/2026 | [Travaux de creusement et de remblaiement des tombes d’inhumation au cimetière Al Ghofrane, sis à Commune Mejjatia Ouled ](2026-12-21_33-CTCSG-2026_432011.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 21/12/2026 12:00 | 35/2026 | [Entretien courant de voies (Travaux de la signalisation routière horizontale à la ville d'ifrane).](2026-12-21_35-2026_433568.md) | Commune urbaine de IFRANE | IFRANE |
 | 21/12/2026 12:00 | 06/2026 | [TRAVAUX D'AMÉNAGEMENT DE TROIS ENTRES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA COMMUNE BNI TSIRISS – PROVINCE DE SIDI](2026-12-21_06-2026_433471.md) | Commune rurale de BNI TSIRISS | SIDI BENNOUR |
+| 21/12/2026 12:00 | 24/2026 | [TRAVAUX D’AMENAGEMENT DES MURS DE CLOTURE DES CIMETIERES DE LA COMMUNE AIT OUFQA PROVINCE DE TIZNIT.](2026-12-21_24-2026_433710.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 21/12/2026 12:30 | 33/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_33-2026_433162.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 21/12/2026 13:00 | 222/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-21_222-2026_430678.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
@@ -42,15 +42,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | 014/2025 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-21_014-2025_433298.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 21/12/2026 16:15 | 34/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_34-2026_433561.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 22/12/2026 09:00 | 47-2026 | [Fourniture et pose de câbles du réseau local pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_47-2026_433084.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 22/12/2026 09:30 | 35/2026/CA | [TRAVAUX D'AMENAGEMENT DU RESEAU D'ASSAINISSEMENT AU CENTRE ASSOUL, COMMUNE ASSOUL.](2026-12-22_35-2026-CA_433729.md) | Commune rurale de ASSOUL | TINGHIR |
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
 | 22/12/2026 10:00 | 29/2026 | [Travaux d’aménagement des sources d’eau aux douars au profit de la commune de Tainaste-province de Taza.  Ain Onsardabr](2026-12-22_29-2026_433264.md) | COMMUNE TAINASTE | TAZA |
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (137)
+## Clôturés (138)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 09:00 | 06/2026 | [TRAVAUX DE CONSTRUCTION D’UN PONT AU DOUAR OULED HMIDA](2026-12-19_06-2026_432297.md) | Commune LAAMAMRA | SAFI |
 | 18/12/2026 18:00 | 30/2026 | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-18_30-2026_432235.md) | Commune AKARMA | REHAMNA |
 | 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 18/12/2026 17:30 | 36/CTB/2026 | [Achat de fourniture pour matériel informatique et technique](2026-12-18_36-CTB-2026_432234.md) | Commune de EL BORJ | KHENIFRA |
@@ -150,4 +152,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 28/2026/CO/PAZ | [AMENAGEMENT PISTE MENANT AU DOUAR TABERKANTE.](2026-12-14_28-2026-CO-PAZ_428423.md) | Commune rurale de OUAOULA | AZILAL |
 | 14/12/2026 10:00 | 16/2026 | [Travaux d&#39;aménagement des ouvrages aux douars AL GHRABA ET OULED KADDOUR à laCommune Ouled Ayad, Province de Taounat](2026-12-14_16-2026_427315.md) | Commune rurale de OULAD AYYAD | TAOUNATE |
 | 14/12/2026 10:00 | 41/CTBS/2026 | [ENTRETIEN D'INSTALLATION D’ÉCLAIRAGE PUBLIC.](2026-12-14_41-CTBS-2026_429102.md) | CT BEN SMIM | IFRANE |
-| 14/12/2026 10:00 | 18/2026/INDH | [Aménagement d'un radier entre les douars El mers ou ali et Boufrah– Province d'Ifrane](2026-12-14_18-2026-INDH_428976.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |

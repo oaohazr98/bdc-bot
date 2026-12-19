@@ -2,13 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 09:00 | 349FSTM/2026 | [Achat de matières premières](2026-12-21_349FSTM-2026_431626.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 09:00 | 125/2026 | [Acquisition de matières premières](2026-12-21_125-2026_433063.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 21/12/2026 09:00 | 354FSTM/2026 | [Achat de matières premières](2026-12-21_354FSTM-2026_432574.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 21/12/2026 10:45 | 17/2026 | [Achats de matières premières au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_17-2026_433718.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 21/12/2026 11:00 | 11/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de l’Eau et de l’Environnement de la Faculté des Sciences d’El Jadi](2026-12-21_11-12-PUCD-2026_432437.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 21/12/2026 11:00 | 226/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-21_226-2026_432590.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 21/12/2026 11:00 | 71/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-21_71-FMPM-2026_432404.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
@@ -19,6 +20,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | AVBC79/ENSC/2026 | [Achat des Produits chimiques](2026-12-22_AVBC79-ENSC-2026_433284.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 22/12/2026 10:00 | 13/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de chimie organique, bioorganique et environnement de la Faculté de](2026-12-22_13-12-PUCD-2026_433662.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 22/12/2026 10:30 | OFPPT/DRBK/CFP-BM2/13/2026 | [Achat des matières d’œuvres et petits outillages pour les filières : Assistante Dentaire et Analyse Médical pour l’Insti](2026-12-22_OFPPT-DRBK-CFP-BM2-13-2026_433637.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
+| 22/12/2026 11:00 | 053/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_053-2026_433595.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 22/12/2026 11:00 | 052/2026 | [Achat de matières premières pour laboratoire dans le cadre du projet BRAINS.](2026-12-22_052-2026_433586.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 22/12/2026 12:00 | 51/2026 | [Achat de matières d’œuvre et de matières premières pour laboratoire et enseignement.](2026-12-22_51-2026_432973.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 22/12/2026 12:00 | 054/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_054-2026_433675.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |

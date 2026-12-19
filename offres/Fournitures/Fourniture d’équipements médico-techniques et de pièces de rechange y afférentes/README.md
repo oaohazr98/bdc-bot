@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 202/AE/2026 | [Acquisition d'une pompe péristaltique](2026-12-21_202-AE-2026_433131.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 21/12/2026 12:00 | 201/AE/2026 | [Acquisition d’un distributeur en tubes et bouteilles automatisé](2026-12-21_201-AE-2026_433126.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 21/12/2026 12:00 | 203/AE/2026 | [Acquisition d’une plaque chauffante 4 postes avec agitation](2026-12-21_203-AE-2026_433140.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 21/12/2026 12:00 | 16/DSHH/2026/GST-CS | [FOURNITURE DE CASSETTE DE RADIOLOGIE POUR NUMERISEUR Marque : AGFA Modèle : CR-15X AU SERVICE DE RADIOLOGIE A L HOPITAL ](2026-12-21_16-DSHH-2026-GST-CS_433720.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 21/12/2026 15:00 | 08/2026 | [Achat de matériels medico-hospitalier pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_08-2026_433086.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 15:00 | 07/2026 | [Achat de materiels medico-technique pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_07-2026_433078.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |

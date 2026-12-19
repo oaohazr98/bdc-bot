@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (80)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 27/2026 | [ETUDE TECHNIQUES RELATIF AUX TRAVAUX D'AMMENAGEMENT DES PISTES EN BICOUCHE (11.7 km) A LA COMMUNE SI HSAIEN BEN ABDERRAH](2026-12-21_27-2026_433440.md) | Commune rurale de SI HSAIEN B.ABDERRAHMAME | EL JADIDA |
 | 21/12/2026 10:00 | 12/2026 | [Suivi pilotage et coordination des travaux: 1- Marché n°04/2026 relative aux travaux d’extension du réseau d’assainissem](2026-12-21_12-2026_432964.md) | Commune rurale de S. ABDELLAH ALKHAYAT | MEKNES |
 | 21/12/2026 10:00 | 62/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS AUX C](2026-12-21_62-BC-2026_433421.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
+| 21/12/2026 10:00 | 25/2026 | [Etude technique pour la construction de deux routes communales « Taghzout reliant douar ouled Abderrahmane à l’école 18 ](2026-12-21_25-2026_433724.md) | Commune de MESTFERKI | OUJDA-ANGAD |
 | 21/12/2026 11:00 | 38/2026 | [ETUDE TECHNIQUE DES TRAVAUX D’ENTRETIEN D’UN TERRAIN DE SPORT AU DOUAR LGAADA AU PROFIT DE LA COMMUNE DAR OUM SOLTANE.](2026-12-21_38-2026_431710.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
 | 21/12/2026 11:00 | SODEP/S/32/2026 | [Vérification, actualisation et achèvement des études techniques relatives à la construction de six (06) pistes rurales, ](2026-12-21_SODEP-S-32-2026_432172.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 21/12/2026 11:00 | 44/2026/CMAC | [Etude Technique et suivi des travaux de construction des boutiques d’exposition à la commune territoriale Moulay Ali che](2026-12-21_44-2026-CMAC_431763.md) | Commune urbaine de MY ALI CHERIF | ERRACHIDIA |

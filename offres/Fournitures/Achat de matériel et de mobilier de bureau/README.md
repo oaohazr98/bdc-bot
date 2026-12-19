@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (111)
+## ⏳ En cours (113)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 09:00 | 18/FNC/2026/FSAO | [ACHAT D’UN PHOTOCOPIEUR POUR LA FACULTE](2026-12-19_18-FNC-2026-FSAO_431842.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 19/12/2026 10:00 | F46/2026 | [Achat de materiels de bureau destinés aux services administratifs relevant de la DP de Figuig à Bouarfa,](2026-12-19_F46-2026_432245.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FIGUIG | FIGUIG |
 | 19/12/2026 11:00 | 35/2026 | [Achat de photocopieur au profit de l’Administration de L’école supérieure de Technologie Khénifra.](2026-12-19_35-2026_432089.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 19/12/2026 12:00 | 208/2026 | [Achat de mobilier de bureau au profit de l'ENSA de Safi](2026-12-19_208-2026_432310.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -51,6 +50,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 55/2026 | [Achat de matériel et de mobilier de bureau au profit de la cite universitaire sais 1 Fès.](2026-12-21_55-2026_433006.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 10:00 | 24/FEGKS/2026 | [Achat de chaises de bureau au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-21_24-FEGKS-2026_433466.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 67/BC/2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DU SIEGE DE LA DIRECTION PROVINCIALE D’AGADIR IDAOUTANANE DE L’ACADEMIE REGIONALE ](2026-12-21_67-BC-2026_433247.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
+| 21/12/2026 10:00 | 53/2026 | [ACHAT DE MOBILIER ET DE FOURNITURES DE BUREAU](2026-12-21_53-2026_433320.md) | CT TIGRIGRA | IFRANE |
 | 21/12/2026 11:00 | 25/2026 | [Achat de matériel et mobilier de bureau](2026-12-21_25-2026_431965.md) | Commune rurale de TIZTOUTINE | NADOR |
 | 21/12/2026 11:00 | 24/2026 | [Achat de Matériel de bureau](2026-12-21_24-2026_432458.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 21/12/2026 11:00 | 23/2026 | ❌ [Décision d’annulation de l’avis d’achat relatif au bon de commande n° 11/2026, ayant pour objet l’acquisition de matérie](2026-12-21_23-2026_432439.md) | Commune rurale de MELAAB | ERRACHIDIA |
@@ -113,15 +113,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | SODEP/F/33/2026 | [Acquisition et livraison d'un téléviseur intelligent 4K UHD de 65 pouces, avec kit de présentation sans fil, pour la sal](2026-12-23_SODEP-F-33-2026_433261.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 23/12/2026 12:00 | 14/2026 | [Achat de Téléphones portables](2026-12-23_14-2026_432493.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 23/12/2026 15:00 | 27/2026 | [Acquisition de matériel de bureau pour la Direction régionale et les Direction provinciales de l’Entraide Nationale à la](2026-12-23_27-2026_433569.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
+| 23/12/2026 15:45 | 20/DR-LAAYOUNE/2026 | [Acquisition de mobilier de bureau au profit de la Direction régionale de l’Entraide nationale de Laâyoune.](2026-12-23_20-DR-LAAYOUNE-2026_433350.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
+| 23/12/2026 15:55 | 22/DR-LAAYOUNE/2026 | [Acquisition de matériel de bureau au profit de la Direction régionale de l’Entraide nationale à Laâyoune.](2026-12-23_22-DR-LAAYOUNE-2026_433359.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 24/12/2026 12:00 | 23/2026 | [Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide N](2026-12-24_23-2026_433047.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 24/12/2026 12:00 | 49/2026/OR/OZ/BC | [Achat de matériel et mobilier de bureau.](2026-12-24_49-2026-OR-OZ-BC_432980.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 24/12/2026 14:00 | 25/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-24_25-2026_433197.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (440)
+## Clôturés (441)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 09:00 | 18/FNC/2026/FSAO | [ACHAT D’UN PHOTOCOPIEUR POUR LA FACULTE](2026-12-19_18-FNC-2026-FSAO_431842.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 18/12/2026 21:00 | 62/2026/FSTBM | [Achat de réfrigérateurs de bureaux pour la Faculté des Sciences et Techniques Béni Mellal](2026-12-18_62-2026-FSTBM_424392.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 18/12/2026 16:30 | 89/2026/AREF-BK | [Acquisition de matériel de bureau au profit de l’Académie Régionale d’Éducation et de Formation Béni Mellal-Khénifra](2026-12-18_89-2026-AREF-BK_432125.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
 | 18/12/2026 16:15 | 11/2026 | [Achat de matériel et mobilier de bureaux pour la Direction Régionale de l’Environnement de la Région Béni Mellal-Khénifr](2026-12-18_11-2026_432184.md) | DIRECTION REGIONALE DE L'ENVIRONNEMENT DE LA REGION BENI MELLAL KHENIFRA | BENI MELLAL |
@@ -221,4 +224,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | DPETL46/FES/2026 | [ACHAT DE MATERIEL ET DE MOBILIER DE BUREAU POUR LA DPETL DE FES.](2026-12-16_DPETL46-FES-2026_430518.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES | FES |
 | 16/12/2026 16:00 | 34/2026 | [Achat de matériel de bureau au profit des établissements relevant de la direction provinciale de la jeunesse de la cultu](2026-12-16_34-2026_430512.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS BERRECHID | BERRECHID |
 | 16/12/2026 16:00 | BC/58/KE/2026 | [MOBILIER DE BUREAU POUR LES SERVICES RELEVANT DE LA DIRECTION PROVINCIALE DE L’EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTI](2026-12-16_BC-58-KE-2026_430366.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 16/12/2026 15:30 | 12/2026 | [ACHAT DE SALON DE BUREAU POUR LA DIRECTION PROVINCIALE DE JERADA.](2026-12-16_12-2026_430460.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |

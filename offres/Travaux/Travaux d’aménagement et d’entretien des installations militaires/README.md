@@ -2,10 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 230/2026 | [Fournitures et pose des panels LED pour les locaux pédagogiques de la FSTT.](2026-12-21_230-2026_433649.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 22/12/2026 11:00 | 24/2025 | [TRAVAUX D'AMENAGEMENTET DE REHABILITATION DES BATIMENTS ADMINISTRATIFS : BATIMENTS RELEVANT DES SERVICE DES FORCES AUXIL](2026-12-22_24-2025_433375.md) | PREFECTURE de SALE | SALE |
 
 ## Clôturés (1)

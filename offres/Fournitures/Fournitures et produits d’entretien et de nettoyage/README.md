@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 61/2026 | [Achat de matières et fournitures d’hygiène et de santé pour les lycées qualifiant relevant de la direction provinciale d](2026-12-22_61-2026_433322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 23/12/2026 10:00 | BC55/2026/91100 | [Achat de fournitures d’entretien pour la Direction Régionale de la CNSS Rabat Salé et les agences qui lui sont rattachée](2026-12-23_BC55-2026-91100_433463.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 23/12/2026 10:00 | 50/2026/BC/ORTAF | [Fourniture des produits d’hygiène 2ème Partie.](2026-12-23_50-2026-BC-ORTAF_433074.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
+| 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 
 ## Clôturés (185)
 

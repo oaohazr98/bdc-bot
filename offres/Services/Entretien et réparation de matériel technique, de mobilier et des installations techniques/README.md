@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,7 +22,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 30/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-21_30-2026-BC-AUAH_432485.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 21/12/2026 10:00 | 111/FSSM/2026 | [Entretien et réparation du Matériel scientifique pour la faculté des sciences Semlalia Marrakech](2026-12-21_111-FSSM-2026_432935.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 21/12/2026 10:00 | 79/2026 | [RÉPARATION DES GROUPES ÉLECTROGÈNES DE L’HÔPITAL AZZAMOURI DE KENITRA](2026-12-21_79-2026_433597.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 21/12/2026 10:00 | 73/2026/EDST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-21_73-2026-EDST_433388.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 21/12/2026 11:00 | 22/2026/aut | [Entretien et la maintenance de l’ascenseur installé au bâtiment du siège l’Agence Urbaine de Tanger.](2026-12-21_22-2026-aut_432597.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
+| 21/12/2026 11:15 | 18/2026 | [Entretien et réparation du matériel informatique, de logiciel, de climatisation et de matériel audiovisuel au profit de ](2026-12-21_18-2026_433721.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 21/12/2026 12:00 | 37/E/2026 | [Entretien curatif, fourniture des pièces de rechange d’origine constructeur ou équivalent et matières consommables pour ](2026-12-21_37-E-2026_432451.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 21/12/2026 12:00 | 118/2026 | [Entretien des postes transformateurs et groupe électrogène de la Cité universitaire d’Agadir et de son annexe.](2026-12-21_118-2026_433300.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 12:00 | 95/2026/PSSAGADIR | [la maintenance des installations d’électricité et de plomberie et de menuiserie avec mise à disposition d’un technicien ](2026-12-21_95-2026-PSSAGADIR_433142.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |

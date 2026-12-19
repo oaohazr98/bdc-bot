@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (77)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 22:30 | 35/2026 | [Frais de restauration à l'occasion des événements organisés par le conseil communal , pour les invités et membres du con](2026-12-18_35-2026_432270.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 19/12/2026 12:00 | FEG89/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat](2026-12-19_FEG89-2026_430027.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 19/12/2026 12:00 | 196/HB/FSK/2026 | [Hébergement pour organisation du séminaire dans le cadre du Projet PRIMA/MEDGOAT : 01PR/2024 (Pr. Youssef Aboussaleh)](2026-12-19_196-HB-FSK-2026_432468.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 19/12/2026 12:00 | consultation113/2026 | [TABLES DEJEUNERS ET PAUSES CAFE](2026-12-19_consultation113-2026_432432.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
@@ -76,6 +75,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 16:00 | 11/2026 | [Prestation de restauration au profit Du personnel chargé de la surveillance d’examen d’aptitude professionnelle au sein ](2026-12-21_11-2026_433414.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
+| 22/12/2026 12:00 | 25/2026 | [FRAIS DE RECEPTION (pause-cafe) au profit de la commune d’Aghbalou n’kerdous tinjdad Errachidia .](2026-12-22_25-2026_433640.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
+| 22/12/2026 12:00 | 24/2026 | [FRAIS D'HEBERGEMENT ET DE RESTAURATION AU PROFIT DE LA CT AGHBALOU N'KERDOUS](2026-12-22_24-2026_433628.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
 | 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 12:00 | 39/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_39-2026_432663.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 12:00 | 42/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_42-2026_432902.md) | COMMUNE MAJJATE | MEKNES |
@@ -84,10 +85,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (318)
+## Clôturés (319)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 18/12/2026 22:30 | 35/2026 | [Frais de restauration à l'occasion des événements organisés par le conseil communal , pour les invités et membres du con](2026-12-18_35-2026_432270.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 18/12/2026 21:00 | BC-114/2026 | [Frais d’hébergement au profit du personnel, des professeurs, des invités, des participants aux séminaires, colloques , e](2026-12-18_BC-114-2026_432266.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 18/12/2026 21:00 | BC-113/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-18_BC-113-2026_432264.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 18/12/2026 18:30 | 17/TOUB/2026 | [Prestations d'hébergement, de réception et de restauration dans le cadre de la contribution de la commune à la caravane ](2026-12-18_17-TOUB-2026_432247.md) | C.T. de TOUBKAL | TAROUDANNT |
@@ -187,4 +189,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | 60/2026/HZ | [Frais de réception pour les cérémonies d'inaugurations des grands projets pour le compte de la DPETL d'Al Haouz](2026-12-16_60-2026-HZ_430111.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
 | 16/12/2026 13:00 | 40/2026 | [Prestation de restauration au Profit des membres de jury dans le cadre de recrutement d’un poste de Maître de Conférence](2026-12-16_40-2026_430100.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 16/12/2026 13:00 | 052/2026 | [Prestations de restauration pour différentes manifestations scientifiques organisées par les laboratoires de recherche d](2026-12-16_052-2026_430097.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 16/12/2026 13:00 | 051/2026 | [Prestations de restauration pour différentes manifestations organisées au profit des départements de la faculté des lett](2026-12-16_051-2026_430089.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,7 +13,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 34/26 | [Fourniture, pose et mise en service d'un kit de transfert neuf pour l'Imprimante Xerox laser réseau multifonction A3 cou](2026-12-21_34-26_432396.md) | AGENCE URBAINE DE FES | FES |
 | 21/12/2026 10:00 | 37/2026 | [Entretien et réparation du matériel informatique .](2026-12-21_37-2026_433157.md) | Commune rurale de BEN KHLIL | TAN-TAN |
 | 21/12/2026 10:00 | 20/2026 | [Entretien et réparation courant de matériel informatique de la commune Sidi Mhamed Akhdim](2026-12-21_20-2026_433028.md) | Commune rurale de SIDI M'HAMED AKDIM | EL JADIDA |
+| 21/12/2026 10:30 | 37/2026/DRANEF-CS | [Prestation d’entretien et réparation du matériel informatique et mises à jour des logiciels pour le compte de la Directi](2026-12-21_37-2026-DRANEF-CS_433456.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA, EL JADIDA, BENSLIMANE, SETTAT |
 | 21/12/2026 11:00 | 25/2026 | [Prestations d’entretien, de maintenance et de réparation du matériel informatique de la Commune](2026-12-21_25-2026_432481.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 21/12/2026 12:00 | 34/2026/Y | [Entretien et renouvellement des équipements du Réseau Local d’internet au siège de la Direction Provinciale de l'éducati](2026-12-21_34-2026-Y_433692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
 | 21/12/2026 13:00 | 91/2026/CRRAR | [Entretien et réparation du matériel informatique du Centre Régional de la Recherche Agronomique de Rabat, dans le cadre ](2026-12-21_91-2026-CRRAR_432510.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 13:00 | 25/BP/2026 | [Maintenance et réparation de matériels informatique au profit du Conseil Provincial de Tétouan](2026-12-21_25-BP-2026_433372.md) | Province de TETOUAN | TETOUAN |
 | 22/12/2026 09:00 | 51/2026 | [Service de maintenance et de réparation du matériel informatique et des systèmes d’information](2026-12-22_51-2026_433291.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |

@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 56F/2026 | [Fourniture et pose d’une installation solaire photovoltaïque hybride pour le grand bâtiment administratif de la Faculté ](2026-12-21_56F-2026_433053.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 21/12/2026 14:00 | 23/2026 | [POSE DE PETIT MATÉRIEL DE SIGNALISATION ET DE POTEAUX DE FEUX TRICOLORES.](2026-12-21_23-2026_433341.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 21/12/2026 14:00 | 38/2026/DRANEF-CS | [Travaux de fourniture et d’installations de Ventilo-Convecteurs Type Plafonnier Gainable pour l’aménagement du système i](2026-12-21_38-2026-DRANEF-CS_433464.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA |
 | 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 22/12/2026 09:00 | 76/2026 | [Travaux d’installation des climatiseurs au profit de la faculté de médecine et de pharmacie de Béni Mellal.](2026-12-22_76-2026_433445.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 22/2026 | [ACHAT DE FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE A LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI REGION DE MA](2026-12-22_22-2026_433023.md) | Commune AYIR | SAFI |
 | 22/12/2026 10:00 | AV-47-ESTS-2026 | [Achat de fournitures informatiques.](2026-12-22_AV-47-ESTS-2026_432531.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 22/12/2026 11:00 | 37/2026 | [Achat de fourniture informatique et de logiciels au profit de l'école supérieure de Technologie Khénifra.](2026-12-22_37-2026_433190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 22/12/2026 12:00 | 56/26 | [Achat de fournitures informatiques](2026-12-22_56-26_433665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 
 ## Clôturés (79)

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:20 | 09/2026/CTBM | [LOCATION DE CAMIONS ET D’ENGINS POUR L’AMENAGEMENT D’UNE PISTE RELIANT DOUAR TRIFA A LA ROCADE MEDITERRANNEEENE SUR LE T](2026-12-21_09-2026-CTBM_432416.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
 | 22/12/2026 11:00 | 15/2026 | [Location des engins pour aménagement des pistes au territoire de la commune Moulay Aissa Ben Driss .](2026-12-22_15-2026_432854.md) | Commune rurale de MY AISSA BEN DRISS | AZILAL |
 | 22/12/2026 12:00 | 39/2026 | [Location de matériels de transport et engins pour le compte de la commune de Meknès](2026-12-22_39-2026_433436.md) | Commune urbaine de MEKNES | MEKNES |
+| 24/12/2026 08:30 | 31/2026 | [: Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-24_31-2026_433726.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 
 ## Clôturés (45)
 

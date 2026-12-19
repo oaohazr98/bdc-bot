@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 18/12/2026 23:20 | 05/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-18_05-2026_431576.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
-| 19/12/2026 09:00 | 12-12-2026-FNC | [Prestations d'impression des feuilles d'examens au format A3 sur papier 80g](2026-12-19_12-12-2026-FNC_432284.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 19/12/2026 12:00 | 31/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-19_31-12-FNC-2026_432350.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 12:00 | 166/2026/FSJES/UMI | [PRESTATION D’IMPRESSION DES FEUILLES et ENVELOPPES DES EXAMENS DE LA SESSION DU PRINTEMPS (ORDINAIRE et RATTRAPAGE 2026-](2026-12-19_166-2026-FSJES-UMI_432333.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 19/12/2026 12:30 | 31.FLAM.2026 | [Prestations d'impressions au profit de la Faculté de Langue Arabe Marrakech ( Impression de feuilles d'examens)](2026-12-19_31-FLAM-2026_432090.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
@@ -55,10 +53,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (165)
+## Clôturés (167)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 09:00 | 12-12-2026-FNC | [Prestations d'impression des feuilles d'examens au format A3 sur papier 80g](2026-12-19_12-12-2026-FNC_432284.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 18/12/2026 23:20 | 05/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-18_05-2026_431576.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 18/12/2026 18:00 | 11/HB/2026/IMSK | [PRESTATION D'IMPRESSION](2026-12-18_11-HB-2026-IMSK_432224.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
 | 18/12/2026 17:30 | 85/FLSHM-MOH/2026 | [Impression de 3 ouvrages](2026-12-18_85-FLSHM-MOH-2026_431856.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 18/12/2026 17:00 | 190/FONC/2026/UIT | [Impression au profit du centre de vie étudiante de l’Université Ibn Tofail de Kenitra.](2026-12-18_190-FONC-2026-UIT_432191.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
@@ -157,5 +157,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 09/2026 | [IMPRESSION DES RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-14_09-2026_425901.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
 | 14/12/2026 11:00 | 24/2026 | [Preparation et impression de cartes de visites pour l Ecole des Sciences de l Information.](2026-12-14_24-2026_427982.md) | ECOLE DES SCIENCES DE L'INFORMATION (ESI) | RABAT |
 | 14/12/2026 11:00 | 92/2026/BG | [Conception, Impression, confection, livraison et pose de panneaux d’identification du cercle Jamaa El Fna et Annexe admi](2026-12-14_92-2026-BG_428994.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |
-| 14/12/2026 10:30 | 54/2026 | [PRESTATION DE CONCEPTION ET D'IMPRESSION AU PROFIT DE LA CARAVANE COMMUNAUTAIRE DE SOUTIEN DE LA SCOLARISATION « DE L’EN](2026-12-14_54-2026_427433.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
-| 14/12/2026 10:10 | 37/2026 | [Impression de banderoles pour la célébration des fêtes nationales au profit de la Direction Provinciale de l’Équipement,](2026-12-14_37-2026_426659.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
