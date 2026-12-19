@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 13:30 | 135/2026 | [Fourniture et Acquisition d’un tapis rouge événementiel pour la Cérémonie de l’Excellence FSJESAC 2026](2026-12-19_135-2026_432511.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 19/12/2026 15:00 | 47FCN2026 | [Achat d’article de sport pour l'EST Dakhla.](2026-12-19_47FCN2026_432630.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 19/12/2026 18:00 | 35/2026 | [Achat d’articles de sport pour les étudiants](2026-12-19_35-2026_432695.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 19/12/2026 19:10 | 28/2026 | [Achat de couverture](2026-12-19_28-2026_432865.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
@@ -40,10 +39,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 
-## Clôturés (153)
+## Clôturés (154)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 13:30 | 135/2026 | [Fourniture et Acquisition d’un tapis rouge événementiel pour la Cérémonie de l’Excellence FSJESAC 2026](2026-12-19_135-2026_432511.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 100/2026/GST | [Achat de réfrigérateurs et de machine à laver au profit du District Sanitaire de Ouazzane.](2026-12-19_100-2026-GST_430846.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 15:30 | 23/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_23-12-FNC-2026_432067.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 09/2026/CFPT1 | [Acquisition de petits outillages au profit de la filière commis Cuisine et Pâtisserie relevant du complexe de la formati](2026-12-18_09-2026-CFPT1_431325.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
@@ -143,4 +143,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:30 | 29/2026/INAU | [achat de matériel sportif au profit de l'INAU](2026-12-14_29-2026-INAU_425113.md) | INSTITUT NATIONAL D'AMENAGEMENT ET D'URBANISME | RABAT |
 | 14/12/2026 09:30 | 12/2026 | [Achat de linge et couchage avec logo du GST casa -settat pour le CHP MOHAMED BAOUAFI relevant du district el fida mers s](2026-12-14_12-2026_427934.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 09:00 | 40/2026 | [Achat de matériels et articles de sports pour la commune](2026-12-14_40-2026_426733.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
-| 14/12/2026 09:00 | 28/2026 | [ACHAT DE MATÉRIEL DE CUISINE POUR LE CENTRE NATIONAL DE VACANCES AGLOU RELEVANT DE LA DIRECTION PROVINCIALE DE TIZNIT DU](2026-12-14_28-2026_429150.md) | DELEGUE PROVINCIAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS DE TIZNIT | MAROC, TIZNIT |

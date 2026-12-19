@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 14:15 | 41/2026 | [Achat de Réactif pour le district sanitaire Ain Chock](2026-12-19_41-2026_432654.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 17:30 | BC-262-ISSS-2026 | [Achat de réactif de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université](2026-12-19_BC-262-ISSS-2026_432505.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 17:30 | BC-263-ISSS-2026 | [Achat de réactifs de laboratoire au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Universit](2026-12-19_BC-263-ISSS-2026_432527.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 18:00 | 050/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-19_050-2026_432834.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
@@ -27,10 +26,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |
 | 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 
-## Clôturés (59)
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 14:15 | 41/2026 | [Achat de Réactif pour le district sanitaire Ain Chock](2026-12-19_41-2026_432654.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 12:00 | 30/12/FNC/2026 | [matière première pour laboratoire LBCGM](2026-12-19_30-12-FNC-2026_432318.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 21/2026/OFPPT/CMC-BMK | [Achat des produits pharmaceutiques pour la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-18_21-2026-OFPPT-CMC-BMK_431480.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 18/12/2026 14:00 | AA_BC_70_2026ACD | [ACHAT DE MATIERES ET FOURNITURES D’HYGIENE POUR LES LYCEES RELEVANTS DE LA DP DU MENFP DE JERADA](2026-12-18_AA_BC_70_2026ACD_431722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 13:30 | 1/1/INV/2026 | [Achat de mobilier de bureau pour le laboratoire LAMISNE](2026-12-19_1-1-INV-2026_432578.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 19/12/2026 15:00 | 90/FLSHM-MOH/2026 | [Achat de mobilier de bureau](2026-12-19_90-FLSHM-MOH-2026_432668.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC |
 | 19/12/2026 15:00 | 04/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_04-12-FNC-2026_432595.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 19/12/2026 15:00 | 37/DSFA/2026 | [Achat de mobilier de bureau au profit du district sanitaire FAHS-ANJRA.](2026-12-19_37-DSFA-2026_432659.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
@@ -114,15 +113,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:45 | 20/DR-LAAYOUNE/2026 | [Acquisition de mobilier de bureau au profit de la Direction régionale de l’Entraide nationale de Laâyoune.](2026-12-23_20-DR-LAAYOUNE-2026_433350.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 23/12/2026 15:55 | 22/DR-LAAYOUNE/2026 | [Acquisition de matériel de bureau au profit de la Direction régionale de l’Entraide nationale à Laâyoune.](2026-12-23_22-DR-LAAYOUNE-2026_433359.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 24/12/2026 10:00 | BC90/2026 | [L’achat de divers mobiliers de bureau pour la direction régionale CNSS Guelmim Oued Noun](2026-12-24_BC90-2026_433762.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
+| 24/12/2026 10:00 | consultation117/2026 | [ACHAT DE PHOTOCOPIEURS](2026-12-24_consultation117-2026_433784.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 24/12/2026 12:00 | 23/2026 | [Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide N](2026-12-24_23-2026_433047.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 24/12/2026 12:00 | 49/2026/OR/OZ/BC | [Achat de matériel et mobilier de bureau.](2026-12-24_49-2026-OR-OZ-BC_432980.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
 | 24/12/2026 14:00 | 25/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-24_25-2026_433197.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (446)
+## Clôturés (447)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 13:30 | 1/1/INV/2026 | [Achat de mobilier de bureau pour le laboratoire LAMISNE](2026-12-19_1-1-INV-2026_432578.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 19/12/2026 12:30 | 24/2026 | [ACHAT DES COFFRES-FORTS BLINDÉS](2026-12-19_24-2026_432447.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
 | 19/12/2026 12:00 | 208/2026 | [Achat de mobilier de bureau au profit de l'ENSA de Safi](2026-12-19_208-2026_432310.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 19/12/2026 12:00 | 209/2026 | [Achat de mobilier de bureau au profit l'ENSA Safi](2026-12-19_209-2026_432325.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -222,4 +223,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:00 | 57/2026 | [ACHAT DE PHOTOCOPIEUR MULTIFONCTION](2026-12-16_57-2026_430609.md) | DIRECTEUR DE L'ECOLE D'AGRICULTURE TEMARA | SKHIRATE-TEMARA |
 | 16/12/2026 17:00 | 13/2026 | [ACHAT DE MOBILIER DE BUREAU DESTINE AUX MAISONS DES JEUNES (NAHDA) RELEVANT DE LA DIRECTION PROVINCIALE DU MINISTERE DEL](2026-12-16_13-2026_430617.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
 | 16/12/2026 16:30 | 83/2026 | [Achat de matériels et mobiliers de bureaux pour le compte de la direction Provinciale de l’Equipement du Transport et de](2026-12-16_83-2026_430637.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 16/12/2026 16:30 | 28/2026 | [Acquisition De Matériel Et Mobilier De Bureau.](2026-12-16_28-2026_430623.md) | Commune de LEHRI | KHENIFRA |

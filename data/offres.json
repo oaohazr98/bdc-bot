@@ -868731,5 +868731,1044 @@
   "pieces": [],
   "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-23_67-ESTC-2026_424060.md",
   "ajoute_le": "19/12/2026 13:28"
+ },
+ "433784": {
+  "id": 433784,
+  "ref": "consultation117/2026",
+  "objet": "ACHAT DE PHOTOCOPIEURS",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES",
+  "lieu": "MEKNES",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "19/12/2026 12:54",
+  "date_limite": "24/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433784",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "photocopieur numérique multifonction professionnel KONICA MINOLTA BIZHUB 450I ou équivalent",
+    "specs": "• Type : photocopieur numérique multifonction professionnel. • Technologie : impression laser électrophotographique. • Impression : noir et blanc exclusivement. • Fonctionnalités : photocopie, impression et numérisation. • Format maximal de papier : A3. • Format minimal : A5 ou équivalent. • Vitesse d'impression : minimum 45 pages par minute au format A4. • Résolution d'impression : minimum 1 200 × 1 200 dpi ou équivalent. • Impression recto verso : automatique. • Écran de commande : tactile et intuitif. • Mémoire vive : 8 Go minimum. • Stockage interne : SSD ou disque dur de 256 Go minimum. • Connectivité : USB et Ethernet. • Compatibilité avec les systèmes informatiques courants. • Langages d'impression : PCL et PostScript ou équivalents.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "VOIR \"CONDITIONS PARTICULIERES\" (EN PIECES JOINTES)"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "conditions particulères.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433784/57941839"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-24_consultation117-2026_433784.md",
+  "ajoute_le": "19/12/2026 14:16"
+ },
+ "433782": {
+  "id": 433782,
+  "ref": "84/BC/ENSAF/2026",
+  "objet": "Achat de matériel informatique au profit des laboratoires de l'ENSAF.",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES",
+  "lieu": "MAROC, FES",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "19/12/2026 12:39",
+  "date_limite": "22/12/2026 10:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433782",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ordinateur Gamer",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#2",
+    "designation": "Point d'accès Wifi",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#3",
+    "designation": "Imprimante Multifonction monochrome Laser type 1",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#4",
+    "designation": "Imprimante Jet d’encre Couleur",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#5",
+    "designation": "Imprimante Monochrome Laser",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#6",
+    "designation": "Imprimante Multifonction Laser Couleur",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#7",
+    "designation": "Tablette type 1",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#8",
+    "designation": "Tablette type 2",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#9",
+    "designation": "Ordinateur portable type 1",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#10",
+    "designation": "Ordinateur portable type 2",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#11",
+    "designation": "Ordinateur portable type 3",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#12",
+    "designation": "Imprimante Laser Monochrome type 2",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#13",
+    "designation": "Tablette type 3",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   },
+   {
+    "num": "#14",
+    "designation": "Disque dur externe SSD 1 To",
+    "specs": "Voir caractéristiques techniques dans les termes de références ci-joints",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation et caution exigée avec attestation de garantie d'un an."
+   }
+  ],
+  "conditions": [
+   "1) Caution : Le dépôt de la caution du montant de 4.000,00 dh (Quatre milles dirhams).",
+   "finances.ensa@usmba.ac.ma, e t ce avant la date limite d’ouverture des plis, A DEFAUT DE MANQUE DE CES PIECES LE FOURNISSEUR SERA AUTOMATIQUEMENT ECARTE.",
+   "N.B : Toute documentation jugée non conforme entrainera l’écartement de l’offre.",
+   "comme un seuil minimal exigé.",
+   "Connectivité Norme Wifi : Wifi 7 Bluetooth : 5.4 Connectiques USB 3.2 Gen 1 : 6 USB 3.2 Gen 2 : 3 USB 3.2 Gen 2 (type C) : 1 HDMI : 1 Display port : 3 Prise casque : 1 Ethernet (RJ45) : 1",
+   "Vitesse d'impression noir: 20 pages par minute (norme ISO) Qualité d'impression noire: Jusqu'à 600 x 600 ppp Volume de pages mensuel recommandé: 100 à 1000 Fonctionne avec: 1 (noir)",
+   "Vitesse d'impression noir : 25 pages par minute (norme ISO) Vitesse d'impression couleur : 26 pages par minute (norme ISO) Qualité d'impression noire : Jusqu'à 600 x 600 ppp Qualité d'impression couleur : Jusqu'à 600 x 600 ppp",
+   "Luminosité : typique ~500 nits, pic ~600 nits en mode HBM. Certification TÜV Rheinland (réduction lumière bleue, anti-flicker).",
+   "PC portable de marque mondialement reconnue Processeur :",
+   "Modèle : NVIDIA RTX™Ada 12GB GDDR6 ou supérieur (idéal pour les tâches graphiques exigeantes comme le montage vidéo ou les jeux) 6 Mémoire vive (RAM) :",
+   "Vitesse d'impression noir : 38 pages par minute (norme ISO) Qualité d'impression noire: 1200 x 1200 ppp Volume de pages mensuel recommandé : 750 à 4 000 Impression recto/verso: Automatique (par défaut)",
+   "Certifications : CE, BSMI, KC, VCCI, C-Tick, FCC, IC, UL, TÜV, CB, EAC, UKCA, BIS ▪ Conformité RoHS : conforme Avis d’achat sur bon de commande n°",
+   "suivante : finances.ensa@usmba.ac.ma, e t ce avant la date limite d’ouverture des plis, A DEFAUT DE MANQUE DE CES PIECES LE FOURNISSEUR SERA AUTOMATIQUEMENT ECARTE.",
+   "Lieu d’exécution : l’Ecole Nationale des Sciences Appliquées - Fès.",
+   "Délai de livraison : 15 jours à compter de la date de notification du bon de commande.",
+   "Date et heure limites de réception des devis des concurrents :",
+   "Les plis des concurrents doivent être déposés par voie électronique sur le portail des marchés publics, accessible à l’adresse www.marchespublics.gov.ma Fait à Fès, le /12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC_84-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433782/57941472"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-22_84-BC-ENSAF-2026_433782.md",
+  "ajoute_le": "19/12/2026 14:16"
+ },
+ "433780": {
+  "id": 433780,
+  "ref": "08MO/2026",
+  "objet": "Achat de Matière d’Œuvre et Petit Outillage « ELECTRICITE» nécessaires pour la formation des établissements relevant du Complexe de Formation Professionnelle Tiznit-Tafraout de l’OFPPT Souss Massa.",
+  "acheteur": "OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT",
+  "lieu": "TIZNIT",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "19/12/2026 13:06",
+  "date_limite": "21/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433780",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Contacteur de puissance tétrapolaire",
+    "specs": "4 pôles principaux, Bobine de commande 220V AC. Fourni avec 1 contact auxiliaire normalement ouvert et 1 normalement fermé",
+    "Unité de mesure": "UN",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Sélecteur à clé pour montage sur pupitre",
+    "specs": "2 positions fixes 0 et I, clé retirable en position 0, 1 contact normalement ouvert Fourni avec clé et dispositif de fixation",
+    "Unité de mesure": "UN",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Disjoncteur magnétothermique 3P+N, 25 A",
+    "specs": "Coupure simultanée des quatre pôles. Neutre coupé seul. Tension d’emploi 500V AC",
+    "Unité de mesure": "UN",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Moteur seul pour pompe immergée",
+    "specs": "1,5 kW (environ 2 HP), alimentation triphasée 380 V",
+    "Unité de mesure": "UN",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Prise de courant modulaire",
+    "specs": "Pour tableau électrique, 2 pôles + terre, 16 A, 250 V AC, montage sur rail DIN",
+    "Unité de mesure": "UN",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Voyant lumineux de signalisation à fils de raccordement",
+    "specs": "Pour montage en façade, plage de fonctionnement incluant 220 V AC",
+    "Unité de mesure": "UN",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Voyant lumineux de signalisation à fils de raccordement",
+    "specs": "Pour montage en façade, 24 V AC",
+    "Unité de mesure": "UN",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Câble coaxial vidéo de 75 Ω pour caméras de vidéosurveillance",
+    "specs": "Avec blindage, avec conducteurs d’alimentation intégrés",
+    "Unité de mesure": "ML",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Conduit électrique annelé flexible orange",
+    "specs": "Résistant aux UV, de diamètre extérieur nominal 25 mm",
+    "Unité de mesure": "ML",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Conduit électrique annelé flexible orange",
+    "specs": "Résistant aux UV, de diamètre extérieur nominal 20 mm",
+    "Unité de mesure": "ML",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "OFPPT Office de la FormationProfessionnelle La Voie de TAvenir et de la Promotion du Travail Tiznit,le 19/12/2026 Royaume du Maroc",
+   "necessaires pour la formation des établissements relevant du Complexe de Formation Professionnelle Tiznit-Tafraout de l'OFPPT Souss Massa.",
+   "No DESIGNATION CARACTERISTIQUEET UNITE DE QUANTITE GARANTIES SPECIFICATIONS MESURE EXIGEES 4polesprincipaux,Bobine decommande 1 Contacteur de puissance tetrapolaire 220VAC.Fourniavec1contactauxiliaire UN 60",
+   "e-mail:ista.tiznit@gmail.com de Formation -Tiznit- Tafr?",
+   "Lieu d'execution :",
+   "Delai d'execution ou date de livraison de la prestation : Le delai d'execution des prestations relatives au bon de commande est fixe a Cinq (O5 jours), court a compter de la date de remise du bon de commande.",
+   "Date et heure limite de reception des devis des concurrents : 21/12/2026 a 15H00.",
+   "Les plis des concurrents sont deposes par voie electronique dans le portail des marches publics accessible a l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d’achat sur bons de commande N°08MO-206 - ELECTRICITE.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433780/57942080"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-21_08MO-2026_433780.md",
+  "ajoute_le": "19/12/2026 14:17"
+ },
+ "433779": {
+  "id": 433779,
+  "ref": "55/2026",
+  "objet": "Achat de fournitures informatiques au profit de l’Ecole Normale Supérieure de Fès.",
+  "acheteur": "ECOLE NORMALE SUPERIEURE DE FES",
+  "lieu": "MAROC, FES",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et pièces de rechange pour matériel technique et informatique",
+  "mise_en_ligne": "19/12/2026 12:39",
+  "date_limite": "21/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433779",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Toner HP COMPATIBLE CERTIFIE 285A avec puce",
+    "specs": "Toner HP COMPATIBLE CERTIFIE 285A avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Toner HP COMPATIBLE CERTIFIE 230A avec puce",
+    "specs": "Toner HP COMPATIBLE CERTIFIE 230A avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Toner HP COMPATIBLE CERTIFIE 256A avec puce",
+    "specs": "Toner HP COMPATIBLE CERTIFIE 256A avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Toner HP COMPATIBLE CERTIFIE 1331A avec puce",
+    "specs": "Toner HP COMPATIBLE CERTIFIE 1331A avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Toner HP COMPATIBLE CERTIFIE 136A avec puce",
+    "specs": "Toner HP COMPATIBLE CERTIFIE 136A avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Toner CANON COMPATIBLE 054 noir avec puce",
+    "specs": "Toner CANON COMPATIBLE 054 noir avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Toner CANON COMPATIBLE 054 BLEU avec puce",
+    "specs": "Toner CANON COMPATIBLE 054 BLEU avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Toner CANON COMPATIBLE 054 ROSE avec puce",
+    "specs": "Toner CANON COMPATIBLE 054 ROSE avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Toner CANON COMPATIBLE 054 JAUNE avec puce",
+    "specs": "Toner CANON COMPATIBLE 054 JAUNE avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Toner HP COMPATIBLE 201A NOIR avec puce",
+    "specs": "Toner HP COMPATIBLE 201A NOIR avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Toner HP COMPATIBLE 201A BLEU avec puce",
+    "specs": "Toner HP COMPATIBLE 201A BLEU avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Toner HP COMPATIBLE 201A ROSE avec puce",
+    "specs": "Toner HP COMPATIBLE 201A ROSE avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Toner HP COMPATIBLE 201A JAUNE avec puce",
+    "specs": "Toner HP COMPATIBLE 201A JAUNE avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Toner HP COMPATIBLE 207A NOIR avec puce",
+    "specs": "Toner HP COMPATIBLE 207A NOIR avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Toner HP COMPATIBLE 207A BLEU avec puce",
+    "specs": "Toner HP COMPATIBLE 207A BLEU avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Toner HP COMPATIBLE 207A ROSE avec puce",
+    "specs": "Toner HP COMPATIBLE 207A ROSE avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Toner HP COMPATIBLE 207A JAUNE avec puce",
+    "specs": "Toner HP COMPATIBLE 207A JAUNE avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Toner HP COMPATIBLE 259A NOIR avec puce",
+    "specs": "Toner HP COMPATIBLE 259A NOIR avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Toner CANON COMPATIBLE 725 noir avec puce",
+    "specs": "Toner CANON COMPATIBLE 725 noir avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Toner canon compatible CEXV 32 avec puce",
+    "specs": "Toner canon compatible CEXV 32 avec puce",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Toner HP 93A -CZ192A ORIGINAL",
+    "specs": "Toner HP 93A -CZ192A ORIGINAL Livré avec attestation d’originalité contient N° de Série (Disway ou Disty)",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Ruban couleurs YMCKO EVOLIS",
+    "specs": "Original pour imprimantes ZENIUS 300 faces Livré avec attestation d’originalité D’un distributeur agrée evolis",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "JEU 4 Toner laser Kyocera TK-8115 original certifié",
+    "specs": "Pack de 4 toners originaux pour imprimante ECOSYS M8130cidn Livré avec attestation d’originalité D’un distributeur agrée Kyocera",
+    "Unité de mesure": "Pack",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "TONER XEROX ALTALINK B8200",
+    "specs": "GRANDE CAPACITE ORIGINAL Livré avec attestation d’originalité D’un distributeur agrée Xerox",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Toner laser Kyocera TK-6115 original certifié",
+    "specs": "Toner laser Kyocera TK-6115 original certifié Livré avec attestation d’originalité D’un distributeur agrée Kyocera",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Konica Minolta TN-221K",
+    "specs": "Original Black Toner Cartridge livré avec attestation d’originalité D’un distributeur agrée Konica Minolta",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Konica Minolta TN-221C",
+    "specs": "Original Cyan Toner Cartridge Livré avec attestation d’originalité D’un distributeur agrée Konica Minolta",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Konica Minolta TN-221M",
+    "specs": "Original Magenta Toner Cartridge Livré avec attestation d’originalité D’un distributeur agrée Konica Minolta",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Konica Minolta TN-221Y",
+    "specs": "Original Yellow Toner Cartridge livré avec attestation d’originalité D’un distributeur agrée Konica Minolta",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "21 attestation d'originalite contient N° de Serie U 10 (Diswayou Disty) RubancouleursYMCKOEVOLIS OriginalpourimprimantesZENiUS300 22 facesLivreavecattestationd'originalite U 10",
+   "24 TONERXEROXALTALINKB8200 attestationd'originaliteD'undistributeur U 10 agreeXerox TonerlaserKyoceraTK-6115 TonerlaserKyoceraTK-6115originalcertifie 25 original certifie Livreavecattestationd'originaliteD'un U 10",
+   "26 Konica MinoltaTN-221K attestationd'originaliteD'undistributeur U 10 agreeKonica Minolta Original CyanTonerCartridgeLivreavec 27 KonicaMinoltaTN-221C attestationd'originaliteD'undistributeur U 10",
+   "28 Konica MinoltaTN-221M attestationd'originaliteD'undistributeur U 10 agreeKonicaMinolta OriginalYellowTonerCartridgelivreavec 29 KonicaMinolta TN-221Y attestationd'originaliteD'undistributeur U 10",
+   "Lieu d'execution : L'Ecole Normale Superieure de Fes."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT BC 55-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433779/57941359"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures et pièces de rechange pour matériel technique et informatique/2026-12-21_55-2026_433779.md",
+  "ajoute_le": "19/12/2026 14:20"
+ },
+ "433778": {
+  "id": 433778,
+  "ref": "44/2026",
+  "objet": "Achat de fournitures et accessoires électriques",
+  "acheteur": "DELEGATION DES PECHES MARITIMES DE SAFI",
+  "lieu": "MAROC, SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "19/12/2026 12:31",
+  "date_limite": "21/12/2026 12:39",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433778",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture de Projecteur portatif LED rechargeable",
+    "specs": "Minimum 1000 lumens, résistance minimum IP67.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture de panel led 60x60 de puissance supérieure a 40w pour le remplacement des plafonniers a tube fluorescent 60x60 y/c reprise de la peinture au plafond et toute sujétion nécessaire.",
+    "specs": "Fourniture de Lampe type panel LED encastré",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delaid'executiondelaprestation10joursacompterdulendemaindeladatedelanotificationdubondecommande."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis n 44-2026_0001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433778/57941257"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-21_44-2026_433778.md",
+  "ajoute_le": "19/12/2026 14:20"
+ },
+ "433770": {
+  "id": 433770,
+  "ref": "252/2026",
+  "objet": "ACHAT DES ORDINATEURS DE BUREAU ( I5-14500 ) AVEC ÉCRAN 22 POUCE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN",
+  "acheteur": "DISTRICT SANITAIRE CHEFCHAOUEN",
+  "lieu": "CHEFCHAOUEN",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "19/12/2026 11:43",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433770",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ordinateur de bureau avec écran 22 pouce",
+    "specs": "Processeur : Intel Core de 13ᵉ génération ou génération ultérieure, comportant au minimum 14 cœurs et 20 threads ; Mémoire vive : 16 Go ou plus de mémoire DDR5 minimum, extensible à au moins 64 Go ; Stockage : SSD M.2 NVMe 512 Go minimum, interface PCIe Gen4 ou supérieure ; Alimentation : Bloc d'alimentation adapté à la configuration proposée, garantissant une alimentation stable et conforme aux spécifications du constructeur, avec un rendement minimal de 85 % lorsque cette caractéristique est documentée par le constructeur Audio : Haute définition (HD) ; Réseau sans fil : Wi-Fi 6 (802.11ax) ou supérieur, avec prise en charge des réseaux double bande, et Bluetooth 5.0 ou supérieur ; Connectique USB : au minimum 7 ports USB au total, comprenant au moins un port USB Type-C. Ports en façade : au minimum 3 ports USB, ainsi qu’une prise audio combinée casque/microphone de 3,5 mm Ports arrière : au minimum 4 ports USB, dont au moins un port RJ-45 Gigabit Ethernet et au moins une sortie vidéo numérique HDMI ou DisplayPort. Écran : Écran de 22\" pouces minimum, résolution Full HD (1920 × 1080) minimum, technologie IPS ou équivalente, avec au moins une entrée vidéo numérique HDMI ou DisplayPort ; même marque unité central Clavier : clavier filaire bilingue français/arabe (FR/AR) ; Souris : Souris filaire optique ou technologie équivalente ; même marque unité central Système d'exploitation : Microsoft Windows 11 Professionnel 64 bits sous licence authentique.",
+    "Unité de mesure": "UNITE",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "N.B:Une fiche technique de cet article doit être envoyée à l’adresse email : b.bourahmouni@hotmail.com dans un délai de 48 H après l'envoi de la lettre de confirmation, le non envoi de ce document dans le délai est un motif d’écartement"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-21_252-2026_433770.md",
+  "ajoute_le": "19/12/2026 14:20"
+ },
+ "433759": {
+  "id": 433759,
+  "ref": "BC89/2026",
+  "objet": "L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun",
+  "acheteur": "CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN",
+  "lieu": "MAROC, GUELMIM",
+  "categorie": "Fournitures",
+  "nature": "Achat de pièces de rechange pour matériel technique et informatique",
+  "mise_en_ligne": "19/12/2026 10:55",
+  "date_limite": "24/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433759",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Fourniture d’un combiné Lenovo Essential Clavier et Souris sans fil Gen 2 – Français (4X31R64464) ou équivalent",
+    "specs": "Caractéristiques techniques minimales exigées : Clavier : • Technologie sans fil 2,4 GHz. • Disposition AZERTY français. • Clavier de type standard, à profil bas. • Touches silencieuses offrant un confort de frappe. • Touche Copilot dédiée souhaitée. • Pavé numérique intégré. • Touches multimédias ou raccourcis dédiées. • Indicateurs lumineux de verrouillage des majuscules et du pavé numérique. • Fonction de signalement du niveau faible de batterie. • Résistance aux éclaboussures. • Pieds inclinables permettant d’ajuster l’inclinaison du clavier. Souris : • Technologie sans fils 2,4 GHz. • Résolution minimale de 1 600 DPI. • Molette de défilement intégrée. • Conception ergonomique offrant une prise en main confortable et adaptée à une utilisation bureautique. Connectivité et accessoires : • Un seul récepteur USB permettant la connexion du clavier et de la souris. • Fourniture des piles nécessaires au fonctionnement. • Fourniture d’un dispositif de chiffrement sécurisé des communications, de type AES 128 bits ou équivalent",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "12 MOIS"
+   },
+   {
+    "num": "#02",
+    "designation": "Fourniture de cartes mémoire microSDHC de 32 Go V30 - Philips ou équivalent",
+    "specs": "Caractéristiques techniques minimales exigées : • Type : microSDHC. • Capacité de stockage : 32 Go ; • Classe de vitesse vidéo : V30 (écriture séquentielle minimale 30 Mo/s).",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "12 MOIS"
+   },
+   {
+    "num": "#03",
+    "designation": "Fourniture de clés USB de 128 Go, SanDisk Cruzer Glide 128 Go (SDCZ600-128G-G35)ou équivalent",
+    "specs": "Caractéristiques techniques minimales exigées : • Capacité de stockage : 128 Go. • Interface : USB 3.0. • Connecteur : USB type-A. • Connecteur rétractable ou protégé. • Compatibilité avec les ports USB 2.0 • Possibilité de sécurisation des données par mot de passe, au moyen d’une solution logicielle intégrée ou équivalente (logiciel SanDiskSecureAccess ou équivalent).",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "12 MOIS"
+   }
+  ],
+  "conditions": [
+   "Fourniture de cartes exigees :",
+   "Conditions generales applicables aux fournitures mesure Quantite Lesfournitures doivent etreneuves,d'origine et nonreconditionnes.",
+   "Lesfournitures doivent etre livrees dansleur emballage d'origine.",
+   "Les fournitures doivent etre conformes aux caracteristiques techniquesminimales exigees.",
+   "Les fournitures doivent beneficier d'une garantie minimale de douze (12) mois a compter de leur reception, couvrant les defauts de fabrication et les dysfonctionnements non imputables a une mauvaiseutilisation.",
+   "Letransport etla livraison desfournitures surlessites designespar lemaitre d'ouvrage sont a la charge du titulaire du bon de commande.",
+   "Les presentes clauses ont pour objet de definir les conditions de participation,les exigences administratives ettechniques ainsi quelesmodalites depresentationdesoffres par les concurrents.",
+   "Direction Regionale CNSS Guelmim Oued Noun.",
+   "Art 2: Les plis des concurrents a deposer par voie électronique au niveau du portail des marches publics accessible a l'adresse :www.marchespublics.gov.ma.",
+   "Art 6: Les documents techniques exiges:",
+   "Attestation de regularite CNsSrecente;",
+   "Attestation de regularite fiscale recente ;",
+   "Fiche technique des articles demandes.",
+   "Art 7: Le depot des documents techniques dans les delaisfixes est obligatoirepour lepresent avisd'achat;a defaut,l'offresera systematiquementécartee.",
+   "1examen des dossiers des concurrents.",
+   "Art 9: Les documents techniques exiges peuvent etre deposes avant la date et I'heure limites de reception des devis:",
+   "par e-mail a I' adresse suivante : drs.drgon@cnss.ma ou deposes au Bureau de la Division Ressources Direction Regionale CNSS, au premier etage sis au Boulevard Mohamed VI Guelmim.",
+   "Art11:Delai delivraison:7Joursa compterdulendemaindelanotificationduBC.."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 89-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433759/57938665"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de pièces de rechange pour matériel technique et informatique/2026-12-24_BC89-2026_433759.md",
+  "ajoute_le": "19/12/2026 14:21"
+ },
+ "433757": {
+  "id": 433757,
+  "ref": "25/2026/ABHDON",
+  "objet": "Acquisition, installation, configuration et mise en service des équipements et des logiciels de téléphonie ip au profit de l’ABHDON.",
+  "acheteur": "Agence du Bassain Hydraulique de DRAA OUED NOUN",
+  "lieu": "OUARZAZATE, ZAGORA, GUELMIM",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "19/12/2026 10:54",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433757",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Grandstream UCM6302 IP PBX appliance",
+    "specs": "3000 utilisateurs, 450 appels simultanés 8 salles de Vidéoconférences (60 interlocuteurs en 1080p); Conférence vocale (300 interlocuteurs) ; 8 X FXS - 8 X FXO; 2 X USB 3.0 - 1 SD Card; 2 prises d’alimentation; NAT router - 3 X 10/100/1000M PoE+Montage Rack ou sur bureau",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "[GS-HT881] Grandstream HT881 Passerelle 8 ports FXO analogiques HandyTone 881",
+    "specs": "1 port FXS et 8 ports FXO ; Routeur NAT haute performance ; Ligne de secours (la connexion entre le port FXS et le port FXO sera effectuée par relais matériel) en cas de coupure de courant Conférence à 3 par port ; Options d’approvisionnement automatisées et sécurisées grâce au TR-069 ; Prise en charge du télécopieur T.38 *Serveur SIP de secours qui bascule automatiquement vers un secteur secondaire en cas de perte de connexion sur le serveur principal *Cryptage AES renforcé avec certificat de sécurité par unité",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Grandstream GRP2612W Téléphone IP 4 lignes (avec Alimentation)",
+    "specs": "2 Comptes SIP - Ecran LCD Couleur Rétroéclairé 2,4\" (320 X 240) 4 touches XML - Coques interchangeables - Compatible EHS (Plantronics) - 2 ports Gigabit 10/100/1000 Mbps -Non PoE (Bloc secteur inclus) built-in dual-band Wi-Fi support",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "[GS-GBX20] Grandstream GBX20 Module d’extension (avec Alimentation)",
+    "specs": "Module d'extension pour GRP2615 / GRP2624 / GRP2650 / GRP2670 / GXV3350 / GXV3450 Ecran TFT LCD Couleur Rétroéclairé 4,3\" (272 X 480) 20 lignes par page 2 touches de navigation pour 2 pages 4 modules maximum en chaîne",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Grandstream WP810 Wifi sans fil 2 lignes (avec Alimentation)",
+    "specs": "- Wi-Fi bi-bande avec conception optimisée des antennes et prise en charge avancée de l’itinérance (Roaming). - Prise en charge de 2 comptes SIP et de 2 lignes. - Voix haute définition (HD) avec double microphone, annulation de l’écho acoustique (AEC) et technologie de suppression du bruit (Noise Shield). - Batterie rechargeable de 1 500 mAh, offrant jusqu’à 6 heures d’autonomie en communication et 120 heures en veille. - Bouton configurable pour la fonction Push-to-Talk (PTT). - Port Micro-USB et prise jack 3,5 mm pour casque audio.",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Barre de visioconférence tout-en-un intégrant caméra, microphones et haut-parleurs pour salles de réunion petites à moyennes",
+    "specs": "Caméra PTZ motorisée Ultra HD 4K avec zoom numérique et cadrage automatique intelligent Technologie RightSense™ permettant l'ajustement automatique du cadrage, de l'éclairage et de l'audio Système audio intégré haute performance avec microphones à formation de faisceaux et suppression avancée de l'écho acoustique et des bruits ambiants. Compatibilité native avec Microsoft Teams, Zoom et Google Meet, avec possibilité de fonctionnement en mode appliance ou via connexion USB à un PC/Mac. Connectivité complète : ports HDMI, USB 3.0, Ethernet Gigabit et gestion centralisée à distance. Installation Plug & Play simplifiée, avec support mural ou fixation sur écran, réduisant les coûts et délais de déploiement.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Prestation d'installation et mise en service",
+    "specs": "Prestation d'installation et mise en service",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet De La Prestation:_Acquisition, installation, configuration et mise en service des équipements et des logiciels de telephonie ip au profit de I'ABHDON.",
+   "Installation Plug &Play simplifiée,avec support mural oufixationsurécran,reduisant lescoutsetdelais de deploiement.",
+   "7 Prestationd'installation et Prestationd'installationetmiseenservice F miseenservice",
+   "Lieu d'execution : Siege a Guelmim, delegation a Ouarzazate et delégation a Zagora.",
+   "Garantie : Les materiels livreés doivent étre couverts par une garantie minimale d'un (1) an, dument justifiee par le prestataire.",
+   "NB : Les plis des concurrents sont deposes par voie électronique dans le portail des marches publics accessible a1'adresse:www.marchespublics.gov.ma.",
+   "ACQUISITION,INSTALLATION,CONFIGURATIONETMISEEN SERVICEDESEQUIPEMENTSETDESLOGICIELSDETELEPHONIE IPAUPROFITDEL'ABHDON PREAMBULEDESTERMESDEREFERENCES",
+   "Inscrite au registre de commerce sous le n°:",
+   "Affiliée a la CNSS sous le n° :.",
+   "Le present du bon de commande a pour objet : ACQUISITION, INSTALLATION, CONFIGURATION ET MISE EN SERVICE DES EQUIPEMENTS ET DES LOGICIELS DE TELEPHONIE IP AU PROFIT DE L'ABHDON.",
+   "ARTICLE-2:PIECESCONSTITUTIVESDUBONDECOMMANDE Les pieces constitutives du bon de commande sont :",
+   "ARTICLE-3:VALIDITEDELACOMMANDE signature de bon de commande par le Directeur de I'Agence du Bassin Hydraulique de Draa Oued Noun.",
+   "ARTICLE-4:CONDITIONSGENERALES Le prestataire s'engage a executer les prestations conformement a la législation en vigueur.",
+   "ARTICLE-5:DELAISD'EXECUTION Le delai maximum d'exécution est de 1 mois a compter de la date de la signature du present Bon de commande.",
+   "ARTICLE-6:PENALITESDERETARD En cas de depassement du delai d'execution fixé dans le bon de commande, montant du bon de commande par jour de retard, sans que le total des penalites ne puisse depasser 10 % du montant dudit bon de commande.",
+   "ARTICLE-7:MODEDE REGLEMENT Le reglement des prestations réalisées par le titulaire au titre du bon de commande issu de la présente consultation sera effectue a la fin de la réalisation de toute la prestation.",
+   "representant le montant inscrit au bordereau des prix.",
+   "commande lors de la réception de l'ensemble des prestations objet de la presente consultation.",
+   "Le paiement se fera par virement au compte du fournisseur désigne dans la factureoudansl'attestationdeRIB.",
+   "normes en la matiere,les prestations decrites dans la presente consultation et se déclare libre de toutes restrictions légales et de toutes obligations envers des tiers qui pourraient restreindre en tout ou en partie I'execution de ses obligations.",
+   "lors de livraison des articles a I'ABHDON, notamment avant la réception provisoire.",
+   "outre, le prestataire doit livrer les differents articles dans les delais convenus.",
+   "5. Les articles livrés doivent correspondre aux normes de qualité requise. En cas de non-conformité, le prestataire doit remplacer les articles sans frais supplementaires.",
+   "MONTANTDUBONDECOMMANDE:",
+   "En chiffres.. DH TTC -En lettres (Dirhams TTC) LUETACCEPTEPARLETITULAIRE ORDONNATEUR Diresteur del'Agence du"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 25-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433757/57938643"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-21_25-2026-ABHDON_433757.md",
+  "ajoute_le": "19/12/2026 14:22"
+ },
+ "433755": {
+  "id": 433755,
+  "ref": "058/2026",
+  "objet": "Achat de papeterie au profit Master spécialisé de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de papeteries et d’imprimés",
+  "mise_en_ligne": "19/12/2026 10:38",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433755",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Bloc papier pour chevalet Meeting Chart 20 Feuilles Duvrai OU EQUIVALENT",
+    "specs": "Bloc papier pour chevalet Meeting Chart 20 Feuilles Duvrai OU EQUIVALENT",
+    "Unité de mesure": "U",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Ramette papier (500 - 90g/m² - 210x297mm/A4 - Blanc) NAVIGATOR OU EQUIVALENT",
+    "specs": "Ramette papier (500 - 90g/m² - 210x297mm/A4 - Blanc) NAVIGATOR OU EQUIVALENT",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Ramettes papier blanc DCP A3 120g/m² 250F CLAIREFONTAINE OU EQUIVALENT",
+    "specs": "Ramettes papier blanc DCP A3 120g/m² 250F CLAIREFONTAINE OU EQUIVALENT",
+    "Unité de mesure": "U",
+    "Quantité": "35",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de papeteries et d’imprimés/2026-12-21_058-2026_433755.md",
+  "ajoute_le": "19/12/2026 14:22"
+ },
+ "433694": {
+  "id": 433694,
+  "ref": "014/2026",
+  "objet": "Achat de matériel audiovisuel au profit de la faculté des sciences appliquées de Safi.",
+  "acheteur": "FACULTE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "MAROC, SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "19/12/2026 09:57",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433694",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Achat de matériel audiovisuel au profit de la faculté des sciences appliquées de Safi.",
+    "specs": "Fourniture, installation, configuration et mise en service d’un enregistreur vidéo réseau (NVR) professionnel de type UNV NVR516-E-R ou équivalent, compatible ONVIF (Profiles S, G et T), supportant les formats Ultra 265/H.265/H.264, avec capacité minimale de 64 canaux IP, enregistrement jusqu’à 32 MP, double sortie HDMI et VGA, gestion RAID (0, 1, 5, 6, 10, 50 et 60), support de disques durs échangeables à chaud (Hot Swap), alimentation redondante en option, technologie ANR et fonction N+1 Hot Spare. Fourniture comprenant tous les accessoires, licences éventuelles, câblages de raccordement, paramétrage, essais et mise en service complète. - Installation - Fourni avec : Un (01) stabilisateur électrique professionnel de 5 kVA (5000 VA / environ 4000 W). - Garantie minimale : 1 an.",
+    "Unité de mesure": "unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 an"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-21_014-2026_433694.md",
+  "ajoute_le": "19/12/2026 14:22"
+ },
+ "431570": {
+  "id": 431570,
+  "ref": "67/2026",
+  "objet": "IMPRESSION DES DOCUMENTATION AU PROFIT DES SERVICES DE LA DIRECTION PROVINCIALE DE LAAYOUNE",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE",
+  "lieu": "LAAYOUNE",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "19/12/2026 10:39",
+  "date_limite": "21/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/431570",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impression de programmes sur papier A4 90g",
+    "specs": "Impression de programmes sur papier A4 90g",
+    "Unité de mesure": "U",
+    "Quantité": "800",
+    "TVA (%)": "20",
+    "Garanties exigées": "PREMIERE QUALITE"
+   },
+   {
+    "num": "#2",
+    "designation": "Impression des attestations sur papier cartonée A4",
+    "specs": "Impression des attestations sur papier cartonée A4 en couleur",
+    "Unité de mesure": "U",
+    "Quantité": "950",
+    "TVA (%)": "20",
+    "Garanties exigées": "premier choix"
+   },
+   {
+    "num": "#3",
+    "designation": "impression sur bache plastique",
+    "specs": "impression sur bache plastique de 1m*3m.",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "premier choix"
+   },
+   {
+    "num": "#4",
+    "designation": "impression des documentation sur A3 90g",
+    "specs": "impression des documentation sur A3 90g.",
+    "Unité de mesure": "U",
+    "Quantité": "950",
+    "TVA (%)": "20",
+    "Garanties exigées": "premier choix"
+   },
+   {
+    "num": "#5",
+    "designation": "impression sur caché",
+    "specs": "impression sur caché en plastique",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "premier choix"
+   },
+   {
+    "num": "#6",
+    "designation": "impression sur trophe",
+    "specs": "impression sur trophé",
+    "Unité de mesure": "U",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "premier choix"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-21_67-2026_431570.md",
+  "ajoute_le": "19/12/2026 14:22"
  }
 }

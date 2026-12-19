@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (88)
+## ⏳ En cours (86)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 13:45 | 77/BC/ENSAF/2026 | [Achat de fournitures de bureau au profit de L'ENSAF.](2026-12-19_77-BC-ENSAF-2026_432407.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
-| 19/12/2026 14:00 | 63FC/2026 | [Achat de fourniture du bureau, papeterie et imprimés](2026-12-19_63FC-2026_432391.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 19/12/2026 15:00 | 89/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-19_89-FLSHM-MOH-2026_432606.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 19/12/2026 15:35 | 343/2026 | [Achat de des Store pour la FMPDF](2026-12-19_343-2026_432767.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 16:15 | 03-2026 | [Achat Fourniture Bureau](2026-12-19_03-2026_432797.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
@@ -95,10 +93,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | 15/12/PUCD/2026 | [Achat d’agenda au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-23_15-12-PUCD-2026_433669.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 23/12/2026 23:00 | DSS/1/2026 | [Achat de fournitures de bureau et produits d'impression destinés aux différentes formations sanitaires relevant du Distr](2026-12-23_DSS-1-2026_431972.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (418)
+## Clôturés (420)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 14:00 | 63FC/2026 | [Achat de fourniture du bureau, papeterie et imprimés](2026-12-19_63FC-2026_432391.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 19/12/2026 13:45 | 77/BC/ENSAF/2026 | [Achat de fournitures de bureau au profit de L'ENSAF.](2026-12-19_77-BC-ENSAF-2026_432407.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 13:00 | 1/12/FNC/2026 | [Achat de fourniture de bureau « cachets » pour le compte de la FSHS ES-SEMARA](2026-12-19_1-12-FNC-2026_432559.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
 | 19/12/2026 12:00 | 109/2026/GST | [Achat de Fourniture de bureau Pour District Sanitaire De Ouazzane.](2026-12-19_109-2026-GST_432275.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 18:00 | 24/GCTBKD/2026 | [Achat de fournitures de bureau au profit du groupement des collectivités territoriales Beni Mellal Khénifra de distribut](2026-12-18_24-GCTBKD-2026_432217.md) | GROUPEMENT DES COLLECTIVITES TERRITORIELLES BENI MELLAL-KHENIFRA DE DISTRIBUTION | BENI MELLAL |
@@ -197,5 +197,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | BC-29/AREP-DOE/2026 | [Achat de fourniture de bureau au profit de l’AREP-DOE.](2026-12-16_BC-29-AREP-DOE-2026_430509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 18:00 | 32/2026/ANRUR | [Achat de fournitures de bureau au profit de l’ANRUR.](2026-12-16_32-2026-ANRUR_430381.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 16/12/2026 17:30 | 44/ENCGF/2026 | [Achat de fournitures de bureau au profit de l’Ecole Nationale de Commerce et de Gestion de Fès](2026-12-16_44-ENCGF-2026_430698.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
-| 16/12/2026 17:20 | BCE/GEP/87/2026 | [Fourniture de Bureau pour le fonctionnement de la DPETL de Marrakech (3ème tranche)](2026-12-16_BCE-GEP-87-2026_430713.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 16/12/2026 17:00 | 87/2026 | [Achat de fournitures de bureaux pour la DPEE de Meknès](2026-12-16_87-2026_430686.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |

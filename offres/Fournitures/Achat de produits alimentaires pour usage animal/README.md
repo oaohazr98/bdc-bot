@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 12:00 | 43/2026 | [FRAIS DE FOURNITURE DE BETAIL ET HARNACHEMENT](2026-12-21_43-2026_432593.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 19/12/2026 13:30 | 340/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_340-2026_432567.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 21/12/2026 12:00 | 43/2026 | [FRAIS DE FOURNITURE DE BETAIL ET HARNACHEMENT](2026-12-21_43-2026_432593.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-
-## Clôturés (6)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 17/12/2026 12:00 | 56/DRANEF.O/2026 | [La fourniture d’aliments pour gibier au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de l’O](2026-12-17_56-DRANEF-O-2026_430783.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | JERADA |
 | 16/12/2026 18:00 | 42/2026/ITAT/BA | [achat d'alimentation pour les animaux de la ferme d'application](2026-12-16_42-2026-ITAT-BA_430736.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 14/12/2026 09:30 | 43/2026/KH | [Achat des produits alimentaires pour les agents d’entretien de la Direction Provinciale de l’Equipement, du Transport et](2026-12-14_43-2026-KH_427804.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |

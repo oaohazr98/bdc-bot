@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (70)
+## ⏳ En cours (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 14:00 | 05/12/FNC/2026 | [Frais de réception et restauration dans la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_05-12-FNC-2026_432601.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 19/12/2026 15:00 | 80/FONC/2026/ESEFK | [Réception pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le thème](2026-12-19_80-FONC-2026-ESEFK_432683.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
 | 19/12/2026 15:00 | 79/FONC/2026/ESEFK | [Restauration pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le th](2026-12-19_79-FONC-2026-ESEFK_432679.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
 | 19/12/2026 15:30 | 15/bp/2026 | [Frais d'Hébergement, de Restauration et de Réception A L’occasion Des Missions De Service Et réunions au profit de conse](2026-12-19_15-bp-2026_432727.md) | PROVINCE DE MIDELT | MIDELT |
@@ -77,10 +76,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (330)
+## Clôturés (331)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 14:00 | 05/12/FNC/2026 | [Frais de réception et restauration dans la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_05-12-FNC-2026_432601.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 19/12/2026 13:00 | 1/11/FNC/2026 | [Prestations de restauration (Pause-café et déjeuner) au profit de la FSHS Es-semara, dès le 21/12/2026 au 26/12/2026](2026-12-19_1-11-FNC-2026_432546.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
 | 19/12/2026 13:00 | 018/FLLAS/2026 | [Hébergement en hôtel au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-19_018-FLLAS-2026_432533.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 19/12/2026 12:00 | FEG89/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat](2026-12-19_FEG89-2026_430027.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
@@ -180,4 +180,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 106/26 | [Hébergement à l'occasion d' une soutenance sous le théme"فعالية الأنشطة الموسيقية القائمة على الدعامات و الموارد الرقمية](2026-12-16_106-26_430130.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 16/12/2026 15:00 | 11/2026 | [PRESTATION DE RECEPTIONS COLLECTIF DES ASSOCIATIONS BENEFICIAIRES DE FORMATION A LA MAISON DES JEUNES AL MASSIRA JERADA.](2026-12-16_11-2026_430412.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
 | 16/12/2026 15:00 | 75/2026 | [Prestations de restauration au profit des bénéficiaires du programme relative à l’animation des établissements de la jeu](2026-12-16_75-2026_430204.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
-| 16/12/2026 14:30 | 48/DRETLFM/2026 | [Frais de restauration au profit du personnel relevant de la DRETL Fès Meknès.](2026-12-16_48-DRETLFM-2026_430336.md) | DIRECTION RÉGIONALE DE L’ÉQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE FES-MEKNES | FES |

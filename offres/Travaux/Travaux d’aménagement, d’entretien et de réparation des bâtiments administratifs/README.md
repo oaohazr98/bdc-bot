@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (111)
+## ⏳ En cours (108)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 13:30 | 11/12/FNC/2026 | [Fourniture et pose des stores au profit de L'EST Guelmim](2026-12-19_11-12-FNC-2026_429736.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 19/12/2026 13:30 | 10/12/FNC/2026 | [Travaux de signalétique des salles de cours de l’EST de Guelmim.](2026-12-19_10-12-FNC-2026_429406.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 19/12/2026 14:00 | 15INV/2026 | [Revêtement de sol en carrelage pour la FMPDF](2026-12-19_15INV-2026_432641.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 16:00 | 54/2026/CQA-SAT | [Entretien et réparation des bâtiments administratifs.](2026-12-19_54-2026-CQA-SAT_432290.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 22:00 | 82/2026 | [entretient courant de logements](2026-12-19_82-2026_432901.md) | Commune de BOUMIA | MIDELT |
 | 19/12/2026 23:00 | 34/2026 | [Travaux d'aménagement de batiment administratif a commune tiqqi(isk) préfecture Ida outanane.](2026-12-19_34-2026_432943.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
@@ -118,10 +115,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (464)
+## Clôturés (467)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 14:00 | 15INV/2026 | [Revêtement de sol en carrelage pour la FMPDF](2026-12-19_15INV-2026_432641.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 19/12/2026 13:30 | 11/12/FNC/2026 | [Fourniture et pose des stores au profit de L'EST Guelmim](2026-12-19_11-12-FNC-2026_429736.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
+| 19/12/2026 13:30 | 10/12/FNC/2026 | [Travaux de signalétique des salles de cours de l’EST de Guelmim.](2026-12-19_10-12-FNC-2026_429406.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 19/12/2026 12:00 | 11/2026/A.S.S.G | ❌ [DECISION D'ANNULATION DE BC :Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au s](2026-12-19_11-2026-A-S-S-G_431904.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 19/12/2026 12:00 | 223/2026 | [Nettoyage et débroussaillage autour de logement de fonction de la FSTT.](2026-12-19_223-2026_432436.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 19/12/2026 12:00 | 29/BC/CPZ/2026 | [TRAVAUX D’AMENAGEMENT ET ENTRETIEN AU NIVEAU DES BATIMENTS ADMINISTRATIF DU CONSEIL PROVINCIAL ET ANNEXES](2026-12-19_29-BC-CPZ-2026_432312.md) | Province de ZAGORA | ZAGORA |
@@ -219,6 +219,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 21:27 | 80/2026 | [Travaux de peinture vinylique des façades et de peinture des garde-corps de la Direction Provinciale chargée de la Jeune](2026-12-16_80-2026_430815.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
 | 16/12/2026 20:00 | 47/2026 | [Travaux d’aménagement du Centre Socio-Sportif Moulay El Hassan, Centre Socio-Sportif cournich sebou, Centre Socio-Sporti](2026-12-16_47-2026_430792.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |
 | 16/12/2026 20:00 | 19/2026/FLLAN | [Travaux d’agencement, d’aménagement et d’installation pour le compte de la FLLAN.](2026-12-16_19-2026-FLLAN_430756.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 16/12/2026 19:30 | 124-2026-BG | [TRAVAUX D'AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF A LA VILLE DE CHEFCHAOUEN](2026-12-16_124-2026-BG_430767.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 16/12/2026 18:00 | 42/jeunesse/2026 | [TRAVAUX D’ACHEVEMENT DE L’AMENAGEMENT DES COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PR](2026-12-16_42-jeunesse-2026_430742.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 16/12/2026 17:31 | 20/2026/ITAT/BC | [Travaux d'aménagement et d'installation au niveau des bureaux de l'ITA de Tiflet](2026-12-16_20-2026-ITAT-BC_430714.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |

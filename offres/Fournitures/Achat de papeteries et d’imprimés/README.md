@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 79/2026 | [Achat des fournitures et impressions](2026-12-21_79-2026_432691.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 21/12/2026 12:00 | 07-2026 | [Fournitures de bureau, produits d'impression, papeterie et imprimés Pour LA Commune de SIDI ALI](2026-12-21_07-2026_432931.md) | Commune de SIDI ALI | ERRACHIDIA |
 | 21/12/2026 12:00 | 18/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-21_18-FSJPKS-2026_433740.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 21/12/2026 12:00 | 058/2026 | [Achat de papeterie au profit Master spécialisé de la faculté des lettres et des sciences humaines Ain Chock de Casablanc](2026-12-21_058-2026_433755.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 22/12/2026 09:00 | 77/2026 | [Achat de papeterie au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_77-2026_433460.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
