@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 34/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-19_34-2026_432258.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 21/12/2026 10:00 | 42/2026/CRRAO | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-21_42-2026-CRRAO_432554.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'OUJDA | OUJDA-ANGAD, NADOR, BERKANE |
 | 21/12/2026 10:00 | 29/2026 | [ASSISTANCE TECHNIQUE ET SUIVI DES TRAVAUX RELATIFS A L’AMENAGEMENT DE LA TRAVERSEE 2 SUR LA RN1 RELIANT LA RP3404 ET LE ](2026-12-21_29-2026_432861.md) | Commune rurale de S. ALI BEN HAMDOUCHE | MAROC, EL JADIDA |
 | 21/12/2026 12:00 | 50/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_50-FMD-2026_432041.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
@@ -24,10 +23,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (31)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 34/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-19_34-2026_432258.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 18/12/2026 18:00 | 33/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-18_33-2026_432240.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 18/12/2026 16:00 | 32/2026 | ❌ [Décision d'Annulation du Bon de Commande 24/2026](2026-12-18_32-2026_432157.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 18/12/2026 15:00 | 53/2026/CRRAM | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA de Mekn](2026-12-18_53-2026-CRRAM_431760.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES, EL-HAJEB, MOULAY-YACOUB, SEFROU |

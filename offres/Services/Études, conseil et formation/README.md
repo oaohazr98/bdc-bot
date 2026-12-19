@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 34/2026 | [Etude Technique pour l'ouverture , l'aménagement et la construction des voies d'aménagement n°: 05 , 09 , 10 , 11 , 12 ,](2026-12-19_34-2026_432300.md) | Commune rurale Sidi Abed | EL JADIDA |
-| 19/12/2026 12:00 | 15/2026 | ❌ [Réalisation d'une étude de faisabilité technique et économique relative au projet de collecte, traitement et valorisatio](2026-12-19_15-2026_432301.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 19/12/2026 14:30 | 10/2026 | [ETUDES TECHNIQUES RELATIVES AUX TRAVAUX D'AMENAGEMENT DES PISTES A LA COMMUNE SOUK KDIM, POUR UNE LONGUEUR DE 9.3 Km](2026-12-19_10-2026_432640.md) | Commune rurale de SOUK KDIM | TETOUAN |
 | 19/12/2026 17:00 | 192/FONC/2026/UIT | [Etudes techniques, diagnostic et suivi de la maintenance préventive et corrective des postes de transformation électriqu](2026-12-19_192-FONC-2026-UIT_432833.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 20/12/2026 12:00 | 03/2026 | [Étude technique d’assainissement liquide des douars de la commune d’Abadou, province d’Al Haouz](2026-12-20_03-2026_432877.md) | Commune ABADOU | AL HAOUZ |
@@ -66,6 +64,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 19/2026 | [Réalisation d'une étude technique complète pour la construction d'un terrain de proximité en gazon synthétique.](2026-12-22_19-2026_432722.md) | Commune DAR JAMAA | AL HAOUZ |
 | 22/12/2026 12:00 | 24/2026 | [ETUDES TECHNIQUES POUR LES LOTS SUIVANTES :  Etude technique des travaux d’aménagement des pistes relevant de la commun](2026-12-22_24-2026_433559.md) | Commune rurale de S. MOHAMMED BEN RAHAL | SETTAT |
 | 22/12/2026 12:00 | 57/2026 | [Organisation d’un Team Building au profit de la Chambre de Commerce d’Industrie et de Services Souss Massa](2026-12-22_57-2026_433303.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 22/12/2026 12:00 | 67/2026 | [ETUDE TECHNIQUE D'ÉQUIPEMENT DES PLACES DE STATIONNEMENT DES TRANSPORTS PUBLICS A LA COMMUNE D’AIT BAHA](2026-12-22_67-2026_433758.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 22/12/2026 14:00 | 10/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Foum Zaouia Béni ](2026-12-22_10-DR-BENIMELLAL-2026_433635.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
 | 22/12/2026 15:30 | 17/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE :TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PAS](2026-12-22_17-2026_433352.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
@@ -88,10 +87,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (201)
+## Clôturés (203)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 34/2026 | [Etude Technique pour l'ouverture , l'aménagement et la construction des voies d'aménagement n°: 05 , 09 , 10 , 11 , 12 ,](2026-12-19_34-2026_432300.md) | Commune rurale Sidi Abed | EL JADIDA |
+| 19/12/2026 12:00 | 15/2026 | ❌ [Réalisation d'une étude de faisabilité technique et économique relative au projet de collecte, traitement et valorisatio](2026-12-19_15-2026_432301.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 18/12/2026 21:37 | 36/BP/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION D'UN OUVRAGE HYDRAULIQUE AU DOUAR TAZARINE A LA C.T ASSAKI PROVINCE DE TAROUDANT.](2026-12-18_36-BP-2026_432273.md) | Province de TAROUDANT | TAROUDANNT |
 | 18/12/2026 18:30 | 33/2026 | [Etude Technique pour la construction d’un mur de cloture à l’école sidi Baghdadi commune M’ramer.](2026-12-18_33-2026_432248.md) | Commune M'RAMER | ESSAOUIRA |
 | 18/12/2026 16:30 | 39/2026/CT.S | [Étude technique de l'alimentation en eau potable de douar Oued el-aaraar à la commune de SAKA, P/GUERCIF](2026-12-18_39-2026-CT-S_432163.md) | Commune rurale de SAKA | GUERCIF |
@@ -190,5 +191,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | 16/2026 | [ÉTUDE TECHNIQUE D’ENTRETIEN D’UNE PISTE À LA COMMUNE TERRITORIALE D'AYIR — PROVINCE DE SAFI, RÉGION MARRAKECH-SAFI • Pis](2026-12-16_16-2026_429038.md) | Commune AYIR | SAFI |
 | 16/12/2026 10:00 | 15/2026 | [ÉTUDE TECHNIQUE RELATIVE À L'ÉCLAIRAGE PUBLIC DE LA TRAVERSÉE PRINCIPALE DU CENTRE LAAKARTA ET DE LA TRAVERSÉE PRINCIPAL](2026-12-16_15-2026_429002.md) | Commune AYIR | SAFI |
 | 16/12/2026 10:00 | 20/2026 | [ETUDE D’AMENAGEMENT DE DEUX PISTES A LA CT AYIR PROVINCE DE SAFI REGION DE MARRAKECH SAFI - PISTE DOUAR TAOURIRTE SUR 10](2026-12-16_20-2026_429094.md) | Commune AYIR | SAFI |
-| 15/12/2026 23:52 | 67/2026 | [ETUDE TRAVAUX AMENAGEMENT ESPACE VERT](2026-12-15_67-2026_429826.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
-| 15/12/2026 23:00 | 29/2026 | [Elaboration et actualisation des études techniques de (construction -dallage)des rues des quartiers cités à la commune T](2026-12-15_29-2026_429797.md) | Commune de TIQQI | AGADIR IDA OU TANANE |

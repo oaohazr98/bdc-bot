@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
-| 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 19/12/2026 12:00 | 88/2026 | [Travaux d’entretien du puit situé à l’annexe de la Cité Universitaire Marrakech.](2026-12-19_88-2026_432427.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 19/12/2026 15:00 | 32/2026 | [Construction d’un Terrain à proximité au Douar EL FAIDA.](2026-12-19_32-2026_432384.md) | C.T. LAMHADI | TAROUDANNT |
 | 19/12/2026 15:00 | 15/2026 | [Entretien courant des cimetières](2026-12-19_15-2026_432435.md) | Commune OUARGUI | EL KELAA DES SRAGHNA |
 | 19/12/2026 16:15 | 33/2026 | [TRAVAUX DE CONSTRUCTION DE DEUX SALLES DE PRESCOLAIRE A LA COMMUNE TERRITORIALE LAMHADI AU NIVEAU DE DOUAR OULED M’HAMME](2026-12-19_33-2026_432815.md) | C.T. LAMHADI | TAROUDANNT |
@@ -48,10 +44,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (138)
+## Clôturés (142)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
+| 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 19/12/2026 12:00 | 88/2026 | [Travaux d’entretien du puit situé à l’annexe de la Cité Universitaire Marrakech.](2026-12-19_88-2026_432427.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 19/12/2026 09:00 | 06/2026 | [TRAVAUX DE CONSTRUCTION D’UN PONT AU DOUAR OULED HMIDA](2026-12-19_06-2026_432297.md) | Commune LAAMAMRA | SAFI |
 | 18/12/2026 18:00 | 30/2026 | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-18_30-2026_432235.md) | Commune AKARMA | REHAMNA |
 | 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
@@ -148,7 +148,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 50/2026 | [Travaux d’élargissement de la piste menant au douar IMIOUAOUL à la commune AIT M’ZAL](2026-12-14_50-2026_427113.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
 | 14/12/2026 10:00 | 33/2026 | [Acquisition et installation des projecteurs à panneaux solaires au douar Tazount.](2026-12-14_33-2026_426296.md) | Commune territorial AGUINANE | TATA |
 | 14/12/2026 10:00 | 41.2026 | [Achat de matériel et de fournitures pour l’entretien et la maintenance des points d’eau.](2026-12-14_41-2026_425847.md) | Commune de TANGARFA | SIDI IFNI |
-| 14/12/2026 10:00 | 44/2026 | [TRAVAUX D'AMENAGEMENT D'ENTRETIEN ET REPARATION DES OUVRAGES VOIES ET RESEAUX AU PROFIT DE LA CITE UNIVERSITAIRE SAIS 1 ](2026-12-14_44-2026_427986.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 14/12/2026 10:00 | 28/2026/CO/PAZ | [AMENAGEMENT PISTE MENANT AU DOUAR TABERKANTE.](2026-12-14_28-2026-CO-PAZ_428423.md) | Commune rurale de OUAOULA | AZILAL |
-| 14/12/2026 10:00 | 16/2026 | [Travaux d&#39;aménagement des ouvrages aux douars AL GHRABA ET OULED KADDOUR à laCommune Ouled Ayad, Province de Taounat](2026-12-14_16-2026_427315.md) | Commune rurale de OULAD AYYAD | TAOUNATE |
-| 14/12/2026 10:00 | 41/CTBS/2026 | [ENTRETIEN D'INSTALLATION D’ÉCLAIRAGE PUBLIC.](2026-12-14_41-CTBS-2026_429102.md) | CT BEN SMIM | IFRANE |

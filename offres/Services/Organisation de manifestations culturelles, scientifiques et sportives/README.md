@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 68-ESEFB-2026 | [Organisation d'un événement scientifique « EdTech Innovation Week » pour le compte de l'École Supérieure de l'Éducation ](2026-12-19_68-ESEFB-2026_432411.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
-| 19/12/2026 12:00 | 32/12/FNC/2026 | [Restauration collective des doctorants et membres du laboratoire IRF-SIC :Journée Scientifique IRF-SIC Lab 2026](2026-12-19_32-12-FNC-2026_432363.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 14:30 | 144/2026 | [Impression pour l'organisation d'une manifistation scientifique](2026-12-19_144-2026_432667.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 20/12/2026 14:00 | 43/2026 | [Organisation d'une réception ( location de matériel et de mobilier ) au sein de la Cité Universitaire Kénitra 2](2026-12-20_43-2026_433308.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 20/12/2026 17:00 | 48/2026/CUK1 | [prestations de restauration légère et de réception destinées à accompagner les manifestations culturelles et sportives o](2026-12-20_48-2026-CUK1_433584.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
@@ -19,10 +17,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 13:00 | 40/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_40-2026_432671.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 13:00 | 43/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_43-2026_432910.md) | COMMUNE MAJJATE | MEKNES |
 
-## Clôturés (34)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 68-ESEFB-2026 | [Organisation d'un événement scientifique « EdTech Innovation Week » pour le compte de l'École Supérieure de l'Éducation ](2026-12-19_68-ESEFB-2026_432411.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 19/12/2026 12:00 | 32/12/FNC/2026 | [Restauration collective des doctorants et membres du laboratoire IRF-SIC :Journée Scientifique IRF-SIC Lab 2026](2026-12-19_32-12-FNC-2026_432363.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 13:00 | 81/I2S/2026 | [Prestation de restauration dans le cadre d’Equipe de recherche en sciences du sport.](2026-12-18_81-I2S-2026_431833.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 17/12/2026 14:00 | 08/12/FNC/2026 | [ACHAT de bloc-notes, porte documents, chemises… en faveur d’équipe de recherche LVSD](2026-12-17_08-12-FNC-2026_431110.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 12:00 | 130/FSJESO/2026 | [Frais d’organisation de la 5ème édition du colloque international CIREM 2026 « Gouvernance de l’intelligence artificiell](2026-12-17_130-FSJESO-2026_430631.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |

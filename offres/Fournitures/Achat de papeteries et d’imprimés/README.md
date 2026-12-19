@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 108/2026/GST | [Achat d’imprimés Pour Le District Sanitaire De Ouazzane.](2026-12-19_108-2026-GST_432269.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 20/12/2026 09:00 | 163FCT-FSAC/2026 | [Achat de papeteries pour (Administration-FSAC)](2026-12-20_163FCT-FSAC-2026_432936.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 20/12/2026 13:45 | BC18/2026 | [ACHAT DE REGISTRES QUITTANCES POUR DISTRICT SANITAIRE EL JADIDA](2026-12-20_BC18-2026_433302.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 24/2026 | [Achat d’imprimés.](2026-12-21_24-2026_433316.md) | COMMUNE DKHISSA | MEKNES |
@@ -16,15 +15,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 23/2026 | [achat d' imprimes EX 2026](2026-12-21_23-2026_432276.md) | Commune OULAD ZARRAD | MAROC, EL KELAA DES SRAGHNA |
 | 21/12/2026 12:00 | 79/2026 | [Achat des fournitures et impressions](2026-12-21_79-2026_432691.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 21/12/2026 12:00 | 07-2026 | [Fournitures de bureau, produits d'impression, papeterie et imprimés Pour LA Commune de SIDI ALI](2026-12-21_07-2026_432931.md) | Commune de SIDI ALI | ERRACHIDIA |
+| 21/12/2026 12:00 | 18/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-21_18-FSJPKS-2026_433740.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 22/12/2026 09:00 | 77/2026 | [Achat de papeterie au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_77-2026_433460.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 24/12/2026 11:00 | HMAS/8/2026 | [achat des imprimés](2026-12-24_HMAS-8-2026_433313.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 
-## Clôturés (65)
+## Clôturés (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 108/2026/GST | [Achat d’imprimés Pour Le District Sanitaire De Ouazzane.](2026-12-19_108-2026-GST_432269.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 16:00 | 127/2026 | [Achat des imprimés pour la polyclinique CNSS](2026-12-18_127-2026_432104.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 18/12/2026 14:00 | HER/24/2026 | [Achat des imprimés techniques](2026-12-18_HER-24-2026_431755.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |

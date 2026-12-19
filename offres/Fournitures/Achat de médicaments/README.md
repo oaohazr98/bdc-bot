@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 72/2026 | [Achat des médicaments chroniques et psychotropes au profit des détenus de la prison locale Bourkaiz](2026-12-19_72-2026_432349.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 19/12/2026 16:00 | 88/2026 | [Achat de médicaments au profit des détenus de la Prison Locale de Tétouan](2026-12-19_88-2026_432736.md) | DIRECTEUR DE LA PRISON CIVILE DE TETOUAN | TETOUAN |
 | 21/12/2026 08:00 | 61/PLT02/2026 | [ACHAT DES MEDICAMENTS POUR LES SOINS DES DETENUS DE LA PRISON LOCALE DE TIFLET02.](2026-12-21_61-PLT02-2026_433447.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 21/12/2026 10:00 | 109/2026 | [Achat des médicaments au profit de la polyclinique CNSS Kenitra](2026-12-21_109-2026_432155.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
@@ -17,10 +16,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 17/DSHH/2026/GST-CS | [FOURNITURE DE MEDICAMENTS A L HOPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-21_17-DSHH-2026-GST-CS_433727.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (76)
+## Clôturés (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 72/2026 | [Achat des médicaments chroniques et psychotropes au profit des détenus de la prison locale Bourkaiz](2026-12-19_72-2026_432349.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 18/12/2026 23:45 | 53/CUC/2026 | [Achat de médicament ( Les dates d’expiration des médicaments doit être plus que (2) deux ans.)](2026-12-18_53-CUC-2026_432287.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 18/12/2026 15:30 | 34/DSFA/2026 | [Achat des medicaments a usage dentaire pour couvrir les besoins du district sanitaire FAHS-ANJRA.](2026-12-18_34-DSFA-2026_432094.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 18/12/2026 15:30 | 55/2026 | [Achat de produits pharmaceutiques et de consommables médicaux, destine au Commandement Régional de la Protection Civile ](2026-12-18_55-2026_431719.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |

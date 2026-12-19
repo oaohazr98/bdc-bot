@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
-| 19/12/2026 12:00 | 57-2026 | [EXTENTION DE RESEAU ELECTRIQUE AU DOUAR AIT MOUSSA ,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_57-2026_432398.md) | COMMUNE LAANOUSSAR | SEFROU |
-| 19/12/2026 13:00 | 58-2026 | [EXTENSION DU RESEAU D EAU POTABLE AU DOUAR AIN JORF,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_58-2026_432517.md) | COMMUNE LAANOUSSAR | SEFROU |
 | 19/12/2026 15:00 | 69/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-19_69-2026_432343.md) | Commune AGHBAL | BERKANE |
 | 21/12/2026 10:00 | 28/2026 | [Branchement aux réseaux d’eau potable du siège de l’annexe de la commune ait Oum el bekht](2026-12-21_28-2026_433731.md) | Commune rurale de AIT OUM EL BEKHT | MAROC, BENI MELLAL |
 | 21/12/2026 11:00 | 23/2026 | [ALIMENTATION EN EAU POTABLE POUR LA POPULATION DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-21_23-2026_433607.md) | Commune rurale de AIT OUAFQA | TIZNIT |
@@ -21,10 +18,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 22/12/2026 15:00 | 34-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-22_34-2026_433174.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 
-## Clôturés (37)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 13:00 | 58-2026 | [EXTENSION DU RESEAU D EAU POTABLE AU DOUAR AIN JORF,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_58-2026_432517.md) | COMMUNE LAANOUSSAR | SEFROU |
+| 19/12/2026 12:00 | 57-2026 | [EXTENTION DE RESEAU ELECTRIQUE AU DOUAR AIT MOUSSA ,COMMUNE LAANOUSSAR,PROVINCE DE SEFROU](2026-12-19_57-2026_432398.md) | COMMUNE LAANOUSSAR | SEFROU |
+| 19/12/2026 11:00 | 23/BC/CT/ERR/2026 | [Aménagement des réseaux d’alimentation en eau potable des douars Zaouit el Hana Zaouit emarghne , Darb Moulay Fdil et te](2026-12-19_23-BC-CT-ERR-2026_431759.md) | Commune rurale de ERROUHA | ZAGORA |
 | 18/12/2026 16:00 | 32/LAKH/2026 | [Aménagement et réparation des canalisations d'alimentation en eau potable endommagées.](2026-12-18_32-LAKH-2026_431835.md) | Commune de LAKHZAZRA | SETTAT |
 | 18/12/2026 15:30 | 42/INV/2026 | [TRAVAUX DE BRANCHEMENT ET EXTENSION ET DEPLACEMENT DU RÉSEAU LOCAL ET CONDUITED'EAU POTABLE Y COMPRIS LES TRAVAUX TIERS ](2026-12-18_42-INV-2026_432036.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 13:00 | 57/GH/2026 | [Travaux de branchement BORNE FONTAINE au douar AOUZIENNE CT Beni Ahmed Gharbia province chefchaouen.](2026-12-18_57-GH-2026_431823.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |

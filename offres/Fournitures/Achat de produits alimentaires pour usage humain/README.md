@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 339/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_339-2026_432394.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 21/12/2026 09:00 | 86/12/FNC/2026 | [Achat de produits alimentaire pour les invités de la faculté](2026-12-21_86-12-FNC-2026_432829.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 38/12/FNC2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_38-12-FNC2026_432473.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 09MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Consommables d'emballage alimentaire et papier de cuisson) pour la formation des filières a](2026-12-21_09MOPLLOUDAYA-BF-2026_433036.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
@@ -19,11 +18,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 22/12/2026 09:00 | BC54/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-22_BC54-2026-91100_433444.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 22/12/2026 10:00 | 18MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation (Produits alimentaires à usage humain : Viande](2026-12-22_18MO-2026_433030.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
+| 23/12/2026 10:00 | 102/2026 | [Achat de Capsules de café et d'Eau minérale ( Constitution obligatoire d’une caution de 500,00 DH au nom de l’EST de Mek](2026-12-23_102-2026_433029.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 
-## Clôturés (73)
+## Clôturés (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 339/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_339-2026_432394.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 18/12/2026 15:50 | 78/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-18_78-2026_432143.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |

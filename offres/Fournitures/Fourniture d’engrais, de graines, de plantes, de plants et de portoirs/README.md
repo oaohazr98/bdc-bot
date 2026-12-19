@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 10:00 | 14/2026/CT | [Achat d’arbres, pour le compte de la commune AIT OUKABLI](2026-12-19_14-2026-CT_431675.md) | Commune rurale de AIT OUQABLI | AZILAL |
-| 19/12/2026 12:00 | 31/BC/CPZ/2026 | [FOURNITURE DES PLANTES TYPES EUCALIPTUS TORQUATA](2026-12-19_31-BC-CPZ-2026_432315.md) | Province de ZAGORA | ZAGORA |
 | 19/12/2026 15:00 | 63/2026 | [Achat d’arbres et de plantes](2026-12-19_63-2026_432633.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
 | 19/12/2026 16:30 | 55/2026/CQA-SAT | [Achat de plants et semences.](2026-12-19_55-2026-CQA-SAT_432291.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 17:00 | OFP/DRSM/CFPSA/BC10/2026 | [Achat de la matière d'œuvre et petit outillage destinés à la formation, pour la filière Aide Jardinier](2026-12-19_OFP-DRSM-CFPSA-BC10-2026_432856.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
@@ -19,10 +17,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 96/2026/CRRAR | [Fourniture de plantes pour le Domaine Expérimental Jardin d'Essais Botaniques relevant du Centre Régional de la Recherch](2026-12-22_96-2026-CRRAR_432949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 14:15 | 40/2026/DRANEF-DT | [La fourniture de 21 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-22_40-2026-DRANEF-DT_433548.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 
-## Clôturés (40)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 31/BC/CPZ/2026 | [FOURNITURE DES PLANTES TYPES EUCALIPTUS TORQUATA](2026-12-19_31-BC-CPZ-2026_432315.md) | Province de ZAGORA | ZAGORA |
+| 19/12/2026 10:00 | 14/2026/CT | [Achat d’arbres, pour le compte de la commune AIT OUKABLI](2026-12-19_14-2026-CT_431675.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 18/12/2026 15:00 | BC44/2026 | [ACIIAT D'ARBRES ET DE PLANTES](2026-12-18_BC44-2026_432042.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 18/12/2026 14:30 | 31/2026/SMBC/CD | [ACHAT D’ENGRAIS AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_31-2026-SMBC-CD_432012.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
 | 18/12/2026 12:15 | 60-2026 | [ACHAT D’ENGRAIS](2026-12-18_60-2026_431699.md) | Commune urbaine de EL OUATIA | TAN-TAN |

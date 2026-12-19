@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (89)
+## ⏳ En cours (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 109/2026/GST | [Achat de Fourniture de bureau Pour District Sanitaire De Ouazzane.](2026-12-19_109-2026-GST_432275.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
-| 19/12/2026 13:00 | 1/12/FNC/2026 | [Achat de fourniture de bureau « cachets » pour le compte de la FSHS ES-SEMARA](2026-12-19_1-12-FNC-2026_432559.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
 | 19/12/2026 13:45 | 77/BC/ENSAF/2026 | [Achat de fournitures de bureau au profit de L'ENSAF.](2026-12-19_77-BC-ENSAF-2026_432407.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 19/12/2026 14:00 | 63FC/2026 | [Achat de fourniture du bureau, papeterie et imprimés](2026-12-19_63FC-2026_432391.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 19/12/2026 15:00 | 89/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-19_89-FLSHM-MOH-2026_432606.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -68,6 +66,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 55/26 | [Achat de fournitures de bureaux](2026-12-21_55-26_433655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 21/12/2026 12:00 | 48/2026 | [Achat de fournitures de bureau au profit de l’École Nationale Supérieure d’Arts et Métiers de Casablanca](2026-12-21_48-2026_433537.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 20/BC/2026 | [Achat de fournitures de bureau au profit du Conseil Provincial d'Al Hoceima](2026-12-21_20-BC-2026_432913.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 12:00 | 58/2026 | [Achat de Fourniture de bureau pour la cite universitaire sais 1 Fès.](2026-12-21_58-2026_433767.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 12:05 | 36/2026 | [Acquisition des outils pour le projet pédagogique selon le niveau approprié TARL relevant de la Direction Provinciale de](2026-12-21_36-2026_433189.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
 | 21/12/2026 13:30 | 13/2026 | [Achat de fourniture de bureau , papeterie et imprimés](2026-12-21_13-2026_433601.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
 | 21/12/2026 14:00 | 51/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL GUERCIF](2026-12-21_51-2026_432448.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
@@ -96,10 +95,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | 15/12/PUCD/2026 | [Achat d’agenda au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-23_15-12-PUCD-2026_433669.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 23/12/2026 23:00 | DSS/1/2026 | [Achat de fournitures de bureau et produits d'impression destinés aux différentes formations sanitaires relevant du Distr](2026-12-23_DSS-1-2026_431972.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (416)
+## Clôturés (418)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 13:00 | 1/12/FNC/2026 | [Achat de fourniture de bureau « cachets » pour le compte de la FSHS ES-SEMARA](2026-12-19_1-12-FNC-2026_432559.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
+| 19/12/2026 12:00 | 109/2026/GST | [Achat de Fourniture de bureau Pour District Sanitaire De Ouazzane.](2026-12-19_109-2026-GST_432275.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 18:00 | 24/GCTBKD/2026 | [Achat de fournitures de bureau au profit du groupement des collectivités territoriales Beni Mellal Khénifra de distribut](2026-12-18_24-GCTBKD-2026_432217.md) | GROUPEMENT DES COLLECTIVITES TERRITORIELLES BENI MELLAL-KHENIFRA DE DISTRIBUTION | BENI MELLAL |
 | 18/12/2026 17:15 | 05/CS-MC/2026 | [Achat de fourniture de bureau et produits d’impression](2026-12-18_05-CS-MC-2026_432097.md) | Commune urbaine de SALE | SALE |
 | 18/12/2026 16:32 | 98/DMSPSG/2026 | [ACHAT FOURNITURE DE BUREAU POUR LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIALE DE GUELMIM.](2026-12-18_98-DMSPSG-2026_432203.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
@@ -198,5 +199,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:30 | 44/ENCGF/2026 | [Achat de fournitures de bureau au profit de l’Ecole Nationale de Commerce et de Gestion de Fès](2026-12-16_44-ENCGF-2026_430698.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 16/12/2026 17:20 | BCE/GEP/87/2026 | [Fourniture de Bureau pour le fonctionnement de la DPETL de Marrakech (3ème tranche)](2026-12-16_BCE-GEP-87-2026_430713.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 17:00 | 87/2026 | [Achat de fournitures de bureaux pour la DPEE de Meknès](2026-12-16_87-2026_430686.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 16/12/2026 16:55 | 46/2026 | [Achat de fourniture de bureau pour la Direction Provinciale de l'Equipement, du transport et de la logistique d'Agadir I](2026-12-16_46-2026_430670.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
-| 16/12/2026 16:45 | 012/2026 | [Achat des fournitures de bureau au profit de la Faculté des Sciences Humaines et Sociales de Safi](2026-12-16_012-2026_430597.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |

@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (116)
+## ⏳ En cours (111)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 10:00 | 109/FSSM/2026 | [Travaux d'entretien et réparation au niveau des Amphis – Faculté des Sciences Semlalia de Marrakech](2026-12-19_109-FSSM-2026_432231.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 19/12/2026 10:30 | 15/2026/CT | [TRAVAUX D’AMÉNAGEMENT, DU PARC AUTO COMMUNAL.](2026-12-19_15-2026-CT_431679.md) | Commune rurale de AIT OUQABLI | AZILAL |
-| 19/12/2026 12:00 | 11/2026/A.S.S.G | ❌ [DECISION D'ANNULATION DE BC :Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au s](2026-12-19_11-2026-A-S-S-G_431904.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
-| 19/12/2026 12:00 | 223/2026 | [Nettoyage et débroussaillage autour de logement de fonction de la FSTT.](2026-12-19_223-2026_432436.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 19/12/2026 12:00 | 29/BC/CPZ/2026 | [TRAVAUX D’AMENAGEMENT ET ENTRETIEN AU NIVEAU DES BATIMENTS ADMINISTRATIF DU CONSEIL PROVINCIAL ET ANNEXES](2026-12-19_29-BC-CPZ-2026_432312.md) | Province de ZAGORA | ZAGORA |
-| 19/12/2026 12:00 | 32/BC/CPZ/2026 | [REPARATION ET ENTRETIEN ET INSTALATION DU MATERIEL DE LA LUTTE CONTRE L’INCENDIE AU NIVEAU DES BATIMENTS ADMINISTRATIF D](2026-12-19_32-BC-CPZ-2026_432316.md) | Province de ZAGORA | ZAGORA |
 | 19/12/2026 13:30 | 11/12/FNC/2026 | [Fourniture et pose des stores au profit de L'EST Guelmim](2026-12-19_11-12-FNC-2026_429736.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 19/12/2026 13:30 | 10/12/FNC/2026 | [Travaux de signalétique des salles de cours de l’EST de Guelmim.](2026-12-19_10-12-FNC-2026_429406.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 19/12/2026 14:00 | 15INV/2026 | [Revêtement de sol en carrelage pour la FMPDF](2026-12-19_15INV-2026_432641.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
@@ -81,6 +75,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 41/2026/OFPPT/DRBK | [Travaux d’aménagement dédiés aux COP de L’ISTA NTIC BENIMELLAL](2026-12-21_41-2026-OFPPT-DRBK_433351.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 15:00 | 40/2026/OFPPT/DRBK | [Travaux d’aménagement dédiés aux COP de L’ISTA KHOURIBGA](2026-12-21_40-2026-OFPPT-DRBK_433344.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | KHOURIBGA |
 | 21/12/2026 15:00 | 23/2026 | [Travaux d’entretien et réparation de bâtiment au niveau des établissements du CFP-AP.](2026-12-21_23-2026_433691.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
+| 21/12/2026 15:00 | 20/2026 | [Avis d’achat sur Bon de Commande N° 20/2026](2026-12-21_20-2026_433738.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 21/12/2026 15:10 | 47/2026 | [TRAVAUX D' ASSAINISSEMENT DE L'ECOLE GHDIR DAFLA A LA PROVINCE FAHS ANJRA](2026-12-21_47-2026_432733.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 21/12/2026 16:00 | 13/2026/SDR-CSD | [TRAVAUX DE REPARATION ET DE MAINTENANCE DES PORTES SECTIONNELLES MOTORISEES DES BATIMENTS INDUSTRIELS DU PARC INDUSTRIEL](2026-12-21_13-2026-SDR-CSD_431742.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 22/12/2026 09:00 | 12/SB/2026 | [Travaux de reconstruction de mur de clôture de l'Ecole NAJAH AL AMIR relevant de la direction provinciale de Safi AREF M](2026-12-22_12-SB-2026_433406.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SAFI | SAFI |
@@ -123,10 +118,16 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (458)
+## Clôturés (464)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 11/2026/A.S.S.G | ❌ [DECISION D'ANNULATION DE BC :Travaux d'aménagement et de réhabilitation des bureaux administratifs et l’espace vert au s](2026-12-19_11-2026-A-S-S-G_431904.md) | Commune rurale de AIT SEDEDRATE SAHL | TINGHIR |
+| 19/12/2026 12:00 | 223/2026 | [Nettoyage et débroussaillage autour de logement de fonction de la FSTT.](2026-12-19_223-2026_432436.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 19/12/2026 12:00 | 29/BC/CPZ/2026 | [TRAVAUX D’AMENAGEMENT ET ENTRETIEN AU NIVEAU DES BATIMENTS ADMINISTRATIF DU CONSEIL PROVINCIAL ET ANNEXES](2026-12-19_29-BC-CPZ-2026_432312.md) | Province de ZAGORA | ZAGORA |
+| 19/12/2026 12:00 | 32/BC/CPZ/2026 | [REPARATION ET ENTRETIEN ET INSTALATION DU MATERIEL DE LA LUTTE CONTRE L’INCENDIE AU NIVEAU DES BATIMENTS ADMINISTRATIF D](2026-12-19_32-BC-CPZ-2026_432316.md) | Province de ZAGORA | ZAGORA |
+| 19/12/2026 10:30 | 15/2026/CT | [TRAVAUX D’AMÉNAGEMENT, DU PARC AUTO COMMUNAL.](2026-12-19_15-2026-CT_431679.md) | Commune rurale de AIT OUQABLI | AZILAL |
+| 19/12/2026 10:00 | 109/FSSM/2026 | [Travaux d'entretien et réparation au niveau des Amphis – Faculté des Sciences Semlalia de Marrakech](2026-12-19_109-FSSM-2026_432231.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 18/12/2026 22:00 | 43/2026 | [Travaux d'aménagement des bâtiments administratifs de la Délégation des Pêches Maritimes de Safi](2026-12-18_43-2026_432268.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
 | 18/12/2026 18:15 | 32/2026 | [Entretien et réparation régulière de cimetière au douarAgouidir ,commune M’ramer .](2026-12-18_32-2026_432244.md) | Commune M'RAMER | ESSAOUIRA |
 | 18/12/2026 17:45 | 125/FONC/2026/FLLA | [Travaux d’entretien et de réparation des installations sanitaires](2026-12-18_125-FONC-2026-FLLA_432243.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
@@ -221,9 +222,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:30 | 124-2026-BG | [TRAVAUX D'AMENAGEMENT D’UN LOGEMENT ADMINISTRATIF A LA VILLE DE CHEFCHAOUEN](2026-12-16_124-2026-BG_430767.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
 | 16/12/2026 18:00 | 42/jeunesse/2026 | [TRAVAUX D’ACHEVEMENT DE L’AMENAGEMENT DES COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PR](2026-12-16_42-jeunesse-2026_430742.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 17:31 | 20/2026/ITAT/BC | [Travaux d'aménagement et d'installation au niveau des bureaux de l'ITA de Tiflet](2026-12-16_20-2026-ITAT-BC_430714.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
-| 16/12/2026 17:20 | 40/2026/DRSPS | [Entretien et réparation d'un local abritant la direction régionale de la santé et de la protection sociale région Beni M](2026-12-16_40-2026-DRSPS_430706.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
-| 16/12/2026 17:10 | 44/2026 | [TRAVAUX D'AMENAGEMENT DE TERRAIN DE SPORT AU LYCEE COLLEGIAL YOUSSEF BEN TACHEFINE](2026-12-16_44-2026_430699.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
-| 16/12/2026 16:30 | 72/2026 | [ENTRETIEN DE LA MAISON DES JEUNES SIDI MOUSSA EL MAJDOUB RELEVANT DE LA DIRECTION PROVINCIALE DU MINISTERE DE LA JEUNESS](2026-12-16_72-2026_430614.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
-| 16/12/2026 16:30 | 39/2026/DRSPS | [TRAVAUX D’ENTRETIEN ET DE RÉPARATION DES LOGEMENTS DE FONCTION RELEVANT DE LA DÉLÉGATION DE LA SANTÉ DE BÉNI MELLAL, SIT](2026-12-16_39-2026-DRSPS_430633.md) | Directeur regional de la sante a la Region de Beni Mellal Khenifra | BENI MELLAL |
-| 16/12/2026 16:00 | 78/2026 | [aménagement des classes dans le cadre du programme de coopération décentralisé FRANCO-MAROCAINE](2026-12-16_78-2026_429608.md) | Commune rurale de AIT-YAHYA | MIDELT |
-| 16/12/2026 16:00 | 71/2026 | [Travaux d’aménagement et d’entretien du bâtiment (chambre de garde homme et femme du bloc opératoire) du Centre Hospital](2026-12-16_71-2026_430575.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |

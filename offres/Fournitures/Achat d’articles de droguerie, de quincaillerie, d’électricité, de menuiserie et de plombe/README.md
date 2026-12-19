@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (83)
+## ⏳ En cours (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 23/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LE COMMUNE SIDI MOUSSA LAMHAYA](2026-12-19_23-2026_431260.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
-| 19/12/2026 12:00 | AVISN48/2026 | [Achat de fournitures électrique pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN48-2026_431963.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
-| 19/12/2026 12:00 | 66/2026 | [achat des articles de la plomberie. les fiches techniques des produits et La présentation d'une caution de quatre mille ](2026-12-19_66-2026_422969.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 19/12/2026 12:00 | 35/cud/2026 | [achat de fourniture Electrique](2026-12-19_35-cud-2026_432463.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
-| 19/12/2026 12:00 | 24/2026 | [ACHAT DE PEINTURE POUR LA COMMUNE MZOUDA.](2026-12-19_24-2026_432403.md) | Commune M'ZOUDA | CHICHAOUA |
-| 19/12/2026 12:00 | 11PRD/2026 | [Achat de Matière d’Œuvre et Petit Outillage pour la filière « PLOMBERIE DE BATIMENT » nécessaires pour la formation au C](2026-12-19_11PRD-2026_432239.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 19/12/2026 12:15 | 54/CUC/2026 | [Article et fourniture de quincaillerie](2026-12-19_54-CUC-2026_432302.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 13:30 | 14INV/2026 | [Achat de matériel technique pour la FMPDF](2026-12-19_14INV-2026_432598.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 15:00 | 76/CUT/2026 | [Achat des articles de plomberie pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-19_76-CUT-2026_432653.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 19/12/2026 15:00 | 15/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_15-2026-CPA_432635.md) | Province de AOUSSERD | AOUSSERD |
@@ -74,6 +67,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 33/2026BC.CT.BINELOUIDANE | [Achat de matériaux d’entretien (eau).](2026-12-21_33-2026BC-CT-BINELOUIDANE_433611.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
 | 21/12/2026 12:00 | 22/2026 | [ACHAT DE MATRIELS ELECTRIQUE AU PROFIT LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-21_22-2026_433554.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 21/12/2026 12:00 | 55/2026 | [Achat de la matière d’œuvre et petit outillage « Plomberie Sanitaire ».](2026-12-21_55-2026_433349.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 21/12/2026 12:03 | 111/2026 | [Achat d'article de plomberie.](2026-12-21_111-2026_432925.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 21/12/2026 14:00 | 50/2026 | [ACHAT DE LA MATIERE D'OEUVRE "QUINCAILLERIE" AU PROFIT DE CFPL GUERCIF](2026-12-21_50-2026_432441.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 14:00 | 48/2026 | [ACHAT DE LA MATIERE D'OEUVRE "ELECTRICITE DE BATIMENT" AU PROFIT DE CFPL TAOURIRT](2026-12-21_48-2026_432379.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 16:30 | 36/2026/DRANEF-CS | [Achat de matériaux pour le compte de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Casablanca-Setta](2026-12-21_36-2026-DRANEF-CS_433113.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA, EL JADIDA, BENSLIMANE, SETTAT |
@@ -90,10 +84,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 97/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-23_97-FE-2026_432461.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 24/12/2026 10:00 | 58/2026 | [Achat d'articles de droguerie, d'électricité et de plomberie sanitaire pour le compte de l’ADER-Fès.](2026-12-24_58-2026_433060.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (332)
+## Clôturés (339)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:15 | 54/CUC/2026 | [Article et fourniture de quincaillerie](2026-12-19_54-CUC-2026_432302.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 19/12/2026 12:00 | 23/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LE COMMUNE SIDI MOUSSA LAMHAYA](2026-12-19_23-2026_431260.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
+| 19/12/2026 12:00 | AVISN48/2026 | [Achat de fournitures électrique pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-19_AVISN48-2026_431963.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 19/12/2026 12:00 | 66/2026 | [achat des articles de la plomberie. les fiches techniques des produits et La présentation d'une caution de quatre mille ](2026-12-19_66-2026_422969.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 19/12/2026 12:00 | 35/cud/2026 | [achat de fourniture Electrique](2026-12-19_35-cud-2026_432463.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
+| 19/12/2026 12:00 | 24/2026 | [ACHAT DE PEINTURE POUR LA COMMUNE MZOUDA.](2026-12-19_24-2026_432403.md) | Commune M'ZOUDA | CHICHAOUA |
+| 19/12/2026 12:00 | 11PRD/2026 | [Achat de Matière d’Œuvre et Petit Outillage pour la filière « PLOMBERIE DE BATIMENT » nécessaires pour la formation au C](2026-12-19_11PRD-2026_432239.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 19/12/2026 09:00 | 15/2026/CFPLKEK | [Acquisition de la matière d’œuvre et petit outillage pour la filière « FROID et GENIE THERMIQUE » au profit du CFIP rele](2026-12-19_15-2026-CFPLKEK_431665.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 18/12/2026 22:15 | 19/TOUB/2026 | [Achat de petit matériel d'entretien et de maintenance](2026-12-18_19-TOUB-2026_432281.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 18/12/2026 19:00 | 18/TOUB/2026 | [Achat de petit matériel d'entretien et de maintenance](2026-12-18_18-TOUB-2026_432252.md) | C.T. de TOUBKAL | TAROUDANNT |
@@ -187,10 +188,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:15 | 15/CPA/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-16_15-CPA-2026_430380.md) | Province de AOUSSERD | AOUSSERD |
 | 16/12/2026 15:13 | 110/2026 | [Achat d'articles de plomberie.](2026-12-16_110-2026_429158.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 16/12/2026 15:00 | 31/2026/INAU | [achat de fournitures électriques au profit de l'INAU](2026-12-16_31-2026-INAU_430269.md) | INSTITUT NATIONAL D'AMENAGEMENT ET D'URBANISME | RABAT |
-| 16/12/2026 15:00 | 14/CPA/2026 | [ACHAT D'ARTICLE SANITAIRES ET DE PLOMBERIE](2026-12-16_14-CPA-2026_430354.md) | Province de AOUSSERD | AOUSSERD |
-| 16/12/2026 14:45 | 112/2026/BG | [Achat de petit outillage pour la Préfecture d’Arrondissements de Sidi Bernoussi](2026-12-16_112-2026-BG_430284.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
-| 16/12/2026 14:40 | KF-BC/33-2026 | [Achat Du Matériel Et Outillage Nécessaire A L’entretien Du Réseau Routier De La DPETL De Khénifra-Province De Khénifra-](2026-12-16_KF-BC-33-2026_430371.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KHENIFRA | KHENIFRA |
-| 16/12/2026 14:30 | 42/2026 | [ACHAT D'ARTICLES DE QUINCAILLERIE](2026-12-16_42-2026_430367.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
-| 16/12/2026 14:30 | 45/2026/PB/DFM/BG | [Achat d’articles de quincaillerie ; fournitures électriques et de plomberie sanitaire pour entretien et réparation de lo](2026-12-16_45-2026-PB-DFM-BG_430342.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
-| 16/12/2026 14:30 | 06/2026 | [ACHAT DE PEINTURES POUR LR COMPTE DE LA COMMUNE OUM AZZA](2026-12-16_06-2026_430331.md) | Commune d' OUM AZZA | SKHIRATE-TEMARA |
-| 16/12/2026 14:20 | 82/2026 | [Achat d'outillage et de matériel d'atelier pour l'ENSM:](2026-12-16_82-2026_427519.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |

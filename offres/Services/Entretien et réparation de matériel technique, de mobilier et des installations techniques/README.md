@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 19/12/2026 12:00 | 104/2026/GST | [Entretien et maintenance du groupe électrogène de l’hôpital abou kacem zahraoui relevant du district sanitaire de ouazza](2026-12-19_104-2026-GST_432256.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 19/12/2026 15:05 | 13/DSHH/2026/GST-CS | [Réparation du matériel médico-technique reprographe Marque : AGFA Modèle : DRYSTAR 5302 N INV 491/18 au service de radio](2026-12-19_13-DSHH-2026-GST-CS_432694.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 15:30 | 14/DSHH/2026/GST-CS | [Entretien et Réparation du matériel médico-technique- automate d’hématologie Marque : SYSMEX Modèle : XT 1800i N INV 701](2026-12-19_14-DSHH-2026-GST-CS_432719.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 22:00 | 81/2026 | [entretien courant de matériel et mobilier de bureau](2026-12-19_81-2026_432897.md) | Commune de BOUMIA | MIDELT |
@@ -50,12 +48,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:30 | BC20/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DES COMPRESSEURS D’AIR DU CHP RELEVANT DU DISTRICT SANITAIRE EL JADIDA](2026-12-23_BC20-2026_433527.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 23/12/2026 11:00 | 50/2026 | [ENTRETIEN ET REPARATION DE L'ASCENSEUR installé à l’Annexe du siège central de l’Entraide Nationale sis : n° 58, Avenue ](2026-12-23_50-2026_432374.md) | ENTRAIDE NATIONALE | RABAT |
 | 23/12/2026 11:00 | BC21/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DE DEUX AUTOMATES DE BIOCHEMIE RELEVANT DU DISTRICT SANITAIRE EL JADIDA](2026-12-23_BC21-2026_433534.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 23/12/2026 14:00 | 73/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .au profit des etablissements scolaires et les ](2026-12-23_73-2026_433747.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 
-## Clôturés (123)
+## Clôturés (125)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 19/12/2026 12:00 | 104/2026/GST | [Entretien et maintenance du groupe électrogène de l’hôpital abou kacem zahraoui relevant du district sanitaire de ouazza](2026-12-19_104-2026-GST_432256.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 19:00 | 52/2026/CQA-SAT | [Réparation et entretien du matériel technique.](2026-12-18_52-2026-CQA-SAT_432230.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 18/12/2026 16:00 | 22/2026 | [Entretien courant de matériel et mobilier de bureau](2026-12-18_22-2026_432158.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 15:00 | 16/2026/CRRAAGD | [Maintenance Curative du réseau informatique du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-18_16-2026-CRRAAGD_431497.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -154,5 +155,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:00 | 55/2026 | [Entretien et installation d'un réseau informatique au profit de l'ISPITS de Fès](2026-12-12_55-2026_427224.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
 | 12/12/2026 16:00 | 62/2026 | [: Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.(autoclave)](2026-12-12_62-2026_426022.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
 | 12/12/2026 15:15 | 22/12/FNC/2026 | [Entretien et réparation d'un Spectrophotomètre Pour LMER](2026-12-12_22-12-FNC-2026_427382.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 12/12/2026 15:10 | 104/2026/CHR/BM | [maintenance préventive et corrective des générateurs d’hémodialyse marque BIOLIGHT installés au centre régional de dialy](2026-12-12_104-2026-CHR-BM_427403.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
-| 12/12/2026 15:00 | 62/2026 | [Recharge et entretien des extincteurs aux bâtiments](2026-12-12_62-2026_427248.md) | CITE UNIVERSITAIRE TAZA | TAZA |

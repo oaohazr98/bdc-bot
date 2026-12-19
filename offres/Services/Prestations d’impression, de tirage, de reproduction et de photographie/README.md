@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 12:00 | 31/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-19_31-12-FNC-2026_432350.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 19/12/2026 12:00 | 166/2026/FSJES/UMI | [PRESTATION D’IMPRESSION DES FEUILLES et ENVELOPPES DES EXAMENS DE LA SESSION DU PRINTEMPS (ORDINAIRE et RATTRAPAGE 2026-](2026-12-19_166-2026-FSJES-UMI_432333.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
-| 19/12/2026 12:30 | 31.FLAM.2026 | [Prestations d'impressions au profit de la Faculté de Langue Arabe Marrakech ( Impression de feuilles d'examens)](2026-12-19_31-FLAM-2026_432090.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 19/12/2026 16:00 | 01-2026 | [Impression feuille d’examen](2026-12-19_01-2026_432765.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 19/12/2026 16:30 | 42/2026 | [Impression des documents administratifs, ***LIRE ATTENTIVEMENT LES PIECES JOINTES : AVIS D’ACHAT SUR BON DE COMMANDE N°4](2026-12-19_42-2026_432826.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
 | 19/12/2026 19:00 | 2026/DP/13 | [Impression de l’ouvrage intitulé "مكانة الشفهي والمكتوب والبصري في البحث العلمي بالمغرب" (langue arabe)](2026-12-19_2026-DP-13_429780.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
@@ -42,6 +39,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 64/2026 | [CONCEPTION, MISE EN PAGE ET IMPRESSION DU BILAN DES ACTIVITÉS DU CONSEIL COMMUNAL D'AIT BAHA.](2026-12-21_64-2026_432495.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 21/12/2026 12:00 | 11/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026](2026-12-21_11-2026_433211.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
 | 21/12/2026 12:00 | 23/BC/2026 | [Conception, impression et fourniture de supports de communication et d’imprimés nécessaires à l’organisation du 1er Cong](2026-12-21_23-BC-2026_432900.md) | Province de AL HOCEIMA | AL HOCEIMA |
+| 21/12/2026 12:00 | 19/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-21_19-FSJPKS-2026_433741.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 21/12/2026 13:00 | 20/2026 | [L’organisation d’une compagne de sensibilisation du programme TAHFIZ-NISWA sur l’ensemble de la préfecture et des provin](2026-12-21_20-2026_433588.md) | REGION de ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 21/12/2026 14:00 | BC-144-PR-2026 | [Prestations d’impressions à l’occasion de : Conférence presse décembre 2026](2026-12-21_BC-144-PR-2026_433589.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 22/12/2026 10:00 | 12/12/PUCD/2026 | [Prestation d’impression d’un ouvrage au profit de la Présidence de l’UCD dans le cadre du Projet Covid-19 (PE n°5/2023).](2026-12-22_12-12-PUCD-2026_433652.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
@@ -49,14 +47,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | AV-48-ESTS-2026 | [Coffrets notebook avec impression du logo de l’École.](2026-12-22_AV-48-ESTS-2026_433343.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
+| 23/12/2026 12:00 | 74/2026 | [prestation d impression de livrets de coloriage au profit des classes de ressource et de soutien](2026-12-23_74-2026_433763.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 23/12/2026 12:00 | consultation114/2026 | [IMPRESSION DE LIVRES](2026-12-23_consultation114-2026_433761.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
+| 23/12/2026 12:00 | 67/ESTC/2026 | [Prestations d'impression et d'édition d'un ouvrage](2026-12-23_67-ESTC-2026_424060.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 23/12/2026 16:00 | BC38/2026/ABHS | [Conception et l’impression des supports de communication de l’Agence du bassin du Sebou.](2026-12-23_BC38-2026-ABHS_429761.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (167)
+## Clôturés (170)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 12:30 | 31.FLAM.2026 | [Prestations d'impressions au profit de la Faculté de Langue Arabe Marrakech ( Impression de feuilles d'examens)](2026-12-19_31-FLAM-2026_432090.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 19/12/2026 12:00 | 31/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-19_31-12-FNC-2026_432350.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 19/12/2026 12:00 | 166/2026/FSJES/UMI | [PRESTATION D’IMPRESSION DES FEUILLES et ENVELOPPES DES EXAMENS DE LA SESSION DU PRINTEMPS (ORDINAIRE et RATTRAPAGE 2026-](2026-12-19_166-2026-FSJES-UMI_432333.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 19/12/2026 09:00 | 12-12-2026-FNC | [Prestations d'impression des feuilles d'examens au format A3 sur papier 80g](2026-12-19_12-12-2026-FNC_432284.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 23:20 | 05/2026 | [Impression et travaux de tirage dépendant de la Conservation des Villes d'El Jadida et Azemmour](2026-12-18_05-2026_431576.md) | CONSERVATEUR DES VILLES D'EL JADIDA ET AZZEMMOUR | EL JADIDA |
 | 18/12/2026 18:00 | 11/HB/2026/IMSK | [PRESTATION D'IMPRESSION](2026-12-18_11-HB-2026-IMSK_432224.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
@@ -154,6 +158,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 50/2026 | [Fournitures de produits d’impression au profit de l’ISMAC à l'occasion de la cérémonie de remise des diplômes le 28 déce](2026-12-14_50-2026_429249.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | RABAT |
 | 14/12/2026 12:00 | 56/BG/2026 | [Prestation d’impression pour la Préfecture de Fès](2026-12-14_56-BG-2026_429305.md) | WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH | MAROC, FES |
 | 14/12/2026 12:00 | 17/12/FOC/26 | [Achat d'impression pour la FLASH AM](2026-12-14_17-12-FOC-26_429233.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 14/12/2026 11:00 | 09/2026 | [IMPRESSION DES RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026.](2026-12-14_09-2026_425901.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
-| 14/12/2026 11:00 | 24/2026 | [Preparation et impression de cartes de visites pour l Ecole des Sciences de l Information.](2026-12-14_24-2026_427982.md) | ECOLE DES SCIENCES DE L'INFORMATION (ESI) | RABAT |
-| 14/12/2026 11:00 | 92/2026/BG | [Conception, Impression, confection, livraison et pose de panneaux d’identification du cercle Jamaa El Fna et Annexe admi](2026-12-14_92-2026-BG_428994.md) | WALI DE LA REGION MARRAKECH SAFI & GOUVERNEURDE LA PREFECTURE MARRAKECH | MARRAKECH |

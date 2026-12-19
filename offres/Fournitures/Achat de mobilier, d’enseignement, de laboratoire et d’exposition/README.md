@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:15 | 15/2026 | [Achat, livraison et pose de mobilier d’enseignement au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_15-2026_433715.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 21/12/2026 10:30 | 95/2026ESTF | [ACHAT DE MOBILIER D'ENSEIGNEMENT POUR LE COMPTE DU DEPARTEMNT G.INF RUBRIQUE :ACHAT DE MOBILIER D'ENSEIGNEMENT ET DE LAB](2026-12-21_95-2026ESTF_432839.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 21/12/2026 10:30 | 16/2026 | [Achat, livraison et pose de tableaux d’enseignement au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_16-2026_433717.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
+| 21/12/2026 15:00 | 14/2026 | [Achat de mobilier d’enseignement au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_14-2026_433713.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 21/12/2026 16:00 | 68/2026 | [Achat de mobilier d'enseignements en faveur de l'ENSAM Rabat relevant de l'UM5R dans le cadre du programme de renforceme](2026-12-21_68-2026_431075.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 22/12/2026 10:00 | 156/2026/FSO | [Achat de mobilier d'enseignement pour la Faculté des Sciences d'Oujda](2026-12-22_156-2026-FSO_433098.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 22/12/2026 10:30 | 91/MR/2026 | [Achat de Mobilier d'enseignement des salles de ressources pour la qualification et le soutien au profit des élèves en si](2026-12-22_91-MR-2026_433196.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |

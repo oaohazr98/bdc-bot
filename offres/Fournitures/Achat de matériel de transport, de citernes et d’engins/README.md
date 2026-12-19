@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 11:00 | 16/2026/CT | [ACHAT DES CHAINES NEIGES POUR VEHICULES](2026-12-19_16-2026-CT_431874.md) | Commune rurale de AIT OUQABLI | AZILAL |
-| 19/12/2026 13:00 | 26/2026 | [ACQUISITION D’UN CAMION EQUIPE D’UNE BENNE SATELLITE AU PROFIT DE LA COMMUNE Ait HANI PROVINCE DE TINGHIR](2026-12-19_26-2026_432490.md) | Commune rurale de AIT HANI | TINGHIR |
 | 21/12/2026 09:20 | 16/2026/BP | [Acquisition d'une voiture au profit du conseil provincial d'ASSA-ZAG](2026-12-21_16-2026-BP_432889.md) | Province de ASSA-ZAG | ASSA-ZAG |
 | 21/12/2026 11:00 | 21/ORH/2026/SM | [Achat de vélomoteur neufs pour le compte de l’ORMVA du Haouz](2026-12-21_21-ORH-2026-SM_432658.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ | MARRAKECH |
 | 21/12/2026 12:00 | 44/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-21_44-2026_432608.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
@@ -17,10 +15,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 24/2026 | [Acquisition d’une voiture de service pour la commune de BOUKHRAISS](2026-12-22_24-2026_432974.md) | commune BOUKHRISSE | KHOURIBGA |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (47)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 13:00 | 26/2026 | [ACQUISITION D’UN CAMION EQUIPE D’UNE BENNE SATELLITE AU PROFIT DE LA COMMUNE Ait HANI PROVINCE DE TINGHIR](2026-12-19_26-2026_432490.md) | Commune rurale de AIT HANI | TINGHIR |
+| 19/12/2026 11:00 | 16/2026/CT | [ACHAT DES CHAINES NEIGES POUR VEHICULES](2026-12-19_16-2026-CT_431874.md) | Commune rurale de AIT OUQABLI | AZILAL |
 | 18/12/2026 14:30 | 18/2026 | [ACHAT D'UN MOTOCYCLE](2026-12-18_18-2026_431870.md) | Commune EL MARBOUH | EL KELAA DES SRAGHNA |
 | 18/12/2026 14:00 | 13/2026 | [Acquisition d'une voiture utilitaire](2026-12-18_13-2026_431907.md) | Commune JOUALA | EL KELAA DES SRAGHNA |
 | 18/12/2026 11:30 | 28/2026 | [Acquisition d’un tracteur, une lame niveleuse et un remorque à benne](2026-12-18_28-2026_431546.md) | Commune rurale de BRACHOUA | KHEMISSET |
