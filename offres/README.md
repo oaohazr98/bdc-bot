@@ -1,14 +1,14 @@
 # Bons de commande par domaine
 
-Mis à jour le 19/12/2026 à 20:15. **1617** avis en cours.
+Mis à jour le 19/12/2026 à 21:23. **1622** avis en cours.
 
-## 🛒 Fournitures (999 en cours)
+## 🛒 Fournitures (1001 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **192** | 1077 |
+| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **192** | 1078 |
 | [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **107** | 560 |
-| [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **88** | 511 |
+| [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **89** | 512 |
 | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **72** | 420 |
 | [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **53** | 284 |
 | [Fournitures et produits d’entretien et de nettoyage](Fournitures/Fournitures%20et%20produits%20d%E2%80%99entretien%20et%20de%20nettoyage/README.md) | **40** | 228 |
@@ -27,8 +27,8 @@ Mis à jour le 19/12/2026 à 20:15. **1617** avis en cours.
 | [Achat de produits alimentaires pour usage humain](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20humain/README.md) | **15** | 89 |
 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **14** | 94 |
 | [Achat de produits d’impression, de reproduction et de photographie](Fournitures/Achat%20de%20produits%20d%E2%80%99impression%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **14** | 66 |
+| [Achat d’habillement](Fournitures/Achat%20d%E2%80%99habillement/README.md) | **14** | 120 |
 | [Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20diagnostic%2C%20de%20recherche%2C%20de%20d%C3%A9tection%2C%20de%20signalisation%20de%20d%C3%A9faut%20et/README.md) | **13** | 62 |
-| [Achat d’habillement](Fournitures/Achat%20d%E2%80%99habillement/README.md) | **13** | 119 |
 | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition](Fournitures/Achat%20de%20mobilier%2C%20d%E2%80%99enseignement%2C%20de%20laboratoire%20et%20d%E2%80%99exposition/README.md) | **12** | 32 |
 | [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **12** | 80 |
 | [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **9** | 58 |
@@ -77,14 +77,14 @@ Mis à jour le 19/12/2026 à 20:15. **1617** avis en cours.
 | [Matériels de lutte contre l’incendie (ONDA)](Fournitures/Mat%C3%A9riels%20de%20lutte%20contre%20l%E2%80%99incendie%20%28ONDA%29/README.md) | **0** | 1 |
 | [Produits alimentaires pour usage humain et animal (ONDA)](Fournitures/Produits%20alimentaires%20pour%20usage%20humain%20et%20animal%20%28ONDA%29/README.md) | **0** | 1 |
 
-## 🧰 Services (404 en cours)
+## 🧰 Services (405 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
 | [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **79** | 284 |
 | [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **65** | 403 |
 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20technique%2C%20de%20mobilier%20et%20des%20installations%20techniques/README.md) | **45** | 172 |
-| [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **43** | 219 |
+| [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **44** | 220 |
 | [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **24** | 89 |
 | [Prestations d’assistance et de conseil technique, juridique et comptable](Services/Prestations%20d%E2%80%99assistance%20et%20de%20conseil%20technique%2C%20juridique%20et%20comptable/README.md) | **19** | 51 |
 | [Entretien et maintenance des équipements informatique](Services/Entretien%20et%20maintenance%20des%20%C3%A9quipements%20informatique/README.md) | **16** | 74 |
@@ -127,15 +127,15 @@ Mis à jour le 19/12/2026 à 20:15. **1617** avis en cours.
 | [Services cloud](Services/Services%20cloud/README.md) | **0** | 2 |
 | [Traduction simultanée et traduction des documents et des œuvres littéraires, scientifiques](Services/Traduction%20simultan%C3%A9e%20et%20traduction%20des%20documents%20et%20des%20%C5%93uvres%20litt%C3%A9raires%2C%20scientifiques/README.md) | **0** | 2 |
 
-## 🏗️ Travaux (214 en cours)
+## 🏗️ Travaux (216 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
 | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **116** | 584 |
-| [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux/README.md) | **34** | 180 |
+| [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux/README.md) | **35** | 181 |
 | [Travaux d’installation de matériels divers](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers/README.md) | **22** | 143 |
+| [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **11** | 52 |
 | [Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20des%20espaces%20verts%20avec%20ou%20sans%20fourniture%20de%20graines%20et%20plantes/README.md) | **11** | 68 |
-| [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **10** | 51 |
 | [Travaux d’équipement et de renforcement des postes MT BT du réseau d’électricité](Travaux/Travaux%20d%E2%80%99%C3%A9quipement%20et%20de%20renforcement%20des%20postes%20MT%20BT%20du%20r%C3%A9seau%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **7** | 17 |
 | [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **5** | 13 |
 | [Travaux de signalétique et de signalisation (ONDA)](Travaux/Travaux%20de%20signal%C3%A9tique%20et%20de%20signalisation%20%28ONDA%29/README.md) | **2** | 2 |

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 21:00 | 23/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_23-2026-FDAS_432888.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 20/12/2026 12:00 | 69/2026/FSTBM | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-20_69-2026-FSTBM_432957.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 20/12/2026 12:00 | 23/FEGKS/2026 | [Achat de matériel informatique au profit de la Faculté D'Economie et de Gestion El Kelâa des Sraghna (Besoin de la forma](2026-12-20_23-FEGKS-2026_433166.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 20/12/2026 12:00 | 165FCT-FSAC/2026 | [Achat de matériel informatique pour (laboratoire de Génie des Matériaux, des Procédés et de l'Environnement-FSAC)](2026-12-20_165FCT-FSAC-2026_432942.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -171,6 +170,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 57/26 | [Achat de matériels informatiques](2026-12-22_57-26_433671.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 12:00 | 30-INV-2026 | [Achat de Matériel technique Agricole destiné au polygone pédagogique de l’IPSM de Mohammedia.](2026-12-22_30-INV-2026_433830.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 22/12/2026 12:00 | BCDSK/5/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE POUR L’HÔPITAL PSYCHIATRIQUE DE KENITRA](2026-12-22_BCDSK-5-2026_433789.md) | DISTRICT SANITAIRE DE KENITRA | KENITRA |
+| 22/12/2026 12:00 | 3/FNC/2026 | [Achat de matériel scientifique pour le laboratoire LAMISNE](2026-12-22_3-FNC-2026_433868.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 22/12/2026 12:15 | 03/12/FNC/2026 | [Achat de matériel d'enseignement pour le compte de l’Ecole Supérieure de Technologie d’Agadir](2026-12-22_03-12-FNC-2026_433016.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 13:00 | 95/2026/CRRAR | [Achat de climatiseurs dans le cadre de projet SOIL4MED](2026-12-22_95-2026-CRRAR_433031.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 13:15 | 28/DR-Marrakech/2026 | [Achat du matériel technique au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech-Safi et d](2026-12-22_28-DR-Marrakech-2026_433603.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
@@ -199,10 +199,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (885)
+## Clôturés (886)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 21:00 | 23/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_23-2026-FDAS_432888.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 19/12/2026 20:00 | 24/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_24-2026-FDAS_432882.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
 | 19/12/2026 18:00 | 34/2026 | [Achat de matériels informatiques au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (RIB).](2026-12-19_34-2026_432689.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
@@ -302,4 +303,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 113/FONC/2026/FLLA | [Achat de matériel informatique au profit du Laboratoire de recherche Littérature, Arts et Ingénierie pédagogique.](2026-12-18_113-FONC-2026-FLLA_431639.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 12:00 | 62/CHN/2026 | [Matériel technique](2026-12-18_62-CHN-2026_431588.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
 | 18/12/2026 12:00 | 23/HB/2026/FSTBM | [Achat de matériel informatique pour la Faculté des Sciences et Techniques Béni Mellal](2026-12-18_23-HB-2026-FSTBM_431579.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 18/12/2026 12:00 | 55/2026 | [Achat d'un PC portable au profit du commune territoriale el ganzra a la province de khemisset](2026-12-18_55-2026_431529.md) | Commune rurale de EL GANZRA | KHEMISSET |

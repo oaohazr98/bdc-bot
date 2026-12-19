@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | AV-48-ESTS-2026 | [Coffrets notebook avec impression du logo de l’École.](2026-12-22_AV-48-ESTS-2026_433343.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
+| 23/12/2026 10:00 | 57/2026 | [Impression de diplômes sécurisés pour le compte de l'Ecole Normale Supérieure de Fès.](2026-12-23_57-2026_433851.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 23/12/2026 12:00 | 74/2026 | [prestation d impression de livrets de coloriage au profit des classes de ressource et de soutien](2026-12-23_74-2026_433763.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 23/12/2026 12:00 | consultation114/2026 | [IMPRESSION DE LIVRES](2026-12-23_consultation114-2026_433761.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 23/12/2026 12:00 | 67/ESTC/2026 | [Prestations d'impression et d'édition d'un ouvrage](2026-12-23_67-ESTC-2026_424060.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |

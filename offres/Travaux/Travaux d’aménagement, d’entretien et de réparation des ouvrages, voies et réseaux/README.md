@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 29/2026 | [Travaux d’aménagement des sources d’eau aux douars au profit de la commune de Tainaste-province de Taza.  Ain Onsardabr](2026-12-22_29-2026_433264.md) | COMMUNE TAINASTE | TAZA |
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
+| 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (146)

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 38/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-21_38-2026-INRH-CRDAKHLA_433188.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
 | 21/12/2026 12:00 | 35/2026 | [ACHAT D'HABILLEMENT POUR OUVRIERS ET AYANT DROIT DE LA COMMUNE DE MARTIL.](2026-12-21_35-2026_432622.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 21/12/2026 13:00 | 69/ONSSA/DR-RSK/2026 | [Acquisition de vêtements de travail, d’hygiène et de protection au profit du personnel des services de la Direction Régi](2026-12-21_69-ONSSA-DR-RSK-2026_433638.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
+| 22/12/2026 09:00 | 28/2026 | [Achat de blouses blanches médicales au profit du District Sanitaire Casa-Anfa.](2026-12-22_28-2026_433863.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 22/12/2026 11:00 | 12/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-22_12-2026_433517.md) | Commune de AMERSID | MIDELT |
 | 23/12/2026 10:00 | consultation116/2026 | [ACHAT DE VETEMENTS DE SPORTS](2026-12-23_consultation116-2026_433777.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 
