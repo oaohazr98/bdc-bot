@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (78)
+## ⏳ En cours (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:00 | 76/CUT/2026 | [Achat des articles de plomberie pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-19_76-CUT-2026_432653.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 19/12/2026 15:00 | 15/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_15-2026-CPA_432635.md) | Province de AOUSSERD | AOUSSERD |
-| 19/12/2026 15:00 | 14/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_14-2026-CPA_432629.md) | Province de AOUSSERD | AOUSSERD |
-| 19/12/2026 15:00 | 342/2026 | [Matériel de Plomberie et des articles sanitaires pour la FMPDF.](2026-12-19_342-2026_432715.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 19/12/2026 15:00 | CPA/14/2026 | [ACHAT D'ARTICLE SANITAIRES ET DE PLOMBERIE](2026-12-19_CPA-14-2026_432680.md) | Province de AOUSSERD | AOUSSERD |
-| 19/12/2026 15:10 | CPA/15/2026 | [ACHAT DE MATERIEL ELECTRIQUE.](2026-12-19_CPA-15-2026_432697.md) | Province de AOUSSERD | AOUSSERD |
-| 19/12/2026 17:00 | 92/2026 | [Achat d'articles de menuiserie pour l'ENSM:](2026-12-19_92-2026_432813.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 19/12/2026 18:00 | 33/2026 | [Achat de fournitures de plomberie pour le compte de la Faculté des Lettres et des Sciences Humaines Saïs Fès.](2026-12-19_33-2026_432501.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 10:00 | 48/2026 | [ACHAT DE PEINTURE](2026-12-20_48-2026_432944.md) | Commune BNI OUAL | SIDI KACEM |
 | 20/12/2026 12:30 | 007.2026BF | [Achat de Matière d’Œuvre et Petit Outillage destinée à la formation pour la filière (FROIT ET GENIE THERMIQUE) au profit](2026-12-20_007-2026BF_433013.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE EL WAHDA TARFAYA | LAAYOUNE |
@@ -68,9 +61,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 55/2026 | [Achat de la matière d’œuvre et petit outillage « Plomberie Sanitaire ».](2026-12-21_55-2026_433349.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 12:03 | 111/2026 | [Achat d'article de plomberie.](2026-12-21_111-2026_432925.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 21/12/2026 12:39 | 44/2026 | [Achat de fournitures et accessoires électriques](2026-12-21_44-2026_433778.md) | DELEGATION DES PECHES MARITIMES DE SAFI | MAROC, SAFI |
+| 21/12/2026 13:00 | 48/2026 | [ACHAT DE PETIT MATÉRIEL](2026-12-21_48-2026_431586.md) | Commune rurale de ASSAIS | ESSAOUIRA |
 | 21/12/2026 14:00 | 50/2026 | [ACHAT DE LA MATIERE D'OEUVRE "QUINCAILLERIE" AU PROFIT DE CFPL GUERCIF](2026-12-21_50-2026_432441.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 14:00 | 48/2026 | [ACHAT DE LA MATIERE D'OEUVRE "ELECTRICITE DE BATIMENT" AU PROFIT DE CFPL TAOURIRT](2026-12-21_48-2026_432379.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 15:00 | 08MO/2026 | [Achat de Matière d’Œuvre et Petit Outillage « ELECTRICITE» nécessaires pour la formation des établissements relevant du ](2026-12-21_08MO-2026_433780.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
+| 21/12/2026 15:00 | 45/BC/2026 | [Achat d’articles de droguerie, fournitures électriques, articles de plomberie et quincaillerie au profit de la direction](2026-12-21_45-BC-2026_433792.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 21/12/2026 16:30 | 36/2026/DRANEF-CS | [Achat de matériaux pour le compte de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Casablanca-Setta](2026-12-21_36-2026-DRANEF-CS_433113.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA, EL JADIDA, BENSLIMANE, SETTAT |
 | 22/12/2026 09:00 | 52/2026 | [ACHAT DE LA MATIERE D'OEUVRE "ALUMINIUM" AU PROFIT DE CF TAOURIRT](2026-12-22_52-2026_433346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 22/12/2026 09:45 | 15/SAK/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE](2026-12-22_15-SAK-2026_433311.md) | Commune rurale de SIDI AHMED EL KHADIR | SETTAT |
@@ -85,10 +80,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 97/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-23_97-FE-2026_432461.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 24/12/2026 10:00 | 58/2026 | [Achat d'articles de droguerie, d'électricité et de plomberie sanitaire pour le compte de l’ADER-Fès.](2026-12-24_58-2026_433060.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (340)
+## Clôturés (347)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 17:00 | 92/2026 | [Achat d'articles de menuiserie pour l'ENSM:](2026-12-19_92-2026_432813.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 19/12/2026 15:10 | CPA/15/2026 | [ACHAT DE MATERIEL ELECTRIQUE.](2026-12-19_CPA-15-2026_432697.md) | Province de AOUSSERD | AOUSSERD |
+| 19/12/2026 15:00 | 76/CUT/2026 | [Achat des articles de plomberie pour l’entretien des bâtiments de la Cité Universitaire de Tétouan.](2026-12-19_76-CUT-2026_432653.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 19/12/2026 15:00 | 15/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_15-2026-CPA_432635.md) | Province de AOUSSERD | AOUSSERD |
+| 19/12/2026 15:00 | 14/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_14-2026-CPA_432629.md) | Province de AOUSSERD | AOUSSERD |
+| 19/12/2026 15:00 | 342/2026 | [Matériel de Plomberie et des articles sanitaires pour la FMPDF.](2026-12-19_342-2026_432715.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 19/12/2026 15:00 | CPA/14/2026 | [ACHAT D'ARTICLE SANITAIRES ET DE PLOMBERIE](2026-12-19_CPA-14-2026_432680.md) | Province de AOUSSERD | AOUSSERD |
 | 19/12/2026 13:30 | 14INV/2026 | [Achat de matériel technique pour la FMPDF](2026-12-19_14INV-2026_432598.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 12:15 | 54/CUC/2026 | [Article et fourniture de quincaillerie](2026-12-19_54-CUC-2026_432302.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 23/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LE COMMUNE SIDI MOUSSA LAMHAYA](2026-12-19_23-2026_431260.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
@@ -182,10 +184,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | 23/2026 | [ACHAT PETIT MATÉRIEL](2026-12-16_23-2026_430719.md) | Commune rurale de EL KBAB | KHENIFRA |
 | 16/12/2026 18:00 | 28/2026 | [Achat de matière d’œuvre et de petit outillage destinés aux travaux pratiques des filières du génie électrique : électri](2026-12-16_28-2026_428049.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 16/12/2026 18:00 | 22/2026 | [ACHAT DE PETIT MATÉRIEL ÉLECTRIQUE](2026-12-16_22-2026_430683.md) | Commune rurale de EL KBAB | KHENIFRA |
-| 16/12/2026 16:00 | 94/2026/INRH/CRT | [Fourniture et fabrication de chariot pour la multinet HydroBios MIDI pour URDO-CR-TANGER](2026-12-16_94-2026-INRH-CRT_430589.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 16/12/2026 16:00 | 93/2026/INRH/CRT | [Fourniture et fabrication de supports d’installation/déploiement du courantomètre électromagnétique JFE Advantech INFINI](2026-12-16_93-2026-INRH-CRT_430571.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 16/12/2026 16:00 | 33/I/2026 | [Achat de fournitures et matières pour peinture des bâtiments administratifs au sein des établissements scolaires](2026-12-16_33-I-2026_430148.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
-| 16/12/2026 16:00 | 23/2026/Annulation | ❌ [Annulation de l'avis d'achat 23/2026 ayant pour objet: Fourniture des équipements et accessoires destinés à compléter l’](2026-12-16_23-2026-Annulation_430463.md) | DIRECTEUR DE LA PRISON LOCALE DE ES-SMARA | ES-SEMARA |
-| 16/12/2026 15:15 | 70/AGM/2026 | [ACHAT DU MATERIEL TECHNIQUE AU PROFIT DE LA CT AGADIR MELLOUL PROVINCE DE TAROUDANT](2026-12-16_70-AGM-2026_429929.md) | C.T. de AGADIR MELLOUL | TAROUDANNT |
-| 16/12/2026 15:15 | 15/CPA/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-16_15-CPA-2026_430380.md) | Province de AOUSSERD | AOUSSERD |
-| 16/12/2026 15:13 | 110/2026 | [Achat d'articles de plomberie.](2026-12-16_110-2026_429158.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |

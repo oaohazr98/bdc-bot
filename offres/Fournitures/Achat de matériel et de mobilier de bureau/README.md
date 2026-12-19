@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (112)
+## ⏳ En cours (107)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:00 | 90/FLSHM-MOH/2026 | [Achat de mobilier de bureau](2026-12-19_90-FLSHM-MOH-2026_432668.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC |
-| 19/12/2026 15:00 | 04/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_04-12-FNC-2026_432595.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 19/12/2026 15:00 | 37/DSFA/2026 | [Achat de mobilier de bureau au profit du district sanitaire FAHS-ANJRA.](2026-12-19_37-DSFA-2026_432659.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
-| 19/12/2026 16:00 | 130/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-19_130-2026-ENSAO_432618.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 19/12/2026 16:15 | 97/2026/INRH/CRT | [Achat de Smartphone Android destiné à la collecte de données en milieu maritime pour La pêche sentinelle-CR-TANGER](2026-12-19_97-2026-INRH-CRT_432816.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 19/12/2026 17:30 | BC-261-ISSS-2026 | [Achat de mobilier de bureau au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Has](2026-12-19_BC-261-ISSS-2026_432491.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 22:30 | 78/2026 | [FOURNITURE ET POSE DU RAYONNAGE MÉTALLIQUE.](2026-12-19_78-2026_432934.md) | Commune territorial ISSAFEN | TATA |
 | 20/12/2026 09:30 | BC-FC-15-ISSS-2026 | [Achat de mobilier de bureau destiné à l’aménagement de l’espace de la salle de l’unité de recherche PISAN dans le cadre ](2026-12-20_BC-FC-15-ISSS-2026_432945.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 20/12/2026 12:30 | 81/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_81-2026_433219.md) | Commune territorial ISSAFEN | TATA |
@@ -79,6 +73,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 23/DR-MARRAKECH/2026 | [Achat de mobilier de bureau au profit des Directions Provinciales de l’Entraide Nationale de : El Youssoufia-Errhamna-Ka](2026-12-21_23-DR-MARRAKECH-2026_433549.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
 | 21/12/2026 16:00 | 016/2026 | [Achat de matériel de bureau au profit de la Faculté des Sciences appliquées de Safi.](2026-12-21_016-2026_433704.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 22/12/2026 08:00 | 21/12/FOC/26 | [Achat de mobilier du bureau pour la FLASH AM](2026-12-22_21-12-FOC-26_431601.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 22/12/2026 08:00 | 34/2026/DRIO | [Achat d'un coffre-fort au profit de la DRI d'Oujda](2026-12-22_34-2026-DRIO_433816.md) | DIRECTION REGIONALE DES IMPOTS DE LA PREFECTURE OUJDA-ANGAD ET DES PROVINCES DE NADOR, DE DRIOUCH, DE JERADA, DE BERKANE, DE TAOURIRT, DE GUERCIF ET DE FIGUIG | OUJDA-ANGAD |
 | 22/12/2026 09:00 | 68/2026 | [Achat d'un destructeur de documents au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_68-2026_433260.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 09:00 | 67/2026 | [Achat de Mobilier de Bureau au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_67-2026_433253.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 09:00 | 65/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_65-2026_433236.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
@@ -119,10 +114,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 25/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-24_25-2026_433197.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (447)
+## Clôturés (453)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 17:30 | BC-261-ISSS-2026 | [Achat de mobilier de bureau au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Has](2026-12-19_BC-261-ISSS-2026_432491.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 19/12/2026 16:15 | 97/2026/INRH/CRT | [Achat de Smartphone Android destiné à la collecte de données en milieu maritime pour La pêche sentinelle-CR-TANGER](2026-12-19_97-2026-INRH-CRT_432816.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
+| 19/12/2026 16:00 | 130/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-19_130-2026-ENSAO_432618.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 19/12/2026 15:00 | 90/FLSHM-MOH/2026 | [Achat de mobilier de bureau](2026-12-19_90-FLSHM-MOH-2026_432668.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC |
+| 19/12/2026 15:00 | 04/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_04-12-FNC-2026_432595.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 19/12/2026 15:00 | 37/DSFA/2026 | [Achat de mobilier de bureau au profit du district sanitaire FAHS-ANJRA.](2026-12-19_37-DSFA-2026_432659.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 19/12/2026 13:30 | 1/1/INV/2026 | [Achat de mobilier de bureau pour le laboratoire LAMISNE](2026-12-19_1-1-INV-2026_432578.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 19/12/2026 12:30 | 24/2026 | [ACHAT DES COFFRES-FORTS BLINDÉS](2026-12-19_24-2026_432447.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
 | 19/12/2026 12:00 | 208/2026 | [Achat de mobilier de bureau au profit de l'ENSA de Safi](2026-12-19_208-2026_432310.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -217,9 +218,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | 18/FLLAN/2026 | [photocopieurs multifonctions monochromes Ricoh A3 au equivalant](2026-12-16_18-FLLAN-2026_430740.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
 | 16/12/2026 18:55 | 55/2026/DPJSK | [ACHAT DE MOBILIER DE BUREAU POUR MAISON DE JEUNES AL MADINA ET BELKSIRI RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNE](2026-12-16_55-2026-DPJSK_430764.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |
 | 16/12/2026 18:00 | 19/2026 | [Achat de mobilier de bureau pour l'équipement des établissements de jeunesse relevant de la Direction Provinciale de la ](2026-12-16_19-2026_430716.md) | DELEGUE PREFECTORAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS- PREFECTURE D'ALFIDA-MERS SULTAN | CASABLANCA |
-| 16/12/2026 18:00 | 21-2026 | [ACHAT LIVRAISON ET INSTALLATION DE MOBILIER POUR LA DIRECTION PROVINCIALE DU DEPARTEMENT DE LA JE UNESSE –AZILAL--](2026-12-16_21-2026_430697.md) | Délégation Provinciale de la Jeunesse et des Sports d'Azilal | AZILAL |
-| 16/12/2026 17:45 | 47/2026 | [Achat de matériel de bureau pour la Direction Provinciale de l'Equipement, du Transport et de la Logistique d'Agadir Ida](2026-12-16_47-2026_430732.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE AGADIR IDDA OUTANAN | AGADIR IDA OU TANANE |
-| 16/12/2026 17:15 | BCE/GEP/86/2026 | [Fourniture et mise en place des stores à enrouleur jour et nuit au niveau des locaux relevant du siège de la DPETL de Ma](2026-12-16_BCE-GEP-86-2026_430708.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 16/12/2026 17:00 | 57/2026 | [ACHAT DE PHOTOCOPIEUR MULTIFONCTION](2026-12-16_57-2026_430609.md) | DIRECTEUR DE L'ECOLE D'AGRICULTURE TEMARA | SKHIRATE-TEMARA |
-| 16/12/2026 17:00 | 13/2026 | [ACHAT DE MOBILIER DE BUREAU DESTINE AUX MAISONS DES JEUNES (NAHDA) RELEVANT DE LA DIRECTION PROVINCIALE DU MINISTERE DEL](2026-12-16_13-2026_430617.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
-| 16/12/2026 16:30 | 83/2026 | [Achat de matériels et mobiliers de bureaux pour le compte de la direction Provinciale de l’Equipement du Transport et de](2026-12-16_83-2026_430637.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |

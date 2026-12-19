@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 16:00 | 79/2026/INRH/CRA | [Achat de petit outillage pour le LSSMM/CR/INRH/AGADIR.](2026-12-19_79-2026-INRH-CRA_432513.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 20/12/2026 12:00 | 14/2026 | [Achat de pièce de rechange pour matériel informatique](2026-12-20_14-2026_415051.md) | Commune EL GANTOUR | YOUSSOUFIA |
 | 21/12/2026 09:00 | 60/ENCG-UMI/2026 | [Achat de six tablettes destinées aux membres de l’équipe de recherche du laboratoire LAPREMI-ENCG-UMI.](2026-12-21_60-ENCG-UMI-2026_432555.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 21/12/2026 09:00 | 41/2026 | [Achat de fournitures et accessoires informatiques](2026-12-21_41-2026_433716.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
@@ -31,10 +30,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 
-## Clôturés (80)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 16:00 | 79/2026/INRH/CRA | [Achat de petit outillage pour le LSSMM/CR/INRH/AGADIR.](2026-12-19_79-2026-INRH-CRA_432513.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 19/12/2026 12:00 | 35/ctb/2026 | ❌ [décision d'annulation du Bon de commande N° 32/CTB/2026](2026-12-19_35-ctb-2026_431754.md) | Commune de EL BORJ | KHENIFRA |
 | 18/12/2026 16:00 | 14/2026 | [ACHAT DE FOURNITURE D'INFORMATIQUE](2026-12-18_14-2026_431483.md) | Commune rurale de BENI GUIL | FIGUIG |
 | 18/12/2026 16:00 | 39/CCISCS/DAF/2026 | [Achat de fourniture pour le matériel informatique](2026-12-18_39-CCISCS-DAF-2026_431558.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |

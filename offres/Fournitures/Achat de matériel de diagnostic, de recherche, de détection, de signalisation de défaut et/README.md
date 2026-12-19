@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 17:00 | 66/2026/FSTBM | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-19_66-2026-FSTBM_432830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 19/12/2026 17:00 | 18/2026 | [FOURNITURE DES PANNEAUX DE SIGNALISATION POUR LE COMPTE DU GROUPEMENT DES COLLECTIVITES TERRITORIALES AL WAHDA](2026-12-19_18-2026_429395.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 20/12/2026 09:00 | 07INV-FSAC/2026 | [Achat de matériel scientifique pour (Département de Géologie-FSAC)](2026-12-20_07INV-FSAC-2026_432922.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 20/12/2026 17:00 | 41/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-20_41-2026_433577.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 21/12/2026 09:00 | 455/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - projet ASTER](2026-12-21_455-ENA-2026_412722.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -22,10 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 103/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-22_103-2026-CRRATNG_432255.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 09:30 | 104/2026/CRRATNG | [Acquisition de matériel scientifique pour projet PRIMA](2026-12-22_104-2026-CRRATNG_432970.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 
-## Clôturés (47)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 17:00 | 66/2026/FSTBM | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-19_66-2026-FSTBM_432830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 19/12/2026 17:00 | 18/2026 | [FOURNITURE DES PANNEAUX DE SIGNALISATION POUR LE COMPTE DU GROUPEMENT DES COLLECTIVITES TERRITORIALES AL WAHDA](2026-12-19_18-2026_429395.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 19/12/2026 12:00 | 121/2026 | [Acquisition de matériel scientifique](2026-12-19_121-2026_432378.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 19/12/2026 12:00 | 40/2026 | ❌ [Décision d'Annulation du bon de commande N°37/2026 ayant objet : Acquisition et pose de panneaux de signalisation routiè](2026-12-19_40-2026_432320.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
 | 18/12/2026 16:15 | 91/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-18_91-2026_432176.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |

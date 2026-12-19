@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 16:00 | 18/bp/2026 | [Achat de materiaux de construction](2026-12-19_18-bp-2026_432746.md) | PROVINCE DE MIDELT | MIDELT |
 | 20/12/2026 12:00 | 39/CTASRIR/2026 | [Achat de chaux](2026-12-20_39-CTASRIR-2026_432961.md) | Commune d' ASRIR | GUELMIM |
 | 20/12/2026 12:00 | 38/CTASRIR/2026 | [Achat de peinture](2026-12-20_38-CTASRIR-2026_432960.md) | Commune d' ASRIR | GUELMIM |
 | 20/12/2026 13:00 | 30-2026 | [ACHAT DE PEINTURE](2026-12-20_30-2026_432823.md) | Commune LABKHATI | SAFI |
@@ -31,10 +30,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 13:00 | 13/2026 | [ACHAT DE PEINTURE POUR LES BESOINS DE LA COMMUNE](2026-12-21_13-2026_433227.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
-## Clôturés (134)
+## Clôturés (135)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 16:00 | 18/bp/2026 | [Achat de materiaux de construction](2026-12-19_18-bp-2026_432746.md) | PROVINCE DE MIDELT | MIDELT |
 | 19/12/2026 12:00 | 74/2026 | [Achat de matériel de construction](2026-12-19_74-2026_430925.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 18/12/2026 17:30 | 19/2026 | [ACHAT DE CIMENT.](2026-12-18_19-2026_432227.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
@@ -134,4 +134,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 20:30 | 99/2026/BG/PACA | [Achat de matériaux de construction pour entretien bâtiments administratifs.](2026-12-13_99-2026-BG-PACA_429052.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
 | 13/12/2026 17:30 | 80/2026 | [Achat de matériaux de construction pour la DPEE de Meknès](2026-12-13_80-2026_428978.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 16:34 | 107/2026 | [Achat de verre.](2026-12-13_107-2026_426777.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
-| 13/12/2026 16:30 | BC/58/2026/CH | [Acquisition de la chaux et du plâtre nécessaires à l'entretien routier du réseau relevant de la DPETL de Chefchaouen, Pr](2026-12-13_BC-58-2026-CH_428860.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | MAROC, CHEFCHAOUEN |

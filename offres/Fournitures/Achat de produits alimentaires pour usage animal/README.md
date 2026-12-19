@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 12:00 | 43/2026 | [FRAIS DE FOURNITURE DE BETAIL ET HARNACHEMENT](2026-12-21_43-2026_432593.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 22/12/2026 10:00 | 27-INV-2026 | [Achat de produits Alimentaire pour l’atelier de la production animale de l’IPSM de Mohammedia](2026-12-22_27-INV-2026_433812.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 
 ## Clôturés (7)
 

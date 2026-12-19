@@ -6,21 +6,22 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 14:30 | 144/2026 | [Impression pour l'organisation d'une manifistation scientifique](2026-12-19_144-2026_432667.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 20/12/2026 14:00 | 43/2026 | [Organisation d'une réception ( location de matériel et de mobilier ) au sein de la Cité Universitaire Kénitra 2](2026-12-20_43-2026_433308.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 20/12/2026 17:00 | 48/2026/CUK1 | [prestations de restauration légère et de réception destinées à accompagner les manifestations culturelles et sportives o](2026-12-20_48-2026-CUK1_433584.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 21/12/2026 09:00 | 128/2026 | [Organisation de manifestations culturelles et sportives](2026-12-21_128-2026_433244.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 21/12/2026 12:00 | 24/BC/2026 | [Prestation d’animation, de sonorisation, d’audiovisuel et d’accueil à l’occasion de l’organisation du 1er Congrès provin](2026-12-21_24-BC-2026_432904.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 12:00 | 65/2026 | [FRAIS D'ANIMATION ARTISTIQUE ET CULTURELLE A L’OCCASION DE LA CÉLÉBRATION DE ANNELÉE AMAZIGH 2977 A LA COMMUNE D’AIT BAH](2026-12-21_65-2026_432535.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 21/12/2026 14:00 | Consultation143-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-21_Consultation143-2026ENSAM_432173.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 22/12/2026 09:00 | 14/12/FNC/2026 | [Prestation relative à l’organisation d’événements Scientifiques au profit de l'EST Guelmim.](2026-12-22_14-12-FNC-2026_433814.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 22/12/2026 12:00 | 48/2026/FLSHO | [Frais d'organisation des colloques scientifiques](2026-12-22_48-2026-FLSHO_433205.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 23/12/2026 13:00 | 40/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_40-2026_432671.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 13:00 | 43/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_43-2026_432910.md) | COMMUNE MAJJATE | MEKNES |
 
-## Clôturés (36)
+## Clôturés (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 14:30 | 144/2026 | [Impression pour l'organisation d'une manifistation scientifique](2026-12-19_144-2026_432667.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 19/12/2026 12:00 | 68-ESEFB-2026 | [Organisation d'un événement scientifique « EdTech Innovation Week » pour le compte de l'École Supérieure de l'Éducation ](2026-12-19_68-ESEFB-2026_432411.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 19/12/2026 12:00 | 32/12/FNC/2026 | [Restauration collective des doctorants et membres du laboratoire IRF-SIC :Journée Scientifique IRF-SIC Lab 2026](2026-12-19_32-12-FNC-2026_432363.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 13:00 | 81/I2S/2026 | [Prestation de restauration dans le cadre d’Equipe de recherche en sciences du sport.](2026-12-18_81-I2S-2026_431833.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |

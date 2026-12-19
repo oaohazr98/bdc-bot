@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (69)
+## ⏳ En cours (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:00 | 80/FONC/2026/ESEFK | [Réception pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le thème](2026-12-19_80-FONC-2026-ESEFK_432683.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
-| 19/12/2026 15:00 | 79/FONC/2026/ESEFK | [Restauration pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le th](2026-12-19_79-FONC-2026-ESEFK_432679.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
-| 19/12/2026 15:30 | 15/bp/2026 | [Frais d'Hébergement, de Restauration et de Réception A L’occasion Des Missions De Service Et réunions au profit de conse](2026-12-19_15-bp-2026_432727.md) | PROVINCE DE MIDELT | MIDELT |
-| 19/12/2026 16:05 | 02-2026 | [Achat de produit d'alimentation générale Dans le Cadre des examens de la session d'automne 2027](2026-12-19_02-2026_432773.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
-| 19/12/2026 16:30 | 172/2026 | [Frais de restauration des jurys dans le cadre du concours de recrutement des maîtres de conférences le le 21 Décembre 20](2026-12-19_172-2026_432753.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 19/12/2026 18:00 | 40-ABHOER-2026 | [Hébergement, réception et restauration des invités et du personnel de l’Agence](2026-12-19_40-ABHOER-2026_432872.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 19/12/2026 18:00 | 37CT.SB/2026 | [FRAIS DE RÉCEPTION ET DE RESTAURATION (ENVENIMEMENT DE OUVERTURE OFFICIELLE DU COMPLEXE SOCIO-SPORTIF CT SIDI BOURJA).](2026-12-19_37CT-SB-2026_432793.md) | C.T. SIDI BORJA | TAROUDANNT |
 | 20/12/2026 12:00 | 48/2026 | [Service de réception à l’occasion du lancement du projet AWMI à l’Ecole Supérieure Roi Fahd de Traduction](2026-12-20_48-2026_433008.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
@@ -61,6 +56,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 55/2026 | [la realisation des prestations de restauration.](2026-12-21_55-2026_433625.md) | Commune SOUR EL AAZ | EL KELAA DES SRAGHNA |
 | 21/12/2026 12:00 | 70/2026 | [PRESTATION D HEBERGEMENT ET RESTAURATION AU PROFIT DES ACTIVITES ORGANISES PAR LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-21_70-2026_432956.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 21/12/2026 14:00 | ENSA/BC0073/2026 | [PRESTATION D’ACCUEIL (HOTESSE D D’ACCUEIL) AU PROFIT DE L’ECOLE NATIONALE DES SCIENCES APPLIQUEES DE KENITRA](2026-12-21_ENSA-BC0073-2026_433216.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES KENITRA | KENITRA |
+| 21/12/2026 14:16 | ANNULATION/BC-35/2026 | ❌ [Décision d'annulation d'avis d'achat sur bon de commande N° : 35/2026 relatif à : Frais de restauration à l'occasion des](2026-12-21_ANNULATION-BC-35-2026_433791.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 16:00 | 11/2026 | [Prestation de restauration au profit Du personnel chargé de la surveillance d’examen d’aptitude professionnelle au sein ](2026-12-21_11-2026_433414.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
@@ -76,10 +72,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (331)
+## Clôturés (336)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 16:30 | 172/2026 | [Frais de restauration des jurys dans le cadre du concours de recrutement des maîtres de conférences le le 21 Décembre 20](2026-12-19_172-2026_432753.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 19/12/2026 16:05 | 02-2026 | [Achat de produit d'alimentation générale Dans le Cadre des examens de la session d'automne 2027](2026-12-19_02-2026_432773.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 19/12/2026 15:30 | 15/bp/2026 | [Frais d'Hébergement, de Restauration et de Réception A L’occasion Des Missions De Service Et réunions au profit de conse](2026-12-19_15-bp-2026_432727.md) | PROVINCE DE MIDELT | MIDELT |
+| 19/12/2026 15:00 | 80/FONC/2026/ESEFK | [Réception pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le thème](2026-12-19_80-FONC-2026-ESEFK_432683.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
+| 19/12/2026 15:00 | 79/FONC/2026/ESEFK | [Restauration pour 30 personnes le 30 Décembre 2026 dans le cadre de l’organisation d’une journée de formation sous le th](2026-12-19_79-FONC-2026-ESEFK_432679.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
 | 19/12/2026 14:00 | 05/12/FNC/2026 | [Frais de réception et restauration dans la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_05-12-FNC-2026_432601.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 19/12/2026 13:00 | 1/11/FNC/2026 | [Prestations de restauration (Pause-café et déjeuner) au profit de la FSHS Es-semara, dès le 21/12/2026 au 26/12/2026](2026-12-19_1-11-FNC-2026_432546.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - ES SEMARA | ES-SEMARA |
 | 19/12/2026 13:00 | 018/FLLAS/2026 | [Hébergement en hôtel au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-19_018-FLLAS-2026_432533.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
@@ -175,8 +176,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 56/FSJESS/2026 | [RESTAURATION DANS LE CADRE D'UN EVENEMENT](2026-12-16_56-FSJESS-2026_430442.md) | FACULTE DES SCIENCES JURIDIQUES,ECONOMIQUES ET SOCIALE – SOUISSI | MAROC, RABAT |
 | 16/12/2026 15:00 | 47/2026 | [Organisation d’une réception au profit des invités de la DPETL de TanTan](2026-12-16_47-2026_430397.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT TRANSPORT ET LOGISTIQUE A TANTAN | TAN-TAN |
 | 16/12/2026 15:00 | 140/2026 | [Prestation de réception améliorée](2026-12-16_140-2026_430392.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
-| 16/12/2026 15:00 | 03/12/FNC/2026 | [Frais de réception et restauration dans la Faculté de Médecine et de Pharmacie- Laayoune](2026-12-16_03-12-FNC-2026_430384.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 16/12/2026 15:00 | 70/flb/2026 | [Prestation d'hébergement de 3 nuitées pour 2 personnes (2 chambres singles) en demi-pension pour une conférence de group](2026-12-16_70-flb-2026_430339.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 16/12/2026 15:00 | 106/26 | [Hébergement à l'occasion d' une soutenance sous le théme"فعالية الأنشطة الموسيقية القائمة على الدعامات و الموارد الرقمية](2026-12-16_106-26_430130.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
-| 16/12/2026 15:00 | 11/2026 | [PRESTATION DE RECEPTIONS COLLECTIF DES ASSOCIATIONS BENEFICIAIRES DE FORMATION A LA MAISON DES JEUNES AL MASSIRA JERADA.](2026-12-16_11-2026_430412.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
-| 16/12/2026 15:00 | 75/2026 | [Prestations de restauration au profit des bénéficiaires du programme relative à l’animation des établissements de la jeu](2026-12-16_75-2026_430204.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |

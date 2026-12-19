@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 17:00 | 070-2026 | [Entretien et réparation courant de matériel informatique .](2026-12-19_070-2026_432848.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 21/12/2026 09:00 | 26/2026 | [Entretien et réparation de matériel informatique pour le complexe de formation professionnelle industriel OUJDA.](2026-12-21_26-2026_432034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 09:00 | 49/2026 | [Entretien et maintenance du matériel informatique .](2026-12-21_49-2026_432050.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
 | 21/12/2026 09:00 | 89/12/FNC/2026 | [entretien et réparation des matériels informatiques](2026-12-21_89-12-FNC-2026_433439.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
@@ -24,10 +23,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:30 | 32/2026 | [Entretien et réparation de matériel informatique](2026-12-22_32-2026_433367.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 23/12/2026 10:00 | 23-FCA-2026 | [Entretien et maintenance des équipements informatique](2026-12-23_23-FCA-2026_433535.md) | Fédération des Chambres d'Artisanat | RABAT |
 
-## Clôturés (57)
+## Clôturés (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 17:00 | 070-2026 | [Entretien et réparation courant de matériel informatique .](2026-12-19_070-2026_432848.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 18/12/2026 16:00 | OFP/DRSM/CFPSA/BC09/2026 | [Réparation des équipements informatiques en panne du CFP SOCIAL AGADIR.](2026-12-18_OFP-DRSM-CFPSA-BC09-2026_432167.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 15:00 | 41/EXP/2026 | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-18_41-EXP-2026_431929.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 18/12/2026 15:00 | 28/FONC/DRCAFM/2026 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-18_28-FONC-DRCAFM-2026_432037.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |

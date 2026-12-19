@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:20 | 52/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_52-FMD-2026_432202.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 22/12/2026 10:00 | 54/2026 | [Certification de la conformité de l’état des factures non payées dans les délais pour le quatrième trimestre de l’exerci](2026-12-22_54-2026_433233.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 22/12/2026 12:00 | 22/2026/CRRAK | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-22_22-2026-CRRAK_433220.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
+| 22/12/2026 12:00 | 23/2026/DRANEF-SM | [Assistance technique par un laboratoire spécialisé pour le contrôle de la qualité des matériaux et des travaux de réhabi](2026-12-22_23-2026-DRANEF-SM_433804.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | TAROUDANNT |
+| 22/12/2026 12:00 | 22/2026/DRANEF-SM/SDFPEF | [Assistance technique pour le suivi et le contrôle des travaux de réhabilitation et d’entretien de la piste forestière Za](2026-12-22_22-2026-DRANEF-SM-SDFPEF_433801.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | TAROUDANNT |
 | 22/12/2026 13:00 | 29/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-22_29-INV-DRCAFM-2026_433051.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |
 | 23/12/2026 12:00 | 0034-2026 | [Assistance technique et administrative à la Direction Régionale de l’ONSSA de Dakhla-Oued Eddahab](2026-12-23_0034-2026_433199.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |

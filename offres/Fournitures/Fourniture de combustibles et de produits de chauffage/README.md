@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:00 | 77/CUT/2026 | [Achat de carburant pour de la cité universitaire Tétouan](2026-12-19_77-CUT-2026_432656.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 19/12/2026 16:15 | 19/bp/2026 | [Achat de bois chauffage](2026-12-19_19-bp-2026_432761.md) | PROVINCE DE MIDELT | MIDELT |
 | 21/12/2026 09:00 | AA55/2026 | [Achat de bois de chauffage pour le CF Moyen Atlas](2026-12-21_AA55-2026_432754.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
 | 21/12/2026 09:00 | 73/2026 | [Achat de Combustible (Gasoil) pour les groupes électrogènes au profit des établissements sanitaires relevant du District](2026-12-21_73-2026_433639.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 21/12/2026 10:00 | 52/2026 | [Achat de combustible gasoil pour les chaudières de la cité universitaire SAISS 1-FES.](2026-12-21_52-2026_432977.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 22/12/2026 12:00 | 119/2026/CHM6M | [Achat de fournitures de gaz propane pour les besoins du Centre de Recherche Clinique relevant du Centre Hospitalo-Univer](2026-12-22_119-2026-CHM6M_432305.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 
-## Clôturés (29)
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 16:15 | 19/bp/2026 | [Achat de bois chauffage](2026-12-19_19-bp-2026_432761.md) | PROVINCE DE MIDELT | MIDELT |
+| 19/12/2026 15:00 | 77/CUT/2026 | [Achat de carburant pour de la cité universitaire Tétouan](2026-12-19_77-CUT-2026_432656.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 18/12/2026 15:30 | 11/2026 | [Frais de chauffage et Produits de chauffage au profit de la commune Amersid.](2026-12-18_11-2026_431343.md) | Commune de AMERSID | MIDELT |
 | 18/12/2026 14:00 | 114/2026 | [Achat de Gasoil pour le groupe électrogène de la cité.](2026-12-18_114-2026_431935.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 17/12/2026 16:00 | 40/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE » AU PROFIT DE L’INTERNAT L’ISMTRL TAOURIRT](2026-12-17_40-2026_431425.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |

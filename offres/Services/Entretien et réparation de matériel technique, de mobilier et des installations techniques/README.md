@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:05 | 13/DSHH/2026/GST-CS | [Réparation du matériel médico-technique reprographe Marque : AGFA Modèle : DRYSTAR 5302 N INV 491/18 au service de radio](2026-12-19_13-DSHH-2026-GST-CS_432694.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 19/12/2026 15:30 | 14/DSHH/2026/GST-CS | [Entretien et Réparation du matériel médico-technique- automate d’hématologie Marque : SYSMEX Modèle : XT 1800i N INV 701](2026-12-19_14-DSHH-2026-GST-CS_432719.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 22:00 | 81/2026 | [entretien courant de matériel et mobilier de bureau](2026-12-19_81-2026_432897.md) | Commune de BOUMIA | MIDELT |
 | 21/12/2026 08:00 | 127/2026 | [Entretien et répartition des biens mobiliers de fauteuil en simili cuir au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_127-2026_432487.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
@@ -27,6 +25,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 118/2026 | [Entretien des postes transformateurs et groupe électrogène de la Cité universitaire d’Agadir et de son annexe.](2026-12-21_118-2026_433300.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 12:00 | 95/2026/PSSAGADIR | [la maintenance des installations d’électricité et de plomberie et de menuiserie avec mise à disposition d’un technicien ](2026-12-21_95-2026-PSSAGADIR_433142.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 12:00 | 39/2026/INRH/CRDAKHLA | [Entretien du Groupe Électrogène EMSA GENERATOR (type : E DT EG 0275) du Centre Régional de l'INRH à Dakhla](2026-12-21_39-2026-INRH-CRDAKHLA_433426.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
+| 21/12/2026 12:00 | 36/2026 | [Entretien et réparation de deux photocopieuses pour le compte de la commune d'Amskroud](2026-12-21_36-2026_433769.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 16:30 | 17/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga](2026-12-21_17-2026_433161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
@@ -51,10 +50,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 73/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .au profit des etablissements scolaires et les ](2026-12-23_73-2026_433747.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 
-## Clôturés (125)
+## Clôturés (127)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 15:30 | 14/DSHH/2026/GST-CS | [Entretien et Réparation du matériel médico-technique- automate d’hématologie Marque : SYSMEX Modèle : XT 1800i N INV 701](2026-12-19_14-DSHH-2026-GST-CS_432719.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 19/12/2026 15:05 | 13/DSHH/2026/GST-CS | [Réparation du matériel médico-technique reprographe Marque : AGFA Modèle : DRYSTAR 5302 N INV 491/18 au service de radio](2026-12-19_13-DSHH-2026-GST-CS_432694.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 19/12/2026 12:00 | 104/2026/GST | [Entretien et maintenance du groupe électrogène de l’hôpital abou kacem zahraoui relevant du district sanitaire de ouazza](2026-12-19_104-2026-GST_432256.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 19:00 | 52/2026/CQA-SAT | [Réparation et entretien du matériel technique.](2026-12-18_52-2026-CQA-SAT_432230.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
@@ -153,5 +154,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 12/12/2026 22:00 | 102/2026 | [Maintenance et remise en état de fonctionnement du groupe électrogène de 20 kVA.](2026-12-12_102-2026_427803.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 16:30 | 80/2026 | [Maintenance des postes électriques de la Cité Universitaire Amérchiche et son annexe. - NB : Le bon de commande n’est at](2026-12-12_80-2026_427561.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 12/12/2026 16:00 | 55/2026 | [Entretien et installation d'un réseau informatique au profit de l'ISPITS de Fès](2026-12-12_55-2026_427224.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |
-| 12/12/2026 16:00 | 62/2026 | [: Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.(autoclave)](2026-12-12_62-2026_426022.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
-| 12/12/2026 15:15 | 22/12/FNC/2026 | [Entretien et réparation d'un Spectrophotomètre Pour LMER](2026-12-12_22-12-FNC-2026_427382.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |

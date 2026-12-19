@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 21/12/2026 14:00 | DSSK/21/2026 | [ACHAT DE REACTIFS DE LABORATOIRE POUR L’UMP DE BELKSIRI RELEVANT DE LA DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-21-2026_433645.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
+| 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
 
 ## Clôturés (79)
 

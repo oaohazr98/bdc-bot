@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:00 | 32/2026 | [Construction d’un Terrain à proximité au Douar EL FAIDA.](2026-12-19_32-2026_432384.md) | C.T. LAMHADI | TAROUDANNT |
-| 19/12/2026 15:00 | 15/2026 | [Entretien courant des cimetières](2026-12-19_15-2026_432435.md) | Commune OUARGUI | EL KELAA DES SRAGHNA |
-| 19/12/2026 16:15 | 33/2026 | [TRAVAUX DE CONSTRUCTION DE DEUX SALLES DE PRESCOLAIRE A LA COMMUNE TERRITORIALE LAMHADI AU NIVEAU DE DOUAR OULED M’HAMME](2026-12-19_33-2026_432815.md) | C.T. LAMHADI | TAROUDANNT |
-| 19/12/2026 17:00 | 38/2026CB | [Travaux d'aménagement du cimetière communal de Bejaâd par creusement de fosses funéraires.](2026-12-19_38-2026CB_432573.md) | Commune urbaine de BEJAAD | KHOURIBGA |
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
@@ -42,12 +38,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
 | 22/12/2026 10:00 | 29/2026 | [Travaux d’aménagement des sources d’eau aux douars au profit de la commune de Tainaste-province de Taza.  Ain Onsardabr](2026-12-22_29-2026_433264.md) | COMMUNE TAINASTE | TAZA |
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (142)
+## Clôturés (146)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 17:00 | 38/2026CB | [Travaux d'aménagement du cimetière communal de Bejaâd par creusement de fosses funéraires.](2026-12-19_38-2026CB_432573.md) | Commune urbaine de BEJAAD | KHOURIBGA |
+| 19/12/2026 16:15 | 33/2026 | [TRAVAUX DE CONSTRUCTION DE DEUX SALLES DE PRESCOLAIRE A LA COMMUNE TERRITORIALE LAMHADI AU NIVEAU DE DOUAR OULED M’HAMME](2026-12-19_33-2026_432815.md) | C.T. LAMHADI | TAROUDANNT |
+| 19/12/2026 15:00 | 32/2026 | [Construction d’un Terrain à proximité au Douar EL FAIDA.](2026-12-19_32-2026_432384.md) | C.T. LAMHADI | TAROUDANNT |
+| 19/12/2026 15:00 | 15/2026 | [Entretien courant des cimetières](2026-12-19_15-2026_432435.md) | Commune OUARGUI | EL KELAA DES SRAGHNA |
 | 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
 | 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
@@ -144,7 +145,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:20 | BCCAC26/2026 | [Réfection du réseau d’assainissement](2026-12-14_BCCAC26-2026_426787.md) | COMMUNE AIN CHEGGAG | SEFROU |
 | 14/12/2026 10:15 | BCCAC25/2026 | [Réalisation des ralentisseurs de vitesse (dos d’âne) au centre Ain Cheggag](2026-12-14_BCCAC25-2026_425598.md) | COMMUNE AIN CHEGGAG | SEFROU |
 | 14/12/2026 10:05 | 45/2026/KH | [Travaux de curage des ouvrages d'assainissement dans le réseau routier de la DPETL de Khémisset.](2026-12-14_45-2026-KH_427812.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 14/12/2026 10:00 | BC26/2026 | [Entretien des ouvrages d'art et d'assainissement sur la RR708 et la RN4 relevant de la DPETL de Figuig (province de Figu](2026-12-14_BC26-2026_427149.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
-| 14/12/2026 10:00 | 50/2026 | [Travaux d’élargissement de la piste menant au douar IMIOUAOUL à la commune AIT M’ZAL](2026-12-14_50-2026_427113.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
-| 14/12/2026 10:00 | 33/2026 | [Acquisition et installation des projecteurs à panneaux solaires au douar Tazount.](2026-12-14_33-2026_426296.md) | Commune territorial AGUINANE | TATA |
-| 14/12/2026 10:00 | 41.2026 | [Achat de matériel et de fournitures pour l’entretien et la maintenance des points d’eau.](2026-12-14_41-2026_425847.md) | Commune de TANGARFA | SIDI IFNI |

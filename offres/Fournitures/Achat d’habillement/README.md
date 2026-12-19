@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 15:00 | 20/2026 | [ACHAT D’HABILLEMENT.](2026-12-19_20-2026_432299.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 20/12/2026 12:10 | 20/WRLSH/PT/CRT/2026 | [Achat d’habillement des agents y ayant droit pour le compte de la commune de TAH.](2026-12-20_20-WRLSH-PT-CRT-2026_433176.md) | Commune rurale de TAH | TARFAYA |
 | 21/12/2026 10:00 | 30/2026 | [Acquisition de vêtements de travail au profit du personnel de la Commune d’Ouled Said](2026-12-21_30-2026_431905.md) | Commune rurale de OULAD SAID | SETTAT |
 | 21/12/2026 10:00 | 26/2026 | [FOURNITURE D’HABILLEMENT POUR LES AGENTS DU GCT HAWD MOGADOR A ESSAOUIRA](2026-12-21_26-2026_432221.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HAWD MOGADOR | ESSAOUIRA |
@@ -21,10 +20,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 12/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-22_12-2026_433517.md) | Commune de AMERSID | MIDELT |
 | 23/12/2026 10:00 | consultation116/2026 | [ACHAT DE VETEMENTS DE SPORTS](2026-12-23_consultation116-2026_433777.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 
-## Clôturés (105)
+## Clôturés (106)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 15:00 | 20/2026 | [ACHAT D’HABILLEMENT.](2026-12-19_20-2026_432299.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 19/12/2026 14:00 | 26/2026 | [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_26-2026_432530.md) | Commune M'ZOUDA | CHICHAOUA |
 | 19/12/2026 12:00 | 25/2026 | ❌ [ACHAT HABILLEMENT DES AGENTS DE LA COMMUNE MZOUDA](2026-12-19_25-2026_432428.md) | Commune M'ZOUDA | CHICHAOUA |
 | 18/12/2026 16:00 | BC46/2026 | [ACHAT HABILLEMENT DES AGENTS AYANT DROIT](2026-12-18_BC46-2026_432072.md) | Commune rurale de TILEMZOUN | TAN-TAN |
@@ -124,4 +124,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 13:12 | 76/2026/CRRATNG | [Vêtements professionnels pour le CRRA de Tanger](2026-12-11_76-2026-CRRATNG_423576.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 11/12/2026 12:30 | 5/2026 | [ACHAT D'HABILLEMENT AU PROFIT DES AGENTS RELEVANT DE LA DIRECTION DU LIVRE DES BIBLIOTHEQUES ET DES ARCHIVES](2026-12-11_5-2026_425864.md) | DIRECTEUR DU LIVRE , DES BIBLIOTHEQUES ET DES ARCHIVES | MAROC, RABAT |
 | 11/12/2026 12:30 | 43/2026A | [Achat d’habillement pour les agents de la commune d’Ajdir.](2026-12-11_43-2026A_425711.md) | Commune Urbaine de AJDIR | AL HOCEIMA |
-| 11/12/2026 12:00 | 04/ABTOM/2026 | [Achat des habillements aux profits des personnels du barrage Targa ou Madi dans la province de Guercif.](2026-12-11_04-ABTOM-2026_425794.md) | Chef d'Aménagement du Barrage Targa Oumadi | GUERCIF |

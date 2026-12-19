@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 17:00 | BC-259-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-19_BC-259-ISSS-2026_432132.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 09:00 | 106/2026 | [Fourniture des petits outillages et petits équipements pour la polyclinique CNSS KENITRA](2026-12-21_106-2026_431933.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 21/12/2026 10:00 | 13/2026/CAAT | [Achat de petit matériel pour les B.M.H](2026-12-21_13-2026-CAAT_432610.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 202/AE/2026 | [Acquisition d'une pompe péristaltique](2026-12-21_202-AE-2026_433131.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
@@ -20,10 +19,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 
-## Clôturés (67)
+## Clôturés (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 17:00 | BC-259-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-19_BC-259-ISSS-2026_432132.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 16:10 | 103/2026/GST | [Achat Et Installation D’équipement Medico-Hospitalier De District Sanitaire De Ouazzane.](2026-12-18_103-2026-GST_431544.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 16:00 | 136/CHPZ/2026 | [ACHAT D'ÉQUIPEMENTS MÉDICAUX POUR LES AMBULANCES RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-18_136-CHPZ-2026_432124.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 18/12/2026 15:00 | 63/2026/EDST | [Acquisition d’un spectrophotomètre UV-Visible destiné au Laboratoire Régional de Diagnostic Épidémiologique et d’Hygiène](2026-12-18_63-2026-EDST_432051.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
