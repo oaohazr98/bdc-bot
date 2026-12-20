@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (106)
+## ⏳ En cours (105)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 09:30 | BC-FC-15-ISSS-2026 | [Achat de mobilier de bureau destiné à l’aménagement de l’espace de la salle de l’unité de recherche PISAN dans le cadre ](2026-12-20_BC-FC-15-ISSS-2026_432945.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 20/12/2026 12:30 | 81/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_81-2026_433219.md) | Commune territorial ISSAFEN | TATA |
 | 20/12/2026 16:00 | 27/2026 | [Achat de mobilier de bureau pour la Cité Universitaire Moulay Ismail Rabat.](2026-12-20_27-2026_433420.md) | CITE UNIVERSITAIRE MOULAY ISMAIL-RABAT | RABAT |
 | 20/12/2026 17:00 | 39/2026 | [Achat de matériel du bureau pour l’administration.](2026-12-20_39-2026_433373.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 21/12/2026 08:00 | 72/FNC/2026 | [Achat de duplicateur numérique haute vitesse conçu pour les gros volumes (A3 et A4) avec accessoires](2026-12-21_72-FNC-2026_432790.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
@@ -79,6 +77,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 34/2026 | [ACHAT DE MATERIEL DE BUREAU AU PROFIT DU CONSEIL DE LA PREFECTURE DE TANGER ASILAH.](2026-12-22_34-2026_433222.md) | PREFECTURE de TANGER-ASILAH | TANGER-ASSILAH |
 | 22/12/2026 09:00 | 74/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_74-2026_433423.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 09:00 | 73/2026 | ❌ [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_73-2026_433409.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 09:00 | 36/2026/Y | [ACHAT DE DUPLICATEUR NUMÉRIQUE PROFESSIONNEL POUR EQUIPER LE CENTRE PROVINCIAL DES EXAMENS RELEVANT DE LA DIRECTION PROV](2026-12-22_36-2026-Y_433872.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
 | 22/12/2026 10:00 | 56/2026 | [Installation et mise en service des climatiseurs au profit de la Chambre de Commerce d’Industrie et des Services Souss M](2026-12-22_56-2026_432529.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 22/12/2026 10:00 | 157/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_157-2026-FSO_433112.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 22/12/2026 10:00 | 34/12/FNC/2026 | [Achat de Matériel et Mobilier de Bureau pour la Faculté des Sciences d'El Jadida.](2026-12-22_34-12-FNC-2026_432433.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -113,10 +112,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 25/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-24_25-2026_433197.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (454)
+## Clôturés (456)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 12:30 | 81/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_81-2026_433219.md) | Commune territorial ISSAFEN | TATA |
+| 20/12/2026 09:30 | BC-FC-15-ISSS-2026 | [Achat de mobilier de bureau destiné à l’aménagement de l’espace de la salle de l’unité de recherche PISAN dans le cadre ](2026-12-20_BC-FC-15-ISSS-2026_432945.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 22:30 | 78/2026 | [FOURNITURE ET POSE DU RAYONNAGE MÉTALLIQUE.](2026-12-19_78-2026_432934.md) | Commune territorial ISSAFEN | TATA |
 | 19/12/2026 17:30 | BC-261-ISSS-2026 | [Achat de mobilier de bureau au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Has](2026-12-19_BC-261-ISSS-2026_432491.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 16:15 | 97/2026/INRH/CRT | [Achat de Smartphone Android destiné à la collecte de données en milieu maritime pour La pêche sentinelle-CR-TANGER](2026-12-19_97-2026-INRH-CRT_432816.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
@@ -215,5 +216,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 22:10 | 43-2026 | [Achat de mobilier de bureau pour l’equipement des etablissements de la jeunesse relevant de la direction provinciale de ](2026-12-16_43-2026_430822.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
 | 16/12/2026 22:10 | 78/2026 | [Achat de mobilier pour les établissements de jeunesse relevant de la direction régionale du département de la jeunesse B](2026-12-16_78-2026_430820.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 16/12/2026 19:00 | 19/FLLAN/2026 | [Achat mobilier de bureau: Fauteuils de direction en mesh](2026-12-16_19-FLLAN-2026_430761.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 16/12/2026 19:00 | 18/FLLAN/2026 | [photocopieurs multifonctions monochromes Ricoh A3 au equivalant](2026-12-16_18-FLLAN-2026_430740.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 16/12/2026 18:55 | 55/2026/DPJSK | [ACHAT DE MOBILIER DE BUREAU POUR MAISON DE JEUNES AL MADINA ET BELKSIRI RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNE](2026-12-16_55-2026-DPJSK_430764.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |

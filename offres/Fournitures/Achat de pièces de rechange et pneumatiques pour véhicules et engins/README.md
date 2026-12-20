@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 13:15 | 41/2026 | [ACHAT DE PIÈCES DE RECHANGE ET PNEUMATIQUES POUR LES VÉHICULES ET ENGINS](2026-12-20_41-2026_433277.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 21/12/2026 08:00 | 22/2026 | [ACHAT DE MATIERE D’ŒUVRE ET DE PETIT OUTILLAGE « MECANIQUE AUTOMOBILE », NECESSAIRES E LA FORMATION AU PROFIT DES ETABLI](2026-12-21_22-2026_433021.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAROUDANT OULED TEIMA | TAROUDANNT |
 | 21/12/2026 10:00 | 16/2026/CFSK | [Achat de la Matière D’ouvres et Petits Outillages destinées à la formation des filières « Réparation des Véhicules Autom](2026-12-21_16-2026-CFSK_433331.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SIDI KACEM | SIDI KACEM |
 | 21/12/2026 11:00 | 29/2026 | [Achat de pièces de rechange destinées à un véhicule de transport scolaire de marque Renault, type MCF8CD, modèle 2020, i](2026-12-21_29-2026_431365.md) | Commune HAD DRA | ESSAOUIRA |
@@ -15,10 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 24/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-22_24-2026_433880.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 | 23/12/2026 10:00 | 20/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULES ET ENGINS](2026-12-23_20-2026_433017.md) | Commune rurale de CHTOUKA | EL JADIDA |
 
-## Clôturés (31)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 13:15 | 41/2026 | [ACHAT DE PIÈCES DE RECHANGE ET PNEUMATIQUES POUR LES VÉHICULES ET ENGINS](2026-12-20_41-2026_433277.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 18/12/2026 15:30 | BC45/2026 | [Achat de Pneus Pour Véhicules et Engins Relevant le Parc de la Commune](2026-12-18_BC45-2026_432058.md) | Commune rurale de TILEMZOUN | TAN-TAN |
 | 18/12/2026 13:00 | OFPPT/DRFM/CFPRI/N12/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-18_OFPPT-DRFM-CFPRI-N12-2026_431772.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
 | 18/12/2026 12:00 | 47/2026 | [Acquisition d’un motocycle](2026-12-18_47-2026_431774.md) | Commune rurale de RFALA | AZILAL |

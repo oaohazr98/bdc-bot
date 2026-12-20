@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 12:00 | 19/FNC/2026/FSAO | [Prestation d’impression des actes du colloque international sur la poésie amazighe 2026.](2026-12-20_19-FNC-2026-FSAO_432820.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 20/12/2026 12:00 | 019/FLLAS/2026 | [Produits d’impression au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-20_019-FLLAS-2026_432991.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
-| 20/12/2026 12:00 | 91/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-20_91-FLSHM-MOH-2026_432990.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 20/12/2026 12:30 | 43/2026 | [Impression des documents administratifs](2026-12-20_43-2026_433000.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
 | 20/12/2026 16:00 | 50/2026 | [Prestation d’impression pour cérémonies officielles](2026-12-20_50-2026_433504.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 | 20/12/2026 17:00 | 402026 | [Impression d’ouvrage pour les Laboratoires de la Faculté des Lettres et des Sciences Humaines Saïs Fès 9081044](2026-12-20_402026_433390.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 21/12/2026 08:45 | 27/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_27-2026-CARDT_432381.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
@@ -54,10 +50,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (176)
+## Clôturés (180)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 12:30 | 43/2026 | [Impression des documents administratifs](2026-12-20_43-2026_433000.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
+| 20/12/2026 12:00 | 19/FNC/2026/FSAO | [Prestation d’impression des actes du colloque international sur la poésie amazighe 2026.](2026-12-20_19-FNC-2026-FSAO_432820.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 20/12/2026 12:00 | 019/FLLAS/2026 | [Produits d’impression au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-20_019-FLLAS-2026_432991.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 20/12/2026 12:00 | 91/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-20_91-FLSHM-MOH-2026_432990.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 19/12/2026 19:30 | 2026/DP/15 | [Impression de l’ouvrage intitulé "الاحزاب السياسية و النقابات العمالية الغربية في شمال افريقيا" (langue arabe)](2026-12-19_2026-DP-15_429782.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 19/12/2026 19:30 | 2026/DP/14 | [Impression de l’ouvrage intitulé "المغرب والتوجهات الجديدة لعلاقاته الدولية" (langues arabe-francais)](2026-12-19_2026-DP-14_429781.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 19/12/2026 19:00 | 2026/DP/13 | [Impression de l’ouvrage intitulé "مكانة الشفهي والمكتوب والبصري في البحث العلمي بالمغرب" (langue arabe)](2026-12-19_2026-DP-13_429780.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
@@ -154,7 +154,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 21/FECAM/2026 | [Impression d’entête et d’enveloppe avec logo pour le compte de la Fédération des chambres d’agriculture.](2026-12-14_21-FECAM-2026_428504.md) | Fédération des Chambres d'Agriculture du Maroc | RABAT |
 | 14/12/2026 14:00 | 54-2026 | [Impression au profit de l'ENAM.](2026-12-14_54-2026_429066.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 13:00 | 34/2026/NARSAFM | [Impression des imprimés divers de la Direction Régionale de l’Agence Nationale de la Sécurité Routière de Fès Meknès.](2026-12-14_34-2026-NARSAFM_427022.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIONALE DE LA SECURITE ROUTIERE DE FES-MEKNES | FES |
-| 14/12/2026 13:00 | 51/2026 | [Prestations d'impressions diverses au profit de l'ISMAC DAKHLA](2026-12-14_51-2026_429252.md) | INSTITUT SUPERIEUR DES METIERS DE L'AUDIO-VISUEL ET DU CINEMA | DAKHLA |
-| 14/12/2026 12:00 | 129/ENSEM/2026 | [Prestation d'impression .Une caution bancaire de 3000 DH doit être déposé au bureau d'ordre avant l'ouverture des plis .](2026-12-14_129-ENSEM-2026_425502.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
-| 14/12/2026 12:00 | BC09-2026INSAP | [Conception et Impression des agendas et notebook 2027 Au profit de l’Institut National des Sciences de l’Archéologie et ](2026-12-14_BC09-2026INSAP_429023.md) | DIRECTEUR DE L'INSTITUT NATIONAL DES SCIENCES DE L' ARCHEOLOGIE ET DU PATRIMOINE RABAT | RABAT |
-| 14/12/2026 12:00 | BC/29/2026 | [Achat de documentation et de prestations d’impression pour le compte de la DRETL de Drâa-Tafilale](2026-12-14_BC-29-2026_429018.md) | LA DIRECTION REGIONALE DE L’EQUIPEMENT, DU TRANSPORT DE LA LOGISTIQUE ET DE L’EAU DE DRAA TAFILALT | ERRACHIDIA |

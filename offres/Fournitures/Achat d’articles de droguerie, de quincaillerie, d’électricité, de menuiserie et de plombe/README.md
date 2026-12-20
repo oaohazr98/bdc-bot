@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (73)
+## ⏳ En cours (72)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 10:00 | 48/2026 | [ACHAT DE PEINTURE](2026-12-20_48-2026_432944.md) | Commune BNI OUAL | SIDI KACEM |
-| 20/12/2026 12:30 | 007.2026BF | [Achat de Matière d’Œuvre et Petit Outillage destinée à la formation pour la filière (FROIT ET GENIE THERMIQUE) au profit](2026-12-20_007-2026BF_433013.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE EL WAHDA TARFAYA | LAAYOUNE |
 | 20/12/2026 14:00 | 35/BC/CPZ/2026 | [ACHAT DE PEINTURE](2026-12-20_35-BC-CPZ-2026_433268.md) | Province de ZAGORA | ZAGORA |
 | 20/12/2026 14:00 | 34/2026 | [FOURNITURE DE CONDUITES PVC.](2026-12-20_34-2026_433122.md) | C.T. LAMHADI | TAROUDANNT |
 | 20/12/2026 17:00 | 36/2026 | [Achat de fournitures d’électricité pour le compte de la Faculté des Lettres et des Sciences Humaines Saïs Fès.](2026-12-20_36-2026_433118.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
@@ -72,6 +70,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | PRD10/2026 | [Matière d'œuvre d'électricité de bâtiment.](2026-12-22_PRD10-2026_433869.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1 | SALE |
 | 22/12/2026 12:00 | 19/ON/2026 | [Achat de fournitures électrique pour entretien du réseau d'éclairage publique a la commune ouneine gestion 2026.](2026-12-22_19-ON-2026_432419.md) | C.T. de OUNEINE | MAROC, TAROUDANNT |
 | 22/12/2026 12:00 | 35/BC-ELEC/2026 | [ACHAT DE MATERIEL DE NETTOIEMENT POUR LE COMPTE DE LA COMMUNE DE TIT MELLIL](2026-12-22_35-BC-ELEC-2026_433241.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
+| 22/12/2026 12:05 | 54/CUC/2026. | [Article et fourniture de quincaillerie](2026-12-22_54-CUC-2026_433861.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 22/12/2026 15:00 | C103-2026 | [PALETTE EN BOIS.](2026-12-22_C103-2026_431597.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 22/12/2026 18:00 | 33/2026 | [Achat de matière d’œuvre et de petit outillage pour les travaux pratiques des groupes en formation dans les filières du ](2026-12-22_33-2026_432930.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 23/12/2026 11:00 | R1/BCHSR/57/2026 | [Achat d'une mallette à outillage d'électronicien complète.](2026-12-23_R1-BCHSR-57-2026_431884.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
@@ -80,10 +79,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 97/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-23_97-FE-2026_432461.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 24/12/2026 10:00 | 58/2026 | [Achat d'articles de droguerie, d'électricité et de plomberie sanitaire pour le compte de l’ADER-Fès.](2026-12-24_58-2026_433060.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (348)
+## Clôturés (350)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 12:30 | 007.2026BF | [Achat de Matière d’Œuvre et Petit Outillage destinée à la formation pour la filière (FROIT ET GENIE THERMIQUE) au profit](2026-12-20_007-2026BF_433013.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE EL WAHDA TARFAYA | LAAYOUNE |
+| 20/12/2026 10:00 | 48/2026 | [ACHAT DE PEINTURE](2026-12-20_48-2026_432944.md) | Commune BNI OUAL | SIDI KACEM |
 | 19/12/2026 18:00 | 33/2026 | [Achat de fournitures de plomberie pour le compte de la Faculté des Lettres et des Sciences Humaines Saïs Fès.](2026-12-19_33-2026_432501.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 19/12/2026 17:00 | 92/2026 | [Achat d'articles de menuiserie pour l'ENSM:](2026-12-19_92-2026_432813.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 19/12/2026 15:10 | CPA/15/2026 | [ACHAT DE MATERIEL ELECTRIQUE.](2026-12-19_CPA-15-2026_432697.md) | Province de AOUSSERD | AOUSSERD |
@@ -182,5 +183,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:10 | 96/DMSPSG/2026 | [ACHAT D’OUTILLAGE POUR L’UNITE IONFORMATIQUE RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA PROTECTION SOCIA](2026-12-16_96-DMSPSG-2026_430769.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 16/12/2026 19:00 | 43/jeunesse/2026 | [ACHAT DES ARTICLES DE PLOMBERIE-SANITAIRE ET PROTECTION CONTRE INCENDIEDES COLONIES DES VACANCES RAS LMA , BENSMIM ET OU](2026-12-16_43-jeunesse-2026_430766.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 19:00 | 17/2026/FLLAN | [Achat d’articles de plomberie et sanitaire pour le compte de la FLLAN.](2026-12-16_17-2026-FLLAN_430735.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 16/12/2026 19:00 | 23/2026 | [ACHAT PETIT MATÉRIEL](2026-12-16_23-2026_430719.md) | Commune rurale de EL KBAB | KHENIFRA |
-| 16/12/2026 18:00 | 28/2026 | [Achat de matière d’œuvre et de petit outillage destinés aux travaux pratiques des filières du génie électrique : électri](2026-12-16_28-2026_428049.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |

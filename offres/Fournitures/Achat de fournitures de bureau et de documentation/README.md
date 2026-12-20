@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (90)
+## ⏳ En cours (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 12:00 | 01/SM/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Régionale Souss Massa](2026-12-20_01-SM-2026_432557.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE |
-| 20/12/2026 12:00 | 40/CTASRIR/2026 | [Fournitures de bureau](2026-12-20_40-CTASRIR-2026_432967.md) | Commune d' ASRIR | GUELMIM |
-| 20/12/2026 12:30 | 28/2026/menara | [Achat de cachets professionnels.](2026-12-20_28-2026-menara_433076.md) | Arrondissement MENARA | MARRAKECH |
 | 20/12/2026 14:00 | BC65/2026/CTAS | [Achat de cartons d'archivage](2026-12-20_BC65-2026-CTAS_433120.md) | Commune rurale de AIN SBIT | KHEMISSET |
 | 20/12/2026 15:41 | 53/2026 | [Acquisition des ouvrages au profit de la Faculté de Médecine Dentaire de Casablanca](2026-12-20_53-2026_433386.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 20/12/2026 16:00 | 13/2026 | [Achat de la fourniture de bureau pour Prison Locale Khouribga](2026-12-20_13-2026_432842.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
@@ -97,10 +94,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | 15/12/PUCD/2026 | [Achat d’agenda au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-23_15-12-PUCD-2026_433669.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 23/12/2026 23:00 | DSS/1/2026 | [Achat de fournitures de bureau et produits d'impression destinés aux différentes formations sanitaires relevant du Distr](2026-12-23_DSS-1-2026_431972.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (423)
+## Clôturés (426)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 12:30 | 28/2026/menara | [Achat de cachets professionnels.](2026-12-20_28-2026-menara_433076.md) | Arrondissement MENARA | MARRAKECH |
+| 20/12/2026 12:00 | 01/SM/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Régionale Souss Massa](2026-12-20_01-SM-2026_432557.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE |
+| 20/12/2026 12:00 | 40/CTASRIR/2026 | [Fournitures de bureau](2026-12-20_40-CTASRIR-2026_432967.md) | Commune d' ASRIR | GUELMIM |
 | 19/12/2026 16:15 | 03-2026 | [Achat Fourniture Bureau](2026-12-19_03-2026_432797.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 19/12/2026 15:35 | 343/2026 | [Achat de des Store pour la FMPDF](2026-12-19_343-2026_432767.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 15:00 | 89/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-19_89-FLSHM-MOH-2026_432606.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -198,6 +198,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 04CRES/2026 | [Achat de fournitures de bureau au profit du CRE Ain Ali Moumen Settat.](2026-12-17_04CRES-2026_429999.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 17/12/2026 09:00 | 25/MEZ/2026 | [ACHAT ET LIVRAISON DE FOURNITURES DE BUREAU AU PROFIL DE LA COMMUNE DE MEZGUITA - PROVINCE DE ZAGORA.](2026-12-17_25-MEZ-2026_430689.md) | Commune rurale de MEZGUITA | ZAGORA |
 | 17/12/2026 09:00 | 26/LQIT/2026 | [Achat de fournitures de bureau, de reprographie, informatiques et audio-visuelles du Lycée Qualifiant Ibn Taymia de Marr](2026-12-17_26-LQIT-2026_429808.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
-| 16/12/2026 22:30 | 12-2026 | [Achat de fournitures de bureau pour les besoins du Service de la Formation Professionnelle de Tétouan](2026-12-16_12-2026_430823.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
-| 16/12/2026 19:05 | N.36/DRDE/CASA/2026 | [Achat de fournitures de bureau pour le compte de la Direction Régionale des Domaines de l’Etat de Casablanca](2026-12-16_N-36-DRDE-CASA-2026_430773.md) | DIRECTEUR REGIONAL DES DOMAINES A CASA ANFA | CASABLANCA |
-| 16/12/2026 18:30 | 22/DPAS/2026 | [Achat de fournitures bureau au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-16_22-DPAS-2026_430749.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |

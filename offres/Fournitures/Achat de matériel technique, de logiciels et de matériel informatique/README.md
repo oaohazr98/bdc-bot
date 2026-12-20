@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (192)
+## ⏳ En cours (187)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 12:00 | 69/2026/FSTBM | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-20_69-2026-FSTBM_432957.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 20/12/2026 12:00 | 23/FEGKS/2026 | [Achat de matériel informatique au profit de la Faculté D'Economie et de Gestion El Kelâa des Sraghna (Besoin de la forma](2026-12-20_23-FEGKS-2026_433166.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 20/12/2026 12:00 | 165FCT-FSAC/2026 | [Achat de matériel informatique pour (laboratoire de Génie des Matériaux, des Procédés et de l'Environnement-FSAC)](2026-12-20_165FCT-FSAC-2026_432942.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 20/12/2026 12:00 | 162FCT-FSAC/2026 | [Achat de Matériel informatique pour (Laboratoire d'Informatique et des Systèmese-FSAC)](2026-12-20_162FCT-FSAC-2026_432919.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 20/12/2026 13:00 | 74/flb/2026 | [Acquisition d'une tablette au profit d'enseignant chercheur Ayoub Loutfi dans le cadre d'une prime d'excellence.](2026-12-20_74-flb-2026_433255.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 20/12/2026 13:00 | 68/flb/2026 | [Dans le cadre du programme d'emploi N°: 01FC/2026 "formation continu" Achat de matériels informatiques (3 pc portables) ](2026-12-20_68-flb-2026_430178.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 14:00 | BC-115/2026 | [Achat de matériels informatiques au profit de la présidence de l'Université Sultane moulay Slimane Béni Mellal](2026-12-20_BC-115-2026_433091.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 20/12/2026 15:00 | 75/flb/2026 | [Achat de matériel informatique (2 ordinateurs bureau) au profit de la faculté des lettres et des sciences humaines benms](2026-12-20_75-flb-2026_433345.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 17:00 | 11/fsan/26BI | [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo : MASI de](2026-12-20_11-fsan-26BI_433593.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
@@ -174,6 +168,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:15 | 03/12/FNC/2026 | [Achat de matériel d'enseignement pour le compte de l’Ecole Supérieure de Technologie d’Agadir](2026-12-22_03-12-FNC-2026_433016.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 13:00 | 95/2026/CRRAR | [Achat de climatiseurs dans le cadre de projet SOIL4MED](2026-12-22_95-2026-CRRAR_433031.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 13:15 | 28/DR-Marrakech/2026 | [Achat du matériel technique au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech-Safi et d](2026-12-22_28-DR-Marrakech-2026_433603.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
+| 22/12/2026 14:00 | 67/2026/FSTBM | [Achat de matériel informatique pour Laboratoire de recherche de la Faculté des Sciences et Techniques Béni Mellal](2026-12-22_67-2026-FSTBM_432868.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 22/12/2026 15:00 | 13-2026 | [Achat de matériel informatique pour les établissements scolaires et pour la Direction Provinciale de l'académie régional](2026-12-22_13-2026_433524.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
 | 22/12/2026 15:00 | CFPOZ/BJ-12/2026 | [Acquisition des équipements informatiques pour le complexe de formation professionnelle Oued Zem-Boujaad relevant de la ](2026-12-22_CFPOZ-BJ-12-2026_433701.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUED-ZEM BOUJAAD | KHOURIBGA |
 | 22/12/2026 15:15 | 23/DR-DAKHLA/2026 | [Acquisition de matériel informatique destiné à la direction régionale de l’entraide nationale de la région de DAKHLA OUE](2026-12-22_23-DR-DAKHLA-2026_433273.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | DAKHLA |
@@ -199,10 +194,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (886)
+## Clôturés (892)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 13:00 | 74/flb/2026 | [Acquisition d'une tablette au profit d'enseignant chercheur Ayoub Loutfi dans le cadre d'une prime d'excellence.](2026-12-20_74-flb-2026_433255.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 20/12/2026 13:00 | 68/flb/2026 | [Dans le cadre du programme d'emploi N°: 01FC/2026 "formation continu" Achat de matériels informatiques (3 pc portables) ](2026-12-20_68-flb-2026_430178.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 20/12/2026 12:00 | 69/2026/FSTBM | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-20_69-2026-FSTBM_432957.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 20/12/2026 12:00 | 23/FEGKS/2026 | [Achat de matériel informatique au profit de la Faculté D'Economie et de Gestion El Kelâa des Sraghna (Besoin de la forma](2026-12-20_23-FEGKS-2026_433166.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 20/12/2026 12:00 | 165FCT-FSAC/2026 | [Achat de matériel informatique pour (laboratoire de Génie des Matériaux, des Procédés et de l'Environnement-FSAC)](2026-12-20_165FCT-FSAC-2026_432942.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 20/12/2026 12:00 | 162FCT-FSAC/2026 | [Achat de Matériel informatique pour (Laboratoire d'Informatique et des Systèmese-FSAC)](2026-12-20_162FCT-FSAC-2026_432919.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 19/12/2026 21:00 | 23/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_23-2026-FDAS_432888.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 19/12/2026 20:00 | 24/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-19_24-2026-FDAS_432882.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 19/12/2026 19:20 | 62/2026 | [achat de matériel technique](2026-12-19_62-2026_426648.md) | Centre Hospitalier Provincial de Youssoufia | YOUSSOUFIA |
@@ -297,9 +298,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 32/ENSAT/2026 | [Achat de matériel scientifique ( TP )](2026-12-18_32-ENSAT-2026_431708.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
 | 18/12/2026 12:00 | 25/12/FOC/26 | [ACHAT DU MATERIEL INFORMATIQUE AU PROFIT DE LA FLASH](2026-12-18_25-12-FOC-26_431706.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 12:00 | 29/2026 | [Achat de fournitures pour matériels techniques et informatiques de la Commune de Sebbah.](2026-12-18_29-2026_431697.md) | Commune de SEBBAH | SKHIRATE-TEMARA |
-| 18/12/2026 12:00 | 15/2026 | [ACHAT DES ORDINATEURS DE BUREAU](2026-12-18_15-2026_431693.md) | Commune de Bradia | FQUIH BEN SALAH |
-| 18/12/2026 12:00 | 016/FLLAS/2026 | [Achat de matériel informatique et logiciels au profit du Projet « PRS-SHS » (2e édition-2026) de la Faculté des Langues,](2026-12-18_016-FLLAS-2026_431691.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
-| 18/12/2026 12:00 | 43-2026 | [Achat de Scanner avec chargeur automatique de documents pour la gestion électronique des courriers au niveau des bureaux](2026-12-18_43-2026_431668.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
-| 18/12/2026 12:00 | 113/FONC/2026/FLLA | [Achat de matériel informatique au profit du Laboratoire de recherche Littérature, Arts et Ingénierie pédagogique.](2026-12-18_113-FONC-2026-FLLA_431639.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 62/CHN/2026 | [Matériel technique](2026-12-18_62-CHN-2026_431588.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
-| 18/12/2026 12:00 | 23/HB/2026/FSTBM | [Achat de matériel informatique pour la Faculté des Sciences et Techniques Béni Mellal](2026-12-18_23-HB-2026-FSTBM_431579.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |

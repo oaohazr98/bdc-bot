@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 12:00 | 39/CTASRIR/2026 | [Achat de chaux](2026-12-20_39-CTASRIR-2026_432961.md) | Commune d' ASRIR | GUELMIM |
-| 20/12/2026 12:00 | 38/CTASRIR/2026 | [Achat de peinture](2026-12-20_38-CTASRIR-2026_432960.md) | Commune d' ASRIR | GUELMIM |
-| 20/12/2026 13:00 | 30-2026 | [ACHAT DE PEINTURE](2026-12-20_30-2026_432823.md) | Commune LABKHATI | SAFI |
-| 20/12/2026 13:10 | 40/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION](2026-12-20_40-2026_433267.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 21/12/2026 09:00 | 52/2026 | [Achat de produits bruts provenant des carrières, Ciment et produits de ferronnerie destinés aux travaux d'aménagement, d](2026-12-21_52-2026_432777.md) | Commune BOUABOUT AMDLANE | CHICHAOUA |
 | 21/12/2026 09:00 | 33/2026/CA | [FOURNITURE ET POSE DE MUR DE CLOTURE POUR LA NOUVELLE CIMETIERE DU DOUAR TIRGA ET CIMETIERE TIMATDITE, COMMUNE ASSOUL.](2026-12-21_33-2026-CA_432712.md) | Commune rurale de ASSOUL | TINGHIR |
 | 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |
@@ -32,10 +28,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 17:30 | 17/2026/CBS | [Fourniture de brique rouge de 6 trous](2026-12-21_17-2026-CBS_433838.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
-## Clôturés (135)
+## Clôturés (139)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 13:10 | 40/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION](2026-12-20_40-2026_433267.md) | Commune de LAQSABI TAGOUST | GUELMIM |
+| 20/12/2026 13:00 | 30-2026 | [ACHAT DE PEINTURE](2026-12-20_30-2026_432823.md) | Commune LABKHATI | SAFI |
+| 20/12/2026 12:00 | 39/CTASRIR/2026 | [Achat de chaux](2026-12-20_39-CTASRIR-2026_432961.md) | Commune d' ASRIR | GUELMIM |
+| 20/12/2026 12:00 | 38/CTASRIR/2026 | [Achat de peinture](2026-12-20_38-CTASRIR-2026_432960.md) | Commune d' ASRIR | GUELMIM |
 | 19/12/2026 16:00 | 18/bp/2026 | [Achat de materiaux de construction](2026-12-19_18-bp-2026_432746.md) | PROVINCE DE MIDELT | MIDELT |
 | 19/12/2026 12:00 | 74/2026 | [Achat de matériel de construction](2026-12-19_74-2026_430925.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 18/12/2026 18:30 | 51/CUC/2026. | [Achat de matériaux de construction](2026-12-18_51-CUC-2026_431511.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
@@ -132,7 +132,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 14/12/2026 09:00 | 42/2026 | [ACHAT DE PEINTURE](2026-12-14_42-2026_429131.md) | Commune territorial TISSINT | TATA |
 | 14/12/2026 09:00 | 12/2026/BC | [ACHAT DE PEINTURE](2026-12-14_12-2026-BC_429028.md) | Commune de ANFEG | SIDI IFNI |
-| 14/12/2026 08:30 | 75/2026 | [Achat des produits des carrières destinés à l’aménagement des différentes pistes dans les Communes suivantes : -Pistes T](2026-12-14_75-2026_428871.md) | Province de SEFROU | SEFROU |
-| 13/12/2026 20:30 | 99/2026/BG/PACA | [Achat de matériaux de construction pour entretien bâtiments administratifs.](2026-12-13_99-2026-BG-PACA_429052.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |
-| 13/12/2026 17:30 | 80/2026 | [Achat de matériaux de construction pour la DPEE de Meknès](2026-12-13_80-2026_428978.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 13/12/2026 16:34 | 107/2026 | [Achat de verre.](2026-12-13_107-2026_426777.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
