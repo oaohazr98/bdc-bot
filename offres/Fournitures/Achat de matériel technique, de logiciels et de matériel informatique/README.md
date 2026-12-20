@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (187)
+## ⏳ En cours (186)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 14:00 | BC-115/2026 | [Achat de matériels informatiques au profit de la présidence de l'Université Sultane moulay Slimane Béni Mellal](2026-12-20_BC-115-2026_433091.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 20/12/2026 15:00 | 75/flb/2026 | [Achat de matériel informatique (2 ordinateurs bureau) au profit de la faculté des lettres et des sciences humaines benms](2026-12-20_75-flb-2026_433345.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 17:00 | 11/fsan/26BI | [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo : MASI de](2026-12-20_11-fsan-26BI_433593.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 20/12/2026 18:00 | Bis02/fsan/26BI | ❌ [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo :MASI de ](2026-12-20_Bis02-fsan-26BI_433570.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
@@ -194,10 +193,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (892)
+## Clôturés (893)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 14:00 | BC-115/2026 | [Achat de matériels informatiques au profit de la présidence de l'Université Sultane moulay Slimane Béni Mellal](2026-12-20_BC-115-2026_433091.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 20/12/2026 13:00 | 74/flb/2026 | [Acquisition d'une tablette au profit d'enseignant chercheur Ayoub Loutfi dans le cadre d'une prime d'excellence.](2026-12-20_74-flb-2026_433255.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 13:00 | 68/flb/2026 | [Dans le cadre du programme d'emploi N°: 01FC/2026 "formation continu" Achat de matériels informatiques (3 pc portables) ](2026-12-20_68-flb-2026_430178.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 12:00 | 69/2026/FSTBM | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-20_69-2026-FSTBM_432957.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -297,4 +297,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 110/FONC/2026/FLLA | [Achat d'ordinateurs au profit du Laboratoire de recherche Langage et Société](2026-12-18_110-FONC-2026-FLLA_431603.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 12:00 | 32/ENSAT/2026 | [Achat de matériel scientifique ( TP )](2026-12-18_32-ENSAT-2026_431708.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
 | 18/12/2026 12:00 | 25/12/FOC/26 | [ACHAT DU MATERIEL INFORMATIQUE AU PROFIT DE LA FLASH](2026-12-18_25-12-FOC-26_431706.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 18/12/2026 12:00 | 29/2026 | [Achat de fournitures pour matériels techniques et informatiques de la Commune de Sebbah.](2026-12-18_29-2026_431697.md) | Commune de SEBBAH | SKHIRATE-TEMARA |

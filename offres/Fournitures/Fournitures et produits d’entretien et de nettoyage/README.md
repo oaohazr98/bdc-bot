@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 14:00 | 44-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 39-bc-2026 Le Président de la commune de boumalne dades d](2026-12-20_44-bc-2026_433087.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
 | 20/12/2026 16:00 | 37/BC/CPZ/2026 | [ACHAT DE PRODUIT D'ENTRETIEN.DE NETTOYAGE ET D'HYGIENE AU PROFIT DU CONSIEL PROVINCIAL DE ZAGORA](2026-12-20_37-BC-CPZ-2026_433526.md) | Province de ZAGORA | ZAGORA |
 | 20/12/2026 16:30 | 46/2026/DRPS | [Achat de produits d’entretien et d’huileries au profit des Établissements de Formation Professionnelle relevant de la Di](2026-12-20_46-2026-DRPS_433408.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 21/12/2026 09:00 | 40/2026 | [Achat de produits Désinfectants](2026-12-21_40-2026_432536.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
@@ -43,10 +42,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 50/2026/BC/ORTAF | [Fourniture des produits d’hygiène 2ème Partie.](2026-12-23_50-2026-BC-ORTAF_433074.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 
-## Clôturés (192)
+## Clôturés (193)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 14:00 | 44-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 39-bc-2026 Le Président de la commune de boumalne dades d](2026-12-20_44-bc-2026_433087.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
 | 20/12/2026 13:00 | 27/CTAAI/2026 | [Achat de produits désinfectants](2026-12-20_27-CTAAI-2026_433224.md) | Commune rurale de AIT AISSI IHAHANE | ESSAOUIRA |
 | 20/12/2026 12:00 | 15/2026 | [Achat de produits d’entretien et de nettoyage](2026-12-20_15-2026_415069.md) | Commune EL GANTOUR | YOUSSOUFIA |
 | 19/12/2026 22:00 | 37/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_37-2026_432880.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
@@ -146,4 +146,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 17/2026 | [Achat des produits d’entretien ménagers](2026-12-14_17-2026_427067.md) | Arrondissement de LAYAYDA | SALE |
 | 14/12/2026 12:00 | 23/CQA-O/2026 | [Achat de produits d’entretien pour le Centre de Qualification Agricole d’Oulmès.](2026-12-14_23-CQA-O-2026_428140.md) | DIRECTEUR DU CENTRE DE QUALIFICATION AGRICOLE D'OULMES | KHEMISSET |
 | 14/12/2026 12:00 | 19/2026 | [Achat de produits d’hygiène et de désinfection pour le Lycée Qualifiant Mohamed VI de Marrakech.](2026-12-14_19-2026_427849.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
-| 14/12/2026 12:00 | 05MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits d'entretien et de nettoyage) pour la formation des filières aide cuisinier et pâti](2026-12-14_05MOPLLOUDAYA-BF-2026_427906.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
