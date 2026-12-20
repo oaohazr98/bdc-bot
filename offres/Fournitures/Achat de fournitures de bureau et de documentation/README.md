@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (89)
+## ⏳ En cours (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | AVBC82/ENSC/2026 | [Achat de fournitures de bureau](2026-12-22_AVBC82-ENSC-2026_433618.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 22/12/2026 10:00 | 23/2026 | [ACHAT DE FOURNITURE DE BUREAU A LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI REGION DE MARRAKECH –SAFI](2026-12-22_23-2026_433081.md) | Commune AYIR | SAFI |
 | 22/12/2026 10:00 | 20/2026 | [Achat de fournitures de bureau, de reprographies, informatiques et audio-visuelles du Lycée Qualifiant Mohamed VI de Mar](2026-12-22_20-2026_433739.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 22/12/2026 10:00 | 36/ESTE/2026 | [Achat de fournitures de bureau](2026-12-22_36-ESTE-2026_433876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 11:00 | 118/2026 | [l’achat des imprimés de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-22_118-2026_432386.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 22/12/2026 11:00 | BCINOGST/26/2026 | [Achat de cachet.](2026-12-22_BCINOGST-26-2026_433295.md) | GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH | RABAT |
 | 22/12/2026 11:30 | 04/12/FNC/2026 | [Achat de Ramette de Papier.](2026-12-22_04-12-FNC-2026_433044.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (72)
+## ⏳ En cours (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -69,6 +69,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 52/2026 | [ACHAT DE LA MATIERE D'OEUVRE "ALUMINIUM" AU PROFIT DE CF TAOURIRT](2026-12-22_52-2026_433346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 22/12/2026 09:45 | 15/SAK/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE](2026-12-22_15-SAK-2026_433311.md) | Commune rurale de SIDI AHMED EL KHADIR | SETTAT |
 | 22/12/2026 10:00 | 36-2026-CFP-TETOUAN1 | [Fourniture d’articles de plomberie sanitaire pour entretien des établissements relevant du CFP TETOUAN 1.](2026-12-22_36-2026-CFP-TETOUAN1_432978.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
+| 22/12/2026 10:00 | PRD10/2026 | [Matière d'œuvre d'électricité de bâtiment.](2026-12-22_PRD10-2026_433869.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1 | SALE |
 | 22/12/2026 12:00 | 19/ON/2026 | [Achat de fournitures électrique pour entretien du réseau d'éclairage publique a la commune ouneine gestion 2026.](2026-12-22_19-ON-2026_432419.md) | C.T. de OUNEINE | MAROC, TAROUDANNT |
 | 22/12/2026 12:00 | 35/BC-ELEC/2026 | [ACHAT DE MATERIEL DE NETTOIEMENT POUR LE COMPTE DE LA COMMUNE DE TIT MELLIL](2026-12-22_35-BC-ELEC-2026_433241.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 22/12/2026 15:00 | C103-2026 | [PALETTE EN BOIS.](2026-12-22_C103-2026_431597.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |

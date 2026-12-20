@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 09:00 | 80/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_80-2026_432947.md) | Commune territorial ISSAFEN | TATA |
 | 20/12/2026 15:00 | 60F/2026 | [Achat de matériel audiovisuel](2026-12-20_60F-2026_433391.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 20/12/2026 16:00 | 131/2026/ENSAO | [Achat de matériel audio visuel](2026-12-20_131-2026-ENSAO_432637.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 20/12/2026 17:00 | 37/2026 | [Achat du matériel Audiovisuel au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Administration).](2026-12-20_37-2026_433164.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
@@ -37,10 +36,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (141)
+## Clôturés (142)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 09:00 | 80/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_80-2026_432947.md) | Commune territorial ISSAFEN | TATA |
 | 19/12/2026 17:30 | 344/2026 | [Achat de matériel audio-visuel :Sonorisation](2026-12-19_344-2026_432867.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 15:00 | 129/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-19_129-2026-ENSAO_432583.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 18/12/2026 16:00 | 57/2026 | [ACHAT DES TELEVISEURS POUR LA PRISON LOCALE ZAGORA](2026-12-18_57-2026_432133.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
@@ -140,4 +140,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 16:00 | 20-2026 | [Achat de materiels audio visuels pour les maisons des jeunes relevant de la direction préfectorale de la jeunesse Ain Se](2026-12-13_20-2026_428209.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
 | 13/12/2026 15:30 | 66/2026 | [Achat de matériel didactique, pédagogique et audio-visuel au profit des maisons des jeunes à Fès relevant de la Directio](2026-12-13_66-2026_428564.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
 | 13/12/2026 14:45 | 22-2026 | [ACHAT DE MATEIEL AUIDIO VISUEL POUR LES ETABLISSENETS DE LA JEUNESSE RELEVANT DE LA DIRECTION PREFECTORALE DE LA JEUNESS](2026-12-13_22-2026_428359.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT HAY MOHAMMADI AIN SBAA | CASABLANCA |
-| 13/12/2026 13:00 | 238/2026/CHPG | [Fourniture de panneaux lumineux LED encastrables pour CHP GUERCIF](2026-12-13_238-2026-CHPG_428326.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |

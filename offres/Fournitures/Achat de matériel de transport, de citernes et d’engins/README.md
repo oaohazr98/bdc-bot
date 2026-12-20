@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | 42/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-21_42-2026_432623.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 21/12/2026 16:00 | 11/2026 | [Acquisition d’un (01) véhicule utilitaire au profit de l’Agence Urbaine de khénifra.](2026-12-21_11-2026_432729.md) | AGENCE URBAINE DE KHENIFRA | KHENIFRA |
 | 22/12/2026 10:00 | 27/2026 | [Acquisition d’une camionnette pour collecte des ordures ménagers.](2026-12-22_27-2026_433225.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
+| 22/12/2026 10:00 | 33/2026 | [Acquisition d’un motocycle à trois roues (triporteur) destiné au service chargé de l’entretien de l’éclairage public.](2026-12-22_33-2026_433877.md) | Commune CHAHDA | SAFI |
 | 22/12/2026 11:00 | 24/2026 | [Acquisition d’une voiture de service pour la commune de BOUKHRAISS](2026-12-22_24-2026_432974.md) | commune BOUKHRISSE | KHOURIBGA |
 | 24/12/2026 11:00 | 08/2026/AUESS | [Achat d'un véhicule de service.](2026-12-24_08-2026-AUESS_433831.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |

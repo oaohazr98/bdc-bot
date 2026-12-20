@@ -878032,5 +878032,2708 @@
   ],
   "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-22_24-2026_431645.md",
   "ajoute_le": "19/12/2026 21:23"
+ },
+ "433883": {
+  "id": 433883,
+  "ref": "40/ESTE/2026",
+  "objet": "Achat de petit équipements et outillage",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "19/12/2026 23:31",
+  "date_limite": "22/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433883",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Casque EEG NeuroSky MindWave Mobile 2 – Kit Développeur Brainwav",
+    "specs": "Capteur EEG à électrode sèche position FP1 pour une acquisition fiable des signaux du cortex préfrontal Connexion Bluetooth Low Energy compatible Android et iOS Chipset TGAM certifié avec taux d’échantillonnage de 128 Hz Mesure des bandes Delta, Theta, Alpha, Beta et Gamma Scores d’attention et de méditation en temps réel Détection des clignements d’yeux SDK complet disponible pour Windows, macOS, Linux, Android et iOS Bandeau flexible avec clip d’oreille de référence pour un confort optimal",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   },
+   {
+    "num": "#2",
+    "designation": "TTGO T-Beam V1.1 Lora ESP32 Module Wifi Bluetooth Module GPS NEO-6M",
+    "specs": "TTGO T-Beam V1.1 Lora ESP32 Module Wifi Bluetooth Module GPS NEO-6M combine les fonctionnalités de l’ESP32, d’un module LoRa, et d’un module GPS NEO-6M. Cette carte de développement intègre une antenne WiFi 3D et une antenne IPEX pour une flexibilité et une portée de signal optimales.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "ESP32 Type-C – Module Wi-Fi & Bluetooth Dual-Core",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "TTGO T-Call ESP32 SIM800H V1.4 Carte de développement",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Kit accessoires Jetson Nano",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "A2212 Moteur brushless 1000Kv + ESC 30A + Hélice 1045",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "MG996R Servomoteur Tower Pro 13 KG 360°",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "GY-521 Accéléromètre et Gyroscope 3-Axes (6DoF) – Module MPU6050",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Peltier Thermoélectrique TEC1-12710 12V",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Programmateur USB CH340 pour ESP32-CAM",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "ESP32-CAM Carte de développement avec Camera Bluetooth / WIFI OV2640",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "DHT22 Capteur de Température et Humidité",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Capteur de Couleur TCS230",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Module Capteur de Lumière à Photorésistance LDR",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "MQ-135 Capteur GAZ mesurer la qualité de l’air",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "DS18B20 Capteur de température digital avec sonde",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Module détecteur de pluie pour Arduino",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Module Ultrasonique JSN-SR04T, Capteur De Distance",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Arduino Uno R3 avec câble USB",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   },
+   {
+    "num": "#20",
+    "designation": "Platine d’essai Breadboard 400points",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Détecteur de proximité IR GP2Y0A21YK0F",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Module RFID RC522, Lecteur RFID",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "L293D Double pont en H, Pilote de moteur",
+    "specs": "• Module de commande connecté permettant de piloter à distance un 4 H-Bridges: 0. 6A par H-Bridge (max 1. 2A) avec une protection thermique. Jusqu’à 4 moteurs bi-directionnels DC avec une résolution de vitesse de 8-bit; Il peut piloter 2 moteurs pas à pas (unipolaires or bipolaires) avec une seule bobine, double bobine. Il fournit deux interfaces de 5V pour les servos. Comptabile avec Arduino Uno, Arduino Mega, Diecimila et Duemilanove.",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Relais connecté Shelly Plus 1",
+    "specs": "• Module de commande connecté permettant de piloter à distance un circuit électrique ou un équipement compatible. • Communication Wi-Fi 2,4 GHz et Bluetooth avec commande depuis l’application Shelly (compatible avec les principaux systèmes domotiques). • Sortie à contact sec libre de potentiel (16 A / 240 V AC – 10 A / 30 V DC) avec entrée pour commande locale par interrupteur. • Alimentation 110–240 V AC ou 12–48 V DC ; format compact encastrable en boîtier électrique standard.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Contacteur de puissance – catégorie d’emploi AC-3",
+    "specs": "• Appareil électromécanique destiné à établir et interrompre l’alimentation de moteurs asynchrones, notamment lors des démarrages et arrêts usuels. • Modèle tripolaire (3 pôles principaux) adapté à la puissance et au courant nominal du moteur en catégorie AC-3. • Équipé d’une bobine de commande (230 V AC ou 24 V AC/DC selon circuit de commande) et de contacts auxiliaires intégrés (NO/NC) pour la commande et la signalisation. • Montage sur rail DIN ou platine dans armoire électrique.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Disjoncteur, protection moteur et protection différentielle",
+    "specs": "• Ensemble de protection électrique destiné à protéger les circuits et les équipements contre les surintensités, les courts-circuits et les courants de fuite à la terre. • Disjoncteur magnétothermique moteur muni d’un déclencheur thermique réglable adapté au courant nominal de la charge. • Protection différentielle associée de sensibilité 30 mA (type AC ou A selon l’application) avec pouvoir de coupure adapté à l’installation. • Montage modulaire sur rail DIN.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Horloge modulaire EDG – programmation journalière 24 h",
+    "specs": "• Programmateur horaire destiné à commander automatiquement un circuit électrique selon des plages horaires quotidiennes. • Alimentation 230 V AC (50/60 Hz), sortie par contact inverseur ou à fermeture 16 A / 250 V AC et montage sur rail DIN dans un coffret électrique. • Programmation journalière sur 24 heures permettant de définir des plages de marche et d’arrêt répétées chaque jour, avec réserve de marche intégrée en cas de coupure secteur.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Caméra extérieure solaire PTZ 4G – résolution 4 MP",
+    "specs": "• Caméra de vidéosurveillance extérieure motorisée (PTZ : rotation panoramique, inclinaison et zoom) avec résolution vidéo 4 mégapixels (2K) et vision nocturne infrarouge/couleur. • Connexion mobile 4G LTE via emplacement carte SIM pour sites autonomes sans réseau filaire. • Alimentation autonome par panneau solaire et batterie rechargeable haute capacité intégrée. • Détection de mouvement PIR et détection humaine avec alertes et consultation vidéo à distance via application mobile ; boîtier étanche certifié IP66 avec support de fixation inclus.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   },
+   {
+    "num": "#29",
+    "designation": "Interrupteur connecté Wi-Fi et RF – 9 canaux, commande de volets roulants",
+    "specs": "• Module de commande multicanal destiné au pilotage de volets roulants ou d’autres équipements motorisés compatibles, livré avec télécommande radiofréquence (RF). • Commande à distance via Wi-Fi 2,4 GHz et application mobile (écosystème Tuya / Smart Life), compatible avec les assistants vocaux Google Home et Amazon Alexa. • Configuration 9 canaux permettant de piloter individuellement ou par groupe plusieurs volets ou circuits. • Alimentation 100–240 V AC avec verrouillage électrique (interverrouillage montée/descente) évitant l’activation simultanée des deux sens.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Lampadaire solaire LED extérieur – puissance 300 W",
+    "specs": "• Luminaire LED autonome destiné à l’éclairage extérieur, alimenté par panneau photovoltaïque et batterie lithium rechargeable intégrée. • Flux lumineux haute intensité (30 000 lumens annoncés, lumière blanche froide 6000–6500 K) pour une puissance nominale de 300 W. • Fonctionnement automatique avec allumage crépusculaire à la tombée de la nuit, détection de mouvement et modes de gestion d’énergie programmables via la télécommande fournie. • Boîtier extérieur étanche IP65/IP66 résistant aux intempéries, livré avec bras/support de fixation.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "Visseuse-perceuse sans fil 12 V (Réf. : CROWN CT21052LH-1.5 BMC)",
+    "specs": "• Outil électroportatif sans fil destiné au perçage courant et au vissage pour les travaux de montage et de maintenance. • Alimentation par batterie lithium-ion 12 V – 1,5 Ah (temps de charge : 60 min) ; mandrin autoserrant de 0,8 à 10 mm, compatible avec les accessoires de diamètre correspondant. • Vitesse variable électronique à la gâchette et inversion du sens de rotation ; 2 vitesses mécaniques (0–400 / 0–1 400 tr/min) et couple maximal de 17 / 25 Nm (souple / dur). • Livré en coffret rigide BMC comprenant la machine, 2 batteries 12 V (1,5 Ah), 1 chargeur, 1 embout de vissage double et 1 clip de ceinture.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Chipset TGAM certifié avec taux d’échantillonnage de 128 Hz Mesure des bandes Delta, Theta, Alpha, Beta et Gamma Scores d’attention et de méditation en temps réel Détection des clignements d’yeux",
+   "l’installation.",
+   "vissage pour les travaux de montage et de maintenance.",
+   "Le prestataire est tenu de déposer, au bureau de service d’intendance, l'original d’une caution de 3% du bon de commande dans un délai ne dépassant pas 48 heures après la confirmation de son offre. A défaut la procédure sera annulée.",
+   "Si l'attributaire du bon de commande refuse d'effectuer la livraison objet du Bon de commande, la caution lui sera confisqué.",
+   "L'original de la caution sera restituée contre décharge dès la réception des matériels dudit bon de commande.",
+   "Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira  Délai d'exécution ou date de livraison de la prestation: 20 Jours ",
+   "Date et heure limite de réception des devis des concurrents: 22/12/2026 à 10h00  Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma",
+   "TOTAL TTC en DH"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 40-ESTE-2026 .zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433883/57950037"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-22_40-ESTE-2026_433883.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433882": {
+  "id": 433882,
+  "ref": "29/2026",
+  "objet": "Achat de linge hospitalier (draps, couvertures, taies d’oreiller et housses de matelas) au profit du District Sanitaire Casa-Anfa.",
+  "acheteur": "DISTRICT SANITAIRE CASA - ANFA",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et",
+  "mise_en_ligne": "19/12/2026 22:57",
+  "date_limite": "22/12/2026 09:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433882",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Drap de lit hospitalier",
+    "specs": "Drap de lit hospitalier Drap destiné à la literie hospitalière, confectionné en tissu 100 % coton ou mélange coton-polyester, doux au toucher, résistant aux lavages industriels répétés et à la désinfection, de couleur blanche, avec finition ourlée sur les quatre côtés. Tissu résistant, non irritant et absorbant, lavable à haute température. Dimensions : 160×250 cm.",
+    "Unité de mesure": "Unite",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Couverture hospitalière",
+    "specs": "Couverture hospitalière Couverture de lit hospitalier, en matière chaude et douce (polaire ou acrylique), de couleur unie, résistante aux lavages fréquents à haute température et à la désinfection, non irritante, adaptée à un usage hospitalier intensif. Dimensions : 150 × 220 cm.",
+    "Unité de mesure": "Unite",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Taie d’oreiller",
+    "specs": "Taie d’oreiller Taie d’oreiller en coton ou polycoton, de couleur blanche, douce et non irritante, avec finition soignée (rabat ou ourlet), résistante aux lavages industriels répétés et à la désinfection. Dimensions : 50 × 70 cm.",
+    "Unité de mesure": "Unite",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Housse de matelas hospitalier",
+    "specs": "Housse de matelas hospitalier Housse de protection imperméable pour matelas de lit hospitalier, en tissu résistant, protégeant le matelas contre les liquides, les souillures et les contaminations. Surface lisse, non irritante, facile à nettoyer et à désinfecter, avec fermeture par fermeture éclair, résistante aux lavages et à la désinfection répétés. Dimensions : 90 × 190 × 20 cm.",
+    "Unité de mesure": "Unite",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : District Sanitaire Casa-Anfa, 110, Bd Moulay Youssef, Casablanca.",
+   "Délai d’exécution : 05 jours Date et heure limite des réceptions des devis des concurrents : 22/12/2026 à 09h30.",
+   "Les plis des concurrents sont déposés par voie électroniques dans le portail des marchés publics accessible à l’adresse : www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "bon_commande_29-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433882/57949753"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2026-12-22_29-2026_433882.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433881": {
+  "id": 433881,
+  "ref": "39/ESTE/2026",
+  "objet": "Prestation d’impression",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "19/12/2026 22:51",
+  "date_limite": "22/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433881",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Bloc notes 2027 avec coffret: Impression sur coffrets personnalisés Fourniture et impression de coffrets comprenant trois pièces présentant les caractéristiques suivantes : – Notebook A5 avec intérieur imprimé en recto verso sur papier ivoire de 90 g/m². – Insertion de 20 feuilles (40 pages) imprimées en quadrichromie recto verso sur papier couché de 170 g/m². – Couverture en similicuir avec impression à chaud. – Porte-clés avec gravure au laser. – Stylo en métal avec gravure au laser. – Coloris de la couverture : gris, bleu et noir. Avec validation préalable de l’échantillon",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Agenda journalier 2027 : - Papier ivoire 90 gr/m² dimension 16*22cm - Couverture en simili cuir de dimensions 23,5*38,50 cm, avec impression gravée à chaud du logo, pochette d’intérieur et avec fermeture aimantée - Reliure des feuilles en métal en anneaux de 6 clips - avec finition intérieur et calage pour stylo Avec validation préalable de l’échantillon",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Conception et Impression sur sac en papier Fourniture et impression de sacs en papier blanc de 250 g/m², avec pelliculage mat, munis de poignées torsadées, de format 32 × 10 × 26 cm, avec impression recto verso",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "700",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Impression de dossier d'étudiant de différentes colours * Support : Carton 300g/m² rigide (couché mat ou carte graphique). * Impression : Recto/Verso (noir ou quadrichromie selon BAT) reprenant la fiche signalétique de l'étudiant à l'extérieur, la liste des pièces et la date de retrait à gauche à l'intérieur, et une page vierge à droite. * Façonnage : Rainage central et pochette / rabat collé en bas (volet droit intérieur) pour caler et maintenir les feuilles afin d'éviter * Papier de 32cm x 46cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Conception est impression des dépliants des filières ( 2 volets + volet fixe) du Dispositif de la formation en répondant aux spécifications techniques suivantes: Dimensions : Ouvert A3 42 x 29,7 cm - Fermé 14 x 29.7 cm Impression: offset ou numérique quadrichromie Recto/Verso; Support: Papier couché mate 135gramme/m²; Façonnage: rainés et pliés par système mécanique; Emballage: paquets en papier kraft solide de 50 unités maximum",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Carte de visite avec code QR • Format (85mmx55mm) avec coins carrés • Logotype situé en haut à gauche • Impression du logo et le code QR en relief avec vernis selectif • Impression Recto/Verso",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Roll up avec support : Conception et impression numérique d’une affiche rollup format 2x1 m en quadrichromie sur papier spécial rigide HD anti UV mat plastifié avec film de protection. Pose, montage de l’affiche et fourniture du support rollup en aluminium 1er choix avec Housse de transport incluse",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Conception et impression de Chemise à rabat collé Caractéristiques et spécifications - Taille 22x31cm fermé 44x31cm ouvert - Papier couché matte 300g - Impression quadrichromie HD - Finition avec pelliculage matte",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Stylo avec impression gravure personnalisé de luxe en métal: Pointe moyenne Bouton-poussoir Marquage : Gravure au laser Zone de marquage : 4x1cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Clé USB 32 Go personnalisé , alliant un corps en cristal transparent et un capuchon en bois naturel. Impression: Gravure laser CO₂ du logo sur la partie cristal. Interface USB 3.0 compatible Windows/Mac/Linux. Option LED interne à la connexion. Finition haut de gamme",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Porte-document en similicuir personnalisable Porte-documents élégant fabriqué en similicuir de haute qualité, finition lisse et résistante aux rayures. Design pratique avec poignée de transport et fermeture zippée ou aimantée. Intérieur doté de compartiments pour documents, stylos et cartes de visite. Personnalisable avec gravure ou embossage du logo sur la couverture. Dimensions typiques : 35 × 25 × 3 cm Avec validation préalable de l’échantillon",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Tote bag en coton naturel personnalisable Matière : 100 % coton naturel, grammage 140 g/m² Dimensions : 38 × 42 cm, anses longues (60 cm) Coloris : Écru Personnalisation : Impression une face (zone 25×25 cm), sérigraphie (logo + texte événement) Finition : Coutures renforcées, sans soufflet",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Fourniture et impression de coffrets comprenant trois pièces présentant les caractéristiques suivantes :",
+   "Avec validation préalable de l’échantillon U 400 2",
+   "Avec validation préalable de l’échantillon U 300 3",
+   "Impression de dossier d'étudiant de différentes colours",
+   "des pièces et la date de retrait à gauche à l'intérieur, et une page vierge à droite.",
+   "( 2 volets + volet fixe) du Dispositif de la formation en répondant aux spécifications techniques suivantes:",
+   "Carte de visite avec code QR",
+   "Avec validation préalable de l’échantillon U 250 12 Tote bag en coton naturel personnalisable",
+   "TOTAL TTC en DH  Le prestataire est tenu de déposer, au bureau de service d’intendance, l'original d’une caution de 3% du bon de commande dans un délai ne dépassant pas 48 heures après la",
+   "confirmation de son offre. A défaut la procédure sera annulée.",
+   "Si l'attributaire du bon de commande refuse d'effectuer la livraison objet du Bon de commande, la caution lui sera confisqué.",
+   "L'original de la caution sera restituée contre décharge dès la réception des matériels dudit bon de commande.",
+   "Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira  Délai d'exécution ou date de livraison de la prestation: 15 Jours ",
+   "Date et heure limite de réception des devis des concurrents: 22/12/2026 à 12h00  Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 39-ESTE-2026 Impression.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433881/57949669"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-22_39-ESTE-2026_433881.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433880": {
+  "id": 433880,
+  "ref": "24/2026",
+  "objet": "PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS",
+  "acheteur": "Commune rurale de SIDI AHMED BENAISSA",
+  "lieu": "SIDI KACEM",
+  "categorie": "Fournitures",
+  "nature": "Achat de pièces de rechange et pneumatiques pour véhicules et engins",
+  "mise_en_ligne": "19/12/2026 22:41",
+  "date_limite": "22/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433880",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Filtre à huile",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "2 Filtre gasoil",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Filtre à air",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Jeu plaquette frein AV et AR originale",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Pneu 185/65/R15 michelin ou similaire",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Serrure complète",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Appareil de vitre",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Batterie L3",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Roulement 3179 M original",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Courroie de l'interrupteur originale",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Pompe à eau originale",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Eau antigel (bidon de 5 litres)",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Tube huile frein",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Câble huile frein",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Amortisseur AV original",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Amortisseur AR original",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Pompe à huile complète originale",
+    "specs": "Pour Renault kangoo Evolution N° J 172948",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Filtre à huile",
+    "specs": "Pour Fiat doblo mortuaire N° J 217325",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Filtre gasoil",
+    "specs": "Pour Fiat doblo mortuaire N° J 217325",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Filtre à air",
+    "specs": "Pour Fiat doblo mortuaire N° J 217325",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Jeu plaquette frein AV et AR original",
+    "specs": "Pour Fiat doblo mortuaire N° J 217325",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Pneu 185/R 16 michelin ou similaire",
+    "specs": "Pour Fiat doblo mortuaire N° J 217325",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Filtre à huile",
+    "specs": "Pour Tractopelle case N° J220186",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Filtre gasoil",
+    "specs": "Pour Tractopelle case N° J220186",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Filtre à air",
+    "specs": "Pour Tractopelle case N° J220186",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Pneu 195//75/ R 16 michelin ou similaire",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Jeu plaquette frein AV et AR original",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Filtre à huile",
+    "specs": "pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Filtre gasoil",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Filtre à air",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "Mano ford transite original",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "Rotule A3/2 originale",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "Rotule A3/2 originale",
+    "specs": "Pour Ambulance Ford J236766",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "Filtre à huile",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "Filtre gasoil",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "Filtre à air",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "Pompe d'embrayage originale",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "Boite à huile frein",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "Pneu 195/75/ R 16 michelin ou similaire",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#40",
+    "designation": "Jeu plaquette frein AV et AR original",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#41",
+    "designation": "Silent bloc original",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#42",
+    "designation": "Pompe à huile originale",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#43",
+    "designation": "Jeu balais essuie-glace",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#44",
+    "designation": "Eau antigel (bidon de 5 litres)",
+    "specs": "Pour Ambulance Ford J 244669",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#45",
+    "designation": "Chaine de distribution originale",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#46",
+    "designation": "Courroie de l'interrupteur originale",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#47",
+    "designation": "Kit tendeur de courroie original",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#48",
+    "designation": "Filtre à huile",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#49",
+    "designation": "Filtre gasoil",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#50",
+    "designation": "Jupiter02382",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#51",
+    "designation": "Poignet complet",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#52",
+    "designation": "Rétroviseur complet",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#53",
+    "designation": "jeu essuie -glace",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#54",
+    "designation": "Jeu plaquette frein AV et AR original",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#55",
+    "designation": "Bardahl à huile",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#56",
+    "designation": "Filtre à air",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#57",
+    "designation": "Amortisseur AV original",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#58",
+    "designation": "Amortisseur AR original",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#59",
+    "designation": "Roulement R 3241 original",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#60",
+    "designation": "Feu rouge AR originalur Dacia",
+    "specs": "Pour Dacia duster N° J20238",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#61",
+    "designation": "Batterie L3",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#62",
+    "designation": "Signal ailes",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#63",
+    "designation": "Pneu 215/65/ R16 michelin ou similaire",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#64",
+    "designation": "Culasse complète originale",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#65",
+    "designation": "Pneu 215/65/ R16 michelin ou similaire",
+    "specs": "Pour Dacia ambiance N° J 219423",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#66",
+    "designation": "Jeu plaquette frein AV et AR original",
+    "specs": "Pour Dacia ambiance N° J 219423",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#67",
+    "designation": "Filtre à huile",
+    "specs": "Pour Dacia ambiance N° J 219423",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#68",
+    "designation": "Filtre gasoil",
+    "specs": "Pour Dacia ambiance N° J 219423",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#69",
+    "designation": "Filtre à air",
+    "specs": "pour Dacia ambiance N° J 219423",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#70",
+    "designation": "CARDAN",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#71",
+    "designation": "Courroie de l'interrupteur originale",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#72",
+    "designation": "contact de démarrage",
+    "specs": "Pour Dacia duster N° J202382",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de pièces de rechange et pneumatiques pour véhicules et engins/2026-12-22_24-2026_433880.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433879": {
+  "id": 433879,
+  "ref": "38/ESTE/2026",
+  "objet": "Achat de fournitures informatique",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et pièces de rechange pour matériel technique et informatique",
+  "mise_en_ligne": "19/12/2026 22:36",
+  "date_limite": "22/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433879",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Toner HP LaserJet 17A (CF217A) 1 600 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Toner HP LaserJet 30A (CF230A) 1 600 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Toner HP LaserJet 59A (CF259A) 3 000 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Toner HP LaserJet 26A (CF226A) 3 100 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Toner HP LaserJet 305A (CE410A) Noir 2 200 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   },
+   {
+    "num": "#6",
+    "designation": "Toner HP LaserJet 305A (CE413A) Magenta 2 600 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   },
+   {
+    "num": "#7",
+    "designation": "Toner HP LaserJet 305A (CE411A) Cyan 2 600 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Toner HP LaserJet 305A (CE412A) Jaune 2 600 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Toner HP LaserJet 222A (W2220A) Noir 1 300 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "oner HP LaserJet 222A (W2223A) Magenta 1 200 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Toner HP LaserJet 222A (W2221A) Cyan 1 200 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Toner HP LaserJet 222A (W2222A) Jaune 1 200 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Toner HP LaserJet 103A (W1103A) Noir 2 500 pages (Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Disque dur externe 1t ssd hiksimi",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   }
+  ],
+  "conditions": [
+   "Toner est de la marque HP non recyclé et l'emballage du toner doit être original U 20",
+   "Toner est de la marque HP non recyclé et l'emballage du toner doit être original U 8",
+   "Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original U 10",
+   "(Original), Le Toner est de la marque HP non recyclé et l'emballage du toner doit être original U 6",
+   "TOTAL TTC en DH  Envoi de la documentation technique des articles 5, 6 et 14 cachetées, signées et paraphés sur toutes",
+   "Le prestataire est tenu de déposer, au bureau de service d’intendance, l'original d’une caution de 3% du bon de commande dans un délai ne dépassant pas 48 heures après la confirmation de son offre. A défaut la procédure sera annulée.",
+   "Si l'attributaire du bon de commande refuse d'effectuer la livraison objet du Bon de commande, la caution lui sera confisqué.",
+   "L'original de la caution sera restituée contre décharge dès la réception des matériels dudit bon de commande.",
+   "Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira  Délai d'exécution ou date de livraison de la prestation: 15 Jours ",
+   "Date et heure limite de réception des devis des concurrents: 22/12/2026 à 10h00  Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 38-ESTE-2026 fourniture Info.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433879/57949468"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures et pièces de rechange pour matériel technique et informatique/2026-12-22_38-ESTE-2026_433879.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433878": {
+  "id": 433878,
+  "ref": "37/ESTE/2026",
+  "objet": "Achat de détecteurs de métaux",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et",
+  "mise_en_ligne": "19/12/2026 22:19",
+  "date_limite": "22/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433878",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "DETECTEUR DE MÉTAUX DE SÉCURITÉ SUPER SCANNER",
+    "specs": "Détecteur portatif électronique Fonctionne avec une pile Conçu pour répondre aux exigences de l'industrie de la sécurité. Utilisations pour recherche de corps métallique, d'armes dans le contrôle des foules, sécurité des frontières et des aéroports Tension d'alimentation : 9 V standard ou batterie rechargeable 4 Puissance : 270 mW Fréquence de fonctionnement : 22KHz Courant de fonctionnement : 50mA 7V°C Poids net : 409G Dimensions : 16,1 x 3,3 x 1,8 po",
+    "Unité de mesure": "U",
+    "Quantité": "14",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Conçu pour répondre aux exigences de l'industrie de la sécurité.",
+   "TOTAL TTC en DH  Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira ",
+   "Délai d'exécution ou date de livraison de la prestation: 8 Jours  Date et heure limite de réception des devis des concurrents: 22/12/2026 à 10h00 ",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 37-ESTE-2026 .zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433878/57949301"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et/2026-12-22_37-ESTE-2026_433878.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433877": {
+  "id": 433877,
+  "ref": "33/2026",
+  "objet": "Acquisition d’un motocycle à trois roues (triporteur) destiné au service chargé de l’entretien de l’éclairage public.",
+  "acheteur": "Commune CHAHDA",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de transport, de citernes et d’engins",
+  "mise_en_ligne": "19/12/2026 22:09",
+  "date_limite": "22/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433877",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Acquisition d'un triporteur",
+    "specs": ". Triporteur neuf, jamais utilisé. . Moteur à essence, quatre temps, de cylindrée adaptée à un usage professionnel. . Trois roues. . Benne arrière métallique destinée au transport du matériel et des équipements d'entretien de l'éclairage public. . Charge utile minimale de 250 kg. . Équipé de tous les dispositifs de sécurité nécessaires. . Système de freinage efficace. . Garantie d'au moins 12 mois. . Fourniture de tous les documents administratifs et techniques nécessaires à l'immatriculation et à la mise en circulation du véhicule. . Livraison au siège de la Commune de Chahda.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 01 an /le Moins disan doivent obligatoirement envoyer le catalogue a l'adresse éléctronique suivante,12 heure après la confirmation de l'offre et avant son approbation : safichahda@gmail.com"
+   }
+  ],
+  "conditions": [
+   ". Garantie d'au moins 12 mois.",
+   ". Livraison au siège de la Commune de Chahda.",
+   "Garantie : 01 an /le Moins disan doivent obligatoirement",
+   "l'offre et avant son approbation :",
+   "les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse :www.marchespublics.gov.ma Lieu d'Exécution : commune chahda Délai d'exécution : ou date de livraison : 5 jours après notification de BC visé",
+   "Date et heure limite de réception des Devis des concurrents:22/12/2016 à 10 Heures.",
+   "La livraison ne sera effectuée qu’aprés la validation de échantillon objet de ce bon de commande par le maitre d’ouvrage O U"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "moto (2).zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433877/57949136"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel de transport, de citernes et d’engins/2026-12-22_33-2026_433877.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433876": {
+  "id": 433876,
+  "ref": "36/ESTE/2026",
+  "objet": "Achat de fournitures de bureau",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "19/12/2026 22:02",
+  "date_limite": "22/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433876",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "RAM de papier A4 blanc navigator 80 g/m²",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "RAM de papier A3 blanc navigator 80 g/m²",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Post-it Notes Super Sticky, Couleurs Carnival, 90 Feuilles par Bloc, 76 mm x 76 mm - Notes Super Adhésives pour Prise de Notes, Listes de Tâches et Rappels",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Porte document 180 vues Exacompta - Réf. 8590E - 1 Protège-documents OPAK - 90 pochettes grainées antireflet - 180 vues - pour format A4 - dimensions 24 x 32 cm - couverture en polypro souple - 8 couleurs",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Porte-documents en plastique A4 en polypropylène avec bouton 5 Couleurs",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "240",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "RAM de SOUS-CHEMISES BULLES MAPAMA 50G/M² 5 couleurs",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "RAM de CHEMISES CARTONNÉES MAPAMA 180G/M² 5 couleurs",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Paire de Ciseaux de bureau Maped Universal 17 cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Papier Autocollant Imprimante -25 Feuilles Adhésif Blanc Mate, Format A4, Imprimables, Personnalisable, Adhèrent, Facilement Détachable, Impression Laser et Jet d'Encre - Micro Application",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Boite d'archive SICLA en carton 33*25 (petit format) REF: 85MM",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Boite d'archive SICLA en carton (moyen format) REF: 100MM",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Toner Konica Minolta AC79050 / TN-628 Noir - 24 000 pages - ORIGINAL",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Toner Noir A8DA050 Konica Minolta pour Bizhub 308 / 368 - 22 000 pages (TN-325K)- ORIGINAL",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "TOTAL TTC en DH  Le prestataire est tenu de déposer, au bureau de service d’intendance, l'original d’une caution de 3% du Bon de commande dans un délai ne dépassant pas 48 heures après la confirmation de son",
+   "offre. A défaut la procédure sera annulée.",
+   "Si l'attributaire du bon de commande refuse d'effectuer la livraison objet du Bon de commande, Essaouira Al Jadida, Route d’Agadir, BP : 383, Essaouira. Tél : 0524792064 / Fax : 0524792648 0524792648 :الفاكس/ 0524792064 :الهاتف.٬ الصويرة383:ب.ص.الصويرة الجديدة٬طريق اكادير Email : este@uca.ma, Site Web : www.este.uca.ma",
+   "la caution lui sera confisquée.",
+   "L'original du cautionnement définitif sera restitué contre décharge dès la réception des matériels dudit bon de commande.",
+   "Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira  Délai d'exécution ou date de livraison de la prestation: 10 Jours ",
+   "Date et heure limite de réception des devis des concurrents: 22/12/2026 à 10h00  Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 36-ESTE-2026 Fourniture de bureau.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433876/57949067"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-22_36-ESTE-2026_433876.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433875": {
+  "id": 433875,
+  "ref": "35/ESTE/2026",
+  "objet": "Achat d’articles de sport",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et",
+  "mise_en_ligne": "19/12/2026 21:44",
+  "date_limite": "22/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433875",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impedencemetrie de marque omron de référence HBF-511B-E",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentations technique"
+   },
+   {
+    "num": "#2",
+    "designation": "Sifflet fox 40",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Gonfleur électrique 632 de marque impérial",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Bandes élastiques de résistance de marque Gymbee de qualité supérieure pour l'entraînement pour fessiers, cuisses et jambes – Bandes antidérapantes en tissu Material coton, 3 niveau leger, moyen, elevé",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Rouleau de massage en mousse EPP",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Barre fixe OMISO 2021 BAR externe training multi fonction pull up 120 cm de la barre, Taille (Longueur x Largeur x Hauteur cm): 120*50, supporte au moins 150 Kg",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Balles de Tennis de Table de marque Vermont [2 etoiles - pack de 6]",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Raquette de Ping Pong de marque Vermont Aero (Intermédiaire)",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Ceinture cardiofréquencemètre de marque Hrm belt , ant+ / bluetooth",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Paquet de Bandes élastique de musculation légers et élevées de marque CORENGTH contient les charges de résistances 5 kg,10kg,15 kg, 20kg,25kg, 30 kg,35 kg, 40kg ,45 kg 60 kg",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Raquette de tennis de marque ARTENGO Adulte TR160 Graph - Noir",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Balle de foot ball Taille 5 de marque KIPSTA",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Balle de volley ball ball V500 de marque KIPSTA",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Bâton la canne de hockey sur gazon de marque FORZA W100 Crosses de Hockey [en Bois/Fibre de Verre] 93 cm Fabriqué en bois avec triple renfort en fibre de verre et poignée ergonomique en caoutchouc pour un contrôle maximal.",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Roue Abdominale 100 de musculation DOMYOS",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Raquette de badminton Forza Dynamic 8 Senior (cordée)",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Balle de basketball de marque bt500 fiba - marron taille 7",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Balle de basketball de marque TARMAK taille 6 BT500 Grip Marron Orange",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Balle de handball de marque KIPSTA taille 2 - hb500 hybride bleu/gris",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Balle de handball de marque KIPSTA - hb500 hybride bleu/gris taille 3",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Frisbee de marque TRIBORD Disque Ultimate original blanc 175 grammes.",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Dossards de tissu mesh maille polyster haute qualité de differentes couleurs bleu, jaune, vert et rouge taille grande avec impression du Logo de l’établissement",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Station d’équilibre de fitness réversible et modulable DOMYOS",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Lot de 6 volants de Badminton en plastique de marque Perfly PSC 500",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Tube de 4 Balles de tennis de marque Yonex Tournament",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "La crosse balle de hockey sur gazon de marque FORZA 5-Étoile [Blanc | Pack de 6]",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Cerceau plat de Grs initiation 60 Cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Cône perforé en plastique rigide 52 Cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Ballon de rugby d'entrainement taille 5, Decathlon | de marqueCanterbury noir",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Oxymetre de marque Beurer po 30",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "Trousse de premier secours (Compresses de gaze stériles,Antiseptique non alcoolisé, Ciseaux à bouts ronds,Bandages)",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "Gants de gardien de but de football marque KIPSTA F500 Viralto Blanc/bleu Adulte Taille 11",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Impedencemetrie de marque omron de référence HBF-511B-E U 1 2",
+   "Gonfleur électrique 632 de marque impérial U 1 4",
+   "Bandes élastiques de résistance de marque Gymbee de qualité supérieure pour l'entraînement pour fessiers, cuisses et jambes – Bandes antidérapantes en tissu Material coton, 3 niveau leger, moyen, elevé",
+   "Balles de Tennis de Table de marque Vermont [2 etoiles - pack de 6] U 8",
+   "Raquette de Ping Pong de marque Vermont Aero (Intermédiaire) U 8 9",
+   "Ceinture cardiofréquencemètre de marque Hrm belt , ant+ / bluetooth U 1",
+   "marque CORENGTH contient les charges de résistances 5 kg,10kg,15 kg, 20kg,25kg, 30 kg,35 kg, 40kg ,45 kg 60 kg U 1",
+   "11 Raquette de tennis de marque ARTENGO Adulte TR160 Graph - Noir U 4",
+   "12 Balle de foot ball Taille 5 de marque KIPSTA U 20 13 Balle de volley ball ball V500 de marque KIPSTA",
+   "Bâton la canne de hockey sur gazon de marque FORZA W100 Crosses de Hockey [en Bois/Fibre de Verre] 93 cm Fabriqué en bois avec triple renfort en fibre de verre et poignée ergonomique en caoutchouc pour un contrôle maximal.",
+   "17 Balle de basketball de marque bt500 fiba - marron taille 7 U 3 Essaouira Al Jadida, Route d’Agadir, BP : 383, Essaouira. Tél : 0524792064 / Fax : 0524792648",
+   "18 Balle de basketball de marque TARMAK taille 6 BT500 Grip Marron Orange U 3",
+   "19 Balle de handball de marque KIPSTA taille 2 - hb500 hybride bleu/gris U 2",
+   "20 Balle de handball de marque KIPSTA - hb500 hybride bleu/gris taille 3 U 2",
+   "21 Frisbee de marque TRIBORD Disque Ultimate original blanc 175 grammes.",
+   "24 Lot de 6 volants de Badminton en plastique de marque Perfly PSC 500 U 3",
+   "25 Tube de 4 Balles de tennis de marque Yonex Tournament U 3 26 La crosse balle de hockey sur gazon de marque FORZA 5-Étoile",
+   "marqueCanterbury noir U 1 30 Oxymetre de marque Beurer po 30",
+   "32 Gants de gardien de but de football marque KIPSTA F500 Viralto Blanc/bleu Adulte Taille 11 U 6",
+   "TOTAL TTC en DH  Le prestataire est tenu de déposer, au bureau de service d’intendance, l'original d’une caution de 3% du Bon de commande dans un délai ne dépassant pas 48 heures après la confirmation de son",
+   "offre. A défaut la procédure sera annulée.",
+   "Si l'attributaire du bon de commande refuse d'effectuer la livraison objet du Bon de commande, le cautionnement définitif lui sera confisqué.",
+   "L'original du cautionnement définitif sera restitué contre décharge dès la réception des matériels dudit bon de commande.",
+   "Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira  Délai d'exécution ou date de livraison de la prestation: 15 Jours ",
+   "Date et heure limite de réception des devis des concurrents: 22/12/2026 à 10h00  Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 35-ESTE-2026 article de sport.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433875/57948802"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2026-12-22_35-ESTE-2026_433875.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433874": {
+  "id": 433874,
+  "ref": "32/2026",
+  "objet": "Location de matériel de transport et engins au profit de la commune chahda",
+  "acheteur": "Commune CHAHDA",
+  "lieu": "SAFI",
+  "categorie": "Services",
+  "nature": "Location d’engins et de moyens de transport de matériels et matériaux et d’engins",
+  "mise_en_ligne": "19/12/2026 21:22",
+  "date_limite": "22/12/2026 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433874",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Location d’une niveleuse hydraulique équipée avec chauffeur qualifié, comprenant la fourniture du gasoil, l’entretien de l’engin, ainsi que toutes les sujétions et charges nécessaires à la parfaite exécution des prestations.",
+    "specs": "Location d’engins y compris toutes sujétions, dans le respect des horaires de travail fixés de 08h30 à 16h30, pour la réhabilitation et l’aménagement de certaines pistes. /L’entreprise est tenue de désigner un responsable chargé des engins et des chauffeurs, qui devra être présent en permanence sur le lieu d’exécution des travaux pendant toute la durée des prestations réalisées au moyen des engins./Les engins feront l’objet d’une vérification et d’une réception par la Commune avant le démarrage des prestations objet du bon de commande./L’entreprise est tenue de procéder à une visite et à une reconnaissance des pistes à réhabiliter avant le démarrage des prestations objet du bon de commande.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "les attestations des assurances de chaque engin et devront être mises à la disposition de l’Administration et avant tout commoncement/ Le concurrent ayant présenté l’offre la moins-disante doit, avant la confirmation de son offre,"
+   },
+   {
+    "num": "#2",
+    "designation": "Compacteur avec chauffeur qualifie y compris fourniture de gasoil, entretien et transport par porte",
+    "specs": "Location d’engins y compris toutes sujétions, dans le respect des horaires de travail fixés de 08h30 à 16h30, pour la réhabilitation et l’aménagement de certaines pistes. /L’entreprise est tenue de désigner un responsable chargé des engins et des chauffeurs, qui devra être présent en permanence sur le lieu d’exécution des travaux pendant toute la durée des prestations réalisées au moyen des engins./Les engins feront l’objet d’une vérification et d’une réception par la Commune avant le démarrage des prestations objet du bon de commande./L’entreprise est tenue de procéder à une visite et à une reconnaissance des pistes à réhabiliter avant le démarrage des prestations objet du bon de commande.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "les attestations des assurances de chaque engin et devront être mises à la disposition de l’Administration et avant tout commoncement/ Le concurrent ayant présenté l’offre la moins-disante doit, avant la confirmation de son offre,"
+   },
+   {
+    "num": "#3",
+    "designation": "Location un camion-citerne équipés avec chauffeurs qualifiés, comprenant la fourniture de l’eau d’arrosage, la fourniture du gasoil et l’entretien des véhicules.",
+    "specs": "Location d’engins y compris toutes sujétions, dans le respect des horaires de travail fixés de 08h30 à 16h30, pour la réhabilitation et l’aménagement de certaines pistes. /L’entreprise est tenue de désigner un responsable chargé des engins et des chauffeurs, qui devra être présent en permanence sur le lieu d’exécution des travaux pendant toute la durée des prestations réalisées au moyen des engins./Les engins feront l’objet d’une vérification et d’une réception par la Commune avant le démarrage des prestations objet du bon de commande./L’entreprise est tenue de procéder à une visite et à une reconnaissance des pistes à réhabiliter avant le démarrage des prestations objet du bon de commande.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "les attestations des assurances de chaque engin et devront être mises à la disposition de l’Administration et avant tout commoncement/ Le concurrent ayant présenté l’offre la moins-disante doit, avant la confirmation de son offre, déposer une caution banc"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Location d’engins et de moyens de transport de matériels et matériaux et d’engins/2026-12-22_32-2026_433874.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433873": {
+  "id": 433873,
+  "ref": "215/2026",
+  "objet": "Achat de matériel de mesure au profit de l'ENSA Safi (LQ)",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et",
+  "mise_en_ligne": "19/12/2026 21:12",
+  "date_limite": "21/12/2026 22:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433873",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "COLORIMÈTRE TRISTIMULUS L*a*b*",
+    "specs": "NB: Une fiche technique cachetée doit être envoyée à l'adresse suivante : sf-ensas@uca.ac.ma pour validation avant la date limite de d'ouverture des plis.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Attestation de garantie obligatoire"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et/2026-12-21_215-2026_433873.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433871": {
+  "id": 433871,
+  "ref": "34/ESTE/2026",
+  "objet": "Prestation d'impression",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA",
+  "lieu": "ESSAOUIRA",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "19/12/2026 20:46",
+  "date_limite": "22/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433871",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Bloc notes 2027 avec coffret: Impression sur coffrets personnalisés Fourniture et impression de coffrets comprenant trois pièces présentant les caractéristiques suivantes : – Notebook A5 avec intérieur imprimé en recto verso sur papier ivoire de 90 g/m². – Insertion de 20 feuilles (40 pages) imprimées en quadrichromie recto verso sur papier couché de 170 g/m². – Couverture en similicuir avec impression à chaud. – Porte-clés avec gravure au laser. – Stylo en métal avec gravure au laser. – Coloris de la couverture : gris, bleu et noir. Avec validation préalable de l’échantillon",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Agenda journalier 2027 : - Papier ivoire 90 gr/m² dimension 16*22cm - Couverture en simili cuir de dimensions 23,5*38,50 cm, avec impression gravée à chaud du logo, pochette d’intérieur et avec fermeture aimantée - Reliure des feuilles en métal en anneaux de 6 clips - avec finition intérieur et calage pour stylo Avec validation préalable de l’échantillon",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Conception et Impression sur sac en papier Fourniture et impression de sacs en papier blanc de 250 g/m², avec pelliculage mat, munis de poignées torsadées, de format 32 × 10 × 26 cm, avec impression recto verso",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "700",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Impression de dossier d'étudiant de différentes colours * Support : Carton 300g/m² rigide (couché mat ou carte graphique). * Impression : Recto/Verso (noir ou quadrichromie selon BAT) reprenant la fiche signalétique de l'étudiant à l'extérieur, la liste des pièces et la date de retrait à gauche à l'intérieur, et une page vierge à droite. * Façonnage : Rainage central et pochette / rabat collé en bas (volet droit intérieur) pour caler et maintenir les feuilles afin d'éviter * Papier de 32cm x 46cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Conception est impression des dépliants des filières ( 2 volets + volet fixe) du Dispositif de la formation en répondant aux spécifications techniques suivantes: Dimensions : Ouvert A3 42 x 29,7 cm - Fermé 14 x 29.7 cm Impression: offset ou numérique quadrichromie Recto/Verso; Support: Papier couché mate 135gramme/m²; Façonnage: rainés et pliés par système mécanique; Emballage: paquets en papier kraft solide de 50 unités maximum",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Carte de visite avec code QR • Format (85mmx55mm) avec coins carrés • Logotype situé en haut à gauche • Impression du logo et le code QR en relief avec vernis selectif • Impression Recto/Verso",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Roll up avec support : Conception et impression numérique d’une affiche rollup format 2x1 m en quadrichromie sur papier spécial rigide HD anti UV mat plastifié avec film de protection. Pose, montage de l’affiche et fourniture du support rollup en aluminium 1er choix avec Housse de transport incluse",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Conception et impression de Chemise à rabat collé Caractéristiques et spécifications - Taille 22x31cm fermé 44x31cm ouvert - Papier couché matte 300g - Impression quadrichromie HD - Finition avec pelliculage matte",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Stylo avec impression gravure personnalisé de luxe en métal: Pointe moyenne Bouton-poussoir Marquage : Gravure au laser Zone de marquage : 4x1cm",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Clé USB 32 Go personnalisé , alliant un corps en cristal transparent et un capuchon en bois naturel. Impression: Gravure laser CO₂ du logo sur la partie cristal. Interface USB 3.0 compatible Windows/Mac/Linux. Option LED interne à la connexion. Finition haut de gamme",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Porte-document en similicuir personnalisable Porte-documents élégant fabriqué en similicuir de haute qualité, finition lisse et résistante aux rayures. Design pratique avec poignée de transport et fermeture zippée ou aimantée. Intérieur doté de compartiments pour documents, stylos et cartes de visite. Personnalisable avec gravure ou embossage du logo sur la couverture. Dimensions typiques : 35 × 25 × 3 cm Avec validation préalable de l’échantillon",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Tote bag en coton naturel personnalisable Matière : 100 % coton naturel, grammage 140 g/m² Dimensions : 38 × 42 cm, anses longues (60 cm) Coloris : Écru Personnalisation : Impression une face (zone 25×25 cm), sérigraphie (logo + texte événement) Finition : Coutures renforcées, sans soufflet",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Fourniture et impression de coffrets comprenant trois pièces présentant les caractéristiques suivantes :",
+   "Avec validation préalable de l’échantillon U 400 2",
+   "Avec validation préalable de l’échantillon U 300 3",
+   "Impression de dossier d'étudiant de différentes colours",
+   "des pièces et la date de retrait à gauche à l'intérieur, et une page vierge à droite.",
+   "( 2 volets + volet fixe) du Dispositif de la formation en répondant aux spécifications techniques suivantes:",
+   "Carte de visite avec code QR",
+   "Avec validation préalable de l’échantillon U 250 12 Tote bag en coton naturel personnalisable",
+   "TOTAL TTC en DH  Le prestataire est tenu de déposer, au bureau de service d’intendance, l'original de la caution dans un délai ne dépassant pas 48 heures après la confirmation de son offre. A défaut la",
+   "Si l'attributaire du bon de commande refuse d'effectuer la livraison objet du Bon de commande, la caution lui sera confisquée.",
+   "L'original de la caution sera restituée contre décharge dès la réception de la prestation dudit bon de commande.",
+   "Lieu d'exécution : Ecole Supérieure de Technologie d’Essaouira  Délai d'exécution ou date de livraison de la prestation: 15 Jours ",
+   "Date et heure limite de réception des devis des concurrents: 22/12/2026 à 12h00  Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 34-ESTE-2026 Impression.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433871/57948027"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-22_34-ESTE-2026_433871.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433870": {
+  "id": 433870,
+  "ref": "25/2026",
+  "objet": "Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب",
+  "acheteur": "PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI",
+  "lieu": "TETOUAN",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "19/12/2026 20:42",
+  "date_limite": "22/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433870",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impression Bloc-notes A4",
+    "specs": "Impression Bloc-notes A4 avec logo de la conférence",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Impression Chemises",
+    "specs": "Impression Chemises personnalisées avec logo de la conférence",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Impression sur Tasses",
+    "specs": "Impression sur Tasses personnalisées avec logo",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Impression Sacs en tissu",
+    "specs": "Impression Sacs en tissu personnalisés avec logo",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Impression Stylos",
+    "specs": "Impression Stylos personnalisés avec logo",
+    "Unité de mesure": "UNITE",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Impression Cartes d’invitation",
+    "specs": "Impression Cartes d’invitation personnalisées",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Impression Badges",
+    "specs": "Impression Badges pour participants et comité d’organisation",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Impression Roll-up",
+    "specs": "Impression Roll-up personnalisé avec support",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Impression Bâches",
+    "specs": "Impression Bâches format 100 × 350 cm",
+    "Unité de mesure": "UNITE",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Impression Affiches A3",
+    "specs": "Impression Affiches A3 sur carton",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Impression Trophées en verre",
+    "specs": "Impression Trophées en verre personnalisés",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Impression Prix",
+    "specs": "Impression Prix personnalisés en bois ancienne médina",
+    "Unité de mesure": "UNITE",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Impression et reliure de livres",
+    "specs": "Impression et reliure de livres de 300 pages",
+    "Unité de mesure": "UNITE",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Impression de documents",
+    "specs": "Impression de documents au format A4",
+    "Unité de mesure": "UNITE",
+    "Quantité": "2000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Garantie Exigé 1 Impression Bloc-notes A4 avec logo de la conférence U",
+   "Adresse de livraison ou d'exécution des prestations commandées : la Présidence de l'Université Abdelmalek Essaâdi – Tétouan.",
+   "Délais de livraison ou d'exécution des prestations commandées : 3 Jours.",
+   "Heure limites de réception des devis des concurrents : 48 H.",
+   "Dépôt des offres : Les plis contenant les offres des concurrents doivent être déposés par voie électronique dans le"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT IMPRESSION DAKHLA 25.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433870/57947966"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-22_25-2026_433870.md",
+  "ajoute_le": "20/12/2026 09:23"
+ },
+ "433869": {
+  "id": 433869,
+  "ref": "PRD10/2026",
+  "objet": "Matière d'œuvre d'électricité de bâtiment.",
+  "acheteur": "OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1",
+  "lieu": "SALE",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "19/12/2026 20:36",
+  "date_limite": "22/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433869",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Câble électrique souple U1000 RO2V ø3x2,5",
+    "specs": "",
+    "Unité de mesure": "ML",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Câble électrique souple U1000 RO2V ø2x1,5",
+    "specs": "",
+    "Unité de mesure": "ML",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Conducteur rigide H07V-U ø1,5",
+    "specs": "",
+    "Unité de mesure": "ML",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Conducteur souple H07V-K ø1,5",
+    "specs": "",
+    "Unité de mesure": "ML",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Contact temporisé travail",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Contacteur bobine 220V 4X25A",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Disjoncteur tripolaire 3x10A",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Disjoncteurs 250V 16A sur rail unipolaire",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Disjoncteurs différentielle 30mA 10 à 30A A",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Fiche Femelle 2P+T 16A-250V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Fiche malle 2P+T 16A-250V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Fusibles 10A et 15A, 250V, longueur 32 mm,",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Gâche électrique, rupture de courant, 12 V DC/AC",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Gaine thermo-rétractable flexible noir 10mm",
+    "specs": "",
+    "Unité de mesure": "ml",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Gaine thermo-rétractable flexible noir 14mm",
+    "specs": "",
+    "Unité de mesure": "ml",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Gaine thermo-rétractable flexible noir 20mm",
+    "specs": "",
+    "Unité de mesure": "ml",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Interrupteur va et Vient",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Interrupteur fin de course avec levier à galet KW12-3 5A 250V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Contacts auxiliaire 1O+1F",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Interrupteur bouton-poussoir",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Jeu d’outils à main 7 pièces, Ruban contenant : Tournevis à fente - tournevis cruciforme - clé à molette - pince à long bec - pince universelle - tournevis testeur",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Lampe LED B 22 de 36W",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Lampe LED B 27 de 36W",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Minuterie Modulaire 220V 16A",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Paquet domino ø10",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Paquet domino ø8",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Prise 2P+T encastrée",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Rail omega perforé de 35mm x 15mm x 2m",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Relais temporisé réglable 12V /10A",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Relais thermique tripolaire",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "Rouleau de charton largeurs 20mm",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "Sirène 12V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "Sonnerie 230V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "Sonnerie Modulaire 220V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "Telerupteur modulaire 230V/16A",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "Temporisateur 1NO+1NF au travail 220V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "Transformateur 220V/12V",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "Tube LED de 120cm 6000K 18W",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "Tube LED de 60cm 6000K 18W",
+    "specs": "",
+    "Unité de mesure": "unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'executionde cetteprestation: ISTA HAYSALAM SALE.",
+   "Delai d'execution: 5 Jours apres Iapprobation et la receptiondu bon de commande.",
+   "En cas de retard dans I'execution des prestations, il est applique une penalite par jour calendaire de retard a Iencontre du titulaire. Le montant de cette penalite est fixe a un pour mille 1/10o0 du montant du marche. Toutefois, le montant cumule de ces penalites est plafonné a dix pour cent (10%) du montant du bon de commandes.",
+   "Date et heure limites de reception des devis des concurrents : 22/12/2026 a 10h00.",
+   "Les plis des concurrents sont deposes par voie electronique dans le portail des marches publics accessible a I'adresse suivante:www.marchespublics.gov.ma YoUSSefABDEDAIME Directeur du/Complexe de Format on 5ale 1"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_Achat_PRD10-2026_EB.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433869/57947870"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-22_PRD10-2026_433869.md",
+  "ajoute_le": "20/12/2026 09:23"
  }
 }

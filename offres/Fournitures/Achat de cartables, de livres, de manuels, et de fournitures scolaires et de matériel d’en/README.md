@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 09:00 | 124/2026 | [Acquisition de matériel d'enseignement](2026-12-20_124-2026_432850.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 20/12/2026 14:00 | BC-116/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel de la FST BM](2026-12-20_BC-116-2026_433101.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 21/12/2026 09:00 | 49/EXP-FBS/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-21_49-EXP-FBS-2026_433424.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 21/12/2026 09:00 | 08/2026/PRDASSILAH | [Acquisition de la Matière D’œuvre et du Petit Outillage Pour Les filières du secteur coiffure au profit de centre PRD de](2026-12-21_08-2026-PRDASSILAH_431971.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
@@ -29,10 +28,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 
-## Clôturés (92)
+## Clôturés (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 09:00 | 124/2026 | [Acquisition de matériel d'enseignement](2026-12-20_124-2026_432850.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 19/12/2026 20:00 | 1/7/12/FNC/2026 | [Achat de matériel d’enseignement au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-19_1-7-12-FNC-2026_432849.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 19/12/2026 14:00 | 160FCT-FSAC/2026 | [Achat de matériel d'enseignement pour (Laboratoire de Physique des Hautes Énergies et Matière Condensée-FSAC)](2026-12-19_160FCT-FSAC-2026_432639.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 4.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "KITS ARDUINO"](2026-12-19_4-CPGELMIF2026_431986.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |

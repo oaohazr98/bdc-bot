@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (116)
+## ⏳ En cours (114)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 22:00 | 82/2026 | [entretient courant de logements](2026-12-19_82-2026_432901.md) | Commune de BOUMIA | MIDELT |
-| 19/12/2026 23:00 | 34/2026 | [Travaux d'aménagement de batiment administratif a commune tiqqi(isk) préfecture Ida outanane.](2026-12-19_34-2026_432943.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 20/12/2026 09:30 | BC-FC-14-ISSS-2026 | [Fourniture et pose de revêtement mural et du sol de la salle d’unité de recherche PISAN dans le cadre de la FC RMTR de l](2026-12-20_BC-FC-14-ISSS-2026_432952.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 20/12/2026 09:30 | BC-FC-13-ISSS-2026 | [Pose et fourniture de climatiseurs dans le cadre de la FC RMTR de l’Institut Supérieur des sciences de la santé, Univers](2026-12-20_BC-FC-13-ISSS-2026_432948.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 20/12/2026 12:00 | 51/2026 | [le remplacement des 4 anciens luminaires par des panneaux LED et la fourniture de 50 tubes de 150 cm avec leurs accessoi](2026-12-20_51-2026_433159.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
@@ -123,10 +121,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (468)
+## Clôturés (470)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 23:00 | 34/2026 | [Travaux d'aménagement de batiment administratif a commune tiqqi(isk) préfecture Ida outanane.](2026-12-19_34-2026_432943.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
+| 19/12/2026 22:00 | 82/2026 | [entretient courant de logements](2026-12-19_82-2026_432901.md) | Commune de BOUMIA | MIDELT |
 | 19/12/2026 16:00 | 54/2026/CQA-SAT | [Entretien et réparation des bâtiments administratifs.](2026-12-19_54-2026-CQA-SAT_432290.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 14:00 | 15INV/2026 | [Revêtement de sol en carrelage pour la FMPDF](2026-12-19_15INV-2026_432641.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 13:30 | 11/12/FNC/2026 | [Fourniture et pose des stores au profit de L'EST Guelmim](2026-12-19_11-12-FNC-2026_429736.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
@@ -225,5 +225,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 23:15 | 27/2026 | [Travaux d’aménagement des bâtiments administratifs relevant de la direction régionale à dakhla](2026-12-16_27-2026_430830.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 22:30 | 21/2026/ITAT/BC | [Travaux d'aménagement au magasin de l'ITA de Tiflet](2026-12-16_21-2026-ITAT-BC_430824.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
 | 16/12/2026 21:30 | 81/2026 | [Travaux de peinture vinylique des façades et de décapage, traitement antirouille et peinture des garde-corps métalliques](2026-12-16_81-2026_430816.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
-| 16/12/2026 21:27 | 80/2026 | [Travaux de peinture vinylique des façades et de peinture des garde-corps de la Direction Provinciale chargée de la Jeune](2026-12-16_80-2026_430815.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | BENSLIMANE |
-| 16/12/2026 20:00 | 47/2026 | [Travaux d’aménagement du Centre Socio-Sportif Moulay El Hassan, Centre Socio-Sportif cournich sebou, Centre Socio-Sporti](2026-12-16_47-2026_430792.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT KENITRA | KENITRA |

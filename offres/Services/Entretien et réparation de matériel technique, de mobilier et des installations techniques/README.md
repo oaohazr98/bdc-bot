@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 19/12/2026 22:00 | 81/2026 | [entretien courant de matériel et mobilier de bureau](2026-12-19_81-2026_432897.md) | Commune de BOUMIA | MIDELT |
 | 21/12/2026 08:00 | 127/2026 | [Entretien et répartition des biens mobiliers de fauteuil en simili cuir au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_127-2026_432487.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 09:00 | 38CFP/2026 | [Entretien et Réparation du Matériels et Outillages pour les établissements du Complexe de Formation Professionnelle Sett](2026-12-21_38CFP-2026_431332.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
@@ -52,10 +51,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
-## Clôturés (127)
+## Clôturés (128)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 19/12/2026 22:00 | 81/2026 | [entretien courant de matériel et mobilier de bureau](2026-12-19_81-2026_432897.md) | Commune de BOUMIA | MIDELT |
 | 19/12/2026 15:30 | 14/DSHH/2026/GST-CS | [Entretien et Réparation du matériel médico-technique- automate d’hématologie Marque : SYSMEX Modèle : XT 1800i N INV 701](2026-12-19_14-DSHH-2026-GST-CS_432719.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 15:05 | 13/DSHH/2026/GST-CS | [Réparation du matériel médico-technique reprographe Marque : AGFA Modèle : DRYSTAR 5302 N INV 491/18 au service de radio](2026-12-19_13-DSHH-2026-GST-CS_432694.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
@@ -155,4 +155,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 13/12/2026 13:00 | 84/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-13_84-2026_428255.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 12/12/2026 22:00 | 102/2026 | [Maintenance et remise en état de fonctionnement du groupe électrogène de 20 kVA.](2026-12-12_102-2026_427803.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 16:30 | 80/2026 | [Maintenance des postes électriques de la Cité Universitaire Amérchiche et son annexe. - NB : Le bon de commande n’est at](2026-12-12_80-2026_427561.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 12/12/2026 16:00 | 55/2026 | [Entretien et installation d'un réseau informatique au profit de l'ISPITS de Fès](2026-12-12_55-2026_427224.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | FES |

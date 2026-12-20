@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 09:00 | 163FCT-FSAC/2026 | [Achat de papeteries pour (Administration-FSAC)](2026-12-20_163FCT-FSAC-2026_432936.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 20/12/2026 13:45 | BC18/2026 | [ACHAT DE REGISTRES QUITTANCES POUR DISTRICT SANITAIRE EL JADIDA](2026-12-20_BC18-2026_433302.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 24/2026 | [Achat d’imprimés.](2026-12-21_24-2026_433316.md) | COMMUNE DKHISSA | MEKNES |
 | 21/12/2026 11:00 | 39/2026 | [Fourniture de registre de légalisation des signatures et de papier au profit de la Commune Gueznaia.](2026-12-21_39-2026_432801.md) | Commune Urbaine de GHZNAYA | TANGER-ASSILAH |
@@ -22,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 24/12/2026 11:00 | HMAS/8/2026 | [achat des imprimés](2026-12-24_HMAS-8-2026_433313.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 
-## Clôturés (66)
+## Clôturés (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 09:00 | 163FCT-FSAC/2026 | [Achat de papeteries pour (Administration-FSAC)](2026-12-20_163FCT-FSAC-2026_432936.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 19/12/2026 12:00 | 108/2026/GST | [Achat d’imprimés Pour Le District Sanitaire De Ouazzane.](2026-12-19_108-2026-GST_432269.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 18/12/2026 16:00 | 127/2026 | [Achat des imprimés pour la polyclinique CNSS](2026-12-18_127-2026_432104.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 18/12/2026 16:00 | 56/2026 | [Achat de papeteries et d'imprimés](2026-12-18_56-2026_431855.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |

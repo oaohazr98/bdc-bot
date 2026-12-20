@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -41,6 +41,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 12/12/PUCD/2026 | [Prestation d’impression d’un ouvrage au profit de la Présidence de l’UCD dans le cadre du Projet Covid-19 (PE n°5/2023).](2026-12-22_12-12-PUCD-2026_433652.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 22/12/2026 10:00 | BC-145-PR-2026 | [Prestations d’impressions des agenda et cartes de vœux pour l’université.](2026-12-22_BC-145-PR-2026_433610.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 22/12/2026 10:00 | AV-48-ESTS-2026 | [Coffrets notebook avec impression du logo de l’École.](2026-12-22_AV-48-ESTS-2026_433343.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 22/12/2026 12:00 | 39/ESTE/2026 | [Prestation d’impression](2026-12-22_39-ESTE-2026_433881.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
+| 22/12/2026 12:00 | 34/ESTE/2026 | [Prestation d'impression](2026-12-22_34-ESTE-2026_433871.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
+| 22/12/2026 12:00 | 25/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-22_25-2026_433870.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 23/12/2026 10:00 | 57/2026 | [Impression de diplômes sécurisés pour le compte de l'Ecole Normale Supérieure de Fès.](2026-12-23_57-2026_433851.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |

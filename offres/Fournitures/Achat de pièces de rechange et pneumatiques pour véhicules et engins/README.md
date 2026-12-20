@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 29/2026 | [Achat de pièces de rechange destinées à un véhicule de transport scolaire de marque Renault, type MCF8CD, modèle 2020, i](2026-12-21_29-2026_431365.md) | Commune HAD DRA | ESSAOUIRA |
 | 22/12/2026 12:00 | 29/2026 | [Achat des pneus pour véhicule de service, marque Hyundai Tucson modèle : 2022 numéro châssis TMAJB81AGNJ142421 Immatricu](2026-12-22_29-2026_433152.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 22/12/2026 12:00 | 58/2026 | [ACHAT DES PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES DE SERVICE ( NISSAN QUASHQAI J199305 )](2026-12-22_58-2026_433479.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
+| 22/12/2026 12:00 | 24/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-22_24-2026_433880.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 | 23/12/2026 10:00 | 20/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULES ET ENGINS](2026-12-23_20-2026_433017.md) | Commune rurale de CHTOUKA | EL JADIDA |
 
 ## Clôturés (31)
