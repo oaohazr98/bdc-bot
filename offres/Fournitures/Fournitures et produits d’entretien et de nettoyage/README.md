@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 16:00 | 37/BC/CPZ/2026 | [ACHAT DE PRODUIT D'ENTRETIEN.DE NETTOYAGE ET D'HYGIENE AU PROFIT DU CONSIEL PROVINCIAL DE ZAGORA](2026-12-20_37-BC-CPZ-2026_433526.md) | Province de ZAGORA | ZAGORA |
-| 20/12/2026 16:30 | 46/2026/DRPS | [Achat de produits d’entretien et d’huileries au profit des Établissements de Formation Professionnelle relevant de la Di](2026-12-20_46-2026-DRPS_433408.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 21/12/2026 09:00 | 40/2026 | [Achat de produits Désinfectants](2026-12-21_40-2026_432536.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
 | 21/12/2026 09:00 | 480/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-21_480-ENA-2026_431780.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 09:00 | BCDSR/20/2026 | [Achat de produit d'hygiène.](2026-12-21_BCDSR-20-2026_433488.md) | DISTRICT SANITAIRE RABAT | RABAT |
@@ -38,14 +36,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 47/EXP/2026 | [ACHAT DE MATIÈRES ET FOURNITURES DE NETTOYAGE, D’HYGIÈNE ET DE SANTÉ POUR LES INTERNATS DES LYCEES QUALIFAINT RELEVANT D](2026-12-22_47-EXP-2026_433760.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 22/12/2026 12:00 | 52/2026 | [ACHAT DE PRODUITS D'ENTRETIEN MENAGER](2026-12-22_52-2026_433817.md) | Commune BNI OUAL | SIDI KACEM |
 | 22/12/2026 12:30 | 26/2026/DRANEF-SM/SAF | [Achat de produits d’entretien, et de nettoyage au profit de la Direction Régionale de l’Agence Nationale des Eaux et For](2026-12-22_26-2026-DRANEF-SM-SAF_433843.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 22/12/2026 14:30 | 39/BC/2026 | [ACHAT DE FOURNITURES D’HYGIÈNE AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-22_39-BC-2026_433899.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 23/12/2026 10:00 | BC55/2026/91100 | [Achat de fournitures d’entretien pour la Direction Régionale de la CNSS Rabat Salé et les agences qui lui sont rattachée](2026-12-23_BC55-2026-91100_433463.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 23/12/2026 10:00 | 50/2026/BC/ORTAF | [Fourniture des produits d’hygiène 2ème Partie.](2026-12-23_50-2026-BC-ORTAF_433074.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 
-## Clôturés (193)
+## Clôturés (195)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 16:30 | 46/2026/DRPS | [Achat de produits d’entretien et d’huileries au profit des Établissements de Formation Professionnelle relevant de la Di](2026-12-20_46-2026-DRPS_433408.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 20/12/2026 16:00 | 37/BC/CPZ/2026 | [ACHAT DE PRODUIT D'ENTRETIEN.DE NETTOYAGE ET D'HYGIENE AU PROFIT DU CONSIEL PROVINCIAL DE ZAGORA](2026-12-20_37-BC-CPZ-2026_433526.md) | Province de ZAGORA | ZAGORA |
 | 20/12/2026 14:00 | 44-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 39-bc-2026 Le Président de la commune de boumalne dades d](2026-12-20_44-bc-2026_433087.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
 | 20/12/2026 13:00 | 27/CTAAI/2026 | [Achat de produits désinfectants](2026-12-20_27-CTAAI-2026_433224.md) | Commune rurale de AIT AISSI IHAHANE | ESSAOUIRA |
 | 20/12/2026 12:00 | 15/2026 | [Achat de produits d’entretien et de nettoyage](2026-12-20_15-2026_415069.md) | Commune EL GANTOUR | YOUSSOUFIA |
@@ -144,5 +145,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:30 | 11/2026 | [ACHAT DE PRODUITS DE DÉSINFECTION POUR LE SERVICE DE LA PHARMACIE DU DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_11-2026_427820.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 12:00 | 62/2026 | [acquisition des poubelles.](2026-12-14_62-2026_426844.md) | Commune rurale de BOUANANE | FIGUIG |
 | 14/12/2026 12:00 | 17/2026 | [Achat des produits d’entretien ménagers](2026-12-14_17-2026_427067.md) | Arrondissement de LAYAYDA | SALE |
-| 14/12/2026 12:00 | 23/CQA-O/2026 | [Achat de produits d’entretien pour le Centre de Qualification Agricole d’Oulmès.](2026-12-14_23-CQA-O-2026_428140.md) | DIRECTEUR DU CENTRE DE QUALIFICATION AGRICOLE D'OULMES | KHEMISSET |
-| 14/12/2026 12:00 | 19/2026 | [Achat de produits d’hygiène et de désinfection pour le Lycée Qualifiant Mohamed VI de Marrakech.](2026-12-14_19-2026_427849.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |

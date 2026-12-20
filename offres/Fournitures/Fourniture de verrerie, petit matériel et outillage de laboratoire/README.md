@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:30 | 14/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire de chimie organique, bioorganique et environnement de la Faculté des S](2026-12-22_14-12-PUCD-2026_433666.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 22/12/2026 12:00 | FSBM_BC_135/26 | [Achat de petit matériel et outillage dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen s](2026-12-22_FSBM_BC_135-26_432984.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 22/12/2026 12:00 | 79/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_79-FSR-2026_433417.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 22/12/2026 16:00 | 75/2026/TDL | [Achat de petits outillages et de consommables de laboratoire.](2026-12-22_75-2026-TDL_433908.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
 ## Clôturés (74)
 

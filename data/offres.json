@@ -881794,5 +881794,800 @@
   ],
   "fiche": "offres/Fournitures/Achat de produits d’impression, de reproduction et de photographie/2026-12-22_36-BC-2026_433572.md",
   "ajoute_le": "20/12/2026 14:21"
+ },
+ "433913": {
+  "id": 433913,
+  "ref": "41/2026",
+  "objet": "ACHAT DE CARBURANT POUR LES BESOINS DE LA COMMUNE D'IMSOUANE",
+  "acheteur": "Commune de IMSOUANE",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "20/12/2026 16:21",
+  "date_limite": "22/12/2026 16:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433913",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Essence",
+    "specs": "Bonne qualité",
+    "Unité de mesure": "Litre",
+    "Quantité": "1000",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-22_41-2026_433913.md",
+  "ajoute_le": "20/12/2026 17:22"
+ },
+ "433911": {
+  "id": 433911,
+  "ref": "016/2026",
+  "objet": "Prestations d'impression des feuilles d'examens au profit de la faculté Sciences Humaines et Sociales de Safi.",
+  "acheteur": "FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI",
+  "lieu": "MAROC, SAFI",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "20/12/2026 15:59",
+  "date_limite": "22/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433911",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impression des feuilles d’examen",
+    "specs": "Impression des feuilles d’examen en langue arabe et en français, format A3, recto-verso, sur papier blanc 90 g/m², avec intégration du logo de l’établissement fourni par l’administration.",
+    "Unité de mesure": "Unité",
+    "Quantité": "60000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-22_016-2026_433911.md",
+  "ajoute_le": "20/12/2026 17:22"
+ },
+ "433908": {
+  "id": 433908,
+  "ref": "75/2026/TDL",
+  "objet": "Achat de petits outillages et de consommables de laboratoire.",
+  "acheteur": "INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "20/12/2026 15:15",
+  "date_limite": "22/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433908",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Bac en PVC",
+    "specs": "L :350 ; I :300 ; H : 80 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#2",
+    "designation": "Bac en PVC",
+    "specs": "L :675 ; I :530 ; H : 100 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#3",
+    "designation": "Baguettes magnétiques",
+    "specs": "Baguette magnétiques",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#4",
+    "designation": "Boite en plastique",
+    "specs": "Boite en plastique avec couvercle (300ml)",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#5",
+    "designation": "Bouteille 250 ml",
+    "specs": "Fabriquée en verre borosilicaté de haute qualité • Avec bouchon bleu en polypropylène et bague anti-goutte • Excellente résistance chimique et thermique • Avec graduation blanche et zone d'étiquetage",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#6",
+    "designation": "Erlenmeyer 250 ml",
+    "specs": "Erlenmeyer 250 ml",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#7",
+    "designation": "Erlenmeyer 500 ml",
+    "specs": "Erlenmeyer 1 litre",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#8",
+    "designation": "Fiole erlenmeyer",
+    "specs": "En verre 250 ml",
+    "Unité de mesure": "Lot de 12 U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#9",
+    "designation": "Fiole erlenmeyer",
+    "specs": "En verre 500 ml",
+    "Unité de mesure": "Lot de 6 U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   },
+   {
+    "num": "#10",
+    "designation": "Tubes de digestion Kjeldahl",
+    "specs": "Tubes de digestion Kjeldahl en verre borosilicaté 3.3 Fond rond. Bord renforcé 42x300 mm -250ml",
+    "Unité de mesure": "Lot de 3 U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées : La documentation et la fiche technique des articles ci-dessus doivent être envoyées avant l'ouverture des offres à l'adresse e-mail du CRRA Tadla (crra.tadla@inra.ma) ou déposées au bureau d'ordre.",
+   "Lieu d'exécution : Centre Régional de la Recherche Agronomique de Tadla Délai d'exécution ou date de livraison de la prestation : 5 jours Date et heure limites de réception des devis des concurrents : le 22/12/2026 à 16h00.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "petits outillages et consommables de laboratoire 75-2026-TDL.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433908/57954851"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-22_75-2026-TDL_433908.md",
+  "ajoute_le": "20/12/2026 17:22"
+ },
+ "433907": {
+  "id": 433907,
+  "ref": "42/2026",
+  "objet": "ACHAT DES BACS POUR LA COLLECTE DES DECHETS.",
+  "acheteur": "C.T. TAMALOUKT",
+  "lieu": "TAROUDANNT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "20/12/2026 15:12",
+  "date_limite": "22/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433907",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "BACS A DECHET 240 L A ROULETTES.",
+    "specs": "COULEUR VERT-PLASTIQUE :PEHD DIMENTIONS : 57,5 x 70,5 x 105 cm Charge maximale :96kg",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-22_42-2026_433907.md",
+  "ajoute_le": "20/12/2026 17:22"
+ },
+ "433904": {
+  "id": 433904,
+  "ref": "253/2026",
+  "objet": "ACHAT DE MATERIEL ET MOBILIER DE BUREAU POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN",
+  "acheteur": "DISTRICT SANITAIRE CHEFCHAOUEN",
+  "lieu": "CHEFCHAOUEN",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "20/12/2026 15:20",
+  "date_limite": "22/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433904",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "FAUTEUILLE PRESIDENT AVEC ACCOUDOIRE ROULANTE",
+    "specs": "Dossier en tissu MeSH Assise en tissu noir Réglable en hauteur Ajustable Système basculant Branche Chrome avec roulettes Accoudoirs en polyuréthane",
+    "Unité de mesure": "unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "N.B: Une fiche technique de chaque article doit être envoyé à l’adresse email : b.bourahmouni@hotmail.com dans un délai de 48 H après l'envoi de la lettre de confirmation, le non envoi des documentations dans le délai est un motif d’écartement"
+   },
+   {
+    "num": "#2",
+    "designation": "Banquette en pvc b1041 de 4 places",
+    "specs": "Siège sur poutre avec assises et dossiers polypropylène. - Structure métal profil semi-ovale époxy noir.. - Assise et dossier polypropylène",
+    "Unité de mesure": "unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Casier vestiaire métallique 1 porte a fermeture cadenas",
+    "specs": "Vestiaire métallique à une portes dont le corps est le tôle d'acier épaisseur 7/10 deux casiers superposés; munie d'une porte étiquettes embouti pour identification du casier et des ouïes de ventilation hautes en façade fermeture cadenas",
+    "Unité de mesure": "unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Chaise iso en tissu avec coque",
+    "specs": "Chaise iso en tissu avec coque : Hauteur d'assise 470mm Profondeur d'Assise 410mm Largeur d'Assise 460m Largeur dossier 460mm Chaise visiteur confortable avec revêtement en Tissu La chaise fixe sur 4 pieds est une structure soudée, deux piétements en U ouvert vers le bas et deux ailles support dossier en tube acier méplat de 30×15mm, deux entretoises en tube acier rond diam 15 mm, le dossier et l'assise en polypropylène recouverte avec de la mousse revêtu en tissu, une contre assise ,et une coque visser sur le dos du dossier en polypropylène Des embouts de protection antibruit la surface de l'ensemble de la structure acier est traitée avec une peinture en époxy polymérisée après passage au four finition tissu anti feux couleur noire",
+    "Unité de mesure": "unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Bureau de travail individuel",
+    "specs": "Bureau 1,40: L 140 x P80 x H75 Couleur chêne marron Plan de réception en particule de bois aggloméré épaisseur 30 mm recouvert de mélamine Reposé sur 2 piètements panneaux en bois mêmes caractéristiques et finition que le plan Chant en PVC 2 mm même couleur que le plan; Deux obturateurs pour passe-câble en aluminium brossé; Voile de fond en bois mêmes caractéristiques et finition que le plan de réception; Caisson mobile à trois tiroirs: 4 roulettes en PVC; Façades mêmes caractéristiques et finition que le plan de réception; 13 CPS 01/DGSN/DEB/DF/SA/2026 Rails métalliques munis de mécanisme fin course; Serrure avec fermeture centralisée; Poignés finition aluminium; Plan de réception avec arêtes arrondies pour plus de sécurité et conforte",
+    "Unité de mesure": "unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'exécution : Hôpital Mohamed V de chefchaouen Délai d,exécution : 20 jours après notification du bon de commande' Documentations : une caution provisoire de 35oo DH doit être envoyé à l'adresse email :",
+   "b.bourahmouni@hotmail.com dans un délai de 48 H après l'envoi de la lettre de confirmation le non envoi de [a caution provisoire dans le délai est un motif d'écartement Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessibIe à l'adresse www'marphesp-ublic's'gpv'ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "253.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433904/57954883"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-22_253-2026_433904.md",
+  "ajoute_le": "20/12/2026 17:22"
+ },
+ "433901": {
+  "id": 433901,
+  "ref": "20/2026",
+  "objet": "Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI",
+  "lieu": "MAROC, SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "20/12/2026 14:33",
+  "date_limite": "22/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433901",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Téléviseur Smart TV - 98 pouces 1 er choix",
+    "specs": "I- Téléviseur Smart TV - 98 pouces 1 er choix Taille d’écran : 98 pouces (environ 248 cm) - Résolution : 4K UHD (3840 × 2160 pixels) - Technologie d’affichage : QLED / Mini LED / LED - Fréquence de rafraîchissement : 120 Hz - Support HDR : HDR10+, Dolby Vision IQ, HLG - Système d’exploitation : Google TV (Android basé) - Connectivité : HDMI 2.1 ×3, ports USB, WiFi, Bluetooth - Audio : Puissance sonore totale environ 30-60 W, avec Dolby Atmos - RAM : 4GB – ROM : 64GB - Dimensions (L × H × P) : Environ 218×125×5-7 cm sans socle -Poids : Entre 50 et 70 kg selon modèle et accessoires. II- Accessoires fournis : 1. Quatre (04) Support Tv Mural Pivotant Rotatif grand bras de 100 cm du téléviseur (minimum 70 kg) qualité supérieure 2. Quatre (04) multiprises (de 6 prises) 3. Quatre (04) Stabilisateur de tension III. Pose installation et fixation des téléviseurs avec les accesoires par un technicien qualifié. Garantie : 2 ans",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "2 ans"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-22_20-2026_433901.md",
+  "ajoute_le": "20/12/2026 17:22"
+ },
+ "433899": {
+  "id": 433899,
+  "ref": "39/BC/2026",
+  "objet": "ACHAT DE FOURNITURES D’HYGIÈNE AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT",
+  "lieu": "MIDELT",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et produits d’entretien et de nettoyage",
+  "mise_en_ligne": "20/12/2026 14:21",
+  "date_limite": "22/12/2026 14:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433899",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Papier hygiénique",
+    "specs": "Papier hygiénique blanc, 3 plis, en rouleaux, pure ouate de cellulose, Pandoo ou similaire. Paquet de 12 rouleaux, neuf – 1er choix.",
+    "Unité de mesure": "Paquet",
+    "Quantité": "270",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Savon liquide pour les mains neutre",
+    "specs": "Savon liquide pour les mains, neutre (sans parfum), pH neutre, doux pour la peau, Taous ou similaire. Flacon de 500 ml avec pompe, neuf et scellé – 1er choix.",
+    "Unité de mesure": "Flacon 500 ml",
+    "Quantité": "370",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Mouchoirs en papier",
+    "specs": "Mouchoirs en papier blancs, 3 plis, doux, pure ouate de cellulose, Fancy ou similaire. Boîte de 500 mouchoirs minimum, emballage en plastique, neuve – 1er choix.",
+    "Unité de mesure": "Boîte",
+    "Quantité": "460",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Gel hydroalcoolique neutre",
+    "specs": "Gel hydroalcoolique pour les mains, neutre (sans parfum), au moins 70 % d’alcool, de type Surgygel ou similaire. Flacon de 500 ml avec pompe, neuf et scellé – 1er choix.",
+    "Unité de mesure": "Flacon",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Les plis des concurrents sont deposes par voie électronique dans le portail des marches publics accessibleal'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT 39 BC 2026 HYGIENNE.ZIP",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433899/57954202"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures et produits d’entretien et de nettoyage/2026-12-22_39-BC-2026_433899.md",
+  "ajoute_le": "20/12/2026 17:23"
+ },
+ "433897": {
+  "id": 433897,
+  "ref": "38/BC/2026",
+  "objet": "IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT",
+  "lieu": "MIDELT",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "20/12/2026 14:05",
+  "date_limite": "22/12/2026 14:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433897",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "IMPRESSION NOIR A4",
+    "specs": "IMPRESSION LASER NOIR DE DOCUMENTS ADMINISTRATIFS ET PEDAGOGIQUES, FORMAT A4, RECTO, PAPIER 80 G/M², AU FUR ET A MESURE DES BESOINS DE LA DIRECTION PROVINCIALE – 1ER CHOIX",
+    "Unité de mesure": "Page A4",
+    "Quantité": "91200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "IMPRESSION NOIR A3",
+    "specs": "IMPRESSION LASER NOIR DE DOCUMENTS ADMINISTRATIFS ET PEDAGOGIQUES, FORMAT A3, RECTO, PAPIER 80 G/M² AU FUR ET A MESURE DES BESOINS DE LA DIRECTION PROVINCIALE – 1ER CHOIX",
+    "Unité de mesure": "Page A3",
+    "Quantité": "10120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "IMPRESSION COULEUR A4",
+    "specs": "IMPRESSION LASER COULEUR DE DOCUMENTS ADMINISTRATIFS ET PEDAGOGIQUES, FORMAT A4, RECTO, PAPIER 80 G/M² AU FUR ET A MESURE DES BESOINS DE LA DIRECTION PROVINCIALE – 1ER CHOIX",
+    "Unité de mesure": "Page A4",
+    "Quantité": "15057",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "IMPRESSION COULEUR A3",
+    "specs": "IMPRESSION LASER COULEUR DE DOCUMENTS ADMINISTRATIFS ET PEDAGOGIQUES, FORMAT A3, RECTO, PAPIER 80 G/M², AU FUR ET A MESURE DES BESOINS DE LA DIRECTION PROVINCIALE – 1ER CHOIX",
+    "Unité de mesure": "Page A3",
+    "Quantité": "2169",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Date et heurelimitesdereception des devisdesconcurrents:Le Les plis des concurrents sont deposes par voie electronique dans le portail des marches publics accessible a l'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT 38 BC 2026 IMPRESSION.ZIP",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433897/57953969"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-22_38-BC-2026_433897.md",
+  "ajoute_le": "20/12/2026 17:23"
+ },
+ "433895": {
+  "id": 433895,
+  "ref": "37/BC/2026",
+  "objet": "HEBERGEMENT ET RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT",
+  "lieu": "MIDELT",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "20/12/2026 13:49",
+  "date_limite": "22/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433895",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Hébergement",
+    "specs": "- Nuitée en chambre individuelle en BB, propre et bien entretenue. - Literie complète changée régulièrement, chauffage, eau chaude. - Salle de bain et sanitaires propres. - Établissement situé à Midelt, Rich ou Imilchil",
+    "Unité de mesure": "NUITEE",
+    "Quantité": "360",
+    "TVA (%)": "10",
+    "Garanties exigées": "Le fournisseur retenu doit pouvoir faire la prestation dans ces trois localités"
+   },
+   {
+    "num": "#02",
+    "designation": "Restauration (Déjeuner et Dîner)",
+    "specs": "- Déjeuner : entrée (salade), plat principal de viande ou de poulet avec accompagnement, pain, fruit de saison, eau minérale. - Dîner : soupe ou salade, plat principal de viande ou de poulet avec accompagnement, pain, dessert, eau minérale. - Les deux repas sont servis sur le lieu d’hébergement.",
+    "Unité de mesure": "Jour / personne",
+    "Quantité": "360",
+    "TVA (%)": "10",
+    "Garanties exigées": "Le fournisseur retenu doit pouvoir faire la prestation dans ces trois localités"
+   }
+  ],
+  "conditions": [
+   "ART DESIGNATION CARECTERISTIQUEETSPECIFICATIONS UNITE QTE GARANTIE -Nuiteeenchambreindividuelle enBB,propreet Le fournisseur bien entretenue. retenu doit 1 Hebergement -Literie completechangeeregulierement, Nuitee 360 pouvoir faire la",
+   "Les deux repas sont servis sur le lieu dans ces trois d'hebergement.",
+   "Lesplis desconcurrents sont deposesparvoie electronique dansleportail desmarchespublics accessiblea l'adressewww.marchespublics.gov.ma. Directeur Provincial 18 DEC. 2026 MIDELT,le..."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT 37 BC 2026 REST HEBER.ZIP",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433895/57953767"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2026-12-22_37-BC-2026_433895.md",
+  "ajoute_le": "20/12/2026 17:23"
+ },
+ "433891": {
+  "id": 433891,
+  "ref": "35/BC/2026",
+  "objet": "Entretien et remise à niveau des systèmes de chauffage central au profit des établissements relevant de la Direction provinciale de l’AREF de Drâa-Tafilalet à Midelt.",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT",
+  "lieu": "MIDELT",
+  "categorie": "Services",
+  "nature": "Entretien et réparation de matériel technique, de mobilier et des installations techniques",
+  "mise_en_ligne": "20/12/2026 13:34",
+  "date_limite": "22/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433891",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Itzer - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Boumia – Ibn Noussair - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Boumia – Mouha Amhzoun - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Tounfit – Abdlmoumen - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Tounfit – ARZ - Entretien des chaudières",
+    "specs": "Entretien et remise en état des deux chaudières. Réparation ou remplacement de la carte de commande en panne.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Agdim - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Imilchil - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Bouzmou - Remise en place et réglage des radiateurs, y compris les supports",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Aït Yahya- Remise en place et réglage des radiateurs, y compris les supports et les colliers",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Zaouiat Sidi Hamza – Jamaatia - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Zaouiat Sidi Hamza – Lycée - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Midelt – Ayachi - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Midelt – Moulay Rchid - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Midelt – Hassan II - Remise en place et réglage des radiateurs",
+    "specs": "Vérification de l’ensemble des radiateurs, réparation et remise en état des fixations, remplacement des éléments défectueux et toutes sujétions.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Remplissage du réseau, purge, essais et mise en service",
+    "specs": "Remplissage des circuits, vérification de l’absence de fuites, purge, essais et mise en service des systèmes. La réparation ou le remplacement de tout organe empêchant le bon fonctionnement du système est compris dans la prestation.",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "OBJET DE LA PRESTATION:Entretien et remise a niveau des systemes de chauffage central au profit desetablissementsrelevant de laDirection provinciale deIAREFdeDraa-Tafilalet a Midelt.",
+   "Remise enplace etreglage des Verificationdelensembledesradiateurs,reparationet 1 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remise enplace et reglage des Verificationdelensembledesradiateurs,reparationet 3 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remise enplace etreglagedes VerificationdeIensembledesradiateurs,reparationet 5 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remise enplace etreglage des VerificationdeIensembledesradiateurs,reparationet 7 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remise enplace etreglage des Verificationdelensembledesradiateurs,reparationet 10 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remise enplace et reglage des VerificationdeIensembledesradiateurs,reparationet 12 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "14 Remise enplace etreglage des VerificationdeIensembledesradiateurs,reparationet radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remiseenplace etreglage des VerificationdeIensembledesradiateurs,reparationet 16 radiateurs,ycompris les supports remiseenetatdesfixations,remplacementdesélements Ensemble 1 defectueuxettoutessujetions.",
+   "Remiseenplace etreglage des VerificationdeIensembledesradiateurs,reparationet 18 radiateurs,ycomprislessupports remise enetatdesfixations,remplacementdeselements Ensemble etlescolliers defectueuxettoutessujetions. 1 Remplissage descircuits,verificationdeIabsence de",
+   "Remise enplace et reglage des Verificationdelensembledesradiateurs,reparationet 20 radiateurs remiseenetatdesfixations,remplacementdesélements Ensemble 1 defectueuxettoutessujetions.",
+   "Remiseenplaceetreglage des VerificationdeIensembledesradiateurs,reparationet 22 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Remiseenplace etreglage des Verificationdelensembledesradiateurs,reparationet 24 radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "26 Remise enplaceetreglage des Verificationdelensembledesradiateurs,reparationet radiateurs remise enetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "28 Remiseenplaceetreglage des VerificationdeIensembledesradiateurs,reparationet radiateurs remiseenetatdesfixations,remplacementdeselements Ensemble 1 defectueuxettoutessujetions.",
+   "Lieu d'execution:ETABLISSEMENTS INDIQUESDANSLE TABLEAU,PROVINCEDEMIDELT dep Dateet heurelimitesdereceptiondesdevisdesconcurrents:Le. 2 2DEC.2026 A L.OO.",
+   "Les plis des concurrents sont deposes par voie électronique dans le portail des marches publics accessible a l'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT 35 BC 2026 ENT REP CHAUDIERES.ZIP",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433891/57953542"
+   }
+  ],
+  "fiche": "offres/Services/Entretien et réparation de matériel technique, de mobilier et des installations techniques/2026-12-22_35-BC-2026_433891.md",
+  "ajoute_le": "20/12/2026 17:23"
  }
 }

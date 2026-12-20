@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 17:00 | 41/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-20_41-2026_433577.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 21/12/2026 09:00 | 455/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - projet ASTER](2026-12-21_455-ENA-2026_412722.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 09:30 | 19/kta/2026 | [fourniture et pose des panneaux de signalisation routière](2026-12-21_19-kta-2026_432541.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 11:00 | FSBM_BC_131/26 | [Achat de matériel de recherche dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen storage](2026-12-21_FSBM_BC_131-26_432334.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
@@ -22,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 37/ESTE/2026 | [Achat de détecteurs de métaux](2026-12-22_37-ESTE-2026_433878.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 16:00 | 68/2026/FSTBM | [Achat d'une Automate (complément pour goniomètre : l'appareil de mesure des angles de contact) pour le Laboratoire LGIIS](2026-12-22_68-2026-FSTBM_432869.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (50)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 17:00 | 41/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-20_41-2026_433577.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 09:00 | 07INV-FSAC/2026 | [Achat de matériel scientifique pour (Département de Géologie-FSAC)](2026-12-20_07INV-FSAC-2026_432922.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 19/12/2026 17:00 | 66/2026/FSTBM | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-19_66-2026-FSTBM_432830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 19/12/2026 17:00 | 18/2026 | [FOURNITURE DES PANNEAUX DE SIGNALISATION POUR LE COMPTE DU GROUPEMENT DES COLLECTIVITES TERRITORIALES AL WAHDA](2026-12-19_18-2026_429395.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |

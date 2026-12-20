@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (105)
+## ⏳ En cours (104)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 16:00 | 27/2026 | [Achat de mobilier de bureau pour la Cité Universitaire Moulay Ismail Rabat.](2026-12-20_27-2026_433420.md) | CITE UNIVERSITAIRE MOULAY ISMAIL-RABAT | RABAT |
-| 20/12/2026 17:00 | 39/2026 | [Achat de matériel du bureau pour l’administration.](2026-12-20_39-2026_433373.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 21/12/2026 08:00 | 72/FNC/2026 | [Achat de duplicateur numérique haute vitesse conçu pour les gros volumes (A3 et A4) avec accessoires](2026-12-21_72-FNC-2026_432790.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 21/12/2026 08:30 | 10/DR-GUELMIM/2026 | [Achat de mobilier de bureau au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued Noun.](2026-12-21_10-DR-GUELMIM-2026_433123.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 21/12/2026 08:45 | 11/DR-GUELMIM/2026 | [Achat de matériel de bureau au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued Noun.](2026-12-21_11-DR-GUELMIM-2026_433128.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
@@ -98,6 +96,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 20/DR-ERRACHIDIA/2026 | [L’acquisition du Mobilier de Bureau destiné au Centre D’Education et de Formation Tissagdelt , relevant de la Direction ](2026-12-22_20-DR-ERRACHIDIA-2026_433041.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 22/12/2026 15:00 | 81/2026/SAD/GSTTA | [L'Achat Mobilier de Bureau pour les besoins de l’Hôpital Universitaire Ahmed Bin Zayed Al Nahyan d’Oncologie relevant du](2026-12-22_81-2026-SAD-GSTTA_432502.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 22/12/2026 15:00 | 22/DR-DAKHLA/2026 | [Acquisition de matériel de bureau destiné à la direction régionale de l’entraide nationale de la région de DAKHLA OUED E](2026-12-22_22-DR-DAKHLA-2026_433248.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | DAKHLA |
+| 22/12/2026 16:00 | 253/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-22_253-2026_433904.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 22/12/2026 16:30 | 28/2026 | [Achat de nattes en plastique (HSIRA) pour la commune d’ELHanchane– Province d’Essaouira.](2026-12-22_28-2026_433299.md) | Commune urbaine de EL HANCHANE | ESSAOUIRA |
 | 23/12/2026 10:00 | 99/2026 | [Acquisition des photocopieurs multifonctions A3 monochromes, destinés aux services administratifs du CHU Mohammed VI d'O](2026-12-23_99-2026_432592.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 23/12/2026 11:00 | SODEP/F/33/2026 | [Acquisition et livraison d'un téléviseur intelligent 4K UHD de 65 pouces, avec kit de présentation sans fil, pour la sal](2026-12-23_SODEP-F-33-2026_433261.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
@@ -112,10 +111,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 25/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-24_25-2026_433197.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (456)
+## Clôturés (458)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 17:00 | 39/2026 | [Achat de matériel du bureau pour l’administration.](2026-12-20_39-2026_433373.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
+| 20/12/2026 16:00 | 27/2026 | [Achat de mobilier de bureau pour la Cité Universitaire Moulay Ismail Rabat.](2026-12-20_27-2026_433420.md) | CITE UNIVERSITAIRE MOULAY ISMAIL-RABAT | RABAT |
 | 20/12/2026 12:30 | 81/2026 | [ACHAT DES FOURNITURES MATÉRIELS DES SONORISATIONS EXERCICE 2026.](2026-12-20_81-2026_433219.md) | Commune territorial ISSAFEN | TATA |
 | 20/12/2026 09:30 | BC-FC-15-ISSS-2026 | [Achat de mobilier de bureau destiné à l’aménagement de l’espace de la salle de l’unité de recherche PISAN dans le cadre ](2026-12-20_BC-FC-15-ISSS-2026_432945.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 22:30 | 78/2026 | [FOURNITURE ET POSE DU RAYONNAGE MÉTALLIQUE.](2026-12-19_78-2026_432934.md) | Commune territorial ISSAFEN | TATA |
@@ -214,5 +215,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 73/CUT/2026 | [ACHAT DES FAUTEUILS DE BUREAU PRESIDENT PIVOTANT](2026-12-17_73-CUT-2026_430417.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 17/12/2026 08:00 | 12/FEGN/2026 | [Achat de mobilier de bureau pour la Faculté d’économie et de gestion de Nador.](2026-12-17_12-FEGN-2026_430800.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 16/12/2026 22:10 | 43-2026 | [Achat de mobilier de bureau pour l’equipement des etablissements de la jeunesse relevant de la direction provinciale de ](2026-12-16_43-2026_430822.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
-| 16/12/2026 22:10 | 78/2026 | [Achat de mobilier pour les établissements de jeunesse relevant de la direction régionale du département de la jeunesse B](2026-12-16_78-2026_430820.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
-| 16/12/2026 19:00 | 19/FLLAN/2026 | [Achat mobilier de bureau: Fauteuils de direction en mesh](2026-12-16_19-FLLAN-2026_430761.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |

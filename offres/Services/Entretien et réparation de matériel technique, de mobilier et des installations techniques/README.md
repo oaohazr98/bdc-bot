@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | BCHMS/47/2026 | [Réparation et mise en état de quatre autoclaves sur paillasse de l'hôpital](2026-12-22_BCHMS-47-2026_433061.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 22/12/2026 12:00 | 33/12/FNC/2026 | [Entretien et réparation de matériel scientifique pour EBME](2026-12-22_33-12-FNC-2026_433083.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 22/12/2026 14:00 | 35/BC/2026 | [Entretien et remise à niveau des systèmes de chauffage central au profit des établissements relevant de la Direction pro](2026-12-22_35-BC-2026_433891.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 22/12/2026 15:00 | 75/FMPM/2026 | [Prestation d’entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de la ](2026-12-22_75-FMPM-2026_433097.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 15:00 | 03/2026CFA | [Entretien et réparation d’une guillotine de la marque HACO (LI : 15357)](2026-12-22_03-2026CFA_433509.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 15:00 | 02/2026CFA | [Entretien et réparation du photocopieur Konica Minolta Bizhub 367 ( LI 5956)](2026-12-22_02-2026CFA_433493.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |

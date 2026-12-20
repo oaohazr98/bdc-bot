@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (112)
+## ⏳ En cours (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 14:30 | 44/2026 | [Fourniture et pose de store pour la cité universitaire KENITRA 2.](2026-12-20_44-2026_433338.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
-| 20/12/2026 16:30 | 57/2026 | [Entretien courant des réseaux de téléphone, d'eau et d'électricité](2026-12-20_57-2026_433494.md) | Collectivité Territoriale de SAHEL | LARACHE |
-| 20/12/2026 17:00 | 03/2026BI | [Travaux d’aménagement et de réfection complète de l'étanchéité de l’ISTA DAKHLA relevant de la Direction Régionale des P](2026-12-20_03-2026BI_433538.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE DAKHLA | DAKHLA |
 | 20/12/2026 19:00 | BC/48/2026 | [Fourniture et pose de trois (03) ensemble de passage (couloir rapide) avec un seul vantail pour chaque ensemble y compri](2026-12-20_BC-48-2026_433683.md) | AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUNICATIONS | SALE |
 | 20/12/2026 23:45 | 93/FLSHM-MOH/2026 | [Fourniture et installation électrique](2026-12-20_93-FLSHM-MOH-2026_433206.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 21/12/2026 08:30 | 62/2026 | [Amenagement de siége adminirative de la commune Timahdite](2026-12-21_62-2026_433239.md) | CT TIMAHDITE | MAROC, IFRANE |
@@ -119,10 +116,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (475)
+## Clôturés (478)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 17:00 | 03/2026BI | [Travaux d’aménagement et de réfection complète de l'étanchéité de l’ISTA DAKHLA relevant de la Direction Régionale des P](2026-12-20_03-2026BI_433538.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE DAKHLA | DAKHLA |
+| 20/12/2026 16:30 | 57/2026 | [Entretien courant des réseaux de téléphone, d'eau et d'électricité](2026-12-20_57-2026_433494.md) | Collectivité Territoriale de SAHEL | LARACHE |
+| 20/12/2026 14:30 | 44/2026 | [Fourniture et pose de store pour la cité universitaire KENITRA 2.](2026-12-20_44-2026_433338.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 20/12/2026 14:00 | 34/BC/CPZ/2026 | [REPARATION ET ENTRETIEN ET INSTALATION DU MATERIEL DE LA LUTTE CONTRE L’INCENDIE AU NIVEAU DES BATIMENTS ADMINISTRATIF D](2026-12-20_34-BC-CPZ-2026_433208.md) | Province de ZAGORA | ZAGORA |
 | 20/12/2026 12:00 | 51/2026 | [le remplacement des 4 anciens luminaires par des panneaux LED et la fourniture de 50 tubes de 150 cm avec leurs accessoi](2026-12-20_51-2026_433159.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 20/12/2026 12:00 | 50/2026 | ❌ [Fourniture et installation de panneaux LED](2026-12-20_50-2026_433055.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
@@ -220,6 +220,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 11:00 | 28/2026 | [Fourniture et pose des portes et fenètres au profit de la Direction Régionale Beni Mellal-Khénifra](2026-12-17_28-2026_430578.md) | CNSS DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 17/12/2026 10:00 | 75/2026/INRH/CRA | [Remise en état et maintenance préventive trimestrielle des automatismes du Centre Régional de l’INRH à Agadir](2026-12-17_75-2026-INRH-CRA_428946.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 17/12/2026 10:00 | 50/2026 | [Fourniture et pose d'une porte semi-vitrée en aluminium](2026-12-17_50-2026_430311.md) | FACULTE OSSOUL EDDINE TETOUAN | TETOUAN |
-| 17/12/2026 10:00 | 74/I2S/2026 | [Fourniture, pose et nettoyage final de miroirs de sécurité de 6 mm, d’habillages muraux personnalisés en vinyle adhésif ](2026-12-17_74-I2S-2026_430262.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 17/12/2026 09:00 | 22/2026 | [Travaux d’aménagement, et de réparation des bâtiments administratifs et technique de CFPMS TIT MELLIL relevant de la Dir](2026-12-17_22-2026_429904.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEDIOUNA | MAROC, MEDIOUNA |
-| 17/12/2026 09:00 | 19/2026-CFP-MOHAMMEDIA2 | [Travaux d'entretien des blocs sanitaires à l'ISTA Mohammedia au Complexe de Formation Professionnelle Mohammedia 2](2026-12-17_19-2026-CFP-MOHAMMEDIA2_427917.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE MOHAMMEDIA 2 | MAROC, MOHAMMADIA |

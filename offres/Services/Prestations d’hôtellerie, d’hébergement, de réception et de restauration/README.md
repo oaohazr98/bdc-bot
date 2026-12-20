@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (62)
+## ⏳ En cours (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 15:00 | 43/2026/ESEFBM | [Restauration des membres des commissions des concours de recrutement des maîtres de conférences à l’ESEF de Béni Mellal](2026-12-20_43-2026-ESEFBM_433329.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
-| 20/12/2026 16:30 | 68/2026 | [Organisation des poses café de travail au profit du personnel destiné aux différents établissements relevant du District](2026-12-20_68-2026_432846.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
-| 20/12/2026 17:00 | 027/EXP-GF/2026 | ❌ [Décision d'annulation du Bon de Commande N° : 27/EXP-GF/2026 Ayant pour objet :Prestations de service de restauration au](2026-12-20_027-EXP-GF-2026_433395.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
-| 20/12/2026 17:00 | 62/PLT02/2026 | [organisation d'une pause café au profit de la prison locale Tiflet 2](2026-12-20_62-PLT02-2026_433608.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
-| 20/12/2026 17:00 | 64/PLT/2026 | [Prestation de Pause-café pour la prison locale de tiflet.](2026-12-20_64-PLT-2026_433461.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET | KHEMISSET |
 | 21/12/2026 08:30 | 34-PLS-2026 | [Organisation d’une pause-café au profit de la Prison locale de Sefrou.](2026-12-21_34-PLS-2026_433673.md) | DIRECTEUR DE LA PRISON LOCALE DE SEFROU | SEFROU |
 | 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 21/12/2026 09:00 | 39/2026 | [FRAIS DE RECEPTION ET DE RESTAURATION AU PROFIT DE LA COMMUNE DE MASSA.](2026-12-21_39-2026_431910.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
@@ -60,6 +55,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 29/2026 | [organisation d’une visite officielle à la commune de Demdeng : Organisation du voyage de la délégation technique vers la](2026-12-22_29-2026_433824.md) | Commune rurale de NIHIT | TAROUDANNT |
 | 22/12/2026 13:00 | 35/2026 | [Pose café avec service au pfofrt de 250 (Deux Cent Cinquante ) personnes à l'occasion de la fête d'alwahda 2026 à la com](2026-12-22_35-2026_433889.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
 | 22/12/2026 14:00 | 72/2026 | [PRESTATION D HEBERGEMENT ET RESTAURATION AU PROFIT DES ACTIVITES ORGANISES PAR LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-22_72-2026_433743.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 22/12/2026 14:00 | 37/BC/2026 | [HEBERGEMENT ET RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-22_37-BC-2026_433895.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 12:00 | 39/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_39-2026_432663.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 12:00 | 42/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_42-2026_432902.md) | COMMUNE MAJJATE | MEKNES |
@@ -69,10 +65,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (343)
+## Clôturés (348)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 17:00 | 027/EXP-GF/2026 | ❌ [Décision d'annulation du Bon de Commande N° : 27/EXP-GF/2026 Ayant pour objet :Prestations de service de restauration au](2026-12-20_027-EXP-GF-2026_433395.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
+| 20/12/2026 17:00 | 62/PLT02/2026 | [organisation d'une pause café au profit de la prison locale Tiflet 2](2026-12-20_62-PLT02-2026_433608.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
+| 20/12/2026 17:00 | 64/PLT/2026 | [Prestation de Pause-café pour la prison locale de tiflet.](2026-12-20_64-PLT-2026_433461.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET | KHEMISSET |
+| 20/12/2026 16:30 | 68/2026 | [Organisation des poses café de travail au profit du personnel destiné aux différents établissements relevant du District](2026-12-20_68-2026_432846.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 20/12/2026 15:00 | 43/2026/ESEFBM | [Restauration des membres des commissions des concours de recrutement des maîtres de conférences à l’ESEF de Béni Mellal](2026-12-20_43-2026-ESEFBM_433329.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
 | 20/12/2026 14:10 | 05-12-2026-FNC | [Prestation d’hébergement en chambre individuelle, en demi-pension, dans un hôtel classé au minimum quatre étoiles à Agad](2026-12-20_05-12-2026-FNC_433318.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
 | 20/12/2026 14:00 | 42/2026 | [Organisation d'une réception au sein de la Cité Universitaire Kénitra 2](2026-12-20_42-2026_433275.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 20/12/2026 13:00 | 16/2026 | [prestation de réception](2026-12-20_16-2026_425433.md) | Commune EL GANTOUR | YOUSSOUFIA |
@@ -168,8 +169,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 17:10 | 100/12/FNC/2026 | [Prestations d’hébergements](2026-12-16_100-12-FNC-2026_430682.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 16/12/2026 16:30 | 27/FNC/2026 | [Réception et restauration lors des formations et événements organisés par l'ESTO (concours, congrès, formations, séminai](2026-12-16_27-FNC-2026_430610.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 16/12/2026 16:15 | 28/2026 | [Prestation de restauration des malades, personnel de garde et médecins internes de l’hôpital relevant du district sanita](2026-12-16_28-2026_430615.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-| 16/12/2026 16:15 | 14/2026 | [Prestations de la restauration collective des bénéficiaires des sessions des formations (Programme national de renforcem](2026-12-16_14-2026_430586.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS TAROUDANT | TAROUDANNT |
-| 16/12/2026 16:01 | 35/FLASH/2026 | [Prestation de restauration au profit de la Faculté des Langues, Arts et Sciences Humaines de Settat, au Centre d’Accueil](2026-12-16_35-FLASH-2026_430561.md) | FACULTE DES LANGUES ARTS ET SCIENCES HUMAINES DE SETTAT | SETTAT |
-| 16/12/2026 16:00 | 63/2026 | [Prestations de restauration au profit du personnel dans le cadre des examens de la session automne à l’ENCG Casablanca](2026-12-16_63-2026_430567.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
-| 16/12/2026 16:00 | 19/2026CHPAZ | [FRAIS DE RECEPTION ET DE RESTAURATION DES INVITES (DES CEREMONIES OFFICIELLES) DU CHP ASSA-ZAG](2026-12-16_19-2026CHPAZ_430497.md) | CENTRE HOSPITALIER PROVINCIAL D'ASSA ZAG | MAROC, ASSA-ZAG |
-| 16/12/2026 16:00 | 22/FEGKS/2026 | [Prestation de restauration interne dans le cadre de l’organisation d’une conférence sous le thème « Quels défis pour la ](2026-12-16_22-FEGKS-2026_430493.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |

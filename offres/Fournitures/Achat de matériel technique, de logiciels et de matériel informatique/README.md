@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (186)
+## ⏳ En cours (185)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 15:00 | 75/flb/2026 | [Achat de matériel informatique (2 ordinateurs bureau) au profit de la faculté des lettres et des sciences humaines benms](2026-12-20_75-flb-2026_433345.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 20/12/2026 17:00 | 11/fsan/26BI | [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo : MASI de](2026-12-20_11-fsan-26BI_433593.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 20/12/2026 18:00 | Bis02/fsan/26BI | ❌ [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo :MASI de ](2026-12-20_Bis02-fsan-26BI_433570.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 21/12/2026 08:30 | 10/12/FNC/2026 | [Achat de matériel informatique pour l'ENCG Agadir](2026-12-21_10-12-FNC-2026_432817.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 09:00 | 019/2026 | [Achat de matériel informatique au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-21_019-2026_432619.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
@@ -173,6 +171,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:15 | 23/DR-DAKHLA/2026 | [Acquisition de matériel informatique destiné à la direction régionale de l’entraide nationale de la région de DAKHLA OUE](2026-12-22_23-DR-DAKHLA-2026_433273.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | DAKHLA |
 | 22/12/2026 15:50 | 07/2026 | [Acquisition de divers matériel informatique ( 12 Micro-Ordinateur ; 02 Scanners ; 02 :Imprimantes) au profit de l'AULSH.](2026-12-22_07-2026_432229.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 22/12/2026 16:00 | 18/2026 | [Acquisition et mise en service d’un dispositif d’étiquetage et de gestion de l’inventaire physique des biens mobiliers e](2026-12-22_18-2026_431824.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, TAOURIRT |
+| 22/12/2026 16:00 | 42/2026 | [ACHAT DES BACS POUR LA COLLECTE DES DECHETS.](2026-12-22_42-2026_433907.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 22/12/2026 16:30 | 16/2026 | [Acquisition des ordinateurs de bureau pour le CRCF du CFP Khouribga](2026-12-22_16-2026_433153.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 08:00 | 055/2026 | [Achat de matériel informatique au profit Master spécialisés au sein de la faculté des lettres et des sciences humaines a](2026-12-23_055-2026_433746.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 23/12/2026 09:00 | 252-2026FMPO | [Achat de petits équipements dans le cadre de la formation continue en microchirurgie.](2026-12-23_252-2026FMPO_432879.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
@@ -193,10 +192,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (893)
+## Clôturés (895)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 17:00 | 11/fsan/26BI | [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo : MASI de](2026-12-20_11-fsan-26BI_433593.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 20/12/2026 15:00 | 75/flb/2026 | [Achat de matériel informatique (2 ordinateurs bureau) au profit de la faculté des lettres et des sciences humaines benms](2026-12-20_75-flb-2026_433345.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 14:00 | BC-115/2026 | [Achat de matériels informatiques au profit de la présidence de l'Université Sultane moulay Slimane Béni Mellal](2026-12-20_BC-115-2026_433091.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 20/12/2026 13:00 | 74/flb/2026 | [Acquisition d'une tablette au profit d'enseignant chercheur Ayoub Loutfi dans le cadre d'une prime d'excellence.](2026-12-20_74-flb-2026_433255.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 13:00 | 68/flb/2026 | [Dans le cadre du programme d'emploi N°: 01FC/2026 "formation continu" Achat de matériels informatiques (3 pc portables) ](2026-12-20_68-flb-2026_430178.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
@@ -295,5 +296,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 87/DPB/2026 | [Achat et installation de matériel et de logiciels informatiques pour le compte de la Direction Provinciale de Boulemane ](2026-12-18_87-DPB-2026_431622.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 18/12/2026 12:00 | 111/FONC/2026/FLLA | [Achat d'ordinateurs portables au profit du Laboratoire de recherche Langage et Société](2026-12-18_111-FONC-2026-FLLA_431609.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
 | 18/12/2026 12:00 | 110/FONC/2026/FLLA | [Achat d'ordinateurs au profit du Laboratoire de recherche Langage et Société](2026-12-18_110-FONC-2026-FLLA_431603.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 32/ENSAT/2026 | [Achat de matériel scientifique ( TP )](2026-12-18_32-ENSAT-2026_431708.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
-| 18/12/2026 12:00 | 25/12/FOC/26 | [ACHAT DU MATERIEL INFORMATIQUE AU PROFIT DE LA FLASH](2026-12-18_25-12-FOC-26_431706.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
