@@ -1,18 +1,18 @@
 # Bons de commande par domaine
 
-Mis à jour le 20/12/2026 à 17:23. **1551** avis en cours.
+Mis à jour le 20/12/2026 à 20:23. **1553** avis en cours.
 
-## 🛒 Fournitures (952 en cours)
+## 🛒 Fournitures (953 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **185** | 1080 |
+| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **184** | 1080 |
 | [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **104** | 562 |
 | [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **84** | 513 |
-| [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **69** | 423 |
-| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **48** | 285 |
+| [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **70** | 424 |
+| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **47** | 285 |
 | [Fournitures et produits d’entretien et de nettoyage](Fournitures/Fournitures%20et%20produits%20d%E2%80%99entretien%20et%20de%20nettoyage/README.md) | **34** | 229 |
-| [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **31** | 190 |
+| [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **32** | 191 |
 | [Achat de matériel audiovisuel, sonore et de mise en lumière](Fournitures/Achat%20de%20mat%C3%A9riel%20audiovisuel%2C%20sonore%20et%20de%20mise%20en%20lumi%C3%A8re/README.md) | **27** | 172 |
 | [Achat de pièces de rechange pour matériel technique et informatique](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **22** | 104 |
 | [Fourniture de verrerie, petit matériel et outillage de laboratoire](Fournitures/Fourniture%20de%20verrerie%2C%20petit%20mat%C3%A9riel%20et%20outillage%20de%20laboratoire/README.md) | **22** | 96 |
@@ -25,12 +25,12 @@ Mis à jour le 20/12/2026 à 17:23. **1551** avis en cours.
 | [Achat de produits d’impression, de reproduction et de photographie](Fournitures/Achat%20de%20produits%20d%E2%80%99impression%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **15** | 67 |
 | [Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20diagnostic%2C%20de%20recherche%2C%20de%20d%C3%A9tection%2C%20de%20signalisation%20de%20d%C3%A9faut%20et/README.md) | **14** | 65 |
 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab](Fournitures/Achat%20de%20produits%20pharmaceutiques%20non-m%C3%A9dicamenteux%2C%20de%20gaz%20m%C3%A9dicaux%20et%20de%20r%C3%A9actifs%20de%20lab/README.md) | **14** | 79 |
+| [Achat d’habillement](Fournitures/Achat%20d%E2%80%99habillement/README.md) | **14** | 121 |
 | [Achat de badges, de médailles, d’effigies, de fanions, de drapeaux et de portraits](Fournitures/Achat%20de%20badges%2C%20de%20m%C3%A9dailles%2C%20d%E2%80%99effigies%2C%20de%20fanions%2C%20de%20drapeaux%20et%20de%20portraits/README.md) | **13** | 95 |
 | [Achat de papeteries et d’imprimés](Fournitures/Achat%20de%20papeteries%20et%20d%E2%80%99imprim%C3%A9s/README.md) | **13** | 81 |
-| [Achat d’habillement](Fournitures/Achat%20d%E2%80%99habillement/README.md) | **13** | 120 |
 | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition](Fournitures/Achat%20de%20mobilier%2C%20d%E2%80%99enseignement%2C%20de%20laboratoire%20et%20d%E2%80%99exposition/README.md) | **12** | 32 |
 | [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **12** | 80 |
-| [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **11** | 94 |
+| [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **11** | 95 |
 | [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **10** | 59 |
 | [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **9** | 56 |
 | [Achat de médicaments](Fournitures/Achat%20de%20m%C3%A9dicaments/README.md) | **8** | 86 |
@@ -127,14 +127,14 @@ Mis à jour le 20/12/2026 à 17:23. **1551** avis en cours.
 | [Services cloud](Services/Services%20cloud/README.md) | **0** | 2 |
 | [Traduction simultanée et traduction des documents et des œuvres littéraires, scientifiques](Services/Traduction%20simultan%C3%A9e%20et%20traduction%20des%20documents%20et%20des%20%C5%93uvres%20litt%C3%A9raires%2C%20scientifiques/README.md) | **0** | 2 |
 
-## 🏗️ Travaux (209 en cours)
+## 🏗️ Travaux (210 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **109** | 587 |
+| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **109** | 588 |
 | [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux/README.md) | **35** | 181 |
 | [Travaux d’installation de matériels divers](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers/README.md) | **22** | 143 |
-| [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **11** | 52 |
+| [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **12** | 53 |
 | [Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20des%20espaces%20verts%20avec%20ou%20sans%20fourniture%20de%20graines%20et%20plantes/README.md) | **11** | 68 |
 | [Travaux d’équipement et de renforcement des postes MT BT du réseau d’électricité](Travaux/Travaux%20d%E2%80%99%C3%A9quipement%20et%20de%20renforcement%20des%20postes%20MT%20BT%20du%20r%C3%A9seau%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **7** | 17 |
 | [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **5** | 13 |

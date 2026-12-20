@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:00 | 28/2026 | [Achat de blouses blanches médicales au profit du District Sanitaire Casa-Anfa.](2026-12-22_28-2026_433863.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 22/12/2026 11:00 | 12/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-22_12-2026_433517.md) | Commune de AMERSID | MIDELT |
 | 23/12/2026 10:00 | consultation116/2026 | [ACHAT DE VETEMENTS DE SPORTS](2026-12-23_consultation116-2026_433777.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
+| 23/12/2026 10:00 | 23/2026 | [ACHAT D’HABILLEMENT.](2026-12-23_23-2026_433918.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 
 ## Clôturés (107)
 

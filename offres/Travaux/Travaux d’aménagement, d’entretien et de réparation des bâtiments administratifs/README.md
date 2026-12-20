@@ -6,7 +6,6 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 19:00 | BC/48/2026 | [Fourniture et pose de trois (03) ensemble de passage (couloir rapide) avec un seul vantail pour chaque ensemble y compri](2026-12-20_BC-48-2026_433683.md) | AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUNICATIONS | SALE |
 | 20/12/2026 23:45 | 93/FLSHM-MOH/2026 | [Fourniture et installation électrique](2026-12-20_93-FLSHM-MOH-2026_433206.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 21/12/2026 08:30 | 62/2026 | [Amenagement de siége adminirative de la commune Timahdite](2026-12-21_62-2026_433239.md) | CT TIMAHDITE | MAROC, IFRANE |
 | 21/12/2026 09:00 | 10/2026 | [OBJ ET : TRAVAUX D'AMENAGEMENT DU SIEGE DE LA COMMUNAL ET BATIMENT DU SERVICE TECHNIQUE A LA COMMUNE D’IMI N’FAST.](2026-12-21_10-2026_432923.md) | Commune de IMI-N'FAST | SIDI IFNI |
@@ -101,6 +100,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | 43/2026. | [Installation d’ascenseur - 02 nivaux (R+1) pour la nouvelle gare routière](2026-12-22_43-2026_432873.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 22/12/2026 15:00 | 13/2026 | [Entretien et réparation de bâtiment au niveau du complexe de formation professionnelle Tertiaire Ain Sebaa Hay Mohammadi](2026-12-22_13-2026_433702.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
 | 22/12/2026 15:30 | 16/2026 | [Travaux d’aménagement du Centre d’Orientation Professionnelle (COP) au sein de l’ITA de Figuig. NB : Une visite des lieu](2026-12-22_16-2026_433437.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BOUARFA | FIGUIG |
+| 22/12/2026 16:30 | 254/2026 | [TRAVAUX DE SÉCURISATION ET D'ÉTAIEMENT DU MUR DE SOUTÈNEMENT EXISTANT DE L'HÔPITAL MOHAMED V DE CHEFCHAOUEN](2026-12-22_254-2026_433912.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 09:00 | 21/2026/SAP/IMM | [Objet : la Fourniture des (08) Huit disques durs externes au profit du service des dossiers de sécurité et sécurité de l](2026-12-23_21-2026-SAP-IMM_432250.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 23/12/2026 10:00 | 64/2026 | [Fourniture des composants et réalisation des travaux d’installation électrique pour un climatiseur et le tableau du syst](2026-12-23_64-2026_433539.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 23/12/2026 11:00 | 98/2026 | [Travaux d’aménagement des locaux du Centre d’Oncologie Hassan II relevant du Centre Hospitalo-Universitaire Mohammed VI ](2026-12-23_98-2026_432585.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
@@ -116,10 +116,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (478)
+## Clôturés (479)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 19:00 | BC/48/2026 | [Fourniture et pose de trois (03) ensemble de passage (couloir rapide) avec un seul vantail pour chaque ensemble y compri](2026-12-20_BC-48-2026_433683.md) | AGENCE NATIONALE DE REGLEMENTATION DES TELECOMMUNICATIONS | SALE |
 | 20/12/2026 17:00 | 03/2026BI | [Travaux d’aménagement et de réfection complète de l'étanchéité de l’ISTA DAKHLA relevant de la Direction Régionale des P](2026-12-20_03-2026BI_433538.md) | COMPLEXE DE LA FORMATION PROFESSIONNELLE DAKHLA | DAKHLA |
 | 20/12/2026 16:30 | 57/2026 | [Entretien courant des réseaux de téléphone, d'eau et d'électricité](2026-12-20_57-2026_433494.md) | Collectivité Territoriale de SAHEL | LARACHE |
 | 20/12/2026 14:30 | 44/2026 | [Fourniture et pose de store pour la cité universitaire KENITRA 2.](2026-12-20_44-2026_433338.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
@@ -219,4 +220,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 011/2026 | [Entretien des murs de la salle de réunion par un habillage mural au profit de la Faculté des Sciences Appliquées de Safi](2026-12-17_011-2026_430209.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 17/12/2026 11:00 | 28/2026 | [Fourniture et pose des portes et fenètres au profit de la Direction Régionale Beni Mellal-Khénifra](2026-12-17_28-2026_430578.md) | CNSS DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 17/12/2026 10:00 | 75/2026/INRH/CRA | [Remise en état et maintenance préventive trimestrielle des automatismes du Centre Régional de l’INRH à Agadir](2026-12-17_75-2026-INRH-CRA_428946.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
-| 17/12/2026 10:00 | 50/2026 | [Fourniture et pose d'une porte semi-vitrée en aluminium](2026-12-17_50-2026_430311.md) | FACULTE OSSOUL EDDINE TETOUAN | TETOUAN |

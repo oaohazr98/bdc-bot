@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (69)
+## ⏳ En cours (70)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -69,6 +69,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:05 | 54/CUC/2026. | [Article et fourniture de quincaillerie](2026-12-22_54-CUC-2026_433861.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 22/12/2026 15:00 | C103-2026 | [PALETTE EN BOIS.](2026-12-22_C103-2026_431597.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 22/12/2026 16:00 | 39/2026 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AFOULKI DOUAR TAMALOUKT](2026-12-22_39-2026_433888.md) | C.T. TAMALOUKT | TAROUDANNT |
+| 22/12/2026 16:00 | 40/202 | [ACHAT DES TUYAU D’IRRIGUATION POUR L’ASSCIATION AL AMAL CHABAB TAZGLIMT.](2026-12-22_40-202_433893.md) | C.T. TAMALOUKT | TAROUDANNT |
 | 22/12/2026 18:00 | 33/2026 | [Achat de matière d’œuvre et de petit outillage pour les travaux pratiques des groupes en formation dans les filières du ](2026-12-22_33-2026_432930.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 23/12/2026 11:00 | R1/BCHSR/57/2026 | [Achat d'une mallette à outillage d'électronicien complète.](2026-12-23_R1-BCHSR-57-2026_431884.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 23/12/2026 11:30 | 20/2026 | [Achat de matériel d'entretien](2026-12-23_20-2026_433579.md) | Commune rurale de TIGHASSALINE | KHENIFRA |

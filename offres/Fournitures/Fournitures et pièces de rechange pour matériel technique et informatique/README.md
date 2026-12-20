@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 18:00 | 42/2026 | [Achat de fournitures Informatiques au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Administration](2026-12-20_42-2026_433613.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 23:45 | 92/FLSHM-MOH/2026 | [Achat de fourniture informatique](2026-12-20_92-FLSHM-MOH-2026_433133.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 21/12/2026 09:00 | 40/FMD/2026 | [Achat de fourniture informatique au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-21_40-FMD-2026_432369.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 21/12/2026 09:00 | 44/FMD/2026 | [Achat de fourniture informatique au profit de la Faculté de Médecine Dentaire de Rabat.](2026-12-21_44-FMD-2026_432516.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
@@ -55,10 +54,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 61/CNESTEN/2026 | [Acquisition et livraison de toners et de cartouches pour les imprimantes du CNESTEN](2026-12-23_61-CNESTEN-2026_433337.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 24/12/2026 10:30 | 07/2026/AUESS | [Achat de Fournitures pour matériel technique et informatique.](2026-12-24_07-2026-AUESS_433823.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
-## Clôturés (237)
+## Clôturés (238)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 18:00 | 42/2026 | [Achat de fournitures Informatiques au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Administration](2026-12-20_42-2026_433613.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 12:00 | 18/2026 | [Achat de papier thermique pour électrocardiographe (ECG) pour District sanitaire de Settat](2026-12-20_18-2026_432512.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 20/12/2026 10:00 | 47/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE](2026-12-20_47-2026_432296.md) | Commune BNI OUAL | SIDI KACEM |
 | 20/12/2026 09:30 | BC-FC-11-ISSS-2026 | [Achat de fourniture informatique pour l’Institut Supérieur des sciences de la santé, Université Hassan Premier, Settat](2026-12-20_BC-FC-11-ISSS-2026_432905.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
@@ -158,4 +158,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 38-ABHOER-2026 | [Achat de consommables et pièces de rechange](2026-12-16_38-ABHOER-2026_429873.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 16/12/2026 12:00 | 34/BKS/2026 | [Achat de lampes de rechange pour vidéoprojecteurs des établissements pionniers relevant de la direction provinciale d'Ek](2026-12-16_34-BKS-2026_429871.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 15/12/2026 20:35 | 121/2026/BG | [ACHAT DE FOURNITURE TELECOMMUNICATION AU PROFIT DU SECRÉTARIAT GÉNÉRAL DE LA PROVINCE DE CHEFCHAOUEN](2026-12-15_121-2026-BG_429786.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 15/12/2026 16:30 | 13/2026 | [Achat de toner et kit drum imprimante pour le compte de l’ONMT.](2026-12-15_13-2026_427465.md) | OFFICE NATIONAL MAROCAIN DU TOURISME | RABAT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 22/12/2026 12:00 | 68/2026 | [TRAVAUX D'ELECTRIFICATION 1° CATEGORIE DE LA PISCINE COMMUNALE D’AIT BAHA. (COMMUNE AIT BAHA – PROVINCE CHTOUKA AIT BAHA](2026-12-22_68-2026_433781.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 22/12/2026 15:00 | 34-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-22_34-2026_433174.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
+| 23/12/2026 12:00 | 17/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_17-2026_433917.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 
 ## Clôturés (41)
 

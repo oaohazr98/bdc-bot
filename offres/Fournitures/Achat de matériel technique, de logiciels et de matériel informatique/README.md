@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (185)
+## ⏳ En cours (184)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 18:00 | Bis02/fsan/26BI | ❌ [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo :MASI de ](2026-12-20_Bis02-fsan-26BI_433570.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 21/12/2026 08:30 | 10/12/FNC/2026 | [Achat de matériel informatique pour l'ENCG Agadir](2026-12-21_10-12-FNC-2026_432817.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 09:00 | 019/2026 | [Achat de matériel informatique au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-21_019-2026_432619.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 21/12/2026 09:00 | Inv02/2026 | [Achat de matériel informatique.](2026-12-21_Inv02-2026_432808.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
@@ -192,10 +191,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 
-## Clôturés (895)
+## Clôturés (896)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 20/12/2026 18:00 | Bis02/fsan/26BI | ❌ [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo :MASI de ](2026-12-20_Bis02-fsan-26BI_433570.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 20/12/2026 17:00 | 11/fsan/26BI | [Achat Matériel Informatique « Tablettes » pour le compte de l’équipe des Mathématiques et applications du Labo : MASI de](2026-12-20_11-fsan-26BI_433593.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 20/12/2026 15:00 | 75/flb/2026 | [Achat de matériel informatique (2 ordinateurs bureau) au profit de la faculté des lettres et des sciences humaines benms](2026-12-20_75-flb-2026_433345.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 20/12/2026 14:00 | BC-115/2026 | [Achat de matériels informatiques au profit de la présidence de l'Université Sultane moulay Slimane Béni Mellal](2026-12-20_BC-115-2026_433091.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
@@ -295,4 +295,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 70/2026 | [Achat de matériel scientifique pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam](2026-12-18_70-2026_431641.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
 | 18/12/2026 12:00 | 87/DPB/2026 | [Achat et installation de matériel et de logiciels informatiques pour le compte de la Direction Provinciale de Boulemane ](2026-12-18_87-DPB-2026_431622.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOULMANE | BOULEMANE |
 | 18/12/2026 12:00 | 111/FONC/2026/FLLA | [Achat d'ordinateurs portables au profit du Laboratoire de recherche Langage et Société](2026-12-18_111-FONC-2026-FLLA_431609.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 110/FONC/2026/FLLA | [Achat d'ordinateurs au profit du Laboratoire de recherche Langage et Société](2026-12-18_110-FONC-2026-FLLA_431603.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
