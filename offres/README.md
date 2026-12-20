@@ -1,16 +1,16 @@
 # Bons de commande par domaine
 
-Mis à jour le 20/12/2026 à 20:23. **1553** avis en cours.
+Mis à jour le 20/12/2026 à 21:23. **1556** avis en cours.
 
-## 🛒 Fournitures (953 en cours)
+## 🛒 Fournitures (956 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **184** | 1080 |
+| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **185** | 1081 |
 | [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **104** | 562 |
 | [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **84** | 513 |
 | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **70** | 424 |
-| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **47** | 285 |
+| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **48** | 286 |
 | [Fournitures et produits d’entretien et de nettoyage](Fournitures/Fournitures%20et%20produits%20d%E2%80%99entretien%20et%20de%20nettoyage/README.md) | **34** | 229 |
 | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **32** | 191 |
 | [Achat de matériel audiovisuel, sonore et de mise en lumière](Fournitures/Achat%20de%20mat%C3%A9riel%20audiovisuel%2C%20sonore%20et%20de%20mise%20en%20lumi%C3%A8re/README.md) | **27** | 172 |
@@ -30,8 +30,8 @@ Mis à jour le 20/12/2026 à 20:23. **1553** avis en cours.
 | [Achat de papeteries et d’imprimés](Fournitures/Achat%20de%20papeteries%20et%20d%E2%80%99imprim%C3%A9s/README.md) | **13** | 81 |
 | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition](Fournitures/Achat%20de%20mobilier%2C%20d%E2%80%99enseignement%2C%20de%20laboratoire%20et%20d%E2%80%99exposition/README.md) | **12** | 32 |
 | [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **12** | 80 |
+| [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **11** | 60 |
 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **11** | 95 |
-| [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **10** | 59 |
 | [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **9** | 56 |
 | [Achat de médicaments](Fournitures/Achat%20de%20m%C3%A9dicaments/README.md) | **8** | 86 |
 | [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs](Fournitures/Fourniture%20d%E2%80%99engrais%2C%20de%20graines%2C%20de%20plantes%2C%20de%20plants%20et%20de%20portoirs/README.md) | **8** | 53 |

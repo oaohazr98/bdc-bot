@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 27/2026 | [Acquisition d’une camionnette pour collecte des ordures ménagers.](2026-12-22_27-2026_433225.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
 | 22/12/2026 10:00 | 33/2026 | [Acquisition d’un motocycle à trois roues (triporteur) destiné au service chargé de l’entretien de l’éclairage public.](2026-12-22_33-2026_433877.md) | Commune CHAHDA | SAFI |
 | 22/12/2026 11:00 | 24/2026 | [Acquisition d’une voiture de service pour la commune de BOUKHRAISS](2026-12-22_24-2026_432974.md) | commune BOUKHRISSE | KHOURIBGA |
+| 23/12/2026 10:00 | 15/2026 | [achat de matériel de transport, citerne et engins :](2026-12-23_15-2026_433926.md) | Collectivité territoriale de CHOUAFAA | KENITRA |
 | 24/12/2026 11:00 | 08/2026/AUESS | [Achat d'un véhicule de service.](2026-12-24_08-2026-AUESS_433831.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
