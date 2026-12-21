@@ -188,25 +188,53 @@ footer { color: var(--ink-2); font-size: 12px; padding: 26px 0 40px; text-align:
   .offer > summary { grid-template-columns: 4px 1fr; }
   .offer .due { grid-column: 2; text-align: left; display: flex; gap: 8px; align-items: baseline; }
   .chev { display: none; }
-  .brand p { display: none; }
 }
+/* ---------- version sans JavaScript (aperçu Telegram / iPhone) */
+html:not(.js) .js-only { display: none !important; }
+html.js .static { display: none; }
+.s-in { position: absolute; opacity: 0; pointer-events: none; }
+.s-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.s-filters label { padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 13px; }
+#s-d0:checked ~ .s-filters label[for="s-d0"], #s-d2:checked ~ .s-filters label[for="s-d2"], #s-d7:checked ~ .s-filters label[for="s-d7"], #s-dn:checked ~ .s-filters label[for="s-dn"], #s-c0:checked ~ .s-filters label[for="s-c0"], #s-c1:checked ~ .s-filters label[for="s-c1"], #s-c2:checked ~ .s-filters label[for="s-c2"], #s-c3:checked ~ .s-filters label[for="s-c3"] { border-color: var(--accent); background: var(--accent-wash); font-weight: 600; }
+#s-d2:checked ~ .s-list .s-dom:not(.w2), #s-d2:checked ~ .s-list .o:not(.w2) { display: none; }
+#s-d7:checked ~ .s-list .s-dom:not(.w7), #s-d7:checked ~ .s-list .o:not(.w7) { display: none; }
+#s-dn:checked ~ .s-list .s-dom:not(.wn), #s-dn:checked ~ .s-list .o:not(.wn) { display: none; }
+#s-c1:checked ~ .s-list .s-dom:not(.k1) { display: none; }
+#s-c2:checked ~ .s-list .s-dom:not(.k2) { display: none; }
+#s-c3:checked ~ .s-list .s-dom:not(.k3) { display: none; }
+#s-d2:checked ~ .s-list summary b, #s-d2:checked ~ .s-list .s-bar, #s-d7:checked ~ .s-list summary b, #s-d7:checked ~ .s-list .s-bar, #s-dn:checked ~ .s-list summary b, #s-dn:checked ~ .s-list .s-bar { display: none; }
+.s-hint { color: var(--ink-2); margin: 12px 0 8px; }
+.s-dom { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; margin-bottom: 8px; }
+.s-dom > summary { list-style: none; cursor: pointer; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; }
+.s-dom > summary::-webkit-details-marker { display: none; }
+.s-dom .s-n { font-weight: 600; overflow-wrap: anywhere; }
+.s-dom .s-bar { grid-column: 1 / -1; height: 8px; border-radius: 0 4px 4px 0; }
+.s-dom .o { border-top: 1px solid var(--line); padding: 12px 14px; overflow-wrap: anywhere; }
+.s-dom h3 { margin: 4px 0; font-size: 15px; line-height: 1.35; }
+.s-dom p { margin: 4px 0; color: var(--ink-2); font-size: 13px; }
+.s-dom .s-due { color: var(--ink); font-weight: 600; }
+.s-dom ul { margin: 0 0 8px; padding-left: 18px; font-size: 13px; }
+.s-dom .o > a { display: inline-block; padding: 8px 0; font-weight: 600; }
+.notice { margin: 14px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--accent-wash); }
+
 @media print { .filters, .top .btn, .more { display: none; } .offer { break-inside: avoid; } }
 </style>
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <div class="brand">
       <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 2h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h3z"/><path d="M8 11h8M8 15h5"/></svg></div>
-      <div><h1>Bons de commande en cours</h1><p id="generated"></p></div>
+      <div><h1>Bons de commande en cours</h1><p id="generated">Rapport du <!--__DATE__--></p></div>
     </div>
     <a class="btn" id="repo" hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Dossiers</a>
-    <button class="btn" id="csv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Exporter</button>
-    <button class="btn" id="theme" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="btn js-only" id="csv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Exporter</button>
+    <button class="btn js-only" id="theme" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </div>
 </header>
 
-<nav class="filters" aria-label="Filtres">
+<nav class="filters js-only" aria-label="Filtres">
   <div class="wrap">
     <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Objet, acheteur, article, condition…" aria-label="Rechercher"></label>
@@ -230,7 +258,10 @@ footer { color: var(--ink-2); font-size: 12px; padding: 26px 0 40px; text-align:
   </div>
 </nav>
 
-<main class="wrap">
+<section class="wrap static" id="static"><!--__STATIC__--></section>
+
+<main class="wrap js-only">
+  <p class="notice" id="old" hidden></p>
   <section class="kpis" aria-label="Chiffres clés">
     <div class="kpi"><div class="label">Avis affichés</div><div class="value" id="k-total">0</div>
       <div class="split" id="k-split" aria-hidden="true"></div><div class="legend" id="k-legend"></div></div>
@@ -261,7 +292,7 @@ footer { color: var(--ink-2); font-size: 12px; padding: 26px 0 40px; text-align:
 
 <script type="application/json" id="data">/*__DATA__*/</script>
 <script>
-(() => {
+try { (() => {
 "use strict";
 const DATA = JSON.parse(document.getElementById("data").textContent);
 const NOW = Date.now(), DAY = 864e5;
@@ -311,13 +342,15 @@ const offers = DATA.offres.map(o => {
     hay: plain([o.ref, o.objet, o.acheteur, o.lieu, o.cat, o.nature, ...(o.conditions || []),
       ...(o.articles || []).map(a => `${a.d} ${a.s || ""}`)].join(" ")) };
 });
+// Vieux rapport ouvert plus tard : tout est clôturé, on montre quand même les avis au lieu de 0
+const allClosed = offers.length > 0 && offers.every(o => o.dl_ts && o.dl_ts < NOW);
 const dayKey = ts => { const d = new Date(ts); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
 const startOfToday = new Date(new Date(NOW).setHours(0, 0, 0, 0)).getTime();
 
 const state = { q: "", due: "all", cat: "", dom: "", ville: "", day: "", onlyNew: false, hideCancel: false, sort: "due", view: "cards", shown: 30, tsort: null };
 
 function passes(o, skip) {
-  if (o.dl_ts && o.dl_ts < NOW) return false;
+  if (!allClosed && o.dl_ts && o.dl_ts < NOW) return false;
   if (state.q && !state.q.split(/\s+/).every(w => o.hay.includes(w))) return false;
   if (state.due !== "all" && !(o.dl_ts && o.dl_ts - NOW <= +state.due * DAY)) return false;
   if (skip !== "cat" && state.cat && o.cat !== state.cat) return false;
@@ -430,7 +463,7 @@ function kpis(list) {
   const nNew = list.filter(o => o.nouveau).length;
   document.getElementById("k-new").textContent = fmtN(nNew);
   document.getElementById("k-new-sub").textContent = `depuis le dernier envoi`;
-  const urg = list.filter(o => o.dl_ts && o.dl_ts - NOW <= 2 * DAY).length;
+  const urg = list.filter(o => o.dl_ts && o.dl_ts >= NOW && o.dl_ts - NOW <= 2 * DAY).length;
   document.getElementById("k-urgent").textContent = fmtN(urg);
   document.getElementById("k-urgent-card").classList.toggle("alert", urg > 0);
   document.getElementById("k-buyers").textContent = fmtN(new Set(list.map(o => o.acheteur)).size);
@@ -577,10 +610,12 @@ document.getElementById("csv").addEventListener("click", () => {
 if (DATA.repo) { const r = document.getElementById("repo"); r.href = DATA.repo; r.hidden = false; }
 document.getElementById("generated").textContent = `Rapport du ${DATA.genere} · ${fmtN(DATA.nouveaux)} nouveau${DATA.nouveaux > 1 ? "x" : ""}`;
 document.getElementById("foot").textContent = `Source : Portail marocain des marchés publics (marchespublics.gov.ma). Conditions extraites automatiquement des pièces jointes : vérifiez toujours le PDF avant de soumettre un devis.`;
+if (allClosed) { const n = document.getElementById("old"); n.hidden = false; n.textContent = `Ancien rapport (${DATA.genere}) : tous ces avis sont déjà clôturés. Ouvrez le dernier rapport reçu.`; }
 render();
+document.getElementById("static").remove();
 let rsz, lastW = innerWidth;
 addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(() => { if (innerWidth !== lastW) { lastW = innerWidth; dayChart(offers.filter(o => passes(o, "day"))); } }, 150); });
-})();
+})(); } catch (e) { document.documentElement.classList.remove("js"); console.error(e); } // en cas d'erreur : version sans JavaScript
 </script>
 </body>
 </html>
