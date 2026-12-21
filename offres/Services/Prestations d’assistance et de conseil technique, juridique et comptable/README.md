@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 21/12/2026 16:20 | 52/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_52-FMD-2026_432202.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 22/12/2026 10:00 | 54/2026 | [Certification de la conformité de l’état des factures non payées dans les délais pour le quatrième trimestre de l’exerci](2026-12-22_54-2026_433233.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 22/12/2026 12:00 | 22/2026/CRRAK | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-22_22-2026-CRRAK_433220.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 22/12/2026 12:00 | 23/2026/DRANEF-SM | [Assistance technique par un laboratoire spécialisé pour le contrôle de la qualité des matériaux et des travaux de réhabi](2026-12-22_23-2026-DRANEF-SM_433804.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | TAROUDANNT |
@@ -16,16 +14,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 22:00 | 02/2027 | [Assistance Technique](2026-12-22_02-2027_429074.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 12:00 | 0034-2026 | [Assistance technique et administrative à la Direction Régionale de l’ONSSA de Dakhla-Oued Eddahab](2026-12-23_0034-2026_433199.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 23/12/2026 13:00 | 65/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-23_65-2026_434071.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 23/12/2026 14:45 | 49/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE RÉAMÉNAGEMENT DES CHEMINEMENTS PIÉTONS DÉGRADÉS AUX HAY OULED ZAERS, HAY AL HAYA](2026-12-23_49-2026_432271.md) | Commune urbaine de AIN AOUDA | SKHIRATE-TEMARA |
 | 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 23/12/2026 15:00 | 88/2026 | [Assistance technique pour l’instauration des corporations des métiers de l’artisanat dans la région Fès-Meknès](2026-12-23_88-2026_434266.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
+| 23/12/2026 16:00 | 46/DR11/2026 | [mise à jour de l’inventaire physique des immobilisations de la direction régionale de l’ONSSA, région de Guelmim- Oued N](2026-12-23_46-DR11-2026_434377.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |
 
-## Clôturés (39)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 16:20 | 52/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_52-FMD-2026_432202.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 21/12/2026 16:00 | 99/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-21_99-12-FNC-2026_430327.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 21/12/2026 12:00 | 50/FMD/2026 | [Achat de prestations d’assistance technique, de suivi et de contrôle des travaux d’étanchéité des bâtiments de la Facult](2026-12-21_50-FMD-2026_432041.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 49/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_49-FMD-2026_432038.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 51/FMD/2026 | [Achat de prestations d’assistance technique et de suivi des travaux de fourniture et de pose de cloisons vitrées acousti](2026-12-21_51-FMD-2026_432190.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |

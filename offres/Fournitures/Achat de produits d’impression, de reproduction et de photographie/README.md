@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:00 | 44/DR11/2026 | ❌ [Conception et impression des articles et des affiches publicitaires au profit de la Direction Régionale de l’ONSSA, régi](2026-12-22_44-DR11-2026_433287.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 22/12/2026 16:00 | 45/DR11/2026 | [prestations de frais d'impression d'article de papeterie pour le compte de la direction régionale de l’ONSSA, région de ](2026-12-22_45-DR11-2026_433481.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 23/12/2026 12:00 | 93/2026 | [Acquisition de consommables et kits de nettoyage pour imprimantes de cartes HITI CS-200E et ZEBRA ZC300 au profit de la ](2026-12-23_93-2026_434032.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 23/12/2026 14:10 | 04-2026 | [Achat Produit D’impression : Ruban HITI](2026-12-23_04-2026_434319.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 24/12/2026 10:00 | 35-FONCT-2026 | [Achat Fournitures de produits d'impression de reproduction et de photographie](2026-12-24_35-FONCT-2026_434422.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
 
 ## Clôturés (62)
 

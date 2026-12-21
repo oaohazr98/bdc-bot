@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
 | 23/12/2026 11:30 | 100/2026/CRRAR | [Travaux de réfection, fourniture et installation d’un système d’irrigation goutte-à-goutte au niveau de deux serres agri](2026-12-23_100-2026-CRRAR_433927.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
+| 23/12/2026 16:00 | 110/FSTE-2026 | [Installation de deux (2) réseaux frigorifiques en tubes cuivre comprenant chacun une unité extérieure et 8 Unités intéri](2026-12-23_110-FSTE-2026_433867.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
+| 24/12/2026 10:00 | 112/FSSM/2026 | [Travaux d'installation avec fourniture d' Électrovannes au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-24_112-FSSM-2026_434283.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
 
 ## Clôturés (137)
 

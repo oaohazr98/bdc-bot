@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 12:00 | 155/2026/PSS/MOHAMMEDIA | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS Mohammedia.](2026-12-23_155-2026-PSS-MOHAMMEDIA_434113.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 23/12/2026 16:00 | 130/2026 | [Achat de la prestation de traitement de linge pour la polyclinique CNSS Tanger](2026-12-23_130-2026_434446.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 
 ## Clôturés (10)
 

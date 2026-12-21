@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
-| 21/12/2026 18:00 | 015/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-21_015-2026_433699.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
-| 21/12/2026 18:00 | 22/2026 | [Acquisition et installation de matériel divers au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_22-2026_433844.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 22/12/2026 09:00 | 66/2026 | [Achat de microphones cravate sans fil rechargeables destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_66-2026_433242.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 12:00 | 24/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-22_24-ENCGM-2026_433399.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 28-INV-2026 | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-22_28-INV-2026_433813.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
@@ -18,13 +15,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 12:00 | 111/FSTE-2026 | [Achat de matériel audio-visuel dans le cadre du Master TA SIDI](2026-12-23_111-FSTE-2026_433896.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 23/12/2026 14:00 | 03/2026/C.TT | [Achat des matériels de sonorisation, pour La Commune de Tan-Tan, Province de Tan-Tan.](2026-12-23_03-2026-C-TT_434105.md) | Commune urbaine de TAN-TAN | TAN-TAN |
+| 23/12/2026 15:00 | 78/CUT/2026 | [Achat de fourniture audio-visuel pour la Cité Universitaire de Tétouan.](2026-12-23_78-CUT-2026_434384.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
+| 23/12/2026 15:00 | 159/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL FICHE TECHNIQUE A ENVOYER AVANT ATTRIBUTION DU BON DE COMMANDE](2026-12-23_159-ESTS-2026_434380.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 23/12/2026 15:00 | 09/12/FNC/2026 | [Achat de matériel d'enseignement pour Amphis de l'Ecole.](2026-12-23_09-12-FNC-2026_434276.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
+| 23/12/2026 16:00 | 19/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-23_19-2026-CFPALHOCEIMA_434387.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
+| 23/12/2026 16:00 | 42/2026/INRH/CRDAKHLA | [Achat de téléviseurs Smart TV au profit du Centre Régional de l’INRH à Dakhla.](2026-12-23_42-2026-INRH-CRDAKHLA_434370.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
 | 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | AvisN81/2026 | [Installation d’un mur d’image à l’Annexe de Taourirt](2026-12-24_AvisN81-2026_434232.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |
+| 25/12/2026 09:00 | 28/2026 | [Acquisition de caméras de vidéosurveillance au profit de la Direction Régionale et des Directions Provinciales de l’Entr](2026-12-25_28-2026_434347.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (160)
+## Clôturés (163)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 18:00 | 015/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-21_015-2026_433699.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
+| 21/12/2026 18:00 | 22/2026 | [Acquisition et installation de matériel divers au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_22-2026_433844.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
+| 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
 | 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
@@ -122,6 +129,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | BC81/ESTBM/26 | [Fourniture et installation d’un système de video surveillance au compte d'ESTBM](2026-12-14_BC81-ESTBM-26_427442.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 10:30 | 19/2026/INDH | [Acquisition d'un appareil photo numérique destiné au fonctionnement des services de l'Action Sociale "Province d'Ifrane"](2026-12-14_19-2026-INDH_429181.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
 | 14/12/2026 10:20 | 52/2026/PB/DFM/INDH | [Equipement des bibliothèques et des salles d’activités parascolaires en matériel de projection.](2026-12-14_52-2026-PB-DFM-INDH_427231.md) | GOUVERNEUR DE BOULMANE | MAROC, BOULEMANE |
-| 14/12/2026 10:00 | 32/FLSHT/2026 | [Fourniture et pose d’un vidéoprojecteur dans les amphithéâtres de la FLSHT](2026-12-14_32-FLSHT-2026_427009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
-| 14/12/2026 10:00 | 42/2026/KH | [Installation du Système audio visuel de la Salle de Réunion de la Direction Provinciale de l'Equipement du Transport de ](2026-12-14_42-2026-KH_426921.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
-| 14/12/2026 10:00 | 86/2026/AREF-BK | [Achat de Caméras et HUB d’écran au profit de l’AREF région Béni Mellal-Khenifra.](2026-12-14_86-2026-AREF-BK_425755.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 24/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-23_24-2026_434088.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
 | 23/12/2026 12:00 | 77/2026 | [ACHAT DES PRODUITS CHIMIQUES POUR L'AUTOMATE D'HEMATOLOGIE CELLTAC G INSTALLE A HR MOULAY ALI CHERIF](2026-12-23_77-2026_434017.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 12:00 | FSBM_BC_138/26 | [Achat de produits chimiques pour le département de chimie de la FSBM](2026-12-23_FSBM_BC_138-26_433989.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 16:30 | 45/2026 | [Achat de produits insecticides.](2026-12-23_45-2026_434248.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
+| 24/12/2026 21:00 | 20/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-24_20-FNC-2026-FSAO_434481.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 
 ## Clôturés (92)
 

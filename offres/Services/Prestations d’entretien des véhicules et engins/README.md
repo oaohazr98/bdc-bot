@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 12:30 | CFIA12/2026 | [Entretien et réparation du matériel : (MOTO HYOSUNG GA 125 CRUISE II) destinés à la formation à l’institut spécialisé da](2026-12-23_CFIA12-2026_433474.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 24/12/2026 09:00 | 28/2026INC | [Prestation d’entretien et réparation de matériel de transport de l’Institut National du Cheval Prince Héritier Moulay El](2026-12-24_28-2026INC_434461.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL INSTITUT NATIONAL DU CHEVAL PRINCE HERITIER MOULAY ELHASSAN DAR SALAM RABAT | RABAT |
 
 ## Clôturés (25)
 

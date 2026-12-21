@@ -2,23 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 21/12/2026 19:00 | 83/2026 | [FOURNITURE DE PRODUITS DE RÉCEPTION POUR LA COMMUNE ISSAFEN.](2026-12-21_83-2026_433858.md) | Commune territorial ISSAFEN | TATA |
 | 22/12/2026 09:00 | BC54/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-22_BC54-2026-91100_433444.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 22/12/2026 10:00 | 18MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation (Produits alimentaires à usage humain : Viande](2026-12-22_18MO-2026_433030.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 26/2026 | [Acquisition d’équipement d de maison de médecin d’Aghbalou n’Kerdous Errachidia .](2026-12-22_26-2026_433723.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
 | 23/12/2026 10:00 | 102/2026 | [Achat de Capsules de café et d'Eau minérale ( Constitution obligatoire d’une caution de 500,00 DH au nom de l’EST de Mek](2026-12-23_102-2026_433029.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 23/12/2026 12:00 | 53/2026 | [Achat de produits alimentaires pour diverses réceptions organisées.](2026-12-23_53-2026_434010.md) | COMMUNE DE RISLANE | BERKANE |
+| 23/12/2026 12:00 | 147/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-23_147-2026_433970.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
 | 23/12/2026 12:30 | 10MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-23_10MOPLLOUDAYA-BF-2026_434075.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 23/12/2026 14:00 | 05/2026/CFPSafi | [Achat de matière d'œuvre « produits alimentaires à usage humain » (EPICERIE) Pour l’ISTHT Safi relevant du Complexe de f](2026-12-23_05-2026-CFPSafi_434158.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
+| 23/12/2026 16:30 | 352/2026 | [Fourniture de consommables pour la FMPDF](2026-12-23_352-2026_434500.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 24/12/2026 10:00 | CFPKhenifra-34/2026 | [Acquisition des produits alimentaires pour usage humain pour l’internat ISTA 2 KHENIFRA du Complexe de Formation Profess](2026-12-24_CFPKhenifra-34-2026_433774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 
-## Clôturés (83)
+## Clôturés (85)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 19:00 | 83/2026 | [FOURNITURE DE PRODUITS DE RÉCEPTION POUR LA COMMUNE ISSAFEN.](2026-12-21_83-2026_433858.md) | Commune territorial ISSAFEN | TATA |
+| 21/12/2026 16:00 | 92/2026 | [Achat de produits alimentaires](2026-12-21_92-2026_432456.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 21/12/2026 15:00 | 20/2026 | [Achats de produits alimentaires au profit du Centre Régional d’Investissement de la Région de Tanger – Tétouan – Al Hoce](2026-12-21_20-2026_433433.md) | CENTRE REGIONAL D'INVESTISSEMENT - TANGER- TETOUAN – AL-HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 12:00 | 59/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-21_59-2026_431957.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 21/12/2026 11:00 | BC53/2026/91100 | [Achat des produits alimentaires pour les réceptions de la Direction Régionale CNSS Rabat Salé.](2026-12-21_BC53-2026-91100_432650.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |

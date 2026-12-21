@@ -2,13 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 23/12/2026 12:00 | 30/LQIT/2026 | [Achats de matières et fournitures d'hygiène et de Santé du Lycée Qualifiant Ibn Taymia de Marrakech .](2026-12-23_30-LQIT-2026_433960.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
+| 23/12/2026 12:00 | 03/2026 | [Acquisition de médicaments pour les établissements sanitaires relevant du district sanitaire de Sidi Bennour](2026-12-23_03-2026_434019.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:04 | 112/2026 | [Achat de médicaments.](2026-12-23_112-2026_434151.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
+| 24/12/2026 10:00 | 62/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-24_62-2026_434298.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 
 ## Clôturés (85)
 

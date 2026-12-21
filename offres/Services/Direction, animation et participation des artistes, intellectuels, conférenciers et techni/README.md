@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 23/12/2026 15:10 | 39/2026 | [Frais d’animation artistiques et culturelles pour couverture des activités des nuits de Ramadan du 01/03/2027 au 06/03/2](2026-12-23_39-2026_434222.md) | Commune urbaine de BERKANE | BERKANE |
 
 ## Clôturés (3)
 

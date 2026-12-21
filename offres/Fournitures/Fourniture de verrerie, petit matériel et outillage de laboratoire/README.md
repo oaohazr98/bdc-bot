@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,9 +15,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 79/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_79-FSR-2026_433417.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 22/12/2026 16:00 | 75/2026/TDL | [Achat de petits outillages et de consommables de laboratoire.](2026-12-22_75-2026-TDL_433908.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 23/12/2026 12:00 | 155/ESTS/2026 | [ACHAT DE PETIT MATERIEL DE LABORATOIRE FICHE TECHNIQUE CACHETEE ET SIGNEE AVEC PHOTO DE L'ARTICLE](2026-12-23_155-ESTS-2026_434078.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 23/12/2026 12:00 | FSBM_BC_137/26 | [Achat de petit matériel et outillage pour le département de chimie de la FSBM](2026-12-23_FSBM_BC_137-26_433983.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 12:00 | 113/FSTE-2026 | [Achats de petit outillage et petit équipement dans le cadre de Master TA SIDI](2026-12-23_113-FSTE-2026_433900.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 23/12/2026 12:20 | 105/12/FNC/2026 | [Achat de Petit Outillage](2026-12-23_105-12-FNC-2026_434136.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 23/12/2026 12:30 | 7/1/FNC/2026 | [Achat de fournitures pour les travaux de terrain et de laboratoire 2GBEI](2026-12-23_7-1-FNC-2026_434152.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 13:10 | 157/ESTS/2026 | [FOURNITURE DE PETIT MATERIEL ET OUTILLAGE DE LABORATOIRES](2026-12-23_157-ESTS-2026_434243.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 23/12/2026 13:30 | 115/FSTE-2026 | [Achat de Petit outillage destiné au Département Sciences de l’Ingénieur de la Faculté des Sciences et Techniques d’Errac](2026-12-23_115-FSTE-2026_434252.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 24/12/2026 10:00 | 162/2026/FSO | [Achat de petit outillage et petit équipement pour la Faculté des Sciences d’Oujda.](2026-12-24_162-2026-FSO_434102.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 21:00 | 21/FNC/2026/FSAO | [ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE](2026-12-24_21-FNC-2026-FSAO_434490.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 
 ## Clôturés (88)
 

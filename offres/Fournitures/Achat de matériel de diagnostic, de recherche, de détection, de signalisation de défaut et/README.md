@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 09:30 | 104/2026/CRRATNG | [Acquisition de matériel scientifique pour projet PRIMA](2026-12-22_104-2026-CRRATNG_432970.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 10:00 | 37/ESTE/2026 | [Achat de détecteurs de métaux](2026-12-22_37-ESTE-2026_433878.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 16:00 | 68/2026/FSTBM | [Achat d'une Automate (complément pour goniomètre : l'appareil de mesure des angles de contact) pour le Laboratoire LGIIS](2026-12-22_68-2026-FSTBM_432869.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 23/12/2026 13:15 | 94/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-23_94-2026_434233.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 23/12/2026 15:20 | 21/12/HB/2026 | [Achat de Matériel scientifique](2026-12-23_21-12-HB-2026_434406.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 10:00 | AV-50-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-50-ESTS-2026_433374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:00 | AV-49-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-49-ESTS-2026_433356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 

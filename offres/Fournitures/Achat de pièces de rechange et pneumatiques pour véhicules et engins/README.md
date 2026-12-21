@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 58/2026 | [ACHAT DES PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES DE SERVICE ( NISSAN QUASHQAI J199305 )](2026-12-22_58-2026_433479.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 22/12/2026 12:00 | 24/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-22_24-2026_433880.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
 | 23/12/2026 10:00 | 20/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULES ET ENGINS](2026-12-23_20-2026_433017.md) | Commune rurale de CHTOUKA | EL JADIDA |
+| 23/12/2026 16:20 | 02-26-BF-MO-AUTO-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-23_02-26-BF-MO-AUTO-CMC_434381.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 24/12/2026 09:30 | 33/2026 | [Achat des pneus pour les véhicules de service de la commune](2026-12-24_33-2026_434357.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 
 ## Clôturés (35)
 

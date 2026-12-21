@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 09:00 | 50-2026 | [Réparation de l’automate de diagnostic pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_50-2026_433404.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 23/12/2026 15:00 | 22/2026 | [Entretien, étalonnage et vérification de matériels techniques pour certificats d’homologations des ponts bascules de la ](2026-12-23_22-2026_434290.md) | CENTRALE D'ACHAT ET DEVELOPPEMENT DE LA REGION MINIERE DU TAFILALET ET DE FIGUIG | FIGUIG, ERRACHIDIA |
 
 ## Clôturés (7)
 

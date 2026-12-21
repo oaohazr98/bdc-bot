@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 23/12/2026 12:30 | 11/1/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-23_11-1-FNC-2026_434174.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 13:00 | 156/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRES ET ENSEIGNEMENT](2026-12-23_156-ESTS-2026_434097.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 23/12/2026 15:00 | 170FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-23_170FCT-FSAC-2026_434344.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 15:00 | 234/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-23_234-2026_434263.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 24/12/2026 09:00 | 363FSTM/2026 | [Achat de matières premières](2026-12-24_363FSTM-2026_434454.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 24/12/2026 09:00 | 362FSTM/2026 | ❌ [Achat de matières premières](2026-12-24_362FSTM-2026_434445.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 24/12/2026 11:00 | 91/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_91-FSR-2026_434331.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 11:00 | 89/FSR/2026 | [Achat de matières premières dans le cadre du projet prima valonstones pour les besoins de la Faculté des Sciences 4 Aven](2026-12-24_89-FSR-2026_433506.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
 ## Clôturés (44)
 

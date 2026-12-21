@@ -2,10 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:00 | 06/2026 | [Recharge des extincteurs du HP Sidi Bennour, HP Zemamra et les centres de santés relevant du district sanitaire de Sidi ](2026-12-23_06-2026_434116.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 24/12/2026 10:00 | 52/2026CMC | [Recharge et entretien des extincteurs au profit de la CMC Casablanca](2026-12-24_52-2026CMC_434131.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 24/12/2026 13:00 | 13/2026/AUESS | [Remise en état et recharge des extincteurs.](2026-12-24_13-2026-AUESS_433847.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
 ## Clôturés (28)

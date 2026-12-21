@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 19/2026 | [achat de projecteurs led au profit des douars de la commune.](2026-12-22_19-2026_433257.md) | Commune M'NABHA | MARRAKECH |
 | 23/12/2026 12:00 | 11/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-23_11-2026_432921.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 23/12/2026 12:00 | 50/2026 | [FOURNITURE DES COFFRETS D'ECLAIRAGE PUBLIC AU PROFIT DE LA COMMUNE MOGRANE - PROVINCE DE KENITRA](2026-12-23_50-2026_434133.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
+| 23/12/2026 14:00 | 23/2026/C.S | [Achat de matériel d'éclairage public pour le compte de la Commune Selouane](2026-12-23_23-2026-C-S_434034.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
+| 23/12/2026 16:00 | 14/BC/2026 | [Achat du petit matériel électrique pour la commune de Tancherfi, Caidat Mestegmeur, Cercle El Aioun, Province de Taourir](2026-12-23_14-BC-2026_434378.md) | Commune rurale de TANCHERFI | TAOURIRT |
+| 23/12/2026 16:30 | 50/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-23_50-2026_434472.md) | Commune MESKALA | ESSAOUIRA |
+| 24/12/2026 10:00 | 37.2026 | [Achat de matériel d'entretien d'éclairage public.](2026-12-24_37-2026_434342.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 29/2026 | [Achat de matériels d'éclairage public au profit de la commune AGAFAY préfecture de Marrakech.](2026-12-24_29-2026_434134.md) | Commune AGAFAY | MARRAKECH |
 
 ## Clôturés (104)
 

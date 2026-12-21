@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 13/2026 | [ACHAT D’HABILLEMENT](2026-12-23_13-2026_434057.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES LA PRESERVATION DE L'HYGIENE OUEZZANE | MAROC, OUEZZANE |
 | 23/12/2026 12:00 | 20/2026 | [FOURNITURE D’HABILLEMENT DES AGENTS](2026-12-23_20-2026_434046.md) | Commune rurale de S. AHMED LAAROUSSI | ES-SEMARA |
 | 23/12/2026 12:00 | 94/2026 | [L'achat de vêtements et d'équipements d'habillement pour la lutte antivectorielle](2026-12-23_94-2026_434037.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 24/12/2026 11:00 | 14/2026 | [HABILLEMENT DES AGENTS DROIT](2026-12-24_14-2026_434080.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
 
 ## Clôturés (117)
 

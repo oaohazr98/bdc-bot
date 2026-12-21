@@ -2,11 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 11:00 | 31/2026 | [Conception, Fourniture et pose d’enseigne lumineuse extérieur en Alucobond, Panneaux publicitaires Forex et Plexiglas, e](2026-12-22_31-2026_433050.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
+| 23/12/2026 15:00 | 19/2026 | [fourniture et pose des plaques de signalisation verticales à Ia Commune Haddada](2026-12-23_19-2026_434310.md) | Collectivité territoriale de HADDADA | KENITRA |
+| 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 
 ## Clôturés (14)
 

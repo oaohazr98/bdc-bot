@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 17:15 | 15/2026/CBS | [Achat de produits de nettoyage et d'entretien](2026-12-21_15-2026-CBS_433829.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 22/12/2026 10:00 | 33/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-22_33-2026_432571.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 22/12/2026 11:00 | 61/2026 | [Achat de matières et fournitures d’hygiène et de santé pour les lycées qualifiant relevant de la direction provinciale d](2026-12-22_61-2026_433322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 22/12/2026 11:30 | 46/EXP/2026 | [ACHAT DE MATIÈRES ET FOURNITURES DE NETTOYAGE, D’HYGIÈNE ET DE SANTÉ POUR LES INTERNATS DES COLLEGES RELEVANT DE LA DIRE](2026-12-22_46-EXP-2026_433756.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
@@ -18,14 +17,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 50/2026/BC/ORTAF | [Fourniture des produits d’hygiène 2ème Partie.](2026-12-23_50-2026-BC-ORTAF_433074.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 23/12/2026 12:00 | 20/DSHH/2026/GST-CS | [ACHAT DE PRODUITS D'HYGIENE ET DE SANTE A L HOPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-23_20-DSHH-2026-GST-CS_434069.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 23/12/2026 12:00 | 27/LQIT/2026 | [Achat de produits d'hygiène et de désinfection du Lycée Qualifiant Ibn Taymia de Marrakech](2026-12-23_27-LQIT-2026_433957.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
+| 23/12/2026 12:00 | 22/2026/C.S | [Achat de fourniture et produits d'entretien et de nettoyage (Produits désinfectants) pour le compte de la Commune Seloua](2026-12-23_22-2026-C-S_433993.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
+| 23/12/2026 12:30 | 16/2026 | [ACHAT DES BAC ROULANT PLASTIQUES POUR LES BESOINS DE LA COMMUNE](2026-12-23_16-2026_433945.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 23/12/2026 14:00 | 96-BC-ENSA-2026 | [Achat de des produits de nettoyage pour l’ENSA de Berrechid](2026-12-23_96-BC-ENSA-2026_434150.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 23/12/2026 15:00 | 29/EXP/2026 | [Achat de fournitures d’entretien et de désinfection au profit des établissements scolaires relevant de la Direction Prov](2026-12-23_29-EXP-2026_433964.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 23/12/2026 15:00 | 34CUAR2026 | [Achat de produit d’hygiène (Eau de Javel) pour la cité universitaire Agdal](2026-12-23_34CUAR2026_434362.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
+| 24/12/2026 12:00 | BC15-2026 | [ACHAT DE PRODUITS D’ENTRETIEN MENAGER.](2026-12-24_BC15-2026_434253.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
+| 24/12/2026 12:00 | HER/32/2026 | [ACHAT DE PRODUIT ANTISIPTIQUE](2026-12-24_HER-32-2026_434173.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 
-## Clôturés (218)
+## Clôturés (219)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 17:15 | 15/2026/CBS | [Achat de produits de nettoyage et d'entretien](2026-12-21_15-2026-CBS_433829.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 21/12/2026 14:30 | BCN37/DR-FES/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage destinés à la Direction Régionale de l’Entraide National](2026-12-21_BCN37-DR-FES-2026_428409.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 21/12/2026 12:00 | 13/2026/CM | [Achat de produits de nettoyage](2026-12-21_13-2026-CM_431912.md) | COMMUNE M'HAYA | MEKNES |
 | 21/12/2026 12:00 | 19/BC/2026 | [Achat de produits de nettoyages au profit du Conseil Provincial d'Al Hoceima](2026-12-21_19-BC-2026_432890.md) | Province de AL HOCEIMA | AL HOCEIMA |
@@ -125,4 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 08/DR-BENIMELLAL/2026 | [Achat des produits d'entretien destinés à la Direction Régionale de l'Entraide Nationale de la Région de Béni Mellal-Khé](2026-12-15_08-DR-BENIMELLAL-2026_428731.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
 | 15/12/2026 11:00 | 17/2026/DRANEF-SM/SAF | [Achat de produits d’entretien, et de nettoyage au profit de la Direction Régionale de l’Agence Nationale des Eaux et For](2026-12-15_17-2026-DRANEF-SM-SAF_429125.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 15/12/2026 10:30 | 52/2026/EXP | [ACHATS DE MATIERES ET FOURNITURES D'HYGIENE ET DE SANTE DESTINEES AUX ETABLISSEMENTS DE L’ENSEIGNEMENT QUALIFIANT RELEVA](2026-12-15_52-2026-EXP_426984.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
-| 15/12/2026 10:00 | 30/2026 | [Achat de produits d’entretien ménagers de la commune de Ben Khlil](2026-12-15_30-2026_425696.md) | Commune rurale de BEN KHLIL | TAN-TAN |

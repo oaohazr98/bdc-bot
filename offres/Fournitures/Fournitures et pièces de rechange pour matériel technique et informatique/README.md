@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,8 +25,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | FSBM_BC_140/26 | [Achat de fournitures informatiques pour le département de géologie de la FSBM](2026-12-23_FSBM_BC_140-26_434053.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 23/12/2026 12:00 | 112/FSTE-2026 | [Achat de Fournitures Informatiques dans le cadre du Master TA SIDI](2026-12-23_112-FSTE-2026_433898.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 23/12/2026 12:00 | 83/ENSATE/2026 | [Achat de fournitures informatiques pour l'administration de l'ENSA de Tétouan](2026-12-23_83-ENSATE-2026_432626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 23/12/2026 12:00 | 134/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique .](2026-12-23_134-2026_434125.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 12:20 | 197/FSK/2026 | [Achat de Fournitures informatiques pour le département de Géologie (Pr. Mohamed Benammi)](2026-12-23_197-FSK-2026_434153.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 23/12/2026 12:30 | 8/1/FNC/2026 | [Achat de fournitures Informatiques pour le laboratoire 2GBEI](2026-12-23_8-1-FNC-2026_434186.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 15:30 | 062/2026 | [Achat de fournitures informatiques au profit Master spécialisés de la faculté des lettres et des sciences humaines Ain C](2026-12-23_062-2026_434410.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 24/12/2026 10:00 | 6/12/FNC/2026 | [Achat de fournitures informatiques au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-24_6-12-FNC-2026_434499.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
 | 24/12/2026 10:30 | 07/2026/AUESS | [Achat de Fournitures pour matériel technique et informatique.](2026-12-24_07-2026-AUESS_433823.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
+| 24/12/2026 11:00 | 104/2026 | [Achat de fournitures pour le matériel informatique au profit du Centre Hospitalo-Universitaire Mohammed VI d’Oujda](2026-12-24_104-2026_434339.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 56/2026 | [Achat de la matière d’œuvre - accessoire informatique pour complexe de formation Social Oujda.](2026-12-24_56-2026_433410.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 24/12/2026 20:00 | 22/FNC/2026/FSAO | [ACHAT DE LA FOURNITURE POUR MATERIEL INFORMATIQUE POUR BESOIN DE LA FACULTE.](2026-12-24_22-FNC-2026-FSAO_434496.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 
 ## Clôturés (270)
 

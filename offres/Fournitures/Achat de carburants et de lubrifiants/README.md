@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 16:00 | 21/2026 | [Achat du carburant pour les petits matériels du service des espaces verts et du BCH de la commune de Bouznika .](2026-12-21_21-2026_433443.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
 | 22/12/2026 08:30 | 39/2026 | [Achat de carburants et lubrifiants](2026-12-22_39-2026_433686.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 22/12/2026 10:30 | 09/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-22_09-2026_433455.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
 | 22/12/2026 11:00 | 33/2026 | [Achat de carburants](2026-12-22_33-2026_433695.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
@@ -15,17 +14,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:00 | 69/26 | [ACHAT DE CARBURANT -GASOIL- POUR LA COMMUNE DE BOUANANE](2026-12-22_69-26_433656.md) | Commune rurale de BOUANANE | FIGUIG |
 | 22/12/2026 16:30 | 41/2026 | [ACHAT DE CARBURANT POUR LES BESOINS DE LA COMMUNE D'IMSOUANE](2026-12-22_41-2026_433913.md) | Commune de IMSOUANE | AGADIR IDA OU TANANE |
 | 23/12/2026 09:00 | 24/2026 | [ACHAT CARBURANTS ET LUBRIFIANTS](2026-12-23_24-2026_433949.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
+| 23/12/2026 10:00 | 09/2026 | [Achat de carburant et lubrifiant au profit de la commune de TALSINT](2026-12-23_09-2026_433854.md) | Commune rurale de TALSINT | FIGUIG |
 | 23/12/2026 11:00 | 10/2026 | [ACHAT DE CARBURANT](2026-12-23_10-2026_432917.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 23/12/2026 12:00 | 10/2026 | [Achat de carburant](2026-12-23_10-2026_434052.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
 | 23/12/2026 12:00 | 23/2026 | [Achat de carburant pour les véhicules relevant le parc de la commune dont consommation moteur du gazoil.](2026-12-23_23-2026_434026.md) | Commune SIDI MANSOUR | REHAMNA |
+| 23/12/2026 13:30 | 20/bp/2026 | [Achat de carburant](2026-12-23_20-bp-2026_434254.md) | PROVINCE DE MIDELT | MIDELT |
 | 23/12/2026 14:00 | 33/2026/BC/CTN | [ACHAT DE CARBURANT.](2026-12-23_33-2026-BC-CTN_433994.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
+| 23/12/2026 14:30 | 11392/sar | [ACHAT DE GASOIL DESTINE AU FONCTIONNEMENT DES GROUPES ÉLECTROGÈNES AU SIÈGE DE LA SÛRETÉ RÉGIONALE DE TAZA,GMMO4/4 TAZA ](2026-12-23_11392-sar_434312.md) | CHEF DE LA SURETE REGIONALE TAZA | TAZA |
+| 24/12/2026 10:00 | 35/2026/BP/PFG | [Achat de carburant au profit du Conseil Provincial de Figuig](2026-12-24_35-2026-BP-PFG_434317.md) | Province de FIGUIG | MAROC, FIGUIG |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 
-## Clôturés (71)
+## Clôturés (72)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 16:00 | 21/2026 | [Achat du carburant pour les petits matériels du service des espaces verts et du BCH de la commune de Bouznika .](2026-12-21_21-2026_433443.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
 | 21/12/2026 15:00 | 16/2026 | [ACHAT DE CARBURANT](2026-12-21_16-2026_433788.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 21/12/2026 12:30 | 07/2026 | [ACHAT DE CARBURANT ET LUBRIFIANT AU PROFIT GROUPEMENT C.T AL WAHA](2026-12-21_07-2026_433181.md) | GROUPEMENTS DES COLLECTIVITES TERRITORIALES AL WAHA | TINGHIR |
 | 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |

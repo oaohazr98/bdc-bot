@@ -2,14 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 09:00 | 77/2026 | [Achat de papeterie au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_77-2026_433460.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 23/12/2026 12:05 | 23/SBC/2026 | [Achat des imprimés au profit de la commune de Taza.](2026-12-23_23-SBC-2026_434041.md) | Commune urbaine de TAZA | TAZA |
+| 23/12/2026 13:00 | 46/2026/OUEZZANE | [Achat de fourniture de bureau.](2026-12-23_46-2026-OUEZZANE_434193.md) | Commune urbaine de OUEZZANE | OUEZZANE |
+| 23/12/2026 14:00 | 95/2026 | [L'achat des imprimées](2026-12-23_95-2026_434216.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 23/12/2026 14:30 | 86-2026-BF | [Prestation d’achat de papeterie pour le corps administratif.](2026-12-23_86-2026-BF_434336.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 23/12/2026 14:45 | 12/12/FNC/2026 | [Achat de rames de papier pour le compte de la Présidence de l’Université Ibn Zohr.](2026-12-23_12-12-FNC-2026_434297.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
+| 23/12/2026 16:30 | 21/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-23_21-FSJPKS-2026_434448.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 24/12/2026 10:00 | 22/2026 | [ACHAT DES PAPETERIES ET IMPRIMES](2026-12-24_22-2026_434142.md) | Commune EDDACHRA | EL KELAA DES SRAGHNA |
+| 24/12/2026 10:00 | HER/33/2026 | [ACHAT DES IMPRIMES TECHNIQUES](2026-12-24_HER-33-2026_434168.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 24/12/2026 11:00 | HMAS/8/2026 | [achat des imprimés](2026-12-24_HMAS-8-2026_433313.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 

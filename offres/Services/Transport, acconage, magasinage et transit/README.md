@@ -6,16 +6,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 16:30 | 46/BC/2026 | [Transport, Charge et décharge des Kits pédagogiques et livrets, des fournitures scolaires, des divers dépôts au profit d](2026-12-21_46-BC-2026_433822.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 22/12/2026 10:00 | 59/2026 | [TRANSPORT DE FOURNITURES, MOBILIERS ET MATERIELS POUR LES ECOLES PRIMAIRES ET LES LYCEES COLLEGIAUX RELEVANT DE LA DIREC](2026-12-22_59-2026_433198.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 22/12/2026 10:30 | 60/2026 | [TRANSPORT DE FOURNITURES, MOBILIERS ET MATERIELS POUR LES LES LYCEES QUALIFIANT RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-22_60-2026_433213.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 23/12/2026 12:00 | 258/2026 | [Achat de billet d’avion dans le cadre de la journée de cadrage scientifique et culturelle du Musée la Kasbah d’Aghnaj à ](2026-12-23_258-2026_433502.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 23/12/2026 12:30 | 50/2026/DRDOE | [Transport du mobilier de bureau pour la Direction Régionale Dakhla Oued Eddahab.](2026-12-23_50-2026-DRDOE_433972.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
+| 24/12/2026 11:00 | 18/2026 | [LOCATION DE CAMION FRIGORIFIQUE DE TRANSPORT DE VIANDE Y/C CHAUFFEUR, GASOIL ET ENTRETIEN DU CAMION.](2026-12-24_18-2026_434456.md) | Commune urbaine de KHOURIBGA | KHOURIBGA |
 
-## Clôturés (32)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 16:30 | 46/BC/2026 | [Transport, Charge et décharge des Kits pédagogiques et livrets, des fournitures scolaires, des divers dépôts au profit d](2026-12-21_46-BC-2026_433822.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 21/12/2026 12:30 | 68/ONSSA/DR-RSK/2026 | [Ramassage des prélèvements et des échantillons effectués par les services d’inspection relevant de la Direction Régional](2026-12-21_68-ONSSA-DR-RSK-2026_433629.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 21/12/2026 09:30 | 54/2026/CRRAM | [Achat de billet d’avion (ClimGenOlive)](2026-12-21_54-2026-CRRAM_430914.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 | 21/12/2026 09:00 | 29/2026 | [Achat de Billet d'avion Aller-Retour TANGER-BERLIN-TANGER.](2026-12-21_29-2026_431201.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | LARACHE |

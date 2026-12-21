@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 17:25 | 16/2026/CBS | [Achat de sacs de ciment CPJ 45](2026-12-21_16-2026-CBS_433835.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
-| 21/12/2026 17:30 | 17/2026/CBS | [Fourniture de brique rouge de 6 trous](2026-12-21_17-2026-CBS_433838.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 23/12/2026 12:00 | 25/2026 | [Achat de peintures](2026-12-23_25-2026_433981.md) | Commune EL GOURAANI | SAFI |
 | 23/12/2026 12:00 | 38/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIN TAOUJDATE NB: Les concurents doivent deposer les fiches techniques et le c](2026-12-23_38-2026_433894.md) | Commune urbaine de AIN TAOUJDATE | EL-HAJEB |
@@ -15,12 +13,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:15 | 26BC2026 | [Achat de ciment](2026-12-23_26BC2026_434162.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 23/12/2026 12:30 | 46/2026/CAM | [Achat de produits bruts des carrières pour les besoins des services communaux à la commune Ait Melloul.](2026-12-23_46-2026-CAM_434177.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 23/12/2026 12:30 | 26/2026 | [Achat de ciment trottoirs et carreaux](2026-12-23_26-2026_433986.md) | Commune EL GOURAANI | SAFI |
+| 23/12/2026 14:15 | 38/2026 | [ACHAT DE PEINTURE.](2026-12-23_38-2026_434326.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
 | 23/12/2026 15:00 | 85/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-23_85-2026-CT_434140.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
+| 23/12/2026 16:00 | 49/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-23_49-2026_434436.md) | Commune MESKALA | ESSAOUIRA |
 
-## Clôturés (157)
+## Clôturés (159)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 17:30 | 17/2026/CBS | [Fourniture de brique rouge de 6 trous](2026-12-21_17-2026-CBS_433838.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
+| 21/12/2026 17:25 | 16/2026/CBS | [Achat de sacs de ciment CPJ 45](2026-12-21_16-2026-CBS_433835.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 21/12/2026 13:00 | 13/2026 | [ACHAT DE PEINTURE POUR LES BESOINS DE LA COMMUNE](2026-12-21_13-2026_433227.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 21/12/2026 12:00 | 45/2026/CAM | [achat de peinture pour les besoins du bureau de la maintenance relevant de la commune Ait Melloul](2026-12-21_45-2026-CAM_432766.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 90/2026CUZ | [ACHAT DE CIMENT TROTTOIRES ET CARREAUX.](2026-12-21_90-2026CUZ_433052.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
@@ -119,5 +121,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:10 | 27/2026 | [Achat de ciment pour la commune d’Ifrane.](2026-12-14_27-2026_426306.md) | Commune urbaine de IFRANE | IFRANE |
 | 14/12/2026 12:00 | 15/2026 | [Achat de produits de ferronneries, regards et buses](2026-12-14_15-2026_427182.md) | Commune SEFSAF | SIDI KACEM |
 | 14/12/2026 12:00 | 26/2026 | [Achat de produits bruts des carrières pour la commune d’Ifrane.](2026-12-14_26-2026_426299.md) | Commune urbaine de IFRANE | IFRANE |
-| 14/12/2026 12:00 | 45/2026 | [Achat de matériaux de construction](2026-12-14_45-2026_429296.md) | Commune rurale de LAAOUINATE | JERADA |
-| 14/12/2026 11:30 | 24/2026 | [Achat de peinture pour la commune de Tainaste-province de Taza.](2026-12-14_24-2026_426911.md) | COMMUNE TAINASTE | TAZA |

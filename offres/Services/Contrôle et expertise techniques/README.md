@@ -2,13 +2,17 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 11:00 | 03RGON/2026 | [Contrôle, vérification, testes et validation des notes de calcules, plans, et travaux d'aménagement de l’Agence ANAPEC p](2026-12-22_03RGON-2026_433027.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 22/12/2026 14:30 | 34/2026 | [Suivi et contrôle des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudia,](2026-12-22_34-2026_433647.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 22/12/2026 15:00 | 47/2026/AREP-CS | [CONTROLE ET EXPERTISE TECHNIQUES DES INSTALLATIONS ET EQUIPEMENTS ELECTRIQUE AU SIEGE DE L’AGENCE REGIONALE D’EXECUTION ](2026-12-22_47-2026-AREP-CS_432818.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 23/12/2026 14:00 | 24/2026 | [Expertise technique générale du Béton de la piste Douar Fej Hanout bni ytna.](2026-12-23_24-2026_434188.md) | Commune rurale de AIN BEIDA | OUEZZANE |
+| 25/12/2026 11:00 | 51/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de construction d’un centre du jour pour personnes â](2026-12-25_51-2026_434493.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
+| 25/12/2026 12:00 | 53/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de réhabilitation et réaménagement d’un centre du jo](2026-12-25_53-2026_434441.md) | ENTRAIDE NATIONALE | BENI MELLAL |
+| 25/12/2026 13:00 | 55/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de construction d’un centre du jour pour personnes â](2026-12-25_55-2026_434462.md) | ENTRAIDE NATIONALE | LARACHE |
 
 ## Clôturés (42)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,9 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 56/26 | [Achat de fournitures informatiques](2026-12-22_56-26_433665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 23/12/2026 12:00 | 60/2026 | [Achat de fournitures informatiques, dans le cadre du PE N° 6/RS/2022.](2026-12-23_60-2026_433187.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 23/12/2026 12:00 | 50/RH/2026/EXP | [ACHAT DES LAMPES POUR VIDEOS PROJECTEURS AU PROFIT DES ETABLISSEMENTS PIONNIERS RELEVANT DE LA DIRECTION PROVINCIALE RHA](2026-12-23_50-RH-2026-EXP_434108.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 23/12/2026 15:00 | 13/2026/CFTAZA | [Achat de la matière d’œuvre et petits outillage destinés à la formation pour les filières informatiques au profit du Com](2026-12-23_13-2026-CFTAZA_434101.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAZA | TAZA |
 | 23/12/2026 15:00 | 26/2026 | [Achat de fourniture pour matériel technique et informatique de la commune de Bni Lent province de Taza.](2026-12-23_26-2026_433991.md) | COMMUNE BNI LENT | TAZA |
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
+| 24/12/2026 11:00 | 44/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-24_44-2026-CL_434449.md) | Commune urbaine de LARACHE | LARACHE |
 
 ## Clôturés (96)
 

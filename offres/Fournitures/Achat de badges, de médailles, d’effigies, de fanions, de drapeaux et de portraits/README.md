@@ -2,15 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 09:00 | 70/2026 | [Achat de drapeaux au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_70-2026_433355.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 10:00 | AVBC81/ENSC/2026 | [ACHAT DES PRIX](2026-12-22_AVBC81-ENSC-2026_433614.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 23/12/2026 11:00 | 10/2026 | [Achat de petit matériel fongible de décoration et de pavoisement.](2026-12-23_10-2026_433859.md) | Commune rurale de TALSINT | FIGUIG |
 | 23/12/2026 12:00 | 66/BA/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-23_66-BA-2026_433968.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
+| 23/12/2026 13:00 | 40/2026/cm | [Achat d'objet d'art et cadeaux](2026-12-23_40-2026-cm_431356.md) | Commune urbaine de MEHDYA | KENITRA |
 | 23/12/2026 14:00 | 41/2026 | [Fourniture de badges personnalisés avec supports pour pointeuse biométrique ZKTeco K40 ou équivalent.](2026-12-23_41-2026_433966.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
 | 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 23/12/2026 15:30 | 41/2026 | [ACHAT DES CADEAUX REMIS EN PRIX A L’OCCASION DU TOURNOI DE FOOTBALL DU MOI DE RAMADAN POUR LE COMPTE DES TERRAINS DE PRO](2026-12-23_41-2026_434235.md) | Commune urbaine de BERKANE | BERKANE |
 
 ## Clôturés (93)
 

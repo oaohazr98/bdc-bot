@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 18:00 | 47/BC/2026 | [Achat de Matériel de cuisine au profit du Centre de la deuxième chance (ENF) Relevant de de la direction provinciale de ](2026-12-21_47-BC-2026_433842.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 22/12/2026 09:00 | ENSA/BC0072/2026 | [ACHAT DE MINIBAR ET CAFETIERE AU PROFIT DE L’ECOLE NATIONALE DES SCIENCES APPLIQUEES DE KENITRA](2026-12-22_ENSA-BC0072-2026_433193.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES KENITRA | KENITRA |
 | 22/12/2026 09:00 | BC25/2026 | [ACHAT DE DRAPS POUR DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC25-2026_433803.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 22/12/2026 09:30 | 29/2026 | [Achat de linge hospitalier (draps, couvertures, taies d’oreiller et housses de matelas) au profit du District Sanitaire ](2026-12-22_29-2026_433882.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
@@ -18,13 +17,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
+| 23/12/2026 13:00 | 25/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-23_25-2026_434215.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
+| 23/12/2026 15:20 | 40/2026 | [L’Achat d’articles de sport au profit de la Commune de Berkane.](2026-12-23_40-2026_434231.md) | Commune urbaine de BERKANE | BERKANE |
 | 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
+| 23/12/2026 16:15 | 20/2026/CFPALHOCEIMA | [Acquisition de petit Outillage de cuisine pour l’internat de l'ISTHT Al-Hoceima.](2026-12-23_20-2026-CFPALHOCEIMA_434478.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
+| 24/12/2026 10:00 | 40/2026 | [Achat des Matériels sportif](2026-12-24_40-2026_434466.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 24/12/2026 10:00 | 60/2026 | [Achat d'articles de sport pour cite universitaire sais 1 Fès.](2026-12-24_60-2026_434220.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (178)
+## Clôturés (179)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 18:00 | 47/BC/2026 | [Achat de Matériel de cuisine au profit du Centre de la deuxième chance (ENF) Relevant de de la direction provinciale de ](2026-12-21_47-BC-2026_433842.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 21/12/2026 15:00 | 38/2026/OFPPT/DRBK | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de l’ISTHT Bén](2026-12-21_38-2026-OFPPT-DRBK_432455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 15:00 | OFP/DAL/DAL/SAE/N378/2026 | [l’acquisition de petits outillages de cuisine et restaurant destinés à l’internat de la Cité des Métiers et des Compéten](2026-12-21_OFP-DAL-DAL-SAE-N378-2026_433194.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | GUELMIM |
 | 21/12/2026 12:00 | 39/2026/OFPPT/DRBK | [Acquisition de petits outillages de cuisine et de restaurant au profit de l'ISTHT de Béni Mellal, lot : pâtisserie, de c](2026-12-21_39-2026-OFPPT-DRBK_432687.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
@@ -124,4 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:30 | 73/2026/BG | [ACHAT D'ARTICLES D'ELECTROMENAGER.](2026-12-14_73-2026-BG_429316.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS AL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 12:00 | 42/ESEFO/2026 | [ACHAT DE CAFETIERE POUR LES BESOINS DE L'ECOLE (SALLES DE RÉUNION - BUREAU DU DIRECTEUR & DIRECTEUR ADJOINT)](2026-12-14_42-ESEFO-2026_425646.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 14/12/2026 12:00 | 91/2026/PSSAGADIR | [Achat de couverture pour le milieu hospitalier au profit de la polyclinique CNSS Agadir.](2026-12-14_91-2026-PSSAGADIR_428138.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 28/2026 | [ACHAT DE MATERIEL DE SPORT](2026-12-14_28-2026_426916.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 16:15 | 34/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_34-2026_433561.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 22/12/2026 09:00 | 47-2026 | [Fourniture et pose de câbles du réseau local pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_47-2026_433084.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 09:30 | 35/2026/CA | [TRAVAUX D'AMENAGEMENT DU RESEAU D'ASSAINISSEMENT AU CENTRE ASSOUL, COMMUNE ASSOUL.](2026-12-22_35-2026-CA_433729.md) | Commune rurale de ASSOUL | TINGHIR |
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
@@ -16,13 +15,19 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
+| 23/12/2026 13:00 | 30/2026/CAK | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-23_30-2026-CAK_434178.md) | Commune AKARMA | REHAMNA |
+| 23/12/2026 15:00 | 36/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL](2026-12-23_36-2026_434325.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 23/12/2026 16:30 | 31/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-23_31-2026_434443.md) | Commune de LEHRI | KHENIFRA |
+| 24/12/2026 10:00 | 13-2026 | [Aménagement et entretien des ouvrages d'art sur oued Sfia Hadri1, Oued Sfia Hadri2, Issaiden et Lamkam](2026-12-24_13-2026_434483.md) | Commune rurale de SIDI LAHSEN | TAOURIRT |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 32/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-24_32-2026_434471.md) | Commune de LEHRI | KHENIFRA |
 | 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 
-## Clôturés (172)
+## Clôturés (173)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 16:15 | 34/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_34-2026_433561.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
 | 21/12/2026 14:00 | 47/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE](2026-12-21_47-2026-DRPS_433487.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 21/12/2026 14:00 | 014/2025 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-21_014-2025_433298.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
@@ -122,4 +127,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 18/2026 | [Travaux d'aménagement des Pistes sur 2630ml Relevant de la Commune Ouled Mimoun- Province Moulay Yacoub](2026-12-15_18-2026_428525.md) | Commune OULAD MIMOUN | MOULAY-YACOUB |
 | 15/12/2026 10:00 | 33/2026 | [Travaux d’aménagement de la piste avec revêtement en pavé au douar EL HAOUZIA à partir de château d'eau sur une longueur](2026-12-15_33-2026_428410.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 09:00 | 31/2026 | [FOURNITURE ET POSE RALENTISSEUR DE VITESSE DES VOIES PUBLIQUES A LA COMMUNE DE MARTIL.](2026-12-15_31-2026_428472.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 15/12/2026 08:30 | 77/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-15_77-2026_429216.md) | Commune de BOUMIA | MIDELT |

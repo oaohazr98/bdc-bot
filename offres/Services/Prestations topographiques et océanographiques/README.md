@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:30 | 36/2026 | [Études parcellaires et relevés topographiques au douar Laâyoune](2026-12-22_36-2026_433658.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
 | 23/12/2026 12:00 | 14/2026/CT | [PROJET DE MORCELLEMENT D'UN TERRAIN DE SUPERFICIE DE 4 Ha EXTRAIT D’UN TERRAIN COLLECTIF " AIT YAAKOUB " au profit de la](2026-12-23_14-2026-CT_433453.md) | Commune rurale de TANOUGHA | MAROC, BENI MELLAL |
+| 23/12/2026 13:00 | 16/2026 | [Réalisation des prestations topographiques (Étude Technique) pour le contrôle des carrières situés dans la Commune Terri](2026-12-23_16-2026_433929.md) | Commune rurale de SADDINA | TETOUAN |
+| 23/12/2026 13:30 | 63/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DE DEUX (02) SALLES DE L’ENSEIGNEMENT PRESCOLAIRE AU SEIN DES ETABLISS](2026-12-23_63-2026_434206.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
+| 23/12/2026 14:00 | 64/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DE DEUX (02) BLOCS SANITAIRES AU SEIN DES ECOLES PRIMAIRES RELEVANT DE](2026-12-23_64-2026_434234.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
+| 23/12/2026 15:00 | 43/2026/CBD | [Étude technique relative à l’installation des candélabres et du réseau de câblage électrique pour l’éclairage public au ](2026-12-23_43-2026-CBD_434329.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
+| 23/12/2026 15:30 | 31/2026 | [Élaboration d’un levé topographique et un plan parcellaire d’assiette foncière qui abrite une STEP à la commune de ‎Kaf ](2026-12-23_31-2026_434400.md) | Commune rurale de KAF EL GHAR | TAZA |
+| 24/12/2026 12:00 | 47/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE À LA COMMUNE D’ERRACHIDIA](2026-12-24_47-2026_434392.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 
 ## Clôturés (55)
 

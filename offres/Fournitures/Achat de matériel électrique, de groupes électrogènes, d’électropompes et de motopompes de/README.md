@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 09:00 | 20/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-22_20-2026-CB_433011.md) | Commune rurale de BOURD | TAZA |
 | 23/12/2026 12:00 | 05/2026 | [Achat des motopompes destiné aux éleveurs s relevant de la Région de Guelmim Oued Noun](2026-12-23_05-2026_434103.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE GUELMIM OUED NOUN | GUELMIM |
+| 23/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-23_24-2026_433944.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 
 ## Clôturés (57)
 

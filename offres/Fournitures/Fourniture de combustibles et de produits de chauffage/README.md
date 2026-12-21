@@ -2,12 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 12:00 | 119/2026/CHM6M | [Achat de fournitures de gaz propane pour les besoins du Centre de Recherche Clinique relevant du Centre Hospitalo-Univer](2026-12-22_119-2026-CHM6M_432305.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 23/12/2026 14:00 | 94/2026/DPTAOU | [Achat des bois de chauffage, au profit des différents établissements scolaires relevant de la Direction Provinciale de l](2026-12-23_94-2026-DPTAOU_434043.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
+| 23/12/2026 15:00 | 35CUAR2026 | [Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de l’Agdal Rabat.](2026-12-23_35CUAR2026_434382.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
+| 23/12/2026 16:00 | 22/BI/2026/STT | [Achat de gaz et de bouteilles de gaz au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_22-BI-2026-STT_425812.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
+| 24/12/2026 12:00 | 58/2026 | [Achat de fourniture de combustibles pour Internat IFMSAS Oujda.](2026-12-24_58-2026_434450.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 25/12/2026 11:00 | CFPKhenifra-35/2026 | [Recharge de bouteilles de gaz propane de 34 kg pour l’internat de l’ISTA 2 KHENIFRA du Complexe de Formation Professionn](2026-12-25_CFPKhenifra-35-2026_433923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 
 ## Clôturés (34)
 

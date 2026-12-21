@@ -2,12 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 11:00 | 38/2026 | [location de matériels des fêtes à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commu](2026-12-23_38-2026_432661.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 11:00 | 41/2026 | [location de matériels des fêtes à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commu](2026-12-23_41-2026_432898.md) | COMMUNE MAJJATE | MEKNES |
+| 23/12/2026 15:40 | 42/2026 | [LOCATION DES MATERIELS DES FËTES AU PROFIT DU COMMUNE DE BERKANE.](2026-12-23_42-2026_434249.md) | Commune urbaine de BERKANE | BERKANE |
+| 24/12/2026 12:00 | 28/2026 | [location d'engins pour aménagement de pistes](2026-12-24_28-2026_434279.md) | Commune AGAFAY | MARRAKECH |
 
 ## Clôturés (13)
 
