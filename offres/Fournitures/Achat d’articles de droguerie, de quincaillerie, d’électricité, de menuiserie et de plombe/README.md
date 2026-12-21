@@ -2,23 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (70)
+## ⏳ En cours (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 20/12/2026 23:45 | 94/FLSHM-MOH/2026 | [Fourniture et installation électrique](2026-12-20_94-FLSHM-MOH-2026_433735.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 21/12/2026 09:00 | 24/2026 | [Achat de la matière d’œuvre et petit outillage « Fourniture Industrielle » pour le complexe de formation professionnelle](2026-12-21_24-2026_431993.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
-| 21/12/2026 09:00 | 30/2026/CFPITR | [Acquisition de la Matière D’œuvre et Petit Outillage Pour Les filières D’électronique](2026-12-21_30-2026-CFPITR_432556.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET DE TRANSPORT ROUTIER TANGER | MAROC, TANGER-ASSILAH |
-| 21/12/2026 09:00 | 481/ENA/2026 | [Achat de fourniture électrique pour l'ENA de Meknès](2026-12-21_481-ENA-2026_431793.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 21/12/2026 09:00 | 46/2026 | [ACHAT DE BRIQUE AU PROFIT DE LA COMMUNE DE BENSLIMANE.](2026-12-21_46-2026_433314.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
-| 21/12/2026 09:00 | 48/2026 | [Achat de fournitures électriques pour l’entretien des ouvrages d’éclairage public](2026-12-21_48-2026_433079.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
-| 21/12/2026 09:00 | 69/2026 | [Achat d'articles de droguerie, de quincaillerie ,d'électricité et de plomberie sanitaire au profit de la direction provi](2026-12-21_69-2026_433160.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
-| 21/12/2026 09:00 | 48/2026 | [ACHAT DE LA MATIERE D'OEUVRE "MACONNERIE" AU PROFIT DE CFPL NADOR.](2026-12-21_48-2026_433116.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
-| 21/12/2026 09:00 | 54-2026 | [ACHAT DE FOURNITURES ÉLECTRIQUES, ARTICLES DE PLOMBERIE ET QUINCAILLERIE POUR À LA DIRECTION PROVINCIALE DE L'AREF SOUS ](2026-12-21_54-2026_432772.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
-| 21/12/2026 09:00 | 43/2026 | [ACHAT DES MUNITIONS](2026-12-21_43-2026_433002.md) | Commune territorial TISSINT | TATA |
-| 21/12/2026 09:00 | 35/2026 | [ACHAT DE CONDUITES EN POLYETHYLENE](2026-12-21_35-2026_432496.md) | Commune OULAD HASSOUNE HAMRI | REHAMNA |
-| 21/12/2026 09:10 | 11/2026 | [OBJ ET : FOUTNITURE DE PEINTURE DES TROTOIRE A LA COMMUNE DE IMI N’FAST](2026-12-21_11-2026_433709.md) | Commune de IMI-N'FAST | SIDI IFNI |
-| 21/12/2026 09:15 | 47/2026 | [ACHAT DE SUAIRE ET DE CERCUEIL AU PROFIT DE LA COMMUNE DE BENSLIMANE.](2026-12-21_47-2026_433321.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
 | 21/12/2026 09:30 | 58/2026 | [Achat de disjoncteurs](2026-12-21_58-2026_433022.md) | DIRECTEUR REGIONAL DE L'ARTISANAT - GUELMIM | GUELMIM |
 | 21/12/2026 09:30 | 57/2026 | [Achat de disjoncteurs](2026-12-21_57-2026_433019.md) | DIRECTEUR REGIONAL DE L'ARTISANAT - GUELMIM | GUELMIM |
 | 21/12/2026 10:00 | 27/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA.](2026-12-21_27-2026-CB_426269.md) | Commune Rurale de BOUCHFAA | TAZA |
@@ -77,10 +64,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 97/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-23_97-FE-2026_432461.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 24/12/2026 10:00 | 58/2026 | [Achat d'articles de droguerie, d'électricité et de plomberie sanitaire pour le compte de l’ADER-Fès.](2026-12-24_58-2026_433060.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 
-## Clôturés (354)
+## Clôturés (367)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:15 | 47/2026 | [ACHAT DE SUAIRE ET DE CERCUEIL AU PROFIT DE LA COMMUNE DE BENSLIMANE.](2026-12-21_47-2026_433321.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
+| 21/12/2026 09:10 | 11/2026 | [OBJ ET : FOUTNITURE DE PEINTURE DES TROTOIRE A LA COMMUNE DE IMI N’FAST](2026-12-21_11-2026_433709.md) | Commune de IMI-N'FAST | SIDI IFNI |
+| 21/12/2026 09:00 | 24/2026 | [Achat de la matière d’œuvre et petit outillage « Fourniture Industrielle » pour le complexe de formation professionnelle](2026-12-21_24-2026_431993.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
+| 21/12/2026 09:00 | 30/2026/CFPITR | [Acquisition de la Matière D’œuvre et Petit Outillage Pour Les filières D’électronique](2026-12-21_30-2026-CFPITR_432556.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET DE TRANSPORT ROUTIER TANGER | MAROC, TANGER-ASSILAH |
+| 21/12/2026 09:00 | 481/ENA/2026 | [Achat de fourniture électrique pour l'ENA de Meknès](2026-12-21_481-ENA-2026_431793.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 21/12/2026 09:00 | 46/2026 | [ACHAT DE BRIQUE AU PROFIT DE LA COMMUNE DE BENSLIMANE.](2026-12-21_46-2026_433314.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
+| 21/12/2026 09:00 | 48/2026 | [Achat de fournitures électriques pour l’entretien des ouvrages d’éclairage public](2026-12-21_48-2026_433079.md) | Commune rurale de S. YOUSSEF BEN AHMED | SEFROU |
+| 21/12/2026 09:00 | 69/2026 | [Achat d'articles de droguerie, de quincaillerie ,d'électricité et de plomberie sanitaire au profit de la direction provi](2026-12-21_69-2026_433160.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
+| 21/12/2026 09:00 | 48/2026 | [ACHAT DE LA MATIERE D'OEUVRE "MACONNERIE" AU PROFIT DE CFPL NADOR.](2026-12-21_48-2026_433116.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 21/12/2026 09:00 | 54-2026 | [ACHAT DE FOURNITURES ÉLECTRIQUES, ARTICLES DE PLOMBERIE ET QUINCAILLERIE POUR À LA DIRECTION PROVINCIALE DE L'AREF SOUS ](2026-12-21_54-2026_432772.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
+| 21/12/2026 09:00 | 43/2026 | [ACHAT DES MUNITIONS](2026-12-21_43-2026_433002.md) | Commune territorial TISSINT | TATA |
+| 21/12/2026 09:00 | 35/2026 | [ACHAT DE CONDUITES EN POLYETHYLENE](2026-12-21_35-2026_432496.md) | Commune OULAD HASSOUNE HAMRI | REHAMNA |
+| 20/12/2026 23:45 | 94/FLSHM-MOH/2026 | [Fourniture et installation électrique](2026-12-20_94-FLSHM-MOH-2026_433735.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 20/12/2026 17:00 | 36/2026 | [Achat de fournitures d’électricité pour le compte de la Faculté des Lettres et des Sciences Humaines Saïs Fès.](2026-12-20_36-2026_433118.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 17:00 | 02/CEA-CPC/2026 | [Achat de peinture dans le cadre de l’évènement CasaMouja](2026-12-20_02-CEA-CPC-2026_433602.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 20/12/2026 14:00 | 35/BC/CPZ/2026 | [ACHAT DE PEINTURE](2026-12-20_35-BC-CPZ-2026_433268.md) | Province de ZAGORA | ZAGORA |
@@ -168,16 +168,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 54/2026 | [Achat de peinture destine au commandement Régional de le Protection Civile de Rabat-Sale-Kenitra; (et dont les travaux s](2026-12-17_54-2026_431005.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 17/12/2026 12:00 | 16MO/2026 | [Achat de Matières d'œuvres ,petits outillages et didactiques (Produits et Outillages de Chaudronnerie et Soudure) pour L](2026-12-17_16MO-2026_430987.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | AL HAOUZ |
 | 17/12/2026 12:00 | 753/C.A.L/2026 | [achat d'articles sanitaires et de plomberie](2026-12-17_753-C-A-L-2026_430933.md) | CT AIN LOUH | IFRANE |
-| 17/12/2026 12:00 | 49/2026 | [Achat d'articles de quincaillerie](2026-12-17_49-2026_430903.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
-| 17/12/2026 12:00 | 55/DRANEF.O/2026 | [Achat de matériaux pour le compte de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de l’Oriental, dest](2026-12-17_55-DRANEF-O-2026_430779.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
-| 17/12/2026 12:00 | 126/2026/INRH/DGMN | [Acquisition de la quincaillerie pour les navires de l'INRH au titre de l’exercice 2026](2026-12-17_126-2026-INRH-DGMN_430453.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
-| 17/12/2026 12:00 | 38/Ask/2026 | [Fourniture de peinture et ses accessoires pour l'entretien et l'embellissement des espaces publics de la Commune d’Askao](2026-12-17_38-Ask-2026_431056.md) | C.T. D' ASKAOUEN | TAROUDANNT |
-| 17/12/2026 12:00 | 66/2026 | [Achat d'articles de droguerie, de quincaillerie ,d'électricité et de plomberie sanitaire au profit de la direction provi](2026-12-17_66-2026_430334.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
-| 17/12/2026 12:00 | 34/2026/CT | [Entretien réseau d'eau potable](2026-12-17_34-2026-CT_430103.md) | Commune rurale de TIFNI | MAROC |
-| 17/12/2026 11:00 | 22/2026 | [Achat de la matière d’œuvre et du petit outillage pour les filières Décors et Accessoire et PIE (Droguerie) au profit de](2026-12-17_22-2026_430101.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE OUARZAZATE | OUARZAZATE |
-| 17/12/2026 11:00 | 35/2026 | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE SABAA AIYOUN](2026-12-17_35-2026_430667.md) | Commune urbaine de SEBAA AIYOUN | MAROC, EL-HAJEB |
-| 17/12/2026 10:00 | 48/2026 | [achat et pose de polyéthylène (les travaux de pose de polyéthylène seront exécutés par la fédération des associations de](2026-12-17_48-2026_429924.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
-| 17/12/2026 10:00 | 011/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages destinées à la formation Fabrication Mécanique pour les établissements ](2026-12-17_011-2026CFPBENMSIK_430543.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
-| 17/12/2026 10:00 | 010/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages électriques destinées à la formation Génie électrique pour les établiss](2026-12-17_010-2026CFPBENMSIK_430468.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
-| 17/12/2026 10:00 | 25/2026/CB | [ACHAT DE PEINTURE POUR LE COMPTE DE LA COMMUNE DE BOUCHFAA](2026-12-17_25-2026-CB_430577.md) | Commune Rurale de BOUCHFAA | TAZA |
-| 17/12/2026 09:00 | 6/2026 | [achat de petit materiel](2026-12-17_6-2026_430634.md) | Commune SIDI AB LJALIL | ESSAOUIRA |

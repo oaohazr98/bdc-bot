@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 34/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-21_34-FMPE-2026_431937.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC |
-| 21/12/2026 09:00 | 42/2026 | [Achat de petit outillage pour le Centre Régional des Métiers de l’Éducation et de la Formation de la région Marrakech-Sa](2026-12-21_42-2026_432462.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION MARRAKECH SAFI | MARRAKECH |
-| 21/12/2026 09:00 | 20/2026 | [Achat d’outillage et petit matériel.](2026-12-21_20-2026_432331.md) | Commune HRARA | MAROC, SAFI |
-| 21/12/2026 09:00 | 357FSTM/2026 | [Achat de petits outillages](2026-12-21_357FSTM-2026_432660.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 09:30 | 711/BA/IAV/2026 | [Achat d’outillage de laboratoire dans le cadre du Projet 1675](2026-12-21_711-BA-IAV-2026_432043.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 10:00 | 84/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-21_84-2026-INRH-SIEGE-CASABLANCA_432021.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 21/12/2026 10:05 | 104/12/FNC/2026 | [Achat de Petit Outillage](2026-12-21_104-12-FNC-2026_432508.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
@@ -29,10 +25,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 79/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_79-FSR-2026_433417.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 22/12/2026 16:00 | 75/2026/TDL | [Achat de petits outillages et de consommables de laboratoire.](2026-12-22_75-2026-TDL_433908.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (74)
+## Clôturés (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 34/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-21_34-FMPE-2026_431937.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC |
+| 21/12/2026 09:00 | 42/2026 | [Achat de petit outillage pour le Centre Régional des Métiers de l’Éducation et de la Formation de la région Marrakech-Sa](2026-12-21_42-2026_432462.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION MARRAKECH SAFI | MARRAKECH |
+| 21/12/2026 09:00 | 20/2026 | [Achat d’outillage et petit matériel.](2026-12-21_20-2026_432331.md) | Commune HRARA | MAROC, SAFI |
+| 21/12/2026 09:00 | 357FSTM/2026 | [Achat de petits outillages](2026-12-21_357FSTM-2026_432660.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 20/12/2026 14:00 | BC-270-ISSS-2026 | [Achat de petit outillage pour le département SS de l’Institut Supérieur des sciences de la santé](2026-12-20_BC-270-ISSS-2026_433134.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 17:00 | 56/2026/CQA-SAT | [Fournitures de matériel technique et de laboratoire.](2026-12-19_56-2026-CQA-SAT_432292.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 16:00 | 81/2026/INRH/CRA | [Achat de petit outillage pour le LSSMM/CR/INRH/AGADIR.](2026-12-19_81-2026-INRH-CRA_432524.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |

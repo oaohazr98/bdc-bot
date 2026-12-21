@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 60/ENCG-UMI/2026 | [Achat de six tablettes destinées aux membres de l’équipe de recherche du laboratoire LAPREMI-ENCG-UMI.](2026-12-21_60-ENCG-UMI-2026_432555.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
-| 21/12/2026 09:00 | 41/2026 | [Achat de fournitures et accessoires informatiques](2026-12-21_41-2026_433716.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
 | 21/12/2026 10:00 | 76/2026 | [ACHAT DE CIRE A OS POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_76-2026_432452.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 10:00 | 77/2026 | [ACHAT DE TONER POUR IMPRIMANTE PANTUM POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_77-2026_432469.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
@@ -29,10 +27,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 
-## Clôturés (82)
+## Clôturés (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 60/ENCG-UMI/2026 | [Achat de six tablettes destinées aux membres de l’équipe de recherche du laboratoire LAPREMI-ENCG-UMI.](2026-12-21_60-ENCG-UMI-2026_432555.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
+| 21/12/2026 09:00 | 41/2026 | [Achat de fournitures et accessoires informatiques](2026-12-21_41-2026_433716.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
 | 20/12/2026 12:00 | 14/2026 | [Achat de pièce de rechange pour matériel informatique](2026-12-20_14-2026_415051.md) | Commune EL GANTOUR | YOUSSOUFIA |
 | 19/12/2026 16:00 | 79/2026/INRH/CRA | [Achat de petit outillage pour le LSSMM/CR/INRH/AGADIR.](2026-12-19_79-2026-INRH-CRA_432513.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 19/12/2026 12:00 | 35/ctb/2026 | ❌ [décision d'annulation du Bon de commande N° 32/CTB/2026](2026-12-19_35-ctb-2026_431754.md) | Commune de EL BORJ | KHENIFRA |

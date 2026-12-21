@@ -2,16 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (58)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 08:30 | 34-PLS-2026 | [Organisation d’une pause-café au profit de la Prison locale de Sefrou.](2026-12-21_34-PLS-2026_433673.md) | DIRECTEUR DE LA PRISON LOCALE DE SEFROU | SEFROU |
-| 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
-| 21/12/2026 09:00 | 39/2026 | [FRAIS DE RECEPTION ET DE RESTAURATION AU PROFIT DE LA COMMUNE DE MASSA.](2026-12-21_39-2026_431910.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
-| 21/12/2026 09:00 | 34/PMP/2026 | [Organisation d'une pause café](2026-12-21_34-PMP-2026_433532.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
-| 21/12/2026 09:00 | 1/2026 | [Frais de restauration des invités du groupement des collectivités territoriales Assa-Zag à l’occasion des fêtes et cérém](2026-12-21_1-2026_433139.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES ASSA ZAG | ASSA-ZAG |
-| 21/12/2026 09:00 | 70/2026 | [Organisation de déjeuner de travail au profit du personnel destiné aux différents établissements relevant du District Sa](2026-12-21_70-2026_433469.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 21/12/2026 10:00 | 64-2026-CNSSDRO | [Organisation d’un déjeuner de travail et d’une pause-café au profit des participants au comité de la Direction Régionale](2026-12-21_64-2026-CNSSDRO_431789.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 21/12/2026 10:00 | 88/MR/2026 | [Service de restauration en matière de pause café améliorée au profit des bénéficiaires et des participants aux diverses ](2026-12-21_88-MR-2026_432326.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 | 21/12/2026 10:00 | 21/12/2026 | ❌ [Service de restauration en matière de pause café améliorée au profit des bénéficiaires et des participants aux diverses ](2026-12-21_21-12-2026_432317.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
@@ -65,10 +59,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (348)
+## Clôturés (354)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | FEG91/2026 | [Pause-café au sein de la Faculté d’économie et de gestion de Settat au profit des participants à l’atelier scientifique ](2026-12-21_FEG91-2026_430941.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
+| 21/12/2026 09:00 | 39/2026 | [FRAIS DE RECEPTION ET DE RESTAURATION AU PROFIT DE LA COMMUNE DE MASSA.](2026-12-21_39-2026_431910.md) | Commune de MASSA | CHTOUKA-AIT BAHA |
+| 21/12/2026 09:00 | 34/PMP/2026 | [Organisation d'une pause café](2026-12-21_34-PMP-2026_433532.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
+| 21/12/2026 09:00 | 1/2026 | [Frais de restauration des invités du groupement des collectivités territoriales Assa-Zag à l’occasion des fêtes et cérém](2026-12-21_1-2026_433139.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES ASSA ZAG | ASSA-ZAG |
+| 21/12/2026 09:00 | 70/2026 | [Organisation de déjeuner de travail au profit du personnel destiné aux différents établissements relevant du District Sa](2026-12-21_70-2026_433469.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 21/12/2026 08:30 | 34-PLS-2026 | [Organisation d’une pause-café au profit de la Prison locale de Sefrou.](2026-12-21_34-PLS-2026_433673.md) | DIRECTEUR DE LA PRISON LOCALE DE SEFROU | SEFROU |
 | 20/12/2026 17:00 | 027/EXP-GF/2026 | ❌ [Décision d'annulation du Bon de Commande N° : 27/EXP-GF/2026 Ayant pour objet :Prestations de service de restauration au](2026-12-20_027-EXP-GF-2026_433395.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 | 20/12/2026 17:00 | 62/PLT02/2026 | [organisation d'une pause café au profit de la prison locale Tiflet 2](2026-12-20_62-PLT02-2026_433608.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 20/12/2026 17:00 | 64/PLT/2026 | [Prestation de Pause-café pour la prison locale de tiflet.](2026-12-20_64-PLT-2026_433461.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET | KHEMISSET |
@@ -163,9 +163,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 50/DRANEF.O/2026 | [Hébergement, restauration et frais de réception au profit du personnel relevant de la Direction Provincial de l’Agence N](2026-12-17_50-DRANEF-O-2026_429766.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 17/12/2026 09:00 | 51/DRANEF.O/2026 | [Frais de séminaire au profit du personnel relevant de la Direction Provincial de l’Agence Nationale des Eaux et Forêts d](2026-12-17_51-DRANEF-O-2026_429770.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 16/12/2026 21:00 | 34/2026 | [Prestation de restauration au titre du programme national « ASSASSE et FORMATION A L’ADMINISTRATION ADMINISTRATIVE », au](2026-12-16_34-2026_430804.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
-| 16/12/2026 20:20 | 14/2026 | [PRESTATIONS DE PAUSE-THÉ AU PROFIT DES PARTICIPANTS À L’OCCASION DE LA CÉRÉMONIE D’OUVERTURE DE LA TROISIÈME ÉDITION DE ](2026-12-16_14-2026_430796.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
-| 16/12/2026 18:00 | 15/2026/FLLAN | [Prestations de restauration à l’occasion de : ندوة وطنية: الوحي وتشكيل الوعي بالواقع: في مواجهة أسئلة العصر](2026-12-16_15-2026-FLLAN_430700.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 16/12/2026 17:45 | 04/12/FNC/2026 | [Frais de réception à l’occasion du FORUM ENSIASD-Entreprise prévu le 18/12/2026 à l’ENSIASD Taroudant](2026-12-16_04-12-FNC-2026_430726.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
-| 16/12/2026 17:10 | 100/12/FNC/2026 | [Prestations d’hébergements](2026-12-16_100-12-FNC-2026_430682.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 16/12/2026 16:30 | 27/FNC/2026 | [Réception et restauration lors des formations et événements organisés par l'ESTO (concours, congrès, formations, séminai](2026-12-16_27-FNC-2026_430610.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
-| 16/12/2026 16:15 | 28/2026 | [Prestation de restauration des malades, personnel de garde et médecins internes de l’hôpital relevant du district sanita](2026-12-16_28-2026_430615.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |

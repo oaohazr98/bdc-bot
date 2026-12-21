@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 248/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE BAB AIN )PROVINCE DE CHEFCHAOUEN](2026-12-21_248-2026_432494.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 169/2026/FSJES/UMI | [TRAVAUX D'EXTENSION ET DE CENTRALISATION DES CAMÉRAS DE SURVEILLANCE DANS LES LOCAUX DE LA FSJES MEKNES](2026-12-21_169-2026-FSJES-UMI_433064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 30/2026 | [Travaux d’installation des stores pour salle de réunion au sein de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_30-2026_433491.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
@@ -29,10 +24,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
 
-## Clôturés (121)
+## Clôturés (126)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 248/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE BAB AIN )PROVINCE DE CHEFCHAOUEN](2026-12-21_248-2026_432494.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 169/2026/FSJES/UMI | [TRAVAUX D'EXTENSION ET DE CENTRALISATION DES CAMÉRAS DE SURVEILLANCE DANS LES LOCAUX DE LA FSJES MEKNES](2026-12-21_169-2026-FSJES-UMI_433064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 19/12/2026 20:00 | 73/2026 | [Fourniture et installation d’une pompe à eau au douar Ait Ihy](2026-12-19_73-2026_432907.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 19/12/2026 15:00 | 92/2026 | [Acquisition et installation de caméras de surveillance pour le compte de la Faculté des Sciences de Tétouan.](2026-12-19_92-2026_432617.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 18/12/2026 21:00 | 32/2026 | [TRAVAUX D'EXECUTION DES RALENTISSEURS EN ENROBE BITUMINEUX COLORE, DE LA SIGNALISATION HORIZONTALE ET VERTICALE A LA VIL](2026-12-18_32-2026_431975.md) | Commune urbaine de ASSA | ASSA-ZAG |
@@ -128,8 +128,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
 | 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
-| 12/12/2026 19:00 | 63/2026 | [Fourniture et pose des climatiseurs et des caméras de vidéosurveillance pour les établissements de la jeunesse à Fès rel](2026-12-12_63-2026_427745.md) | DELEGUE PREFECTORAL JEUNESSE ET SPORT FES JEDID DAR_DBIBEGH | FES |
-| 12/12/2026 16:00 | 35/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETLE de TAOURIRT (PROVINCE DE TAOURIRT)](2026-12-12_35-TA-BC-2026_427297.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
-| 12/12/2026 15:00 | 69/2026 | [FOURNITURE, INSTALLATION ET MISE EN SERVICE DES CLIMATISEURS AU PROFILS DES MAISONS DES JEUNES (Bouznika/Benslimane) rel](2026-12-12_69-2026_427388.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORT DE BENSLIMANE | MAROC, BENSLIMANE |
-| 12/12/2026 15:00 | 106/2026/INDH/PFG | [Travaux de Fourniture et pose d'un grillage de protection aux différents points d'eau à la province de Figuig.](2026-12-12_106-2026-INDH-PFG_427172.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
-| 12/12/2026 14:00 | 16-2026 | [Travaux d'installations des panneaux signalétiques aux établissements relevant de la direction de la jeunesse et de la c](2026-12-12_16-2026_427141.md) | DELEGUE PREFECTORAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS- PREFECTURE D'ALFIDA-MERS SULTAN | CASABLANCA |

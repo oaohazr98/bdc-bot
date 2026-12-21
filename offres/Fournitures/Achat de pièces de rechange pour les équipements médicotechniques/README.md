@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 09:00 | 108/2026 | [Achat de pièce de rechange pour matériel médical la polyclinique CNSS KENITRA](2026-12-21_108-2026_432145.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
-
-## Clôturés (17)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 18/12/2026 14:00 | 77/2026/SAD/GSTTTA | [L’achat des accessoires et pièces de rechange des moniteurs DRAGER VISTA 120S et respirateurs de réanimation DRAGER EVIT](2026-12-18_77-2026-SAD-GSTTTA_430739.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 18/12/2026 14:00 | 78/2026/SAD/GSTTTA | [Acquisition des batteries des respirateurs de réanimation MAQUET SERVO-N et SERVO-U destinés aux services de réanimation](2026-12-18_78-2026-SAD-GSTTTA_430725.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 18/12/2026 12:00 | 36/2026 | [Achat des accessoires pour moniteur multiparamétrique et ECG du service des urgences de l hôpital support Mohamed Sekkat](2026-12-18_36-2026_431718.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |

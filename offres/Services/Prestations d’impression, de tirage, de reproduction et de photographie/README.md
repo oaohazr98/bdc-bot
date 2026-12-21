@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 08:45 | 27/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_27-2026-CARDT_432381.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
-| 21/12/2026 09:00 | 81/12/FNC/2026 | [Conception et Impression des livres](2026-12-21_81-12-FNC-2026_432776.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 09:30 | 147/FNC/2026 | [Travaux d'impression](2026-12-21_147-FNC-2026_432587.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 21/12/2026 09:45 | 29/2026/CARDT | [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 ème édition du salon ré](2026-12-21_29-2026-CARDT_432440.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
 | 21/12/2026 09:45 | 28/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_28-2026-CARDT_432402.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
@@ -42,6 +40,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 22/12/2026 18:00 | 016/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté Sciences Humaines et Sociales de Safi.](2026-12-22_016-2026_433911.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
+| 23/12/2026 09:00 | 020/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté des sciences appliquées de Safi.](2026-12-23_020-2026_433933.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 23/12/2026 10:00 | 57/2026 | [Impression de diplômes sécurisés pour le compte de l'Ecole Normale Supérieure de Fès.](2026-12-23_57-2026_433851.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 23/12/2026 12:00 | 74/2026 | [prestation d impression de livrets de coloriage au profit des classes de ressource et de soutien](2026-12-23_74-2026_433763.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 23/12/2026 12:00 | consultation114/2026 | [IMPRESSION DE LIVRES](2026-12-23_consultation114-2026_433761.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
@@ -50,10 +49,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (182)
+## Clôturés (184)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 81/12/FNC/2026 | [Conception et Impression des livres](2026-12-21_81-12-FNC-2026_432776.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 21/12/2026 08:45 | 27/2026/CARDT | ❌ [Prestation d'impression et de conception des invitations dans le cadre de l'organisation de la 7 eme édition du salon ré](2026-12-21_27-2026-CARDT_432381.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |
 | 20/12/2026 17:00 | 402026 | [Impression d’ouvrage pour les Laboratoires de la Faculté des Lettres et des Sciences Humaines Saïs Fès 9081044](2026-12-20_402026_433390.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 16:00 | 50/2026 | [Prestation d’impression pour cérémonies officielles](2026-12-20_50-2026_433504.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 | 20/12/2026 12:30 | 43/2026 | [Impression des documents administratifs](2026-12-20_43-2026_433000.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
@@ -152,5 +153,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:00 | 30/FNC/2026 | [Frais d’impression d'ipression dans le cadre de l’organisation des séminaires du projet d’IE, pour le compte de l’ENCG-D](2026-12-14_30-FNC-2026_429386.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 14/12/2026 14:30 | 89/2026ESTF | [IMPRESSIONS DANS LE CADRE ICAT2I LTSI 24-25 Décembre 2026 POUR LE COMPTE DU LABORATOIRE DE RECHERCHE LTSI RUBRIQUE: PUBL](2026-12-14_89-2026ESTF_428668.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 14/12/2026 14:15 | BC/TA45/2026 | [IMPRESSION DE DOCUMENTS POUR LE FONCTIONNEMENT DE LA DPETL DE TAROUDANT](2026-12-14_BC-TA45-2026_429364.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 14/12/2026 14:00 | 40/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-14_40-BC-2026_425694.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
-| 14/12/2026 14:00 | 21/FECAM/2026 | [Impression d’entête et d’enveloppe avec logo pour le compte de la Fédération des chambres d’agriculture.](2026-12-14_21-FECAM-2026_428504.md) | Fédération des Chambres d'Agriculture du Maroc | RABAT |

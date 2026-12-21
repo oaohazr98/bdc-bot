@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 20/2026/OFPPT/CMC-BMK | [Acquisition de petits outillages et ustensiles de cuisine, de pâtisserie et de restaurant pour la formation des filières](2026-12-21_20-2026-OFPPT-CMC-BMK_431455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 21/12/2026 09:00 | 247/2026 | ❌ [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-21_247-2026_432408.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 153/ESTS/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-21_153-ESTS-2026_432666.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:45 | 15/DR-GUELMIM/2026 | [Acquisition du matériel de cuisine au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued](2026-12-21_15-DR-GUELMIM-2026_433265.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 21/12/2026 10:00 | 29/2026 | [ACHAT D'ARTICLE DE SPORT](2026-12-21_29-2026_430911.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 21/12/2026 10:00 | BC52/2026/91100 | [Acquisition d’une machine à café en grains pour la Direction Régionale de la CNSS Rabat-Salé.](2026-12-21_BC52-2026-91100_431263.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
@@ -39,10 +36,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (159)
+## Clôturés (162)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 20/2026/OFPPT/CMC-BMK | [Acquisition de petits outillages et ustensiles de cuisine, de pâtisserie et de restaurant pour la formation des filières](2026-12-21_20-2026-OFPPT-CMC-BMK_431455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 21/12/2026 09:00 | 247/2026 | ❌ [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-21_247-2026_432408.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 21/12/2026 09:00 | 153/ESTS/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-21_153-ESTS-2026_432666.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 20/12/2026 17:00 | 004/SP-DGF/2026 | ❌ [Décision d'annulation du Bon de Commande N° : 04/SP-DGF/2026 Ayant pour objet : Achat d’articles de sport relevant de la](2026-12-20_004-SP-DGF-2026_433385.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
 | 20/12/2026 16:30 | 69/2026 | [Fourniture de radiateurs à bain d’huile de 1500 W au profit des établissements sanitaires relevant du District Sanitaire](2026-12-20_69-2026_432875.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 19/12/2026 19:10 | 28/2026 | [Achat de couverture](2026-12-19_28-2026_432865.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
@@ -140,6 +140,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 39/2026 | [Achat de matériel de cuisine et de buanderie destines au CHP Khouribga.](2026-12-14_39-2026_427513.md) | DIRECTEUR CENTRE HOSPITALIER PROVINCIAL DE KHOURIBGA | MAROC, KHOURIBGA |
 | 14/12/2026 10:00 | 103/2026 | [Achat de matériels divers pour La Polyclinique CNSS KENITRA](2026-12-14_103-2026_427021.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 14/12/2026 10:00 | 27/ITSGRTM/2026 | [Achat de matériel de cuisine pour Institut des Techniciens Spécialisés en Génie Rural et Topographie de Meknès.](2026-12-14_27-ITSGRTM-2026_428195.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE DE GENIE RURAL TOPOGRAPHIE MEKNES | MEKNES |
-| 14/12/2026 10:00 | 104/2026 | [Achat de Survêtements pour le service sportif de LA CITE UNIVERSITAIRE AGADIR.](2026-12-14_104-2026_427958.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 10:00 | 015/26DMSPSAZ | [ACHAT DE MATERIEL DE LITERIE ET DE COUCHAGE POUR DMSPS ASSA ZAG](2026-12-14_015-26DMSPSAZ_428584.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |
-| 14/12/2026 10:00 | 13-2026 | [ACHAT DES ÉQUIPEMENTS SPORTIFS POUR la direction provinciale de la jeunesse d’azilal .](2026-12-14_13-2026_428550.md) | Délégation Provinciale de la Jeunesse et des Sports d'Azilal | AZILAL |

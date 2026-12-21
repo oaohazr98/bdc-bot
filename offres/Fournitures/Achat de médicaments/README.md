@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 08:00 | 61/PLT02/2026 | [ACHAT DES MEDICAMENTS POUR LES SOINS DES DETENUS DE LA PRISON LOCALE DE TIFLET02.](2026-12-21_61-PLT02-2026_433447.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 21/12/2026 10:00 | 109/2026 | [Achat des médicaments au profit de la polyclinique CNSS Kenitra](2026-12-21_109-2026_432155.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 21/12/2026 10:00 | 120/2026 | [Achat de médicaments pour le centre hospitalier provincial de khenifra](2026-12-21_120-2026_433207.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 | 21/12/2026 10:00 | 59/2026/DPLA | [Achat de médicaments pour le soin des detenus malade au profit de prison locale d'assilah](2026-12-21_59-2026-DPLA_433003.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
@@ -15,10 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 17/DSHH/2026/GST-CS | [FOURNITURE DE MEDICAMENTS A L HOPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-21_17-DSHH-2026-GST-CS_433727.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 
-## Clôturés (78)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 08:00 | 61/PLT02/2026 | [ACHAT DES MEDICAMENTS POUR LES SOINS DES DETENUS DE LA PRISON LOCALE DE TIFLET02.](2026-12-21_61-PLT02-2026_433447.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 19/12/2026 16:00 | 88/2026 | [Achat de médicaments au profit des détenus de la Prison Locale de Tétouan](2026-12-19_88-2026_432736.md) | DIRECTEUR DE LA PRISON CIVILE DE TETOUAN | TETOUAN |
 | 19/12/2026 12:00 | 72/2026 | [Achat des médicaments chroniques et psychotropes au profit des détenus de la prison locale Bourkaiz](2026-12-19_72-2026_432349.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
 | 18/12/2026 23:45 | 53/CUC/2026 | [Achat de médicament ( Les dates d’expiration des médicaments doit être plus que (2) deux ans.)](2026-12-18_53-CUC-2026_432287.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |

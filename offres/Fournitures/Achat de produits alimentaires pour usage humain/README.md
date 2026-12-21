@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 86/12/FNC/2026 | [Achat de produits alimentaire pour les invités de la faculté](2026-12-21_86-12-FNC-2026_432829.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 38/12/FNC2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_38-12-FNC2026_432473.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 09MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Consommables d'emballage alimentaire et papier de cuisson) pour la formation des filières a](2026-12-21_09MOPLLOUDAYA-BF-2026_433036.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 21/12/2026 10:00 | 13/2026 | [Recharge de bouteilles de gaz propane combustible de 34 kg, au profit de l’Internat de l’ISTA Errachidia (Mohamed El Fas](2026-12-21_13-2026_433530.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ERRACHIDIA | ERRACHIDIA |
@@ -22,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 26/2026 | [Acquisition d’équipement d de maison de médecin d’Aghbalou n’Kerdous Errachidia .](2026-12-22_26-2026_433723.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
 | 23/12/2026 10:00 | 102/2026 | [Achat de Capsules de café et d'Eau minérale ( Constitution obligatoire d’une caution de 500,00 DH au nom de l’EST de Mek](2026-12-23_102-2026_433029.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 
-## Clôturés (74)
+## Clôturés (75)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 86/12/FNC/2026 | [Achat de produits alimentaire pour les invités de la faculté](2026-12-21_86-12-FNC-2026_432829.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 19/12/2026 12:00 | 339/2026 | [Fourniture de consommables pour la FMPDF](2026-12-19_339-2026_432394.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 18/12/2026 16:55 | 39/2026 | [ACHAT DE PRODUITS ALIMENTAIRE POUR RECEPTION CELEBRATION DES FETES](2026-12-18_39-2026_432219.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 18/12/2026 16:00 | 146/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-18_146-2026_432152.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |

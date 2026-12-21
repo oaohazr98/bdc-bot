@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 5/12/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027 Au 31/12/2027.](2026-12-21_5-12-FNC-2026_432928.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
-| 21/12/2026 09:00 | 13/12/2026 | [Prestations de maintenance de propreté pour les locaux administratifs et pédagogiques de l’EST Guelmim](2026-12-21_13-12-2026_433476.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 21/12/2026 09:00 | 18/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-21_18-2026_433251.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
-| 21/12/2026 09:00 | 12/12/FNC/2026 | [Tavaux d’entretien pour le paysagisme d’intérieur de l’EST Guelmim](2026-12-21_12-12-FNC-2026_432929.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 21/12/2026 09:00 | 4/12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027](2026-12-21_4-12-FNC-2026_432927.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 21/12/2026 16:00 | 22/2026/CAGOR | [Prestation de gardiennage et de surveillance des locaux administratifs, techniques et dépendances de la Chambre d’Agricu](2026-12-21_22-2026-CAGOR_433415.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
 | 21/12/2026 19:00 | 2/2027 | [Nettoyage des locaux administratifs de la délégation régionale du tourisme Agadir pour la période allant pour une affect](2026-12-21_2-2027_433850.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 21/12/2026 19:00 | 1/2027 | [PRESTATION DE GARDIENNAGE DES LOCAUX DE LA DELEGATION REGIONALE DU TOURISME AGADIR ET SES ANNEXES](2026-12-21_1-2027_433848.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
@@ -18,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | 359FSTM/2026 | [Nettoyage, Collecte, conditionnement, transport et traitement et des déchets chimiques issus des laboratoires de la FSTM](2026-12-22_359FSTM-2026_433214.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 22/12/2026 22:00 | 01/2027 | [Prestation de jardinage et de maintenance des espaces verts.](2026-12-22_01-2027_429069.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 10:00 | OFP/DAL/DAG/SL/N03/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-23_OFP-DAL-DAG-SL-N03-2026_433158.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 23/12/2026 10:00 | 21-FCA-2026 | [Prestations de nettoyage des locaux administratifs de la fédération des chambres d’artisanat du Maroc.](2026-12-23_21-FCA-2026_433483.md) | Fédération des Chambres d'Artisanat | RABAT |
 | 23/12/2026 10:00 | 20-FCA-2026 | [Prestations du gardiennage et de surveillance du siège de la fédération des chambres d’artisanat du Maroc.](2026-12-23_20-FCA-2026_433473.md) | Fédération des Chambres d'Artisanat | RABAT |
@@ -28,10 +24,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 12:00 | 12/BC/ANPME/2026 | [Travaux de jardinage et d’entretien des espaces verts de l’ANPME.](2026-12-24_12-BC-ANPME-2026_433529.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
 
-## Clôturés (68)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 5/12/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027 Au 31/12/2027.](2026-12-21_5-12-FNC-2026_432928.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
+| 21/12/2026 09:00 | 13/12/2026 | [Prestations de maintenance de propreté pour les locaux administratifs et pédagogiques de l’EST Guelmim](2026-12-21_13-12-2026_433476.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
+| 21/12/2026 09:00 | 18/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-21_18-2026_433251.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
+| 21/12/2026 09:00 | 12/12/FNC/2026 | [Tavaux d’entretien pour le paysagisme d’intérieur de l’EST Guelmim](2026-12-21_12-12-FNC-2026_432929.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
+| 21/12/2026 09:00 | 4/12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027](2026-12-21_4-12-FNC-2026_432927.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 20/12/2026 17:00 | 3-1/13/12/FNC/2026 | [Prestations de maintenance de propreté des locaux de L’Ecole Supérieure de Technologie Laâyoune du 01/01/2027 au 31/12/2](2026-12-20_3-1-13-12-FNC-2026_433587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
 | 20/12/2026 16:05 | 70/2026 | [Opération de nettoyage des divers locaux de la prison locale Ain Sebaa 1](2026-12-20_70-2026_433294.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
 | 20/12/2026 15:00 | 17/CEA-CATHEDRALE/2026 | [Prestation de Nettoyage de l’espace Sacré Cœur](2026-12-20_17-CEA-CATHEDRALE-2026_433203.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |

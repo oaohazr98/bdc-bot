@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 52/2026 | [Achat de produits bruts provenant des carrières, Ciment et produits de ferronnerie destinés aux travaux d'aménagement, d](2026-12-21_52-2026_432777.md) | Commune BOUABOUT AMDLANE | CHICHAOUA |
-| 21/12/2026 09:00 | 33/2026/CA | [FOURNITURE ET POSE DE MUR DE CLOTURE POUR LA NOUVELLE CIMETIERE DU DOUAR TIRGA ET CIMETIERE TIMATDITE, COMMUNE ASSOUL.](2026-12-21_33-2026-CA_432712.md) | Commune rurale de ASSOUL | TINGHIR |
 | 21/12/2026 10:00 | 40/2026 | [Achat peinture pour la commune Moul Bergui](2026-12-21_40-2026_431314.md) | Commune MOUL EL BERGUI | SAFI |
 | 21/12/2026 10:00 | 31/2026 | [Achat de matériaux de construction](2026-12-21_31-2026_432648.md) | Commune rurale de TEROUAL | OUEZZANE |
 | 21/12/2026 10:00 | 20/2026 | [achat de tout –venant 0/40 pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopér](2026-12-21_20-2026_432515.md) | Commune rurale de JAHJOUH | EL-HAJEB |
@@ -28,10 +26,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 17:30 | 17/2026/CBS | [Fourniture de brique rouge de 6 trous](2026-12-21_17-2026-CBS_433838.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
-## Clôturés (139)
+## Clôturés (141)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 52/2026 | [Achat de produits bruts provenant des carrières, Ciment et produits de ferronnerie destinés aux travaux d'aménagement, d](2026-12-21_52-2026_432777.md) | Commune BOUABOUT AMDLANE | CHICHAOUA |
+| 21/12/2026 09:00 | 33/2026/CA | [FOURNITURE ET POSE DE MUR DE CLOTURE POUR LA NOUVELLE CIMETIERE DU DOUAR TIRGA ET CIMETIERE TIMATDITE, COMMUNE ASSOUL.](2026-12-21_33-2026-CA_432712.md) | Commune rurale de ASSOUL | TINGHIR |
 | 20/12/2026 13:10 | 40/2026 | [ACHAT DE MATÉRIAUX DE CONSTRUCTION](2026-12-20_40-2026_433267.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 20/12/2026 13:00 | 30-2026 | [ACHAT DE PEINTURE](2026-12-20_30-2026_432823.md) | Commune LABKHATI | SAFI |
 | 20/12/2026 12:00 | 39/CTASRIR/2026 | [Achat de chaux](2026-12-20_39-CTASRIR-2026_432961.md) | Commune d' ASRIR | GUELMIM |
@@ -130,5 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:30 | 29/2026 | [Achat de produits bruts des carrières.](2026-12-14_29-2026_428501.md) | Commune rurale de ASJEN | OUEZZANE |
 | 14/12/2026 09:00 | 37/2026 | [achat de chaux](2026-12-14_37-2026_426195.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |
 | 14/12/2026 09:00 | 02/2026/SEGMA | [Achat de matériaux de construction au profit des locaux du Service de Gestion des Chantiers](2026-12-14_02-2026-SEGMA_428022.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
-| 14/12/2026 09:00 | 42/2026 | [ACHAT DE PEINTURE](2026-12-14_42-2026_429131.md) | Commune territorial TISSINT | TATA |
-| 14/12/2026 09:00 | 12/2026/BC | [ACHAT DE PEINTURE](2026-12-14_12-2026-BC_429028.md) | Commune de ANFEG | SIDI IFNI |

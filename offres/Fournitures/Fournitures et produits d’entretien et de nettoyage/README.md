@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 40/2026 | [Achat de produits Désinfectants](2026-12-21_40-2026_432536.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
-| 21/12/2026 09:00 | 480/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-21_480-ENA-2026_431780.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 21/12/2026 09:00 | BCDSR/20/2026 | [Achat de produit d'hygiène.](2026-12-21_BCDSR-20-2026_433488.md) | DISTRICT SANITAIRE RABAT | RABAT |
-| 21/12/2026 09:00 | AA57/2026 | [Achat de produits d’entretien pour la Direction régionale Fès Meknès](2026-12-21_AA57-2026_433459.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 21/12/2026 10:00 | 37/2026 | [ACHATS DE PRODUIT DE NETTOYAGE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE GUELMIM AR](2026-12-21_37-2026_431513.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
 | 21/12/2026 10:00 | 14/2026 | [Achat de Produits d’Entretien Ménager.](2026-12-21_14-2026_432664.md) | Commune urbaine de OUISLANE | MAROC, MEKNES |
 | 21/12/2026 10:00 | 21/2026/CR | [Achat de Produits Désinfectants](2026-12-21_21-2026-CR_432632.md) | Commune rurale de RGHIOUA | TAOUNATE |
@@ -41,10 +37,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 50/2026/BC/ORTAF | [Fourniture des produits d’hygiène 2ème Partie.](2026-12-23_50-2026-BC-ORTAF_433074.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 
-## Clôturés (195)
+## Clôturés (199)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 40/2026 | [Achat de produits Désinfectants](2026-12-21_40-2026_432536.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
+| 21/12/2026 09:00 | 480/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-21_480-ENA-2026_431780.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 21/12/2026 09:00 | BCDSR/20/2026 | [Achat de produit d'hygiène.](2026-12-21_BCDSR-20-2026_433488.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 21/12/2026 09:00 | AA57/2026 | [Achat de produits d’entretien pour la Direction régionale Fès Meknès](2026-12-21_AA57-2026_433459.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 20/12/2026 16:30 | 46/2026/DRPS | [Achat de produits d’entretien et d’huileries au profit des Établissements de Formation Professionnelle relevant de la Di](2026-12-20_46-2026-DRPS_433408.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 20/12/2026 16:00 | 37/BC/CPZ/2026 | [ACHAT DE PRODUIT D'ENTRETIEN.DE NETTOYAGE ET D'HYGIENE AU PROFIT DU CONSIEL PROVINCIAL DE ZAGORA](2026-12-20_37-BC-CPZ-2026_433526.md) | Province de ZAGORA | ZAGORA |
 | 20/12/2026 14:00 | 44-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 39-bc-2026 Le Président de la commune de boumalne dades d](2026-12-20_44-bc-2026_433087.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
@@ -141,7 +141,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:00 | 26/2026 | [ACHAT DE PRODUITS D'ENTRETIEN ET DE NETTOYAGE POUR LES ETABLISSEMENT DE LA JEUNESSE REVANT DE LA DIRECTION PROVINCIALE D](2026-12-14_26-2026_429309.md) | DELEGATION PROVINCIALE DE LA JEUNESSE ET DES SPORTS DE MIDELT | MAROC, MIDELT |
 | 14/12/2026 13:00 | 10/2026 | [Achat de produits d’entretien destinés aux établissements de la jeunesse relevant de la direction provinciale du ministè](2026-12-14_10-2026_417108.md) | Délégation de la Jeunesse et des Sports de Tinghir | TINGHIR |
 | 14/12/2026 12:45 | 48/2026 | [ACHAT DE FOURNITURES ET PRODUITS DE NETTOYAGE DESTINES A LA DIRECTION PROVINCIALE DE BOUJDOUR](2026-12-14_48-2026_429331.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOUJDOUR | MAROC |
-| 14/12/2026 12:30 | 29/2026 | [Achat de produits d’entretien ménager.](2026-12-14_29-2026_426988.md) | Commune urbaine de IFRANE | IFRANE |
-| 14/12/2026 12:30 | 11/2026 | [ACHAT DE PRODUITS DE DÉSINFECTION POUR LE SERVICE DE LA PHARMACIE DU DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_11-2026_427820.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
-| 14/12/2026 12:00 | 62/2026 | [acquisition des poubelles.](2026-12-14_62-2026_426844.md) | Commune rurale de BOUANANE | FIGUIG |
-| 14/12/2026 12:00 | 17/2026 | [Achat des produits d’entretien ménagers](2026-12-14_17-2026_427067.md) | Arrondissement de LAYAYDA | SALE |

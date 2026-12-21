@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 11:00 | 88/2026/CRRAR | [Achat de sacherie pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet Promedrice.](2026-12-21_88-2026-CRRAR_431962.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 08:30 | 16/BC/2026 | [ACHAT DES SAC POUR RAMASSAGES DES ORDURES A LA COMMUNE](2026-12-21_16-BC-2026_433405.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
-| 21/12/2026 11:00 | 88/2026/CRRAR | [Achat de sacherie pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet Promedrice.](2026-12-21_88-2026-CRRAR_431962.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-
-## Clôturés (6)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 18/12/2026 12:00 | 19/2026/CRRAK | [Achat de sacherie et emballage](2026-12-18_19-2026-CRRAK_431016.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 17/12/2026 10:30 | 49/2026/DR4/ONSSA | [Achat de sacherie et de produits d'emballages](2026-12-17_49-2026-DR4-ONSSA_424485.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 12/12/2026 21:30 | 98/2026/BG/PACA | [Achat de boites d’emballage pour archivage documents administratifs.](2026-12-12_98-2026-BG-PACA_427811.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS DE CASA ANFA | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 78/2026 | [Aménagement de l’espace vert au centre Al Arjat par construction d'une clôture](2026-12-21_78-2026_432547.md) | commune de shoul | SALE |
 | 21/12/2026 12:00 | 14/BC/2026 | [TRAVAUX D'AMENAGEMENT DES ESPACE VERT](2026-12-21_14-BC-2026_433434.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
 | 22/12/2026 10:00 | 22/2026 | [TRAVAUX D’AMENAGEMENT DES ESPACES VERTS A LA COMMUNE LAHRAOUINE](2026-12-22_22-2026_433310.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 22/12/2026 22:00 | 44/2026 | [Fourniture et pose de bancs publics U](2026-12-22_44-2026_429064.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 11:00 | 11/2026 | [TRAVAUX D’AMÉNAGEMENT DE L’ESPACE VERT DE LA MAISON COMMUNALE DE LA COMMUNE D’OULED HCINE – PROVINCE D’EL JADIDA.](2026-12-23_11-2026_433707.md) | Commune rurale de OULED HCINE | EL JADIDA |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 

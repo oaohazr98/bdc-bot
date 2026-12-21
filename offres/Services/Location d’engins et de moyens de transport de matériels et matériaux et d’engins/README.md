@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 22/2026 | [Location de deux (02) camions.](2026-12-21_22-2026_433279.md) | COMMUNE DKHISSA | MEKNES |
 | 21/12/2026 10:00 | 36/2026 | [Location d’engin avec gasoil et chauffeur pour l’aménagement de piste du Douar Tilioua au centre Aglagal dans la Commune](2026-12-21_36-2026_432285.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
 | 21/12/2026 10:00 | 40/2026 | [LOCATION D UN PICK UP NACELLE EQUIPE AVEC CHAUFFEUR](2026-12-21_40-2026_431857.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 21/12/2026 10:00 | 21/2026 | [location des engins pour aménagement des pistes des douars suivantes: douar coopérative tijania 1 et douar coopérative t](2026-12-21_21-2026_432549.md) | Commune rurale de JAHJOUH | EL-HAJEB |
@@ -23,10 +22,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 39/2026 | [Location de matériels de transport et engins pour le compte de la commune de Meknès](2026-12-22_39-2026_433436.md) | Commune urbaine de MEKNES | MEKNES |
 | 24/12/2026 08:30 | 31/2026 | [: Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-24_31-2026_433726.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 
-## Clôturés (46)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 22/2026 | [Location de deux (02) camions.](2026-12-21_22-2026_433279.md) | COMMUNE DKHISSA | MEKNES |
 | 19/12/2026 15:40 | 16/bp/2026 | [Location de matériel de transport et engins](2026-12-19_16-bp-2026_432734.md) | PROVINCE DE MIDELT | MIDELT |
 | 18/12/2026 13:00 | 30/2026 | [Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-18_30-2026_431660.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 18/12/2026 12:40 | 28/2026 | [: LOCATION DE MATERIEL DE TRANSPORT DES PERSONNES POUR LA COMMUNE SIDI AISSA REGRAGUI](2026-12-18_28-2026_431602.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 21/12/2026 09:00 | BCDSR/18/2026 | [Achat de produits chimiques](2026-12-21_BCDSR-18-2026_432792.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 21/12/2026 10:00 | 57/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-21_57-2026_433035.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 12:00 | 90/2026/CRRAR | [Achat de produit chimique dans le cadre de Projet PROMEDRICE & NPP SOL](2026-12-21_90-2026-CRRAR_432102.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 12:00 | 75/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_75-FSR-2026_431954.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -18,10 +16,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
 | 23/12/2026 11:30 | Bis17/fsan/26BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-23_Bis17-fsan-26BF_433411.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 
-## Clôturés (84)
+## Clôturés (86)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 21/12/2026 09:00 | BCDSR/18/2026 | [Achat de produits chimiques](2026-12-21_BCDSR-18-2026_432792.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 20/12/2026 19:30 | 56/2026/CRRAE | [Achat des produits chimique de biologie moléculaire au profit de l’Unité de recherche du Centre Régional de la Recherche](2026-12-20_56-2026-CRRAE_433682.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 20/12/2026 17:05 | 05/2026 | [ACHAT PECTICIDES ET INSECTICIDES](2026-12-20_05-2026_433622.md) | GROUPEMENT DES COMMUNES TERRITORIALES DIR POUR LA GESTION DU SERVICE HYGIENE | BENI MELLAL |
 | 20/12/2026 16:00 | 68/2026/INRH/CSVTPM | [Achat de produits chimiques pour LCQ-Qualipole Drarga](2026-12-20_68-2026-INRH-CSVTPM_433403.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | INEZGANE-AIT MELLOUL |

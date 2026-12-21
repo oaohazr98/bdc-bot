@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 60/BC/2026 | [Achat de papier pour le centre provincial des examens relevant de la direction provinciale de l’Académie Régionale de l’](2026-12-21_60-BC-2026_432714.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 09:30 | 61/BC/2026 | [Achat de papier pour les établissements scolaires primaires et collégiaux relevant de la direction provinciale de l’Acad](2026-12-21_61-BC-2026_432720.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 21/12/2026 10:00 | 29/2026 | [Achat de produits d’impression de reproduction et de photographie](2026-12-21_29-2026_432562.md) | Commune rurale de AIT YADINE | KHEMISSET |
 | 21/12/2026 10:00 | 56/2026 | [Achat de produits d’impression, de reproduction et de photographie pour la cité universitaire sais 1 Fès](2026-12-21_56-2026_433014.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
@@ -22,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:00 | 44/DR11/2026 | ❌ [Conception et impression des articles et des affiches publicitaires au profit de la Direction Régionale de l’ONSSA, régi](2026-12-22_44-DR11-2026_433287.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 22/12/2026 16:00 | 45/DR11/2026 | [prestations de frais d'impression d'article de papeterie pour le compte de la direction régionale de l’ONSSA, région de ](2026-12-22_45-DR11-2026_433481.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 
-## Clôturés (52)
+## Clôturés (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 60/BC/2026 | [Achat de papier pour le centre provincial des examens relevant de la direction provinciale de l’Académie Régionale de l’](2026-12-21_60-BC-2026_432714.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 18/12/2026 13:00 | 51/2026CMC | [Achat de consommables d'impression destinée à la formation au sein du pôle Arts et Industries Graphiques de la Cité des ](2026-12-18_51-2026CMC_431839.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 18/12/2026 12:00 | 35/E/2026 | [Achat de consommables d'impression (toners et cartouches d'encre) au profit de la Direction Provinciale d'Ain Chock.](2026-12-18_35-E-2026_431614.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 18/12/2026 12:00 | 64/2026 | [Achat d’ Agenda personnalisé avec cinq pièces au profit de l’ENCG Casablanca.](2026-12-18_64-2026_431550.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |

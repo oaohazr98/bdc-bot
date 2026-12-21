@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 50/2026 | [ACHAT DE CARBURANTS POUR LE FONCTIONNEMENT DES VÉHICULES DU PARC COMMUNAL.](2026-12-21_50-2026_433705.md) | Commune ADASSIL | CHICHAOUA |
 | 21/12/2026 10:00 | 04/2026 | [Achat de carburants.](2026-12-21_04-2026_432682.md) | Commune rurale de ANERGUI | MAROC |
 | 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
 | 21/12/2026 12:00 | 18/2026 | [Achat de carburant nécessaires au fonctionnement de tout le matériel, véhicules, engins et porte-engins pour le chantier](2026-12-21_18-2026_433668.md) | Province de ES-SEMARA | ES-SEMARA |
@@ -20,14 +19,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:00 | BC39/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-22_BC39-2026-ABHS_429765.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 22/12/2026 16:00 | 69/26 | [ACHAT DE CARBURANT -GASOIL- POUR LA COMMUNE DE BOUANANE](2026-12-22_69-26_433656.md) | Commune rurale de BOUANANE | FIGUIG |
 | 22/12/2026 16:30 | 41/2026 | [ACHAT DE CARBURANT POUR LES BESOINS DE LA COMMUNE D'IMSOUANE](2026-12-22_41-2026_433913.md) | Commune de IMSOUANE | AGADIR IDA OU TANANE |
+| 23/12/2026 09:00 | 24/2026 | [ACHAT CARBURANTS ET LUBRIFIANTS](2026-12-23_24-2026_433949.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 23/12/2026 11:00 | 10/2026 | [ACHAT DE CARBURANT](2026-12-23_10-2026_432917.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 
-## Clôturés (65)
+## Clôturés (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 50/2026 | [ACHAT DE CARBURANTS POUR LE FONCTIONNEMENT DES VÉHICULES DU PARC COMMUNAL.](2026-12-21_50-2026_433705.md) | Commune ADASSIL | CHICHAOUA |
 | 20/12/2026 14:00 | 14/2026 | [Achat de la Matière d'œuvre (Recharge de bouteille d’oxygène, Acétylène, Argon + CO2) pour CFP Khouribga](2026-12-20_14-2026_432851.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 19/12/2026 15:50 | 17/bp/2026 | [Achat de carburant](2026-12-19_17-bp-2026_432737.md) | PROVINCE DE MIDELT | MIDELT |
 | 18/12/2026 19:00 | 15/2026 | [ACHAT DE CARBURANT POUR LA COMMUNE](2026-12-18_15-2026_432253.md) | Commune rurale de FIFI | CHEFCHAOUEN |

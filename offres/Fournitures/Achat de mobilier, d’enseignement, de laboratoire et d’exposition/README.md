@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 348/2026 | [Achat de matériel d’enseignement dans le cadre de la formation continue du Pr EL BIAZ.](2026-12-21_348-2026_433490.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 21/12/2026 10:15 | 15/2026 | [Achat, livraison et pose de mobilier d’enseignement au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_15-2026_433715.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
 | 21/12/2026 10:30 | 95/2026ESTF | [ACHAT DE MOBILIER D'ENSEIGNEMENT POUR LE COMPTE DU DEPARTEMNT G.INF RUBRIQUE :ACHAT DE MOBILIER D'ENSEIGNEMENT ET DE LAB](2026-12-21_95-2026ESTF_432839.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
 | 21/12/2026 10:30 | 16/2026 | [Achat, livraison et pose de tableaux d’enseignement au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_16-2026_433717.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
@@ -19,10 +18,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 36/DRHAG/2026 | [Acquisition et pose de moquettes et tapis destinés aux salles de conférence, salles VIP et bureaux du siège et de l’anne](2026-12-23_36-DRHAG-2026_428430.md) | HAUT COMMISSARIAT AU PLAN | RABAT |
 
-## Clôturés (20)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 348/2026 | [Achat de matériel d’enseignement dans le cadre de la formation continue du Pr EL BIAZ.](2026-12-21_348-2026_433490.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 19/12/2026 17:00 | 210/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-19_210-2026_432339.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 19/12/2026 13:30 | 341/2026 | [Matériel d’enseignement pour la FMPDF.](2026-12-19_341-2026_432575.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 18/12/2026 16:30 | 28/FNC/2026 | [Achat de matériel scientifique](2026-12-18_28-FNC-2026_432170.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 40/2026 | [Achat de plantes au profit de la commune de Sidi Slimane Ech-cheraa](2026-12-21_40-2026_431895.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
-| 21/12/2026 09:00 | 57/DRANEF.O/2026 | [Achat de semences au profit de la Direction Régionale de l’Agence Nationale des Eaux et forêts de l’Oriental, Préfecture](2026-12-21_57-DRANEF-O-2026_431525.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 21/12/2026 10:00 | 41/2026 | [ACHAT D ARBRES ET PLANT ET CONSOMMABLE](2026-12-21_41-2026_431950.md) | Commune rurale de ER-RTEB | ERRACHIDIA |
 | 21/12/2026 11:00 | 28/2026 | [Achat d’arbres et de plantes](2026-12-21_28-2026_432711.md) | Arrondissement de SOUISSI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 21/12/2026 11:30 | 89/2026/CRRAR | [Fourniture d’engrais pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet PROMEDRICE & N](2026-12-21_89-2026-CRRAR_432023.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
@@ -15,10 +13,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 26-INV-2026 | [Fourniture de plants ornementaux destinés au polygone pédagogique de production végétale de l’IPSM de Mohammedia.](2026-12-22_26-INV-2026_433807.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 22/12/2026 14:15 | 40/2026/DRANEF-DT | [La fourniture de 21 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-22_40-2026-DRANEF-DT_433548.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 
-## Clôturés (45)
+## Clôturés (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 40/2026 | [Achat de plantes au profit de la commune de Sidi Slimane Ech-cheraa](2026-12-21_40-2026_431895.md) | Commune urbaine de SIDI SLIMANE ECHCHARAA | BERKANE |
+| 21/12/2026 09:00 | 57/DRANEF.O/2026 | [Achat de semences au profit de la Direction Régionale de l’Agence Nationale des Eaux et forêts de l’Oriental, Préfecture](2026-12-21_57-DRANEF-O-2026_431525.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 19/12/2026 17:00 | OFP/DRSM/CFPSA/BC10/2026 | [Achat de la matière d'œuvre et petit outillage destinés à la formation, pour la filière Aide Jardinier](2026-12-19_OFP-DRSM-CFPSA-BC10-2026_432856.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 16:30 | 55/2026/CQA-SAT | [Achat de plants et semences.](2026-12-19_55-2026-CQA-SAT_432291.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 15:00 | 63/2026 | [Achat d’arbres et de plantes](2026-12-19_63-2026_432633.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |

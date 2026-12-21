@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
-| 21/12/2026 09:00 | 54/2026 | [Travaux d’aménagement du mur de clôture des cimetières au sien de la commune](2026-12-21_54-2026_432941.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
-| 21/12/2026 09:00 | 82/12/FNC/2026 | [Travaux d’entretien et de réparation du réseau électrique : la remise en état du câble d’alimentation électrique desserv](2026-12-21_82-12-FNC-2026_432787.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
 | 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
@@ -42,10 +37,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (146)
+## Clôturés (151)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
+| 21/12/2026 09:00 | 54/2026 | [Travaux d’aménagement du mur de clôture des cimetières au sien de la commune](2026-12-21_54-2026_432941.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
+| 21/12/2026 09:00 | 82/12/FNC/2026 | [Travaux d’entretien et de réparation du réseau électrique : la remise en état du câble d’alimentation électrique desserv](2026-12-21_82-12-FNC-2026_432787.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 19/12/2026 17:00 | 38/2026CB | [Travaux d'aménagement du cimetière communal de Bejaâd par creusement de fosses funéraires.](2026-12-19_38-2026CB_432573.md) | Commune urbaine de BEJAAD | KHOURIBGA |
 | 19/12/2026 16:15 | 33/2026 | [TRAVAUX DE CONSTRUCTION DE DEUX SALLES DE PRESCOLAIRE A LA COMMUNE TERRITORIALE LAMHADI AU NIVEAU DE DOUAR OULED M’HAMME](2026-12-19_33-2026_432815.md) | C.T. LAMHADI | TAROUDANNT |
 | 19/12/2026 15:00 | 32/2026 | [Construction d’un Terrain à proximité au Douar EL FAIDA.](2026-12-19_32-2026_432384.md) | C.T. LAMHADI | TAROUDANNT |
@@ -141,8 +141,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:30 | 31/2026 | [Travaux de maintenance des canalisation des douars bhalil – ait ishak almakina copp lmserj et douar ouled ali à la commu](2026-12-14_31-2026_427050.md) | Commune rurale de OUED ROMMANE | MEKNES |
 | 14/12/2026 11:00 | 38/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-14_38-2026-CA_428018.md) | COMMUNE ADREJ | SEFROU |
 | 14/12/2026 11:00 | 24/SB/2026 | [Aménagement deux station de pompage aux douars OUARMDAZ ET TAGULEDIMT](2026-12-14_24-SB-2026_427907.md) | Commune rurale de SIDI BOAAL | TAROUDANNT |
-| 14/12/2026 11:00 | 14/2026 | [FOURNITURE ET POSE DES TUYAUX POUR AMENAGEMENT DES POINTS D'EAU PUBLICS DE DIVERS DOUAR DE LA COMMUNE IDA OU GAILAL EXER](2026-12-14_14-2026_428742.md) | C.T. de IDA OU GAILAL | TAROUDANNT |
-| 14/12/2026 10:30 | 51/2026 | [Travaux De Renforcement de la piste par un mur de soutènement au Douar ASSKAR à la commune Ait M’Zal](2026-12-14_51-2026_427203.md) | Commune AIT M'ZAL | CHTOUKA-AIT BAHA |
-| 14/12/2026 10:20 | BCCAC26/2026 | [Réfection du réseau d’assainissement](2026-12-14_BCCAC26-2026_426787.md) | COMMUNE AIN CHEGGAG | SEFROU |
-| 14/12/2026 10:15 | BCCAC25/2026 | [Réalisation des ralentisseurs de vitesse (dos d’âne) au centre Ain Cheggag](2026-12-14_BCCAC25-2026_425598.md) | COMMUNE AIN CHEGGAG | SEFROU |
-| 14/12/2026 10:05 | 45/2026/KH | [Travaux de curage des ouvrages d'assainissement dans le réseau routier de la DPETL de Khémisset.](2026-12-14_45-2026-KH_427812.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
