@@ -23,8 +23,9 @@ import time
 import unicodedata
 import zipfile
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
@@ -37,7 +38,7 @@ ROOT = Path(__file__).resolve().parent
 STATE_FILE = ROOT / "data" / "seen.json"
 CONFIG_FILE = ROOT / "config.json"
 OUT_DIR = ROOT / "out"
-MAROC_TZ = timezone(timedelta(hours=1))  # heure du Maroc (hors Ramadan)
+MAROC_TZ = ZoneInfo("Africa/Casablanca")  # suit les changements d'heure officiels
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
