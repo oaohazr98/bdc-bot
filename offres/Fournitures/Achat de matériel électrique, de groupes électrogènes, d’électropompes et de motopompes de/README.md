@@ -2,20 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:30 | 35/2026 | [Acquisition de deux systèmes de pompage solaire au profit de deux puits au douar AGAFAY à la Commune d'Amskroud](2026-12-21_35-2026_431573.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
+| 22/12/2026 09:00 | 20/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-22_20-2026-CB_433011.md) | Commune rurale de BOURD | TAZA |
+| 23/12/2026 12:00 | 05/2026 | [Achat des motopompes destiné aux éleveurs s relevant de la Région de Guelmim Oued Noun](2026-12-23_05-2026_434103.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE GUELMIM OUED NOUN | GUELMIM |
+
+## Clôturés (57)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 10:45 | 33/2026/CD/SMBC | [FOURNITURE, POSE ET RACCORDEMENT DES ÉQUIPEMENTS NÉCESSAIRES À L'INSTALLATION DE LA SALLE DE MATURATION DES FRUITS ET LÉ](2026-12-21_33-2026-CD-SMBC_433238.md) | Commune urbaine de ED-DAKHLA | OUED ED DAHAB, DAKHLA |
 | 21/12/2026 10:00 | 49/2026 | [ACHAT DES PLAQUES SOLAIRE AU PROFIT DES DOUARS TAKHOUCHTE; KLAT; TAMRADOUTE ; IMIDER ;TAFERNT ; TALMSSAOUT ET TAMDENST L](2026-12-21_49-2026_433441.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
 | 21/12/2026 10:00 | 13/2026/CS | [Acquisition et installation de matériel électrique et électronique à la Commune Territoriale de Sfafaa, Province de Sidi](2026-12-21_13-2026-CS_433362.md) | Collectivité territoriale de SFAFAA | SIDI SLIMANE |
-| 21/12/2026 10:45 | 33/2026/CD/SMBC | [FOURNITURE, POSE ET RACCORDEMENT DES ÉQUIPEMENTS NÉCESSAIRES À L'INSTALLATION DE LA SALLE DE MATURATION DES FRUITS ET LÉ](2026-12-21_33-2026-CD-SMBC_433238.md) | Commune urbaine de ED-DAKHLA | OUED ED DAHAB, DAKHLA |
-| 22/12/2026 09:00 | 20/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-22_20-2026-CB_433011.md) | Commune rurale de BOURD | TAZA |
-
-## Clôturés (53)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 21/12/2026 09:30 | 35/2026 | [Acquisition de deux systèmes de pompage solaire au profit de deux puits au douar AGAFAY à la Commune d'Amskroud](2026-12-21_35-2026_431573.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
 | 20/12/2026 17:20 | 06/2026 | [ACHAT DE PETIT MATERIEL POUR LES B.M.H](2026-12-20_06-2026_433631.md) | GROUPEMENT DES COMMUNES TERRITORIALES DIR POUR LA GESTION DU SERVICE HYGIENE | BENI MELLAL |
 | 19/12/2026 12:00 | PCAO/2026/58 | [Fourniture de matériel pour un point d’eau au Douar Ouled Mhammed Ben Slimane commune Isly](2026-12-19_PCAO-2026-58_432336.md) | Commune d'ISLY | OUJDA-ANGAD |
 | 18/12/2026 18:00 | 16/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-18_16-TOUB-2026_432246.md) | C.T. de TOUBKAL | TAROUDANNT |

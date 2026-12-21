@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 12:00 | 116/2026 | [Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca r](2026-12-24_116-2026_434130.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 
 ## Clôturés (5)
 

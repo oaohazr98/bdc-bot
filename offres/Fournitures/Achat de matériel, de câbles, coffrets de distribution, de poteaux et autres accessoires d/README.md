@@ -2,18 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 12/2026 | [Achats de petit outillage et petit équipement.](2026-12-21_12-2026_433627.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 21/12/2026 10:00 | 19/2026 | [ACHAT DE FOURNITURE GAINE TPC ROUGE AU PROFILE DE LA COMMUNE H’SSYIA](2026-12-21_19-2026_432884.md) | Commune rurale de H'SSYIA | TINGHIR |
 | 21/12/2026 10:00 | 74/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-21_74-2026-EDST_433387.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 21/12/2026 12:00 | 12/2026 | [Achats de petit outillage et petit équipement.](2026-12-21_12-2026_433627.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
-
-## Clôturés (5)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 16/12/2026 12:30 | 11/2026 | [Achat des panneaux solaires pour branchement basse tension et recharge du matériel de transmissions, destinés à l’Inspec](2026-12-16_11-2026_430121.md) | INSPECTION GENERALE DES FORCES AUXILIAIRES - ZONE SUD | AGADIR IDA OU TANANE |
 | 14/12/2026 10:00 | 25/ENSSUP/2026 | [Achat de câbles, coffrets et autres accessoires de branchements basse tension au profit de l’Ecole Normale Supérieure Té](2026-12-14_25-ENSSUP-2026_427746.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 13/12/2026 12:00 | 51/2026 | [achat de petit matériels électrique](2026-12-13_51-2026_427053.md) | Commune rurale de OUED MALHA | CHEFCHAOUEN |

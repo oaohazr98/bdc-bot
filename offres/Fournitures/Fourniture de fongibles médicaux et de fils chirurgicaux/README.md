@@ -2,23 +2,26 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 121/2026 | [Achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-21_121-2026_433271.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
-| 21/12/2026 11:00 | 105/2026/ESTg/GSTTTA | [Achat de trocart de biopsie pour district sanitaire de Tanger.](2026-12-21_105-2026-ESTg-GSTTTA_432153.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 21/12/2026 12:00 | 19/DSHH/2026/GST-CS | [FOURNITURE DE FONGIBLES MEDICAUX A L HOPITAL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-21_19-DSHH-2026-GST-CS_433734.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 21/12/2026 12:00 | 18/DSHH/2026/GST-CS | [Fourniture de fongibles médicaux à l'hôpital Al Hassani relevant du DISTRICT SANITAIRE HAY HASSANI](2026-12-21_18-DSHH-2026-GST-CS_433728.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 22/12/2026 12:00 | 52/2026 | [Achat de matières d’œuvre et fournitures de consommables médicaux et de fils chirurgicaux.](2026-12-22_52-2026_433018.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 22/12/2026 13:00 | 103/2026/ESTg/GSTTTA | [Achat des dispositifs médicaux pour les différents services du district sanitaire de Tanger.](2026-12-22_103-2026-ESTg-GSTTTA_431832.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 23/12/2026 11:00 | BCDGST/9/2026 | [ACHAT DE KITS DE PRELEVEMENT DANS LE CADRE DE LA RIPOSTE ANT-DIPHTERIE](2026-12-23_BCDGST-9-2026_433025.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
+| 23/12/2026 12:00 | 04/2026 | [Achat de fourniture médicaux et fils chirurgicaux pour les établissements sanitaires relevant du district sanitaire de S](2026-12-23_04-2026_434063.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 23/12/2026 12:00 | 113/MCK/2026 | [Fourniture de fongible médicaux au profit d'un détenu malade de la Maison centrale de kenitra](2026-12-23_113-MCK-2026_433998.md) | DIRECTEUR DE LA MAISON CENTRALE DE KENITRA | KENITRA |
+| 23/12/2026 12:00 | 71/2026 | [Achat Des Fongibles Médicaux au profit des établissements sanitaire Relevant Du District Sanitaire M’diq-Fnideq.](2026-12-23_71-2026_433514.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (48)
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 19/DSHH/2026/GST-CS | [FOURNITURE DE FONGIBLES MEDICAUX A L HOPITAL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-21_19-DSHH-2026-GST-CS_433734.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 21/12/2026 12:00 | 18/DSHH/2026/GST-CS | [Fourniture de fongibles médicaux à l'hôpital Al Hassani relevant du DISTRICT SANITAIRE HAY HASSANI](2026-12-21_18-DSHH-2026-GST-CS_433728.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 21/12/2026 11:00 | 105/2026/ESTg/GSTTTA | [Achat de trocart de biopsie pour district sanitaire de Tanger.](2026-12-21_105-2026-ESTg-GSTTTA_432153.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 21/12/2026 10:00 | 121/2026 | [Achat des fongibles pour le centre hospitalier provincial de khénifra](2026-12-21_121-2026_433271.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |
 | 21/12/2026 09:00 | BCDSR/19/2026 | [Achat de fongibles médicaux.](2026-12-21_BCDSR-19-2026_432798.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 19/12/2026 16:15 | 42/2026 | [Achat de dispositif médicaux destines au district sanitaire AIN CHOCK](2026-12-19_42-2026_432804.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 19/12/2026 13:00 | 40/2026 | [Achat de dispositifs médicaux pour le district sanitaire Ain Chock](2026-12-19_40-2026_432543.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |

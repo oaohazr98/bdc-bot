@@ -2,20 +2,20 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 41/2026 | [Abonnements aux Plateformes de IA au profit de la commune de Berrechid,](2026-12-21_41-2026_431632.md) | Commune urbaine de BERRECHID | BERRECHID |
-| 21/12/2026 10:00 | 110/FSSM/2026 | [Réalisation et production d'un film institutionnel (support multimédia) pour la faculté des sciences Semlalia Marrakech](2026-12-21_110-FSSM-2026_432233.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 21/12/2026 10:30 | 31/2026 | [Réalisation d’un film institutionnel au profit de l’Université Sidi Mohamed Ben Abdellah de Fès.](2026-12-21_31-2026_433501.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
-| 21/12/2026 11:00 | 55/2026 | [Conception graphique, fabrication, impression, finition et installation de deux (02) banderoles grand format destinées à](2026-12-21_55-2026_432526.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 23/12/2026 16:00 | BC36/2026/ABHS | [Conception, la réalisation et la pose des panneaux de signalisation (sensibilisation et information) aux alentours des r](2026-12-23_BC36-2026-ABHS_429742.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | BOULEMANE, TAZA, KENITRA, KHEMISSET, SIDI KACEM |
 
-## Clôturés (5)
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 11:00 | 55/2026 | [Conception graphique, fabrication, impression, finition et installation de deux (02) banderoles grand format destinées à](2026-12-21_55-2026_432526.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 21/12/2026 10:30 | 31/2026 | [Réalisation d’un film institutionnel au profit de l’Université Sidi Mohamed Ben Abdellah de Fès.](2026-12-21_31-2026_433501.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
+| 21/12/2026 10:00 | 41/2026 | [Abonnements aux Plateformes de IA au profit de la commune de Berrechid,](2026-12-21_41-2026_431632.md) | Commune urbaine de BERRECHID | BERRECHID |
+| 21/12/2026 10:00 | 110/FSSM/2026 | [Réalisation et production d'un film institutionnel (support multimédia) pour la faculté des sciences Semlalia Marrakech](2026-12-21_110-FSSM-2026_432233.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 18/12/2026 12:00 | 14/2026/DRANEFBMK | [Conception graphique, réécriture du contenu, mise en page et Impression du Rapport d'Activité 2025 au profit de la Direc](2026-12-18_14-2026-DRANEFBMK_431458.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 16/12/2026 16:00 | 110/ISITT/2026 | [Conception, réalisation et hébergement du site web institutionnel en tant que support multimédia pour la publicité, et d](2026-12-16_110-ISITT-2026_430556.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 11:00 | 25/2026/CARDT | [Réalisation des prestations de publicité et support multimédia du Salon Régional Des Produits de Terroir à Zagora](2026-12-14_25-2026-CARDT_426206.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, ZAGORA |

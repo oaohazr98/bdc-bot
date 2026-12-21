@@ -2,26 +2,26 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 13/2026/CAAT | [Achat de petit matériel pour les B.M.H](2026-12-21_13-2026-CAAT_432610.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
-| 21/12/2026 12:00 | 202/AE/2026 | [Acquisition d'une pompe péristaltique](2026-12-21_202-AE-2026_433131.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 21/12/2026 12:00 | 201/AE/2026 | [Acquisition d’un distributeur en tubes et bouteilles automatisé](2026-12-21_201-AE-2026_433126.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 21/12/2026 12:00 | 203/AE/2026 | [Acquisition d’une plaque chauffante 4 postes avec agitation](2026-12-21_203-AE-2026_433140.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 21/12/2026 12:00 | 16/DSHH/2026/GST-CS | [FOURNITURE DE CASSETTE DE RADIOLOGIE POUR NUMERISEUR Marque : AGFA Modèle : CR-15X AU SERVICE DE RADIOLOGIE A L HOPITAL ](2026-12-21_16-DSHH-2026-GST-CS_433720.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 21/12/2026 15:00 | 08/2026 | [Achat de matériels medico-hospitalier pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_08-2026_433086.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
-| 21/12/2026 15:00 | 07/2026 | [Achat de materiels medico-technique pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_07-2026_433078.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 22/12/2026 14:00 | 204/AE/2026 | [Acquisition de l' Extension du secours électrique à l'ensemble du nouveau bâtiment](2026-12-22_204-AE-2026_433151.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 
-## Clôturés (69)
+## Clôturés (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 15:00 | 08/2026 | [Achat de matériels medico-hospitalier pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_08-2026_433086.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 21/12/2026 15:00 | 07/2026 | [Achat de materiels medico-technique pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_07-2026_433078.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 21/12/2026 12:00 | 202/AE/2026 | [Acquisition d'une pompe péristaltique](2026-12-21_202-AE-2026_433131.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 21/12/2026 12:00 | 201/AE/2026 | [Acquisition d’un distributeur en tubes et bouteilles automatisé](2026-12-21_201-AE-2026_433126.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 21/12/2026 12:00 | 203/AE/2026 | [Acquisition d’une plaque chauffante 4 postes avec agitation](2026-12-21_203-AE-2026_433140.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 21/12/2026 12:00 | 16/DSHH/2026/GST-CS | [FOURNITURE DE CASSETTE DE RADIOLOGIE POUR NUMERISEUR Marque : AGFA Modèle : CR-15X AU SERVICE DE RADIOLOGIE A L HOPITAL ](2026-12-21_16-DSHH-2026-GST-CS_433720.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 21/12/2026 10:00 | 13/2026/CAAT | [Achat de petit matériel pour les B.M.H](2026-12-21_13-2026-CAAT_432610.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 09:00 | 106/2026 | [Fourniture des petits outillages et petits équipements pour la polyclinique CNSS KENITRA](2026-12-21_106-2026_431933.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 19/12/2026 17:00 | BC-259-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-19_BC-259-ISSS-2026_432132.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 18/12/2026 16:10 | 103/2026/GST | [Achat Et Installation D’équipement Medico-Hospitalier De District Sanitaire De Ouazzane.](2026-12-18_103-2026-GST_431544.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |

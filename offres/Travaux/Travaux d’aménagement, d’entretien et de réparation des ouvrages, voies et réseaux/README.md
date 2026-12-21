@@ -2,31 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
-| 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
-| 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
-| 21/12/2026 10:00 | 05/2026 | [: aménagement de Ralentisseur de vitesse (dos d'âne) en caoutchouc au profit de la commune Outabouabane.](2026-12-21_05-2026_432835.md) | Commune rurale de OUTA BOUABANE | TAOUNATE |
-| 21/12/2026 10:00 | 52/2026 | [TRAVAUX D'AMENAGEMENT DE DALLAGE AU CENTRE AIT BEN ATTOU A LA COMMUNE TIGRIGRA](2026-12-21_52-2026_432723.md) | CT TIGRIGRA | IFRANE |
-| 21/12/2026 10:00 | 22/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-21_22-2026_433144.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
-| 21/12/2026 10:00 | 22/2026 | [Travaux de creusement d'un forage d'eau par méthode rotative au DOUAR AIT BEN AHMED, MYGOU KEROUAL ET AIT SLIMANE](2026-12-21_22-2026_433348.md) | Commune rurale de AIT MAJDEN | AZILAL |
-| 21/12/2026 10:15 | 50/2026 | [APPROFONDISSEMENT DE DEUX PUITS CREUSES PAR SONDAGE AU DOUARS; IDAKHSSAN ET BOUMAZIR CT TISRASSE GESTION 2026](2026-12-21_50-2026_433452.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
-| 21/12/2026 10:20 | 51/2026 | [AMENAGEMENT DE LA PISTE ALLANT AU DOUAR AMZAOUROU SUR 4 KM A LA CT TISRASSE GESTION 2026](2026-12-21_51-2026_433495.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
-| 21/12/2026 11:00 | 33/2026 | [Exécution des Ralentisseur de vitesse dos d’âne en caoutchouc jaune/noir 100*35*5cm au profit de la commune de BAB MARZO](2026-12-21_33-2026_432413.md) | COMMUNE BAB MARZOUKA | TAZA |
-| 21/12/2026 12:00 | 19/2026 | [Achat et pose des plaques d énergie solaire pour puit douar id addi](2026-12-21_19-2026_432260.md) | Commune rurale de SMIMOU | ESSAOUIRA |
-| 21/12/2026 12:00 | 31/2026 | [Aménagement fossé bétonné aux differents douar au commune de bab tiouka](2026-12-21_31-2026_433218.md) | COMMUNE BAB TIOUKA | SIDI KACEM |
-| 21/12/2026 12:00 | 33/CTCSG/2026 | [Travaux de creusement et de remblaiement des tombes d’inhumation au cimetière Al Ghofrane, sis à Commune Mejjatia Ouled ](2026-12-21_33-CTCSG-2026_432011.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
-| 21/12/2026 12:00 | 35/2026 | [Entretien courant de voies (Travaux de la signalisation routière horizontale à la ville d'ifrane).](2026-12-21_35-2026_433568.md) | Commune urbaine de IFRANE | IFRANE |
-| 21/12/2026 12:00 | 06/2026 | [TRAVAUX D'AMÉNAGEMENT DE TROIS ENTRES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA COMMUNE BNI TSIRISS – PROVINCE DE SIDI](2026-12-21_06-2026_433471.md) | Commune rurale de BNI TSIRISS | SIDI BENNOUR |
-| 21/12/2026 12:00 | 24/2026 | [TRAVAUX D’AMENAGEMENT DES MURS DE CLOTURE DES CIMETIERES DE LA COMMUNE AIT OUFQA PROVINCE DE TIZNIT.](2026-12-21_24-2026_433710.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 21/12/2026 12:30 | 33/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_33-2026_433162.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
-| 21/12/2026 13:00 | 222/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-21_222-2026_430678.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
-| 21/12/2026 14:00 | 47/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE](2026-12-21_47-2026-DRPS_433487.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
-| 21/12/2026 14:00 | 014/2025 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-21_014-2025_433298.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 21/12/2026 16:15 | 34/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_34-2026_433561.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 22/12/2026 09:00 | 47-2026 | [Fourniture et pose de câbles du réseau local pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_47-2026_433084.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 09:30 | 35/2026/CA | [TRAVAUX D'AMENAGEMENT DU RESEAU D'ASSAINISSEMENT AU CENTRE ASSOUL, COMMUNE ASSOUL.](2026-12-22_35-2026-CA_433729.md) | Commune rurale de ASSOUL | TINGHIR |
@@ -35,12 +14,36 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
 | 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
+| 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
+| 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 
-## Clôturés (151)
+## Clôturés (172)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
+| 21/12/2026 14:00 | 47/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE](2026-12-21_47-2026-DRPS_433487.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 21/12/2026 14:00 | 014/2025 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-21_014-2025_433298.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
+| 21/12/2026 13:00 | 222/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-21_222-2026_430678.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 21/12/2026 12:30 | 33/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_33-2026_433162.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
+| 21/12/2026 12:00 | 19/2026 | [Achat et pose des plaques d énergie solaire pour puit douar id addi](2026-12-21_19-2026_432260.md) | Commune rurale de SMIMOU | ESSAOUIRA |
+| 21/12/2026 12:00 | 31/2026 | [Aménagement fossé bétonné aux differents douar au commune de bab tiouka](2026-12-21_31-2026_433218.md) | COMMUNE BAB TIOUKA | SIDI KACEM |
+| 21/12/2026 12:00 | 33/CTCSG/2026 | [Travaux de creusement et de remblaiement des tombes d’inhumation au cimetière Al Ghofrane, sis à Commune Mejjatia Ouled ](2026-12-21_33-CTCSG-2026_432011.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
+| 21/12/2026 12:00 | 35/2026 | [Entretien courant de voies (Travaux de la signalisation routière horizontale à la ville d'ifrane).](2026-12-21_35-2026_433568.md) | Commune urbaine de IFRANE | IFRANE |
+| 21/12/2026 12:00 | 06/2026 | [TRAVAUX D'AMÉNAGEMENT DE TROIS ENTRES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA COMMUNE BNI TSIRISS – PROVINCE DE SIDI](2026-12-21_06-2026_433471.md) | Commune rurale de BNI TSIRISS | SIDI BENNOUR |
+| 21/12/2026 12:00 | 24/2026 | [TRAVAUX D’AMENAGEMENT DES MURS DE CLOTURE DES CIMETIERES DE LA COMMUNE AIT OUFQA PROVINCE DE TIZNIT.](2026-12-21_24-2026_433710.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 21/12/2026 11:00 | 33/2026 | [Exécution des Ralentisseur de vitesse dos d’âne en caoutchouc jaune/noir 100*35*5cm au profit de la commune de BAB MARZO](2026-12-21_33-2026_432413.md) | COMMUNE BAB MARZOUKA | TAZA |
+| 21/12/2026 10:20 | 51/2026 | [AMENAGEMENT DE LA PISTE ALLANT AU DOUAR AMZAOUROU SUR 4 KM A LA CT TISRASSE GESTION 2026](2026-12-21_51-2026_433495.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
+| 21/12/2026 10:15 | 50/2026 | [APPROFONDISSEMENT DE DEUX PUITS CREUSES PAR SONDAGE AU DOUARS; IDAKHSSAN ET BOUMAZIR CT TISRASSE GESTION 2026](2026-12-21_50-2026_433452.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
+| 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
+| 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
+| 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 21/12/2026 10:00 | 05/2026 | [: aménagement de Ralentisseur de vitesse (dos d'âne) en caoutchouc au profit de la commune Outabouabane.](2026-12-21_05-2026_432835.md) | Commune rurale de OUTA BOUABANE | TAOUNATE |
+| 21/12/2026 10:00 | 52/2026 | [TRAVAUX D'AMENAGEMENT DE DALLAGE AU CENTRE AIT BEN ATTOU A LA COMMUNE TIGRIGRA](2026-12-21_52-2026_432723.md) | CT TIGRIGRA | IFRANE |
+| 21/12/2026 10:00 | 22/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-21_22-2026_433144.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
+| 21/12/2026 10:00 | 22/2026 | [Travaux de creusement d'un forage d'eau par méthode rotative au DOUAR AIT BEN AHMED, MYGOU KEROUAL ET AIT SLIMANE](2026-12-21_22-2026_433348.md) | Commune rurale de AIT MAJDEN | AZILAL |
 | 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
@@ -120,24 +123,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:00 | 33/2026 | [Travaux d’aménagement de la piste avec revêtement en pavé au douar EL HAOUZIA à partir de château d'eau sur une longueur](2026-12-15_33-2026_428410.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
 | 15/12/2026 09:00 | 31/2026 | [FOURNITURE ET POSE RALENTISSEUR DE VITESSE DES VOIES PUBLIQUES A LA COMMUNE DE MARTIL.](2026-12-15_31-2026_428472.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 15/12/2026 08:30 | 77/2026 | [ENTRETIEN COURANT DE VOIES](2026-12-15_77-2026_429216.md) | Commune de BOUMIA | MIDELT |
-| 14/12/2026 23:00 | SO/BDC_24/2026 | [AMÉNAGEMENT SIÈGES ASSOCIATIONS : AIT ALI OUHEMMOU ET AIT OUSSAIH A LA COMMUNE SIDI OUAAZIZ.](2026-12-14_SO-BDC_24-2026_429577.md) | Commune rurale de SIDI OUAZIZ | TAROUDANNT |
-| 14/12/2026 22:00 | AAPBCN-17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DES PUITS DES DOUARS TAAFROUKT](2026-12-14_AAPBCN-17-2026-Equi-sol-ta3f_427537.md) | Commune territorial TLITE | TATA |
-| 14/12/2026 21:30 | 42/2026 | [travaux d’aménagement d’entretien et réparation des ouvrages voies et réseau au colonie de vacance ouadzagh relevant de ](2026-12-14_42-2026_429568.md) | DIRECTEUR PROVINCIAL JEUNESSE ET SPORT TAOUNATE | TAOUNATE |
-| 14/12/2026 15:10 | BC/TA49/2026 | [Travaux de signalisation horizontale de RN10 du PK 115+177 au PK 127+216, Province de Taroudant](2026-12-14_BC-TA49-2026_429377.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 14/12/2026 14:30 | 50/2026/CHRG | [FOURNITURE ET POSE DES CAMERA DE LA SURVEILLANCE AU PROFIT DE LA CHR GUELMIM](2026-12-14_50-2026-CHRG_429031.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
-| 14/12/2026 14:30 | 159/2026 | [TRAVAUX D’ELECTRIFICATION DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE](2026-12-14_159-2026_428907.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 14:00 | 61/2026 | [Travaux d’aménagement et de décoration d’un rond-point, comprenant la réalisation d’éléments décoratifs et l’installatio](2026-12-14_61-2026_426282.md) | CT TIMAHDITE | MAROC, IFRANE |
-| 14/12/2026 14:00 | BC/14/RDOE/2026 | [Travaux d’entretien et de remise en état de fonctionnement du réseau d’éclairage public de la zone industrielle Essalam ](2026-12-14_BC-14-RDOE-2026_425882.md) | REGION de OUED EDDAHAB | DAKHLA |
-| 14/12/2026 14:00 | 37/2026 | [Entretien de la décharge publique](2026-12-14_37-2026_419069.md) | Commune urbaine de IMINTANOUTE | CHICHAOUA |
-| 14/12/2026 13:40 | 30/2026 | [Entretien courant de voies (Travaux de la signalisation routière horizontale à la ville d'ifrane).](2026-12-14_30-2026_427207.md) | Commune urbaine de IFRANE | IFRANE |
-| 14/12/2026 13:30 | 136/2026 | [Travaux d'extension du complexe socioculturel au douar IGDI à la commune Tizounine, à la Province Tata.](2026-12-14_136-2026_429321.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 13:00 | 35/2026 | [Aménagement d’Eclairage public à ksar el baraka](2026-12-14_35-2026_427605.md) | Commune territorial Tizounine | TATA |
-| 14/12/2026 13:00 | 06/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-14_06-2026-ABR_429306.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
-| 14/12/2026 12:30 | 151/2026 | [TRAVAUX DE CABLAGE ELECTRIQUE ET INFORMATIQUE DE LA 3EME ANNEXE ADMINISTRATIVE DE BOUZNIKA RELEVANT DE LA PROVINCE DE BE](2026-12-14_151-2026_428514.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 12:00 | 25/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-14_25-2026_427586.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
-| 14/12/2026 12:00 | 55/2026 | [Aménagement des voies communales avec des ralentisseurs de vitesse et panneaux de signalisation verticale à la Commune d](2026-12-14_55-2026_428460.md) | Commune rurale de GUETTAYA | MAROC, BENI MELLAL |
-| 14/12/2026 12:00 | 107/2026/INDH | [Travaux de protection d'environnement d'ouvrage dalot à douar Mazzer relevant de la CT de Boumerieme à la Province de Fi](2026-12-14_107-2026-INDH_428852.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
-| 14/12/2026 12:00 | 03/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-14_03-2026-ABR_429138.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
-| 14/12/2026 11:30 | 31/2026 | [Travaux de maintenance des canalisation des douars bhalil – ait ishak almakina copp lmserj et douar ouled ali à la commu](2026-12-14_31-2026_427050.md) | Commune rurale de OUED ROMMANE | MEKNES |
-| 14/12/2026 11:00 | 38/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-14_38-2026-CA_428018.md) | COMMUNE ADREJ | SEFROU |
-| 14/12/2026 11:00 | 24/SB/2026 | [Aménagement deux station de pompage aux douars OUARMDAZ ET TAGULEDIMT](2026-12-14_24-SB-2026_427907.md) | Commune rurale de SIDI BOAAL | TAROUDANNT |

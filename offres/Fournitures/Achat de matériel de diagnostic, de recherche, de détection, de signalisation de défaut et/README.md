@@ -2,28 +2,30 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:30 | 19/kta/2026 | [fourniture et pose des panneaux de signalisation routière](2026-12-21_19-kta-2026_432541.md) | Commune rurale de KTAOUA | ZAGORA |
-| 21/12/2026 11:00 | FSBM_BC_131/26 | [Achat de matériel de recherche dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen storage](2026-12-21_FSBM_BC_131-26_432334.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 21/12/2026 11:00 | 350/2026 | [Achat de matériel d'enseignement](2026-12-21_350-2026_433612.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 21/12/2026 12:00 | 76/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_76-FSR-2026_432717.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 21/12/2026 12:00 | 70/FSR/2026 | [Achat de matériel scientifique dans le cadre du programme Al Khawarizmi pour les besoins de la Faculté des Sciences 4 Av](2026-12-21_70-FSR-2026_431838.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 21/12/2026 12:00 | BC-268-ISSS-2026 | [Achat de matériel scientifique dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la S](2026-12-21_BC-268-ISSS-2026_433054.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 21/12/2026 12:00 | 18/12/fnc/2026 | [achat de matériel scientifique pour LISTI de l’ENSAA 2026.](2026-12-21_18-12-fnc-2026_432989.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 22:00 | 215/2026 | [Achat de matériel de mesure au profit de l'ENSA Safi (LQ)](2026-12-21_215-2026_433873.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 22/12/2026 09:00 | 103/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-22_103-2026-CRRATNG_432255.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 09:30 | 104/2026/CRRATNG | [Acquisition de matériel scientifique pour projet PRIMA](2026-12-22_104-2026-CRRATNG_432970.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 10:00 | 37/ESTE/2026 | [Achat de détecteurs de métaux](2026-12-22_37-ESTE-2026_433878.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 16:00 | 68/2026/FSTBM | [Achat d'une Automate (complément pour goniomètre : l'appareil de mesure des angles de contact) pour le Laboratoire LGIIS](2026-12-22_68-2026-FSTBM_432869.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 25/12/2026 10:00 | AV-50-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-50-ESTS-2026_433374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 25/12/2026 10:00 | AV-49-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-49-ESTS-2026_433356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 
-## Clôturés (52)
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 21/12/2026 12:00 | 76/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_76-FSR-2026_432717.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 21/12/2026 12:00 | 70/FSR/2026 | [Achat de matériel scientifique dans le cadre du programme Al Khawarizmi pour les besoins de la Faculté des Sciences 4 Av](2026-12-21_70-FSR-2026_431838.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 21/12/2026 12:00 | BC-268-ISSS-2026 | [Achat de matériel scientifique dans le cadre du projet APRT 2026, au profit de l’Institut Supérieur des Sciences de la S](2026-12-21_BC-268-ISSS-2026_433054.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 21/12/2026 12:00 | 18/12/fnc/2026 | [achat de matériel scientifique pour LISTI de l’ENSAA 2026.](2026-12-21_18-12-fnc-2026_432989.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 11:00 | FSBM_BC_131/26 | [Achat de matériel de recherche dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen storage](2026-12-21_FSBM_BC_131-26_432334.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 21/12/2026 11:00 | 350/2026 | [Achat de matériel d'enseignement](2026-12-21_350-2026_433612.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 21/12/2026 09:30 | 19/kta/2026 | [fourniture et pose des panneaux de signalisation routière](2026-12-21_19-kta-2026_432541.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 09:00 | 455/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - projet ASTER](2026-12-21_455-ENA-2026_412722.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 20/12/2026 17:00 | 41/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-20_41-2026_433577.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 20/12/2026 09:00 | 07INV-FSAC/2026 | [Achat de matériel scientifique pour (Département de Géologie-FSAC)](2026-12-20_07INV-FSAC-2026_432922.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |

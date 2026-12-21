@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 10:00 | 67/2026/EDST | [Achat des produits consommables dentaires relevant du District Sanitaire de Tétouan](2026-12-21_67-2026-EDST_433065.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-
-## Clôturés (5)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 14/12/2026 10:30 | 11-2026 | [Achat de la matière d’œuvre, petit outillage et didactique / Fourniture des consommables dentaires pour la Filière : Pro](2026-12-14_11-2026_426140.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE ET CONFECTION A MARRAKECH | MARRAKECH |
 | 14/12/2026 10:00 | 62/2026/EDST | [Achat des produits consommables dentaires relevant du District Sanitaire de Tétouan](2026-12-14_62-2026-EDST_425854.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 13/12/2026 14:10 | 80/DMSPSJ/2026 | [Fourniture des consommables dentaires au profit du centre dentaire relevant de la DMSPSJERADA](2026-12-13_80-DMSPSJ-2026_428441.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PROVINCE JERRADA | JERADA |

@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 21/12/2026 10:00 | DSSK/18/2026 | [ACHAT DE FILMS DE RADIOLOGIE POUR CDTMR DU DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-18-2026_432082.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
-
-## Clôturés (12)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 21/12/2026 09:00 | BCDSR/21/2026 | [Achat de fournitures de radiologie.](2026-12-21_BCDSR-21-2026_432802.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 19/12/2026 16:17 | 43/2026 | [Achat de fournitures pour imagerie médicale pour le district sanitaire AIN CHOCK](2026-12-19_43-2026_432822.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 17/12/2026 19:30 | 48/2026 | [ACHAT DES FILMS RADIOLOGIE.](2026-12-17_48-2026_431523.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | DAKHLA |

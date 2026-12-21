@@ -2,22 +2,22 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 118/2026/CHM6M | [TRAVAUX DE MISE À NIVEAU D’UNE PARTIE DE L’INSTALLATION ÉLECTRIQUE DE L’HÔPITAL MÈRE ET ENFANT RELEVANT DU CENTRE HOSPIT](2026-12-21_118-2026-CHM6M_431111.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
-| 21/12/2026 13:00 | 60/2026 | [Travaux de maintenance et de remise en état du système d'éclairage des terrains de sport à la Cité des Métiers et des Co](2026-12-21_60-2026_433533.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 22/12/2026 10:00 | 46/2026 | [Fourniture et pose des cellules électrique bloc étanche ainsi que l'entretien et la réparation du poste de transformatio](2026-12-22_46-2026_432542.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
 | 22/12/2026 11:00 | 21/2026 | ❌ [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-22_21-2026_433070.md) | Commune rurale de TAFTECHNA | ZAGORA |
 | 22/12/2026 11:00 | 22/2026 | [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-22_22-2026_433269.md) | Commune rurale de TAFTECHNA | ZAGORA |
 | 22/12/2026 12:00 | CONS64/2026 | [Travaux de réalisation des installations électriques, d'alimentation et de distribution basse tension, ainsi que du rése](2026-12-22_CONS64-2026_431435.md) | CAISSE NATIONALE DE SECURITE SOCIALE | IFRANE |
 | 24/12/2026 10:00 | AMG26-031 | [Fourniture et main d'œuvre pour les travaux d'installation des équipements solaires pour l'alimentation en électricité d](2026-12-24_AMG26-031_432760.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (10)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 13:00 | 60/2026 | [Travaux de maintenance et de remise en état du système d'éclairage des terrains de sport à la Cité des Métiers et des Co](2026-12-21_60-2026_433533.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 21/12/2026 10:00 | 118/2026/CHM6M | [TRAVAUX DE MISE À NIVEAU D’UNE PARTIE DE L’INSTALLATION ÉLECTRIQUE DE L’HÔPITAL MÈRE ET ENFANT RELEVANT DU CENTRE HOSPIT](2026-12-21_118-2026-CHM6M_431111.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 17/12/2026 14:30 | 22/2026 | [Renforcement de réseau électrique de la cuisine de la prison locale oued laou](2026-12-17_22-2026_431209.md) | DIRECTEUR DE LA PRISON LOCALE D'OUED-LAOU TETOUAN | TETOUAN |
 | 16/12/2026 17:00 | 100/DMSPSD/2026 | [Travaux de branchement d’électricité -raccordement à 22 KV du dispensaire rural BM ZIANE — TSAFT relevant de la Délégati](2026-12-16_100-DMSPSD-2026_430663.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 16/12/2026 15:00 | 132/2026 | [Fourniture pose et installation d'un réseau de panneaux solaires LED](2026-12-16_132-2026_428371.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |

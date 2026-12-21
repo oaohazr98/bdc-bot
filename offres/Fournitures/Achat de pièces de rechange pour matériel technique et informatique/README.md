@@ -2,22 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 76/2026 | [ACHAT DE CIRE A OS POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_76-2026_432452.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 21/12/2026 10:00 | 77/2026 | [ACHAT DE TONER POUR IMPRIMANTE PANTUM POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_77-2026_432469.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
-| 21/12/2026 10:30 | 65/ONSSA/DR-RSK/2026 | [Acquisition de pièces de rechange destinées à la réparation et à la remise en état du matériel informatique des services](2026-12-21_65-ONSSA-DR-RSK-2026_432521.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
-| 21/12/2026 11:00 | FSBM_BC_134/26 | [Achat de fournitures informatiques pour le laboratoire LPMC de la FSBM](2026-12-21_FSBM_BC_134-26_432460.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 21/12/2026 11:00 | FSBM_BC_132/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-21_FSBM_BC_132-26_432344.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 21/12/2026 11:00 | 19/2026 | [Achat de fournitures informatiques au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_19-2026_433725.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
-| 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
-| 21/12/2026 12:00 | 20/2026 | [L’acquisition du Matériel Informatique destiné à la direction régionale de l’Entraide Nationale Souss Massa et les direc](2026-12-21_20-2026_432390.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
-| 21/12/2026 12:00 | 75/2026 | [Achat de Toner 59A pour l'hôpital azzamouri de Kenitra](2026-12-21_75-2026_432424.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 21/12/2026 12:00 | 22/2026 | [ACHAT FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-21_22-2026_432965.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
-| 21/12/2026 13:00 | 15/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR LE COMPTE DE LA COMMUNE LAMHARZA](2026-12-21_15-2026_432484.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
 | 22/12/2026 10:00 | 11-2026-PRD-TETOUAN | [Achat de matières d’œuvres et petit outillage (Informatique) destinés à la formation en faveur du centre de formation si](2026-12-22_11-2026-PRD-TETOUAN_433565.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 22/12/2026 10:00 | 53/2026 | [achat et installations des cartes des climatiseurs](2026-12-22_53-2026_433591.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 22/12/2026 10:00 | 22/2026 | [ACHAT DE FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE A LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI REGION DE MA](2026-12-22_22-2026_433023.md) | Commune AYIR | SAFI |
@@ -25,12 +13,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 37/2026 | [Achat de fourniture informatique et de logiciels au profit de l'école supérieure de Technologie Khénifra.](2026-12-22_37-2026_433190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 22/12/2026 12:00 | 56/26 | [Achat de fournitures informatiques](2026-12-22_56-26_433665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
+| 23/12/2026 12:00 | 60/2026 | [Achat de fournitures informatiques, dans le cadre du PE N° 6/RS/2022.](2026-12-23_60-2026_433187.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 23/12/2026 15:00 | 13/2026/CFTAZA | [Achat de la matière d’œuvre et petits outillage destinés à la formation pour les filières informatiques au profit du Com](2026-12-23_13-2026-CFTAZA_434101.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAZA | TAZA |
+| 23/12/2026 15:00 | 26/2026 | [Achat de fourniture pour matériel technique et informatique de la commune de Bni Lent province de Taza.](2026-12-23_26-2026_433991.md) | COMMUNE BNI LENT | TAZA |
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 
-## Clôturés (84)
+## Clôturés (96)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 13:00 | 15/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR LE COMPTE DE LA COMMUNE LAMHARZA](2026-12-21_15-2026_432484.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
+| 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
+| 21/12/2026 12:00 | 20/2026 | [L’acquisition du Matériel Informatique destiné à la direction régionale de l’Entraide Nationale Souss Massa et les direc](2026-12-21_20-2026_432390.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 21/12/2026 12:00 | 75/2026 | [Achat de Toner 59A pour l'hôpital azzamouri de Kenitra](2026-12-21_75-2026_432424.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 21/12/2026 12:00 | 22/2026 | [ACHAT FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-21_22-2026_432965.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |
+| 21/12/2026 11:00 | FSBM_BC_134/26 | [Achat de fournitures informatiques pour le laboratoire LPMC de la FSBM](2026-12-21_FSBM_BC_134-26_432460.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 21/12/2026 11:00 | FSBM_BC_132/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-21_FSBM_BC_132-26_432344.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 21/12/2026 11:00 | 19/2026 | [Achat de fournitures informatiques au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_19-2026_433725.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
+| 21/12/2026 10:30 | 39/2026 | [ACHAT DE FOURNITURES POUR MATERIEL INFORMATIQUE ET TECHNIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE GUELMIM AREF GON.](2026-12-21_39-2026_431516.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUELMIM | GUELMIM |
+| 21/12/2026 10:30 | 65/ONSSA/DR-RSK/2026 | [Acquisition de pièces de rechange destinées à la réparation et à la remise en état du matériel informatique des services](2026-12-21_65-ONSSA-DR-RSK-2026_432521.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
+| 21/12/2026 10:00 | 76/2026 | [ACHAT DE CIRE A OS POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_76-2026_432452.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
+| 21/12/2026 10:00 | 77/2026 | [ACHAT DE TONER POUR IMPRIMANTE PANTUM POUR L'HOPITAL AZZAMOURI DE KENITRA](2026-12-21_77-2026_432469.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 09:00 | 60/ENCG-UMI/2026 | [Achat de six tablettes destinées aux membres de l’équipe de recherche du laboratoire LAPREMI-ENCG-UMI.](2026-12-21_60-ENCG-UMI-2026_432555.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 21/12/2026 09:00 | 41/2026 | [Achat de fournitures et accessoires informatiques](2026-12-21_41-2026_433716.md) | Commune rurale de SIDI BOUSBER | OUEZZANE |
 | 20/12/2026 12:00 | 14/2026 | [Achat de pièce de rechange pour matériel informatique](2026-12-20_14-2026_415051.md) | Commune EL GANTOUR | YOUSSOUFIA |

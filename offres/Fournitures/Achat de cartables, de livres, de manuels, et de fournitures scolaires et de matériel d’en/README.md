@@ -2,10 +2,33 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 19:00 | 46/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-21_46-2026ESTN_BI_433849.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
+| 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 11:00 | 45/EXP/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT DESTINEES AU CENTRE DE LA DEUXIEME CHANCE RELEVANT DE LA DIRECTION PROVINCIALE DE SI](2026-12-22_45-EXP-2026_433750.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
+| 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 23/12/2026 12:00 | 20/2026/FLLAN | [Achat de matériel d'enseignement et de laboratoire: Vidéoprojecteur destiné aux laboratoires de recherche de la faculté](2026-12-23_20-2026-FLLAN_434014.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 23/12/2026 12:00 | 19/EXP/2026 | [Achat de Fournitures d’enseignement au profit des établissements scolaires primaires, secondaire collégial et secondaire](2026-12-23_19-EXP-2026_433969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BEN MSIK | CASABLANCA |
+| 23/12/2026 12:00 | 28/EXP/2026 | [Achat de Fournitures d'enseignement au profit des écoles pionnier (Activités TARL) 2éme tranche relevant de la direction](2026-12-23_28-EXP-2026_433955.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 23/12/2026 12:00 | 114/FSTE-2026 | [Achat de matériel d'enseignement dans le cadre du Master TA SIDI](2026-12-23_114-FSTE-2026_433903.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 23/12/2026 12:10 | 41/BC/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-23_41-BC-2026_434092.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 23/12/2026 14:30 | 28/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-23_28-SB-BC-2026_434171.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
+| 23/12/2026 15:00 | 24/EXP/2026 | [Achat de Fournitures d'enseignement au profit des établissements scolaires relevant de la Direction Provinciale de TAOUR](2026-12-23_24-EXP-2026_433948.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+
+## Clôturés (107)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 15:00 | QH03/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière ODAO destinés à l](2026-12-21_QH03-2026_433708.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
+| 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
+| 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
 | 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 21/12/2026 10:00 | 002/2026 | [Achat de matière, Fournitures d’enseignement et pièces de rechange](2026-12-21_002-2026_432784.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
@@ -13,22 +36,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 68FC/2026 | [Achat de matériel d'enseignement](2026-12-21_68FC-2026_433380.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 21/12/2026 10:00 | 67FC/2026 | [Achat de matériel d'enseignement](2026-12-21_67FC-2026_433371.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 21/12/2026 10:00 | 86/I2S/2026 | [Achat d’ouvrages pour l’Institut des Sciences du Sport Settat.](2026-12-21_86-I2S-2026_433276.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
-| 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
-| 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 21/12/2026 15:00 | QH03/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière ODAO destinés à l](2026-12-21_QH03-2026_433708.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
-| 21/12/2026 19:00 | 46/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-21_46-2026ESTN_BI_433849.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
-| 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 11:00 | 45/EXP/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT DESTINEES AU CENTRE DE LA DEUXIEME CHANCE RELEVANT DE LA DIRECTION PROVINCIALE DE SI](2026-12-22_45-EXP-2026_433750.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
-| 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-
-## Clôturés (96)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 21/12/2026 09:00 | 49/EXP-FBS/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-21_49-EXP-FBS-2026_433424.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 21/12/2026 09:00 | 08/2026/PRDASSILAH | [Acquisition de la Matière D’œuvre et du Petit Outillage Pour Les filières du secteur coiffure au profit de centre PRD de](2026-12-21_08-2026-PRDASSILAH_431971.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 20/12/2026 14:00 | BC-116/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel de la FST BM](2026-12-20_BC-116-2026_433101.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
@@ -118,10 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:00 | 49-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_49-2026_426878.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 14:00 | BC-MDISATT-2026 | [: Bon de Commande relatif à l achat de matériel didactique au profit de l institut spécialise des arts traditionnel de T](2026-12-12_BC-MDISATT-2026_427078.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | KHEMISSET |
 | 12/12/2026 12:45 | 10/12/FNC/2026 | [Achat de vidéoprojecteurs pour le compte Faculté des Sciences et Techniques Guelmim relevant de l’Université Ibn Zohr.](2026-12-12_10-12-FNC-2026_426817.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | GUELMIM |
-| 12/12/2026 12:00 | 46/DRC/2026 | [ACHAT DE MATERIEL ET DE FOURNITURE SCOLAIRE AU PROFIT DU CONSERVATOIRE DE MUSIQUE ET D’ART CHOREGRAPHIQUE DE Moulay Rach](2026-12-12_46-DRC-2026_426946.md) | DIRECTION REGIONALE DE LA CULTURE RABAT SALE KENITRA | RABAT |
-| 12/12/2026 12:00 | 50-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_50-2026_426885.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
-| 12/12/2026 12:00 | 18/2026/CFIE | [Achat d'Ouvrages pour la Bibliothèque du Centre de Formation des Inspecteurs de l’Enseignement à Rabat,](2026-12-12_18-2026-CFIE_426584.md) | DIRECTEUR DU CENTRE NATIONAL DE FORMATION DES INSPECTEURS DE L'ENSEIGNEMENT RABAT | RABAT |
-| 11/12/2026 17:10 | 70/2026 | [ACQUISITION DE JOUETS ÉDUCATIFS AU PROFIT DES ENFANTS ACCOMPAGNANT LEURS MÈRES À LA CRÈCHE DES PRISONS LOCALES DE CHICHA](2026-12-11_70-2026_426569.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | AL HOCEIMA, CHICHAOUA |
-| 11/12/2026 14:30 | 69/2026 | [ACHAT DE FOURNITURES SCOLAIRES ET PÉDAGOGIQUES POUR L'ITSA DE TOTOUAN BEN KARRICH](2026-12-11_69-2026_426160.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE SPECIALISE D'AGRICULTURE BEN KARRICH- TETOUAN | TETOUAN |
-| 11/12/2026 12:00 | 23/2026/COPE | [Achat d'ouvrages pour la bibliothèque du centre d'orientation et de planification de l’éducation Rabat](2026-12-11_23-2026-COPE_425215.md) | DIRECTEUR DU CENTRE ORIENTATION ET PLANIFICATION PEDAGOGIQUE RABAT | RABAT |
-| 11/12/2026 09:30 | 57/2026/DRAIRSK/BG | [Achat de fournitures scolaire destinés au programme de lutte contre l’analphabétisme dans les mosquées au profit de la d](2026-12-11_57-2026-DRAIRSK-BG_425481.md) | DELEGUE REGIONAL DES AFFAIRES ISLAMIQUES DE LA REGION RABAT SALE KENITRA | RABAT |

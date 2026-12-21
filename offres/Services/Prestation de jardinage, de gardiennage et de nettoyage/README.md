@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:00 | 0033-2026 | [Nettoyage des locaux de l’ONSSA-DR12](2026-12-23_0033-2026_433068.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 23/12/2026 12:00 | 12/12/FNC/2026 | [Prestation de jardinage et d'entretien des espaces verts de l’Ecole Nationale de Commerce et de Gestion d’Agadir du mois](2026-12-23_12-12-FNC-2026_433503.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 12:00 | 11/12/FNC/2026 | [Prestation de nettoyage et d'entretien de propreté des locaux de l'Ecole Nationale de Commerce et de Gestion d'Agadir Du](2026-12-23_11-12-FNC-2026_433425.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
+| 23/12/2026 12:10 | 1/2027-2 | [Prestation de jardinage, de gardiennage et de nettoyage des locaux de la DELEGATION REGIONALE DE TOURISME DE MARRAKECH-s](2026-12-23_1-2027-2_432876.md) | DELEGUE REGIONAL DE TOURISME MARRAKECH-SAFI | MARRAKECH, ESSAOUIRA, SAFI |
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 24/12/2026 12:00 | 12/BC/ANPME/2026 | [Travaux de jardinage et d’entretien des espaces verts de l’ANPME.](2026-12-24_12-BC-ANPME-2026_433529.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |

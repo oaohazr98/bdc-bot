@@ -2,27 +2,27 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 47/2026/OR/OZ/BC | [Aménagement et entretien des espaces verts pour divers locaux administratifs de l’ORMVAO](2026-12-21_47-2026-OR-OZ-BC_431405.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
-| 21/12/2026 10:00 | 47/2026 | [Aménagement des espaces verts (réseau d’irrigation).](2026-12-21_47-2026_432052.md) | Commune urbaine de BOUDNIB | ERRACHIDIA |
-| 21/12/2026 10:00 | 39/2026 | [ELAGAGE ET TAILLAGE DES ARBRES ET ARBUSTES](2026-12-21_39-2026_431844.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 21/12/2026 10:00 | 36/12/FNC/2026 | [Aménagement des espaces verts (système d’irrigation goutte à goutte ) pour le compte de la faculté des lettres et des sc](2026-12-21_36-12-FNC-2026_432453.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 21/12/2026 11:00 | 26/2026 | [Travaux d’aménagement des espaces verts au Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – K](2026-12-21_26-2026_432940.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
-| 21/12/2026 12:00 | 19/2026/CTT | [AMENAGEMENT D'UNE PLACE DEVANT UNE ECOLE A KSAR MOUY LA COMMUNE TERRITORIALE TADIGHOUST](2026-12-21_19-2026-CTT_432614.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
-| 21/12/2026 12:00 | 78/2026 | [Aménagement de l’espace vert au centre Al Arjat par construction d'une clôture](2026-12-21_78-2026_432547.md) | commune de shoul | SALE |
-| 21/12/2026 12:00 | 14/BC/2026 | [TRAVAUX D'AMENAGEMENT DES ESPACE VERT](2026-12-21_14-BC-2026_433434.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
 | 22/12/2026 10:00 | 22/2026 | [TRAVAUX D’AMENAGEMENT DES ESPACES VERTS A LA COMMUNE LAHRAOUINE](2026-12-22_22-2026_433310.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 22/12/2026 22:00 | 44/2026 | [Fourniture et pose de bancs publics U](2026-12-22_44-2026_429064.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 11:00 | 11/2026 | [TRAVAUX D’AMÉNAGEMENT DE L’ESPACE VERT DE LA MAISON COMMUNALE DE LA COMMUNE D’OULED HCINE – PROVINCE D’EL JADIDA.](2026-12-23_11-2026_433707.md) | Commune rurale de OULED HCINE | EL JADIDA |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (57)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 19/2026/CTT | [AMENAGEMENT D'UNE PLACE DEVANT UNE ECOLE A KSAR MOUY LA COMMUNE TERRITORIALE TADIGHOUST](2026-12-21_19-2026-CTT_432614.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
+| 21/12/2026 12:00 | 78/2026 | [Aménagement de l’espace vert au centre Al Arjat par construction d'une clôture](2026-12-21_78-2026_432547.md) | commune de shoul | SALE |
+| 21/12/2026 12:00 | 14/BC/2026 | [TRAVAUX D'AMENAGEMENT DES ESPACE VERT](2026-12-21_14-BC-2026_433434.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
+| 21/12/2026 11:00 | 26/2026 | [Travaux d’aménagement des espaces verts au Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – K](2026-12-21_26-2026_432940.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 21/12/2026 10:00 | 47/2026/OR/OZ/BC | [Aménagement et entretien des espaces verts pour divers locaux administratifs de l’ORMVAO](2026-12-21_47-2026-OR-OZ-BC_431405.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
+| 21/12/2026 10:00 | 47/2026 | [Aménagement des espaces verts (réseau d’irrigation).](2026-12-21_47-2026_432052.md) | Commune urbaine de BOUDNIB | ERRACHIDIA |
+| 21/12/2026 10:00 | 39/2026 | [ELAGAGE ET TAILLAGE DES ARBRES ET ARBUSTES](2026-12-21_39-2026_431844.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 21/12/2026 10:00 | 36/12/FNC/2026 | [Aménagement des espaces verts (système d’irrigation goutte à goutte ) pour le compte de la faculté des lettres et des sc](2026-12-21_36-12-FNC-2026_432453.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 19/12/2026 18:00 | 32/2026 | [Aménagement et entretien des espaces verts de l’ISMC Hermitage sur une superficie de 120 m².](2026-12-19_32-2026_432304.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
 | 19/12/2026 17:30 | 57/2026/CQA-SAT | [Travaux d'aménagement et d'installation.](2026-12-19_57-2026-CQA-SAT_432293.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
 | 19/12/2026 12:00 | 30/2026 | [Aménagement et entretien des espaces verts de l’ISMV Derb Ghallef sur une superficie de 250 m².](2026-12-19_30-2026_431524.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |

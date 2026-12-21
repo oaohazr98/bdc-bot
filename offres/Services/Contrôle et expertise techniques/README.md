@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 12:00 | 66/2026/EDST | [Suivi des travaux d'aménagement des structures sanitaires, ruraux et urbains, relevant du District Sanitaire de Tétouan](2026-12-21_66-2026-EDST_432197.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 22/12/2026 11:00 | 03RGON/2026 | [Contrôle, vérification, testes et validation des notes de calcules, plans, et travaux d'aménagement de l’Agence ANAPEC p](2026-12-22_03RGON-2026_433027.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | SIDI IFNI |
 | 22/12/2026 14:30 | 34/2026 | [Suivi et contrôle des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudia,](2026-12-22_34-2026_433647.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 22/12/2026 15:00 | 47/2026/AREP-CS | [CONTROLE ET EXPERTISE TECHNIQUES DES INSTALLATIONS ET EQUIPEMENTS ELECTRIQUE AU SIEGE DE L’AGENCE REGIONALE D’EXECUTION ](2026-12-22_47-2026-AREP-CS_432818.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 
-## Clôturés (41)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 66/2026/EDST | [Suivi des travaux d'aménagement des structures sanitaires, ruraux et urbains, relevant du District Sanitaire de Tétouan](2026-12-21_66-2026-EDST_432197.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 18/12/2026 12:30 | 23/2026 | [Expertise technique générale du Béton des pistes relevant aux différentes douras Ain Beida.](2026-12-18_23-2026_431729.md) | Commune rurale de AIN BEIDA | OUEZZANE |
 | 18/12/2026 12:00 | 117/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du log](2026-12-18_117-2026-DRANEF-MS_431612.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
 | 18/12/2026 10:00 | BC33/2026 | [Suivi et contrôle des travaux d'entretien et de réparation des bâtiments administratifs de la DPA de Chefchaouen.](2026-12-18_BC33-2026_431531.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |

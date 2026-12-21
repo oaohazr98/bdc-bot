@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 04/2026 | [Achat de carburants.](2026-12-21_04-2026_432682.md) | Commune rurale de ANERGUI | MAROC |
-| 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
-| 21/12/2026 12:00 | 18/2026 | [Achat de carburant nécessaires au fonctionnement de tout le matériel, véhicules, engins et porte-engins pour le chantier](2026-12-21_18-2026_433668.md) | Province de ES-SEMARA | ES-SEMARA |
-| 21/12/2026 12:30 | 07/2026 | [ACHAT DE CARBURANT ET LUBRIFIANT AU PROFIT GROUPEMENT C.T AL WAHA](2026-12-21_07-2026_433181.md) | GROUPEMENTS DES COLLECTIVITES TERRITORIALES AL WAHA | TINGHIR |
-| 21/12/2026 15:00 | 16/2026 | [ACHAT DE CARBURANT](2026-12-21_16-2026_433788.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 21/12/2026 16:00 | 21/2026 | [Achat du carburant pour les petits matériels du service des espaces verts et du BCH de la commune de Bouznika .](2026-12-21_21-2026_433443.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
 | 22/12/2026 08:30 | 39/2026 | [Achat de carburants et lubrifiants](2026-12-22_39-2026_433686.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 22/12/2026 10:30 | 09/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-22_09-2026_433455.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
@@ -21,13 +16,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:30 | 41/2026 | [ACHAT DE CARBURANT POUR LES BESOINS DE LA COMMUNE D'IMSOUANE](2026-12-22_41-2026_433913.md) | Commune de IMSOUANE | AGADIR IDA OU TANANE |
 | 23/12/2026 09:00 | 24/2026 | [ACHAT CARBURANTS ET LUBRIFIANTS](2026-12-23_24-2026_433949.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES AIT YAFELMANE POUR LA PRESERVATION DE L HYGIENE | MIDELT |
 | 23/12/2026 11:00 | 10/2026 | [ACHAT DE CARBURANT](2026-12-23_10-2026_432917.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
+| 23/12/2026 12:00 | 10/2026 | [Achat de carburant](2026-12-23_10-2026_434052.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
+| 23/12/2026 12:00 | 23/2026 | [Achat de carburant pour les véhicules relevant le parc de la commune dont consommation moteur du gazoil.](2026-12-23_23-2026_434026.md) | Commune SIDI MANSOUR | REHAMNA |
+| 23/12/2026 14:00 | 33/2026/BC/CTN | [ACHAT DE CARBURANT.](2026-12-23_33-2026-BC-CTN_433994.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 
-## Clôturés (66)
+## Clôturés (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 15:00 | 16/2026 | [ACHAT DE CARBURANT](2026-12-21_16-2026_433788.md) | Commune IMINDOUNIT | CHICHAOUA |
+| 21/12/2026 12:30 | 07/2026 | [ACHAT DE CARBURANT ET LUBRIFIANT AU PROFIT GROUPEMENT C.T AL WAHA](2026-12-21_07-2026_433181.md) | GROUPEMENTS DES COLLECTIVITES TERRITORIALES AL WAHA | TINGHIR |
+| 21/12/2026 12:00 | 16/2026 | [Achat de carburants au profit de la commune de Béni Ahmed Charkia](2026-12-21_16-2026_432716.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
+| 21/12/2026 12:00 | 18/2026 | [Achat de carburant nécessaires au fonctionnement de tout le matériel, véhicules, engins et porte-engins pour le chantier](2026-12-21_18-2026_433668.md) | Province de ES-SEMARA | ES-SEMARA |
+| 21/12/2026 10:00 | 04/2026 | [Achat de carburants.](2026-12-21_04-2026_432682.md) | Commune rurale de ANERGUI | MAROC |
 | 21/12/2026 09:00 | 50/2026 | [ACHAT DE CARBURANTS POUR LE FONCTIONNEMENT DES VÉHICULES DU PARC COMMUNAL.](2026-12-21_50-2026_433705.md) | Commune ADASSIL | CHICHAOUA |
 | 20/12/2026 14:00 | 14/2026 | [Achat de la Matière d'œuvre (Recharge de bouteille d’oxygène, Acétylène, Argon + CO2) pour CFP Khouribga](2026-12-20_14-2026_432851.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 19/12/2026 15:50 | 17/bp/2026 | [Achat de carburant](2026-12-19_17-bp-2026_432737.md) | PROVINCE DE MIDELT | MIDELT |

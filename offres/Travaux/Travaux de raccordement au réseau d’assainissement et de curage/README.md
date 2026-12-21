@@ -2,19 +2,21 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:30 | 29/2026 | [Branchement aux réseaux d’assainissement du siège de l’annexe de la commune ait Oum el bekht](2026-12-21_29-2026_433733.md) | Commune rurale de AIT OUM EL BEKHT | MAROC, BENI MELLAL |
-| 21/12/2026 12:00 | 69/2026 | [TRAVAUX DE BRANCHEMENT AU RÉSEAU D'EAU POTABLE ET D'ASSAINISSEMENT DU LYCEE COLLEGIAL SALEK RAMDAN ALOUAT A LAAYOUNE](2026-12-21_69-2026_432338.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 21/12/2026 12:00 | 47/2026 | [Aménagement des canalisations du réseau au Douar Oulad Said](2026-12-21_47-2026_432920.md) | Commune LABRIKIYNE | REHAMNA |
+| 23/12/2026 12:00 | 33/2026 | [TRAVAUX RENFORCEMENT DU RESEAU D’ASSAINISSEMENT DANS LES QUARTIERS KHNICHET SUD ET OULED DOUAD](2026-12-23_33-2026_434114.md) | Commune KHNICHET | SIDI KACEM |
+| 23/12/2026 12:00 | 37/2026/CT | [Construction de Bassin d’eau pour l’irrigation aux Douars TISNASSE et Ait Baamer](2026-12-23_37-2026-CT_432634.md) | Commune rurale de TIFNI | MAROC, AZILAL |
 | 24/12/2026 15:00 | 42/2026 | [Travaux de raccordement au réseau d’assainissement de Cinq Etablissements qui sont : Lycée Qualifiant Abou Bakr Siddiq, ](2026-12-24_42-2026_431202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 
-## Clôturés (9)
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 69/2026 | [TRAVAUX DE BRANCHEMENT AU RÉSEAU D'EAU POTABLE ET D'ASSAINISSEMENT DU LYCEE COLLEGIAL SALEK RAMDAN ALOUAT A LAAYOUNE](2026-12-21_69-2026_432338.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 21/12/2026 12:00 | 47/2026 | [Aménagement des canalisations du réseau au Douar Oulad Said](2026-12-21_47-2026_432920.md) | Commune LABRIKIYNE | REHAMNA |
+| 21/12/2026 10:30 | 29/2026 | [Branchement aux réseaux d’assainissement du siège de l’annexe de la commune ait Oum el bekht](2026-12-21_29-2026_433733.md) | Commune rurale de AIT OUM EL BEKHT | MAROC, BENI MELLAL |
 | 21/12/2026 09:00 | 46/2026 | [Fourniture, mise en service et pose d'une unité de traitement des eaux usées SBR capacité 50 m3/j](2026-12-21_46-2026_432863.md) | Commune de TIOUGHZA | SIDI IFNI |
 | 17/12/2026 12:00 | 41/2026 | [TRAVAUX DE CURAGE ET RACCORDEMENT EN RÉSEAU D'ASSAINISSEMENT AU CENTRE OUAOUMANA](2026-12-17_41-2026_427751.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 17/12/2026 12:00 | 30/2026/CTHM | [Travaux d’aménagement et entretien du Réseaux des égouts sis aux DOUARS OULED RGUIAA et HEL MERBAA de la Commune HEL MER](2026-12-17_30-2026-CTHM_430905.md) | Commune de Hel Merbaa | FQUIH BEN SALAH |

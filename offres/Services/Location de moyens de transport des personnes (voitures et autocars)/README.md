@@ -2,21 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:30 | 26/2026/CARDT | [Prestation de Transport du Salon Régional Des Produits de Terroir à Zagora.](2026-12-21_26-2026-CARDT_432337.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
+| 24/12/2026 09:00 | 22/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira.](2026-12-24_22-2026_432652.md) | Commune TAFETACHTE | ESSAOUIRA |
+
+## Clôturés (24)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 | 21/12/2026 10:00 | 72/ESTKS/2026 | [Location de moyen de Transport au Profil de l’Ecole Supérieure de Technologie – El Kelâa des Sraghna.](2026-12-21_72-ESTKS-2026_432755.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 71/ESTKS/2026 | [Location de moyen de Transport au Profil de l’Ecole Supérieure de Technologie – El Kelâa des Sraghna](2026-12-21_71-ESTKS-2026_432747.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | BC-146-PR-2026 | [Location d’un autocar d’une capacité de 26 places pour le transport des étudiants de la Ligue du sport universitaire de ](2026-12-21_BC-146-PR-2026_433630.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
-| 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
-| 24/12/2026 09:00 | 22/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira.](2026-12-24_22-2026_432652.md) | Commune TAFETACHTE | ESSAOUIRA |
-
-## Clôturés (19)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 21/12/2026 09:30 | 26/2026/CARDT | [Prestation de Transport du Salon Régional Des Produits de Terroir à Zagora.](2026-12-21_26-2026-CARDT_432337.md) | CHAMBRE D'AGRICULTURE DE LA REGION DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 19/12/2026 16:15 | 161FCT-FSAC/2026 | [Location de moyens de transport pour une sortie pedagogique (CP-FSAC)](2026-12-19_161FCT-FSAC-2026_432814.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 18/12/2026 15:00 | 02/GCT-CS/2026 | [Location de véhicules automobiles.](2026-12-18_02-GCT-CS-2026_431514.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
 | 18/12/2026 14:00 | 30/12/foc/26 | [ACHAT DE SERVICE DE TRANSPORT AU PROFIT DE LA FLASH](2026-12-18_30-12-foc-26_431951.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |

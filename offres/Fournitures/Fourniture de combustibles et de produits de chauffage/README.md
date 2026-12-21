@@ -6,13 +6,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 52/2026 | [Achat de combustible gasoil pour les chaudières de la cité universitaire SAISS 1-FES.](2026-12-21_52-2026_432977.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 22/12/2026 12:00 | 119/2026/CHM6M | [Achat de fournitures de gaz propane pour les besoins du Centre de Recherche Clinique relevant du Centre Hospitalo-Univer](2026-12-22_119-2026-CHM6M_432305.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 23/12/2026 14:00 | 94/2026/DPTAOU | [Achat des bois de chauffage, au profit des différents établissements scolaires relevant de la Direction Provinciale de l](2026-12-23_94-2026-DPTAOU_434043.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 
-## Clôturés (33)
+## Clôturés (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 10:00 | 52/2026 | [Achat de combustible gasoil pour les chaudières de la cité universitaire SAISS 1-FES.](2026-12-21_52-2026_432977.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 09:00 | AA55/2026 | [Achat de bois de chauffage pour le CF Moyen Atlas](2026-12-21_AA55-2026_432754.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
 | 21/12/2026 09:00 | 73/2026 | [Achat de Combustible (Gasoil) pour les groupes électrogènes au profit des établissements sanitaires relevant du District](2026-12-21_73-2026_433639.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 19/12/2026 16:15 | 19/bp/2026 | [Achat de bois chauffage](2026-12-19_19-bp-2026_432761.md) | PROVINCE DE MIDELT | MIDELT |

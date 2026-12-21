@@ -2,24 +2,29 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 57/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-21_57-2026_433035.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 21/12/2026 12:00 | 90/2026/CRRAR | [Achat de produit chimique dans le cadre de Projet PROMEDRICE & NPP SOL](2026-12-21_90-2026-CRRAR_432102.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-| 21/12/2026 12:00 | 75/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_75-FSR-2026_431954.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
-| 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
-| 21/12/2026 14:00 | DSSK/21/2026 | [ACHAT DE REACTIFS DE LABORATOIRE POUR L’UMP DE BELKSIRI RELEVANT DE LA DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-21-2026_433645.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 | 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
+| 22/12/2026 22:00 | 42/2026 | [Achat de produits de désinfection, de pesticides et d'insecticides.](2026-12-22_42-2026_429059.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 11:30 | Bis17/fsan/26BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-23_Bis17-fsan-26BF_433411.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
+| 23/12/2026 12:00 | 05/2026 | [Achat de produits chimiques pour le service d’hygiène de milieu relevant du district sanitaire de Sidi Bennour.](2026-12-23_05-2026_434089.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 23/12/2026 12:00 | 24/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-23_24-2026_434088.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
+| 23/12/2026 12:00 | 77/2026 | [ACHAT DES PRODUITS CHIMIQUES POUR L'AUTOMATE D'HEMATOLOGIE CELLTAC G INSTALLE A HR MOULAY ALI CHERIF](2026-12-23_77-2026_434017.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 23/12/2026 12:00 | FSBM_BC_138/26 | [Achat de produits chimiques pour le département de chimie de la FSBM](2026-12-23_FSBM_BC_138-26_433989.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 
-## Clôturés (86)
+## Clôturés (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 14:00 | DSSK/21/2026 | [ACHAT DE REACTIFS DE LABORATOIRE POUR L’UMP DE BELKSIRI RELEVANT DE LA DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-21-2026_433645.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
+| 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
+| 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
+| 21/12/2026 12:00 | 90/2026/CRRAR | [Achat de produit chimique dans le cadre de Projet PROMEDRICE & NPP SOL](2026-12-21_90-2026-CRRAR_432102.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 21/12/2026 12:00 | 75/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_75-FSR-2026_431954.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 21/12/2026 10:00 | 57/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-21_57-2026_433035.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 21/12/2026 09:00 | 69/BA/IAV/2026 | [Achat des pesticides et insecticides dans le cadre du Projet 1620](2026-12-21_69-BA-IAV-2026_432015.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 21/12/2026 09:00 | BCDSR/18/2026 | [Achat de produits chimiques](2026-12-21_BCDSR-18-2026_432792.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 20/12/2026 19:30 | 56/2026/CRRAE | [Achat des produits chimique de biologie moléculaire au profit de l’Unité de recherche du Centre Régional de la Recherche](2026-12-20_56-2026-CRRAE_433682.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |

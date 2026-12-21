@@ -2,23 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 21/12/2026 10:00 | 76/2026 | [Achat d'un écran LED intérieur (pitch ≤ 2,5 mm) pour l'amphithéâtre de l'École Nationale des Sciences Appliquées de Khou](2026-12-21_76-2026_432207.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
-| 21/12/2026 10:00 | 199/HB/FSK/2026 | [Achat de matériel audiovisuel dans le cadre du projet PRIMA PROMEDRICE N° 02PR/2024 (Pr. A. Bouabdli)](2026-12-21_199-HB-FSK-2026_433297.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 21/12/2026 10:30 | 105/FSTM/2026 | [Achat de matériel audiovisuel (Solution de visioconférence) pour la FSTM](2026-12-21_105-FSTM-2026_432899.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 21/12/2026 11:00 | 225/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-21_225-2026_432561.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 21/12/2026 11:00 | 43/FMD/2026 | [Achat de matériel audio-visuel au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-21_43-FMD-2026_432982.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
-| 21/12/2026 11:00 | 21/2026 | [achat de matériel audiovisuel, sonore et de mise en lumiére](2026-12-21_21-2026_432445.md) | Commune rurale de TAFERSIT | DRIOUCH |
-| 21/12/2026 11:00 | 32/2026 | [Achat de matériel audiovisuel au profit de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_32-2026_433515.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
-| 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
-| 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 21/12/2026 12:00 | 057/2026 | [Achat d'Écran interactif au profit Master spécialisé au sein de la faculté des lettres et des sciences humaines ain choc](2026-12-21_057-2026_433754.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 21/12/2026 12:00 | 014/2026 | [Achat de matériel audiovisuel au profit de la faculté des sciences appliquées de Safi.](2026-12-21_014-2026_433694.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 21/12/2026 18:00 | 015/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-21_015-2026_433699.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 21/12/2026 18:00 | 22/2026 | [Acquisition et installation de matériel divers au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_22-2026_433844.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
@@ -29,13 +16,28 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 15:00 | 20/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces](2026-12-22_20-2026_433901.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
+| 23/12/2026 12:00 | 111/FSTE-2026 | [Achat de matériel audio-visuel dans le cadre du Master TA SIDI](2026-12-23_111-FSTE-2026_433896.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 23/12/2026 14:00 | 03/2026/C.TT | [Achat des matériels de sonorisation, pour La Commune de Tan-Tan, Province de Tan-Tan.](2026-12-23_03-2026-C-TT_434105.md) | Commune urbaine de TAN-TAN | TAN-TAN |
 | 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (147)
+## Clôturés (160)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
+| 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 21/12/2026 12:00 | 057/2026 | [Achat d'Écran interactif au profit Master spécialisé au sein de la faculté des lettres et des sciences humaines ain choc](2026-12-21_057-2026_433754.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 21/12/2026 12:00 | 014/2026 | [Achat de matériel audiovisuel au profit de la faculté des sciences appliquées de Safi.](2026-12-21_014-2026_433694.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
+| 21/12/2026 11:00 | 225/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-21_225-2026_432561.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 21/12/2026 11:00 | 43/FMD/2026 | [Achat de matériel audio-visuel au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-21_43-FMD-2026_432982.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 21/12/2026 11:00 | 21/2026 | [achat de matériel audiovisuel, sonore et de mise en lumiére](2026-12-21_21-2026_432445.md) | Commune rurale de TAFERSIT | DRIOUCH |
+| 21/12/2026 11:00 | 32/2026 | [Achat de matériel audiovisuel au profit de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_32-2026_433515.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
+| 21/12/2026 10:30 | 105/FSTM/2026 | [Achat de matériel audiovisuel (Solution de visioconférence) pour la FSTM](2026-12-21_105-FSTM-2026_432899.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 21/12/2026 10:00 | 76/2026 | [Achat d'un écran LED intérieur (pitch ≤ 2,5 mm) pour l'amphithéâtre de l'École Nationale des Sciences Appliquées de Khou](2026-12-21_76-2026_432207.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 21/12/2026 10:00 | 199/HB/FSK/2026 | [Achat de matériel audiovisuel dans le cadre du projet PRIMA PROMEDRICE N° 02PR/2024 (Pr. A. Bouabdli)](2026-12-21_199-HB-FSK-2026_433297.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 21/12/2026 09:00 | 351FSTM/2026 | [Achat de matériel audiovisuel](2026-12-21_351FSTM-2026_432479.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 09:00 | 83/12/FNC/2026 | [Achat de matériels audiovisuel : Achat des caméras](2026-12-21_83-12-FNC-2026_432795.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 20/12/2026 17:00 | 37/2026 | [Achat du matériel Audiovisuel au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Administration).](2026-12-20_37-2026_433164.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
@@ -123,16 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 32/FLSHT/2026 | [Fourniture et pose d’un vidéoprojecteur dans les amphithéâtres de la FLSHT](2026-12-14_32-FLSHT-2026_427009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
 | 14/12/2026 10:00 | 42/2026/KH | [Installation du Système audio visuel de la Salle de Réunion de la Direction Provinciale de l'Equipement du Transport de ](2026-12-14_42-2026-KH_426921.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 14/12/2026 10:00 | 86/2026/AREF-BK | [Achat de Caméras et HUB d’écran au profit de l’AREF région Béni Mellal-Khenifra.](2026-12-14_86-2026-AREF-BK_425755.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
-| 14/12/2026 10:00 | 29/26 | [: Achat de matériel audiovisuel pour l’équipement des établissements de jeunes relevant de la direction provinciale du m](2026-12-14_29-26_427869.md) | DIRECTION PROVINCIALE DE LA JEUNESSE TANTAN | TAN-TAN |
-| 14/12/2026 10:00 | 29/2026 | [Fourniture, installation et mise en service des équipements de sonorisation et de projection audiovisuelle de la salle d](2026-12-14_29-2026_425692.md) | Commune rurale de AIN LEHJER | TAOURIRT |
-| 14/12/2026 10:00 | 29/2026 | [Fourniture des télévisions pour la commune SAADA](2026-12-14_29-2026_428297.md) | Commune SAADA | MARRAKECH |
-| 14/12/2026 10:00 | 09/2026 | [Achat de Matériel Audiovisuel au profit de la Direction Provinciale de l’Agriculture d’El Jadida](2026-12-14_09-2026_428132.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE EL JADIDA | EL JADIDA |
-| 14/12/2026 09:30 | 25/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_25-DPJK-2026_426925.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
-| 14/12/2026 09:30 | 26/DPJK/2026 | [Achat de matériel audiovisuel et technique pour la Cour d’Appel de Kénitra et les tribunaux de son ressort.](2026-12-14_26-DPJK-2026_428572.md) | DIRECTEUR PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE KENITRA | KENITRA, SIDI KACEM, SIDI SLIMANE |
-| 14/12/2026 09:25 | 75/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_75-2026-BG_427684.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
-| 14/12/2026 09:10 | 74/2026/BG | [Achat d'un mini vidéoprojecteur LED portable destiné à la Province d’Ifrane.](2026-12-14_74-2026-BG_427677.md) | GOUVERNEUR DE LA PROVINCE D'IFRANE | IFRANE |
-| 14/12/2026 09:00 | 104/2026 | [Achat des matereils audiovisuels](2026-12-14_104-2026_428602.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
-| 14/12/2026 09:00 | 239/2026 | [ACHAT ET INSTALLATION DE MATERIEL AUDIOVISUEL DE LA SALLE DES REUNIONS DU DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_239-2026_428100.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 14/12/2026 09:00 | 102/2026 | [Acquisition de matériel audio-visuel](2026-12-14_102-2026_428647.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 14/12/2026 09:00 | 46/2026 | [Acquisition de kits de visioconférence pour le compte du Ministère de l’Intelligence artificielle, de la Transformation ](2026-12-14_46-2026_428142.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
-| 13/12/2026 20:00 | 21/DPAK/2026 | [Achat TV smart au profit de l'annexe de la direction provinciale de l'artisanat de khémisset](2026-12-13_21-DPAK-2026_429078.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |

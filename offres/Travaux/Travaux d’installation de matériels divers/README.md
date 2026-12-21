@@ -2,32 +2,33 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
-| 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 21/12/2026 10:00 | 30/2026 | [Travaux d’installation des stores pour salle de réunion au sein de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_30-2026_433491.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
-| 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
-| 21/12/2026 11:00 | 08/2026 | [Travaux d’aménagement des cimetières aux douars : Ait Belhcen, Ihandar, Ait laabas, ouaouamatret , Inmel , Aabari , Ait ](2026-12-21_08-2026_432672.md) | Commune rurale de EN-NZALA | MIDELT |
-| 21/12/2026 12:00 | 15-2026 | [Fourniture et installation de climatiseurs et d'un système de sonorisation au profit du CRMEF SOUSS MASSA-siège principa](2026-12-21_15-2026_433034.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
-| 21/12/2026 12:00 | 56F/2026 | [Fourniture et pose d’une installation solaire photovoltaïque hybride pour le grand bâtiment administratif de la Faculté ](2026-12-21_56F-2026_433053.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
-| 21/12/2026 14:00 | 23/2026 | [POSE DE PETIT MATÉRIEL DE SIGNALISATION ET DE POTEAUX DE FEUX TRICOLORES.](2026-12-21_23-2026_433341.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
-| 21/12/2026 14:00 | 38/2026/DRANEF-CS | [Travaux de fourniture et d’installations de Ventilo-Convecteurs Type Plafonnier Gainable pour l’aménagement du système i](2026-12-21_38-2026-DRANEF-CS_433464.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA |
-| 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 22/12/2026 09:00 | 76/2026 | [Travaux d’installation des climatiseurs au profit de la faculté de médecine et de pharmacie de Béni Mellal.](2026-12-22_76-2026_433445.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
 | 22/12/2026 10:00 | 25/2026 | [Fourniture et installation matériel de pompage](2026-12-22_25-2026_432916.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
 | 22/12/2026 10:00 | 30/2026-GST/FM | [Travaux d’installation de matériels divers.](2026-12-22_30-2026-GST-FM_433480.md) | GROUPEMENT SANITAIRE TERRITORIAL FES - MEKNES | FES |
 | 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
+| 23/12/2026 11:30 | 100/2026/CRRAR | [Travaux de réfection, fourniture et installation d’un système d’irrigation goutte-à-goutte au niveau de deux serres agri](2026-12-23_100-2026-CRRAR_433927.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 
-## Clôturés (126)
+## Clôturés (137)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
+| 21/12/2026 14:00 | 23/2026 | [POSE DE PETIT MATÉRIEL DE SIGNALISATION ET DE POTEAUX DE FEUX TRICOLORES.](2026-12-21_23-2026_433341.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 21/12/2026 14:00 | 38/2026/DRANEF-CS | [Travaux de fourniture et d’installations de Ventilo-Convecteurs Type Plafonnier Gainable pour l’aménagement du système i](2026-12-21_38-2026-DRANEF-CS_433464.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA |
+| 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
+| 21/12/2026 12:00 | 15-2026 | [Fourniture et installation de climatiseurs et d'un système de sonorisation au profit du CRMEF SOUSS MASSA-siège principa](2026-12-21_15-2026_433034.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
+| 21/12/2026 12:00 | 56F/2026 | [Fourniture et pose d’une installation solaire photovoltaïque hybride pour le grand bâtiment administratif de la Faculté ](2026-12-21_56F-2026_433053.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
+| 21/12/2026 11:00 | 08/2026 | [Travaux d’aménagement des cimetières aux douars : Ait Belhcen, Ihandar, Ait laabas, ouaouamatret , Inmel , Aabari , Ait ](2026-12-21_08-2026_432672.md) | Commune rurale de EN-NZALA | MIDELT |
+| 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
+| 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 21/12/2026 10:00 | 30/2026 | [Travaux d’installation des stores pour salle de réunion au sein de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_30-2026_433491.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
 | 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -117,14 +118,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 27/CTB/2026 | [Fourniture et Pose des Caméras de Surveillance au Profit de la Commune Bouhouda,Province De Taounate.](2026-12-14_27-CTB-2026_428573.md) | Commune rurale de BOUHOUDA | MAROC, TAOUNATE |
 | 14/12/2026 10:00 | 40/2026/ESEFBM | [Travaux d’installation des fontaines pour L’ESEF-BM](2026-12-14_40-2026-ESEFBM_424824.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 09:00 | 37/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-14_37-2026_428606.md) | Commune rurale de BNI SAID | TETOUAN |
-| 14/12/2026 09:00 | 29/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE.](2026-12-14_29-2026_428367.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
-| 14/12/2026 09:00 | 54/2026 | [installation de climatiseur au siège de la Direction Régionale de l’Equipement du Transport Et de la Logistique de Beni ](2026-12-14_54-2026_428776.md) | LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE BENIMELLAL-KHENIFRA | MAROC, BENI MELLAL |
-| 14/12/2026 09:00 | 28/2026 | ❌ [ANNULATION DU BON DE COMMANDE AYANT POUR OBJET ACHAT DES CAMERAS DE SURVEILLANCE.](2026-12-14_28-2026_428298.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
-| 14/12/2026 08:30 | BCE/GEP/67/2026 | [Fourniture et pose de climatiseur pour le compte de la Direction Provinciale de l’Équipement du Transport et de la Logis](2026-12-14_BCE-GEP-67-2026_428963.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 14/12/2026 08:30 | BCE/GEP/66/2026 | [Travaux d'installation d'un chauffe-eau électrique supplémentaire au siège de la Direction Provinciale de l'Équipement, ](2026-12-14_BCE-GEP-66-2026_428932.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE MARRAKECH | MARRAKECH |
-| 13/12/2026 23:00 | 54/2026/DPJJ | [Travaux d’installation des caméras de surveillance aux établissements relevant de la D.P de la Jeunesse d’EI-Jadida (y c](2026-12-13_54-2026-DPJJ_429058.md) | Délégation Provinciale de la Jeunesse et des Sports à El Jadida | EL JADIDA |
-| 13/12/2026 17:00 | 103/2026 | [Travaux et installation des climatiseurs](2026-12-13_103-2026_428585.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
-| 13/12/2026 16:00 | 109/2026 | [Entretien des locaux du Service Recherches Atmosphériques et Programme Al Ghaït El Hajeb pour les sites OUTSHAK, AGOURAI](2026-12-13_109-2026_426439.md) | DIRECTEUR DE LA METEOROLOGIE NATIONALE | EL-HAJEB |
-| 13/12/2026 12:00 | 130/2026 | [Fourniture et installation de deux conteneurs à usage de toilettes mobiles au niveau des places publiques de la ville de](2026-12-13_130-2026_427975.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
-| 12/12/2026 20:30 | 26/2026 | [Acquisition, installation et mise en service d’un système de vidéo surveillance pour la délégation des pêches maritime d](2026-12-12_26-2026_427799.md) | DELEGATION DES PECHES MARITIMES DE LAAYOUNE | LAAYOUNE |
-| 12/12/2026 19:15 | 3/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-12_3-2026_427768.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |

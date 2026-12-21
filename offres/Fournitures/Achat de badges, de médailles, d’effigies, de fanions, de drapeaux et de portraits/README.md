@@ -2,27 +2,30 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 09:30 | 150/FNC/2026 | [Achat de trophées](2026-12-21_150-FNC-2026_432702.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
-| 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |
-| 21/12/2026 10:00 | 09/2026/FCT/DRCA-CS | [Achat de drapeau national pour le compte de la Direction Régionale du Conseil Agricole de Casablanca-Settat](2026-12-21_09-2026-FCT-DRCA-CS_432638.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA |
-| 21/12/2026 10:00 | 72/2026/EDST | [Achat de badges pour les services des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-21_72-2026-EDST_433328.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 21/12/2026 10:30 | 79/BC/ENSAF/2026 | [Achat de portraits de SA MAJESTE et de drapeaux au profit de l’ENSAF.](2026-12-21_79-BC-ENSAF-2026_432918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
-| 21/12/2026 11:00 | 14/2026 | [Achat de cadeaux pour le compte de l'Arrondissement Sidi Youssef Ben Ali](2026-12-21_14-2026_433228.md) | Arrondissement SIDI YOUSSEF BEN ALI | MARRAKECH |
+| 22/12/2026 09:00 | 70/2026 | [Achat de drapeaux au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_70-2026_433355.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 10:00 | AVBC81/ENSC/2026 | [ACHAT DES PRIX](2026-12-22_AVBC81-ENSC-2026_433614.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 23/12/2026 12:00 | 66/BA/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-23_66-BA-2026_433968.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
+| 23/12/2026 14:00 | 41/2026 | [Fourniture de badges personnalisés avec supports pour pointeuse biométrique ZKTeco K40 ou équivalent.](2026-12-23_41-2026_433966.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
+| 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+
+## Clôturés (93)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 21/12/2026 12:30 | 95-BC-ENSA-2026 | [achat des drapeaux marocains au profit de l’ENSA de Berrechid](2026-12-21_95-BC-ENSA-2026_432786.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 | 21/12/2026 12:00 | 14/2026/CM | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-21_14-2026-CM_431998.md) | COMMUNE M'HAYA | MEKNES |
 | 21/12/2026 12:00 | 35/2026 | [Achat des trophées pour la direction provinciale du M.E.N.P.S à Benslimane.](2026-12-21_35-2026_433173.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
-| 21/12/2026 12:30 | 95-BC-ENSA-2026 | [achat des drapeaux marocains au profit de l’ENSA de Berrechid](2026-12-21_95-BC-ENSA-2026_432786.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
-| 22/12/2026 09:00 | 70/2026 | [Achat de drapeaux au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_70-2026_433355.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 10:00 | AVBC81/ENSC/2026 | [ACHAT DES PRIX](2026-12-22_AVBC81-ENSC-2026_433614.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
-
-## Clôturés (83)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 21/12/2026 11:00 | 14/2026 | [Achat de cadeaux pour le compte de l'Arrondissement Sidi Youssef Ben Ali](2026-12-21_14-2026_433228.md) | Arrondissement SIDI YOUSSEF BEN ALI | MARRAKECH |
+| 21/12/2026 10:30 | 79/BC/ENSAF/2026 | [Achat de portraits de SA MAJESTE et de drapeaux au profit de l’ENSAF.](2026-12-21_79-BC-ENSAF-2026_432918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
+| 21/12/2026 10:00 | 21/2026 | [ACQUISITION DE DEUX TENTES ET LEURS ACCESSOIRES AU PROFIT DE LA COMMUNE FOUM JEMAA.](2026-12-21_21-2026_432314.md) | Commune rurale de FOUM JEMAA | AZILAL |
+| 21/12/2026 10:00 | 09/2026/FCT/DRCA-CS | [Achat de drapeau national pour le compte de la Direction Régionale du Conseil Agricole de Casablanca-Settat](2026-12-21_09-2026-FCT-DRCA-CS_432638.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA |
+| 21/12/2026 10:00 | 72/2026/EDST | [Achat de badges pour les services des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-21_72-2026-EDST_433328.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 21/12/2026 09:30 | 150/FNC/2026 | [Achat de trophées](2026-12-21_150-FNC-2026_432702.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 21/12/2026 08:00 | 71/FNC/2026 | [Achat des Drapeaux Nationaux](2026-12-21_71-FNC-2026_432560.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 20/12/2026 17:00 | 38/2026 | [Achat des trophées pour l’administration 9201195](2026-12-20_38-2026_433339.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 19/12/2026 22:00 | 38/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-19_38-2026_432885.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |

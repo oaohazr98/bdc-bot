@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 11:00 | 21/ORH/2026/SM | [Achat de vélomoteur neufs pour le compte de l’ORMVA du Haouz](2026-12-21_21-ORH-2026-SM_432658.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ | MARRAKECH |
-| 21/12/2026 12:00 | 44/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-21_44-2026_432608.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 21/12/2026 15:00 | 42/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-21_42-2026_432623.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 21/12/2026 16:00 | 11/2026 | [Acquisition d’un (01) véhicule utilitaire au profit de l’Agence Urbaine de khénifra.](2026-12-21_11-2026_432729.md) | AGENCE URBAINE DE KHENIFRA | KHENIFRA |
 | 22/12/2026 10:00 | 27/2026 | [Acquisition d’une camionnette pour collecte des ordures ménagers.](2026-12-22_27-2026_433225.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
 | 22/12/2026 10:00 | 33/2026 | [Acquisition d’un motocycle à trois roues (triporteur) destiné au service chargé de l’entretien de l’éclairage public.](2026-12-22_33-2026_433877.md) | Commune CHAHDA | SAFI |
@@ -18,10 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 08/2026/AUESS | [Achat d'un véhicule de service.](2026-12-24_08-2026-AUESS_433831.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (50)
+## Clôturés (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 15:00 | 42/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-21_42-2026_432623.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
+| 21/12/2026 12:00 | 44/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-21_44-2026_432608.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
+| 21/12/2026 11:00 | 21/ORH/2026/SM | [Achat de vélomoteur neufs pour le compte de l’ORMVA du Haouz](2026-12-21_21-ORH-2026-SM_432658.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ | MARRAKECH |
 | 21/12/2026 09:20 | 16/2026/BP | [Acquisition d'une voiture au profit du conseil provincial d'ASSA-ZAG](2026-12-21_16-2026-BP_432889.md) | Province de ASSA-ZAG | ASSA-ZAG |
 | 19/12/2026 13:00 | 26/2026 | [ACQUISITION D’UN CAMION EQUIPE D’UNE BENNE SATELLITE AU PROFIT DE LA COMMUNE Ait HANI PROVINCE DE TINGHIR](2026-12-19_26-2026_432490.md) | Commune rurale de AIT HANI | TINGHIR |
 | 19/12/2026 11:00 | 16/2026/CT | [ACHAT DES CHAINES NEIGES POUR VEHICULES](2026-12-19_16-2026-CT_431874.md) | Commune rurale de AIT OUQABLI | AZILAL |
