@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:20 | 40/2026 | [L’Achat d’articles de sport au profit de la Commune de Berkane.](2026-12-23_40-2026_434231.md) | Commune urbaine de BERKANE | BERKANE |
 | 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 23/12/2026 16:15 | 20/2026/CFPALHOCEIMA | [Acquisition de petit Outillage de cuisine pour l’internat de l'ISTHT Al-Hoceima.](2026-12-23_20-2026-CFPALHOCEIMA_434478.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
+| 23/12/2026 17:00 | 7/12/FNC/2026 | [Achat d'articles de sport au profit de la FEGG.](2026-12-23_7-12-FNC-2026_434541.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 24/12/2026 10:00 | 40/2026 | [Achat des Matériels sportif](2026-12-24_40-2026_434466.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 24/12/2026 10:00 | 60/2026 | [Achat d'articles de sport pour cite universitaire sais 1 Fès.](2026-12-24_60-2026_434220.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |

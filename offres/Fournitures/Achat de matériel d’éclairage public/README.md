@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 50/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-23_50-2026_434472.md) | Commune MESKALA | ESSAOUIRA |
 | 24/12/2026 10:00 | 37.2026 | [Achat de matériel d'entretien d'éclairage public.](2026-12-24_37-2026_434342.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 29/2026 | [Achat de matériels d'éclairage public au profit de la commune AGAFAY préfecture de Marrakech.](2026-12-24_29-2026_434134.md) | Commune AGAFAY | MARRAKECH |
+| 24/12/2026 12:00 | 25/2026/CEK/BC | [ACHAT DE MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC POUR LA COMMUNE D’EL-KSIBA.](2026-12-24_25-2026-CEK-BC_434379.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
 
 ## Clôturés (104)
 

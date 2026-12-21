@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 23-FCA-2026 | [Entretien et maintenance des équipements informatique](2026-12-23_23-FCA-2026_433535.md) | Fédération des Chambres d'Artisanat | RABAT |
 | 23/12/2026 16:00 | 15/2026 | [: PRESTATION DE MAINTENANCE (RÉPARATION ET REMPLACEMENT DE LA LAMPE) DES VIDÉOPROJECTEURS OPTOMA X400LVE DES ÉTABLISSEME](2026-12-23_15-2026_434426.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
 | 23/12/2026 16:05 | 14/2026 | [PRESTATION DE MAINTENANCE (RÉPARATION ET REMPLACEMENT DE LA LAMPE) DES VIDÉOPROJECTEURS BENQ MW560 DES ÉTABLISSEMENTS SC](2026-12-23_14-2026_434405.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
+| 24/12/2026 10:00 | 163/2026/FSO | [Réparation d’un ordinateur portable pour le laboratoire L2GD2](2026-12-24_163-2026-FSO_434531.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (69)
 

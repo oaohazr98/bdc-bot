@@ -2,13 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |
 | 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 23/12/2026 12:00 | 17/2026/CRRAAGD | [Achat de gaz pour les laboratoires relevant du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_17-2026-CRRAAGD_434090.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 24/12/2026 09:30 | 38/12/FNC/2026 | [Recharge des bouteilles de Gaz d'AZOTE, d’ARGON et d’Air synthétique pour le Département de Chimie de la Faculté des Sci](2026-12-24_38-12-FNC-2026_434564.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 
 ## Clôturés (77)
 

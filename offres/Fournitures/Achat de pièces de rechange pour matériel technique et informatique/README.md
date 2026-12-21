@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 26/2026 | [Achat de fourniture pour matériel technique et informatique de la commune de Bni Lent province de Taza.](2026-12-23_26-2026_433991.md) | COMMUNE BNI LENT | TAZA |
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 24/12/2026 11:00 | 44/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-24_44-2026-CL_434449.md) | Commune urbaine de LARACHE | LARACHE |
+| 24/12/2026 14:00 | 51/2026/AREP-CS | [FOURNITURE ET INSTALLATION DE PIÈCES DE RECHANGE (UNITÉS DE FIXATION ORIGINALES) POUR LA RÉPARATION DES PHOTOCOPIEURS RI](2026-12-24_51-2026-AREP-CS_434524.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 
 ## Clôturés (96)
 

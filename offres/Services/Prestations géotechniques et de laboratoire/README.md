@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 05/MSPS/2026/ANEPMS | [ETUDE GEOTECHNIQUE RELATIVE AUX TRAVAUX DE RECONSTRUCTION DU CENTRE DE SANTE URBAIN NIVEAU1 KASBA – PROVINCE DE MARRAKEC](2026-12-23_05-MSPS-2026-ANEPMS_432726.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DE MARRAKECH - SAFI | MARRAKECH |
 | 23/12/2026 11:00 | 85/2026/INRH/SIEGE/CASABLANCA | [Lancement d’une consultation relative à la réalisation d’un levé 3D, d’un diagnostic approfondi et d’une étude de stabil](2026-12-23_85-2026-INRH-SIEGE-CASABLANCA_433407.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 23/12/2026 12:00 | 24-2026 | [Expertise technique et géotechnique, formulation des matériaux et réalisation des essais de laboratoire relatifs aux tra](2026-12-23_24-2026_431941.md) | Directeur regional de la culture de la region de Beni Mellal-Khenifra | BENI MELLAL |
+| 23/12/2026 12:00 | 30/2026 | [Étude géotechnique relative à l’aménagement d’un pont au quartier Waritzdigue.](2026-12-23_30-2026_432528.md) | Commune urbaine de DEMNATE | AZILAL |
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 

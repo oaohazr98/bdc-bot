@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (66)
+## ⏳ En cours (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 46/2026 | [Étude technique et suivi de réalisation de fosses septiques au douar ouled ben yakhlef el ayachi à la commune de chouihi](2026-12-23_46-2026_434059.md) | Commune rurale de CHOUIHIYA | BERKANE |
 | 23/12/2026 12:00 | 34.2026 | [Étude de diagnostic et d’évaluation de l’état de quatre forages avec identification des anomalies et proposition des sol](2026-12-23_34-2026_434000.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
 | 23/12/2026 12:00 | BC/CFR/25/2026 | [Formation au profit du personnel de la CFR à Rabat](2026-12-23_BC-CFR-25-2026_434094.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
+| 23/12/2026 12:00 | 24/2026/CAK | [Etude technique de construction d’un réservoir de 50 m 3, et d’équipement d’un puits en panneaux solaires au douar Od m’](2026-12-23_24-2026-CAK_434079.md) | Commune AKARMA | REHAMNA |
 | 23/12/2026 12:50 | 40/2026/CT.S | [Étude technique de l'alimentation en eau potable de douar Oued el-aaraar à la commune de SAKA, P/GUERCIF](2026-12-23_40-2026-CT-S_434212.md) | Commune rurale de SAKA | GUERCIF |
 | 23/12/2026 13:00 | 12/2026 | [▪ ACTULISATION L’ETUDE TECHNIQUE DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE PROVINCIALE P2213 ET LA PISTE MENANT A TNI](2026-12-23_12-2026_433382.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 23/12/2026 13:15 | 32/2026/DRANEFRSK | [Etude et suivi de d’entretien du Poste Vigie relevant de la ceinture Verte de Rabat DPANEF de Rabat, province de Skhirat](2026-12-23_32-2026-DRANEFRSK_434225.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | SKHIRATE-TEMARA |
@@ -64,6 +65,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 73/CCISRSK/2026 | [formation en langue anglais au Profit de la Chambre de Commerce d’Industrie et de Services de la Région de Rabat-Salé-Ké](2026-12-24_73-CCISRSK-2026_434397.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT, KENITRA, KHEMISSET |
 | 24/12/2026 12:00 | 27/2026 | [Etude technique](2026-12-24_27-2026_434296.md) | Commune AGAFAY | MARRAKECH |
 | 24/12/2026 12:00 | 72/CCISRSK/2026 | ❌ [formation en langue française au Profit de la Chambre de Commerce d’Industrie et de Services de la Région de Rabat-Salé-](2026-12-24_72-CCISRSK-2026_434110.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT, KENITRA, KHEMISSET |
+| 24/12/2026 16:00 | 167/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat](2026-12-24_167-2026-IAV_434506.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 11:30 | 52/2026 | [Études techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées à Fquih Ben Saleh releva](2026-12-25_52-2026_434484.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
 | 25/12/2026 12:00 | 23/2026 | [Organisation et Assistance aux concours de recrutement pour le compte de la Commune d'ABDELGHAYA SOUAHEL](2026-12-25_23-2026_434149.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |

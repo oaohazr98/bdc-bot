@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 12:00 | 54PRD/2026 | [Achat de la Matière d’œuvre (Coupe et Couture) pour le Centre de Formation au Prison Locale Oujda.](2026-12-22_54PRD-2026_433095.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 152/2026 | [Acquisition d’argile rouge « pâte rouge », naturelle, homogène et prête à l’emploi, destinée à la fabrication de produit](2026-12-24_152-2026_434555.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | RABAT |
 
 ## Clôturés (20)
 

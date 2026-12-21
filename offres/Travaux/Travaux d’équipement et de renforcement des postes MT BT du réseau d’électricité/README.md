@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 11:00 | 21/2026 | ❌ [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-22_21-2026_433070.md) | Commune rurale de TAFTECHNA | ZAGORA |
 | 22/12/2026 11:00 | 22/2026 | [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-22_22-2026_433269.md) | Commune rurale de TAFTECHNA | ZAGORA |
 | 22/12/2026 12:00 | CONS64/2026 | [Travaux de réalisation des installations électriques, d'alimentation et de distribution basse tension, ainsi que du rése](2026-12-22_CONS64-2026_431435.md) | CAISSE NATIONALE DE SECURITE SOCIALE | IFRANE |
+| 23/12/2026 12:00 | 31-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRES POUR 6 PUITS ET CHAQUE PUITS CONTIENT DE 10 (DIX) PANNEAU AVEC TOUS LES ÉQUIPEMENT E](2026-12-23_31-2026_433925.md) | Commune LABKHATI | SAFI |
 | 24/12/2026 10:00 | AMG26-031 | [Fourniture et main d'œuvre pour les travaux d'installation des équipements solaires pour l'alimentation en électricité d](2026-12-24_AMG26-031_432760.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
 ## Clôturés (12)

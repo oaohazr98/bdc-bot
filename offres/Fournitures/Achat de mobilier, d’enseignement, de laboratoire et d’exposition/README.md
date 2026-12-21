@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 52/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_52-2026_431064.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 36/DRHAG/2026 | [Acquisition et pose de moquettes et tapis destinés aux salles de conférence, salles VIP et bureaux du siège et de l’anne](2026-12-23_36-DRHAG-2026_428430.md) | HAUT COMMISSARIAT AU PLAN | RABAT |
 | 23/12/2026 12:00 | 35/FLSHT/2026 | [Achat de tableaux blancs magnétique.](2026-12-23_35-FLSHT-2026_433155.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
+| 23/12/2026 13:30 | 26/FEGKS/2026 | [Achat de tableaux blancs mobiles au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-23_26-FEGKS-2026_434260.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 23/12/2026 16:25 | 160/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT FICHE TECHNIQUE SIGNEE ET CACHETEE AVEC PHOTO OBLIGATOIRE](2026-12-23_160-ESTS-2026_434453.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 23/12/2026 17:00 | 29/FNC/2026 | [Achat de matériel scientifique](2026-12-23_29-FNC-2026_434519.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 24/12/2026 12:00 | 39/2026 | [Achat de Mobilier d’enseignement au profit du centre de la formation continue relevant de l’Académie Régionale de l’Educ](2026-12-24_39-2026_434420.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
 
 ## Clôturés (27)
 

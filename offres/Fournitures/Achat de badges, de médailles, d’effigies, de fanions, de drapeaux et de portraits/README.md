@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 41/2026 | [Fourniture de badges personnalisés avec supports pour pointeuse biométrique ZKTeco K40 ou équivalent.](2026-12-23_41-2026_433966.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
 | 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:30 | 41/2026 | [ACHAT DES CADEAUX REMIS EN PRIX A L’OCCASION DU TOURNOI DE FOOTBALL DU MOI DE RAMADAN POUR LE COMPTE DES TERRAINS DE PRO](2026-12-23_41-2026_434235.md) | Commune urbaine de BERKANE | BERKANE |
+| 24/12/2026 16:30 | 62/2026/SAD/GSTTTA | [Achat Des Drapeaux et Cadre contenant le Portrait Officiel de Sa Majesté le Roi Mohammed VI pour les besoins du Groupeme](2026-12-24_62-2026-SAD-GSTTTA_434544.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (93)
 

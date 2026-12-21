@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -45,12 +45,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | AA61/2026 | [Achat de peinture pour entretien et réparation des bâtiments](2026-12-23_AA61-2026_434431.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES |
 | 23/12/2026 16:00 | 79/2026 | [Achat de fournitures Electrique, de plomberie, et de quincaillerie pour les services administratifs de la direction prov](2026-12-23_79-2026_434413.md) | Direction Provinciale du MEN FES | FES |
 | 23/12/2026 16:00 | 01-26-BF-MO-PRD | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie & de plomberie sanitaire : Achat de matièr](2026-12-23_01-26-BF-MO-PRD_434185.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
+| 23/12/2026 16:00 | 05-26-BF-MO-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-23_05-26-BF-MO-CMC_434287.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 23/12/2026 16:25 | 51/2O26 | [Achat de fourniture de plomberie pour l'entretien et réparation des batiments de la Cité universitaire Settat](2026-12-23_51-2O26_434503.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 23/12/2026 16:40 | 16INV/2026 | [Achat de matériel technique pour la FMPDF](2026-12-23_16INV-2026_434533.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 23/12/2026 17:00 | 12/FLSHM/2026 | [Achat d’articles de plomberie et sanitaires au profit de la faculté des lettres et des sciences humaines de Marrakech.](2026-12-23_12-FLSHM-2026_434546.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 24/12/2026 09:00 | 255/2026 | [ACHAT D'ARTICLES DE PLOMBERIE,SANITAIRE,OUTILLAGE ET QUINCAILLERIE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN.](2026-12-24_255-2026_434399.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 24/12/2026 09:00 | 22/2026 | [Achat de petit matériel](2026-12-24_22-2026_434536.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
+| 24/12/2026 09:00 | 24/2026/ABHSM | [ACHAT DE MATERIEL DE DROGUERIE EN FAVEUR DE L'ABHSM](2026-12-24_24-2026-ABHSM_434464.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 24/12/2026 09:00 | 56-2026 | [ACHAT DE FOURNITURES ÉLECTRIQUES, ARTICLES DE PLOMBERIE ET QUINCAILLERIE POUR À LA DIRECTION PROVINCIALE DE L'AREF SOUS ](2026-12-24_56-2026_434414.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 24/12/2026 10:00 | 58/2026 | [Achat d'articles de droguerie, d'électricité et de plomberie sanitaire pour le compte de l’ADER-Fès.](2026-12-24_58-2026_433060.md) | AGENCE POUR LE DEVELOPPEMENT ET LA REHABILITATION DE LA VILLE DE FES | FES |
 | 24/12/2026 10:30 | 47/2026 | [ACHAT DE TUYAUX EN POLYÉTHYLÈNE (PEHD) Ø 32 MM POUR L’EAU POTABLE](2026-12-24_47-2026_434418.md) | Commune de EL HAMMAM | MAROC, KHENIFRA |
 | 24/12/2026 11:00 | 30/2026 | [Acquisition de conduite d’eau potable et accessoires au douar Ametghar commune de Tainaste province de Taza : • Du chate](2026-12-24_30-2026_434341.md) | COMMUNE TAINASTE | TAZA |
 | 24/12/2026 12:00 | 57/2026 | [Achat de la matière d’œuvre et petit outillage « Peinture & vitrerie ».](2026-12-24_57-2026_433462.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 24/12/2026 16:30 | 15/2026 | [Achat de la Matière d'œuvre (Electronique, Bois, et EPI) pour CFP Khouribga](2026-12-24_15-2026_433071.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 
 ## Clôturés (408)
 

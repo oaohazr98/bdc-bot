@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (56)
+## ⏳ En cours (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 64/2026 | [Achat de la documentation générale pour la cité universitaire Taza.](2026-12-23_64-2026_433990.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 23/12/2026 12:00 | PRD10/2026 | [Achat de la fourniture de bureau, nécessaires pour la formation au Complexe Pénitentiaire Ait Melloul au titre de l’anné](2026-12-23_PRD10-2026_433397.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 23/12/2026 12:00 | 82/ENSATE/2026 | [Fourniture de bureau pour l'administration de l'ENSA de Tétouan](2026-12-23_82-ENSATE-2026_431398.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 23/12/2026 12:00 | 12/12/FNC/2026 | [Achat d’Agendas (année 2027) au profit de la Faculté Polydisciplinaire Sidi Bennour](2026-12-23_12-12-FNC-2026_434030.md) | FACULTE POLYDISCIPLINAIRE SIDI BENNOUR | EL JADIDA |
 | 23/12/2026 12:05 | 85/2026 | [Achat des agendas et étuis en cuir véritable de chèvre à l’occasion de la nouvelle année 2027](2026-12-23_85-2026_434082.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 23/12/2026 12:10 | 51/2026 | [ACHAT DE FOURNITURES DE BUREAU,DE REPROGRAPHIE INFORMATIQUE ET AUDIO VISUELLES](2026-12-23_51-2026_434144.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 23/12/2026 12:30 | 15/2026 | [ACHAT DE FOURNITURES DE BUREAU](2026-12-23_15-2026_433943.md) | Commune rurale de CHBIKA | TAN-TAN |
@@ -53,6 +54,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | BDC32/2026/CAM | [ACHAT DE CACHETS](2026-12-23_BDC32-2026-CAM_434311.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
 | 23/12/2026 15:00 | 38/2026 | [Achat des agendas et des enveloppes pour le compte de la commune de Berkane.](2026-12-23_38-2026_434208.md) | Commune urbaine de BERKANE | BERKANE |
 | 23/12/2026 15:00 | 03/2026-ANAPEC-TTA | [Achat de fournitures de bureau.](2026-12-23_03-2026-ANAPEC-TTA_434016.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
+| 23/12/2026 15:00 | 10/12/FNC/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_10-12-FNC-2026_434353.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 16:00 | 60/26 | [Achat de fourniture de bureaux](2026-12-23_60-26_434451.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 23/12/2026 16:00 | 27/BI/2026/STT | [Achat de fourniture de bureau au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_27-BI-2026-STT_434427.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 23/12/2026 16:00 | 03/SM/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Régionale Souss Massa](2026-12-23_03-SM-2026_434066.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE |
@@ -61,7 +63,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 17:00 | 46/2026 | [Achat de fournitures de Bureau au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Laboratoires).](2026-12-23_46-2026_434148.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 23/12/2026 23:00 | DSS/1/2026 | [Achat de fournitures de bureau et produits d'impression destinés aux différentes formations sanitaires relevant du Distr](2026-12-23_DSS-1-2026_431972.md) | DISTRICT SANITAIRE SALE | SALE |
 | 24/12/2026 10:00 | 05/2026/PLOT/CFSK | [Achat de fournitures de bureau (Boite d’archive) pour la Prison Local Outita.](2026-12-24_05-2026-PLOT-CFSK_434396.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SIDI KACEM | SIDI KACEM |
+| 24/12/2026 10:00 | 52/2026/BC/ORTAF | [Achat de fournitures de bureau 2ème partie.](2026-12-24_52-2026-BC-ORTAF_434409.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 24/12/2026 10:30 | 26-CRMEFO/2026 | [ACHAT DE FOURNITURES DE BUREAU,AU PROFITS DU CENTRE REGIONAL DES METIERS ET DE FORMATION DE L’ORIENTAL A OUJDA](2026-12-24_26-CRMEFO-2026_434487.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE l'ORIENTAL | NADOR |
+| 24/12/2026 12:00 | 57/2026 | [Achat de fournitures de bureau destinées pour le Siège Central de l’Entraide Nationale](2026-12-24_57-2026_434507.md) | ENTRAIDE NATIONALE | RABAT |
 
 ## Clôturés (490)
 

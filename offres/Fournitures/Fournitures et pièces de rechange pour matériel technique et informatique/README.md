@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,11 +28,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 134/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique .](2026-12-23_134-2026_434125.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 12:20 | 197/FSK/2026 | [Achat de Fournitures informatiques pour le département de Géologie (Pr. Mohamed Benammi)](2026-12-23_197-FSK-2026_434153.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 23/12/2026 12:30 | 8/1/FNC/2026 | [Achat de fournitures Informatiques pour le laboratoire 2GBEI](2026-12-23_8-1-FNC-2026_434186.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 14:45 | 05-2026 | [Achat Toner Imprimante Multifonctions](2026-12-23_05-2026_434363.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 23/12/2026 15:30 | 062/2026 | [Achat de fournitures informatiques au profit Master spécialisés de la faculté des lettres et des sciences humaines Ain C](2026-12-23_062-2026_434410.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 23/12/2026 17:00 | 8/FNC/2026 | [Achat de fourniture informatique](2026-12-23_8-FNC-2026_434548.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 17:20 | 43-ABHOER-2026 | [Achat de consommables et pièces de rechange](2026-12-23_43-ABHOER-2026_434528.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
+| 23/12/2026 18:00 | 13/FNC/2026 | [Achat de Fourniture Informatique](2026-12-23_13-FNC-2026_434566.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 18:00 | Consultation150-2026ENSAM | [Achat de kit de Nettoyage au profit de L'ENSAM de Meknès](2026-12-23_Consultation150-2026ENSAM_433327.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 23/12/2026 18:15 | 1/FNC/2026 | [Achat de Fourniture Informatique](2026-12-23_1-FNC-2026_434575.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
 | 24/12/2026 10:00 | 6/12/FNC/2026 | [Achat de fournitures informatiques au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-24_6-12-FNC-2026_434499.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
 | 24/12/2026 10:30 | 07/2026/AUESS | [Achat de Fournitures pour matériel technique et informatique.](2026-12-24_07-2026-AUESS_433823.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 24/12/2026 11:00 | 104/2026 | [Achat de fournitures pour le matériel informatique au profit du Centre Hospitalo-Universitaire Mohammed VI d’Oujda](2026-12-24_104-2026_434339.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 56/2026 | [Achat de la matière d’œuvre - accessoire informatique pour complexe de formation Social Oujda.](2026-12-24_56-2026_433410.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 24/12/2026 14:00 | 52/2026/AREP-CS | [ACHAT DES TONERS AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS, REGION CASABLANCA-SETTAT](2026-12-24_52-2026-AREP-CS_434535.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 24/12/2026 16:30 | 63/2026/SAD/GSTTTA | [L'ACHAT DE MANODETENDEURS AVEC BARBOTEURS.](2026-12-24_63-2026-SAD-GSTTTA_434547.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 24/12/2026 16:30 | 20/2026 | [Achat de la Matière d'œuvre (Gestion et reseau) pour CFP Khouribga](2026-12-24_20-2026_434539.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 24/12/2026 20:00 | 22/FNC/2026/FSAO | [ACHAT DE LA FOURNITURE POUR MATERIEL INFORMATIQUE POUR BESOIN DE LA FACULTE.](2026-12-24_22-FNC-2026-FSAO_434496.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 
 ## Clôturés (270)

@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 19:00 | 48/BC/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit des établissements ](2026-12-21_48-BC-2026_433857.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 22/12/2026 09:00 | 51-2026 | [Remise en étatet Réparation de 4 échographes de l'HOPITAL LALLA MARIEM relavant de district sanitaire hôpital Lalla Meri](2026-12-22_51-2026_433448.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
 | 22/12/2026 10:00 | 28/BI/2026/MRK | [entretien et réparation du matériel et installations techniques pour le Centre Régional de la Recherche Agronomique (CRR](2026-12-22_28-BI-2026-MRK_433553.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
@@ -35,9 +36,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 13:00 | 26/BI/2026/STT | [Achat d’une prestation d’entretien et réparation du réseau informatique au profit du Centre Régional de la Recherche Agr](2026-12-23_26-BI-2026-STT_434122.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 23/12/2026 14:00 | 73/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .au profit des etablissements scolaires et les ](2026-12-23_73-2026_433747.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 23/12/2026 14:30 | 08/2026 | [Fourniture, pose et mise en état de marche des groupes frigorifiques d’une chambre froide positive complète au niveau de](2026-12-23_08-2026_434256.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 23/12/2026 15:00 | 33/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-23_33-2026-BC-AUAH_434375.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 23/12/2026 15:30 | 23/2026 | [Prestations de maintenance des infrastructures et des équipements scolaires pour Les Etablissent scolaires relevant à La](2026-12-23_23-2026_434429.md) | DELEGATION DU MINISTERE DE L'EDUCATION NATIONALE D'AOUSSERD | AOUSSERD |
 | 23/12/2026 16:00 | 80/CUT/2026 | [Entretien et réparation des matériels de la Cité Universitaire de Tétouan.](2026-12-23_80-CUT-2026_434402.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 23/12/2026 16:00 | OFP/DRFM/CFBTP/N16/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques service destinés à la formati](2026-12-23_OFP-DRFM-CFBTP-N16-2026_433956.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE BTP FES | MAROC, FES |
+| 23/12/2026 16:30 | 01/12/BC/2026 | [Prestations de maintenance et de réparation du matériel technique pour le compte du Complexe Horticole d’Agadir.](2026-12-23_01-12-BC-2026_434521.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
 | 23/12/2026 18:00 | 11/2026 | [Entretien, réparation et remise en état de fonctionnement des installations frigorifiques, des équipements de cuisson, d](2026-12-23_11-2026_434056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 24/12/2026 09:00 | OFPPT/DRBK/CFPGA/12/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-24_OFPPT-DRBK-CFPGA-12-2026_434433.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 24/12/2026 09:30 | 126/2026/PSSINARA | [prestation de recâblage et de mise en état d’une armoire électrique pour la polyclinique CNSS Inara](2026-12-24_126-2026-PSSINARA_434316.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
@@ -47,11 +50,10 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 67/2026 | [Entretien et réparation des équipements et installation de climatisation de la Maison de l’Artisan](2026-12-24_67-2026_434477.md) | MAISON DE L’ARTISAN | RABAT |
 | 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 
-## Clôturés (151)
+## Clôturés (150)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 19:00 | 48/BC/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit des établissements ](2026-12-21_48-BC-2026_433857.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 21/12/2026 16:30 | 17/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga](2026-12-21_17-2026_433161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 13:00 | consultation52/2026 | [Entretien et réparation de matériel scientifique.](2026-12-21_consultation52-2026_424846.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
@@ -151,3 +153,4 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:15 | 20/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE](2026-12-14_20-2026_427057.md) | commune rurale de Amouguer | MIDELT |
 | 14/12/2026 11:00 | 50/2026 | [Fourniture, remplacement et maintenance des composants électroniques pour écran LED publicitaire de la CCIS-SM](2026-12-14_50-2026_427063.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 14/12/2026 11:00 | 26/2026-BC-AUAH | [Entretien et rechargement des extincteurs pour le compte de l’Agence Urbaine d’Al Hoceima.](2026-12-14_26-2026-BC-AUAH_425733.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 14/12/2026 11:00 | 54/2026 | [Entretien, réparation et remplacement des pièces défectueuses des photocopieurs et fax pour le compte de l'ensemble des ](2026-12-14_54-2026_428609.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE NADOR | NADOR, DRIOUCH |

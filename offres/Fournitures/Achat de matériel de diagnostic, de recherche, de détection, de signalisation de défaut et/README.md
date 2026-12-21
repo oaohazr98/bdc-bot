@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 16:00 | 68/2026/FSTBM | [Achat d'une Automate (complément pour goniomètre : l'appareil de mesure des angles de contact) pour le Laboratoire LGIIS](2026-12-22_68-2026-FSTBM_432869.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 23/12/2026 13:15 | 94/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-23_94-2026_434233.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 23/12/2026 15:20 | 21/12/HB/2026 | [Achat de Matériel scientifique](2026-12-23_21-12-HB-2026_434406.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 23/12/2026 16:35 | 353/2026 | [Simulateur Laparoscopique conçu pour l'entraînement des chirurgiens et internes aux techniques de chirurgie laparoscopiq](2026-12-23_353-2026_434518.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 23/12/2026 17:00 | 131/2026 | [Acquisition de matériel scientifique](2026-12-23_131-2026_434545.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 09:00 | 28/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_28-12-FNC-2026_430580.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 24/12/2026 09:45 | 39/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_39-12-FNC-2026_434569.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 10:00 | AV-50-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-50-ESTS-2026_433374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:00 | AV-49-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-49-ESTS-2026_433356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 

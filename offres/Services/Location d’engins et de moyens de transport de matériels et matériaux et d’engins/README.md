@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 32/2026/BC/CTN | [location d’engins pour entretien des pistes à la CT de Tamda Noumercid.](2026-12-23_32-2026-BC-CTN_433987.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 24/12/2026 08:30 | 31/2026 | [: Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-24_31-2026_433726.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 24/12/2026 11:00 | 36/2026/BP/PFG | [Location des moyens de transport de tout-venant pour l'ouverture des pistes dans différentes CT de la province de Figuig](2026-12-24_36-2026-BP-PFG_434322.md) | Province de FIGUIG | MAROC, FIGUIG |
+| 25/12/2026 12:00 | 49/ESEFO/2026 | [ACHAT DE LOGICIEL POUR LA FILIÈRE MATHEMATUQUE](2026-12-25_49-ESEFO-2026_427657.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
+| 28/12/2026 11:00 | 25/2026 | [Location des engins pour aménagement de la piste reliant RN N°8(dar bekha) et RRN°2213 (assoufit) de la commune Mejji, P](2026-12-28_25-2026_434520.md) | Commune MEJJI | ESSAOUIRA |
 
 ## Clôturés (58)
 

@@ -2,10 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 19:00 | 2/2027 | [Nettoyage des locaux administratifs de la délégation régionale du tourisme Agadir pour la période allant pour une affect](2026-12-21_2-2027_433850.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
+| 21/12/2026 19:00 | 1/2027 | [PRESTATION DE GARDIENNAGE DES LOCAUX DE LA DELEGATION REGIONALE DU TOURISME AGADIR ET SES ANNEXES](2026-12-21_1-2027_433848.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
@@ -25,16 +27,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 19/2026 | [Prestation relative au nettoyage du siège des bâtiments administratifs de la commune d’EL HAJEB du 01/01/2027 au 30/06/2](2026-12-23_19-2026_434444.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
 | 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
+| 23/12/2026 18:00 | BC-37/AREP-DOE/2026 | [Prestations de sécurité, de surveillance et de gardiennage du siège de l’Agence Régionale d’Exécution des Projets de la ](2026-12-23_BC-37-AREP-DOE-2026_434565.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 23/12/2026 18:00 | BC-36/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-23_BC-36-AREP-DOE-2026_434562.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 24/12/2026 12:00 | 12/BC/ANPME/2026 | [Travaux de jardinage et d’entretien des espaces verts de l’ANPME.](2026-12-24_12-BC-ANPME-2026_433529.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
 | 24/12/2026 12:00 | 04FNC2027 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Supérieure de Technologie de DAKHLA Du 02/01/2027 Au](2026-12-24_04FNC2027_434356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 24/12/2026 12:00 | 01/2027 | [Nettoyage du bâtiment de l’inspection Régionale de l’Aménagement du Territoire National, de l’Urbanisme et de l’Architec](2026-12-24_01-2027_434257.md) | INSPECTION REGIONALE D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE DE L'ORIENTAL | OUJDA-ANGAD |
 
-## Clôturés (76)
+## Clôturés (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 19:00 | 2/2027 | [Nettoyage des locaux administratifs de la délégation régionale du tourisme Agadir pour la période allant pour une affect](2026-12-21_2-2027_433850.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
-| 21/12/2026 19:00 | 1/2027 | [PRESTATION DE GARDIENNAGE DES LOCAUX DE LA DELEGATION REGIONALE DU TOURISME AGADIR ET SES ANNEXES](2026-12-21_1-2027_433848.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 21/12/2026 16:00 | 22/2026/CAGOR | [Prestation de gardiennage et de surveillance des locaux administratifs, techniques et dépendances de la Chambre d’Agricu](2026-12-21_22-2026-CAGOR_433415.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
 | 21/12/2026 09:00 | 5/12/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027 Au 31/12/2027.](2026-12-21_5-12-FNC-2026_432928.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 21/12/2026 09:00 | 13/12/2026 | [Prestations de maintenance de propreté pour les locaux administratifs et pédagogiques de l’EST Guelmim](2026-12-21_13-12-2026_433476.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 258/2026 | [Achat de billet d’avion dans le cadre de la journée de cadrage scientifique et culturelle du Musée la Kasbah d’Aghnaj à ](2026-12-23_258-2026_433502.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 23/12/2026 12:30 | 50/2026/DRDOE | [Transport du mobilier de bureau pour la Direction Régionale Dakhla Oued Eddahab.](2026-12-23_50-2026-DRDOE_433972.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | MAROC, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 24/12/2026 11:00 | 18/2026 | [LOCATION DE CAMION FRIGORIFIQUE DE TRANSPORT DE VIANDE Y/C CHAUFFEUR, GASOIL ET ENTRETIEN DU CAMION.](2026-12-24_18-2026_434456.md) | Commune urbaine de KHOURIBGA | KHOURIBGA |
+| 24/12/2026 12:00 | 259/2026 | [Achat de billet d’avion en faveur du conservateur du Musée du Football Marocain, dans le cadre d’une visite du musée de ](2026-12-24_259-2026_434417.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 
 ## Clôturés (33)
 

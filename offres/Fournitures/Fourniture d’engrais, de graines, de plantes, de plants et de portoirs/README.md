@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 64/2026 | [Achat d’arbres et de plantes](2026-12-23_64-2026_434191.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
 | 24/12/2026 12:00 | BC14-2026 | [ACHAT D’ENGRAIS](2026-12-24_BC14-2026_434237.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
 | 24/12/2026 12:00 | BC13-2026 | [ACHAT DE GRAINES ET FLEURS DE PLANTATION](2026-12-24_BC13-2026_434229.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
+| 24/12/2026 12:00 | BC16-2026 | [ACHAT D’ARBRES ET DE PLANTES](2026-12-24_BC16-2026_434261.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
 
 ## Clôturés (50)
 

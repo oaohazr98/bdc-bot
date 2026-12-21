@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 51/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de construction d’un centre du jour pour personnes â](2026-12-25_51-2026_434493.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
 | 25/12/2026 12:00 | 53/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de réhabilitation et réaménagement d’un centre du jo](2026-12-25_53-2026_434441.md) | ENTRAIDE NATIONALE | BENI MELLAL |
 | 25/12/2026 13:00 | 55/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de construction d’un centre du jour pour personnes â](2026-12-25_55-2026_434462.md) | ENTRAIDE NATIONALE | LARACHE |
+| 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
 ## Clôturés (42)
 

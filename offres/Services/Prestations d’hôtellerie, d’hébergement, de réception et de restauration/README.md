@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 19:00 | 82/2026 | [PRESTATION DE RESTAURATION ET PAUSES-CAFÉ AVEC SERVICE POUR LA COMMUNE ISSAFEN.](2026-12-21_82-2026_433853.md) | Commune territorial ISSAFEN | TATA |
 | 22/12/2026 10:00 | BC27/2026 | [PRESTATIONS D’ACCUEIL ET D’ORIENTATION POUR LES HOPITAUX RELEVANT DU DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC27-2026_433810.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
 | 22/12/2026 12:00 | 25/2026 | [FRAIS DE RECEPTION (pause-cafe) au profit de la commune d’Aghbalou n’kerdous tinjdad Errachidia .](2026-12-22_25-2026_433640.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
@@ -22,6 +23,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 74/2026/BP | [Prestation de restauration et hébergement dans le cadre de la formation au profit des fonctionnaires des collectivités t](2026-12-23_74-2026-BP_434029.md) | CONSEIL PROVINCIAL DE SIDI IFNI | SIDI IFNI |
 | 23/12/2026 12:00 | 22/2026 | [Frais de restauration et de réception (activités du conseil communal )](2026-12-23_22-2026_433992.md) | Commune SIDI MANSOUR | REHAMNA |
 | 23/12/2026 12:00 | 11/2026 | [Frais d'hébergement, de restauration et de réception.](2026-12-23_11-2026_433914.md) | Commune rurale de TALSINT | FIGUIG |
+| 23/12/2026 12:00 | 18/2026/CRRAAGD | [Prestation d'hébergement au profit du personnel du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_18-2026-CRRAAGD_434096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | RABAT, AGADIR IDA OU TANANE, GUELMIM |
 | 23/12/2026 12:15 | 40/BC/2026 | [ORGANISATION DE PAUSES-CAFÉ AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-23_40-BC-2026_434004.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 23/12/2026 13:15 | 061/2026 | [Prestations d’hôtellerie et d’hébergement au profit des des invités des colloque et séminaire scientifique des laboratoi](2026-12-23_061-2026_434239.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 23/12/2026 14:00 | 42/2026 | [Prestations d’hébergement et restauration de la commission CPI dans un hotel 4* à Rabat](2026-12-23_42-2026_434176.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
@@ -39,24 +41,28 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 53/FPK/2026 | [Réception et restauration au profit des invités à l'évènement scientifique intitulé: "Ecotoxicologie et Evaluation des R](2026-12-23_53-FPK-2026_434346.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 15:00 | BC-147-PR-2026 | [Prestations de réception et de restauration pour La réunion du Conseil de l’Université au profit de la Présidence de l’U](2026-12-23_BC-147-PR-2026_434275.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 23/12/2026 15:00 | 02/2027 | [prestation de la restauration collective au profit des étudiants des CPGE au lycée Bab Essahra relevant de la Direction ](2026-12-23_02-2027_434267.md) | Lycée Bab ESSAHRA Centre CPGE Guelmim | GUELMIM |
+| 23/12/2026 15:00 | 54/FPK/2026 | [Réception et restauration au profit des invités à l'évènement scientifique intitulé: "De la recherche à l'industrie : no](2026-12-23_54-FPK-2026_434349.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
+| 23/12/2026 15:00 | 76/2026/EDST | [Prestation de restauration du personnel participant aux différentes missions et activités Organisées par l’espace sanita](2026-12-23_76-2026-EDST_434323.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 23/12/2026 15:30 | BC-271-ISSS-2026 | [Prestation de restauration pour la journée de la radioprotection organisée par l’Institut Supérieur des Sciences de la S](2026-12-23_BC-271-ISSS-2026_434135.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 23/12/2026 15:30 | 174/2026 | [Frais d'organisation d'un séminaire organisé par le laboratoire neurosciences cliniques et santé mentale de la FMPC le 2](2026-12-23_174-2026_434390.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 23/12/2026 15:45 | 41-ABHOER-2026 | [Hébergement, réception et restauration des invités et du personnel de l’Agence.](2026-12-23_41-ABHOER-2026_434321.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 23/12/2026 16:30 | 10/2026 | [Prestations d’accueil et d’orientation pour le CS Oualidia, HP Sidi Bennour et HP Zemamra relevant de la District sanita](2026-12-23_10-2026_434488.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 24/12/2026 10:00 | 22/BCE/2026/ABHSHOD | [Prestations de restauration des membres et des invités aux réunions des instances de l'Agence du Bassin Hydraulique de S](2026-12-24_22-BCE-2026-ABHSHOD_426751.md) | AGENCE DU BASSIN HYDRAULIQUE DE SAKIA EL HAMRA & OUED EDDAHAB | BOUJDOUR, ES-SEMARA |
 | 24/12/2026 10:00 | 101/2026 | [Prestations d’hébergements au profit du Centre Hospitalo-Universitaire Mohammed VI-Oujda](2026-12-24_101-2026_433636.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 21/2026 | [FRAIS D’HÉBERGEMENT DE RESTARATION ET DE RÉCEPTION (a l’occasion de la session extraordinaire 2026)](2026-12-24_21-2026_434567.md) | Commune rurale de OULAD MASSAO | EL KELAA DES SRAGHNA |
+| 24/12/2026 12:00 | 30/2026 | [PRESTATION DE RECEPTION ET RESTAURATION ORGANISE PAR LE CONSEIL PROVINCIAL DE MEDIOUNA](2026-12-24_30-2026_434255.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
 | 24/12/2026 12:30 | 48/2026/CAGCS | [Restauration au profit des membres de la Chambre d'Agriculture de la région Casablanca-Settat et des responsables des se](2026-12-24_48-2026-CAGCS_434240.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA |
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 | 28/12/2026 12:00 | 05FNC2027 | [Service d’hébergement pour l'EST Dakhla pour l’année 2027.](2026-12-28_05FNC2027_434383.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN, OUEZZANE, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE, BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA, ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA, GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 28/12/2026 12:00 | 02FNC2027 | [Service de de restauration pour l'EST Dakhla. pour l’année 2027.](2026-12-28_02FNC2027_434328.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 28/12/2026 12:00 | 01FNC2027 | [Service d’hébergement pour l'EST Dakhla pour l’année 2027.](2026-12-28_01FNC2027_434309.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 
-## Clôturés (390)
+## Clôturés (389)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 19:00 | 82/2026 | [PRESTATION DE RESTAURATION ET PAUSES-CAFÉ AVEC SERVICE POUR LA COMMUNE ISSAFEN.](2026-12-21_82-2026_433853.md) | Commune territorial ISSAFEN | TATA |
 | 21/12/2026 16:00 | 11/2026 | [Prestation de restauration au profit Du personnel chargé de la surveillance d’examen d’aptitude professionnelle au sein ](2026-12-21_11-2026_433414.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 14:16 | ANNULATION/BC-35/2026 | ❌ [Décision d'annulation d'avis d'achat sur bon de commande N° : 35/2026 relatif à : Frais de restauration à l'occasion des](2026-12-21_ANNULATION-BC-35-2026_433791.md) | Commune rurale de S. AHMED OU ABDALLAH | TAROUDANNT |
@@ -156,3 +162,4 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 98/FNC/2026 | [HEBERGEMENT DES PARTICIPANTS DANS LE CADRE D’UN CONCOURS](2026-12-18_98-FNC-2026_431782.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
 | 18/12/2026 12:00 | 116/2026/DRANEF-MS | [Hébergement, restauration et frais de réception à la Région de Marrakech-Safi au profit des cadres relevant de L’Agence ](2026-12-18_116-2026-DRANEF-MS_431604.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
 | 18/12/2026 12:00 | 21/2026/DRANEF-SM/SAF | [Prestations d’hébergement et de restauration au profit du personnel de la Direction Régionale de l’Agence Nationale des ](2026-12-18_21-2026-DRANEF-SM-SAF_431559.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
+| 18/12/2026 12:00 | 20/2026/DRANEF-SM/SAF | [Frais d’organisation d’un atelier (hébergement, restauration, pause-café et location de salle) pour le compte de la Dire](2026-12-18_20-2026-DRANEF-SM-SAF_431553.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |

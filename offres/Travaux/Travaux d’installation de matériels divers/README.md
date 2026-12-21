@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 23/12/2026 11:30 | 100/2026/CRRAR | [Travaux de réfection, fourniture et installation d’un système d’irrigation goutte-à-goutte au niveau de deux serres agri](2026-12-23_100-2026-CRRAR_433927.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 | 23/12/2026 16:00 | 110/FSTE-2026 | [Installation de deux (2) réseaux frigorifiques en tubes cuivre comprenant chacun une unité extérieure et 8 Unités intéri](2026-12-23_110-FSTE-2026_433867.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 10:00 | 112/FSSM/2026 | [Travaux d'installation avec fourniture d' Électrovannes au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-24_112-FSSM-2026_434283.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 24/12/2026 10:00 | 20BI/2026/FSO | [Fourniture et pose de climatiseurs pour la Faculté des Sciences d’Oujda](2026-12-24_20BI-2026-FSO_434554.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 10:00 | 164/2026/FSO | [Réparation d’un moteur de l’extracteur d’hotte pour la Faculté des Sciences d’Oujda](2026-12-24_164-2026-FSO_434534.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
 
 ## Clôturés (137)

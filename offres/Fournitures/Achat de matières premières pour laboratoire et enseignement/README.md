@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 13:00 | 156/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRES ET ENSEIGNEMENT](2026-12-23_156-ESTS-2026_434097.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 15:00 | 170FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-23_170FCT-FSAC-2026_434344.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 23/12/2026 15:00 | 234/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-23_234-2026_434263.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 23/12/2026 18:00 | Consultation149-2026ENSAM | [Achat de matières premières pour département matériaux au profit de L'ENSAM de Meknès](2026-12-23_Consultation149-2026ENSAM_433323.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 09:00 | 363FSTM/2026 | [Achat de matières premières](2026-12-24_363FSTM-2026_434454.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 24/12/2026 09:00 | 362FSTM/2026 | ❌ [Achat de matières premières](2026-12-24_362FSTM-2026_434445.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 24/12/2026 11:00 | 91/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_91-FSR-2026_434331.md) | FACULTE DES SCIENCES- RABAT | RABAT |
