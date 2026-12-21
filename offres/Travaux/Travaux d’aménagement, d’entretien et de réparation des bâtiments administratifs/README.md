@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (83)
+## ⏳ En cours (85)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:35 | 58/2026 | [Etude technique et suivi des travaux d'aménagements du bureau des inspecteurs et de sanitaires relevant de la direction ](2026-12-23_58-2026_434522.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 23/12/2026 16:45 | 59/2026 | [TRAVAUX D' ASSAINISSEMENT DE L'ECOLE GHDIR DAFLA A LA PROVINCE FAHS ANJRA](2026-12-23_59-2026_434540.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 23/12/2026 17:00 | BC-118/2026 | [Achat, pose et raccordement d'un climatiseur pour le centre d’analyse de l'USMS – Béni Mellal](2026-12-23_BC-118-2026_434529.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 24/12/2026 09:30 | 17/DR-GUELMIM/2026 | [TRAVAUX D’AMENAGEMENT DU CEF HAY ESSALAM A LA COMMUNE DE TAGHAJIJTE RELEVANT DE LA DIRECTION REGIONALE DE L'ENTRAIDE NAT](2026-12-24_17-DR-GUELMIM-2026_434603.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
 | 24/12/2026 10:00 | 30/2026 | [Travaux d’aménagement et d’entretien du bâtiment administratif du siège de l’annexe de Chefchaouen](2026-12-24_30-2026_432997.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | CHEFCHAOUEN |
 | 24/12/2026 10:00 | 49/2026 | [Fourniture et pose des stores au niveau de la Direction Centrale de l'ONSSA à Rabat.](2026-12-24_49-2026_433163.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES | RABAT |
 | 24/12/2026 10:00 | 57/2026 | [Entretien d’Aménagement de Bâtiment Administratif](2026-12-24_57-2026_433657.md) | Commune urbaine de AZROU | IFRANE |
@@ -82,6 +83,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 07/2026 | [TRAVAUX D'AMÉNAGEMENT DE MUR DE CLÔTURE À L'ÉCOLE LAHOUASKA RELEVANT DE LA COMMUNE BNI TSIRISS – PROVINCE DE SIDI BENNOU](2026-12-24_07-2026_434401.md) | Commune rurale de BNI TSIRISS | SIDI BENNOUR |
 | 24/12/2026 12:00 | 45/2026 | [Installation d’ascenseur - 02 niveaux (R+1) pour la nouvelle gare routière](2026-12-24_45-2026_434391.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 12:00 | 13/FLSHM/2026 | [Aménagement des fenêtres au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-24_13-FLSHM-2026_434553.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 24/12/2026 12:00 | 29/INV/2026 | [Aménagement du siège de la direction provinciale du MENPS de MDIQ-FNIDEQ préfecture MDIQ-FNIDEQ, au titre de l’exercice ](2026-12-24_29-INV-2026_434588.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MDIQ-FNIDEQ | MDIQ-FNIDEQ |
 | 24/12/2026 14:00 | 22/ONOUSC/20265 | [Travaux d'habillage des vitrages et des séparations intérieures des bureaux du sièges de l'ONOUSC.](2026-12-24_22-ONOUSC-20265_434460.md) | OFFICE NATIONAL DES OEUVRES UNIVERSITAIRES SOCALES ET CULTURELLES | MAROC, RABAT |
 | 24/12/2026 14:00 | 11/DR-BENIMELLAL/2026 | [Travaux d'aménagement du centre d’éducation et de formation Naour relevant de la Direction régionale de l’Entraide Natio](2026-12-24_11-DR-BENIMELLAL-2026_433651.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
 | 24/12/2026 15:00 | 44/2026/DGI | [TRAVAUX D’AMENAGEMENT DE L’IMMEUBLE SIEGE DE LA CNRF Sis à 74 rue Sebbou, AGDAL, RABAT](2026-12-24_44-2026-DGI_434393.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |

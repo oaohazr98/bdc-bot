@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 19:00 | 46/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-21_46-2026ESTN_BI_433849.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 11:00 | 45/EXP/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT DESTINEES AU CENTRE DE LA DEUXIEME CHANCE RELEVANT DE LA DIRECTION PROVINCIALE DE SI](2026-12-22_45-EXP-2026_433750.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
@@ -28,12 +27,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 40/2026 | [Achat de Fourniture d’enseignement au profit du centre de la formation continue de l’Académie Régionale d’Education et d](2026-12-24_40-2026_434428.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
+| 24/12/2026 12:00 | 78/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-24_78-2026_434557.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 24/12/2026 16:00 | 19/2026 | [Achat de la Matière d'œuvre (Blouse des stagiaires) pour Prison Locale Khouribga](2026-12-24_19-2026_433217.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 
-## Clôturés (107)
+## Clôturés (108)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 19:00 | 46/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-21_46-2026ESTN_BI_433849.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
 | 21/12/2026 15:00 | QH03/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière ODAO destinés à l](2026-12-21_QH03-2026_433708.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
@@ -133,4 +134,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:00 | 30/2026 | [Achat des livres pour la remise en prix](2026-12-12_30-2026_427274.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 12/12/2026 15:00 | 49-2026 | [Achat des livres et fournitures en guise des prix de récompense au profit des étudiants de l'ENAM.](2026-12-12_49-2026_426878.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
 | 12/12/2026 14:00 | BC-MDISATT-2026 | [: Bon de Commande relatif à l achat de matériel didactique au profit de l institut spécialise des arts traditionnel de T](2026-12-12_BC-MDISATT-2026_427078.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | KHEMISSET |
-| 12/12/2026 12:45 | 10/12/FNC/2026 | [Achat de vidéoprojecteurs pour le compte Faculté des Sciences et Techniques Guelmim relevant de l’Université Ibn Zohr.](2026-12-12_10-12-FNC-2026_426817.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | GUELMIM |

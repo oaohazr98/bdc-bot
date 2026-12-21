@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 13:30 | 32-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-22_32-2026_433039.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 23/12/2026 13:00 | 40/2026 | [ACHAT DE MATÉRIEL ET D’ÉQUIPEMENTS DE LUTTE CONTRE LES INCENDIES AU PROFIT DE LA COMMUNE AGUERD.](2026-12-23_40-2026_433995.md) | Commune AGUERD | ESSAOUIRA |
+| 23/12/2026 19:20 | 45/12/FNC/2026 | [Remise en état et de recharge des extincteurs.](2026-12-23_45-12-FNC-2026_434093.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 10:30 | 35/2026 | [Acquisition du matériel et des équipements nécessaires à la lutte contre les inondations et à la prévention des catastro](2026-12-24_35-2026_434468.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 
 ## Clôturés (19)

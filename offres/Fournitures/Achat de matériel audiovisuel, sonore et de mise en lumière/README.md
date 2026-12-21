@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 42/2026/INRH/CRDAKHLA | [Achat de téléviseurs Smart TV au profit du Centre Régional de l’INRH à Dakhla.](2026-12-23_42-2026-INRH-CRDAKHLA_434370.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
 | 23/12/2026 16:45 | 02/12/BC/2026 | [Acquisition de vidéoprojecteurs au profit du Complexe Horticole d’Agadir.](2026-12-23_02-12-BC-2026_434532.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
 | 23/12/2026 17:00 | BC-117/2026 | [Acquisition d'équipements de visioconférence et de distribution vidéo HDMI active pour la salle de conférence de la Prés](2026-12-23_BC-117-2026_434510.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 23/12/2026 21:00 | 44/2026/ESEFBM | [Acquisition et installation de matériel audiovisuel pour l’ESEF BM.](2026-12-23_44-2026-ESEFBM_434602.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
 | 24/12/2026 10:00 | 28/2026 | [Achat de matériel techniques et matériel de l'audiovisuel commune Bab Boudir Province de TAZA](2026-12-24_28-2026_434543.md) | COMMUNE BAB BOUDIR | TAZA |
 | 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | AvisN81/2026 | [Installation d’un mur d’image à l’Annexe de Taourirt](2026-12-24_AvisN81-2026_434232.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |

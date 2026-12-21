@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (60)
+## ⏳ En cours (63)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -61,7 +61,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 57/2026 | [Achat de fourniture de bureau pour l'Agence Urbaine de Tétouan](2026-12-23_57-2026_433787.md) | AGENCE URBAINE DE TETOUAN | TETOUAN |
 | 23/12/2026 16:15 | 131/2026 | [Achat de fournitures de bureau pour la polyclinique CNSS Tanger (Boite d'archive en plastique)](2026-12-23_131-2026_434476.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 23/12/2026 17:00 | 46/2026 | [Achat de fournitures de Bureau au profit de la Faculté des Lettres et des Sciences Humaines Saïs Fès (Laboratoires).](2026-12-23_46-2026_434148.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
+| 23/12/2026 18:45 | 14/FNC/2026 | [Achat de Fourniture de bureau](2026-12-23_14-FNC-2026_434586.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 20:10 | 28/ADS-CRTTA/2026 | [Achat des fournitures bureautiques dans le cadre du programme « L’insertion sociale dans la Région Tanger Tétouan Al Hoc](2026-12-23_28-ADS-CRTTA-2026_434601.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 23/12/2026 23:00 | DSS/1/2026 | [Achat de fournitures de bureau et produits d'impression destinés aux différentes formations sanitaires relevant du Distr](2026-12-23_DSS-1-2026_431972.md) | DISTRICT SANITAIRE SALE | SALE |
+| 24/12/2026 08:00 | 18/BC/2026 | [ACHAT DE FOURNITURES DE BUREAU PRODUITS D(IMPRESSION PAPETERIE ET IMPRIME](2026-12-24_18-BC-2026_434591.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
 | 24/12/2026 10:00 | 05/2026/PLOT/CFSK | [Achat de fournitures de bureau (Boite d’archive) pour la Prison Local Outita.](2026-12-24_05-2026-PLOT-CFSK_434396.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SIDI KACEM | SIDI KACEM |
 | 24/12/2026 10:00 | 52/2026/BC/ORTAF | [Achat de fournitures de bureau 2ème partie.](2026-12-24_52-2026-BC-ORTAF_434409.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 24/12/2026 10:30 | 26-CRMEFO/2026 | [ACHAT DE FOURNITURES DE BUREAU,AU PROFITS DU CENTRE REGIONAL DES METIERS ET DE FORMATION DE L’ORIENTAL A OUJDA](2026-12-24_26-CRMEFO-2026_434487.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE l'ORIENTAL | NADOR |

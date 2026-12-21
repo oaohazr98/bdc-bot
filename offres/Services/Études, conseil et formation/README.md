@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (68)
+## ⏳ En cours (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 56/CNESTEN/2026 | [Prestation de formation en suite de logiciel Arc GIS au profit du personnel du CNESTEN](2026-12-24_56-CNESTEN-2026_431644.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 24/12/2026 10:00 | 33/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-24_33-12-FNC-2026_432751.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 10:00 | 05/2026/CTOFH | [➢ ETUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION EN REVETEMENT BICOUCHE DES PISTES SUIVANTES : ❖ PISTE RELIANT RP3503 PASSA](2026-12-24_05-2026-CTOFH_434081.md) | Commune rurale de OULAD FARES EL HALLA | SETTAT |
+| 24/12/2026 10:00 | 32/2026/CPD | [Etudes et suivi des travaux de construction de routes non classées à la Province de Driouch.](2026-12-24_32-2026-CPD_434527.md) | CONSEIL DE LA PROVINCE DE DRIOUCH | DRIOUCH |
 | 24/12/2026 12:00 | 36/2026 | [ÉTUDE TECHNIQUE RELATIVE AUX TRAVAUX DE CONSTRUCTION D’UN MUR DE CLÔTURE AUTOUR D’UN TERRAIN DE SPORT AU SOUK HEBDOMADAI](2026-12-24_36-2026_432497.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 24/12/2026 12:00 | 35/2026 | [ACTUALISATION D’ETUDE TECHNIQUE DE CONSTRUCTION DE LA LIAISON ROUTIERE NON CLASSEE RELIANT LA ROUTE NATIONALE N°8 A LA R](2026-12-24_35-2026_433089.md) | Commune LAHSINATE | ESSAOUIRA |
 | 24/12/2026 12:00 | 11/BC/ANPME/2026 | [Élaboration du bilan social de l’ANPME au titre de l’exercice 2026.](2026-12-24_11-BC-ANPME-2026_433472.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |

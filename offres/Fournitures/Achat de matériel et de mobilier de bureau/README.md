@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (83)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -68,6 +68,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 17:00 | 80/FLB/2026 | [Fourniture et installation de stores intérieurs simples pour les fenêtres des salles de classe : Les stores seront de qu](2026-12-23_80-FLB-2026_434517.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 23/12/2026 18:00 | Consultation146-2026ENSAM | [Achat de matériel de bureau pour Laboratoires de Recherche au profit de L'ENSAM de Meknès](2026-12-23_Consultation146-2026ENSAM_432771.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 09:00 | BC56/2026/91100 | [L’acquisition des scanners de bureau pour la Direction Régionale CNSS Rabat Salé et les agences qui lui sont rattachées.](2026-12-24_BC56-2026-91100_434358.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 24/12/2026 09:00 | 16-12-2026-FNC | [Acquisition des Imprimantes multifonction laser monochrome HP LaserJet Pro MFP 4103fdn ou équivalent pour l'administrati](2026-12-24_16-12-2026-FNC_434598.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 24/12/2026 09:00 | 14-12-2026-FNC | [Achat photocopieurs professionnels multifonction monochrome A3 – RICOH IM 3000 ou équivalent](2026-12-24_14-12-2026-FNC_434587.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 24/12/2026 10:00 | BC90/2026 | [L’achat de divers mobiliers de bureau pour la direction régionale CNSS Guelmim Oued Noun](2026-12-24_BC90-2026_433762.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 24/12/2026 10:00 | consultation117/2026 | [ACHAT DE PHOTOCOPIEURS](2026-12-24_consultation117-2026_433784.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 24/12/2026 10:00 | 22/2026/BP | [Achat des Armoires en acier](2026-12-24_22-2026-BP_434430.md) | Province de EL JADIDA | EL JADIDA |

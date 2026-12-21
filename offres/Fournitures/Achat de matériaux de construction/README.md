@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:15 | 38/2026 | [ACHAT DE PEINTURE.](2026-12-23_38-2026_434326.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
 | 23/12/2026 15:00 | 85/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-23_85-2026-CT_434140.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
 | 23/12/2026 16:00 | 49/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-23_49-2026_434436.md) | Commune MESKALA | ESSAOUIRA |
+| 24/12/2026 10:00 | 20/2026 | [ACHAT DE TOUT-VENANT AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION D'AMENAGEMENT](2026-12-24_20-2026_434606.md) | Province de EL HAJEB | EL-HAJEB |
 
 ## Clôturés (159)
 

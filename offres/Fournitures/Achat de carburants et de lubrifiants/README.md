@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 33/2026/BC/CTN | [ACHAT DE CARBURANT.](2026-12-23_33-2026-BC-CTN_433994.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 23/12/2026 14:30 | 11392/sar | [ACHAT DE GASOIL DESTINE AU FONCTIONNEMENT DES GROUPES ÉLECTROGÈNES AU SIÈGE DE LA SÛRETÉ RÉGIONALE DE TAZA,GMMO4/4 TAZA ](2026-12-23_11392-sar_434312.md) | CHEF DE LA SURETE REGIONALE TAZA | TAZA |
 | 24/12/2026 10:00 | 35/2026/BP/PFG | [Achat de carburant au profit du Conseil Provincial de Figuig](2026-12-24_35-2026-BP-PFG_434317.md) | Province de FIGUIG | MAROC, FIGUIG |
+| 24/12/2026 10:00 | 04/2026 | [ACHAT ET LIVRAISON DE CARBURANT – GASOIL - NECESSAIRE AU CHAUFFAGE DES DEUX PISCINES COUVERTES : MARTIL ET MDIQ RELEVANT](2026-12-24_04-2026_434600.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 24/12/2026 12:00 | 59/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-24_59-2026-DRKK_434514.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |

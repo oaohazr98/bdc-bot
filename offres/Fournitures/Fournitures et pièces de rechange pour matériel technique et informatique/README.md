@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -35,6 +35,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 18:00 | 13/FNC/2026 | [Achat de Fourniture Informatique](2026-12-23_13-FNC-2026_434566.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 23/12/2026 18:00 | Consultation150-2026ENSAM | [Achat de kit de Nettoyage au profit de L'ENSAM de Meknès](2026-12-23_Consultation150-2026ENSAM_433327.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 23/12/2026 18:15 | 1/FNC/2026 | [Achat de Fourniture Informatique](2026-12-23_1-FNC-2026_434575.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
+| 23/12/2026 19:40 | 47/12/FNC/2026 | [Achat des piles.](2026-12-23_47-12-FNC-2026_434278.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 23/12/2026 20:00 | 49/12/FNC/2026 | [Achat de matériel scientifique](2026-12-23_49-12-FNC-2026_434388.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 10:00 | 6/12/FNC/2026 | [Achat de fournitures informatiques au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-24_6-12-FNC-2026_434499.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
 | 24/12/2026 10:30 | 07/2026/AUESS | [Achat de Fournitures pour matériel technique et informatique.](2026-12-24_07-2026-AUESS_433823.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 24/12/2026 11:00 | 104/2026 | [Achat de fournitures pour le matériel informatique au profit du Centre Hospitalo-Universitaire Mohammed VI d’Oujda](2026-12-24_104-2026_434339.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |

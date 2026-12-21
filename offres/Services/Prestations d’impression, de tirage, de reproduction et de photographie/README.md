@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -38,7 +38,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 87/BC/ENSAF/2026 | [Impression de feuilles d'examen au profit de l'ENSAF.](2026-12-23_87-BC-ENSAF-2026_434467.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
 | 23/12/2026 16:30 | 16/2026 | [Prestation d'impression des devoirs de contrôle continu au profit des élèves des établissements pionniers (Riyada) de la](2026-12-23_16-2026_434482.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
 | 23/12/2026 17:00 | 44/2026 | [Impression d’ouvrage pour les Laboratoires de la Faculté des Lettres et des Sciences Humaines Saïs Fès 9081044.](2026-12-23_44-2026_434070.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | MAROC, FES |
+| 23/12/2026 19:00 | BC-38/AREP-DOE/2026 | [Impression de supports de communication pour le compte de l’AREP](2026-12-23_BC-38-AREP-DOE-2026_434582.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 23/12/2026 19:10 | 43/12/FNC/2026 | [Prestations d’impression.](2026-12-23_43-12-FNC-2026_434035.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 23/12/2026 19:15 | 44/12/HB/2026 | [Prestations d’impression.](2026-12-23_44-12-HB-2026_434085.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 23/12/2026 19:22 | 46/12/HB/2026 | [Prestations d’impression](2026-12-23_46-12-HB-2026_434270.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 09:00 | 05-26-BF-EDITION | [Edition des livrets CPA en faveur des établissements de formation professionnelle relevant de la Direction régionale Mar](2026-12-24_05-26-BF-EDITION_434480.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 24/12/2026 09:00 | 15-12-2026-FNC | [Prestation d'impression personnalisée des roll up au profit des équipes de recherche](2026-12-24_15-12-2026-FNC_434593.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 24/12/2026 09:30 | consultation59/2026 | [Impression de Catalogues (qualité supérieure) pour la Présidence de l'Université Moulay Ismail Meknès.](2026-12-24_consultation59-2026_434439.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 24/12/2026 10:00 | 113/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-24_113-FSSM-2026_434302.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 24/12/2026 11:00 | R1BCDGST/16/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-24_R1BCDGST-16-2026_433366.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
