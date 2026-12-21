@@ -12,14 +12,15 @@ import json
 import os
 import re
 import shutil
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 OFFRES_DIR = ROOT / "offres"
 DB_FILE = ROOT / "data" / "offres.json"
-MAROC_TZ = timezone(timedelta(hours=1))
+MAROC_TZ = ZoneInfo("Africa/Casablanca")  # suit les changements d'heure officiels
 CAT_ICONS = {"Fournitures": "🛒", "Travaux": "🏗️", "Services": "🧰"}
 
 
@@ -248,6 +249,52 @@ def _ts(s: str) -> int | None:
     return int(dt.timestamp() * 1000) if dt else None
 
 
+def build_static_html(rows: list[dict], now: datetime) -> str:
+    """Version sans JavaScript (aperçu Telegram / iPhone) : chiffres, filtres CSS et liste par domaine."""
+    now_ms = now.timestamp() * 1000
+    day = 86_400_000
+    soon = lambda o, d: bool(o["dl_ts"]) and o["dl_ts"] - now_ms <= d * day
+    rows = sorted(rows, key=lambda o: o["dl_ts"] or 9e15)
+    cats = ["Fournitures", "Services", "Travaux"]
+    fr = lambda n: f"{n:,}".replace(",", "\u202f")
+    kpi = lambda label, n: f'<div class="kpi"><div class="label">{label}</div><div class="value">{fr(n)}</div></div>'
+
+    out = ['<div class="kpis">', kpi("Avis en cours", len(rows)), kpi("Nouveaux", sum(o["nouveau"] for o in rows)),
+           kpi("Clôture sous 48 h", sum(soon(o, 2) for o in rows)), kpi("Acheteurs publics", len({o["acheteur"] for o in rows})), "</div>"]
+
+    # Filtres en CSS pur : boutons radio placés avant la liste
+    due = [("d0", "Toutes les dates"), ("d2", "&lt; 48 h"), ("d7", "7 jours"), ("dn", "Nouveaux")]
+    cat = [("c0", "Tout")] + [(f"c{i}", c) for i, c in enumerate(cats, 1)]
+    for name, opts in (("sd", due), ("sc", cat)):
+        out += [f'<input type="radio" class="s-in" name="{name}" id="s-{k}"{" checked" if i == 0 else ""}>' for i, (k, _) in enumerate(opts)]
+    for opts in (due, cat):
+        out.append('<div class="s-filters">' + "".join(f'<label for="s-{k}">{v}</label>' for k, v in opts) + "</div>")
+
+    groups: dict[tuple, list] = {}
+    for o in rows:
+        groups.setdefault((o["cat"], o["nature"]), []).append(o)
+    top = max(map(len, groups.values()), default=1)
+    out.append('<p class="s-hint">Touchez un domaine pour voir ses avis.</p><div class="s-list">')
+    for (c, nature), items in sorted(groups.items(), key=lambda g: -len(g[1])):
+        ci = cats.index(c) + 1 if c in cats else 0
+        flags = lambda o: " ".join(["o", *(["w2"] if soon(o, 2) else []), *(["w7"] if soon(o, 7) else []), *(["wn"] if o["nouveau"] else [])])
+        gflags = " ".join(sorted({f for o in items for f in flags(o).split()} - {"o"}))
+        out.append(f'<details class="s-dom k{ci} {gflags}"><summary><span class="s-n">{esc(nature)}</span><b>{len(items)}</b>'
+                   f'<span class="s-bar" style="width:{max(2, 100 * len(items) / top):.0f}%;background:var(--s{ci})"></span></summary>')
+        for o in items:
+            badge = ('<span class="badge new">Nouveau</span> ' if o["nouveau"] else "") + ('<span class="badge cancel">Annulé</span> ' if o["annule"] else "")
+            arts = "".join(f"<li>{esc(a['d'][:120])}{' : ' + esc(a['q']) if a['q'] else ''} {esc(a['u'])}</li>" for a in o["articles"][:6])
+            conds = "".join(f"<li>{esc(x[:220])}</li>" for x in o["conditions"][:6])
+            link = f'<a href="{esc(o["url"])}">Voir sur le portail</a>' if str(o["url"]).startswith("https://") else ""
+            out.append(f'<div class="{flags(o)}">{badge}<h3>{esc(o["objet"])}</h3><p>{esc(o["acheteur"])} · {esc(o["lieu"])}</p>'
+                       f'<p class="s-due">Date limite : {esc(o["dl"])}</p>'
+                       + (f"<p>Articles ({len(o['articles'])})</p><ul>{arts}</ul>" if arts else "")
+                       + (f"<p>Conditions</p><ul>{conds}</ul>" if conds else "") + link + "</div>")
+        out.append("</details>")
+    out.append("</div>")
+    return "".join(out)
+
+
 def build_report_html(new_records: list[dict], db: dict) -> str:
     """Rapport interactif : tous les avis encore ouverts, les nouveaux marqués."""
     now = datetime.now(MAROC_TZ)
@@ -273,4 +320,6 @@ def build_report_html(new_records: list[dict], db: dict) -> str:
             "repo": github_tree_url(), "offres": rows}
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     payload = payload.replace("<", chr(92) + "u003c")  # aucune donnée ne peut fermer la balise <script>
-    return TEMPLATE_FILE.read_text(encoding="utf-8").replace("/*__DATA__*/", payload, 1)
+    page = TEMPLATE_FILE.read_text(encoding="utf-8").replace("/*__DATA__*/", payload, 1)
+    page = page.replace("<!--__DATE__-->", esc(data["genere"]), 1)
+    return page.replace("<!--__STATIC__-->", build_static_html(rows, now), 1)
