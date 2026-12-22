@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 21:00 | BC069-FSTS-2026 | [Achat de réactifs, de solvants et de milieux de culture pour le département de biologie de la Faculté des Sciences et Te](2026-12-24_BC069-FSTS-2026_435046.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 09:00 | 15/2026 | [Achats des pesticides et insecticides](2026-12-25_15-2026_435255.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
 | 25/12/2026 12:00 | 0035-2026 | [Achat de produits chimiques, au profit de la direction régionale de l’Office National de Sécurité Sanitaire des Produits](2026-12-25_0035-2026_435033.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
+| 25/12/2026 16:00 | BC070-FSTS-2026 | [Achat de réactifs, de solvants, de milieux de culture et de consommables pour le laboratoire AS de la Faculté des Scienc](2026-12-25_BC070-FSTS-2026_435055.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 
 ## Clôturés (94)
 

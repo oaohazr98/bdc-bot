@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-23_24-2026_433944.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 24/12/2026 12:00 | 34/2026 | [Acquisition de huit motopompes diesel pour l’évacuation des eaux de pluies](2026-12-24_34-2026_434164.md) | Commune BOUGUEDRA | SAFI |
 | 24/12/2026 15:00 | 50/2026/AREP-CS | [ACHAT DE MATERIEL ELECTRIQUE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PREFECTURE DE CASABLANCA – REGION](2026-12-24_50-2026-AREP-CS_434509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 25/12/2026 12:00 | 21/2026 | [Achat pompe immergée Compris tours accessoire et cablage](2026-12-25_21-2026_435304.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 25/12/2026 16:00 | 19/2026 | [Fourniture et installation d’une électropompe immergée de relevage des eaux chargées au siège du CRI de la Région de l’O](2026-12-25_19-2026_434860.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
 
 ## Clôturés (58)

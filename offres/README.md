@@ -1,13 +1,13 @@
 # Bons de commande par domaine
 
-Mis à jour le 22/12/2026 à 20:37. **1515** avis en cours.
+Mis à jour le 22/12/2026 à 20:53. **1521** avis en cours.
 
-## 🛒 Fournitures (903 en cours)
+## 🛒 Fournitures (908 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **167** | 1229 |
-| [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **94** | 644 |
+| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **168** | 1230 |
+| [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **95** | 645 |
 | [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **75** | 584 |
 | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **72** | 491 |
 | [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **48** | 331 |
@@ -18,11 +18,11 @@ Mis à jour le 22/12/2026 à 20:37. **1515** avis en cours.
 | [Fourniture de verrerie, petit matériel et outillage de laboratoire](Fournitures/Fourniture%20de%20verrerie%2C%20petit%20mat%C3%A9riel%20et%20outillage%20de%20laboratoire/README.md) | **21** | 117 |
 | [Achat de carburants et de lubrifiants](Fournitures/Achat%20de%20carburants%20et%20de%20lubrifiants/README.md) | **19** | 98 |
 | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **18** | 206 |
+| [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **18** | 112 |
 | [Achat de matériaux de construction](Fournitures/Achat%20de%20mat%C3%A9riaux%20de%20construction/README.md) | **17** | 177 |
-| [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **17** | 111 |
 | [Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20diagnostic%2C%20de%20recherche%2C%20de%20d%C3%A9tection%2C%20de%20signalisation%20de%20d%C3%A9faut%20et/README.md) | **16** | 81 |
+| [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **16** | 70 |
 | [Achat de papeteries et d’imprimés](Fournitures/Achat%20de%20papeteries%20et%20d%E2%80%99imprim%C3%A9s/README.md) | **15** | 94 |
-| [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **15** | 69 |
 | [Achat de badges, de médailles, d’effigies, de fanions, de drapeaux et de portraits](Fournitures/Achat%20de%20badges%2C%20de%20m%C3%A9dailles%2C%20d%E2%80%99effigies%2C%20de%20fanions%2C%20de%20drapeaux%20et%20de%20portraits/README.md) | **13** | 108 |
 | [Achat de matériel de transport, de citernes et d’engins](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20transport%2C%20de%20citernes%20et%20d%E2%80%99engins/README.md) | **13** | 70 |
 | [Achat de pièces de rechange pour matériel technique et informatique](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **13** | 116 |
@@ -36,8 +36,8 @@ Mis à jour le 22/12/2026 à 20:37. **1515** avis en cours.
 | [Achat de pièces de rechange et pneumatiques pour véhicules et engins](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20et%20pneumatiques%20pour%20v%C3%A9hicules%20et%20engins/README.md) | **7** | 45 |
 | [Achat de produits d’impression, de reproduction et de photographie](Fournitures/Achat%20de%20produits%20d%E2%80%99impression%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **7** | 74 |
 | [Fourniture de combustibles et de produits de chauffage](Fournitures/Fourniture%20de%20combustibles%20et%20de%20produits%20de%20chauffage/README.md) | **7** | 42 |
+| [Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de](Fournitures/Achat%20de%20mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20de/README.md) | **6** | 64 |
 | [Achat de matériel de sécurité et de lutte contre l’incendie](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20s%C3%A9curit%C3%A9%20et%20de%20lutte%20contre%20l%E2%80%99incendie/README.md) | **5** | 25 |
-| [Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de](Fournitures/Achat%20de%20mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20de/README.md) | **5** | 63 |
 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab](Fournitures/Achat%20de%20produits%20pharmaceutiques%20non-m%C3%A9dicamenteux%2C%20de%20gaz%20m%C3%A9dicaux%20et%20de%20r%C3%A9actifs%20de%20lab/README.md) | **5** | 84 |
 | [Achat d’affiches et d’articles publicitaires](Fournitures/Achat%20d%E2%80%99affiches%20et%20d%E2%80%99articles%20publicitaires/README.md) | **5** | 20 |
 | [Achat de matières premières pour le textile, le cuir, la reliure des documents et autres](Fournitures/Achat%20de%20mati%C3%A8res%20premi%C3%A8res%20pour%20le%20textile%2C%20le%20cuir%2C%20la%20reliure%20des%20documents%20et%20autres/README.md) | **3** | 24 |
@@ -82,12 +82,12 @@ Mis à jour le 22/12/2026 à 20:37. **1515** avis en cours.
 | [Pièces de rechange pour matériel technique (ONDA)](Fournitures/Pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20%28ONDA%29/README.md) | **0** | 1 |
 | [Produits alimentaires pour usage humain et animal (ONDA)](Fournitures/Produits%20alimentaires%20pour%20usage%20humain%20et%20animal%20%28ONDA%29/README.md) | **0** | 1 |
 
-## 🧰 Services (444 en cours)
+## 🧰 Services (445 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
 | [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **80** | 478 |
-| [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **76** | 343 |
+| [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **77** | 344 |
 | [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **64** | 282 |
 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20technique%2C%20de%20mobilier%20et%20des%20installations%20techniques/README.md) | **50** | 213 |
 | [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **36** | 116 |

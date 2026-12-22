@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (94)
+## ⏳ En cours (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -90,6 +90,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 18/2026/CBO | [ACHAT D'UNE PHOTOCOPIEUSE.](2026-12-25_18-2026-CBO_434124.md) | Commune BOUYA OMAR | EL KELAA DES SRAGHNA |
 | 25/12/2026 10:00 | 20/2026 | [Acquisition de mobilier de bureau destiné au CRMEF-RSK](2026-12-25_20-2026_435232.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 25/12/2026 10:00 | 65-2026-CNSSDRO | [Acquisition et mise en service des destructeurs de documents pour la Direction Régionale Orient de la CNSS](2026-12-25_65-2026-CNSSDRO_435171.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
+| 25/12/2026 10:00 | 68/BC/2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DE DIVERS SERVICE RELEVANT DE LA DIRECTION PROVINCIALE D’INZEGANE AIT MELLOUL DE L](2026-12-25_68-BC-2026_435301.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 25/12/2026 11:00 | 04/2026 | [Achat de table de réunion pour le compte du CRI de la Région Béni Mellal Khénifra.](2026-12-25_04-2026_435234.md) | CENTRE REGIONAL D'INVESTISSEMENT BENI MELLAL KHÉNIFRA | BENI MELLAL |
 | 25/12/2026 11:00 | 15/2026 | [Fourniture de mobilier de bureau](2026-12-25_15-2026_434955.md) | Commune urbaine de NAIMA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 74/2026/CCISFM | [Acquisition de matériel de conférence](2026-12-25_74-2026-CCISFM_433909.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |

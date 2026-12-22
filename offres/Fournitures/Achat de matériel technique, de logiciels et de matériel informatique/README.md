@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (167)
+## ⏳ En cours (168)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -153,6 +153,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 167/2026/FSO | [Achat de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-25_167-2026-FSO_435289.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 10:00 | 166/2026/FSO | [Achat de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-25_166-2026-FSO_435286.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 10:00 | 16/2026 | [Acquisition de matériel informatique au profit du CRMEF-RSK](2026-12-25_16-2026_435222.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 25/12/2026 10:00 | 168/2026/FSO | [Achat de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-25_168-2026-FSO_435291.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 10:30 | 106/FSTM/2026 | [Acquisition de licences logicielles spécialisées en calcul électrique au profit de la FSTM (LSEEET)](2026-12-25_106-FSTM-2026_435088.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 25/12/2026 11:00 | 85/ENSATE/2026 | [Achat de matériel Informatique - Projet Recherche](2026-12-25_85-ENSATE-2026_435203.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 25/12/2026 11:00 | 08/12/FNC/2026 | [Achat de matériel informatique pour l’ESEFJ](2026-12-25_08-12-FNC-2026_435149.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |

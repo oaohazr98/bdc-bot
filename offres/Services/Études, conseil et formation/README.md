@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (76)
+## ⏳ En cours (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 10:30 | 16/OF/2026 | [Etude technique relative aux travaux de branchement individuel d’eau potable des douars à la Commune OULED FARES. Etude ](2026-12-25_16-OF-2026_434960.md) | Commune de OULAD FARES | MAROC, SETTAT |
 | 25/12/2026 11:00 | AAN122026DRLSH | [Prestation de formation en intelligence artificielle (IA) au profit des agents, des cadres et cadres supérieurs et du to](2026-12-25_AAN122026DRLSH_435254.md) | CNSS DIRECTION REGIONALE LAAYOUNE | LAAYOUNE |
+| 25/12/2026 11:00 | 61/2026 | [ÉTUDE ET SUIVI DES TRAVAUX D’ALIMENTATION EN EAU POTABLE DU DOUAR ANERGUI À PARTIR D’UN PUITS EXISTANT, COMMUNE D’AÏT OU](2026-12-25_61-2026_435303.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 25/12/2026 11:30 | 52/2026 | [Études techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées à Fquih Ben Saleh releva](2026-12-25_52-2026_434484.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
 | 25/12/2026 12:00 | 23/2026 | [Organisation et Assistance aux concours de recrutement pour le compte de la Commune d'ABDELGHAYA SOUAHEL](2026-12-25_23-2026_434149.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 25/12/2026 12:00 | 22/2026 | [Etude Technique relative à l’aménagement de 23 ruelles à la commune de Toulal.](2026-12-25_22-2026_433376.md) | Commune urbaine de TOULAL | MAROC, MEKNES |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 94/2026 | [Achat de consommables médicaux](2026-12-24_94-2026_434653.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:10 | 95/2026 | [Achat de consommables médicaux](2026-12-24_95-2026_434654.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 24/12/2026 14:00 | 50/2026 | [Achat des dispositifs médicaux](2026-12-24_50-2026_434712.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
+| 24/12/2026 18:00 | 156/2026/PSS/MOHAMMEDIA | [Achat consommable médical au profit de la polyclinique CNSS Mohammedia](2026-12-24_156-2026-PSS-MOHAMMEDIA_435268.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 10:00 | 23-2026 | [ACHAT FONGIBLE DE LABORATOIRE POUR LES ETABLISSEMENTS SANITAIRES RELEVANT DU DISTRICT SANITAIRE DE NOUACEUR.](2026-12-25_23-2026_434744.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
 | 25/12/2026 12:00 | 128/2026 | [l’achat de consommables médical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-25_128-2026_435165.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 11:00 | HMAS/11/2026 | [Achat des fongibles de Laboratoire pour l’hôpital Moulay Abdellah de Salé](2026-12-28_HMAS-11-2026_434800.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
