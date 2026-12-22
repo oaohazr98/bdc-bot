@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (83)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 08:00 | 21/12/FOC/26 | [Achat de mobilier du bureau pour la FLASH AM](2026-12-22_21-12-FOC-26_431601.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 22/12/2026 08:00 | 34/2026/DRIO | [Achat d'un coffre-fort au profit de la DRI d'Oujda](2026-12-22_34-2026-DRIO_433816.md) | DIRECTION REGIONALE DES IMPOTS DE LA PREFECTURE OUJDA-ANGAD ET DES PROVINCES DE NADOR, DE DRIOUCH, DE JERADA, DE BERKANE, DE TAOURIRT, DE GUERCIF ET DE FIGUIG | OUJDA-ANGAD |
 | 22/12/2026 09:00 | 68/2026 | [Achat d'un destructeur de documents au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_68-2026_433260.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 09:00 | 67/2026 | [Achat de Mobilier de Bureau au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_67-2026_433253.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 09:00 | 65/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_65-2026_433236.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
@@ -90,10 +88,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 73/2026/CCISFM | [Achat de matériel de bureau](2026-12-25_73-2026-CCISFM_433905.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (519)
+## Clôturés (521)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 08:00 | 21/12/FOC/26 | [Achat de mobilier du bureau pour la FLASH AM](2026-12-22_21-12-FOC-26_431601.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 22/12/2026 08:00 | 34/2026/DRIO | [Achat d'un coffre-fort au profit de la DRI d'Oujda](2026-12-22_34-2026-DRIO_433816.md) | DIRECTION REGIONALE DES IMPOTS DE LA PREFECTURE OUJDA-ANGAD ET DES PROVINCES DE NADOR, DE DRIOUCH, DE JERADA, DE BERKANE, DE TAOURIRT, DE GUERCIF ET DE FIGUIG | OUJDA-ANGAD |
 | 21/12/2026 16:00 | 23/DR-MARRAKECH/2026 | [Achat de mobilier de bureau au profit des Directions Provinciales de l’Entraide Nationale de : El Youssoufia-Errhamna-Ka](2026-12-21_23-DR-MARRAKECH-2026_433549.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
 | 21/12/2026 16:00 | 016/2026 | [Achat de matériel de bureau au profit de la Faculté des Sciences appliquées de Safi.](2026-12-21_016-2026_433704.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 21/12/2026 15:30 | 11/2026 | [Acquisition de matériels de bureau au profit de l’Académie Régionale de l’Education et de Formation de la Région Tanger ](2026-12-21_11-2026_432382.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
@@ -192,5 +192,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 13:05 | 17/2026 | [Achat de mobilier de bureau au profit de la commune d’Ait yaazem.](2026-12-18_17-2026_431882.md) | Commune rurale de AIT YAAZEM | EL-HAJEB |
 | 18/12/2026 12:35 | 93/FNC/2026 | [Achat d'un scanner professionnel A3 au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_93-FNC-2026_431847.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 12:30 | 90/FNC/2026 | [Achat des photocopieurs au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_90-FNC-2026_431623.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 12:00 | 336/2026 | [Achat de matériel de bureau pour la FMPDF](2026-12-18_336-2026_431636.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 18/12/2026 12:00 | 205/2026 | [Achat de mobilier de bureau au profit de l'ENSA Safi](2026-12-18_205-2026_431600.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |

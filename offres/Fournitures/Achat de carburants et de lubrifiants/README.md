@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 04/2026 | [ACHAT ET LIVRAISON DE CARBURANT – GASOIL - NECESSAIRE AU CHAUFFAGE DES DEUX PISCINES COUVERTES : MARTIL ET MDIQ RELEVANT](2026-12-24_04-2026_434600.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 24/12/2026 12:00 | 59/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-24_59-2026-DRKK_434514.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
+| 24/12/2026 12:00 | 50/2026/CUM | [Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de Meknès](2026-12-24_50-2026-CUM_434613.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 
 ## Clôturés (72)

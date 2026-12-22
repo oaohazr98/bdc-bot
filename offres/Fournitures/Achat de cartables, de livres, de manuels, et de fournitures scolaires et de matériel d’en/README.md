@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:45 | OFP/DRFM/CFBTP/N15/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre à](2026-12-23_OFP-DRFM-CFBTP-N15-2026_433954.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE BTP FES | MAROC, FES |
 | 23/12/2026 16:00 | 02-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-23_02-26-BI-PRD_434155.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 23/12/2026 16:00 | 01-26-BI-PRD | [Achat du matériel technico pédagogiques (Achat de matériel d'enseignement : coiffure et esthétique) pour la filière coif](2026-12-23_01-26-BI-PRD_434107.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
+| 24/12/2026 10:00 | 57/2026 | [1.Acquisition d’ordinateur et d’imprimante pour le compte des établissements scolaires relevant de la direction provinci](2026-12-24_57-2026_434621.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |

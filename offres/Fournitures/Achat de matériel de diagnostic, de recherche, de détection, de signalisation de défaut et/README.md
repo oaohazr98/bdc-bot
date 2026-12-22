@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 21/12/2026 22:00 | 215/2026 | [Achat de matériel de mesure au profit de l'ENSA Safi (LQ)](2026-12-21_215-2026_433873.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 22/12/2026 09:00 | 103/2026/CRRATNG | [Acquisition de matériel scientifique pour projet MCRDV](2026-12-22_103-2026-CRRATNG_432255.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 09:30 | 104/2026/CRRATNG | [Acquisition de matériel scientifique pour projet PRIMA](2026-12-22_104-2026-CRRATNG_432970.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 22/12/2026 10:00 | 37/ESTE/2026 | [Achat de détecteurs de métaux](2026-12-22_37-ESTE-2026_433878.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
@@ -20,10 +19,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | AV-50-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-50-ESTS-2026_433374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:00 | AV-49-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-49-ESTS-2026_433356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 
-## Clôturés (60)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 21/12/2026 22:00 | 215/2026 | [Achat de matériel de mesure au profit de l'ENSA Safi (LQ)](2026-12-21_215-2026_433873.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 21/12/2026 12:00 | 73/2026/TDL | [Achat de matériel scientifique.](2026-12-21_73-2026-TDL_431717.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 21/12/2026 12:00 | 76/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-21_76-FSR-2026_432717.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 21/12/2026 12:00 | 70/FSR/2026 | [Achat de matériel scientifique dans le cadre du programme Al Khawarizmi pour les besoins de la Faculté des Sciences 4 Av](2026-12-21_70-FSR-2026_431838.md) | FACULTE DES SCIENCES- RABAT | RABAT |

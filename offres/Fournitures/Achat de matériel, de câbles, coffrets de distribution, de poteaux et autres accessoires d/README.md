@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 09:00 | 1/2027 | [Achat et fourniture de matériels électriques pour l'entretien du réseau d'éclairage CT MALLALIENNE](2026-12-24_1-2027_434620.md) | Commune rurale de MALLALIENNE | TETOUAN |
 
 ## Clôturés (8)
 

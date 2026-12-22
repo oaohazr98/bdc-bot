@@ -953988,5 +953988,1532 @@
   ],
   "fiche": "offres/Fournitures/Achat de pièces de rechange pour matériel technique et informatique/2026-12-23_42-12-FNC-2026_434008.md",
   "ajoute_le": "21/12/2026 20:30"
+ },
+ "434623": {
+  "id": 434623,
+  "ref": "122/2026",
+  "objet": "Acquisition de tètes de bétail au profit de la coopérative - AL AMJAD AL FILAHIA- Province de Nador.",
+  "acheteur": "GOUVERNEUR DE NADOR",
+  "lieu": "NADOR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’animaux",
+  "mise_en_ligne": "21/12/2026 22:08",
+  "date_limite": "24/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434623",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Acquisition de berbis de race, Bni guil, gestantes",
+    "specs": "De race Bni guil, -Gestantes. -Présentant une bonne conformation, exemptes de tout signe de maladie lors de leur livraison. -Pour leur élevage, leur développement, et leur vente au profit de la coopérative.",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Acquisition de bélier de race, Bni guil",
+    "specs": "De race Bni guil, -Présentant une bonne conformation, exemptes de tout signe de maladie lors de leur livraison. -Pour leur élevage, leur développement, et leur vente au profit de la coopérative.",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "N: Designation CaracteristiquesEtSpecifications U Qté exigees -De race Bni guil, -Gestantes.",
+   "2 Bni guil leur livraison. U 3 -Pourleurélevage,leurdeveloppement,et leurventeauprofitdelacooperative.",
+   "Lieud'execution:-lieu ducooperative-Province deNADOR.",
+   "Delaid'execution:15jours Dateet heure limitesdereception des devis des concurrents: 2 4 DEC. 2026 a /2H Lesplisdesconcurrentssont deposes parvoieélectronique dans leportail desmarches publics accessiblea l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS BC 122.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434623/58030856"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’animaux/2026-12-24_122-2026_434623.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434622": {
+  "id": 434622,
+  "ref": "121/2026",
+  "objet": "Acquisition de tètes de bétail au profit de la coopérative -ANAJAA EL FILAHIA- Province de Nador.",
+  "acheteur": "GOUVERNEUR DE NADOR",
+  "lieu": "NADOR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’animaux",
+  "mise_en_ligne": "21/12/2026 22:08",
+  "date_limite": "24/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434622",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Acquisition de berbis de race, Bni guil, gestantes",
+    "specs": "De race Bni guil, -Gestantes. -Présentant une bonne conformation, exemptes de tout signe de maladie lors de leur livraison. -Pour leur élevage, leur développement, et leur vente au profit de la coopérative.",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Acquisition de bélier de race, Bni guil",
+    "specs": "De race Bni guil, -Présentant une bonne conformation, exemptes de tout signe de maladie lors de leur livraison. -Pour leur élevage, leur développement, et leur vente au profit de la coopérative",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:-lieu ducooperative-Province deNADOR.",
+   "Delai d'execution:15jours Date et heure limites de reception des devis des concurrents: 2 4DEC.20？aJ2H Lesplisdes concurrents sontdeposesparvoieelectronique dans leportail desmarchespublics accessibleaI'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS BC 121.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434622/58030659"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’animaux/2026-12-24_121-2026_434622.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434621": {
+  "id": 434621,
+  "ref": "57/2026",
+  "objet": "1.Acquisition d’ordinateur et d’imprimante pour le compte des établissements scolaires relevant de la direction provinciale de Berrechid (2026).",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID",
+  "lieu": "BERRECHID",
+  "categorie": "Fournitures",
+  "nature": "Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en",
+  "mise_en_ligne": "21/12/2026 21:59",
+  "date_limite": "24/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434621",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Micro-ordinateur",
+    "specs": "Processeur : Core i5 de 10e génération au minimum, ou équivalent Nombre de cœurs : Minimum 6 cœurs Mémoire RAM : 8 Go DDR4 Minimum Stockage : SSD NVMe 250 Go minimum Carte graphique : Graphique intégrée ou équivalente Réseau : Ethernet Gigabit Connectivité : Wi-Fi + Bluetooth Ports : USB 3.0/3.2, USB 2.0, HDMI/DisplayPort Écran : 24 pouces Full HD, 1920 × 1080 (LCD ou LED), avec réglage d’inclinaison Clavier : AZERTY, USB Souris : Optique, USB Système d’exploitation : Windows 11 /64 bits Conditions de livraison Le matériel devra être livré : Complet et prêt à l’emploi ; Avec tous les câbles nécessaires ; Avec les pilotes installés ; Avec le système d’exploitation activé ; Avec clavier, souris et écran inclus",
+    "Unité de mesure": "UNITE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Imprimante",
+    "specs": "Technologie laser monochrome ; format A4 ; vitesse ≥ 20 ppm ; résolution ≥ 1 200 × 1 200 dpi ; bac papier ≥ 150 feuilles ; interface USB 2.0 ; Wi-Fi intégré ; impression recto-verso manuelle ; compatible Windows 10/11 ; toner initial fourni ; câble d'alimentation et accessoires nécessaires ; matériel neuf et garanti.",
+    "Unité de mesure": "UNITE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "lettre de consultation.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434621/58030568"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en/2026-12-24_57-2026_434621.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434620": {
+  "id": 434620,
+  "ref": "1/2027",
+  "objet": "Achat et fourniture de matériels électriques pour l'entretien du réseau d'éclairage CT MALLALIENNE",
+  "acheteur": "Commune rurale de MALLALIENNE",
+  "lieu": "TETOUAN",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel, de câbles, coffrets de distribution, de poteaux et autres accessoires d",
+  "mise_en_ligne": "21/12/2026 22:08",
+  "date_limite": "24/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434620",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Cable torsadé",
+    "specs": "Dim:2*16, Bonne qualité",
+    "Unité de mesure": "ml",
+    "Quantité": "2000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Ampoule",
+    "specs": "LED lumière blanche,E27,40W,Ingelec ou similaire",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Connecteur",
+    "specs": "Pour câble torsadé 2*16mm,1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Câble souple",
+    "specs": "Câble souple 2 x 1,5 mm² INGELEC ou Similaire",
+    "Unité de mesure": "ml",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel, de câbles, coffrets de distribution, de poteaux et autres accessoires d/2026-12-24_1-2027_434620.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434616": {
+  "id": 434616,
+  "ref": "59/2026",
+  "objet": "RÉPARATION D’UNE AMBULANCE RELEVANT DU PARC AUTOMOBILE DE LA COMMUNE EL GANZRA.",
+  "acheteur": "Commune rurale de EL GANZRA",
+  "lieu": "KHEMISSET",
+  "categorie": "Services",
+  "nature": "Prestations d’entretien des véhicules et engins",
+  "mise_en_ligne": "21/12/2026 21:47",
+  "date_limite": "24/12/2026 12:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434616",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Poulie pour ambulance RENAULT MASTER",
+    "specs": "Poulie neuve, compatible avec le modèle et la motorisation du véhicule, y compris le démontage et le montage.",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Jeu de plaquettes de frein AV+AR pour ambulance RENAULT MASTER",
+    "specs": "Jeu de plaquettes de frein AV+AR neuf, compatible avec le système de freinage du véhicule, y compris le démontage et le montage",
+    "Unité de mesure": "Pack",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Batterie L5 pour ambulance RENAULT MASTER",
+    "specs": "Batterie neuve type L5, marque BOSCH ou équivalent, compatible avec le véhicule, y compris la pose et le raccordement.",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "NTO Designation des prestations Caracteristiques et Unite Quantite Tawr Garanties specifications TVA evigees Poulie neuve, compatible avec 1 Pouhie po ambulance RENAULT le modele et la moterisation U 01 20%",
+   "marque BOScH on 3 Batterie L5 pour ambnlance equivalent, copetible avec le U 01 20% RENAULTMASTER vehicule, y compns la pose et",
+   "Lieu d'execution : Commune ELGANZRA Delai d'execution ou date de livraison de la prestation : 10 jours a compter de la date de notification du visa d'engagement N.B: La notification sera effectuee par telephone, par e-mail ou par tous antres moyens",
+   "Date et heure limites de reception des devis des concurrents :24/l2/2026 a 12h30min.",
+   "Les plis des concurrents doivent etres deposes par voie electronique dams le portail des marches publies accessibles a l'adresse : www.marchespublics.gov.ma ELGANZRALE:2112/2026 Le president"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "reparation aumbulance.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434616/58029841"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’entretien des véhicules et engins/2026-12-24_59-2026_434616.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434615": {
+  "id": 434615,
+  "ref": "56/2026",
+  "objet": "AMENAGEMENT DES PISTES A LA C.T ZAOUIAT SAISS.",
+  "acheteur": "Commune rurale de ZAOUIAT SAISS",
+  "lieu": "EL JADIDA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux",
+  "mise_en_ligne": "21/12/2026 21:03",
+  "date_limite": "24/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434615",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Travaux d’aménagement des pistes",
+    "specs": "L’ensemble des travaux de terrassement (remblai et déblai), de décapage et de nivellement de l’emprise des pistes, y compris la fourniture, l’arrosage et le compactage des matériaux sélectionnés, sur une largeur de 4 mètres et une épaisseur variable, avec un minimum de 12 cm pouvant atteindre 20 cm, ainsi que la fourniture et la mise en œuvre d’une couche de tout-venant (MCR) d’une épaisseur de 20 cm. Les pistes concernées sont dispersées sur l’ensemble du territoire de la commune et réparties sur plusieurs tronçons distincts, pour une longueur totale cumulée de 2.4 km.",
+    "Unité de mesure": "KM",
+    "Quantité": "2.4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Une caution bancaire de 9000.00dhs est obligatoire. Elle doit être remise par le concurrent a la C.T zaouiat saiss et déposée au bureau d’ordre avant l’ouverture des plis Lieu d’exécution : siège de la c.t zaouiat saiss.",
+   "Délai d’exécution : 01 Mois à partir de la notification de l’ordre de service du commencement de travaux Date et heure limites de réception des devis des concurrents : Le 24/12/2026 à 09H00.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma ZAOUIAT SAISS LE 21/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Ammenagement Des piste 26 26.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434615/58027822"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux/2026-12-24_56-2026_434615.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434614": {
+  "id": 434614,
+  "ref": "49/2026",
+  "objet": "Achat des dispositifs médicaux",
+  "acheteur": "CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB",
+  "lieu": "OUED ED DAHAB",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de fongibles médicaux et de fils chirurgicaux",
+  "mise_en_ligne": "21/12/2026 22:55",
+  "date_limite": "23/12/2026 23:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434614",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "KIT DE REDON POUR DRAINAGE CHIRURGICAL A DEPRESSION EXTEMPORANEE COMPRENANT :",
+    "specs": "-UN FLACON DE DRAINAGE TRANSPARENT Vol. 800ML, VERROUILLABLE AVEC BASSE PRESSION INTEGREE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE; - DEUX DRAINS DE REDON EN PVC TRANSPARENTS CH.12 L.50 A 60CM MULTI-PERFORES AU NIVEAU DE LA PARTIE DISTALE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE; - UNE AIGUILLE ALENE DROITE EN ACIER INOXYDABLE STERILE; - UN TUBE DE LIAISON EN PVC TRANSPARENT L.100CM MIN. AVEC RACCORD, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE.",
+    "Unité de mesure": "1 KIT",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#02",
+    "designation": "KIT DE REDON POUR DRAINAGE CHIRURGICAL A DEPRESSION EXTEMPORANEE COMPRENANT :",
+    "specs": "- UN FLACON DE DRAINAGE TRANSPARENT Vol. 800ML, VERROUILLABLE AVEC BASSE PRESSION INTEGREE, SOUS EMBALLAGE UNITAIRE ST2RILE ET A USAGE UNIQUE; - DEUX DRAINS DE REDON EN PVC TRANSPARENTS CH.14 L.50 A 60CM MULTI-PERFORES AU NIVEAU DE LA PARTIE DISTALE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE; - UNE AIGUILLE ALENE DROITE EN ACIER INOXYDABLE STERILE; - UN TUBE DE LIAISON EN PVC TRANSPARENT L.100CM MIN. AVEC RACCORD, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "1 KIT",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#03",
+    "designation": "COLLECTEUR D'URINE POUR ENFANT EN POCHE",
+    "specs": "TRANSPARENTE GRADUE (VOL 100 A 200ML) SOUS EMBALLAGE UNITAIRE STÉRILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#04",
+    "designation": "POCHE A URINE TRANSPARENTE DE CAPACITE 2LITRES MINIMUM POUR ADULTE",
+    "specs": "GRADUEE TOUS LES 100CC ET MUNIE D'UNE VALVE ANTI-RETOUR ET D'UN ROBINET SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#05",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES",
+    "specs": "CH.10 L.16 A 20CM RIGIDE ET ATRAULATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#06",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES",
+    "specs": "CH.16 L.40 A 45CM RIGIDE ET ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#07",
+    "designation": "DRAIN DE KEHR EN T",
+    "specs": "CH.12 L.10 A 16CM X 70 A 80CM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#08",
+    "designation": "DRAIN DE KEHR EN T",
+    "specs": "CH.14 L.10 A 16CM X 70 A 80CM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#09",
+    "designation": "DRAIN DE KEHR EN",
+    "specs": "DRAIN DE KEHR EN T CH.16 L.10 A 16CM X 70 A 80CM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#10",
+    "designation": "SONDE DE DRAINAGE GASTRIQUE DE RYLE",
+    "specs": "CH.12 L.120 A 150 CM, AVEC LIGNE ORX GRADUEE, A EXTRIMITE DISTALE OLIVAIRE RIGIDE ET ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#11",
+    "designation": "SONDE DE DRAINAGE GASTRIQUE DE RYLE",
+    "specs": "CH.14 L.120 A 150 CM, AVEC LIGNE ORX GRADUEE, A EXTRIMITE DISTALE OLIVAIRE RIGIDE ET ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#12",
+    "designation": "SONDE DE DRAINAGE GASTRIQUE DE RYLE",
+    "specs": "CH.16 L.120 A 150 CM, AVEC LIGNE ORX GRADUEE, A EXTRIMITE DISTALE OLIVAIRE RIGIDE ET ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#13",
+    "designation": "SONDE DE DRAINAGE GASTRIQUE DE RYLE",
+    "specs": "CH.18 L.120 A 150 CM, A EXTRIMITE DISTALE OLIVAIRE RIGIDE ET ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#14",
+    "designation": "CATHETER POUR ABORD VEINEUX OMBILICAL",
+    "specs": "CH.3,5 L.40CM (NOUVEAU-NE) SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#15",
+    "designation": "PERFUSEUR A SERUM (NECESSAIRE A PERFUSION PAR GRAVITE):",
+    "specs": "- UNE TUBULURE TRANSPARENTE EN PVC L 150 à 200 CM AVEC UNE PINCE A ROULETTE - SITE D'INJECTION EN Y - RACCORD CENTRAL ET VEROUILLABLE TERMINAL - UNE CHAMBRE COMPTE GOUTTE TRANSPARENTE A 20 GOUTTES /ML ET MUNIE D'UN FILTRE \"AIR STOP\" 15µ AVEC UNE PRISE D'AIR OBTURALE INCORPOREE AU PERFORATEUR. L'ENSEMBLE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#16",
+    "designation": "ROBINET 3 VOIES EN PVC AVEC:",
+    "specs": "- UNE PRISE DE MANIPULATION A TROIS BRANCHES; - 2 EMBASES FEMELLES LUER AVEC OBTURATEURS; - UN CÔNE MÂLE LUER - LOCK. L'ENSEMBLE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#17",
+    "designation": "SERINGUE NON-AUTOBLOQUANTE A INSULINE 1/100 UI - 1 ML",
+    "specs": "GRADUEE EN UNITE A TRIPLE ELEMENTS EN MATIERE PLASTIQUE PARFAITEMENT TRANSPARENTE ET SANS LATEX AVEC AIGUILLE METALLIQUE FIXE 29G 1/2' ET GRADUATION INDELEBILE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#18",
+    "designation": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 5 ML",
+    "specs": "A TRIPLE ELEMENTS EN MATIERE PLASTIQUE PARFAITEMENT TRANSPARENTE ET SANS LATEX , EMBOUT CENTRAL LUER-LOCK ET GRADUATION INDELEBILE AVEC AIGUILLE METALLIQUE 21G 1 1/2'' SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#19",
+    "designation": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 10 ML",
+    "specs": "A TRIPLE ELEMENTS EN MATIERE PLASTIQUE PARFAITEMENT TRANSPARENTE ET SANS LATEX , EMBOUT CENTRAL LUER-LOCK ET GRADUATION INDELEBILE AVEC AIGUILLE METALLIQUE 21G 1 1/2'' SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#20",
+    "designation": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 20 ML",
+    "specs": "A TRIPLE ELEMENTS EN MATIERE PLASTIQUE PARFAITEMENT TRANSPARENTE ET SANS LATEX , EMBOUT CENTRAL LUER-LOCK ET GRADUATION INDELEBILE AVEC AIGUILLE METALLIQUE 21G 1 1/2'' SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#21",
+    "designation": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 50 à 60 ML",
+    "specs": "A TRIPLE ELEMENTS EN MATIERE PLASTIQUE PARFAITEMENT TRANSPARENTE ET SANS LATEX , EMBOUT CENTRAL CONIQUE (POUR GAVAGE) ET GRADUATION INDELEBILE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#22",
+    "designation": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 50 à 60 ML",
+    "specs": "A TRIPLE ELEMENTS EN MATIERE PLASTIQUE PARFAITEMENT TRANSPARENTE ET SANS LATEX , EMBOUT CENTRAL VERROUILLABLE (LUER-LOCK) POUR SERINGUE AUTO-POUSSEUSE ET GRADUATION INDELEBILE AVEC AIGUILLE METALLIQUE 21G 1 1/2'' SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "750",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#23",
+    "designation": "KIT DE NEBULISATION POUR ADULTE COMPRENANT:",
+    "specs": "- MASQUE AEROSOL SOUPLE ET TRANSPARENT AVEC PINCE NASALE ET LIAISON AURICULAIRE ELASTIQUE; - CHAMBRE DE NEBULISATION TRANSPARENTE DEMONTABLE ET DESINFECTABLE AVEC VALVE; - TUBULURE DE LIAISON TRANSPARENTE 200CM APPROX. L'ENSEMBLE SOUS EMBALLAGE UNITAIRE TRANSPARENT",
+    "Unité de mesure": "1 KIT",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#24",
+    "designation": "KIT DE NEBULISATION POUR ENFANT COMPRENANT:",
+    "specs": "- MASQUE AEROSOL SOUPLE ET TRANSPARENT AVEC PINCE NASALE ET LIAISON AURICULAIRE ELASTIQUE; - CHAMBRE DE NEBULISATION TRANSPARENTE DEMONTABLE ET DESINFECTABLE AVEC VALVE; - TUBULURE DE LIAISON TRANSPARENTE 200CM APPROX. L'ENSEMBLE SOUS EMBALLAGE UNITAIRE TRANSPARENT",
+    "Unité de mesure": "1 KIT",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#25",
+    "designation": "LUNETTES A OXYGENE POUR NOURRISSON AVEC EMBOUTS NASAUX ET DE LONGUEUR",
+    "specs": "10MM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#26",
+    "designation": "LUNETTES A OXYGENE POUR ENFANT AVEC EMBOUTS NASAUX ET DE LONGUEUR",
+    "specs": "10MM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#27",
+    "designation": "LUNETTES A OXYGENE POUR ADULTE AVEC EMBOUTS NASAUX",
+    "specs": "CH.14 MINIMUM ET DE LONGUEUR 10MM, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#28",
+    "designation": "SONDE D'ASPIRATION TRACHEO-BRONCHIQUE",
+    "specs": "CH.6 L.20 A 30CM RIGIDE AVEC EXTREMITE DISTALE ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#29",
+    "designation": "SONDE D'ASPIRATION TRACHEO-BRONCHIQUE",
+    "specs": "CH.8 L.20 A 30CM RIGIDE AVEC EXTREMITE DISTALE ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#30",
+    "designation": "SONDE D'ASPIRATION TRACHEO-BRONCHIQUE",
+    "specs": "CH.12 L.40 A 50CM RIGIDE AVEC EXTREMITE DISTALE ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#31",
+    "designation": "SONDE D'ASPIRATION TRACHEO-BRONCHIQUE",
+    "specs": "CH.14 L.40 A 50CM RIGIDE AVEC EXTREMITE DISTALE ATRAUMATIQUE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#32",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET",
+    "specs": "3 MM RIGIDE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#33",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET",
+    "specs": "3,5 MM RIGIDE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#34",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET",
+    "specs": "4 MM RIGIDE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#35",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET",
+    "specs": "4,5 MM RIGIDE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#36",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET",
+    "specs": "5 MM RIGIDE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#37",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET",
+    "specs": "5,5 MM RIGIDE SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#38",
+    "designation": "BANDELETTES POUR LA MESURE DE LA GLYCEMIE SUR LECTEUR DE LA GLYCEMIE",
+    "specs": "APPLICATION DE L'ECHANTILLON DE SANG PAR ASPIRATION. LIVREES AVEC APPAREIL DE LECTURE DANS UNE TROUSSE PROTECTRICE , STYLO AUTOPIQUEUR ET LANCETTES: 1 APPAREIL POUR 5 BOITES DE 50 ET UNE LANCETTE PAR BANDELETTE; CONFORME A LA NORME ISO. 15197 VERSION 2013",
+    "Unité de mesure": "BOITE DE 50 BANDELETTES",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#39",
+    "designation": "BANDELETTES REACTIVES URINAIRES A 5 PARAMETRES:",
+    "specs": "PH, PROTEINES (ALBUMINE), GLUCOSE, CETONE ET SANG",
+    "Unité de mesure": "TUBE DE 100 BANDELETTES",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#40",
+    "designation": "CLAMP OMBILICAL DE 5 A 6 CM EN PLASTIQUE A FERMETURE",
+    "specs": "NON TRANCHANTE ET SOLIDE, SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#41",
+    "designation": "DOIGTIER A 2 DOIGTS EN POLYETHYLENE",
+    "specs": "NON STERILE A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#42",
+    "designation": "ELECTRODE DE SURVEILLANCE CARDIAQUE",
+    "specs": "PREGELIFIE ET AUTO-ADHESIF ADULTES-ENFANTS USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#43",
+    "designation": "ELECTRODE DE SURVEILLANCE CARDIAQUE",
+    "specs": "PREGELIFIE ET AUTO-ADHESIF NOURRISSONS USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#44",
+    "designation": "GANT D'EXAMEN EN LATEX TAILLE MOYENNE",
+    "specs": "NON STERILE A USAGE UNIQUE",
+    "Unité de mesure": "BOITE DE 100 UNITES",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#45",
+    "designation": "GANT D'EXAMEN EN LATEX TAILLE LARGE",
+    "specs": "NON STERILE A USAGE UNIQUE",
+    "Unité de mesure": "BOITE DE 100 UNITES",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#46",
+    "designation": "GANT EN LATEX POUDRE TAILLE 7 AVEC MANCHES ADHERENTES",
+    "specs": "CONDITIONNE EN PAIRE SOUS EMBALLAGE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "PAIRE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#47",
+    "designation": "GANT EN LATEX POUDRE TAILLE 7,5 AVEC MANCHES ADHERENTES",
+    "specs": "CONDITIONNE EN PAIRE SOUS EMBALLAGE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "PAIRE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#48",
+    "designation": "CALOT CHIRURGICAL A USAGE UNIQUE EN POLYPROPYLENE",
+    "specs": "NON-TISSE, OVALE, STANDARD AVEC ELASTIQUE DE SERRAGE ARRIERE, COLORIS BLEU OU VERT",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#49",
+    "designation": "CASAQUE CHIRURGICALE EN NON TISSE TAILLE L OU XL SOUS EMBALLAGE",
+    "specs": "UNITAIRE STERILE ET A USAGE UNIQUE, COLORIS BLEU OU VERT",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#50",
+    "designation": "CHAMPS OPERATOIRE EN NON TISSE",
+    "specs": "45x75CM MINIMUM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#51",
+    "designation": "CHAMPS OPERATOIRE EN NON TISSE",
+    "specs": "75x100CM MINIMUM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#52",
+    "designation": "CHAMPS OPERATOIRE EN NON TISSE",
+    "specs": "100x150CM MINIMUM SOUS EMBALLAGE UNITAIRE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#53",
+    "designation": "MASQUE CHIRURGICAL HAUTE FILTRATION TROIS PLIS",
+    "specs": "EN NON TISSE A USAGE UNIQUE, AVEC BARETTE NASALE INTEGREE, VISIERE DE PROTECTION ET QUATRES LANIERES LATERALES",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#54",
+    "designation": "BANDE DE FIXATION EN GAZE HYDROPHILE",
+    "specs": "5M X 0,07 M AVEC LISIERE SOUS EMBALLAGE UNITAIRE TRANSPARENT",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#55",
+    "designation": "5M X 0,10 M AVEC",
+    "specs": "BANDE DE FIXATION EN GAZE HYDROPHILELISIERE SOUS EMBALLAGE UNITAIRE TRANSPARENT",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#56",
+    "designation": "BANDE DE FIXATION EN GAZE HYDROPHILE",
+    "specs": "5M X 0,15 M AVEC LISIERE SOUS EMBALLAGE UNITAIRE TRASPARENT",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#57",
+    "designation": "BANDE DE FIXATION EN GAZE HYDROPHILE",
+    "specs": "5M X 0,20M AVEC LISIERE SOUS EMBALLAGE UNITAIRE TRANSPARENT",
+    "Unité de mesure": "UNITE",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#58",
+    "designation": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM",
+    "specs": "10CM x 3M SEMI -HYDRATE FIXE SUR UNE GAZE HYDROPHILE ET TRANSPARANTE AUX RAYONS X, A PRISE ULTRARAPIDE, ASPECT FIN ET CREMEUX FACILITANT LE MODELAGE, CONDITIONNEE SOUS EMBALLAGE UNITAIRE EN SACHET THERMOSOUDE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#59",
+    "designation": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM",
+    "specs": "15CM x 3M SEMI -HYDRATE FIXE SUR UNE GAZE HYDROPHILE ET TRANSPARANTE AUX RAYONS X, A PRISE ULTRARAPIDE, ASPECT FIN ET CREMEUX FACILITANT LE MODELAGE, CONDITIONNEE SOUS EMBALLAGE UNITAIRE EN SACHET THERMOSOUDE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#60",
+    "designation": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM",
+    "specs": "20CM x 3M SEMI -HYDRATE FIXE SUR UNE GAZE HYDROPHILE ET TRANSPARANTE AUX RAYONS X, A PRISE ULTRARAPIDE, ASPECT FIN ET CREMEUX FACILITANT LE MODELAGE, CONDITIONNEE SOUS EMBALLAGE UNITAIRE EN SACHET THERMOSOUDE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#61",
+    "designation": "COMPRESSE TISSEE EN GAZE HYDROPHILE",
+    "specs": "NON STERILE 0.55M X 0.45M",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#62",
+    "designation": "COMPRESSE TISSEE EN GAZE HYDROPHILE",
+    "specs": "NON STERILE 0.65M X 0.60M",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#63",
+    "designation": "COMPRESSE TISSEE EN GAZE HYDROPHILE",
+    "specs": "10x10CM EN 12 PLIS MINIMUM AVEC LIGNE ORX, SOUS EMBALLAGE STERILE ET A USAGE UNIQUE",
+    "Unité de mesure": "PAQUETS DE 5 UNITES",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#64",
+    "designation": "SPARADRAP TISSE PERFORE ET ADHESIF",
+    "specs": "5Mx0.18M SOUS EMBALLAGE UNITAIRE RIGIDE ET A USAGE UNIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#65",
+    "designation": "GEL POUR ECHOGRAPHIE",
+    "specs": "GEL POUR ECHOGRAPHIE",
+    "Unité de mesure": "BIDON DE 5 LITRES",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#66",
+    "designation": "DÉTERGENT - DÉSINFECTANT POUR SOLS, SURFACES ET MOBILIERS",
+    "specs": "NON CORROSIF, EXEMPTE DE FORMALDEHYDE ET DÉRIVES CHLORÉS; CONCENTRÉ ET SANS ACTION MÉCANIQUE, À ACTION MINIMUM BACTÉRICIDE: EN 13727 ET EN 13697 - FONGICIDE/LÉVUROCIDE: EN 13624 ET EN 13697- MYCOBACTÉRICIDE: EN 14348 ET EN 14563, ET VIRUCIDE: EN 14476 (LIVRÉ AVEC UN FLACON PULVISATEUR DE 500 ML PAR BIDON DE 5 LITRES).",
+    "Unité de mesure": "BIDON DE 5 LITRES",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#67",
+    "designation": "DETERGENT - PREDESINFECTANT PAR IMMERSION DES DM",
+    "specs": "A BASE D'ACTIFS ENZYMATIQUES, SEULS OU ASSOCIES, SANS ALDEHYDES, CONCENTRE À DILUER, À ACTION AU MINIMUM BACTÉRICIDE: EN 13727 ET EN 14561, LÉVURICIDE : EN13624 ET EN 14562, ET VIRUCIDE : EN 14476",
+    "Unité de mesure": "BIDON DE 5 L",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#68",
+    "designation": "DÉSINFECTANT DE HAUT NIVEAU POUR DES DISPOSITIFS MÉDICAUX",
+    "specs": "À BASE DE GLUTARALDÉHYDE 2% ¨PRET A L'EMPLOI; À ACTION MINIMUM BACTÉRICIDIE: EN 13727 ET EN 14561; FONGICIDIE : EN 13624 , EN 14562 MYCOBACTÉRICIDIE : EN 14348 ET EN14563 VIRUCIDIE : EN 14476 ET SPORICIDIE: EN 14347 OU NF T72-230/231",
+    "Unité de mesure": "BIDON DE 5 LITRES",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#69",
+    "designation": "BANDELETTES DE CONTRÔLE COMPATIBLES AVEC LE DÉSINFECTANT",
+    "specs": "DE HAUT NIVEAU POUR DES DISPOSITIFS MÉDICAUX À BASE DE GLUTARALDÉHYDE 2%",
+    "Unité de mesure": "UNITE",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#70",
+    "designation": "GEL HYDROALCOOLIQUE POUR FRICTION ET LAVAGE CHIRURGICAL DES MAINS",
+    "specs": ", À BASE D'ALCOOL ETHYLIQUE SEUL OU ASSOCIÉ SANS COLORANT NI PARFUM, CONTENANT UN AGENT HYDRATANT (PH DE LA PEAU: 5 À 6). À ACTION MINIMUM BACTÉRICIDE: EN 13727, EN 1500 ET EN 12791, LÉVURICIDE : EN 13624, MYCOBACTÉRICIDE: EN 14348 ET VIRUCIDE : EN 14476 FLACON DISTRIBUTEUR 500ML AVEC",
+    "Unité de mesure": "POMPE DOSEUSE",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   },
+   {
+    "num": "#71",
+    "designation": "SET DE CESARIENNE CONTENANT:",
+    "specs": "01 BANDE DE FIXATION EN GAZE HYDROPHILE , 5M X 0,20M • 01 POCHE A URINE TRANSPARENTE DE CAPACITE 2LITRES • 01 SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.14 L.16 • 02 CANULES ENDOVEINEUSES (CATHETER COURT • 02 PAIRES DE GANTS STERILE EN LATEX POUDRE TAILLE 7 ½ • 01 SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 5 ML • 01 SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 10 • 01 CHP OPERATOIRE EN NON TISSE 100x150CM MINIMUM • 01 CASAQUE CHIRURGICALE RENFORCEE ET IMPERMEABLE",
+    "Unité de mesure": "1 SET",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire obligatoire VOIR L'AVIS D'ACHAT"
+   }
+  ],
+  "conditions": [
+   "BANDELETTES POUR LA MESURE DE LA GLYCEMIE SUR LECTEUR DE LA GLYCEMIE; APPLICATION DE L'ECHANTILLON DE SANG PAR ASPIRATION. LIVREES AVEC APPAREIL DE LECTURE DANS UNE TROUSSE PROTECTRICE , STYLO AUTOPIQUEUR ET LANCETTES: 1 APPAREIL POUR 5 BOITES DE 50 ET UNE LANCETTE PAR BANDELETTE; CONFORME A LA NORME ISO. 15197 VERSION 2013 BOITE DE 50 BANDELETTES 50 39",
+   "GANT EN LATEX POUDRE TAILLE 7 AVEC MANCHES ADHERENTES, CONDITIONNE EN PAIRE SOUS EMBALLAGE STERILE ET A USAGE UNIQUE PAIRE 250 47",
+   "GANT EN LATEX POUDRE TAILLE 7,5 AVEC MANCHES ADHERENTES, CONDITIONNE EN PAIRE SOUS EMBALLAGE STERILE ET A USAGE UNIQUE PAIRE 50 48",
+   "MASQUE CHIRURGICAL HAUTE FILTRATION TROIS PLIS EN NON TISSE A USAGE UNIQUE, AVEC BARETTE NASALE INTEGREE, VISIERE DE PROTECTION ET QUATRES LANIERES LATERALES UNITE 50 54",
+   "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 10CM x 3M SEMI -HYDRATE FIXE SUR UNE GAZE HYDROPHILE ET TRANSPARANTE AUX RAYONS X, A PRISE ULTRARAPIDE, ASPECT FIN ET CREMEUX FACILITANT LE MODELAGE, CONDITIONNEE SOUS EMBALLAGE UNITAIRE EN SACHET THERMOSOUDE UNITE 50 59",
+   "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 15CM x 3M SEMI -HYDRATE FIXE SUR UNE GAZE HYDROPHILE ET TRANSPARANTE AUX RAYONS X, A PRISE ULTRARAPIDE, ASPECT FIN ET CREMEUX FACILITANT LE MODELAGE, CONDITIONNEE SOUS EMBALLAGE UNITAIRE EN SACHET THERMOSOUDE UNITE 50 60",
+   "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 20CM x 3M SEMI -HYDRATE FIXE SUR UNE GAZE HYDROPHILE ET TRANSPARANTE AUX RAYONS X, A PRISE ULTRARAPIDE, ASPECT FIN ET CREMEUX FACILITANT LE MODELAGE, CONDITIONNEE SOUS EMBALLAGE UNITAIRE EN SACHET THERMOSOUDE UNITE 50 61",
+   "COMPRESSE TISSEE EN GAZE HYDROPHILE 10x10CM EN 12 PLIS MINIMUM AVEC LIGNE ORX, SOUS EMBALLAGE STERILE ET A USAGE UNIQUE PAQUETS DE 5 UNITES 250 64",
+   "Garanties exigées :",
+   "Le concurrent doit constituer une caution provisoire d’un montant de 3000,00 dirhams.",
+   "Cette caution doit être déposée physiquement au bureau de sous ordonnancement de la Direction du Centre Hospitalier Régional Dakhla Oued Eddahab au plus tard avant l’heure fixée pour l’ouverture des plis ;",
+   "La date de péremption doit être d’au moins un an (1) à compter de la date de livraison ;",
+   "les échantillons doivent être déposés après l’envoi de la lettre de confirmation ;",
+   "Toute offre ne respectant pas les garanties exigées sera automatiquement écartée.",
+   "Lieu d’exécution: le Centre Hospitalier Régional Dakhla Oued Eddahab.",
+   "Délai d’exécution ou date de livraison de la prestation :1 Jour à compter de la date de notification de l'ordre de service de commencement de la livraison."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis dAchat_49.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434614/58028203"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de fongibles médicaux et de fils chirurgicaux/2026-12-23_49-2026_434614.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434613": {
+  "id": 434613,
+  "ref": "50/2026/CUM",
+  "objet": "Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de Meknès",
+  "acheteur": "CITE UNIVERSITAIRE MEKNES",
+  "lieu": "MEKNES",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "21/12/2026 20:52",
+  "date_limite": "24/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434613",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Gasoil",
+    "specs": "Gasoil",
+    "Unité de mesure": "L",
+    "Quantité": "8700",
+    "TVA (%)": "10",
+    "Garanties exigées": "Voir l'avis d'achat"
+   }
+  ],
+  "conditions": [
+   "▪ Lieu d’exécution : les prestations objet du présent BC doivent être fournies au siège de la Cité Universitaire de Meknès ▪ Délai d'exécution ou date de livraison de la prestation : à la demande du MO",
+   "▪ Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma ▪ Station agréée.",
+   "▪ La livraison du gasoil est à la charge du titulaire dans les locaux de la cité Universitaire, sis : Avenue Zitoune, Meknès ▪ La livraison du gasoil se fait partiellement à la demande de l’administration."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "50.2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434613/58027544"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-24_50-2026-CUM_434613.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434611": {
+  "id": 434611,
+  "ref": "49/2026/CUM",
+  "objet": "Achat de fournitures d’entretien et de désinfection",
+  "acheteur": "CITE UNIVERSITAIRE MEKNES",
+  "lieu": "MEKNES",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits chimiques et de laboratoire, pesticides et insecticides",
+  "mise_en_ligne": "21/12/2026 20:44",
+  "date_limite": "23/12/2026 21:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434611",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Insecticide inodore Draker 10.2 1L",
+    "specs": "Insecticide inodore Draker 10.2 1L",
+    "Unité de mesure": "U",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "Présentation des échantillons obligatoire avant l’attribution"
+   }
+  ],
+  "conditions": [
+   "✓ Lieu d’exécution : la Cité Universitaire de Meknès.",
+   "✓ Délai d’exécution ou date de livraison de la prestation : 3 jours Les plis des concurrents sont déposés par voie électronique dans le portail des marches publics accessible à l’adresse www.marchespublics.gov.ma. Le 21.12.2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "49.2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434611/58027198"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits chimiques et de laboratoire, pesticides et insecticides/2026-12-23_49-2026-CUM_434611.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434610": {
+  "id": 434610,
+  "ref": "46/2026/ESEFBM",
+  "objet": "Achat de produits alimentaires au profit de L'ESEF-BM",
+  "acheteur": "ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits alimentaires pour usage humain",
+  "mise_en_ligne": "21/12/2026 20:46",
+  "date_limite": "23/12/2026 21:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434610",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Bouteille d'eau 33 cl (Pack de 12 )",
+    "specs": "Bouteille d'eau 33 cl (Pack de 12 ) sidi Ali ou équivalent",
+    "Unité de mesure": "Paquet",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "Qualité supérieure"
+   },
+   {
+    "num": "#02",
+    "designation": "Thé vert 500 g",
+    "specs": "Paquet de thé vert 500g premier choix",
+    "Unité de mesure": "Paquet",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Qualité supérieure"
+   },
+   {
+    "num": "#03",
+    "designation": "Sucre lingots 1 kg",
+    "specs": "Sucre lingots 1 kg",
+    "Unité de mesure": "Paquet",
+    "Quantité": "20",
+    "TVA (%)": "10",
+    "Garanties exigées": "Qualité supérieure"
+   },
+   {
+    "num": "#04",
+    "designation": "Capsules Nespresso (étui de 10)",
+    "specs": "Capsules Café nespresso (étui de 10)",
+    "Unité de mesure": "Paquet",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Qualité supérieure"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de produits alimentaires pour usage humain/2026-12-23_46-2026-ESEFBM_434610.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434585": {
+  "id": 434585,
+  "ref": "26-2026",
+  "objet": "ACQUISITION D’UN CAMION ÉQUIPÉ D’UNE BENNE HYDRAULIQUE",
+  "acheteur": "Commune rurale de MELAAB",
+  "lieu": "ERRACHIDIA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de transport, de citernes et d’engins",
+  "mise_en_ligne": "21/12/2026 18:34",
+  "date_limite": "24/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434585",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "ACQUISITION D’UN CAMION ÉQUIPÉ D’UNE BENNE HYDRAULIQUE",
+    "specs": "CARACTÉRISTIQUES TECHNIQUES D’UN CAMION ÉQUIPÉ D’UNE BENNE HYDRAULIQUE : Nombre et type de cylindres : 4 cylindres Puissance CV :170 Couple (n.m/tr/min) :450 Poids total maximum (PTAC) (KG) :3,5T Longueur (mm) : 6010 Largeur : 2210 Hauteur : 2380 Empattement(mm) : 3360 Pneu : 215/75R15.5/6+1 Direction assistance hydraulique Suspension a ressort à lames Type de tambour avant et arriéré Freinage assisté par échappement à pression non constante Réservoir à carburant 150 Radio Vitres électriques Clé à distance Feux de jour Verrouillage centralisé Alarme d’usure des plaquettes de frein Buzzer de recul",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le camion devra être neuf, en parfait état de fonctionnement, conforme aux normes en vigueur ainsi qu’à l’ensemble des exigences et spécifications techniques prescrites dans l’avis d’achat. Il devra, en outre, être livré avec l’intégralité des garanties c"
+   }
+  ],
+  "conditions": [
+   "Garantie exigée : Le camion devra être neuf, en parfait état de fonctionnement, conforme aux normes en vigueur ainsi qu’à l’ensemble des exigences et spécifications techniques prescrites dans l’avis d’achat. Il devra, en outre, être livré avec l’intégralité des garanties constructeur en vigueur.",
+   "Délai d’exécution ou date de livraison de la prestation : 10 jours après l’obtention de l’ordre de service.",
+   "Le montant du cautionnement provisoire est fixé à 10 000,00 DH.",
+   "La fourniture du catalogue technique du camion ÉQUIPÉ D’UNE BENNE HYDRAULIQUE est obligatoire.",
+   "Les concurrents sont invités à déposer le récépissé du cautionnement ainsi que le catalogue technique du camion auprès du Service Technique de la Commune Territoriale de Mellab, au plus tard le 24/12/2026 à 12h00.",
+   "Tout concurrent n’ayant pas déposé les documents susmentionnés dans le délai imparti sera écarté de la procédure.",
+   "Date et heure limites de réception des devis des concurrents : 24/12/2026 à 12h00 min.",
+   "Les plis des concurrents doivent être déposés par voie électronique dans le portail des marchés publics accessibles via l’adresse suivant :"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "ACHAT DE CAMION.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434585/58022244"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel de transport, de citernes et d’engins/2026-12-24_26-2026_434585.md",
+  "ajoute_le": "22/12/2026 08:23"
+ },
+ "434578": {
+  "id": 434578,
+  "ref": "19/12/PUCD/2026",
+  "objet": "Achat de matière première au profit du laboratoire EBVRV/AP de la Faculté des Sciences d’El Jadida dans le cadre du projet « PROGRES 2025 »",
+  "acheteur": "PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI",
+  "lieu": "EL JADIDA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matières premières pour laboratoire et enseignement",
+  "mise_en_ligne": "21/12/2026 20:39",
+  "date_limite": "24/12/2026 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434578",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "(±)-Catechin hydrate",
+    "specs": "(±)-Catechin hydrate",
+    "Unité de mesure": "1 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "ABTS",
+    "specs": "ABTS",
+    "Unité de mesure": "2 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Acide ascorbique",
+    "specs": "Acide ascorbique",
+    "Unité de mesure": "250 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Acide chlorhydrique pa 37%",
+    "specs": "Acide chlorhydrique pa 37%",
+    "Unité de mesure": "2,5 L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Acide linolénique",
+    "specs": "Acide linolénique",
+    "Unité de mesure": "10 ML",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Albumine bovine serum",
+    "specs": "Albumine bovine serum",
+    "Unité de mesure": "10 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "BHA (butylhydroxyanisole)",
+    "specs": "BHA (butylhydroxyanisole)",
+    "Unité de mesure": "100 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "BHT (butylhydroxytoluene)",
+    "specs": "BHT (butylhydroxytoluene)",
+    "Unité de mesure": "250 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Dichlorométhane PA",
+    "specs": "Dichlorométhane PA",
+    "Unité de mesure": "2,5 L",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Réactif de Bradford",
+    "specs": "Réactif de Bradford",
+    "Unité de mesure": "500 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Methanol",
+    "specs": "Methanol",
+    "Unité de mesure": "2,5 L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Cartouche d'extraction pour soxhlet 250 ml",
+    "specs": "Cartouche d'extraction pour soxhlet 250 ml",
+    "Unité de mesure": "Lot de 25 unités",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Art. Designation Unite de Qte Garanties exigees compte 1 (±)-Catechinhydrate 1g 1 2 ABTS 2g 1",
+   "Delai delivraison:1mois Lieud'execution:FacultedesSciencesd'El Jadida.",
+   "Lesplisdesconcurrentssont deposesparvoieelectroniquedansleportail desmarchespublics accessiblea I'adresse http://www.marchespublics.goy.ma Av.JabraneKhalilJabrane Tel: 05.23.34.44.47/48 B.P299-24000E1Jadida Fax : 05.23.34.44.49 CSL: 24000-299:."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat 19-PUCD-2026 (1).zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434578/58022722"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matières premières pour laboratoire et enseignement/2026-12-24_19-12-PUCD-2026_434578.md",
+  "ajoute_le": "22/12/2026 08:24"
+ },
+ "434574": {
+  "id": 434574,
+  "ref": "18/12/PUCD/2026",
+  "objet": "Achat de matière première au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El Jadida dans le cadre du projet « PROGRES 2025 »",
+  "acheteur": "PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI",
+  "lieu": "EL JADIDA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matières premières pour laboratoire et enseignement",
+  "mise_en_ligne": "21/12/2026 20:35",
+  "date_limite": "24/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434574",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Cerium(III) nitrate hexahydrate",
+    "specs": "Cerium(III) nitrate hexahydrate Ce(NO3)3 - 6H2O (99% trace metals basis)",
+    "Unité de mesure": "100 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Ammonium metatungstate hydrate",
+    "specs": "Ammonium metatungstate hydrate (99% trace metals basis)",
+    "Unité de mesure": "25 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Rhodamine B",
+    "specs": "Rhodamine B",
+    "Unité de mesure": "100 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Orange G",
+    "specs": "Orange G",
+    "Unité de mesure": "25 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "1-4-Benzoquinone, 98+%",
+    "specs": "1-4-Benzoquinone, 98+%",
+    "Unité de mesure": "100 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Graphite anode powder",
+    "specs": "Graphite anode powder",
+    "Unité de mesure": "500 g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Methanol pour analyse",
+    "specs": "Methanol pour analyse",
+    "Unité de mesure": "1 L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Art. Designation compte ou Qte Garanties exigees de mesure 1 Cerium(IIl)nitratehexahydrateCe(NO3)3-6H2O 100g 1 (99%trace metalsbasis)",
+   "Delaidelivraison:1mois Lieud'execution:FacultedesSciencesd'El Jadida."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat 18-PUCD-2026..zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434574/58022628"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matières premières pour laboratoire et enseignement/2026-12-24_18-12-PUCD-2026_434574.md",
+  "ajoute_le": "22/12/2026 08:24"
+ },
+ "434571": {
+  "id": 434571,
+  "ref": "17/12/PUCD/2026",
+  "objet": "Achat de petit outillage au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El Jadida dans le cadre du projet « PROGRES 2025 »",
+  "acheteur": "PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI",
+  "lieu": "EL JADIDA",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "21/12/2026 20:33",
+  "date_limite": "24/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434571",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Nacelle en alumine",
+    "specs": "Nacelle en alumine (forme rectangle Bateau) (longueur : 9 cm ou 12 cm)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Creuset en alumine",
+    "specs": "Creuset en alumine forme cylindrique diamètre 4, Hauteur 5 cm",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Creuset en alumine",
+    "specs": "Creuset en alumine forme haute (capacité 60 ml)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Barreau aimanté 20 mm x 6 mm.",
+    "specs": "Barreau aimanté 20 mm x 6 mm.",
+    "Unité de mesure": "Lot de 5 unités",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Microtube à centrifuge à fond rond, capacité 2 ml.",
+    "specs": "Microtube à centrifuge à fond rond, capacité 2 ml.",
+    "Unité de mesure": "Boite de 500 unités",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Mortiers et pilons en agate (125 mm)",
+    "specs": "Mortiers et pilons en agate (125 mm)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Spatule, type analyse.",
+    "specs": "Spatule, type analyse.",
+    "Unité de mesure": "Lot de 5 unités",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Fiole jaugée classe A",
+    "specs": "Fiole jaugée classe A, 25 ml, LBG 3.3, bouchon en plastique 10/19.",
+    "Unité de mesure": "Lot de 2 unités",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Art. Designation compteou Qte Garanties exigees de mesure 1 Nacelleen alumine(formerectangleBateau) Unite 1 （longueur:9cmou12cm)",
+   "Delai de livraison:1 mois Lieud'execution:FacultedesSciencesd'El Jadida."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "17-12-PUCD-2026..zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434571/58022555"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-24_17-12-PUCD-2026_434571.md",
+  "ajoute_le": "22/12/2026 08:24"
+ },
+ "434568": {
+  "id": 434568,
+  "ref": "78/2026",
+  "objet": "AFFECTATION DE (05) CINQ AGENTS D’ACCUEIL AU SERVICE DU SAMU D’ERRACHIDIA",
+  "acheteur": "CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA",
+  "lieu": "ERRACHIDIA",
+  "categorie": "Services",
+  "nature": "Prestations de centres d’appels, de télémarketing et de télé-service",
+  "mise_en_ligne": "21/12/2026 17:44",
+  "date_limite": "24/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434568",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "AGENTS RÉPONDEURS DESTINES AU SERVICE D’AIDE MÉDICALE URGENTE (SAMU)AIDE-SOIGNANT OU INFIRMIER POLYVALENTS, (05 CINQ AGENTS PENDANT SIX MOIS",
+    "specs": "AGENTS RÉPONDEURS DESTINES AU SERVICE D’AIDE MÉDICALE URGENTE (SAMU)AIDE-SOIGNANT OU INFIRMIER POLYVALENTS, (05 CINQ AGENTS PENDANT SIX MOIS",
+    "Unité de mesure": "(JOURNEE DE TRAVAIL DE 8 H)",
+    "Quantité": "910",
+    "TVA (%)": "20",
+    "Garanties exigées": "OUI"
+   }
+  ],
+  "conditions": [
+   "CONDITIONNEMENT QTE 1 AGENTS REPONDEURS DESTINES AU",
+   "❖ Lieu d’exécution : HOPITAL MY ALI CHERIF RELEVANT DU CHR ERRACHIDIA.",
+   "❖ Délai d’exécution : 182 jours après la notification de l’ordre de commencement.",
+   "❖ Les devis signés doivent mentionner la dénomination ou l’identité du concurrent et son adresse, le numéro d'inscription à la taxe professionnel, relevé de l’identité bancaire et le numéro d'affiliation à la CNSS  NB : IL EST OBLIGATOIRE POUR L’ATTRIBUTAIRE LE RESPECT DE LA LEGISLATION DU TRAVAIL  GARANTIE EXIGEE : une garantie financière exigée obligatoirement aux",
+   "Concurrents'' cautionnement provisoire / ou personnelle'' 5000.00 dh (Cinq mille Dirhams) déposé durant 24 h après l’invitation au service des marchés à l’hôpital My Ali chérif '' le cautionnement demandé reste acquis a l'administration '' caution originale '' jusqu'a l'achèvement de L’ensemble des prestation objet du présent avis d'achat ''"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d achat SAMU.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434568/58019998"
+   }
+  ],
+  "fiche": "offres/Services/Prestations de centres d’appels, de télémarketing et de télé-service/2026-12-24_78-2026_434568.md",
+  "ajoute_le": "22/12/2026 08:24"
  }
 }

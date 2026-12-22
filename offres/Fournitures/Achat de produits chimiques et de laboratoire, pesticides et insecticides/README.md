@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | FSBM_BC_138/26 | [Achat de produits chimiques pour le département de chimie de la FSBM](2026-12-23_FSBM_BC_138-26_433989.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 23/12/2026 16:30 | 45/2026 | [Achat de produits insecticides.](2026-12-23_45-2026_434248.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 23/12/2026 16:30 | 23/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-23_23-FONC-2026-ENSC_434489.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
+| 23/12/2026 21:00 | 49/2026/CUM | [Achat de fournitures d’entretien et de désinfection](2026-12-23_49-2026-CUM_434611.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
 | 24/12/2026 09:00 | 39/2026 | [achat de produits raticide](2026-12-24_39-2026_434447.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 24/12/2026 10:00 | 61/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-24_61-2026_434251.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 24/12/2026 15:00 | 49/2026/AREP-CS | [ACHAT DE FOURNITURES POUR TRAITEMENT RATICIDE ET INSECTIDE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PRE](2026-12-24_49-2026-AREP-CS_434505.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,8 +23,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 18:00 | Consultation149-2026ENSAM | [Achat de matières premières pour département matériaux au profit de L'ENSAM de Meknès](2026-12-23_Consultation149-2026ENSAM_433323.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 09:00 | 363FSTM/2026 | [Achat de matières premières](2026-12-24_363FSTM-2026_434454.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 24/12/2026 09:00 | 362FSTM/2026 | ❌ [Achat de matières premières](2026-12-24_362FSTM-2026_434445.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 24/12/2026 10:00 | 18/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El ](2026-12-24_18-12-PUCD-2026_434574.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 24/12/2026 11:00 | 91/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_91-FSR-2026_434331.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 24/12/2026 11:00 | 89/FSR/2026 | [Achat de matières premières dans le cadre du projet prima valonstones pour les besoins de la Faculté des Sciences 4 Aven](2026-12-24_89-FSR-2026_433506.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 11:00 | 19/12/PUCD/2026 | [Achat de matière première au profit du laboratoire EBVRV/AP de la Faculté des Sciences d’El Jadida dans le cadre du proj](2026-12-24_19-12-PUCD-2026_434578.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 
 ## Clôturés (44)
 

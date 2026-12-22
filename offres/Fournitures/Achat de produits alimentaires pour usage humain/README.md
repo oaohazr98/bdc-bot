@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:30 | 10MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-23_10MOPLLOUDAYA-BF-2026_434075.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 23/12/2026 14:00 | 05/2026/CFPSafi | [Achat de matière d'œuvre « produits alimentaires à usage humain » (EPICERIE) Pour l’ISTHT Safi relevant du Complexe de f](2026-12-23_05-2026-CFPSafi_434158.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 23/12/2026 16:30 | 352/2026 | [Fourniture de consommables pour la FMPDF](2026-12-23_352-2026_434500.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 23/12/2026 21:00 | 46/2026/ESEFBM | [Achat de produits alimentaires au profit de L'ESEF-BM](2026-12-23_46-2026-ESEFBM_434610.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
 | 24/12/2026 10:00 | CFPKhenifra-34/2026 | [Acquisition des produits alimentaires pour usage humain pour l’internat ISTA 2 KHENIFRA du Complexe de Formation Profess](2026-12-24_CFPKhenifra-34-2026_433774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 
 ## Clôturés (85)

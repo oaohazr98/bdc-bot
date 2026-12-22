@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 23/12/2026 13:00 | 30/2026/CAK | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-23_30-2026-CAK_434178.md) | Commune AKARMA | REHAMNA |
 | 23/12/2026 15:00 | 36/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL](2026-12-23_36-2026_434325.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 23/12/2026 16:30 | 31/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-23_31-2026_434443.md) | Commune de LEHRI | KHENIFRA |
+| 24/12/2026 09:00 | 56/2026 | [AMENAGEMENT DES PISTES A LA C.T ZAOUIAT SAISS.](2026-12-24_56-2026_434615.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
 | 24/12/2026 10:00 | 13-2026 | [Aménagement et entretien des ouvrages d'art sur oued Sfia Hadri1, Oued Sfia Hadri2, Issaiden et Lamkam](2026-12-24_13-2026_434483.md) | Commune rurale de SIDI LAHSEN | TAOURIRT |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 32/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-24_32-2026_434471.md) | Commune de LEHRI | KHENIFRA |

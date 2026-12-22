@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 113/MCK/2026 | [Fourniture de fongible médicaux au profit d'un détenu malade de la Maison centrale de kenitra](2026-12-23_113-MCK-2026_433998.md) | DIRECTEUR DE LA MAISON CENTRALE DE KENITRA | KENITRA |
 | 23/12/2026 12:00 | 71/2026 | [Achat Des Fongibles Médicaux au profit des établissements sanitaire Relevant Du District Sanitaire M’diq-Fnideq.](2026-12-23_71-2026_433514.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 23/12/2026 15:00 | 58/2026 | [Achat de fongibles afférents au laboratoire](2026-12-23_58-2026_434138.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
+| 23/12/2026 23:00 | 49/2026 | [Achat des dispositifs médicaux](2026-12-23_49-2026_434614.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 24/12/2026 11:00 | HER/30/2026 | [ACHAT DE FONGIBLE MEDICAUX (CONTENEUR DE TRANSPORT STERIL)](2026-12-24_HER-30-2026_434213.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 

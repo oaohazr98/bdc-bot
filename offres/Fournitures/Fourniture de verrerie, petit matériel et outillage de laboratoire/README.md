@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 13:10 | 157/ESTS/2026 | [FOURNITURE DE PETIT MATERIEL ET OUTILLAGE DE LABORATOIRES](2026-12-23_157-ESTS-2026_434243.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 13:30 | 115/FSTE-2026 | [Achat de Petit outillage destiné au Département Sciences de l’Ingénieur de la Faculté des Sciences et Techniques d’Errac](2026-12-23_115-FSTE-2026_434252.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 24/12/2026 10:00 | 162/2026/FSO | [Achat de petit outillage et petit équipement pour la Faculté des Sciences d’Oujda.](2026-12-24_162-2026-FSO_434102.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 10:00 | 17/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El J](2026-12-24_17-12-PUCD-2026_434571.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 24/12/2026 21:00 | 21/FNC/2026/FSAO | [ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE](2026-12-24_21-FNC-2026-FSAO_434490.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 
 ## Clôturés (88)

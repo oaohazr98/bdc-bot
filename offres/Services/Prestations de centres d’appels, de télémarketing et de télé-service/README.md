@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 12:00 | 78/2026 | [AFFECTATION DE (05) CINQ AGENTS D’ACCUEIL AU SERVICE DU SAMU D’ERRACHIDIA](2026-12-24_78-2026_434568.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 
 ## Clôturés (1)
 
