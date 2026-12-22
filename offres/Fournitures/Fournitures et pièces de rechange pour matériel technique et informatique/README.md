@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -46,8 +46,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:30 | 90/2026 | [Achat de diverses fournitures informatiques au profit de l’administration de la Cité Universitaire Marrakech.](2026-12-24_90-2026_435180.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 24/12/2026 16:45 | OFP/DRFM/CFSOCIAL/N10/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique ; matière d’œuvre destinés à la formation au p](2026-12-24_OFP-DRFM-CFSOCIAL-N10-2026_434580.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 24/12/2026 17:00 | 84/ENSATE/2026 | [Achat de Fournitures Informatiques - Projet de recherche](2026-12-24_84-ENSATE-2026_435173.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 24/12/2026 19:00 | 54/FSTBM/2026 | [Achat de fourniture informatiques pour les structures de recherche et départements de la Faculté des Sciences et Techniq](2026-12-24_54-FSTBM-2026_409830.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 24/12/2026 20:00 | 22/FNC/2026/FSAO | [ACHAT DE LA FOURNITURE POUR MATERIEL INFORMATIQUE POUR BESOIN DE LA FACULTE.](2026-12-24_22-FNC-2026-FSAO_434496.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 25/12/2026 09:00 | 19/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte de l’AUEKS-R.](2026-12-25_19-2026_434958.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 09:00 | 368FSTM/2026 | [Achat de fournitures informatique](2026-12-25_368FSTM-2026_435274.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 09:00 | 361FSTM/2026 | [Achat de Fournitures informatiques](2026-12-25_361FSTM-2026_433988.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 10:00 | 08/PRD/CFRA | [Fourniture de la matière d'œuvre et petit outillage destinés à la filière d’informatique dans le cadre de la formation a](2026-12-25_08-PRD-CFRA_435216.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
 | 25/12/2026 10:30 | 07/12/FNC/2026 | [Achat de fournitures informatique pour l’ESEFJ.](2026-12-25_07-12-FNC-2026_435128.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 12:00 | 121/2026/DRANEF-MS | [Achat de fournitures informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Marrak](2026-12-25_121-2026-DRANEF-MS_434851.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |

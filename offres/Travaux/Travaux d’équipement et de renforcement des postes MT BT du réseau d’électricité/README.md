@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 60/2026 | [Transfert d'une ligne BT au profit d'un foyer sis au douar AGHALIL à la commune AIT OUADRIM](2026-12-24_60-2026_435085.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 24/12/2026 15:00 | 59/2026 | [Installation des poteaux et câblage au profit de 03 douars sis à la commune AIT OUADRIM](2026-12-24_59-2026_435071.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 24/12/2026 15:05 | 48/2026 | [Les travaux D’électrification en BT par compteur 2 fils 20 A de l’école primaire CHGUIRINE (annexe du groupe scolaire HO](2026-12-24_48-2026_434826.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
+| 25/12/2026 16:00 | 80/2026/TDL | [TRAVAUX DE DEPLACEMENT ET AUGMENTATION DE PUISSANCE D'UN H61 EXISTANT AUX DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA ](2026-12-25_80-2026-TDL_435096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
 ## Clôturés (16)
 

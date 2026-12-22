@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 17:00 | 9/12/FNC/2026 | [Achat de matériel de sonorisation portable au profite de la FEGG.](2026-12-24_9-12-FNC-2026_435230.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 24/12/2026 17:00 | 14/FLSHM/2026 | [Achat de matériel audiovisuel au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-24_14-FLSHM-2026_435229.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 24/12/2026 17:00 | Consultation160-2026ENSAM | [achat de matériel audio-visuel pour Laboratoires de Recherche au profit de L'ENSAM de Meknès](2026-12-24_Consultation160-2026ENSAM_434785.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 24/12/2026 20:30 | 57/2026/BC/AMSSNuR | [Acquisition, installation, intégration, configuration et mise en service de solutions audio, visioconférence et affichag](2026-12-24_57-2026-BC-AMSSNuR_435298.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 25/12/2026 09:00 | 28/2026 | [Acquisition de caméras de vidéosurveillance au profit de la Direction Régionale et des Directions Provinciales de l’Entr](2026-12-25_28-2026_434347.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 09:00 | 07/ENA/2026 | [Acquisition de matériel audiovisuel pour le compte de l’École Nationale de l’Administration](2026-12-25_07-ENA-2026_425201.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
 | 25/12/2026 12:00 | 117/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-25_117-2026_434883.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |

@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 17:05 | 56/2026/BC/AMSSNuR | [Acquisition, installation et mise en service d'une solution de géolocalisation pour les véhicules de service de l'AMSSNu](2026-12-24_56-2026-BC-AMSSNuR_435245.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 
 ## Clôturés (5)
 

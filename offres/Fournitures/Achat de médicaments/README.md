@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,7 +10,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 03/2026 | [Acquisition de médicaments pour les établissements sanitaires relevant du district sanitaire de Sidi Bennour](2026-12-23_03-2026_434019.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:04 | 112/2026 | [Achat de médicaments.](2026-12-23_112-2026_434151.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 24/12/2026 10:00 | 62/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-24_62-2026_434298.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 24/12/2026 12:00 | 21/DSHH/2026/GST-CS | [FOURNITURE DE médicaments A L HÔPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-24_21-DSHH-2026-GST-CS_434783.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 24/12/2026 13:00 | 24/2026 | [Achat des médicaments pour District sanitaire Sidi Bernoussi](2026-12-24_24-2026_434819.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 24/12/2026 18:00 | 01/2027/ELARJAT1 | [Achat de médicaments pour les détenus de la prison locale EL ARJAT 1](2026-12-24_01-2027-ELARJAT1_435248.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 1 | SALE |
 | 25/12/2026 10:00 | HER/45/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-45-2026_435084.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 10:10 | HER/46/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-46-2026_435104.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 

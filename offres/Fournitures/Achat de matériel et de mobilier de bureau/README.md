@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (92)
+## ⏳ En cours (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -86,6 +86,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 17:00 | 18/fsan/26BF | [Achat de matériel de bureau pour le compte de la faculté des sciences appliquées de NADOR](2026-12-24_18-fsan-26BF_434735.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 25/12/2026 09:00 | 365FSTM/2026 | [Achat de matériel de bureau](2026-12-25_365FSTM-2026_435087.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 09:00 | 111/26 | [:Achat de mobilier de bureau au profit de l'ENS de Meknès.](2026-12-25_111-26_434935.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
+| 25/12/2026 09:00 | 367FSTM/2026 | [Achat de matériel de bureau](2026-12-25_367FSTM-2026_435271.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 10:00 | 18/2026/CBO | [ACHAT D'UNE PHOTOCOPIEUSE.](2026-12-25_18-2026-CBO_434124.md) | Commune BOUYA OMAR | EL KELAA DES SRAGHNA |
 | 25/12/2026 10:00 | 20/2026 | [Acquisition de mobilier de bureau destiné au CRMEF-RSK](2026-12-25_20-2026_435232.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 25/12/2026 10:00 | 65-2026-CNSSDRO | [Acquisition et mise en service des destructeurs de documents pour la Direction Régionale Orient de la CNSS](2026-12-25_65-2026-CNSSDRO_435171.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
@@ -95,6 +96,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 73/2026/CCISFM | [Achat de matériel de bureau](2026-12-25_73-2026-CCISFM_433905.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 | 25/12/2026 12:00 | 35/2026/BC/CARTTH | [Achat de mobilier du bureau](2026-12-25_35-2026-BC-CARTTH_435117.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | TETOUAN |
 | 25/12/2026 12:00 | 206/IS/2026 | [Fourniture de bureau avec caisson pour le laboratoire Biobank](2026-12-25_206-IS-2026_435105.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 25/12/2026 12:00 | 79/2026 | [Acquisition de mobilier de bureau au profit des professeurs du laboratoire LaSTI (ressources issues des primes de public](2026-12-25_79-2026_434739.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 25/12/2026 14:00 | 83/2026/SAD/GSTTTA | [L’achat de Matériel et Mobilier de Bureau pour les Services d’Accueil, Urgences Adultes, et Affaires Financières relevan](2026-12-25_83-2026-SAD-GSTTTA_435143.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | ACH26-0043 | [La présente consultation de référencement, lancée par Casablanca Baia, concerne l’achat de bureaux, de chaises de bureau](2026-12-28_ACH26-0043_434832.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |

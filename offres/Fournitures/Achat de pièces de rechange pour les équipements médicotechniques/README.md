@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 24/12/2026 14:45 | 107/2026/ESTg/GSTTTA | [Fourniture et pose des batteries pour moteurs de chirurgie orthopédique marque Aesculap Acculan 3 TI-GA672 pour district](2026-12-24_107-2026-ESTg-GSTTTA_435070.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 24/12/2026 16:00 | 127/2026/PSSINARA | [Achat de détendeurs d’oxygène à prise rapide pour bouteilles d’oxygène au profit de la Polyclinique CNSS INARA](2026-12-24_127-2026-PSSINARA_435148.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 25/12/2026 11:00 | 106/2026 | [Achat de pièces de rechange pour les fluides médicaux au profit du Centre Hospitalo-Universitaire Mohammed VI d’Oujda](2026-12-25_106-2026_435227.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (18)

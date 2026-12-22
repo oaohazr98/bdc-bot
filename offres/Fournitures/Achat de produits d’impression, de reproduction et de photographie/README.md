@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 487/ENA/2026 | [Achat de produits d'impression pour l'ENA de Meknès (projet Aster)](2026-12-24_487-ENA-2026_434669.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 24/12/2026 13:00 | 2/FSJPTe/2026 | [Achat d'encre et de Master](2026-12-24_2-FSJPTe-2026_434776.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |
 | 24/12/2026 16:00 | 30/BI/2026/MRK | [Achat de fournitures de bureau et produits d’impression du CRRA de Marrakech.](2026-12-24_30-BI-2026-MRK_435067.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
+| 24/12/2026 17:30 | 50/EXP-FBS/2026 | [Achat des toners pour le siege de la direction provinciale et les etablissements scolaires relevant de la direction prov](2026-12-24_50-EXP-FBS-2026_435256.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 
 ## Clôturés (67)
 

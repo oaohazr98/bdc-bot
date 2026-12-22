@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (70)
+## ⏳ En cours (75)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -55,6 +55,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 70/2026 | [ACHAT DES FOURNITURES DE REPROGRAPHIES ET D'INFORMATIQUES AU PROFIT DES ETABLISSEMENTS SCOLAIRES ET DES SERVICES ADMINIS](2026-12-24_70-2026_434028.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 24/12/2026 12:00 | 488/ENA/2026 | [Achat de fourniture de bureau pour l'ENA de Meknès( projet ASTER)](2026-12-24_488-ENA-2026_434679.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 24/12/2026 12:00 | 104/2026 | [Achat de fournitures de bureau.](2026-12-24_104-2026_434657.md) | Commune urbaine de KENITRA | KENITRA |
+| 24/12/2026 12:00 | 50/BC/2026 | [ACHAT DE FOURNITURE DE BUREAU POUR LES BESOINS DES SESSIONS DE FORMATIONS CONTINUES ORGANISÉES PAR LA DIRECTION PROVINCI](2026-12-24_50-BC-2026_434774.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
+| 24/12/2026 12:00 | 03/FNC/2026/FLLAO | [Achat de la fourniture de bureau pour besoin de la Faculté](2026-12-24_03-FNC-2026-FLLAO_434707.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
+| 24/12/2026 12:00 | 05/2026 | [Acquisition de fournitures de bureau pour 10 bureaux](2026-12-24_05-2026_434651.md) | Lycée Moulay Al Hassan CPGE TANGER | TANGER-ASSILAH |
 | 24/12/2026 13:00 | 26/2026 | [Registre de légalisation des signatures de 500 pages en papier fort 80g/m2](2026-12-24_26-2026_434803.md) | Commune de TAGHAZOUT | AGADIR IDA OU TANANE |
 | 24/12/2026 13:00 | consultation03/2026 | [Achat de fournitures de bureau au profit de la faculté des langues, lettres et des arts d'Errachidia](2026-12-24_consultation03-2026_434005.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 24/12/2026 14:00 | 33/2026 | [Achat de Fournitures de bureau pour le centre de Formation Prison Locale Berkane.](2026-12-24_33-2026_434945.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
@@ -67,11 +70,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 25/2026/AUS | [Achat de Fourniture de bureau au profit de l'Agence Urbaine de Settat.](2026-12-24_25-2026-AUS_434925.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 24/12/2026 16:00 | 128/2026/pssinara | [Achat des fournitures de bureau au profit de la Polyclinique CNSS INARA](2026-12-24_128-2026-pssinara_435153.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 24/12/2026 16:30 | 219/2026 | [Achat de fourniture de bureau au profit de l'ENSA de Safi (IND)](2026-12-24_219-2026_435076.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 24/12/2026 18:00 | 68/BA/2026 | [Achat de fourniture de bureau](2026-12-24_68-BA-2026_434631.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
 | 25/12/2026 10:00 | 154/2026 | [Achat de matière d’œuvre et de petit outillage «Consommables d’impression et de découpe grand format » au profit de CMC ](2026-12-25_154-2026_434750.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 153/2026 | [Achat de la fourniture bureau au profit de CMC de l'Oriental](2026-12-25_153-2026_434726.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 151/2026 | [Achat de matière d'œuvre et de petit outillage « achat de fournitures de bureau et de documentation » au profit de la CM](2026-12-25_151-2026_434700.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 25/2026 | [achat de fourniture de bureau](2026-12-25_25-2026_434607.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 25/12/2026 10:00 | 62/CNESTEN/2026 | [Acquisition et livraison des Agendas, Notebooks et coffrets personnalisés pour le CNESTEN](2026-12-25_62-CNESTEN-2026_435064.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
+| 25/12/2026 10:00 | 56/2026 | [Conception et achat de fournitures de fin d'année au profit de l’Agence Urbaine d’El Jadida-Sidi Bennour.](2026-12-25_56-2026_435262.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 25/12/2026 10:30 | 105/2026 | [Achat de porte-badges rigides pour le personnel du CHU Mohammed VI d'Oujda.](2026-12-25_105-2026_434910.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | MAROC, OUJDA-ANGAD |
 | 25/12/2026 11:00 | 67-2026-CNSSDRO | [Achat de stylos comptoir avec socle et cordon, porte-badge, dévidoir pour scotch grand format, classeurs métalliques à t](2026-12-25_67-2026-CNSSDRO_435214.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
 | 25/12/2026 12:00 | 122/2026/DRANEF-MS | [Achat de fournitures de bureau et de produit d’impression au profit de la Direction Régionale de l’Agence Nationale des ](2026-12-25_122-2026-DRANEF-MS_434868.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |

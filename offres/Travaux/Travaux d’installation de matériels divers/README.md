@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,8 +15,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 28/2026 | [Fourniture et pose d’une potence décorative pour feux de signalisation tricolores, en remplacement de la potence endomma](2026-12-24_28-2026_434655.md) | Commune rurale de MIDAR | DRIOUCH |
 | 24/12/2026 15:00 | 42/2026 | [Fourniture et Travaux d’installation des pompes de deux fourrages aux quartiers talaint 1 et laazib à la commune l’qliaa](2026-12-24_42-2026_435081.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
 | 24/12/2026 15:30 | 138/2026 | [Fourniture et installation des extincteurs](2026-12-24_138-2026_435044.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 09:00 | 161/2026 | [Fourniture et installation d'une pompe immergée 15 CV, type ATX 1224, en inox, diamètre 6 pouces ou équivalent, y compri](2026-12-25_161-2026_435297.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
+| 25/12/2026 09:00 | 14/2026 | [Implantation des panneaux de signalisation](2026-12-25_14-2026_435296.md) | Commune rurale de MECHRAA BEN ABBOU | SETTAT |
+| 25/12/2026 10:00 | 17/2026 | ❌ [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h](2026-12-25_17-2026_435253.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 25/12/2026 10:00 | 115/FSSM/2026 | [Achat et installation d’une Panneaux d’affichage LED au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-25_115-FSSM-2026_434838.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
 | 25/12/2026 11:40 | HER/44/2026 | [TRAVAUX DES INSTALLATIONS DE CLIMATISATION ET DE TRAITEMENT D'AIR](2026-12-25_HER-44-2026_435058.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 12:00 | 18/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du CRMEF-RSK.](2026-12-25_18-2026_435280.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 
 ## Clôturés (143)
 

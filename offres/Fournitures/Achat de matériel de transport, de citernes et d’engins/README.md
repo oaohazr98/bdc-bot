@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 46/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-24_46-2026_434371.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 12:00 | 26-2026 | [ACQUISITION D’UN CAMION ÉQUIPÉ D’UNE BENNE HYDRAULIQUE](2026-12-24_26-2026_434585.md) | Commune rurale de MELAAB | ERRACHIDIA |
 | 24/12/2026 15:30 | 77/2026 | [Achat de véhicule de fonction pour les besoins du Groupement Sanitaire Territorial Tanger- Tétouan-Al Hoceima.](2026-12-24_77-2026_435024.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 25/12/2026 09:00 | 48-2026 | [Achat de véhicule de fonction pour les besoins de district sanitaire hôpital Lalla Meriem Larache.](2026-12-25_48-2026_433147.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 25/12/2026 11:00 | 21/2026/BCSB | [Acquisition des Motocycles et de pick-up au profit de la Commune de Sidi Bennour.](2026-12-25_21-2026-BCSB_434834.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 

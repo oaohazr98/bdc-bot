@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -34,8 +34,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 19/2026 | [Achat de la Matière d'œuvre (Blouse des stagiaires) pour Prison Locale Khouribga](2026-12-24_19-2026_433217.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 24/12/2026 16:00 | OFP/DRFM/CFSOCIAL/N07/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-24_OFP-DRFM-CFSOCIAL-N07-2026_433962.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 24/12/2026 16:00 | 172FCT-FSAC/2026 | [Achat de matériel d'enseignement pour (Administration-FSAC)](2026-12-24_172FCT-FSAC-2026_435152.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 24/12/2026 18:15 | 51/INV-FBS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT DE L'EDUCATION PHYSIQUE ET SPORT DESTINE AUX ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DI](2026-12-24_51-INV-FBS-2026_435276.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 25/12/2026 10:00 | 42/FMPE-2026 | [Achat de matériel d'enseignement destine a la FMPE](2026-12-25_42-FMPE-2026_434894.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 25/12/2026 10:00 | 003/2026 | [Achat de matière, Fournitures d’enseignement et pièces de rechange](2026-12-25_003-2026_435196.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
+| 25/12/2026 10:00 | 165/2026/FSO | [Achat de matériel d'enseignement pour la Faculté des Sciences d'Oujda](2026-12-25_165-2026-FSO_435285.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 25/12/2026 10:00 | 22BI/2026/FSO | [Achat de matériel d'enseignement pour la Faculté des Sciences d'Oujda](2026-12-25_22BI-2026-FSO_435283.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 25/12/2026 10:00 | 21BI/2026/FSO | [Achat de matériel d'enseignement pour la Faculté des Sciences d’Oujda](2026-12-25_21BI-2026-FSO_435279.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 56/2026 | [Achat de la plateforme de maintenance digitalisée pour Génie Industriel au profit de l’École Nationale Supérieure d’Arts](2026-12-25_56-2026_435038.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 12:00 | 55/2026 | [Achat de matériel scientifique pour Génie Electrique au profit de l’École Nationale Supérieure d’Arts et Métiers de Casa](2026-12-25_55-2026_435030.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 16:00 | 61/26 | [Achat de matériels d'enseignements](2026-12-25_61-26_434769.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |

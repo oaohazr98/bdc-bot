@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 11:00 | 0047/DP/EUN/2026 | [Travaux d’entretien, de réparation et de remise en état des infrastructures et des installations techniques.](2026-12-25_0047-DP-EUN-2026_435249.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
 
 ## Clôturés (2)
 

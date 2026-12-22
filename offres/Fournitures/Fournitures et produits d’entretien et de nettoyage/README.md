@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -32,6 +32,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:30 | 60/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-24_60-2026_435031.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 24/12/2026 16:00 | 51-2026 | [Achat de Produits de Désinfection](2026-12-24_51-2026_434911.md) | Commune TAGHJIJT | GUELMIM |
 | 24/12/2026 16:15 | OFP/DRFM/CFSOCIAL/N08/2026 | [Fournitures et produits d’entretien et de nettoyage ; fourniture /matière d’œuvre destinés à la formation au profit du C](2026-12-24_OFP-DRFM-CFSOCIAL-N08-2026_434579.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 24/12/2026 18:20 | 52/EXP-FBS/2026 | [Achat des produits d'hygiène et de désinfection au profit du siège de la direction provinciale de fquih ben salah.](2026-12-24_52-EXP-FBS-2026_435278.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
+| 25/12/2026 08:00 | 10/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage et didactique pour la formation au sein de l’ISTHT ESSAOUIRA relevant du ](2026-12-25_10-2026-BF-CFP_435275.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 11:00 | 06/2026/DRANEF-DOE | [Prestation d’achat de détergents et produits de nettoyage au profit de la Direction Régionale de l'Agence Nationale des ](2026-12-25_06-2026-DRANEF-DOE_434891.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DAKHLA OUED EDDAHAB | DAKHLA |
 | 25/12/2026 12:00 | 27/2026 | [Achat de produits d'entretien ménager](2026-12-25_27-2026_434628.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 25/12/2026 12:00 | 23/2026/CRRAK | [Achat des produits d’entretien](2026-12-25_23-2026-CRRAK_435077.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |

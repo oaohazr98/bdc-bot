@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (99)
+## ⏳ En cours (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 79/2026 | [Entretien des douches des détenus de la prison locale Tan-Tan.](2026-12-24_79-2026_434644.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
 | 24/12/2026 12:00 | 60/2026 | [Fourniture et installation des toilettes métalliques avec fosse septique et des abris en charpente et tuiles métalliques](2026-12-24_60-2026_434617.md) | Commune rurale de EL GANZRA | KHEMISSET |
 | 24/12/2026 12:00 | 38/I/2026 | [Travaux de mise à niveau d’un tronçon du mur de cloture de l’école Ibn Khaldoune](2026-12-24_38-I-2026_434683.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
+| 24/12/2026 12:00 | 45-2026 | [réparation et remise en état des installations sanitaires des structures de santé (hôpital et centres de santé) relevant](2026-12-24_45-2026_434708.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 | 24/12/2026 13:00 | 46/2026/annulation | ❌ [Annulation de l’avis d’achat relatif aux travaux d’aménagement de la salle de réunion.](2026-12-24_46-2026-annulation_434900.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 24/12/2026 13:00 | 71/SIA/2026 | [Remplacement d’une vitre cassée suite aux dégâts matériels causés par une tierce personne au niveau d’une fenêtre de la ](2026-12-24_71-SIA-2026_434762.md) | CHEF DE LA SURETE NATIONALE A FES | FES |
 | 24/12/2026 14:00 | 22/ONOUSC/20265 | [Travaux d'habillage des vitrages et des séparations intérieures des bureaux du sièges de l'ONOUSC.](2026-12-24_22-ONOUSC-20265_434460.md) | OFFICE NATIONAL DES OEUVRES UNIVERSITAIRES SOCALES ET CULTURELLES | MAROC, RABAT |
@@ -86,11 +87,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 23/2026 | [ENTRETIEN COURANT DE BÄTIMENT (Théatre de l'arrondissement Anfa)](2026-12-24_23-2026_435151.md) | Arrondissement ANFA | CASABLANCA |
 | 24/12/2026 16:00 | 36/DTZ/INV/2026 | [TRAVAUX D’AMÉNAGEMENT ET D'ENTRETIEN DES LOCAUX ENDOMMAGES RELEVANT DU SIEGE DE LA DIRECTION PROVINCIALE A TAZA](2026-12-24_36-DTZ-INV-2026_434863.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 24/12/2026 16:00 | OFP/DRSM/74/2026/DR | [Travaux d'aménagement & design du Centre d'Orientation Professionnelle à l’ISI Agroalimentaire Agadir relevant de la dir](2026-12-24_OFP-DRSM-74-2026-DR_434847.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
+| 24/12/2026 16:00 | 74/PLT/2026 | [Travaux d'entretien et de réparation des chaudières à gaz pour la prison locale de Tamesna.](2026-12-24_74-PLT-2026_434808.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 24/12/2026 16:10 | 33/DR-Marrakech/2026 | [Travaux de peinture de Dar Al Mouatin et du siège de la Direction Provinciale de l’Entraide Nationale d’Essaouira.](2026-12-24_33-DR-Marrakech-2026_435120.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | ESSAOUIRA |
 | 24/12/2026 17:00 | 94/12/FNC/2026 | [travaux débouchage, pompage et curage hydrodynamique du réseau d'assainissement](2026-12-24_94-12-FNC-2026_435147.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 24/12/2026 17:00 | 93/12/FNC/2026 | [Travaux d'entretien et de réfection de l'étanchéité de la couverture du parking sur structure en bois](2026-12-24_93-12-FNC-2026_435145.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 24/12/2026 17:00 | 92/12/FNC/2026 | [Travaux d'entretien et de réfection des bâtiments administratifs de la Faculté](2026-12-24_92-12-FNC-2026_435136.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 25/12/2026 09:00 | 05/2026 | [maintenance et extension du toit du parc auto](2026-12-25_05-2026_435025.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
+| 25/12/2026 09:00 | 40/2026 | [entretien et réparation au sein des établissement suivants : inspection provinciale, école malik ibn almorahhal ,école a](2026-12-25_40-2026_435294.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA | MEDIOUNA |
+| 25/12/2026 09:30 | 41/2026 | [TRAVAUX D'AMENAGEMENT DE LYCEE COLLEGIAL MOULAY DRISS ALAZHAR - COMMUNE MEDIOUNA - PROVINCE MEDIOUNA](2026-12-25_41-2026_435300.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA | MEDIOUNA |
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 25/12/2026 10:00 | 84/2026/INRH/CRA | [Remise en état et maintenance préventive trimestrielle des automatismes du Centre Régional de l’INRH à Agadir](2026-12-25_84-2026-INRH-CRA_434887.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 25/12/2026 10:00 | 42/2026 | [TRAVAUX D’AMENAGEMENT DES ABRIES DES VOYAGEURS A LA COMMUNE D’ER-RTEB PROVINCE D'ERRACHIDIA](2026-12-25_42-2026_434870.md) | Commune rurale de ER-RTEB | ERRACHIDIA |

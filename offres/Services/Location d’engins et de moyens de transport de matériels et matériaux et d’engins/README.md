@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 08:30 | 31/2026 | [: Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-24_31-2026_433726.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 24/12/2026 11:00 | 36/2026/BP/PFG | [Location des moyens de transport de tout-venant pour l'ouverture des pistes dans différentes CT de la province de Figuig](2026-12-24_36-2026-BP-PFG_434322.md) | Province de FIGUIG | MAROC, FIGUIG |
 | 24/12/2026 11:00 | 21/2026 | [OCATION DES ENGINS AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION DE TERRASSEMENT](2026-12-24_21-2026_434608.md) | Province de EL HAJEB | EL-HAJEB |
+| 24/12/2026 12:00 | 20/2026 | [LOCATION D'UN CHARGEUR SUR PNEUS ET DE DEUX (2) CAMIONS BENNES BASCULANTES D'UNE CAPACITÉ DE 20 M³ CHACUN.](2026-12-24_20-2026_434737.md) | Commune rurale de BEN TAIEB | DRIOUCH |
 | 24/12/2026 16:00 | 29/2026 | [Location des drones dans cadre de la lutte contre les populations de moustiques par pulvérisation aérienne -Province de ](2026-12-24_29-2026_435012.md) | Province de BERKANE | BERKANE |
 | 25/12/2026 12:00 | 49/ESEFO/2026 | [ACHAT DE LOGICIEL POUR LA FILIÈRE MATHEMATUQUE](2026-12-25_49-ESEFO-2026_427657.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 28/12/2026 11:00 | 25/2026 | [Location des engins pour aménagement de la piste reliant RN N°8(dar bekha) et RRN°2213 (assoufit) de la commune Mejji, P](2026-12-28_25-2026_434520.md) | Commune MEJJI | ESSAOUIRA |

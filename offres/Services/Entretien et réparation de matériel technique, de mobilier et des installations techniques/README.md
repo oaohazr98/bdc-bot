@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 10:30 | HER/43/2026 | [REPARATION DE THERMOSODEUSE](2026-12-25_HER-43-2026_434898.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 11:00 | 64/2026 | [Entretien et remise en état des quatre (4) serres existantes de la ferme pédagogique de la Cité des Métiers et des Compé](2026-12-25_64-2026_435272.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 12:00 | 25/2026/CAGOR | [l’entretien et la réparation du matériel technique et électronique de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_25-2026-CAGOR_435123.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 28/12/2026 10:30 | HER/37/2026 | [REPARATION DE CUVE](2026-12-28_HER-37-2026_434905.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | HER/42/2026 | [REPARATION DE GENERATEUR D'HEMODIALYSE](2026-12-28_HER-42-2026_434979.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |

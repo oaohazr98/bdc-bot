@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 15/2026/BC | [ETUDE topographique et technique des terrains non batis au niveau du territoire de la commune Had Soualem](2026-12-24_15-2026-BC_434694.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
 | 24/12/2026 13:00 | 49/CA/2026 | [Etude topographique détaillé et précise sur une longueur d’environ 29 km correspondant à l’emprise des pistes à la commu](2026-12-24_49-CA-2026_434815.md) | Commune rurale de AMERZGANE | OUARZAZATE |
 | 25/12/2026 10:00 | 38.2026 | [Etude Topographique Relative Au Projet D’arrêté D’alignement Emportant Accessibilité Concernant La Rocade Sud Du Rondpoi](2026-12-25_38-2026_434842.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
+| 25/12/2026 10:00 | 15/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-25_15-2026_435264.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 
 ## Clôturés (59)
 

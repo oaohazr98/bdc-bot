@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 23/12/fnc/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale des Sciences Appliquées – Agadir Du 02/01/](2026-12-25_23-12-fnc-2026_435062.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 10:00 | 74/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-25_74-2026-DAAJ_435186.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 25/12/2026 12:30 | 49/2026/CAGCS | [Nettoyage des locaux du siège administratif de la Chambre d'Agriculture de la région Casablanca-Settat à El Jadida et de](2026-12-25_49-2026-CAGCS_434641.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
+| 25/12/2026 16:00 | 85/2026 | [Gardiennage et sécurité et nettoyage relative à l’organisation de la foire provinciale d’artisanat à Taroudant Du 23 au ](2026-12-25_85-2026_434640.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 28/12/2026 10:00 | 50/2026 | [Nettoyage des locaux de police relevant du commandement de la prefecture de police de tetouan.](2026-12-28_50-2026_435201.md) | CHEF DE LA SURETE DE TETOUAN | MAROC, MDIQ-FNIDEQ, TETOUAN, LARACHE |
 | 28/12/2026 11:00 | 20-BCN-2026-CRIRSK | [Entretien des espaces verts des locaux abritant le siège du Centre Régional d’Investissement de la Région Rabat Salé Kén](2026-12-28_20-BCN-2026-CRIRSK_434711.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
 | 28/12/2026 11:00 | 102/2026/IMM | [PRESTATIONS DE NETTOYAGE A L’INSTITUT DES MINES DE MARRAKECH](2026-12-28_102-2026-IMM_435004.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |

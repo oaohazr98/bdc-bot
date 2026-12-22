@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 19:00 | 18/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE : TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PA](2026-12-22_18-2026_433677.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 23/12/2026 10:00 | 55/CNESTEN/2026 | [Prestation de formation dans le domaine de calcul du budget d’incertitude de mesure selon l’approche GUM au profit du pe](2026-12-23_55-CNESTEN-2026_431390.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 54/CNESTEN/2026 | [Prestation des formations au profit du personnel du CNESTEN](2026-12-23_54-CNESTEN-2026_431380.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 53/CNESTEN/2026 | [Prestation de formations dans différents domaines au profit du personnel du CNESTEN.](2026-12-23_53-CNESTEN-2026_431336.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
@@ -73,6 +72,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:35 | BC46/FACS-FES/2026 | [Élaboration des études techniques et suivi des travaux d’aménagement du Centre D’orientation Et D’Assistance Des Personn](2026-12-24_BC46-FACS-FES-2026_435221.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | EL-HAJEB |
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 10:30 | 16/OF/2026 | [Etude technique relative aux travaux de branchement individuel d’eau potable des douars à la Commune OULED FARES. Etude ](2026-12-25_16-OF-2026_434960.md) | Commune de OULAD FARES | MAROC, SETTAT |
+| 25/12/2026 11:00 | AAN122026DRLSH | [Prestation de formation en intelligence artificielle (IA) au profit des agents, des cadres et cadres supérieurs et du to](2026-12-25_AAN122026DRLSH_435254.md) | CNSS DIRECTION REGIONALE LAAYOUNE | LAAYOUNE |
 | 25/12/2026 11:30 | 52/2026 | [Études techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées à Fquih Ben Saleh releva](2026-12-25_52-2026_434484.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
 | 25/12/2026 12:00 | 23/2026 | [Organisation et Assistance aux concours de recrutement pour le compte de la Commune d'ABDELGHAYA SOUAHEL](2026-12-25_23-2026_434149.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 25/12/2026 12:00 | 22/2026 | [Etude Technique relative à l’aménagement de 23 ruelles à la commune de Toulal.](2026-12-25_22-2026_433376.md) | Commune urbaine de TOULAL | MAROC, MEKNES |
@@ -83,10 +83,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 11:00 | 13/EHTP/2026 | [La réalisation de la formation sur le développement personnel au profit des étudiants de l'Ecole Hassania des Travaux Pu](2026-12-29_13-EHTP-2026_435155.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (266)
+## Clôturés (267)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 19:00 | 18/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE : TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PA](2026-12-22_18-2026_433677.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
 | 22/12/2026 15:30 | 17/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE :TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PAS](2026-12-22_17-2026_433352.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 22/12/2026 14:00 | 10/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Foum Zaouia Béni ](2026-12-22_10-DR-BENIMELLAL-2026_433635.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
@@ -186,4 +187,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 11:00 | 18/NARSA-DT/2026 | [ORGANISATION D’UNE FORMATION AU PROFIT DU PERSONNEL DE LA DIRECTION REGIONALE DE LA NARSA DRAA TAFILALET.](2026-12-18_18-NARSA-DT-2026_431486.md) | LA DIRECTION REGIONALE DE L'AGENCE NATIOANLE DE LA SECUTITE ROUTIERE DE LA REGION DRAA TAFILALET | ERRACHIDIA |
 | 18/12/2026 10:30 | 58/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS À LA ](2026-12-18_58-BC-2026_431007.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 18/12/2026 10:00 | 57/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS AUX C](2026-12-18_57-BC-2026_430997.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
-| 18/12/2026 10:00 | 41-2026 | [Etude technique et suivi des travaux pour aménagement et entretien d'un jardin à Hay PAM MADAGH centre.](2026-12-18_41-2026_430872.md) | Commune MADAGH | BERKANE |

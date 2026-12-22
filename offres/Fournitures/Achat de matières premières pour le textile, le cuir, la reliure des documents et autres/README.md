@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 24/12/2026 12:00 | 152/2026 | [Acquisition d’argile rouge « pâte rouge », naturelle, homogène et prête à l’emploi, destinée à la fabrication de produit](2026-12-24_152-2026_434555.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | RABAT |
 | 24/12/2026 12:00 | 35/12/FOC/26 | [Achat d'accessoire et matériel artistiques et culturels nationaux](2026-12-24_35-12-FOC-26_434659.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 25/12/2026 08:00 | 10/2026/BF/PL | [Achat de la matière d'œuvre et petit outillage et didactique "Produits et outillages de coupe et couture" pour la format](2026-12-25_10-2026-BF-PL_435270.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 
 ## Clôturés (21)
 
