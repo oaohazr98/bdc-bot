@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (84)
+## ⏳ En cours (99)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -75,19 +75,34 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 088/2026/9310 | [Travaux d’aménagement et d’équipement des locaux de la Direction Régionale Settat, perception settat, Agence de Sidi Ben](2026-12-24_088-2026-9310_434668.md) | CNSS DIRECTION REGIONALE SETTAT | SETTAT, SIDI BENNOUR |
 | 24/12/2026 15:00 | 66/2026 | [Aménagement et agencement : Fourniture et pose d'une cloison séparatrice semi-vitrée en aluminium et de portes en alumin](2026-12-24_66-2026_435052.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 24/12/2026 15:00 | 42/2026 | [Entretien et réparation des bâtiments administratifs de la FEG USMS](2026-12-24_42-2026_434967.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
+| 24/12/2026 15:00 | 27/2026/CSF | [AMENAGEMENT DE MURE DE CLOTURE DE PARC COMMUNALE SETTI FADMA](2026-12-24_27-2026-CSF_435021.md) | Commune STI FADMA | AL HAOUZ |
+| 24/12/2026 15:00 | 23/2026/AUS | [Entretien, et Aménagement des toilettes du siège de l'agence urbaine de Settat.](2026-12-24_23-2026-AUS_434858.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 24/12/2026 15:15 | 15/DR-BENIMELLAL/2026 | [TRAVAUX D’AMENAGEMENT DU CENTRE SOCIO-CULTUREL TANOUGHA BENI MELLAL RELEVANT DE LA DIRECTION REGIONALE DE L'ENTRAIDE NAT](2026-12-24_15-DR-BENIMELLAL-2026_435059.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
+| 24/12/2026 15:30 | 19-2026 | [Fourniture et pose de peinture vinylique sur murs intérieurs et plafonds](2026-12-24_19-2026_435131.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MDIQ FNIDEQ | MDIQ-FNIDEQ |
+| 24/12/2026 15:30 | 41/2026 | [Travaux d’aménagement et d’entretien de l’annexe de la CARSM à Taroudant](2026-12-24_41-2026_435098.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | TAROUDANNT |
 | 24/12/2026 16:00 | 73-INV-2026 | [TRAVAUX D’ENTRETIEN DANS LE CADRE DE LA MAINTENANCE PRÉVENTIVE AU SEIN DE LA DIRECTION PROVINCIALE DE NADOR RELEVANT DE ](2026-12-24_73-INV-2026_434626.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE NADOR | NADOR |
 | 24/12/2026 16:00 | 50-2026 | [Travaux d'aménagement d’un mur de protection des riveraines de la voie vers douar tagadirt commune taghjijt](2026-12-24_50-2026_433855.md) | Commune TAGHJIJT | GUELMIM |
 | 24/12/2026 16:00 | 171FCT-FSAC/2026 | [Travaux d’aménagement et d’entretien des salles de Master à la FSAC](2026-12-24_171FCT-FSAC-2026_434843.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 24/12/2026 16:00 | 23/2026 | [ENTRETIEN COURANT DE BÄTIMENT (Théatre de l'arrondissement Anfa)](2026-12-24_23-2026_435151.md) | Arrondissement ANFA | CASABLANCA |
+| 24/12/2026 16:00 | 36/DTZ/INV/2026 | [TRAVAUX D’AMÉNAGEMENT ET D'ENTRETIEN DES LOCAUX ENDOMMAGES RELEVANT DU SIEGE DE LA DIRECTION PROVINCIALE A TAZA](2026-12-24_36-DTZ-INV-2026_434863.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 24/12/2026 16:00 | OFP/DRSM/74/2026/DR | [Travaux d'aménagement & design du Centre d'Orientation Professionnelle à l’ISI Agroalimentaire Agadir relevant de la dir](2026-12-24_OFP-DRSM-74-2026-DR_434847.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
+| 24/12/2026 16:10 | 33/DR-Marrakech/2026 | [Travaux de peinture de Dar Al Mouatin et du siège de la Direction Provinciale de l’Entraide Nationale d’Essaouira.](2026-12-24_33-DR-Marrakech-2026_435120.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | ESSAOUIRA |
+| 24/12/2026 17:00 | 94/12/FNC/2026 | [travaux débouchage, pompage et curage hydrodynamique du réseau d'assainissement](2026-12-24_94-12-FNC-2026_435147.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 24/12/2026 17:00 | 93/12/FNC/2026 | [Travaux d'entretien et de réfection de l'étanchéité de la couverture du parking sur structure en bois](2026-12-24_93-12-FNC-2026_435145.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 24/12/2026 17:00 | 92/12/FNC/2026 | [Travaux d'entretien et de réfection des bâtiments administratifs de la Faculté](2026-12-24_92-12-FNC-2026_435136.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 25/12/2026 09:00 | 05/2026 | [maintenance et extension du toit du parc auto](2026-12-25_05-2026_435025.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 25/12/2026 10:00 | 13/INV/2026 | [Travaux d’aménagement et réhabilitation des salles d’eau à l’internat du lycée Moulay Youssef à Tanger – Direction provi](2026-12-25_13-INV-2026_432979.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 25/12/2026 10:00 | 84/2026/INRH/CRA | [Remise en état et maintenance préventive trimestrielle des automatismes du Centre Régional de l’INRH à Agadir](2026-12-25_84-2026-INRH-CRA_434887.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 | 25/12/2026 10:00 | 42/2026 | [TRAVAUX D’AMENAGEMENT DES ABRIES DES VOYAGEURS A LA COMMUNE D’ER-RTEB PROVINCE D'ERRACHIDIA](2026-12-25_42-2026_434870.md) | Commune rurale de ER-RTEB | ERRACHIDIA |
+| 25/12/2026 10:00 | 18/DR-GUELMIM/2026 | [TRAVAUX D’AMENAGEMENT DU CEF AL WIDADYA A LA COMMUNE DE IFRAN ATLAS SAGHIR RELEVANT DE LA DIRECTION REGIONALE DE L'ENTRA](2026-12-25_18-DR-GUELMIM-2026_435132.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
 | 25/12/2026 10:30 | RMS/04/2026 | [La prestation d ’entretien, pièces de rechange nécessaires à la réparation et remise en état de I ’ascenseurs installé a](2026-12-25_RMS-04-2026_434665.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION MARRAKECH SAFI | MARRAKECH |
+| 25/12/2026 11:00 | 49/2026 | [TRAVAUX D’AMENAGEMENT DU SIEGE ET DEPOT COMMUNAUX AVEC ACHAT ET POSE DES CAMERAS DE SURVEILLANCE. COMMUNE KECHOULA. PROV](2026-12-25_49-2026_434612.md) | Commune KECHOULA | ESSAOUIRA |
 | 25/12/2026 12:00 | 53/ESEFO/2026/BI | [Travaux d'Installation Électrique Basse Tension (TGBT vers Blocs 1 et 2 : Salles de TP Chimie/Biochimie & Atelier Électr](2026-12-25_53-ESEFO-2026-BI_434491.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 23/2026/CAGOR | [Travaux de réhabilitation, d’entretien et de réparation des locaux de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_23-2026-CAGOR_434817.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
 | 25/12/2026 12:00 | 123/2026/DRANEF-MS | [L’exécution des travaux d’entretien et d’aménagement du logement administratif du Directeur Régional de l’Agence Nationa](2026-12-25_123-2026-DRANEF-MS_435034.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
 | 25/12/2026 14:00 | HER/40/2026 | [TRAVAUX DE REVETEMENT DU SOL EN PVC POUR BLOC OPERATOIRE AU NIVEAU DE L'HOPITAL DES ENFANTS](2026-12-25_HER-40-2026_434985.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 16:00 | 07/2026/ANLCA | [Travaux d’aménagement des Locaux de l’Agence Nationale de Lutte Contre l’Analphabétisme – Délégation Provinciale de Taro](2026-12-25_07-2026-ANLCA_435016.md) | AGENCE NATIONALE DE LUTTE CONTRE L'ANALPHABETISME | TAROUDANNT |
+| 28/12/2026 09:45 | 21/2026/CP | [TRAVAUX D’AMÉNAGEMENT DU PARC PROVINCIAL ET DAR DIAFA A LA VILLE DE BOUJDOUR](2026-12-28_21-2026-CP_428420.md) | Province de BOUJDOUR | BOUJDOUR |
 | 28/12/2026 11:00 | 19-BCN-2026-CRIRSK | [Travaux d’entretien et réparation au niveau du Centre Régional d’Investissement de Rabat-Salé-Kénitra](2026-12-28_19-BCN-2026-CRIRSK_434696.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 

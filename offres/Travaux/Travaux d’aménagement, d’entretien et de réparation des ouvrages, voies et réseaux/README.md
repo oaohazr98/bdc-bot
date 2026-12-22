@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 51/2026 | [Travaux d’aménagement du centre de Meskala – Province d’Essaouira](2026-12-24_51-2026_434747.md) | Commune MESKALA | ESSAOUIRA |
 | 24/12/2026 12:00 | 33/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-24_33-2026_434719.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
 | 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
+| 24/12/2026 16:30 | 36/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-24_36-cud-2026_435207.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
+| 25/12/2026 12:00 | 34/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-25_34-2026_435126.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 25/12/2026 16:00 | BC.35/2026 | [TRAVAUX DE REHABILITATION ET AMENAGEMENT D’UN DEPOT COMMUNAL](2026-12-25_BC-35-2026_434882.md) | Commune territorial AKKA IGHANE | TATA |
 
 ## Clôturés (180)

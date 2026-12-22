@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 05/12/FNC/2026 | [Achat de matières premières pour la filière SVT.](2026-12-24_05-12-FNC-2026_434948.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 24/12/2026 15:00 | 139/2026 | [Acquisition de bobines](2026-12-24_139-2026_435051.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 15:00 | 21/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-24_21-12-PUCD-2026_434798.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 24/12/2026 15:00 | 140/2026 | [Acquisition de poudres d'alliage](2026-12-24_140-2026_435068.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 09:00 | 356FSTM/2026 | [Achat de matières premières](2026-12-25_356FSTM-2026_432612.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 
 ## Clôturés (53)
 

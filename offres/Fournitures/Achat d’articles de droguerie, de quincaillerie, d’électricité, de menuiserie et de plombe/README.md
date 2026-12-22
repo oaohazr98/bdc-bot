@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (61)
+## ⏳ En cours (70)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -66,7 +66,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 29/2026 | [Achat de petit materiel](2026-12-24_29-2026_434944.md) | Commune rurale de MARCHOUCH | KHEMISSET |
 | 24/12/2026 15:10 | 49/2026 | [Fourniture de projecteurs solaires et projecteurs électriques, ainsi que la fourniture de quincaillerie pour les portes,](2026-12-24_49-2026_434855.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
 | 24/12/2026 15:30 | 27/2026 | [Achat de petit matériel : Tuyau d’arrosage](2026-12-24_27-2026_435073.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
+| 24/12/2026 15:30 | 09MO/2026 | [Achat de Matière d’Œuvre et Petit Outillage « Quincaillerie » nécessaires pour la formation des établissements relevant ](2026-12-24_09MO-2026_435119.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
+| 24/12/2026 15:30 | 102/2026/CRRAR | [Achat de petit outillage et de quincaillerie pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre ](2026-12-24_102-2026-CRRAR_434779.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 24/12/2026 16:00 | 23/2026 | [Achat de Cercueil en bois pour transport de cadavres](2026-12-24_23-2026_434888.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 24/12/2026 16:30 | 15/2026 | [Achat de la Matière d'œuvre (Electronique, Bois, et EPI) pour CFP Khouribga](2026-12-24_15-2026_433071.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 24/12/2026 16:40 | 143/2026 | [Acquisition des fournitures électriques](2026-12-24_143-2026_435190.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 17:00 | 144/2026 | [Acquisition des fournitures de menuiserie](2026-12-24_144-2026_435231.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 17:00 | 8/12/FNC/2026 | [Achat de petit outillage au profit de la Faculté d'Economie et de Gestion de Guelmim.](2026-12-24_8-12-FNC-2026_435224.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
+| 25/12/2026 10:00 | 155/2026 | [Achat de matière d’œuvre et de petit outillage « Froid et climatisation » au profit de CMC de l'Oriental](2026-12-25_155-2026_435192.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
+| 25/12/2026 11:00 | 32/2026 | [Achat d'article de droguerie au profit de la commune de kaf el ghar.](2026-12-25_32-2026_435080.md) | Commune rurale de KAF EL GHAR | TAZA |
+| 25/12/2026 11:00 | 26/2026 | [Achat de fourniture électrique destine aux travaux d'entretien d'éclairage public dont les travaux seront réalisé par la](2026-12-25_26-2026_434618.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 
 ## Clôturés (418)
 

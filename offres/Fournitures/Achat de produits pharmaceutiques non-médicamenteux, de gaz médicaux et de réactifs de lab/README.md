@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 09:30 | 38/12/FNC/2026 | [Recharge des bouteilles de Gaz d'AZOTE, d’ARGON et d’Air synthétique pour le Département de Chimie de la Faculté des Sci](2026-12-24_38-12-FNC-2026_434564.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 12:00 | 71/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-24_71-2026_434756.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 25/12/2026 10:00 | 104/2026/CRRAR | [Achat de produits pharmaceutiques (non médicamenteux) pour le Centre Régional de la Recherche Agronomique de Rabat.](2026-12-25_104-2026-CRRAR_434921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 25/12/2026 10:00 | 64/2026 | [Achat de produits d’hygiène et de santé destinés aux services administratifs relevant de la direction provinciale de l’A](2026-12-25_64-2026_435223.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 
 ## Clôturés (79)
 

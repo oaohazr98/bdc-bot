@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | BC13-2026 | [ACHAT DE GRAINES ET FLEURS DE PLANTATION](2026-12-24_BC13-2026_434229.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
 | 24/12/2026 12:00 | BC16-2026 | [ACHAT D’ARBRES ET DE PLANTES](2026-12-24_BC16-2026_434261.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
 | 24/12/2026 13:00 | 492/ENA/2026 | [Achats d'engrais pour la Ferme Pédagogique et de Recherche de l'ENA de Meknès](2026-12-24_492-ENA-2026_434880.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 25/12/2026 09:00 | 25/2026 | [ACHAT D'ARBRES ET PLANTES AU PROFIT DE LA COMMUNE AIT OUAFQA PROVINCE DE TIZNIT](2026-12-25_25-2026_434442.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 
 ## Clôturés (53)
 

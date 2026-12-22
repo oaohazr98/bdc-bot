@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -42,6 +42,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | Consultation153-2026ENSAM | [Achat de télécommande pour vidéoprojecteur au profit de L'ENSAM de Meknès](2026-12-24_Consultation153-2026ENSAM_434681.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 14:00 | 116/2026 | [Entretien et réparation des matériels techniques relevant de la Direction Régionale de l’ONSSA – Région de Tanger-Tétoua](2026-12-24_116-2026_434986.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
 | 24/12/2026 14:35 | 12/2026 | [Fourniture, pose et mise en état de marche de trois groupes frigorifiques d’une chambre froide positive complète au nive](2026-12-24_12-2026_434717.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 24/12/2026 15:30 | 113/2026/81000 | [Acquisition de prestations d’impression de revêtements muraux décoratifs (papier peint).](2026-12-24_113-2026-81000_435043.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 24/12/2026 16:30 | OFP/DRFM/CFSOCIAL/N09/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques; prestation destinée à la for](2026-12-24_OFP-DRFM-CFSOCIAL-N09-2026_434581.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 25/12/2026 08:00 | 63/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU POSTE TRANSFORMATEUR DE LA PRISON LOCALE DE TIFLET 02](2026-12-25_63-PLT02-2026_434740.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 25/12/2026 10:00 | 26/2026/AUST | [Entretien et maintenance annuelle des climatiseurs de l’Agence Urbaine de Skhirate-Témara.](2026-12-25_26-2026-AUST_433412.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
 | 25/12/2026 10:00 | 77/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-25_77-2026-TDL_434913.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -49,6 +51,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 10:30 | HER/43/2026 | [REPARATION DE THERMOSODEUSE](2026-12-25_HER-43-2026_434898.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 12:00 | 25/2026/CAGOR | [l’entretien et la réparation du matériel technique et électronique de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_25-2026-CAGOR_435123.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 28/12/2026 10:30 | HER/37/2026 | [REPARATION DE CUVE](2026-12-28_HER-37-2026_434905.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | HER/42/2026 | [REPARATION DE GENERATEUR D'HEMODIALYSE](2026-12-28_HER-42-2026_434979.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:15 | HER/41/2026 | [REPARATION DE TABLE DE RADIOLOGIE](2026-12-28_HER-41-2026_434923.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | 12/BG/2026 | [Etude géotechnique et contrôle de la qualité des travaux de construction d'un bâtiment pour les forces auxiliaires au ni](2026-12-24_12-BG-2026_434629.md) | WALI DE LA REGION DAKHLA OUED EDDAHAB GOUVERNEUR OUED EDDAHAB | OUED ED DAHAB |
 | 24/12/2026 14:00 | 72/BC/2026 | [Diagnostic et expertise technique des éléments de structure des locaux du dortoir de l’internat du lycée technique AL ID](2026-12-24_72-BC-2026_434909.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 25/12/2026 10:00 | SODEP/S/35/2026 | [Réalisation d’essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des deux pistes de Talmes](2026-12-25_SODEP-S-35-2026_434918.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
+| 25/12/2026 15:00 | 36/2026/BP | [suivi essais et contrôle de la qualité des Travaux de construction d’un pont au douar Ait Khouya Aguelmam n’maimi à la c](2026-12-25_36-2026-BP_435141.md) | Province de KHENIFRA | KHENIFRA |
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 

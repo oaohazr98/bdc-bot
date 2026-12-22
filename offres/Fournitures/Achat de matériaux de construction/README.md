@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:30 | 29/2026 | [ACHAT DE PEINTURE](2026-12-24_29-2026_434849.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 24/12/2026 14:00 | 41/CTASRIR/2026 | [Achat de chaux](2026-12-24_41-CTASRIR-2026_434919.md) | Commune d' ASRIR | GUELMIM |
 | 24/12/2026 15:00 | 29/2026 | [Achat de tout venant GNF pour le compte de la commune Ain Jemaa](2026-12-24_29-2026_434850.md) | COMMUNE AIN JEMAA | MEKNES |
+| 24/12/2026 15:30 | 29/2026 | [Achat de ciment](2026-12-24_29-2026_435139.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
+| 24/12/2026 15:30 | 28/2026 | [Achat de matériaux de construction pour l’entretien des cimetières.](2026-12-24_28-2026_435112.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 25/12/2026 12:00 | 33/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE](2026-12-25_33-2026_434761.md) | Commune urbaine de BOUFKRANE | MEKNES |
 
 ## Clôturés (160)

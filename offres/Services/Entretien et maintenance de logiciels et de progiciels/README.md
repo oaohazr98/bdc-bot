@@ -2,13 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 10:00 | 37/CNESTEN/2026 | [Renouvellement d’une (01) année de la licence Veeam Backup & Replication Enterprise Plus (30 instances) pour le CNESTEN](2026-12-23_37-CNESTEN-2026_433306.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 12:00 | BC40/2026/ABHBC | [Mise à niveau technique et corrections du site web de l'ABHBC développé sous Drupal.](2026-12-23_BC40-2026-ABHBC_432655.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
 | 24/12/2026 12:00 | 27/2026 | [Entretien du logiciels d état civil = ASSIRAH = de la Commune Laaouama](2026-12-24_27-2026_434770.md) | Commune LAAOUAMA | TANGER-ASSILAH |
+| 25/12/2026 11:00 | 59/2026/EACCE | [Maintenance du système Qualios de l'EACCE pour l’année 2027](2026-12-25_59-2026-EACCE_435215.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 25/12/2026 15:00 | 58/2026/EACCE | [Maintenance du système de gestion de la comptabilité de l’EACCE Sage 1000 (10 utilisateurs) au titre de l’exercice 2027](2026-12-25_58-2026-EACCE_435206.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 
 ## Clôturés (15)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | 12/CPMAC/2026 | [Acquisition de coffrets agendas et accessoires institutionnels personnalisés, année 2027](2026-12-24_12-CPMAC-2026_434902.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 24/12/2026 14:30 | 98/2026/CJ | [Fourniture de panneaux de signalisation routière et d’équipements de balisage](2026-12-24_98-2026-CJ_434982.md) | Commune urbaine de JERADA | JERADA |
 | 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
+| 25/12/2026 12:00 | BDC86/GISCAE/2026 | [Articles publicitaires.](2026-12-25_BDC86-GISCAE-2026_416128.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
 
 ## Clôturés (15)
 

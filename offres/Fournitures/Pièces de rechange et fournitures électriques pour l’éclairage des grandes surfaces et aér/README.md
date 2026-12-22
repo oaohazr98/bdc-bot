@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 12:00 | DP_AGA_109/26 | [Eclairage solaire du chemin de ronde](2026-12-25_DP_AGA_109-26_435134.md) | ONDA - AEROPORT AGADIR AL MASSIRA | INEZGANE-AIT MELLOUL |
 
 ## Clôturés (1)
 

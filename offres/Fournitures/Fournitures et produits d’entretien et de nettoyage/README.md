@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,11 +28,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | HER/34/2026 | [ACHAT DE PRODUITS D'ENTRETIEN](2026-12-24_HER-34-2026_434671.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 24/12/2026 13:00 | 16/2026 | [achat des produits d'entretien et de nettoyage](2026-12-24_16-2026_434890.md) | Commune rurale de SIDI BOULENOIR | OUJDA-ANGAD |
 | 24/12/2026 14:00 | 32/2026 | [Achat de détergent et produit de nettoyage](2026-12-24_32-2026_434714.md) | Commune rurale de OULAD SAID | SETTAT |
+| 24/12/2026 15:00 | 76/ONSSA/DRFM/2026 | [Achat de produit d'hygiène et de désinfection pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-24_76-ONSSA-DRFM-2026_434899.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 24/12/2026 15:30 | 60/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-24_60-2026_435031.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 24/12/2026 16:00 | 51-2026 | [Achat de Produits de Désinfection](2026-12-24_51-2026_434911.md) | Commune TAGHJIJT | GUELMIM |
 | 24/12/2026 16:15 | OFP/DRFM/CFSOCIAL/N08/2026 | [Fournitures et produits d’entretien et de nettoyage ; fourniture /matière d’œuvre destinés à la formation au profit du C](2026-12-24_OFP-DRFM-CFSOCIAL-N08-2026_434579.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 25/12/2026 11:00 | 06/2026/DRANEF-DOE | [Prestation d’achat de détergents et produits de nettoyage au profit de la Direction Régionale de l'Agence Nationale des ](2026-12-25_06-2026-DRANEF-DOE_434891.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DAKHLA OUED EDDAHAB | DAKHLA |
 | 25/12/2026 12:00 | 27/2026 | [Achat de produits d'entretien ménager](2026-12-25_27-2026_434628.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 25/12/2026 12:00 | 23/2026/CRRAK | [Achat des produits d’entretien](2026-12-25_23-2026-CRRAK_435077.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
 ## Clôturés (226)

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:10 | 95/2026 | [Achat de consommables médicaux](2026-12-24_95-2026_434654.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 24/12/2026 14:00 | 50/2026 | [Achat des dispositifs médicaux](2026-12-24_50-2026_434712.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 25/12/2026 10:00 | 23-2026 | [ACHAT FONGIBLE DE LABORATOIRE POUR LES ETABLISSEMENTS SANITAIRES RELEVANT DU DISTRICT SANITAIRE DE NOUACEUR.](2026-12-25_23-2026_434744.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
+| 25/12/2026 12:00 | 128/2026 | [l’achat de consommables médical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-25_128-2026_435165.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 11:00 | HMAS/11/2026 | [Achat des fongibles de Laboratoire pour l’hôpital Moulay Abdellah de Salé](2026-12-28_HMAS-11-2026_434800.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 

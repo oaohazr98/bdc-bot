@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:30 | 18/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_18-2026_434146.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 24/12/2026 15:00 | 33/2026 | [Electrification en réseau basse tension d’un puits sis au village EL HARET CT M’ZEFROUNE province ouezzane](2026-12-24_33-2026_435015.md) | Commune rurale de MZEFROUNE | OUEZZANE |
 | 24/12/2026 15:00 | 68/2026/CM | [Travaux d’extension du réseau d’alimentation en eau potable par l’ajout de bornes fontaines dans 6 douars de la commune ](2026-12-24_68-2026-CM_434966.md) | COMMUNE MSILA | TAZA |
+| 25/12/2026 11:00 | 37/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ELWOROUD ET LOGEMENT CAÏD ANNEXE ELWOROUD A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_37-BG-2026_435194.md) | Gouverneur de la Province de Tinghir | TINGHIR |
+| 25/12/2026 11:00 | 38/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ENNASSIM ET LOGEMENT CAÏD ANNEXE ENNASSIM A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_38-BG-2026_435191.md) | Gouverneur de la Province de Tinghir | TINGHIR |
 | 25/12/2026 16:00 | 79/2026/TDL | [TRAVAUX DE BRANCHEMENT 2EME CATEGORIE PT H61 100 KVA AU DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA – TADLA BENI-MELLA](2026-12-25_79-2026-TDL_435003.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
 ## Clôturés (52)

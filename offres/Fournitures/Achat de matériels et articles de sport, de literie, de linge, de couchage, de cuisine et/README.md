@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 24/12/2026 14:30 | 137/2026 | [Acquisition des articles de sport](2026-12-24_137-2026_435019.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 15:15 | 40/2026 | [Achat d’objets d’arts remis en prix pour le compte de l’Arrondissement Yacoub EL Mansour](2026-12-24_40-2026_435103.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
+| 24/12/2026 15:30 | 44-2026 | [Achat de linges pour l’hôpital sidi Othmane relevant du District Sanitaire Moulay Rachid.](2026-12-24_44-2026_435106.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
+| 24/12/2026 16:20 | 03-26-BF-FD-CMC | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie : Achat d’article](2026-12-24_03-26-BF-FD-CMC_435082.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 24/12/2026 16:30 | 82/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-24_82-2026-SAD-GSTTTA_435108.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 24/12/2026 17:00 | 16/DR-BENIMELLAL/2026 | [Acquisition du matériel de cuisine destiné aux centres relevant à la Direction régionale et directions provinciales rele](2026-12-24_16-DR-BENIMELLAL-2026_435242.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL, KHOURIBGA |
 | 25/12/2026 15:00 | 59/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-25_59-2026_434998.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 
 ## Clôturés (188)

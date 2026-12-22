@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:30 | 217/2026 | [Achat de fourniture informatique au profit de L'ENSA de Safi (IND)](2026-12-24_217-2026_434724.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 24/12/2026 13:00 | 62/2026 | [Achat de la matière d’œuvre destinées à la filière industrie graphique au profit de la cité des Métiers et Compétences T](2026-12-24_62-2026_434170.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 14:00 | 51/2026/AREP-CS | [FOURNITURE ET INSTALLATION DE PIÈCES DE RECHANGE (UNITÉS DE FIXATION ORIGINALES) POUR LA RÉPARATION DES PHOTOCOPIEURS RI](2026-12-24_51-2026-AREP-CS_434524.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 24/12/2026 16:30 | 71/ONSSA/DR-RSK/2026 | [Acquisition de pièces de rechange destinées à la réparation et à la remise en état du matériel informatique des services](2026-12-24_71-ONSSA-DR-RSK-2026_435204.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 
 ## Clôturés (103)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (74)
+## ⏳ En cours (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -71,9 +71,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 71/BA/IAV/2026 | [Prestation de restauration dans le cadre du Projet 1668.](2026-12-24_71-BA-IAV-2026_435027.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 24/12/2026 15:00 | 29/2026 | [Hébergement des participants aux formations continues pour le compte du Centre Régional des Métiers de l’Education et de](2026-12-24_29-2026_434999.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 24/12/2026 15:30 | 30/2026 | [Prestations de restauration pour les participants aux formations continues pour le compte du Centre Régional des Métiers](2026-12-24_30-2026_435061.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 24/12/2026 15:30 | 34/2026 | [Restauration et réception à la commune de Bitit](2026-12-24_34-2026_435094.md) | Commune rurale de BITIT | EL-HAJEB |
+| 24/12/2026 15:30 | 51/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master IPDS-ESEFA).](2026-12-24_51-12-HB-2026_434755.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 24/12/2026 15:30 | 50/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master TEIP-ESEFA).](2026-12-24_50-12-HB-2026_434749.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 24/12/2026 15:45 | 52/12/FNC/2026 | [Réception et Restauration (Evènement organisées par SR-ESEFA).](2026-12-24_52-12-FNC-2026_435164.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 24/12/2026 15:55 | 53/12/FNC/2026 | [Réception et Restauration de l’Ecole Supérieure de l’Education et de la Formation d’Ait Melloul (Formation et Conférence](2026-12-24_53-12-FNC-2026_435182.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 16:00 | 31/2026 | [Prestations de restauration pour le compte du Centre Régional des Métiers de l’Education et de la Formation Beni Mellal ](2026-12-24_31-2026_435086.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 24/12/2026 16:00 | 63/26 | [prestation d’hôtelier , d'hébergements de réception et de restauration](2026-12-24_63-26_435022.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 16:00 | 23/2026/BP | [Prestations de réception et de restauration pendant l'organisation des réunions, journées d'études, congrès, cérémonies ](2026-12-24_23-2026-BP_434936.md) | Province de EL JADIDA | EL JADIDA |
+| 24/12/2026 16:00 | consultation04/2026 | [Réception (pause-café) à la Faculté des Langues, Lettres et des Arts d'Errachidia.](2026-12-24_consultation04-2026_435163.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |

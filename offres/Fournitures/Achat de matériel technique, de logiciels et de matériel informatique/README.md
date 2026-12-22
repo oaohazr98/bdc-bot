@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (132)
+## ⏳ En cours (156)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -119,25 +119,49 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:30 | 13/DR-BENIMELLAL/2026 | [Acquisition du matériel informatique destiné à la Direction régionale et les directions provinciales de l’Entraide Natio](2026-12-24_13-DR-BENIMELLAL-2026_434956.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 24/12/2026 14:40 | 201/HB/FSK/2026 | [Achat de matériel informatique dans le cadre du Projet PRIMA FUNZYBIO (Pr.Taky)](2026-12-24_201-HB-FSK-2026_435037.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 24/12/2026 14:45 | 31/DR-Marrakech/2026 | [Acquisition de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech-](2026-12-24_31-DR-Marrakech-2026_434989.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
+| 24/12/2026 14:45 | 20/2026/CP | [ACHAT DE TONNER AU PROFIT DU CONSEIL PROVINCIAL DE BOUJDOUR](2026-12-24_20-2026-CP_428391.md) | Province de BOUJDOUR | BOUJDOUR |
 | 24/12/2026 15:00 | 36/2026/AUKH | [Achat de Matériel Informatique](2026-12-24_36-2026-AUKH_432718.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 24/12/2026 15:00 | 39/AURS/2026 | [Abonnement à la solution d'intelligence artificielle Claude IA (Plan Team) au profit de l’Agence Urbaine de Rabat-Salé p](2026-12-24_39-AURS-2026_435000.md) | AGENCE URBAINE DE RABAT-SALE | RABAT |
 | 24/12/2026 15:00 | 58GH2026 | [ACHAT DES PC BUREAU ET DES IMPRIMANTES](2026-12-24_58GH2026_434978.md) | Commune rurale de BNI AHMED GHARBIA | CHEFCHAOUEN |
 | 24/12/2026 15:00 | 77/FMPM/2026 | [Achat de matériel informatique au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-24_77-FMPM-2026_434964.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 24/12/2026 15:00 | 35/2026/ANRUR | [Achat d’une station de travail SIG au profit de l’ANRUR.](2026-12-24_35-2026-ANRUR_434693.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 24/12/2026 15:15 | 28/2026/CSF | [ACHAT DE FOURNITURE DE MATERIEL TECHNIQUE ET INFORMATIQUE POUR LA COMMUNE DE SETTI FADMA](2026-12-24_28-2026-CSF_435047.md) | Commune STI FADMA | AL HAOUZ |
 | 24/12/2026 15:30 | BC-56.26/I/DR5 | [Acquisition de cachets techniques d'estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-24_BC-56-26-I-DR5_434947.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 24/12/2026 15:30 | 24/2026/AUS | [Acquisition des logiciels Informatique au profit de l'Agence Urbaine de Settat](2026-12-24_24-2026-AUS_434871.md) | AGENCE URBAINE DE SETTAT | SETTAT |
+| 24/12/2026 15:30 | 110/GST/2026 | [Achat de matériel informatique pour le District Sanitaire d'Ouezzane.](2026-12-24_110-GST-2026_435114.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
+| 24/12/2026 15:30 | 113-BC-FSJP-2026 | [Achat de Baie serveur 19" 42U, 800 × 1000 mm, avec ossature en aluminium.](2026-12-24_113-BC-FSJP-2026_435100.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
+| 24/12/2026 15:30 | 61/ENCG-UMI/2026 | [Achat de deux tablettes destinées aux membres de l’équipe de recherche du laboratoire LAPREMI-ENCG-UMI.](2026-12-24_61-ENCG-UMI-2026_432569.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
+| 24/12/2026 15:35 | 36/2026/ANRUR | [Achat de matériel informatique au profit de l’ANRUR](2026-12-24_36-2026-ANRUR_434718.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
+| 24/12/2026 15:40 | 114-BC-FSJP-2026 | [Mac mini M4 – 24 Go / 512Go (10c/10c)](2026-12-24_114-BC-FSJP-2026_435133.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
+| 24/12/2026 15:40 | 19/DR-CASABLANCA/2026 | [L’acquisition de matériel informatique pour le centre de protection sociale commune Hed Soualem à Berrechid relevant de ](2026-12-24_19-DR-CASABLANCA-2026_435122.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |
+| 24/12/2026 15:40 | 103/2026/CRRAR | [Achat de matériel informatique dans le cadre du projet SOIL4MED](2026-12-24_103-2026-CRRAR_434816.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 24/12/2026 15:45 | 97/2026 | [Achat de matériel informatiques pour le compte de la Faculté des Sciences de Tétouan.](2026-12-24_97-2026_435166.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 24/12/2026 16:00 | 01/2026/DPF | [Achat, installation et mise en service de matériel informatique à l’ORMVA du Loukkos à Ksar El Kebir](2026-12-24_01-2026-DPF_433396.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 24/12/2026 16:00 | 63/FNC/ESTSB/26 | [Achat de matériel informatique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-24_63-FNC-ESTSB-26_434147.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 24/12/2026 16:00 | 98/2026 | [Achat de matériel informatiques pour le compte de la Faculté des Sciences de Tétouan.](2026-12-24_98-2026_435177.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 24/12/2026 17:00 | 10/12/HB/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-24_10-12-HB-2026_435124.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 09:00 | 109/26 | [Achat de matériel informatique au profit d'un enseignant de l'ENS de Meknès.](2026-12-25_109-26_434924.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
+| 25/12/2026 09:00 | 110/26 | [Achat de matériel informatique au profit d'un enseignant de l'ENS de Meknès.](2026-12-25_110-26_434927.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 25/12/2026 10:00 | 18/2026 | [Achat d’un Ordinateur portable 2-en-1 détachable.](2026-12-25_18-2026_431843.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 25/12/2026 10:00 | 06/12/FNC/2026 | [Achat de matériel informatique pour l’équipe de recherche ESTE de l’ESEFJ](2026-12-25_06-12-FNC-2026_435090.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 25/12/2026 10:00 | 51/2026 | [3ème prix de la compétition StarTech](2026-12-25_51-2026_435179.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 25/12/2026 10:30 | 106/FSTM/2026 | [Acquisition de licences logicielles spécialisées en calcul électrique au profit de la FSTM (LSEEET)](2026-12-25_106-FSTM-2026_435088.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 25/12/2026 11:00 | 85/ENSATE/2026 | [Achat de matériel Informatique - Projet Recherche](2026-12-25_85-ENSATE-2026_435203.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 25/12/2026 11:00 | 08/12/FNC/2026 | [Achat de matériel informatique pour l’ESEFJ](2026-12-25_08-12-FNC-2026_435149.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 11:30 | 107/2026 | [Achat des logiciels de sécurité de système d'information hospitalier au profit du centre hospitalo-Universitaire Mohamme](2026-12-25_107-2026_434812.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 52/ESEFO/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE POUR LES EQUIPES DES STRUCTURES DE RECHERCHE.](2026-12-25_52-ESEFO-2026_432803.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 24/2026/CAGOR | [Acquisition, installation et configuration d'un système de vidéosurveillance IP pour la Chambre d'Agriculture de la Régi](2026-12-25_24-2026-CAGOR_434977.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
+| 25/12/2026 12:00 | 53/2026 | [Achat de matériel informatique destiné aux primes d’excellence au profit de l’École Nationale Supérieure d’Arts et Métie](2026-12-25_53-2026_435198.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
+| 25/12/2026 12:00 | 05/2026 | [Achat du matériel informatique.](2026-12-25_05-2026_435146.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES "SOUSS-MASSA DISTRIBUTION" | MAROC, AGADIR IDA OU TANANE |
+| 25/12/2026 12:00 | 128/2026/CHM6M | [Acquisition de manodétendeurs pour bouteilles de CO₂, de marque Air Liquide, déjà installés au niveau de l'hôpital Arraz](2026-12-25_128-2026-CHM6M_435017.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 25/12/2026 14:00 | 21/2026/CRRAAGD | [Achat de matériel agricole pour le Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-25_21-2026-CRRAAGD_435184.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
 | 25/12/2026 15:00 | 14/2026/SDR-CSD | [ACQUISITION DE MATERIEL INFORMATIQUE POUR LE COMPTE DE LA SOCIETE DE DEVELOPPEMENT REGIONAL CASABLANCA-SETTAT DEVELOPPEM](2026-12-25_14-2026-SDR-CSD_434592.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 25/12/2026 15:00 | BC/41/2026 | [Achat de matériel informatique](2026-12-25_BC-41-2026_434709.md) | AGENCE DE LOGEMENTS ET D'EQUIPEMENTS MILITAIRES | RABAT |
+| 25/12/2026 15:00 | 38/2026/AUKH | [Achat de Matériel Informatique](2026-12-25_38-2026-AUKH_435097.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
+| 28/12/2026 10:00 | 15-2026 | [Acquisition de matériel informatique au profit de l’ONMT](2026-12-28_15-2026_435183.md) | OFFICE NATIONAL MAROCAIN DU TOURISME | MAROC, RABAT |
+| 28/12/2026 10:00 | 02/2027 | [Achat de Matériels informatiques pour le compte du Ministère de la Famille du Développement social et de l’Égalité](2026-12-28_02-2027_434782.md) | MINISTÈRE DE LA SOLIDARITÉ, DE L’INSERTION SOCIALE ET DE LA FAMILLE | RABAT |
 | 28/12/2026 12:00 | 16/2026/ABHL | [Renouvellement et extension de la solution de sauvegarde Veeam Data Platform Essentials Universal à une capacité totale ](2026-12-28_16-2026-ABHL_434901.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
+| 28/12/2026 12:00 | 45/2026 | [La fourniture, la livraison et la mise en service de quatre (04) scanners départementaux destinées aux besoins de l’Offi](2026-12-28_45-2026_435189.md) | OFFICE DES CHANGES | RABAT |
 
 ## Clôturés (1062)
 

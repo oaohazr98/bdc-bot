@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 16:00 | 35/DP/AHU/2026 | [Travaux de réhabilitation des installations hydrauliques : remplacement d’une pompe verticale et d’une pompe submersible](2026-12-23_35-DP-AHU-2026_434389.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
+| 25/12/2026 12:00 | 36/DP/AHU/2026 | [Fourniture, installation et mise en service de deux barrières automatiques au niveau de l’Aéroport d’Al Hoceima Chérif E](2026-12-25_36-DP-AHU-2026_435172.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
 
 ## Clôturés (1)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (71)
+## ⏳ En cours (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -62,11 +62,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:30 | 13/BG/2026 | [Etudes techniques et suivi des travaux de construction d'un bâtiment pour les forces auxiliaires au niveau de la platefo](2026-12-24_13-BG-2026_434625.md) | WALI DE LA REGION DAKHLA OUED EDDAHAB GOUVERNEUR OUED EDDAHAB | OUED ED DAHAB |
 | 24/12/2026 15:00 | 15/2026/CRMEFCS | [Expertise technique concernant l’état des bâtiments du Centre Régional des Métiers de l’Éducation et de la Formation Cas](2026-12-24_15-2026-CRMEFCS_435054.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
 | 24/12/2026 15:00 | 05/2026 | [l’organisation de session de formation continue au profit du personnel du conseil provincial de Chefchaouen relevant du ](2026-12-24_05-2026_434844.md) | Province de CHEFCHAOUEN | CHEFCHAOUEN |
+| 24/12/2026 15:00 | 133/2026/ENSAO | [L’organisation d’une formation en maîtrise des technologies de l’électronique embarquée en faveur des étudiants ingénieu](2026-12-24_133-2026-ENSAO_435011.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 24/12/2026 15:30 | 05/2026 | [ÉTUDES TECHNIQUES RELATIVES AUX TRAVAUX DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE PROVINCIALE RP 4708 AU DOUAR HMADA.](2026-12-24_05-2026_434917.md) | Commune rurale de OD ALI MANSOUR | TETOUAN |
 | 24/12/2026 16:00 | 167/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat](2026-12-24_167-2026-IAV_434506.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 24/12/2026 16:00 | 12/2026 | [ETUDES TECHNIQUES](2026-12-24_12-2026_435045.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
 | 24/12/2026 16:00 | 11/2026 | [ETUDES TECHNIQUES](2026-12-24_11-2026_435032.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
 | 24/12/2026 16:00 | 10/2026 | ❌ [ETUDES TECHNIQUES](2026-12-24_10-2026_435023.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
+| 24/12/2026 16:00 | 26/SM/2026 | [Essais et contrôle de qualité des travaux des marché N°02/SM/2025 et marché N°01/SM/2026 à la commune de Jorf el Melha](2026-12-24_26-SM-2026_435121.md) | Commune urbaine de JORF EL MELHA | SIDI KACEM |
+| 24/12/2026 16:10 | 27/SM/2026 | [Suivi et études topographiques des travaux des marchéN°02/SM/2025 et marché N°01/SM/2026 à la commune de Jorf el Melha](2026-12-24_27-SM-2026_435138.md) | Commune urbaine de JORF EL MELHA | SIDI KACEM |
+| 24/12/2026 16:35 | BC46/FACS-FES/2026 | [Élaboration des études techniques et suivi des travaux d’aménagement du Centre D’orientation Et D’Assistance Des Personn](2026-12-24_BC46-FACS-FES-2026_435221.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | EL-HAJEB |
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 10:30 | 16/OF/2026 | [Etude technique relative aux travaux de branchement individuel d’eau potable des douars à la Commune OULED FARES. Etude ](2026-12-25_16-OF-2026_434960.md) | Commune de OULAD FARES | MAROC, SETTAT |
 | 25/12/2026 11:30 | 52/2026 | [Études techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées à Fquih Ben Saleh releva](2026-12-25_52-2026_434484.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
@@ -76,6 +80,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:30 | 54/2026 | [Etudes techniques et suivi des travaux de réhabilitation et réaménagement d’un centre du jour pour personnes âgées et re](2026-12-25_54-2026_434452.md) | ENTRAIDE NATIONALE | BENI MELLAL |
 | 25/12/2026 13:30 | 56/2026 | [Etudes techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées et retraitées à Larache ](2026-12-25_56-2026_434474.md) | ENTRAIDE NATIONALE | LARACHE |
 | 28/12/2026 10:00 | 14/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-28_14-2026_434099.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
+| 29/12/2026 11:00 | 13/EHTP/2026 | [La réalisation de la formation sur le développement personnel au profit des étudiants de l'Ecole Hassania des Travaux Pu](2026-12-29_13-EHTP-2026_435155.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
 ## Clôturés (266)

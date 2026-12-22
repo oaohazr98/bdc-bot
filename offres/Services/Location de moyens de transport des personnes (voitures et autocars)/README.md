@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 114/FSSM/2026 | [Location de moyens de transport au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-24_114-FSSM-2026_434318.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 24/12/2026 14:30 | 28/2026 | [Location de matériel de transport et engins de travaux publics pour le compte de la commune Ain Jemaa](2026-12-24_28-2026_434827.md) | COMMUNE AIN JEMAA | MEKNES |
 | 24/12/2026 15:00 | 06-2026 | [Location d'un véhicule de tourisme (SUV) au profit de la Société d'Aménagement et de Transport de la Province de Benslim](2026-12-24_06-2026_435057.md) | SOCIETE D'AMENAGEMENT ET DE TRANSPORT DE LA PROVINCE DE BENSLIMANE | MAROC, BENSLIMANE |
+| 24/12/2026 18:00 | 64/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-24_64-2026_435237.md) | Commune JAIDATE | REHAMNA |
 | 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 
 ## Clôturés (24)

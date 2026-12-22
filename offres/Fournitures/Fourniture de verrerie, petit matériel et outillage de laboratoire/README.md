@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,8 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:30 | 04/12/FNC/2026 | [Achat de petit outillage et petit équipement pour les travaux pratiques de la filière SVT](2026-12-24_04-12-FNC-2026_434861.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 24/12/2026 13:30 | 138/2026/FPL | [Achat de petit outillage de travaux pratiques pour le Département de Physique de la Faculté Polydisciplinaire de Larache](2026-12-24_138-2026-FPL_434884.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 24/12/2026 14:00 | Consultation159-2026ENSAM | [Achat de petit outillage au profit de L'ENSAM DE Meknès](2026-12-24_Consultation159-2026ENSAM_434766.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 24/12/2026 15:00 | 20/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadida](2026-12-24_20-12-PUCD-2026_434784.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 24/12/2026 15:30 | 77/ONSSA/DRFM/2026 | [Achat des fournitures techniques vétérinaires au profit de la direction régionale de l'ONSSA Fès-Meknès](2026-12-24_77-ONSSA-DRFM-2026_435072.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 24/12/2026 16:30 | 220/2026 | [Achat de petit matériel et outillage au profit de l’ENSA de Safi (INF)](2026-12-24_220-2026_435158.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 24/12/2026 21:00 | 21/FNC/2026/FSAO | [ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE](2026-12-24_21-FNC-2026-FSAO_434490.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 25/12/2026 09:00 | 358FSTM/2026 | [Achat de petits outillages](2026-12-25_358FSTM-2026_432995.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 09:00 | 355FSTM/2026 | [Achat de petits outillages](2026-12-25_355FSTM-2026_432604.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 12:00 | 70/ESTC/2026 | [Achat de consommable électriques et électroniques pour département GE](2026-12-25_70-ESTC-2026_434699.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 
 ## Clôturés (96)

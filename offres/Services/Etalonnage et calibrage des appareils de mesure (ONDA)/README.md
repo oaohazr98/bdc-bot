@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 12:00 | DP_AGA_107/26 | [Tarage et étalonnage des bascules électroniques de l'aéroport Agadir Al Massira](2026-12-25_DP_AGA_107-26_435125.md) | ONDA - AEROPORT AGADIR AL MASSIRA | INEZGANE-AIT MELLOUL |
 
 ## Clôturés (1)
 

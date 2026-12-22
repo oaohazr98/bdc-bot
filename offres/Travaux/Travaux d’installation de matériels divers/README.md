@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 22/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-24_22-12-fnc-2026_434672.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 24/12/2026 12:00 | 28/2026 | [Fourniture et pose d’une potence décorative pour feux de signalisation tricolores, en remplacement de la potence endomma](2026-12-24_28-2026_434655.md) | Commune rurale de MIDAR | DRIOUCH |
 | 24/12/2026 15:00 | 42/2026 | [Fourniture et Travaux d’installation des pompes de deux fourrages aux quartiers talaint 1 et laazib à la commune l’qliaa](2026-12-24_42-2026_435081.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
+| 24/12/2026 15:30 | 138/2026 | [Fourniture et installation des extincteurs](2026-12-24_138-2026_435044.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
 | 25/12/2026 11:40 | HER/44/2026 | [TRAVAUX DES INSTALLATIONS DE CLIMATISATION ET DE TRAITEMENT D'AIR](2026-12-25_HER-44-2026_435058.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 

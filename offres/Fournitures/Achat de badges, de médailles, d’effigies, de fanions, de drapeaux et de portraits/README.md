@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:30 | 39/206 | [Achat de cadeaux remis en prix pour le compte de l’Arrondissement Yacoub EL Mansour.](2026-12-24_39-206_434931.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
 | 24/12/2026 16:30 | 62/2026/SAD/GSTTTA | [Achat Des Drapeaux et Cadre contenant le Portrait Officiel de Sa Majesté le Roi Mohammed VI pour les besoins du Groupeme](2026-12-24_62-2026-SAD-GSTTTA_434544.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 10:00 | 152/2026 | [Tampon encreur 110 × 70 mm, encre noire](2026-12-25_152-2026_434703.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
+| 25/12/2026 10:00 | 40/2026 | [Fournitures de trophées et plateaux d’honneur commémoratifs à l'occasion des activités, réunions et cérémonies officiell](2026-12-25_40-2026_435127.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 
 ## Clôturés (95)
 

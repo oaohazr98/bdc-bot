@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 62/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-24_62-2026_434298.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 24/12/2026 13:00 | 24/2026 | [Achat des médicaments pour District sanitaire Sidi Bernoussi](2026-12-24_24-2026_434819.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 25/12/2026 10:00 | HER/45/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-45-2026_435084.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 10:10 | HER/46/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-46-2026_435104.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 
 ## Clôturés (86)
 

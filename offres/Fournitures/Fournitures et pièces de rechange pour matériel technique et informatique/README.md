@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -40,9 +40,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 44/2026 | [Achat des fournitures informatiques pour La Faculté d’Economie et de Gestion de Béni Mellal](2026-12-24_44-2026_434995.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 24/12/2026 14:00 | 43/2026 | [Achat des fournitures informatiques pour La Faculté d’Economie et de Gestion de Béni Mellal](2026-12-24_43-2026_434988.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 24/12/2026 14:00 | 90/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-24_90-2026-DRF_434952.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
+| 24/12/2026 15:30 | 141/2026 | [Certificat électronique classe 3 de signature électronique sur support cryptographique USB](2026-12-24_141-2026_435113.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 16:30 | 63/2026/SAD/GSTTTA | [L'ACHAT DE MANODETENDEURS AVEC BARBOTEURS.](2026-12-24_63-2026-SAD-GSTTTA_434547.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 16:30 | 20/2026 | [Achat de la Matière d'œuvre (Gestion et reseau) pour CFP Khouribga](2026-12-24_20-2026_434539.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 24/12/2026 16:30 | 90/2026 | [Achat de diverses fournitures informatiques au profit de l’administration de la Cité Universitaire Marrakech.](2026-12-24_90-2026_435180.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
+| 24/12/2026 16:45 | OFP/DRFM/CFSOCIAL/N10/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique ; matière d’œuvre destinés à la formation au p](2026-12-24_OFP-DRFM-CFSOCIAL-N10-2026_434580.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 24/12/2026 17:00 | 84/ENSATE/2026 | [Achat de Fournitures Informatiques - Projet de recherche](2026-12-24_84-ENSATE-2026_435173.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 24/12/2026 20:00 | 22/FNC/2026/FSAO | [ACHAT DE LA FOURNITURE POUR MATERIEL INFORMATIQUE POUR BESOIN DE LA FACULTE.](2026-12-24_22-FNC-2026-FSAO_434496.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 25/12/2026 09:00 | 19/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte de l’AUEKS-R.](2026-12-25_19-2026_434958.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 10:00 | 08/PRD/CFRA | [Fourniture de la matière d'œuvre et petit outillage destinés à la filière d’informatique dans le cadre de la formation a](2026-12-25_08-PRD-CFRA_435216.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
+| 25/12/2026 10:30 | 07/12/FNC/2026 | [Achat de fournitures informatique pour l’ESEFJ.](2026-12-25_07-12-FNC-2026_435128.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 12:00 | 121/2026/DRANEF-MS | [Achat de fournitures informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Marrak](2026-12-25_121-2026-DRANEF-MS_434851.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
 
 ## Clôturés (283)

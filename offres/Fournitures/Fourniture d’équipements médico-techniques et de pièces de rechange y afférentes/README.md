@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 125/2026/CHM6M | [Achat de pièces de rechange de matériel médico-technique pour les besoins de l'Hôpital Ibn Tofail, relevant du Centre Ho](2026-12-24_125-2026-CHM6M_434385.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | BCHMS/51/2026 | [ACHAT D'UN APPAREIL DE REEDUCATION PERINEALE](2026-12-24_BCHMS-51-2026_434729.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 24/12/2026 14:30 | 11/2026 | [Achat des Manodétendeurs avec débitmètre à bille de La District sanitaire de Sidi Bennour.](2026-12-24_11-2026_434705.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 24/12/2026 16:00 | 256/2026 | [Achat d'un automate d’immunologiquement Multi-paramétriquement pour l'hôpital Mohamed v de chefchaouen](2026-12-24_256-2026_435157.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 24/12/2026 16:30 | 34/2026 | [Achat de thermomètre pour mesurer la température pour réfrigérateur de la pharmacie relevant du District Sanitaire Casa-](2026-12-24_34-2026_435213.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 24/12/2026 16:30 | 32/2026 | [Achat de paravent médical relevant du District Sanitaire Casa-Anfa.](2026-12-24_32-2026_435140.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (78)

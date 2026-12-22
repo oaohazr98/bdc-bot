@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,11 +21,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | AvisN81/2026 | [Installation d’un mur d’image à l’Annexe de Taourirt](2026-12-24_AvisN81-2026_434232.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |
 | 24/12/2026 13:00 | 03/12/BC/2026 | [Acquisition des écrans interactifs intelligents au profit du Complexe Horticole d’Agadir](2026-12-24_03-12-BC-2026_434563.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
+| 24/12/2026 15:00 | 34/2026/ANRUR | [Achat de matériel audiovisuel au profit de l’ANRUR](2026-12-24_34-2026-ANRUR_434685.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 24/12/2026 16:00 | 62/26 | [Achat de matériels d'enseignements](2026-12-24_62-26_434933.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 16:00 | 89/2026 | [Fourniture, pose, installation et mise en service d'un écran tactile interactif 55 pouces UHD 4K et téléviseur LED 4K de](2026-12-24_89-2026_434872.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
+| 24/12/2026 16:20 | BC45/DR-FES/2026 | [Achat de Matériel AUDIO VISUEL destinés à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et aux ](2026-12-24_BC45-DR-FES-2026_435205.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
+| 24/12/2026 17:00 | 9/12/FNC/2026 | [Achat de matériel de sonorisation portable au profite de la FEGG.](2026-12-24_9-12-FNC-2026_435230.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
+| 24/12/2026 17:00 | 14/FLSHM/2026 | [Achat de matériel audiovisuel au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-24_14-FLSHM-2026_435229.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 24/12/2026 17:00 | Consultation160-2026ENSAM | [achat de matériel audio-visuel pour Laboratoires de Recherche au profit de L'ENSAM de Meknès](2026-12-24_Consultation160-2026ENSAM_434785.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 09:00 | 28/2026 | [Acquisition de caméras de vidéosurveillance au profit de la Direction Régionale et des Directions Provinciales de l’Entr](2026-12-25_28-2026_434347.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 25/12/2026 09:00 | 07/ENA/2026 | [Acquisition de matériel audiovisuel pour le compte de l’École Nationale de l’Administration](2026-12-25_07-ENA-2026_425201.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
 | 25/12/2026 12:00 | 117/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-25_117-2026_434883.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 29/12/2026 12:00 | CONS65/2026 | [Acquisition d’un équipement photographique et audiovisuel destiné à la couverture des événements, réunions, conseils et ](2026-12-29_CONS65-2026_435169.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
 ## Clôturés (169)
 

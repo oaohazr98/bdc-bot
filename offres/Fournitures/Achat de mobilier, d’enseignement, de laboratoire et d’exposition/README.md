@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:30 | 45/DP/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la DP de Rabat](2026-12-24_45-DP-2026_434820.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
 | 24/12/2026 14:00 | 139/2026/FPL | [Acquisition, installation et mise en service de solutions smart classroom interactives destinées aux salles d’enseigneme](2026-12-24_139-2026-FPL_434930.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 24/12/2026 17:00 | 9/12/HB/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT AU PROFIT DE L’ÉCOLE NATIONALE DE COMMERCE ET DE GESTION EL JADIDA.](2026-12-24_9-12-HB-2026_435074.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
+| 25/12/2026 09:00 | 50/26 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-25_50-26_434881.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
 
 ## Clôturés (31)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:30 | 08/2026/ANEPCE | [Entretien et réparation du matériel informatique de la direction régionale de l’ANEP du Centre Est.](2026-12-24_08-2026-ANEPCE_434715.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE EST | FES |
 | 24/12/2026 12:30 | 35/2026 | [Entretien et réparation de matériel informatique](2026-12-24_35-2026_434181.md) | Commune BOUGUEDRA | SAFI |
 | 24/12/2026 14:00 | 15/2026 | [Entretien et maintenance de deux photocopieurs multifonctions au profit de l’EMFMBTP-SETTAT.](2026-12-24_15-2026_434885.md) | OFPPT / ECOLE MOHAMMED VI DE FORMATION DANS LES METIERS DU BATIMENT ET DES TRAVAUX PUBLICS | MAROC, SETTAT |
+| 24/12/2026 15:00 | 39/I/2026 | [Fourniture et pose de matériels informatique au profit de la direction provinciale d'Ain chock](2026-12-24_39-I-2026_434837.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 25/12/2026 09:00 | 16/2026/CFPLKEK | [Entretien et réparation des PC BUREAU du complexe LARACHE/Kser El Kébir.](2026-12-25_16-2026-CFPLKEK_435065.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
 | 25/12/2026 11:00 | BCN54/SDLRSTP/2026 | [Entretien, Réparation et Maintenance du matériel informatique et mise à jour des progiciels informatique.](2026-12-25_BCN54-SDLRSTP-2026_434845.md) | SOCIETE DE DEVELOPPEMENT LOCAL RABAT SALE TEMARA PRESTATIONS | SALE |
 | 25/12/2026 12:00 | 124/2026/DRANEF-MS | [Entretien et réparation du matériel informatique et mise à jour des logiciels au profit de la Direction Régionale de l’A](2026-12-25_124-2026-DRANEF-MS_435053.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |

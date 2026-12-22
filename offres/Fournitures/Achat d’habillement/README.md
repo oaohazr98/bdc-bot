@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 14/2026 | [HABILLEMENT DES AGENTS DROIT](2026-12-24_14-2026_434080.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
 | 24/12/2026 14:05 | 13/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-24_13-2026_435014.md) | Commune de AMERSID | MIDELT |
 | 24/12/2026 15:00 | 26/2026 | [Achat d’habillement des agents y ayant droit](2026-12-24_26-2026_435036.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
+| 24/12/2026 15:30 | 25/2026 | [Achat d’habillement des agents y ayant droit de la commune ammelne](2026-12-24_25-2026_435102.md) | Commune rurale de AMMELNE | TIZNIT |
 
 ## Clôturés (119)
 
