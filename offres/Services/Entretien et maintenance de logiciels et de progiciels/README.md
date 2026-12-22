@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 10:00 | 37/CNESTEN/2026 | [Renouvellement d’une (01) année de la licence Veeam Backup & Replication Enterprise Plus (30 instances) pour le CNESTEN](2026-12-23_37-CNESTEN-2026_433306.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 12:00 | BC40/2026/ABHBC | [Mise à niveau technique et corrections du site web de l'ABHBC développé sous Drupal.](2026-12-23_BC40-2026-ABHBC_432655.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
+| 24/12/2026 12:00 | 27/2026 | [Entretien du logiciels d état civil = ASSIRAH = de la Commune Laaouama](2026-12-24_27-2026_434770.md) | Commune LAAOUAMA | TANGER-ASSILAH |
 
 ## Clôturés (15)
 

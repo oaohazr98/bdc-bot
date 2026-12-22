@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | 27/2026 | [Acquisition d’une camionnette pour collecte des ordures ménagers.](2026-12-22_27-2026_433225.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
-| 22/12/2026 10:00 | 33/2026 | [Acquisition d’un motocycle à trois roues (triporteur) destiné au service chargé de l’entretien de l’éclairage public.](2026-12-22_33-2026_433877.md) | Commune CHAHDA | SAFI |
-| 22/12/2026 11:00 | 24/2026 | [Acquisition d’une voiture de service pour la commune de BOUKHRAISS](2026-12-22_24-2026_432974.md) | commune BOUKHRISSE | KHOURIBGA |
 | 23/12/2026 09:00 | 019/2026 | [Fourniture de deux transpalettes manuels de manutention](2026-12-23_019-2026_433932.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 23/12/2026 10:00 | 15/2026 | [achat de matériel de transport, citerne et engins :](2026-12-23_15-2026_433926.md) | Collectivité territoriale de CHOUAFAA | KENITRA |
 | 23/12/2026 12:00 | 024/2026 | [L’acquisition des véhicules de service au profit de la commune Ourika](2026-12-23_024-2026_434009.md) | Commune OURIKA | AL HAOUZ |
@@ -18,12 +15,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 205/SA/2026 | [Acquisition de véhicule de service au titre de l'année 2026](2026-12-24_205-SA-2026_434434.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 24/12/2026 12:00 | 46/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-24_46-2026_434371.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 12:00 | 26-2026 | [ACQUISITION D’UN CAMION ÉQUIPÉ D’UNE BENNE HYDRAULIQUE](2026-12-24_26-2026_434585.md) | Commune rurale de MELAAB | ERRACHIDIA |
+| 25/12/2026 11:00 | 21/2026/BCSB | [Acquisition des Motocycles et de pick-up au profit de la Commune de Sidi Bennour.](2026-12-25_21-2026-BCSB_434834.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (54)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 11:00 | 24/2026 | [Acquisition d’une voiture de service pour la commune de BOUKHRAISS](2026-12-22_24-2026_432974.md) | commune BOUKHRISSE | KHOURIBGA |
+| 22/12/2026 10:00 | 27/2026 | [Acquisition d’une camionnette pour collecte des ordures ménagers.](2026-12-22_27-2026_433225.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
+| 22/12/2026 10:00 | 33/2026 | [Acquisition d’un motocycle à trois roues (triporteur) destiné au service chargé de l’entretien de l’éclairage public.](2026-12-22_33-2026_433877.md) | Commune CHAHDA | SAFI |
 | 21/12/2026 16:00 | 11/2026 | [Acquisition d’un (01) véhicule utilitaire au profit de l’Agence Urbaine de khénifra.](2026-12-21_11-2026_432729.md) | AGENCE URBAINE DE KHENIFRA | KHENIFRA |
 | 21/12/2026 15:00 | 42/2026 | [ACQUISITION D’UN VÉHICULE UTILITAIRE POUR LA COMMUNE D’ERRACHIDIA.](2026-12-21_42-2026_432623.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 21/12/2026 12:00 | 44/2026 | [ACQUISITION D UN MOTEUR DE TRACAGE ROUTIER](2026-12-21_44-2026_432608.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |

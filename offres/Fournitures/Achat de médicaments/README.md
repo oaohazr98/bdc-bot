@@ -6,16 +6,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 23/12/2026 12:00 | 30/LQIT/2026 | [Achats de matières et fournitures d'hygiène et de Santé du Lycée Qualifiant Ibn Taymia de Marrakech .](2026-12-23_30-LQIT-2026_433960.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 23/12/2026 12:00 | 03/2026 | [Acquisition de médicaments pour les établissements sanitaires relevant du district sanitaire de Sidi Bennour](2026-12-23_03-2026_434019.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:04 | 112/2026 | [Achat de médicaments.](2026-12-23_112-2026_434151.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 24/12/2026 10:00 | 62/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-24_62-2026_434298.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 24/12/2026 13:00 | 24/2026 | [Achat des médicaments pour District sanitaire Sidi Bernoussi](2026-12-24_24-2026_434819.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
-## Clôturés (85)
+## Clôturés (86)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 20/2026 | [Achat de médicaments au profit du centre Mohammadia pour la protection sociale](2026-12-22_20-2026_431707.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 21/12/2026 12:00 | 17/DSHH/2026/GST-CS | [FOURNITURE DE MEDICAMENTS A L HOPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-21_17-DSHH-2026-GST-CS_433727.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 21/12/2026 11:00 | BCHSR/66/2026 | [Achat de médicament.](2026-12-21_BCHSR-66-2026_431827.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 21/12/2026 10:00 | 109/2026 | [Achat des médicaments au profit de la polyclinique CNSS Kenitra](2026-12-21_109-2026_432155.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |

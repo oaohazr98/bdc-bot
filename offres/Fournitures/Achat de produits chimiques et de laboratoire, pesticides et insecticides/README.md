@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
-| 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
 | 22/12/2026 22:00 | 42/2026 | [Achat de produits de désinfection, de pesticides et d'insecticides.](2026-12-22_42-2026_429059.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 11:30 | Bis17/fsan/26BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-23_Bis17-fsan-26BF_433411.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 23/12/2026 12:00 | 05/2026 | [Achat de produits chimiques pour le service d’hygiène de milieu relevant du district sanitaire de Sidi Bennour.](2026-12-23_05-2026_434089.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
@@ -22,10 +20,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 49/2026/AREP-CS | [ACHAT DE FOURNITURES POUR TRAITEMENT RATICIDE ET INSECTIDE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PRE](2026-12-24_49-2026-AREP-CS_434505.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 | 24/12/2026 21:00 | 20/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-24_20-FNC-2026-FSAO_434481.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 
-## Clôturés (92)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
+| 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
 | 21/12/2026 14:00 | DSSK/21/2026 | [ACHAT DE REACTIFS DE LABORATOIRE POUR L’UMP DE BELKSIRI RELEVANT DE LA DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-21-2026_433645.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
 | 21/12/2026 12:30 | 44/2026 | [Achat de produits insecticides.](2026-12-21_44-2026_432373.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 21/12/2026 12:30 | 43/2026 | [Achat de produits d’hygiène.](2026-12-21_43-2026_432357.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |

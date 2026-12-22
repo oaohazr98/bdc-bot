@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | ENSA/BC0072/2026 | [ACHAT DE MINIBAR ET CAFETIERE AU PROFIT DE L’ECOLE NATIONALE DES SCIENCES APPLIQUEES DE KENITRA](2026-12-22_ENSA-BC0072-2026_433193.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES KENITRA | KENITRA |
-| 22/12/2026 09:00 | BC25/2026 | [ACHAT DE DRAPS POUR DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC25-2026_433803.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
-| 22/12/2026 09:30 | 29/2026 | [Achat de linge hospitalier (draps, couvertures, taies d’oreiller et housses de matelas) au profit du District Sanitaire ](2026-12-22_29-2026_433882.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 22/12/2026 11:30 | 26/DR-Marrakech/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Youssoufia-Errhamna-Kala](2026-12-22_26-DR-Marrakech-2026_433580.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
-| 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
-| 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
-| 22/12/2026 12:00 | 35/ESTE/2026 | [Achat d’articles de sport](2026-12-22_35-ESTE-2026_433875.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
 | 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
@@ -27,10 +19,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (179)
+## Clôturés (187)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
+| 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
+| 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
+| 22/12/2026 12:00 | 35/ESTE/2026 | [Achat d’articles de sport](2026-12-22_35-ESTE-2026_433875.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
+| 22/12/2026 11:30 | 26/DR-Marrakech/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Youssoufia-Errhamna-Kala](2026-12-22_26-DR-Marrakech-2026_433580.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
+| 22/12/2026 09:30 | 29/2026 | [Achat de linge hospitalier (draps, couvertures, taies d’oreiller et housses de matelas) au profit du District Sanitaire ](2026-12-22_29-2026_433882.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 22/12/2026 09:00 | ENSA/BC0072/2026 | [ACHAT DE MINIBAR ET CAFETIERE AU PROFIT DE L’ECOLE NATIONALE DES SCIENCES APPLIQUEES DE KENITRA](2026-12-22_ENSA-BC0072-2026_433193.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES KENITRA | KENITRA |
+| 22/12/2026 09:00 | BC25/2026 | [ACHAT DE DRAPS POUR DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC25-2026_433803.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 21/12/2026 18:00 | 47/BC/2026 | [Achat de Matériel de cuisine au profit du Centre de la deuxième chance (ENF) Relevant de de la direction provinciale de ](2026-12-21_47-BC-2026_433842.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 21/12/2026 15:00 | 38/2026/OFPPT/DRBK | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de l’ISTHT Bén](2026-12-21_38-2026-OFPPT-DRBK_432455.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 21/12/2026 15:00 | OFP/DAL/DAL/SAE/N378/2026 | [l’acquisition de petits outillages de cuisine et restaurant destinés à l’internat de la Cité des Métiers et des Compéten](2026-12-21_OFP-DAL-DAL-SAE-N378-2026_433194.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | GUELMIM |
@@ -123,11 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 73/2026 | [Acquisition du matériel et des équipements de cuisine au profit des établissements de la deuxième chance relevant de la ](2026-12-14_73-2026_428073.md) | Direction Provinciale du MEN FES | FES |
 | 14/12/2026 16:00 | 06/2026/INDH | [Equipement d'atelier de cuisine du centre UNFM Ouislane Préfecture de Meknès](2026-12-14_06-2026-INDH_428749.md) | GOUVERNEUR DE LA PREFECTURE DE MEKNES | MEKNES |
 | 14/12/2026 14:00 | 28/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation BERKANE.](2026-12-14_28-2026_427974.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
-| 14/12/2026 14:00 | BC55DPE/2026 | [ACHAT DES MACHINES A LAVER DESTINES A DE DELEGATION DE LA SANTE ET DE PROTECTION SOCIALE ERRACHIDIA.](2026-12-14_BC55DPE-2026_428897.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
-| 14/12/2026 14:00 | 40/2026 | [Achat des lits au profit du centre hospitalier provincial Hassan II de Khouribga.](2026-12-14_40-2026_429336.md) | DIRECTEUR CENTRE HOSPITALIER PROVINCIAL DE KHOURIBGA | KHOURIBGA |
-| 14/12/2026 13:00 | 36/2026 | [Achat de matériel de cuisine](2026-12-14_36-2026_427590.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 14/12/2026 13:00 | 236/26 | [Achat de micro onde pour personnel de garde du CHP de jerada](2026-12-14_236-26_428319.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 14/12/2026 13:00 | 37/2026/CHPESS | [l’Achat de Matériel de buanderie pour le Centre Hospitalier Provincial d'Essaouira](2026-12-14_37-2026-CHPESS_429161.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 14/12/2026 12:30 | 73/2026/BG | [ACHAT D'ARTICLES D'ELECTROMENAGER.](2026-12-14_73-2026-BG_429316.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS AL FIDA MERS SULTAN | CASABLANCA |
-| 14/12/2026 12:00 | 42/ESEFO/2026 | [ACHAT DE CAFETIERE POUR LES BESOINS DE L'ECOLE (SALLES DE RÉUNION - BUREAU DU DIRECTEUR & DIRECTEUR ADJOINT)](2026-12-14_42-ESEFO-2026_425646.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
-| 14/12/2026 12:00 | 91/2026/PSSAGADIR | [Achat de couverture pour le milieu hospitalier au profit de la polyclinique CNSS Agadir.](2026-12-14_91-2026-PSSAGADIR_428138.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |

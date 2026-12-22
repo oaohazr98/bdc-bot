@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 77/2026 | [Achat de papeterie au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_77-2026_433460.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 23/12/2026 12:05 | 23/SBC/2026 | [Achat des imprimés au profit de la commune de Taza.](2026-12-23_23-SBC-2026_434041.md) | Commune urbaine de TAZA | TAZA |
 | 23/12/2026 13:00 | 46/2026/OUEZZANE | [Achat de fourniture de bureau.](2026-12-23_46-2026-OUEZZANE_434193.md) | Commune urbaine de OUEZZANE | OUEZZANE |
 | 23/12/2026 14:00 | 95/2026 | [L'achat des imprimées](2026-12-23_95-2026_434216.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
@@ -19,11 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | HER/33/2026 | [ACHAT DES IMPRIMES TECHNIQUES](2026-12-24_HER-33-2026_434168.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 24/12/2026 11:00 | HMAS/8/2026 | [achat des imprimés](2026-12-24_HMAS-8-2026_433313.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 24/12/2026 13:00 | 08/12/FNC/2026 | [Travaux d’impression pour divers évènements organisé par la Faculté de Médecine et de Pharmacie de Laâyoune](2026-12-24_08-12-FNC-2026_434813.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 
-## Clôturés (77)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 22/12/2026 09:00 | 77/2026 | [Achat de papeterie au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_77-2026_433460.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |
 | 21/12/2026 12:00 | 23/2026 | [achat d' imprimes EX 2026](2026-12-21_23-2026_432276.md) | Commune OULAD ZARRAD | MAROC, EL KELAA DES SRAGHNA |
 | 21/12/2026 12:00 | 79/2026 | [Achat des fournitures et impressions](2026-12-21_79-2026_432691.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |

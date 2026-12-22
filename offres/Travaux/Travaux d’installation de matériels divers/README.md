@@ -2,27 +2,29 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 76/2026 | [Travaux d’installation des climatiseurs au profit de la faculté de médecine et de pharmacie de Béni Mellal.](2026-12-22_76-2026_433445.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
-| 22/12/2026 10:00 | 25/2026 | [Fourniture et installation matériel de pompage](2026-12-22_25-2026_432916.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
-| 22/12/2026 10:00 | 30/2026-GST/FM | [Travaux d’installation de matériels divers.](2026-12-22_30-2026-GST-FM_433480.md) | GROUPEMENT SANITAIRE TERRITORIAL FES - MEKNES | FES |
-| 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
-| 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
 | 23/12/2026 11:30 | 100/2026/CRRAR | [Travaux de réfection, fourniture et installation d’un système d’irrigation goutte-à-goutte au niveau de deux serres agri](2026-12-23_100-2026-CRRAR_433927.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 | 23/12/2026 16:00 | 110/FSTE-2026 | [Installation de deux (2) réseaux frigorifiques en tubes cuivre comprenant chacun une unité extérieure et 8 Unités intéri](2026-12-23_110-FSTE-2026_433867.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 10:00 | 112/FSSM/2026 | [Travaux d'installation avec fourniture d' Électrovannes au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-24_112-FSSM-2026_434283.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 24/12/2026 10:00 | 20BI/2026/FSO | [Fourniture et pose de climatiseurs pour la Faculté des Sciences d’Oujda](2026-12-24_20BI-2026-FSO_434554.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 24/12/2026 10:00 | 164/2026/FSO | [Réparation d’un moteur de l’extracteur d’hotte pour la Faculté des Sciences d’Oujda](2026-12-24_164-2026-FSO_434534.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 22/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-24_22-12-fnc-2026_434672.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 12:00 | 28/2026 | [Fourniture et pose d’une potence décorative pour feux de signalisation tricolores, en remplacement de la potence endomma](2026-12-24_28-2026_434655.md) | Commune rurale de MIDAR | DRIOUCH |
 | 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
 
-## Clôturés (137)
+## Clôturés (143)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
+| 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
+| 22/12/2026 10:00 | 25/2026 | [Fourniture et installation matériel de pompage](2026-12-22_25-2026_432916.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
+| 22/12/2026 10:00 | 30/2026-GST/FM | [Travaux d’installation de matériels divers.](2026-12-22_30-2026-GST-FM_433480.md) | GROUPEMENT SANITAIRE TERRITORIAL FES - MEKNES | FES |
+| 22/12/2026 09:00 | 76/2026 | [Travaux d’installation des climatiseurs au profit de la faculté de médecine et de pharmacie de Béni Mellal.](2026-12-22_76-2026_433445.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 21/12/2026 14:00 | 23/2026 | [POSE DE PETIT MATÉRIEL DE SIGNALISATION ET DE POTEAUX DE FEUX TRICOLORES.](2026-12-21_23-2026_433341.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 21/12/2026 14:00 | 38/2026/DRANEF-CS | [Travaux de fourniture et d’installations de Ventilo-Convecteurs Type Plafonnier Gainable pour l’aménagement du système i](2026-12-21_38-2026-DRANEF-CS_433464.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA |
@@ -117,9 +119,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 45-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et remise en service des centrales de production d'oxygène](2026-12-14_45-2026_427430.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 10:00 | 44-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et Remise en service des centrales de production d’oxygène](2026-12-14_44-2026_427310.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 10:00 | 38/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-14_38-2026-SRERRACHIDIA-SAR-SI_428398.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
-| 14/12/2026 10:00 | 59/2026 | [TRAVAUX D’INSTALLATION DE DEUX CLIMATISEURS POUR LE SERVICE DU TRANSPORT ROUTIER RELEVANT DE LA DPETL D’EL KELAA DES SRA](2026-12-14_59-2026_427955.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
-| 14/12/2026 10:00 | 39/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU A LA S](2026-12-14_39-2026-SRERRACHIDIA-SAR-SI_427510.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
-| 14/12/2026 10:00 | BC/32/2026 | [:Fourniture, installation et mise en service d'une armoire de protection et de commande pour la STEP du centre Alnif – P](2026-12-14_BC-32-2026_429086.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'ERRACHIDIA | TINGHIR |
-| 14/12/2026 10:00 | 27/CTB/2026 | [Fourniture et Pose des Caméras de Surveillance au Profit de la Commune Bouhouda,Province De Taounate.](2026-12-14_27-CTB-2026_428573.md) | Commune rurale de BOUHOUDA | MAROC, TAOUNATE |
-| 14/12/2026 10:00 | 40/2026/ESEFBM | [Travaux d’installation des fontaines pour L’ESEF-BM](2026-12-14_40-2026-ESEFBM_424824.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
-| 14/12/2026 09:00 | 37/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-14_37-2026_428606.md) | Commune rurale de BNI SAID | TETOUAN |

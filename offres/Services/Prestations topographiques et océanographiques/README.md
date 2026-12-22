@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 22/12/2026 14:00 | 33/2026 | [Suivi Topographique des travaux de construction et d'aménagement des pistes aux douars Lekrima,Ouled Ahmed Sahal,Koudia,](2026-12-22_33-2026_433643.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 22/12/2026 15:00 | 44/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE](2026-12-22_44-2026_432878.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 22/12/2026 15:30 | 36/2026 | [Études parcellaires et relevés topographiques au douar Laâyoune](2026-12-22_36-2026_433658.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 23/12/2026 11:00 | 32-INV-2026 | [« ETUDE DU PLAN D’OCCUPATION DES SOLS (POS) DU CENTRE D’ARBAA AIT BOUTAYEB, ÉVALUATION DES RÉALISATIONS DE L’ANCIEN PDAR](2026-12-23_32-INV-2026_432130.md) | AGENCE URBAINE D'AGADIR | CHTOUKA-AIT BAHA |
@@ -18,11 +16,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 43/2026/CBD | [Étude technique relative à l’installation des candélabres et du réseau de câblage électrique pour l’éclairage public au ](2026-12-23_43-2026-CBD_434329.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
 | 23/12/2026 15:30 | 31/2026 | [Élaboration d’un levé topographique et un plan parcellaire d’assiette foncière qui abrite une STEP à la commune de ‎Kaf ](2026-12-23_31-2026_434400.md) | Commune rurale de KAF EL GHAR | TAZA |
 | 24/12/2026 12:00 | 47/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE À LA COMMUNE D’ERRACHIDIA](2026-12-24_47-2026_434392.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
+| 24/12/2026 13:00 | 49/CA/2026 | [Etude topographique détaillé et précise sur une longueur d’environ 29 km correspondant à l’emprise des pistes à la commu](2026-12-24_49-CA-2026_434815.md) | Commune rurale de AMERZGANE | OUARZAZATE |
 
-## Clôturés (55)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 33/2026 | [Suivi Topographique des travaux de construction et d'aménagement des pistes aux douars Lekrima,Ouled Ahmed Sahal,Koudia,](2026-12-22_33-2026_433643.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
+| 22/12/2026 11:00 | 32/2026-BC-AUAH | [Elaboration d’une charte architecturale, urbanistique et paysagère dématérialisée du centre émergent d’Issaguen (provinc](2026-12-22_32-2026-BC-AUAH_432684.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 21/12/2026 13:00 | 19/DR-MARRAKECH/2026 | [Réalisation des études topographiques relatives à l’établissement des dossiers techniques cadastraux, de morcellement et](2026-12-21_19-DR-MARRAKECH-2026_433457.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | YOUSSOUFIA |
 | 21/12/2026 10:00 | 21/2026 | [ETABLISSEMENT D’UN DOSSIER TECHNIQUE DE MORCELLEMENT D’UNE PARCELLE DE 1.5HA ENVIRON DE LA REQUISITION N°52467/J A LA CO](2026-12-21_21-2026_431331.md) | Commune AYIR | SAFI |
 | 21/12/2026 10:00 | 43/2026 | [Etudes topographiques de 03 (trois) établissements (Satellite El Kwassma, Satellite Bir Lmakhzen, Satellite El Mgharate ](2026-12-21_43-2026_432150.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |

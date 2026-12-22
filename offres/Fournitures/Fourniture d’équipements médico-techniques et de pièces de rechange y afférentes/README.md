@@ -2,24 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
-| 22/12/2026 14:00 | 204/AE/2026 | [Acquisition de l' Extension du secours électrique à l'ensemble du nouveau bâtiment](2026-12-22_204-AE-2026_433151.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 23/12/2026 16:15 | 09/2026 | [Achat de Paravent Médical modulaire mobile pour les centres de santé, HP Sidi Bennour et HP Zemamra relevant de la Distr](2026-12-23_09-2026_434337.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 24/12/2026 10:00 | 96/2026 | [L'achat de petit matériel de lutte antivectorielle](2026-12-24_96-2026_434479.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 24/12/2026 12:00 | 124/2026/CHM6M | [Acquisition de containers de stérilisation sans consommables au profit du bloc opératoire pédiatrique de l'Hôpital Mère ](2026-12-24_124-2026-CHM6M_434366.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | 126/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-24_126-2026-CHM6M_434394.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | 125/2026/CHM6M | [Achat de pièces de rechange de matériel médico-technique pour les besoins de l'Hôpital Ibn Tofail, relevant du Centre Ho](2026-12-24_125-2026-CHM6M_434385.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 24/12/2026 12:00 | BCHMS/51/2026 | [ACHAT D'UN APPAREIL DE REEDUCATION PERINEALE](2026-12-24_BCHMS-51-2026_434729.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 
-## Clôturés (76)
+## Clôturés (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 204/AE/2026 | [Acquisition de l' Extension du secours électrique à l'ensemble du nouveau bâtiment](2026-12-22_204-AE-2026_433151.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 21/12/2026 15:00 | 08/2026 | [Achat de matériels medico-hospitalier pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_08-2026_433086.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 15:00 | 07/2026 | [Achat de materiels medico-technique pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_07-2026_433078.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 12:00 | 202/AE/2026 | [Acquisition d'une pompe péristaltique](2026-12-21_202-AE-2026_433131.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |

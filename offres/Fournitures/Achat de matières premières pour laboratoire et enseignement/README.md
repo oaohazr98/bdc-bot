@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | AVBC79/ENSC/2026 | [Achat des Produits chimiques](2026-12-22_AVBC79-ENSC-2026_433284.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
-| 22/12/2026 10:00 | 13/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de chimie organique, bioorganique et environnement de la Faculté de](2026-12-22_13-12-PUCD-2026_433662.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 22/12/2026 10:30 | OFPPT/DRBK/CFP-BM2/13/2026 | [Achat des matières d’œuvres et petits outillages pour les filières : Assistante Dentaire et Analyse Médical pour l’Insti](2026-12-22_OFPPT-DRBK-CFP-BM2-13-2026_433637.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
-| 22/12/2026 11:00 | 053/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_053-2026_433595.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 22/12/2026 11:00 | 052/2026 | [Achat de matières premières pour laboratoire dans le cadre du projet BRAINS.](2026-12-22_052-2026_433586.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 22/12/2026 12:00 | 51/2026 | [Achat de matières d’œuvre et de matières premières pour laboratoire et enseignement.](2026-12-22_51-2026_432973.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
-| 22/12/2026 12:00 | 054/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_054-2026_433675.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 22/12/2026 12:00 | 29-INV-2026 | [Achat de matières premières et de fournitures d’enseignement destinées aux travaux pratiques des étudiants de l'IPSM de ](2026-12-22_29-INV-2026_433818.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 23/12/2026 12:30 | 11/1/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-23_11-1-FNC-2026_434174.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
@@ -27,11 +19,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 91/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_91-FSR-2026_434331.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 24/12/2026 11:00 | 89/FSR/2026 | [Achat de matières premières dans le cadre du projet prima valonstones pour les besoins de la Faculté des Sciences 4 Aven](2026-12-24_89-FSR-2026_433506.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 24/12/2026 11:00 | 19/12/PUCD/2026 | [Achat de matière première au profit du laboratoire EBVRV/AP de la Faculté des Sciences d’El Jadida dans le cadre du proj](2026-12-24_19-12-PUCD-2026_434578.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 24/12/2026 12:00 | 21/12/fnc/2026 | [Achet de matière première et consommable pour le compte de L'ENSAA 2026](2026-12-24_21-12-fnc-2026_434666.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (44)
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 51/2026 | [Achat de matières d’œuvre et de matières premières pour laboratoire et enseignement.](2026-12-22_51-2026_432973.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 22/12/2026 12:00 | 054/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_054-2026_433675.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 22/12/2026 12:00 | 29-INV-2026 | [Achat de matières premières et de fournitures d’enseignement destinées aux travaux pratiques des étudiants de l'IPSM de ](2026-12-22_29-INV-2026_433818.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
+| 22/12/2026 11:00 | 053/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_053-2026_433595.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 22/12/2026 11:00 | 052/2026 | [Achat de matières premières pour laboratoire dans le cadre du projet BRAINS.](2026-12-22_052-2026_433586.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 22/12/2026 10:30 | OFPPT/DRBK/CFP-BM2/13/2026 | [Achat des matières d’œuvres et petits outillages pour les filières : Assistante Dentaire et Analyse Médical pour l’Insti](2026-12-22_OFPPT-DRBK-CFP-BM2-13-2026_433637.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
+| 22/12/2026 10:00 | AVBC79/ENSC/2026 | [Achat des Produits chimiques](2026-12-22_AVBC79-ENSC-2026_433284.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 22/12/2026 10:00 | 13/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de chimie organique, bioorganique et environnement de la Faculté de](2026-12-22_13-12-PUCD-2026_433662.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 21/12/2026 12:00 | 107/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-21_107-FSTE-2026_433232.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 21/12/2026 12:00 | 19/12/fnc/2026 | [achat de matière première et consommable pour le compte de l’ENSAA 2026.](2026-12-21_19-12-fnc-2026_433102.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 11:00 | 11/12/PUCD/2026 | [Achat de matières premières au profit du laboratoire de l’Eau et de l’Environnement de la Faculté des Sciences d’El Jadi](2026-12-21_11-12-PUCD-2026_432437.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |

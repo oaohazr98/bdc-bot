@@ -6,14 +6,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 14:00 | 39/2026/DRANEF-DT | [La fourniture de ruches au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Tafilalet](2026-12-22_39-2026-DRANEF-DT_433521.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 24/12/2026 12:00 | 122/2026 | [Acquisition de tètes de bétail au profit de la coopérative - AL AMJAD AL FILAHIA- Province de Nador.](2026-12-24_122-2026_434623.md) | GOUVERNEUR DE NADOR | NADOR |
 | 24/12/2026 12:00 | 121/2026 | [Acquisition de tètes de bétail au profit de la coopérative -ANAJAA EL FILAHIA- Province de Nador.](2026-12-24_121-2026_434622.md) | GOUVERNEUR DE NADOR | NADOR |
+| 24/12/2026 12:00 | 120/2026 | [Acquisition de tètes de bétail au profit de la coopérative - JIL SABRA AL MOOTAJADID – Province de Nador.](2026-12-24_120-2026_434619.md) | GOUVERNEUR DE NADOR | NADOR |
 
-## Clôturés (6)
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 39/2026/DRANEF-DT | [La fourniture de ruches au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Tafilalet](2026-12-22_39-2026-DRANEF-DT_433521.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 16/12/2026 14:00 | 33/2026/DRANEF-DT | [La fourniture de ruches au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Tafilalet.](2026-12-16_33-2026-DRANEF-DT_430070.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 15/12/2026 10:00 | BC30/2026 | [Achat et livraison de reproducteurs caprins au profit des éleveurs relevant de la zone d’action de la Province de Chefch](2026-12-15_BC30-2026_428733.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN | MAROC, CHEFCHAOUEN |
 | 14/12/2026 12:00 | TEST/TEST2 | ❌ [TEST NE PAS REPONDRE](2026-12-14_TEST-TEST2_401888.md) | TESTPDCP | BENI MELLAL |

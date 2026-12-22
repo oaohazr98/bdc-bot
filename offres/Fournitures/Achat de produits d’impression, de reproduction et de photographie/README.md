@@ -2,23 +2,24 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 11:30 | 11/2026 | [Achat l’achat des produits d’impression pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_11-2026_433545.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
-| 22/12/2026 12:30 | 11/2026 | [PUBLICITÉ DES ACTIVITÉS DE L'ARRONDISSEMENT AL FIDA](2026-12-22_11-2026_433737.md) | Arrondissement de AL-FIDA | CASABLANCA |
-| 22/12/2026 14:00 | 36/BC/2026 | [ACHAT DE PRODUITS D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-22_36-BC-2026_433572.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 22/12/2026 16:00 | 44/DR11/2026 | ❌ [Conception et impression des articles et des affiches publicitaires au profit de la Direction Régionale de l’ONSSA, régi](2026-12-22_44-DR11-2026_433287.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 22/12/2026 16:00 | 45/DR11/2026 | [prestations de frais d'impression d'article de papeterie pour le compte de la direction régionale de l’ONSSA, région de ](2026-12-22_45-DR11-2026_433481.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 23/12/2026 12:00 | 93/2026 | [Acquisition de consommables et kits de nettoyage pour imprimantes de cartes HITI CS-200E et ZEBRA ZC300 au profit de la ](2026-12-23_93-2026_434032.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 23/12/2026 14:10 | 04-2026 | [Achat Produit D’impression : Ruban HITI](2026-12-23_04-2026_434319.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 24/12/2026 10:00 | 35-FONCT-2026 | [Achat Fournitures de produits d'impression de reproduction et de photographie](2026-12-24_35-FONCT-2026_434422.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 12:00 | 487/ENA/2026 | [Achat de produits d'impression pour l'ENA de Meknès (projet Aster)](2026-12-24_487-ENA-2026_434669.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 
-## Clôturés (62)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 36/BC/2026 | [ACHAT DE PRODUITS D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-22_36-BC-2026_433572.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 22/12/2026 12:30 | 11/2026 | [PUBLICITÉ DES ACTIVITÉS DE L'ARRONDISSEMENT AL FIDA](2026-12-22_11-2026_433737.md) | Arrondissement de AL-FIDA | CASABLANCA |
+| 22/12/2026 11:30 | 11/2026 | [Achat l’achat des produits d’impression pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_11-2026_433545.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 21/12/2026 14:00 | 93/2026/CRRAR | [Fourniture de bureau produits d’impression papeterie et imprimés pour le Centre Régional De La Recherche Agronomique De ](2026-12-21_93-2026-CRRAR_432566.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 21/12/2026 13:00 | 50/2026 | [Acquisition de toners et de consommables d’impression au profit de la Direction provinciale de Fahs-Anjra, relevant de l](2026-12-21_50-2026_433235.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 21/12/2026 12:00 | 106/FSTE-2026 | [Acquisition de consommables informatiques, destinés au service de tirage de la Faculté des Sciences et Techniques d’Erra](2026-12-21_106-FSTE-2026_432642.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |

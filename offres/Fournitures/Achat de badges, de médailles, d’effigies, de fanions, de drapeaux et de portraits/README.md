@@ -6,20 +6,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 70/2026 | [Achat de drapeaux au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_70-2026_433355.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 10:00 | AVBC81/ENSC/2026 | [ACHAT DES PRIX](2026-12-22_AVBC81-ENSC-2026_433614.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 23/12/2026 11:00 | 10/2026 | [Achat de petit matériel fongible de décoration et de pavoisement.](2026-12-23_10-2026_433859.md) | Commune rurale de TALSINT | FIGUIG |
 | 23/12/2026 12:00 | 66/BA/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-23_66-BA-2026_433968.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
 | 23/12/2026 13:00 | 40/2026/cm | [Achat d'objet d'art et cadeaux](2026-12-23_40-2026-cm_431356.md) | Commune urbaine de MEHDYA | KENITRA |
 | 23/12/2026 14:00 | 41/2026 | [Fourniture de badges personnalisés avec supports pour pointeuse biométrique ZKTeco K40 ou équivalent.](2026-12-23_41-2026_433966.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
 | 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:30 | 41/2026 | [ACHAT DES CADEAUX REMIS EN PRIX A L’OCCASION DU TOURNOI DE FOOTBALL DU MOI DE RAMADAN POUR LE COMPTE DES TERRAINS DE PRO](2026-12-23_41-2026_434235.md) | Commune urbaine de BERKANE | BERKANE |
+| 24/12/2026 12:00 | 33/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-24_33-12-FOC-26_434650.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 24/12/2026 16:30 | 62/2026/SAD/GSTTTA | [Achat Des Drapeaux et Cadre contenant le Portrait Officiel de Sa Majesté le Roi Mohammed VI pour les besoins du Groupeme](2026-12-24_62-2026-SAD-GSTTTA_434544.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 25/12/2026 10:00 | 152/2026 | [Tampon encreur 110 × 70 mm, encre noire](2026-12-25_152-2026_434703.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 
-## Clôturés (93)
+## Clôturés (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 10:00 | AVBC81/ENSC/2026 | [ACHAT DES PRIX](2026-12-22_AVBC81-ENSC-2026_433614.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 22/12/2026 09:00 | 70/2026 | [Achat de drapeaux au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_70-2026_433355.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 21/12/2026 12:30 | 95-BC-ENSA-2026 | [achat des drapeaux marocains au profit de l’ENSA de Berrechid](2026-12-21_95-BC-ENSA-2026_432786.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 21/12/2026 12:00 | 14/26 | [Achat de drapeaux marocains de bureau ;](2026-12-21_14-26_431817.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION RABAT-SALE-KENITRA | MAROC, RABAT |
 | 21/12/2026 12:00 | 14/2026/CM | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-21_14-2026-CM_431998.md) | COMMUNE M'HAYA | MEKNES |

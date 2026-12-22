@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 12:00 | 037/ACHAT/ONDA/DKH/2026 | [Fourniture des bornes délimitation avec chaîne de sécurité pour les besoins des opérations aéroportuaire à l’aéroport de](2026-12-25_037-ACHAT-ONDA-DKH-2026_434799.md) | ONDA - AEROPORT DAKHLA | MAROC, DAKHLA |
 
 ## Clôturés (2)
 

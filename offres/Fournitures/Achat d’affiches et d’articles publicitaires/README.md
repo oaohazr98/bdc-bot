@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 23/12/2026 15:00 | 19/2026 | [fourniture et pose des plaques de signalisation verticales à Ia Commune Haddada](2026-12-23_19-2026_434310.md) | Collectivité territoriale de HADDADA | KENITRA |
+| 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
+
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 22/12/2026 11:00 | 31/2026 | [Conception, Fourniture et pose d’enseigne lumineuse extérieur en Alucobond, Panneaux publicitaires Forex et Plexiglas, e](2026-12-22_31-2026_433050.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
-| 23/12/2026 15:00 | 19/2026 | [fourniture et pose des plaques de signalisation verticales à Ia Commune Haddada](2026-12-23_19-2026_434310.md) | Collectivité territoriale de HADDADA | KENITRA |
-| 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
-
-## Clôturés (14)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 21/12/2026 15:00 | 013/2026 | [Fourniture et pose de plaques signalétiques pour bureaux au profit de la Faculté des Sciences Appliquées de Safi](2026-12-21_013-2026_433288.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 21/12/2026 10:00 | 57/2026/EACCE | [Fourniture, pose et habillage d’un totem](2026-12-21_57-2026-EACCE_431071.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 19/12/2026 23:00 | 33/2026 | [Pose d'un panneau publicitaire y/c compris fourniture a isk commune tiqqi](2026-12-19_33-2026_400429.md) | Commune de TIQQI | AGADIR IDA OU TANANE |

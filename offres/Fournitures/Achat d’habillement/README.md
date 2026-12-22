@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 28/2026 | [Achat de blouses blanches médicales au profit du District Sanitaire Casa-Anfa.](2026-12-22_28-2026_433863.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 22/12/2026 11:00 | 12/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-22_12-2026_433517.md) | Commune de AMERSID | MIDELT |
 | 23/12/2026 10:00 | consultation116/2026 | [ACHAT DE VETEMENTS DE SPORTS](2026-12-23_consultation116-2026_433777.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 23/12/2026 10:00 | 23/2026 | [ACHAT D’HABILLEMENT.](2026-12-23_23-2026_433918.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 23/12/2026 12:00 | 13/2026 | [ACHAT D’HABILLEMENT](2026-12-23_13-2026_434057.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES LA PRESERVATION DE L'HYGIENE OUEZZANE | MAROC, OUEZZANE |
@@ -15,10 +13,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 94/2026 | [L'achat de vêtements et d'équipements d'habillement pour la lutte antivectorielle](2026-12-23_94-2026_434037.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 24/12/2026 11:00 | 14/2026 | [HABILLEMENT DES AGENTS DROIT](2026-12-24_14-2026_434080.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
 
-## Clôturés (117)
+## Clôturés (119)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 11:00 | 12/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-22_12-2026_433517.md) | Commune de AMERSID | MIDELT |
+| 22/12/2026 09:00 | 28/2026 | [Achat de blouses blanches médicales au profit du District Sanitaire Casa-Anfa.](2026-12-22_28-2026_433863.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 21/12/2026 13:00 | 69/ONSSA/DR-RSK/2026 | [Acquisition de vêtements de travail, d’hygiène et de protection au profit du personnel des services de la Direction Régi](2026-12-21_69-ONSSA-DR-RSK-2026_433638.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 21/12/2026 12:00 | 19/2026 | [Achat d’habillement pour le compte des Archives du Maroc](2026-12-21_19-2026_432225.md) | ARCHIVES DU MAROC | RABAT |
 | 21/12/2026 12:00 | 25/BC/2026 | [Achat de vêtements professionnels destinés aux femmes de ménage et aux agents de sécurité relevant de la Province d’Al-H](2026-12-21_25-BC-2026_432908.md) | Province de AL HOCEIMA | AL HOCEIMA |
@@ -117,5 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:10 | 03-2026 | [Achat de vêtement de travail pour le personnel du du Service de Gestion des Chantiers](2026-12-11_03-2026_426438.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 11/12/2026 16:00 | 50/2026/BC/AMSSNuR | [Achat d'habillement de travail au profit de l'AMSSNuR](2026-12-11_50-2026-BC-AMSSNuR_426415.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 11/12/2026 16:00 | 05/PN/2026 | [ACHAT D'HABILLEMENT POUR LES OUVRIERS DES CHANTIERS DE LA DELEGATION DE LA PROMOTION NATIONALE DE LA PREFECTURE OUJDA AN](2026-12-11_05-PN-2026_426212.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
-| 11/12/2026 15:30 | 25/2026 | [Fourniture des articles d’habillement pour personnels de la DPEE de Mohammedia.](2026-12-11_25-2026_426281.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MOHAMMADIA | MAROC, MOHAMMADIA |
-| 11/12/2026 15:00 | 06/PN/2026 | [ACHAT D'HABILLEMENT POUR LES OUVRIERS DES CHANTIERS DE LA DELEGATION DE LA PROMOTION NATIONALE DE LA PREFECTURE OUJDA AN](2026-12-11_06-PN-2026_426243.md) | WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |

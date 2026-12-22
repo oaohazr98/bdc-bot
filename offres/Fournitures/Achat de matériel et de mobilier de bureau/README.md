@@ -2,35 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 68/2026 | [Achat d'un destructeur de documents au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_68-2026_433260.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 09:00 | 67/2026 | [Achat de Mobilier de Bureau au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_67-2026_433253.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 09:00 | 65/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_65-2026_433236.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 09:00 | 34/2026 | [ACHAT DE MATERIEL DE BUREAU AU PROFIT DU CONSEIL DE LA PREFECTURE DE TANGER ASILAH.](2026-12-22_34-2026_433222.md) | PREFECTURE de TANGER-ASILAH | TANGER-ASSILAH |
-| 22/12/2026 09:00 | 74/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_74-2026_433423.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 09:00 | 73/2026 | ❌ [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_73-2026_433409.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 09:00 | 36/2026/Y | [ACHAT DE DUPLICATEUR NUMÉRIQUE PROFESSIONNEL POUR EQUIPER LE CENTRE PROVINCIAL DES EXAMENS RELEVANT DE LA DIRECTION PROV](2026-12-22_36-2026-Y_433872.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
-| 22/12/2026 10:00 | 56/2026 | [Installation et mise en service des climatiseurs au profit de la Chambre de Commerce d’Industrie et des Services Souss M](2026-12-22_56-2026_432529.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 22/12/2026 10:00 | 157/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_157-2026-FSO_433112.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 22/12/2026 10:00 | 34/12/FNC/2026 | [Achat de Matériel et Mobilier de Bureau pour la Faculté des Sciences d'El Jadida.](2026-12-22_34-12-FNC-2026_432433.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 22/12/2026 10:00 | 75/2026/EDST | [Achat et installation de mobilier de bureau destiné aux différents établissements de santé Relevant de District Sanitair](2026-12-22_75-2026-EDST_433546.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 22/12/2026 10:00 | 160/2026/FSO | [Achat de matériel de bureau pour les laboratoires de la Faculté des Sciences d’Oujda](2026-12-22_160-2026-FSO_433576.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 22/12/2026 10:00 | 159/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_159-2026-FSO_433571.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 22/12/2026 10:00 | 158/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_158-2026-FSO_433563.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 22/12/2026 12:00 | 26/2026CNSSDRANFA | [Acquisition de repose-pieds ergonomiques, au profit de la Direction Régionale CNSS ANFA et les agences qui lui sont ratt](2026-12-22_26-2026CNSSDRANFA_432116.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
-| 22/12/2026 12:00 | 121/2026/CHM6M | [Acquisition de compteuses de billets de banque pour les besoins de l’hôpital Arrazi relevant du Centre Hospitalier Unive](2026-12-22_121-2026-CHM6M_432308.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
-| 22/12/2026 12:00 | 22/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-22_22-2026_432838.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
-| 22/12/2026 12:00 | 03/GCT-CS/2026 | [Achat de mobilier de bureau](2026-12-22_03-GCT-CS-2026_432068.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
-| 22/12/2026 12:00 | 82/FSR/2026 | [Achat de matériel et mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_82-FSR-2026_433454.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 22/12/2026 12:00 | 25/ENCGM/2026 | [Achat de coffres-forts et d'armoires à clés pour l'ENCG de Marrakech](2026-12-22_25-ENCGM-2026_433419.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
-| 22/12/2026 12:00 | 59/26 | [achat de matériels et de mobilier de bureau](2026-12-22_59-26_433680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 22/12/2026 12:00 | 58/26 | [achat de matériels et de mobiliers de bureaux](2026-12-22_58-26_433676.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 22/12/2026 13:30 | 19/DR-ERRACHIDIA/2026 | [l’Acquisition de Mobilier de Bureau destiné à la Direction Régionale de l’Entraide Nationale Draa-Tafilalet et La Direct](2026-12-22_19-DR-ERRACHIDIA-2026_433012.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA, OUARZAZATE |
-| 22/12/2026 14:00 | 54/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_54-2026_431362.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 14:00 | 20/DR-ERRACHIDIA/2026 | [L’acquisition du Mobilier de Bureau destiné au Centre D’Education et de Formation Tissagdelt , relevant de la Direction ](2026-12-22_20-DR-ERRACHIDIA-2026_433041.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 22/12/2026 15:00 | 81/2026/SAD/GSTTA | [L'Achat Mobilier de Bureau pour les besoins de l’Hôpital Universitaire Ahmed Bin Zayed Al Nahyan d’Oncologie relevant du](2026-12-22_81-2026-SAD-GSTTA_432502.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 22/12/2026 15:00 | 22/DR-DAKHLA/2026 | [Acquisition de matériel de bureau destiné à la direction régionale de l’entraide nationale de la région de DAKHLA OUED E](2026-12-22_22-DR-DAKHLA-2026_433248.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | DAKHLA |
 | 22/12/2026 16:00 | 253/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-22_253-2026_433904.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -82,16 +57,53 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 43/2026 | [Achat de matériel de bureau au profit du centre de la formation continue de l’Académie Régionale d’Education et de Forma](2026-12-24_43-2026_434513.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
 | 24/12/2026 12:00 | 63/2026 | [Achat de mobilier de bureau pour le compte de la Maison de l’Artisan.](2026-12-24_63-2026_434512.md) | MAISON DE L’ARTISAN | RABAT |
 | 24/12/2026 12:00 | 42/2026 | [Achat de mobilier de bureau au profit du centre de la formation continue de l’Académie Régionale d’Education et de Forma](2026-12-24_42-2026_434486.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
+| 24/12/2026 12:00 | 20-12/2026 | [Fourniture et pose d’un déshumidificateur](2026-12-24_20-12-2026_434811.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 24/12/2026 12:00 | 28/RABAT/2026 | [Acquisition de matériel de bureau pour la direction Régionale de l'Entraide Nationale de la région Rabat-Salé-Kénitra](2026-12-24_28-RABAT-2026_434791.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT |
+| 24/12/2026 12:00 | 23/2026 | [Matériel et mobilier de bureau.( Voir Fiche Technique ci-joint )](2026-12-24_23-2026_434780.md) | Commune rurale de AL BARKANYENE | NADOR |
+| 24/12/2026 12:00 | BCHMS/50/2026 | [ACHAT DE MATERIEL DE BUREAU](2026-12-24_BCHMS-50-2026_434727.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 24/12/2026 12:00 | 36/12/FOC/26 | [Achat de matériel du bureau](2026-12-24_36-12-FOC-26_434667.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 24/12/2026 12:00 | 26/EXP/2026 | [ACQUISITION DE MATERIEL DE BUREAU DESTINÉ AUX SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE D’OUJDA ANGAD](2026-12-24_26-EXP-2026_434662.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’OUJDA ANGAD | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 485/ENA/2026 | [Achat de mobilier de bureau pour l'ENA de Meknès- Projet ASTER](2026-12-24_485-ENA-2026_434658.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 24/12/2026 12:00 | 70/CAO/2026 | [Achat de matériel et de mobilier au profit du siège de la Chambre d’Artisanat de l’Oriental et de ses annexes](2026-12-24_70-CAO-2026_434609.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, JERADA, TAOURIRT, GUERCIF |
+| 24/12/2026 12:00 | Consultation151-2026ENSAM | [Achat de téléphone portable au profit de L’ENSAM de Meknès](2026-12-24_Consultation151-2026ENSAM_434558.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 24/12/2026 13:00 | Consultation155-2026ENSAM | [Achat de matériel de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation155-2026ENSAM_434692.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 24/12/2026 13:00 | Consultation154-2026ENSAM | [Achat de mobilier de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation154-2026ENSAM_434691.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 14:00 | 25/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-24_25-2026_433197.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 24/12/2026 14:00 | 19/2026/CRRAAGD | [Achat de mobilier de bureau pour le Centre Régional de la Recherche Agronomique d’Agadir](2026-12-24_19-2026-CRRAAGD_434573.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 25/12/2026 10:00 | 18/2026/CBO | [ACHAT D'UNE PHOTOCOPIEUSE.](2026-12-25_18-2026-CBO_434124.md) | Commune BOUYA OMAR | EL KELAA DES SRAGHNA |
 | 25/12/2026 12:00 | 74/2026/CCISFM | [Acquisition de matériel de conférence](2026-12-25_74-2026-CCISFM_433909.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 | 25/12/2026 12:00 | 73/2026/CCISFM | [Achat de matériel de bureau](2026-12-25_73-2026-CCISFM_433905.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (521)
+## Clôturés (546)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 54/2026 | [Acquisition de mobilier et de matériel de bureau au profit de l’Agence Urbaine de Marrakech](2026-12-22_54-2026_431362.md) | AGENCE URBAINE DE MARRAKECH | MARRAKECH |
+| 22/12/2026 14:00 | 20/DR-ERRACHIDIA/2026 | [L’acquisition du Mobilier de Bureau destiné au Centre D’Education et de Formation Tissagdelt , relevant de la Direction ](2026-12-22_20-DR-ERRACHIDIA-2026_433041.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
+| 22/12/2026 13:30 | 19/DR-ERRACHIDIA/2026 | [l’Acquisition de Mobilier de Bureau destiné à la Direction Régionale de l’Entraide Nationale Draa-Tafilalet et La Direct](2026-12-22_19-DR-ERRACHIDIA-2026_433012.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA, OUARZAZATE |
+| 22/12/2026 12:00 | 26/2026CNSSDRANFA | [Acquisition de repose-pieds ergonomiques, au profit de la Direction Régionale CNSS ANFA et les agences qui lui sont ratt](2026-12-22_26-2026CNSSDRANFA_432116.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
+| 22/12/2026 12:00 | 121/2026/CHM6M | [Acquisition de compteuses de billets de banque pour les besoins de l’hôpital Arrazi relevant du Centre Hospitalier Unive](2026-12-22_121-2026-CHM6M_432308.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 22/12/2026 12:00 | 22/2026 | [L’acquisition du Mobilier de bureau destiné à la direction régionale Souss Massa et les directions provinciales de l’Ent](2026-12-22_22-2026_432838.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 22/12/2026 12:00 | 03/GCT-CS/2026 | [Achat de mobilier de bureau](2026-12-22_03-GCT-CS-2026_432068.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
+| 22/12/2026 12:00 | 82/FSR/2026 | [Achat de matériel et mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_82-FSR-2026_433454.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 22/12/2026 12:00 | 25/ENCGM/2026 | [Achat de coffres-forts et d'armoires à clés pour l'ENCG de Marrakech](2026-12-22_25-ENCGM-2026_433419.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 22/12/2026 12:00 | 59/26 | [achat de matériels et de mobilier de bureau](2026-12-22_59-26_433680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 22/12/2026 12:00 | 58/26 | [achat de matériels et de mobiliers de bureaux](2026-12-22_58-26_433676.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:00 | 56/2026 | [Installation et mise en service des climatiseurs au profit de la Chambre de Commerce d’Industrie et des Services Souss M](2026-12-22_56-2026_432529.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 22/12/2026 10:00 | 157/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_157-2026-FSO_433112.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:00 | 34/12/FNC/2026 | [Achat de Matériel et Mobilier de Bureau pour la Faculté des Sciences d'El Jadida.](2026-12-22_34-12-FNC-2026_432433.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 22/12/2026 10:00 | 75/2026/EDST | [Achat et installation de mobilier de bureau destiné aux différents établissements de santé Relevant de District Sanitair](2026-12-22_75-2026-EDST_433546.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 22/12/2026 10:00 | 160/2026/FSO | [Achat de matériel de bureau pour les laboratoires de la Faculté des Sciences d’Oujda](2026-12-22_160-2026-FSO_433576.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:00 | 159/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_159-2026-FSO_433571.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 10:00 | 158/2026/FSO | [Achat de mobilier de bureau pour la Faculté des Sciences d'Oujda](2026-12-22_158-2026-FSO_433563.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 22/12/2026 09:00 | 68/2026 | [Achat d'un destructeur de documents au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_68-2026_433260.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 09:00 | 67/2026 | [Achat de Mobilier de Bureau au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_67-2026_433253.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 09:00 | 65/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_65-2026_433236.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 09:00 | 34/2026 | [ACHAT DE MATERIEL DE BUREAU AU PROFIT DU CONSEIL DE LA PREFECTURE DE TANGER ASILAH.](2026-12-22_34-2026_433222.md) | PREFECTURE de TANGER-ASILAH | TANGER-ASSILAH |
+| 22/12/2026 09:00 | 74/2026 | [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_74-2026_433423.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 09:00 | 73/2026 | ❌ [Achat de mobilier de bureau destiné à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_73-2026_433409.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
+| 22/12/2026 09:00 | 36/2026/Y | [ACHAT DE DUPLICATEUR NUMÉRIQUE PROFESSIONNEL POUR EQUIPER LE CENTRE PROVINCIAL DES EXAMENS RELEVANT DE LA DIRECTION PROV](2026-12-22_36-2026-Y_433872.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
 | 22/12/2026 08:00 | 21/12/FOC/26 | [Achat de mobilier du bureau pour la FLASH AM](2026-12-22_21-12-FOC-26_431601.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 22/12/2026 08:00 | 34/2026/DRIO | [Achat d'un coffre-fort au profit de la DRI d'Oujda](2026-12-22_34-2026-DRIO_433816.md) | DIRECTION REGIONALE DES IMPOTS DE LA PREFECTURE OUJDA-ANGAD ET DES PROVINCES DE NADOR, DE DRIOUCH, DE JERADA, DE BERKANE, DE TAOURIRT, DE GUERCIF ET DE FIGUIG | OUJDA-ANGAD |
 | 21/12/2026 16:00 | 23/DR-MARRAKECH/2026 | [Achat de mobilier de bureau au profit des Directions Provinciales de l’Entraide Nationale de : El Youssoufia-Errhamna-Ka](2026-12-21_23-DR-MARRAKECH-2026_433549.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
@@ -167,28 +179,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 15:00 | 04/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-19_04-12-FNC-2026_432595.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 19/12/2026 15:00 | 37/DSFA/2026 | [Achat de mobilier de bureau au profit du district sanitaire FAHS-ANJRA.](2026-12-19_37-DSFA-2026_432659.md) | DISTRICT SANITAIRE FAHS ANJRA | FAHS-ANJRA |
 | 19/12/2026 13:30 | 1/1/INV/2026 | [Achat de mobilier de bureau pour le laboratoire LAMISNE](2026-12-19_1-1-INV-2026_432578.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 19/12/2026 12:30 | 24/2026 | [ACHAT DES COFFRES-FORTS BLINDÉS](2026-12-19_24-2026_432447.md) | Commune rurale de S. MOUSSA LEMHAYA | OUJDA-ANGAD |
-| 19/12/2026 12:00 | 208/2026 | [Achat de mobilier de bureau au profit de l'ENSA de Safi](2026-12-19_208-2026_432310.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 19/12/2026 12:00 | 209/2026 | [Achat de mobilier de bureau au profit l'ENSA Safi](2026-12-19_209-2026_432325.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 19/12/2026 11:00 | 35/2026 | [Achat de photocopieur au profit de l’Administration de L’école supérieure de Technologie Khénifra.](2026-12-19_35-2026_432089.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-| 19/12/2026 10:00 | F46/2026 | [Achat de materiels de bureau destinés aux services administratifs relevant de la DP de Figuig à Bouarfa,](2026-12-19_F46-2026_432245.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FIGUIG | FIGUIG |
-| 19/12/2026 09:00 | 18/FNC/2026/FSAO | [ACHAT D’UN PHOTOCOPIEUR POUR LA FACULTE](2026-12-19_18-FNC-2026-FSAO_431842.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 18/12/2026 21:00 | 62/2026/FSTBM | [Achat de réfrigérateurs de bureaux pour la Faculté des Sciences et Techniques Béni Mellal](2026-12-18_62-2026-FSTBM_424392.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 18/12/2026 16:30 | 89/2026/AREF-BK | [Acquisition de matériel de bureau au profit de l’Académie Régionale d’Éducation et de Formation Béni Mellal-Khénifra](2026-12-18_89-2026-AREF-BK_432125.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION BENI MELLAL-KHENIFRA | BENI MELLAL |
-| 18/12/2026 16:15 | 11/2026 | [Achat de matériel et mobilier de bureaux pour la Direction Régionale de l’Environnement de la Région Béni Mellal-Khénifr](2026-12-18_11-2026_432184.md) | DIRECTION REGIONALE DE L'ENVIRONNEMENT DE LA REGION BENI MELLAL KHENIFRA | BENI MELLAL |
-| 18/12/2026 16:00 | 70/ENSIAS/2026 | [Achat de mobilier de bureau](2026-12-18_70-ENSIAS-2026_431360.md) | ECOLE NATIONALE SUPERIEUR D'INFORMATIQUE ET D'ANALYSE DES SYSTEMES | RABAT |
-| 18/12/2026 16:00 | 06INV-FSAC/2026 | [Achat de matériel de bureau pour (Administration-FSAC)](2026-12-18_06INV-FSAC-2026_432118.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 18/12/2026 16:00 | 017/FLLAS/2026 | [Achat de matériel et mobilier de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-18_017-FLLAS-2026_432045.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
-| 18/12/2026 16:00 | Consultation141-2026ENSAM | [Achat de mobilier dans le cadre de laboratoire de Recherche au profit de L'ENSAM de Meknès](2026-12-18_Consultation141-2026ENSAM_431371.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 18/12/2026 15:30 | 73/BC/ENSAF/2026 | [Achat de matériel et mobilier de bureau au profit de l'ENSAF P.E n°06/2023.](2026-12-18_73-BC-ENSAF-2026_432108.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
-| 18/12/2026 15:30 | 25/12/FNC/2026 | [Achat de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_25-12-FNC-2026_432085.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:20 | Consultation142-2026ENSAM | [Achat de mobilier de bureau au profit de L'ENSAM de Meknès](2026-12-18_Consultation142-2026ENSAM_431378.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 18/12/2026 15:00 | 41/Ask/2026 | [Equipements de dar diafa au centre de la commune Askaouen.](2026-12-18_41-Ask-2026_431927.md) | C.T. D' ASKAOUEN | TAROUDANNT |
-| 18/12/2026 15:00 | 21/12/FNC/2026 | [Achat de matériel et mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_21-12-FNC-2026_432039.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | 37/CCISCS/DAF/2026 | [Achat des Climatiseurs Gainable avec installation et mise en service](2026-12-18_37-CCISCS-DAF-2026_431540.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE CASABLANCA SETTAT | MAROC, CASABLANCA |
-| 18/12/2026 14:30 | 43-2026 | [D’achat matériel et mobilier de bureau](2026-12-18_43-2026_431983.md) | Commune RAS EL AIN | YOUSSOUFIA |
-| 18/12/2026 14:00 | 88/2026CUZ | [ACQUISITION DE MATERIEL ET MOBILIER DE BUREAU.](2026-12-18_88-2026CUZ_430201.md) | Commune urbaine de ZEGHANGHANE | MAROC, NADOR |
-| 18/12/2026 14:00 | 30-2026 | [Achat et Fournitures de matériel et de mobilier de bureau pour CT Takouchte province Essaouira](2026-12-18_30-2026_431960.md) | Commune rurale de TAKOUCHTE | ESSAOUIRA |
-| 18/12/2026 13:05 | 17/2026 | [Achat de mobilier de bureau au profit de la commune d’Ait yaazem.](2026-12-18_17-2026_431882.md) | Commune rurale de AIT YAAZEM | EL-HAJEB |
-| 18/12/2026 12:35 | 93/FNC/2026 | [Achat d'un scanner professionnel A3 au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_93-FNC-2026_431847.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 12:30 | 90/FNC/2026 | [Achat des photocopieurs au profit de la Faculté de Médecine et de pharmacie d'Agadir.](2026-12-18_90-FNC-2026_431623.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |

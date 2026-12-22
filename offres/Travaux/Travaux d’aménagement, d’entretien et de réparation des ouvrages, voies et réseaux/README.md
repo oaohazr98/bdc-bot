@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 47-2026 | [Fourniture et pose de câbles du réseau local pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_47-2026_433084.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 22/12/2026 09:30 | 35/2026/CA | [TRAVAUX D'AMENAGEMENT DU RESEAU D'ASSAINISSEMENT AU CENTRE ASSOUL, COMMUNE ASSOUL.](2026-12-22_35-2026-CA_433729.md) | Commune rurale de ASSOUL | TINGHIR |
-| 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
-| 22/12/2026 10:00 | 29/2026 | [Travaux d’aménagement des sources d’eau aux douars au profit de la commune de Tainaste-province de Taza.  Ain Onsardabr](2026-12-22_29-2026_433264.md) | COMMUNE TAINASTE | TAZA |
-| 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
 | 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
@@ -20,14 +14,24 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 31/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-23_31-2026_434443.md) | Commune de LEHRI | KHENIFRA |
 | 24/12/2026 09:00 | 56/2026 | [AMENAGEMENT DES PISTES A LA C.T ZAOUIAT SAISS.](2026-12-24_56-2026_434615.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
 | 24/12/2026 10:00 | 13-2026 | [Aménagement et entretien des ouvrages d'art sur oued Sfia Hadri1, Oued Sfia Hadri2, Issaiden et Lamkam](2026-12-24_13-2026_434483.md) | Commune rurale de SIDI LAHSEN | TAOURIRT |
+| 24/12/2026 10:00 | 44/CTBS/2026 | [TRAVAUX D’AMÉNAGEMENT DE LA PISTE ADAW AZOUGAGH VERS TIGHRAMET AU DOUAR ZAOUIA COMMUNE BEN SMIM .](2026-12-24_44-CTBS-2026_434596.md) | CT BEN SMIM | IFRANE |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 32/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-24_32-2026_434471.md) | Commune de LEHRI | KHENIFRA |
+| 24/12/2026 12:00 | 56/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud.](2026-12-24_56-2026_434796.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
+| 24/12/2026 12:00 | 21/2026 | [AMENAGEMENT DE TROIS METFIYAS A LA COMMUNE TERRITORIALE TARGA NTOUCHKA](2026-12-24_21-2026_434733.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
+| 24/12/2026 12:00 | 75/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-24_75-2026_434050.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 
-## Clôturés (173)
+## Clôturés (179)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
+| 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
+| 22/12/2026 10:00 | 29/2026 | [Travaux d’aménagement des sources d’eau aux douars au profit de la commune de Tainaste-province de Taza.  Ain Onsardabr](2026-12-22_29-2026_433264.md) | COMMUNE TAINASTE | TAZA |
+| 22/12/2026 09:30 | 35/2026/CA | [TRAVAUX D'AMENAGEMENT DU RESEAU D'ASSAINISSEMENT AU CENTRE ASSOUL, COMMUNE ASSOUL.](2026-12-22_35-2026-CA_433729.md) | Commune rurale de ASSOUL | TINGHIR |
+| 22/12/2026 09:00 | 47-2026 | [Fourniture et pose de câbles du réseau local pour le district sanitaire Hôpital Lalla Meriem](2026-12-22_47-2026_433084.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 21/12/2026 16:15 | 34/2026 | [Fourniture et Pose de coffrets électriques étanches et anticorrosion pour éclairage public](2026-12-21_34-2026_433561.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
 | 21/12/2026 14:00 | 67/2026 | [COUVERTURE DES RUES DE KSAR OULAD EL ABBASS COMMUNE DE BOUANANE](2026-12-21_67-2026_432431.md) | Commune rurale de BOUANANE | FIGUIG |
 | 21/12/2026 14:00 | 47/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE](2026-12-21_47-2026-DRPS_433487.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
@@ -122,9 +126,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
 | 15/12/2026 11:00 | 30/2026 | [voies urbaines : aménagement et signalisation des routes](2026-12-15_30-2026_425885.md) | COMMUNE OULED YAICH | BENI MELLAL |
-| 15/12/2026 10:15 | 29/2026/DRANEF-DT | [Travaux d’aménagement de la maison forestière du chef de CPF d’Errachidia et de la maison forestière du responsable de l](2026-12-15_29-2026-DRANEF-DT_427294.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
-| 15/12/2026 10:00 | BC08/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-15_BC08-2026DRANEFLSH_427199.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 15/12/2026 10:00 | 36/2026 | [Travaux d’aménagement d’une piste au Douar ikhbazen au profit de la commune Dar Oum Soltane.](2026-12-15_36-2026_425955.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
-| 15/12/2026 10:00 | 18/2026 | [Travaux d'aménagement des Pistes sur 2630ml Relevant de la Commune Ouled Mimoun- Province Moulay Yacoub](2026-12-15_18-2026_428525.md) | Commune OULAD MIMOUN | MOULAY-YACOUB |
-| 15/12/2026 10:00 | 33/2026 | [Travaux d’aménagement de la piste avec revêtement en pavé au douar EL HAOUZIA à partir de château d'eau sur une longueur](2026-12-15_33-2026_428410.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
-| 15/12/2026 09:00 | 31/2026 | [FOURNITURE ET POSE RALENTISSEUR DE VITESSE DES VOIES PUBLIQUES A LA COMMUNE DE MARTIL.](2026-12-15_31-2026_428472.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |

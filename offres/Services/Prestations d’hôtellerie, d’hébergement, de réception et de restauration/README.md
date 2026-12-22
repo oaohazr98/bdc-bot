@@ -2,18 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | BC27/2026 | [PRESTATIONS D’ACCUEIL ET D’ORIENTATION POUR LES HOPITAUX RELEVANT DU DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC27-2026_433810.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
-| 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
-| 22/12/2026 12:00 | 25/2026 | [FRAIS DE RECEPTION (pause-cafe) au profit de la commune d’Aghbalou n’kerdous tinjdad Errachidia .](2026-12-22_25-2026_433640.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
-| 22/12/2026 12:00 | 24/2026 | [FRAIS D'HEBERGEMENT ET DE RESTAURATION AU PROFIT DE LA CT AGHBALOU N'KERDOUS](2026-12-22_24-2026_433628.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
-| 22/12/2026 12:00 | 29/2026 | [organisation d’une visite officielle à la commune de Demdeng : Organisation du voyage de la délégation technique vers la](2026-12-22_29-2026_433824.md) | Commune rurale de NIHIT | TAROUDANNT |
-| 22/12/2026 13:00 | 35/2026 | [Pose café avec service au pfofrt de 250 (Deux Cent Cinquante ) personnes à l'occasion de la fête d'alwahda 2026 à la com](2026-12-22_35-2026_433889.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
-| 22/12/2026 14:00 | 72/2026 | [PRESTATION D HEBERGEMENT ET RESTAURATION AU PROFIT DES ACTIVITES ORGANISES PAR LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-22_72-2026_433743.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 22/12/2026 14:00 | 37/BC/2026 | [HEBERGEMENT ET RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-22_37-BC-2026_433895.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 11:00 | 25/2026 | [Hébergement et restauration au profit des participants aux activités organisées par l’AREF MS.](2026-12-23_25-2026_433422.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
 | 23/12/2026 12:00 | 39/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_39-2026_432663.md) | COMMUNE MAJJATE | MEKNES |
@@ -49,9 +41,23 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 19:20 | 13/12/FNC/2026 | [Hébergement des participants à la compétition de bourse à Casablanca.](2026-12-23_13-12-FNC-2026_434594.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 24/12/2026 10:00 | 22/BCE/2026/ABHSHOD | [Prestations de restauration des membres et des invités aux réunions des instances de l'Agence du Bassin Hydraulique de S](2026-12-24_22-BCE-2026-ABHSHOD_426751.md) | AGENCE DU BASSIN HYDRAULIQUE DE SAKIA EL HAMRA & OUED EDDAHAB | BOUJDOUR, ES-SEMARA |
 | 24/12/2026 10:00 | 101/2026 | [Prestations d’hébergements au profit du Centre Hospitalo-Universitaire Mohammed VI-Oujda](2026-12-24_101-2026_433636.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 24/12/2026 10:00 | 37/ENSAH/2026 | [Prestations d’hébergement dans un Hôtel de 3 Etoiles à la ville d’Al-Hoceima pour les membres de jury de concours de rec](2026-12-24_37-ENSAH-2026_434624.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 24/12/2026 12:00 | 21/2026 | [FRAIS D’HÉBERGEMENT DE RESTARATION ET DE RÉCEPTION (a l’occasion de la session extraordinaire 2026)](2026-12-24_21-2026_434567.md) | Commune rurale de OULAD MASSAO | EL KELAA DES SRAGHNA |
 | 24/12/2026 12:00 | 30/2026 | [PRESTATION DE RECEPTION ET RESTAURATION ORGANISE PAR LE CONSEIL PROVINCIAL DE MEDIOUNA](2026-12-24_30-2026_434255.md) | CONSEIL PROVINCIAL DE MEDIOUNA | MEDIOUNA |
+| 24/12/2026 12:00 | 708/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Aissa Mohamed Le 26/12/2026 Lbo RMG Département Géologie](2026-12-24_708-2026_434716.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
+| 24/12/2026 12:00 | 146/20265 | [Prestation de réception au profit de l'etablissement](2026-12-24_146-20265_434702.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
+| 24/12/2026 12:00 | 01/2027 | [RESTAURATION COLLECTIVE AU PROFIT DES ETUDIENTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE IBN](2026-12-24_01-2027_434674.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
+| 24/12/2026 12:00 | 20/12/fnc/2026 | [frais de Réception pour l’ENSAA 2026.](2026-12-24_20-12-fnc-2026_434646.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 12:00 | 83/2026 | [Hébergement et Restauration et réception relative à l’organisation de la foire provinciale d’artisanat à Taroudant Du 23](2026-12-24_83-2026_434577.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
+| 24/12/2026 12:00 | 23/2026 | [Frais de réception des personnels au sein de la prison locale d'Al-Hoceima.](2026-12-24_23-2026_434511.md) | DIRECTEUR DE LA PRISON LOCALE D'AL HOCEIMA | AL HOCEIMA |
+| 24/12/2026 12:00 | BC-148-PR-2026 | [Prestations de réception et de restauration pour les commissions de passage de grade au profit de la Présidence de l’Uni](2026-12-24_BC-148-PR-2026_434497.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 24/12/2026 12:00 | BDC100/GISCAE/2026 | [Hébergement d’un invité de l’EMBA - Groupe ISCAE, dans un hôtel de 3 étoiles à Casablanca et ce, du 19 au 22 Février 202](2026-12-24_BDC100-GISCAE-2026_432707.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
+| 24/12/2026 12:00 | BDC98/GISCAE/2026 | [Hébergement d’un invité de l’EMBA - Groupe ISCAE, dans un hôtel de 3 étoiles à Casablanca et ce, du 07 au 10 Janvier 202](2026-12-24_BDC98-GISCAE-2026_432696.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
 | 24/12/2026 12:30 | 48/2026/CAGCS | [Restauration au profit des membres de la Chambre d'Agriculture de la région Casablanca-Settat et des responsables des se](2026-12-24_48-2026-CAGCS_434240.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA |
+| 24/12/2026 12:30 | 33/2026 | [Accueil de la délégation capverdienne au Maroc, prestation d’hébergement et de restauration au profit de la commune de T](2026-12-24_33-2026_434841.md) | Commune urbaine de TAFRAOUT | TIZNIT |
+| 24/12/2026 12:30 | 06-2026 | [Achat de produit d'alimentation générale Dans le Cadre des examens de la session d'automne 2027](2026-12-24_06-2026_434828.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 24/12/2026 13:00 | 32/2026 | [Prestation d’hébergement et de restauration au profit de la commune de Tafraout :](2026-12-24_32-2026_434829.md) | Commune urbaine de TAFRAOUT | TIZNIT |
+| 24/12/2026 14:00 | 07/2026/CPM | [Prestation de restauration pour le compte du Conseil Préfectoral de Mohammedia.](2026-12-24_07-2026-CPM_434806.md) | PREFECTURE de MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
@@ -59,10 +65,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 02FNC2027 | [Service de de restauration pour l'EST Dakhla. pour l’année 2027.](2026-12-28_02FNC2027_434328.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 28/12/2026 12:00 | 01FNC2027 | [Service d’hébergement pour l'EST Dakhla pour l’année 2027.](2026-12-28_01FNC2027_434309.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 
-## Clôturés (390)
+## Clôturés (398)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 72/2026 | [PRESTATION D HEBERGEMENT ET RESTAURATION AU PROFIT DES ACTIVITES ORGANISES PAR LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-22_72-2026_433743.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 22/12/2026 14:00 | 37/BC/2026 | [HEBERGEMENT ET RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-22_37-BC-2026_433895.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 22/12/2026 13:00 | 35/2026 | [Pose café avec service au pfofrt de 250 (Deux Cent Cinquante ) personnes à l'occasion de la fête d'alwahda 2026 à la com](2026-12-22_35-2026_433889.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
+| 22/12/2026 12:00 | 707/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-22_707-2026_432457.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
+| 22/12/2026 12:00 | 25/2026 | [FRAIS DE RECEPTION (pause-cafe) au profit de la commune d’Aghbalou n’kerdous tinjdad Errachidia .](2026-12-22_25-2026_433640.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
+| 22/12/2026 12:00 | 24/2026 | [FRAIS D'HEBERGEMENT ET DE RESTAURATION AU PROFIT DE LA CT AGHBALOU N'KERDOUS](2026-12-22_24-2026_433628.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
+| 22/12/2026 12:00 | 29/2026 | [organisation d’une visite officielle à la commune de Demdeng : Organisation du voyage de la délégation technique vers la](2026-12-22_29-2026_433824.md) | Commune rurale de NIHIT | TAROUDANNT |
+| 22/12/2026 10:00 | BC27/2026 | [PRESTATIONS D’ACCUEIL ET D’ORIENTATION POUR LES HOPITAUX RELEVANT DU DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC27-2026_433810.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 21/12/2026 19:00 | 82/2026 | [PRESTATION DE RESTAURATION ET PAUSES-CAFÉ AVEC SERVICE POUR LA COMMUNE ISSAFEN.](2026-12-21_82-2026_433853.md) | Commune territorial ISSAFEN | TATA |
 | 21/12/2026 16:00 | 11/2026 | [Prestation de restauration au profit Du personnel chargé de la surveillance d’examen d’aptitude professionnelle au sein ](2026-12-21_11-2026_433414.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 15:00 | 87/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 80 personnes, dans le cadre de l’atelier : « Mise au point de ](2026-12-21_87-2026-CRRAR_431683.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
@@ -155,11 +169,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:15 | 01/2027 | [prestation de la restauration collective au profit des étudiants des CPGE au lycée Bab Essahra relevant de la Direction ](2026-12-18_01-2027_431620.md) | Lycée Bab ESSAHRA Centre CPGE Guelmim | GUELMIM |
 | 18/12/2026 12:00 | 38/2026 | [frais de restauration](2026-12-18_38-2026_431451.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
 | 18/12/2026 12:00 | 36/2026 | [FRAIS D'HEBERGEMENT, DE RESTAURATION ET DE RECEPTION POUR LE COMPTE DE LA COMMUNE MOULAY BOUAZZA](2026-12-18_36-2026_431275.md) | Commune de MOULAY BOUAZZA | KHENIFRA |
-| 18/12/2026 12:00 | 12/2026 | [Location de salle de formation et restauration des bénéficiaires du programme de formation objet de la convention de par](2026-12-18_12-2026_431229.md) | Commune urbaine de MECHOUAR-KESBA | MARRAKECH |
-| 18/12/2026 12:00 | 80/FONC/2026/FSHSK | [Déjeuner pour les surveillants des examens universitaires pour la session d’automne à la FACULTE DES SCIENCES HUMAINES E](2026-12-18_80-FONC-2026-FSHSK_431790.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 18/C.AQESRI/2026 | [Frais de restauration et réception au profit de la commune d’Aqesri au cours des fêtes nationales , cérémonies officiell](2026-12-18_18-C-AQESRI-2026_431765.md) | Commune rurale de AQESRI | AGADIR IDA OU TANANE |
-| 18/12/2026 12:00 | 86/MR/2026 | [Service de restauration en matière de pause café améliorée au profit des bénéficiaires et des participants aux diverses ](2026-12-18_86-MR-2026_431634.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
-| 18/12/2026 12:00 | 75/FONC/2026/ESEFK | [Restauration pour 5 personnes le vendredi 18 décembre 2026, dans le cadre de l'organisation d'une journée de recrutement](2026-12-18_75-FONC-2026-ESEFK_431625.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE KENITRA | MAROC, KENITRA |
-| 18/12/2026 12:00 | 98/FNC/2026 | [HEBERGEMENT DES PARTICIPANTS DANS LE CADRE D’UN CONCOURS](2026-12-18_98-FNC-2026_431782.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 116/2026/DRANEF-MS | [Hébergement, restauration et frais de réception à la Région de Marrakech-Safi au profit des cadres relevant de L’Agence ](2026-12-18_116-2026-DRANEF-MS_431604.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
-| 18/12/2026 12:00 | 21/2026/DRANEF-SM/SAF | [Prestations d’hébergement et de restauration au profit du personnel de la Direction Régionale de l’Agence Nationale des ](2026-12-18_21-2026-DRANEF-SM-SAF_431559.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |

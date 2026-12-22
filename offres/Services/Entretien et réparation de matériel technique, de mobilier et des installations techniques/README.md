@@ -2,19 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 09:00 | 51-2026 | [Remise en étatet Réparation de 4 échographes de l'HOPITAL LALLA MARIEM relavant de district sanitaire hôpital Lalla Meri](2026-12-22_51-2026_433448.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
-| 22/12/2026 10:00 | 28/BI/2026/MRK | [entretien et réparation du matériel et installations techniques pour le Centre Régional de la Recherche Agronomique (CRR](2026-12-22_28-BI-2026-MRK_433553.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 11:00 | BCHSR/63/2026 | [Entretien et réparation des caméras de surveillance, l'éclairage de l'Hôpital des spécialités, pour une durée d'exécutio](2026-12-22_BCHSR-63-2026_431863.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 22/12/2026 11:00 | BCHSR/65/2026 | [Entretien et réparation de GERBEUR ELECTRIQUE TRANS LEVE CDD1OR de l'Hôpital des spécialités.](2026-12-22_BCHSR-65-2026_431841.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 22/12/2026 11:00 | BCHMS/47/2026 | [Réparation et mise en état de quatre autoclaves sur paillasse de l'hôpital](2026-12-22_BCHMS-47-2026_433061.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
-| 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
-| 22/12/2026 12:00 | 33/12/FNC/2026 | [Entretien et réparation de matériel scientifique pour EBME](2026-12-22_33-12-FNC-2026_433083.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 22/12/2026 14:00 | 35/BC/2026 | [Entretien et remise à niveau des systèmes de chauffage central au profit des établissements relevant de la Direction pro](2026-12-22_35-BC-2026_433891.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 22/12/2026 15:00 | 75/FMPM/2026 | [Prestation d’entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de la ](2026-12-22_75-FMPM-2026_433097.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 15:00 | 03/2026CFA | [Entretien et réparation d’une guillotine de la marque HACO (LI : 15357)](2026-12-22_03-2026CFA_433509.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 15:00 | 02/2026CFA | [Entretien et réparation du photocopieur Konica Minolta Bizhub 367 ( LI 5956)](2026-12-22_02-2026CFA_433493.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
@@ -51,11 +42,23 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 115/2026 | [La réparation et la maintenance préventive des appareils H.P.L.C du Laboratoire Régional d’Analyses et de Recherches de ](2026-12-24_115-2026_434128.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 24/12/2026 12:00 | 67/2026 | [Entretien et réparation des équipements et installation de climatisation de la Maison de l’Artisan](2026-12-24_67-2026_434477.md) | MAISON DE L’ARTISAN | RABAT |
 | 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
+| 25/12/2026 08:00 | 63/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU POSTE TRANSFORMATEUR DE LA PRISON LOCALE DE TIFLET 02](2026-12-25_63-PLT02-2026_434740.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
+| 25/12/2026 10:00 | 26/2026/AUST | [Entretien et maintenance annuelle des climatiseurs de l’Agence Urbaine de Skhirate-Témara.](2026-12-25_26-2026-AUST_433412.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
+| 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 
-## Clôturés (151)
+## Clôturés (160)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:00 | 35/BC/2026 | [Entretien et remise à niveau des systèmes de chauffage central au profit des établissements relevant de la Direction pro](2026-12-22_35-BC-2026_433891.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 22/12/2026 12:00 | 33/12/FNC/2026 | [Entretien et réparation de matériel scientifique pour EBME](2026-12-22_33-12-FNC-2026_433083.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 22/12/2026 11:00 | BCHSR/63/2026 | [Entretien et réparation des caméras de surveillance, l'éclairage de l'Hôpital des spécialités, pour une durée d'exécutio](2026-12-22_BCHSR-63-2026_431863.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 22/12/2026 11:00 | BCHSR/65/2026 | [Entretien et réparation de GERBEUR ELECTRIQUE TRANS LEVE CDD1OR de l'Hôpital des spécialités.](2026-12-22_BCHSR-65-2026_431841.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 22/12/2026 11:00 | BCHMS/47/2026 | [Réparation et mise en état de quatre autoclaves sur paillasse de l'hôpital](2026-12-22_BCHMS-47-2026_433061.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 22/12/2026 10:00 | 49/26 | [Entretien et réparation de mobiliers d’enseignement au profit des établissements scolaires relevant de la direction prov](2026-12-22_49-26_432762.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
+| 22/12/2026 10:00 | 28/BI/2026/MRK | [entretien et réparation du matériel et installations techniques pour le Centre Régional de la Recherche Agronomique (CRR](2026-12-22_28-BI-2026-MRK_433553.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
+| 22/12/2026 09:00 | 51-2026 | [Remise en étatet Réparation de 4 échographes de l'HOPITAL LALLA MARIEM relavant de district sanitaire hôpital Lalla Meri](2026-12-22_51-2026_433448.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 21/12/2026 19:00 | 48/BC/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques au profit des établissements ](2026-12-21_48-BC-2026_433857.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 21/12/2026 16:30 | 17/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga](2026-12-21_17-2026_433161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 21/12/2026 13:30 | 92/2026/CRRAR | [Entretien et réparation du matériel scientifique et des installations techniques du Centre Régional de la Recherche Agro](2026-12-21_92-2026-CRRAR_432532.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
@@ -147,12 +150,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
 | 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 14/12/2026 12:00 | 14/2026/AUBB | [Entretien, réparation, maintenance et mise en marche des climatiseurs installés au siège de l’Agence Urbaine de Berrechi](2026-12-14_14-2026-AUBB_425289.md) | AGENCE URBAINE DE BERRECHID | BENSLIMANE, BERRECHID |
-| 14/12/2026 12:00 | 30CT.SB/2026 | [Entretien courant de matériel technique (CLIMATISEURS) au profit de la commune territoriale Bidi Bourja.](2026-12-14_30CT-SB-2026_427739.md) | C.T. SIDI BORJA | TAROUDANNT |
-| 14/12/2026 12:00 | 15/2026DRANEF-SM/SAF | [Entretien et réparation du mobilier et du matériel de Bureau au profit de la Direction Régionale de l’Agence Nationale d](2026-12-14_15-2026DRANEF-SM-SAF_427118.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
-| 14/12/2026 12:00 | 44/2026 | [ENTRETIEN ET RÉPARATION COURANT DE DEUX (02) PHOTOCOPIEUSES](2026-12-14_44-2026_428060.md) | C.T. LAMNIZLA | TAROUDANNT |
-| 14/12/2026 12:00 | 105/ISITT/2026 | [ENTRETIEN CLIMATISEURS AU NIVEAU DE L'ISITT](2026-12-14_105-ISITT-2026_429258.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 12:00 | 19/12/FOC/26 | [Achat en entretien de mobilier du bureau](2026-12-14_19-12-FOC-26_429234.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 14/12/2026 11:15 | 20/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE](2026-12-14_20-2026_427057.md) | commune rurale de Amouguer | MIDELT |
-| 14/12/2026 11:00 | 50/2026 | [Fourniture, remplacement et maintenance des composants électroniques pour écran LED publicitaire de la CCIS-SM](2026-12-14_50-2026_427063.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 14/12/2026 11:00 | 26/2026-BC-AUAH | [Entretien et rechargement des extincteurs pour le compte de l’Agence Urbaine d’Al Hoceima.](2026-12-14_26-2026-BC-AUAH_425733.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |

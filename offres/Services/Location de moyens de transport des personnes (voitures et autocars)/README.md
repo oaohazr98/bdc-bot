@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 15:00 | 07/12/FNC/2026 | [Location de transport pour les raisons de services de la Faculté de Médecine et de Pharmacie de Laâyoune.](2026-12-23_07-12-FNC-2026_434314.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 24/12/2026 09:00 | 22/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira.](2026-12-24_22-2026_432652.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 24/12/2026 10:00 | 114/FSSM/2026 | [Location de moyens de transport au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-24_114-FSSM-2026_434318.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 24/12/2026 14:30 | 28/2026 | [Location de matériel de transport et engins de travaux publics pour le compte de la commune Ain Jemaa](2026-12-24_28-2026_434827.md) | COMMUNE AIN JEMAA | MEKNES |
 | 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 
 ## Clôturés (24)

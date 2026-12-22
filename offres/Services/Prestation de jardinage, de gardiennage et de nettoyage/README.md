@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
-| 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
-| 22/12/2026 12:00 | 359FSTM/2026 | [Nettoyage, Collecte, conditionnement, transport et traitement et des déchets chimiques issus des laboratoires de la FSTM](2026-12-22_359FSTM-2026_433214.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 22/12/2026 22:00 | 01/2027 | [Prestation de jardinage et de maintenance des espaces verts.](2026-12-22_01-2027_429069.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 10:00 | OFP/DAL/DAG/SL/N03/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-23_OFP-DAL-DAG-SL-N03-2026_433158.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 23/12/2026 10:00 | 21-FCA-2026 | [Prestations de nettoyage des locaux administratifs de la fédération des chambres d’artisanat du Maroc.](2026-12-23_21-FCA-2026_433483.md) | Fédération des Chambres d'Artisanat | RABAT |
@@ -30,11 +26,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 12/BC/ANPME/2026 | [Travaux de jardinage et d’entretien des espaces verts de l’ANPME.](2026-12-24_12-BC-ANPME-2026_433529.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
 | 24/12/2026 12:00 | 04FNC2027 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Supérieure de Technologie de DAKHLA Du 02/01/2027 Au](2026-12-24_04FNC2027_434356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 24/12/2026 12:00 | 01/2027 | [Nettoyage du bâtiment de l’inspection Régionale de l’Aménagement du Territoire National, de l’Urbanisme et de l’Architec](2026-12-24_01-2027_434257.md) | INSPECTION REGIONALE D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE DE L'ORIENTAL | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 3.2027 | [nettoyage des locaux de la DPT Guelmim 2027](2026-12-24_3-2027_434801.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | GUELMIM |
+| 24/12/2026 13:00 | 13/12/FNC/2026 | [Prestation de Nettoyage et entretien de propreté des bâtiments relevant de L'Ecole Supérieure de Technologie - Agadir ( ](2026-12-24_13-12-FNC-2026_434643.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 13:00 | 12/12/FNC/2026 | [Prestation de jardinage et d'entretien des espaces verts et du terrain de Football de L'Ecole Supérieure de Technologie ](2026-12-24_12-12-FNC-2026_434637.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
+| 25/12/2026 12:30 | 49/2026/CAGCS | [Nettoyage des locaux du siège administratif de la Chambre d'Agriculture de la région Casablanca-Settat à El Jadida et de](2026-12-25_49-2026-CAGCS_434641.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
+| 28/12/2026 11:00 | 20-BCN-2026-CRIRSK | [Entretien des espaces verts des locaux abritant le siège du Centre Régional d’Investissement de la Région Rabat Salé Kén](2026-12-28_20-BCN-2026-CRIRSK_434711.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
 
-## Clôturés (76)
+## Clôturés (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
+| 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
+| 22/12/2026 12:00 | 359FSTM/2026 | [Nettoyage, Collecte, conditionnement, transport et traitement et des déchets chimiques issus des laboratoires de la FSTM](2026-12-22_359FSTM-2026_433214.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 21/12/2026 19:00 | 2/2027 | [Nettoyage des locaux administratifs de la délégation régionale du tourisme Agadir pour la période allant pour une affect](2026-12-21_2-2027_433850.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 21/12/2026 19:00 | 1/2027 | [PRESTATION DE GARDIENNAGE DES LOCAUX DE LA DELEGATION REGIONALE DU TOURISME AGADIR ET SES ANNEXES](2026-12-21_1-2027_433848.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 21/12/2026 16:00 | 22/2026/CAGOR | [Prestation de gardiennage et de surveillance des locaux administratifs, techniques et dépendances de la Chambre d’Agricu](2026-12-21_22-2026-CAGOR_433415.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |

@@ -2,9 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (2)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 12:00 | 23/2026 | [Achat de films numériques pour développement](2026-12-24_23-2026_434738.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 24/12/2026 16:00 | 137/CHPZ/2026 | [ACHAT DE FOURNITURE POUR LE MATÉRIEL MÉDICO-TECHNIQUE DU SERVICE DE RADIOLOGIE AU SEIN DU CENTRE HOSPITALIER PROVINCIAL ](2026-12-24_137-CHPZ-2026_434764.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 
 ## Clôturés (13)
 

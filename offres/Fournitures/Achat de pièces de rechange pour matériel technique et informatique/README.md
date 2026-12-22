@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | 11-2026-PRD-TETOUAN | [Achat de matières d’œuvres et petit outillage (Informatique) destinés à la formation en faveur du centre de formation si](2026-12-22_11-2026-PRD-TETOUAN_433565.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
-| 22/12/2026 10:00 | 53/2026 | [achat et installations des cartes des climatiseurs](2026-12-22_53-2026_433591.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 22/12/2026 10:00 | 22/2026 | [ACHAT DE FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE A LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI REGION DE MA](2026-12-22_22-2026_433023.md) | Commune AYIR | SAFI |
-| 22/12/2026 10:00 | AV-47-ESTS-2026 | [Achat de fournitures informatiques.](2026-12-22_AV-47-ESTS-2026_432531.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
-| 22/12/2026 11:00 | 37/2026 | [Achat de fourniture informatique et de logiciels au profit de l'école supérieure de Technologie Khénifra.](2026-12-22_37-2026_433190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-| 22/12/2026 12:00 | 56/26 | [Achat de fournitures informatiques](2026-12-22_56-26_433665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 23/12/2026 12:00 | 60/2026 | [Achat de fournitures informatiques, dans le cadre du PE N° 6/RS/2022.](2026-12-23_60-2026_433187.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 23/12/2026 12:00 | 50/RH/2026/EXP | [ACHAT DES LAMPES POUR VIDEOS PROJECTEURS AU PROFIT DES ETABLISSEMENTS PIONNIERS RELEVANT DE LA DIRECTION PROVINCIALE RHA](2026-12-23_50-RH-2026-EXP_434108.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
@@ -20,12 +14,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 19:05 | 42/12/FNC/2026 | [Achat de fournitures informatique](2026-12-23_42-12-FNC-2026_434008.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 24/12/2026 11:00 | 44/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-24_44-2026-CL_434449.md) | Commune urbaine de LARACHE | LARACHE |
+| 24/12/2026 12:00 | consultation02/2026 | [Achat de fourniture informatiques au profit de la Faculté des Langues, Lettres et des Arts d'Errachidia](2026-12-24_consultation02-2026_433793.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 24/12/2026 13:00 | 62/2026 | [Achat de la matière d’œuvre destinées à la filière industrie graphique au profit de la cité des Métiers et Compétences T](2026-12-24_62-2026_434170.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 14:00 | 51/2026/AREP-CS | [FOURNITURE ET INSTALLATION DE PIÈCES DE RECHANGE (UNITÉS DE FIXATION ORIGINALES) POUR LA RÉPARATION DES PHOTOCOPIEURS RI](2026-12-24_51-2026-AREP-CS_434524.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 
-## Clôturés (96)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 56/26 | [Achat de fournitures informatiques](2026-12-22_56-26_433665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 22/12/2026 11:00 | 37/2026 | [Achat de fourniture informatique et de logiciels au profit de l'école supérieure de Technologie Khénifra.](2026-12-22_37-2026_433190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 22/12/2026 10:00 | 11-2026-PRD-TETOUAN | [Achat de matières d’œuvres et petit outillage (Informatique) destinés à la formation en faveur du centre de formation si](2026-12-22_11-2026-PRD-TETOUAN_433565.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
+| 22/12/2026 10:00 | 53/2026 | [achat et installations des cartes des climatiseurs](2026-12-22_53-2026_433591.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 22/12/2026 10:00 | 22/2026 | [ACHAT DE FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE A LA COMMUNE TERRITORIALE AYIR PROVINCE DE SAFI REGION DE MA](2026-12-22_22-2026_433023.md) | Commune AYIR | SAFI |
+| 22/12/2026 10:00 | AV-47-ESTS-2026 | [Achat de fournitures informatiques.](2026-12-22_AV-47-ESTS-2026_432531.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 21/12/2026 13:00 | 15/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR LE COMPTE DE LA COMMUNE LAMHARZA](2026-12-21_15-2026_432484.md) | Commune rurale de LAMHARZA ESSAHEL | EL JADIDA |
 | 21/12/2026 12:00 | 42/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-21_42-2026-CL_431796.md) | Commune urbaine de LARACHE | LARACHE |
 | 21/12/2026 12:00 | 20/2026 | [L’acquisition du Matériel Informatique destiné à la direction régionale de l’Entraide Nationale Souss Massa et les direc](2026-12-21_20-2026_432390.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
@@ -120,5 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 233/26 | [ACHAT DE TONNER POUR SERVICE D'OPHTALMOLOGIE CHP JERADA](2026-12-11_233-26_426265.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 15:00 | 10/2026 | [ACHAT DES TONERS](2026-12-11_10-2026_426010.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
 | 11/12/2026 13:00 | 05/2026 | ❌ [Acquisition de toners pour imprimantes et photocopieur pour le compte du service de la Formation Professionnelle de Této](2026-12-11_05-2026_425769.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |
-| 11/12/2026 13:00 | 061/2026 | [Achat Matériel technique Informatique à la Prison Locale de Safi.](2026-12-11_061-2026_425728.md) | DIRECTEUR DE LA PRISON DE SAFI | SAFI |
-| 11/12/2026 12:45 | 24/2026 | [Achat des fournitures informatiques pour le fonctionnement du service de l'Equipement, du Transport et de la Logistique ](2026-12-11_24-2026_425910.md) | SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI SLIMANE | SIDI SLIMANE |

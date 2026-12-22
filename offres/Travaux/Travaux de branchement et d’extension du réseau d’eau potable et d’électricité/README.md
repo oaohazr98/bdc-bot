@@ -2,21 +2,21 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
-| 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
-| 22/12/2026 12:00 | 68/2026 | [TRAVAUX D'ELECTRIFICATION 1° CATEGORIE DE LA PISCINE COMMUNALE D’AIT BAHA. (COMMUNE AIT BAHA – PROVINCE CHTOUKA AIT BAHA](2026-12-22_68-2026_433781.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 22/12/2026 15:00 | 34-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-22_34-2026_433174.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 23/12/2026 12:00 | 17/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_17-2026_433917.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 23/12/2026 15:30 | 18/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_18-2026_434146.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 
-## Clôturés (48)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |
+| 22/12/2026 12:00 | 68/2026 | [TRAVAUX D'ELECTRIFICATION 1° CATEGORIE DE LA PISCINE COMMUNALE D’AIT BAHA. (COMMUNE AIT BAHA – PROVINCE CHTOUKA AIT BAHA](2026-12-22_68-2026_433781.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
+| 22/12/2026 10:00 | 43-2026 | [Travaux d’alimentation en eau potable de l’école Saad Bno Waqas sis à la commune de Madagh - Province de Berkane.](2026-12-22_43-2026_431646.md) | Commune MADAGH | BERKANE |
 | 21/12/2026 14:00 | 11/2026 | [Travaux de raccordement au réseau d'eau potable de 16 (seize) écoles primaires relevant de la direction provinciale de l](2026-12-21_11-2026_432624.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
 | 21/12/2026 12:05 | 80/DPSS/2026 | [BRANCHEMENT EN EAU DE QUATRE (04) ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI SLIMANE.](2026-12-21_80-DPSS-2026_432950.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |
 | 21/12/2026 12:00 | 79/DPSS/2026 | [BRANCHEMENT EN ELECTRICITE DE TROIS (03) ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI SLIMANE.](2026-12-21_79-DPSS-2026_432933.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |

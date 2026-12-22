@@ -6,13 +6,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 12:00 | 54PRD/2026 | [Achat de la Matière d’œuvre (Coupe et Couture) pour le Centre de Formation au Prison Locale Oujda.](2026-12-22_54PRD-2026_433095.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 152/2026 | [Acquisition d’argile rouge « pâte rouge », naturelle, homogène et prête à l’emploi, destinée à la fabrication de produit](2026-12-24_152-2026_434555.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | RABAT |
+| 24/12/2026 12:00 | 35/12/FOC/26 | [Achat d'accessoire et matériel artistiques et culturels nationaux](2026-12-24_35-12-FOC-26_434659.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (20)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 54PRD/2026 | [Achat de la Matière d’œuvre (Coupe et Couture) pour le Centre de Formation au Prison Locale Oujda.](2026-12-22_54PRD-2026_433095.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 16:30 | 02/DAR/2026 | [Achat de matériel et de matières premières pour la couture et la broderie](2026-12-21_02-DAR-2026_431757.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-04PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coupe et Couture destinée à la formation au niveau de](2026-12-21_OFPPT-DRBK-CFP-BM2-04PL-2026_432794.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
 | 21/12/2026 09:00 | 25/2026 | [Achat de la matière d’œuvre et petit outillage « Coupe Couture » pour le complexe de formation professionnelle industrie](2026-12-21_25-2026_432020.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |

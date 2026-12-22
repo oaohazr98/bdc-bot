@@ -6,9 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 08:30 | 39/2026 | [Achat de carburants et lubrifiants](2026-12-22_39-2026_433686.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
-| 22/12/2026 10:30 | 09/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-22_09-2026_433455.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
-| 22/12/2026 11:00 | 33/2026 | [Achat de carburants](2026-12-22_33-2026_433695.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 | 22/12/2026 15:00 | 31/2026 | [Achat de Carburant et Lubrifiant](2026-12-22_31-2026_433231.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 22/12/2026 16:00 | BC39/2026/ABHS | [Achat de carburant et lubrifiant pour les groupes électrogènes des barrages du bassin hydraulique du Sebou](2026-12-22_BC39-2026-ABHS_429765.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | OUEZZANE, MOULAY-YACOUB, SEFROU, TAOUNATE, TAZA, KENITRA, KHEMISSET |
 | 22/12/2026 16:00 | 69/26 | [ACHAT DE CARBURANT -GASOIL- POUR LA COMMUNE DE BOUANANE](2026-12-22_69-26_433656.md) | Commune rurale de BOUANANE | FIGUIG |
@@ -23,15 +20,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:30 | 11392/sar | [ACHAT DE GASOIL DESTINE AU FONCTIONNEMENT DES GROUPES ÉLECTROGÈNES AU SIÈGE DE LA SÛRETÉ RÉGIONALE DE TAZA,GMMO4/4 TAZA ](2026-12-23_11392-sar_434312.md) | CHEF DE LA SURETE REGIONALE TAZA | TAZA |
 | 24/12/2026 10:00 | 35/2026/BP/PFG | [Achat de carburant au profit du Conseil Provincial de Figuig](2026-12-24_35-2026-BP-PFG_434317.md) | Province de FIGUIG | MAROC, FIGUIG |
 | 24/12/2026 10:00 | 04/2026 | [ACHAT ET LIVRAISON DE CARBURANT – GASOIL - NECESSAIRE AU CHAUFFAGE DES DEUX PISCINES COUVERTES : MARTIL ET MDIQ RELEVANT](2026-12-24_04-2026_434600.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
+| 24/12/2026 10:00 | 05/2026 | [Achat de carburants.](2026-12-24_05-2026_434595.md) | Commune rurale de ANERGUI | MAROC, AZILAL |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 24/12/2026 12:00 | 59/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-24_59-2026-DRKK_434514.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
 | 24/12/2026 12:00 | 50/2026/CUM | [Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de Meknès](2026-12-24_50-2026-CUM_434613.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
+| 24/12/2026 12:00 | 15/2026 | [Achat de Gasoil pour l'aménagement des pistes relevant de la commune de sidi boulanouar province de PREFECTURE OUJDA ANG](2026-12-24_15-2026_434697.md) | Commune rurale de SIDI BOULENOIR | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 17/2026 | [ACHAT DE CARBURANT](2026-12-24_17-2026_434660.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 
-## Clôturés (72)
+## Clôturés (75)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 11:00 | 33/2026 | [Achat de carburants](2026-12-22_33-2026_433695.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
+| 22/12/2026 10:30 | 09/2026 | [Achat du carburant pour le compte du Laboratoire Régional des Analyses et Recherches d’Agadir.](2026-12-22_09-2026_433455.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
+| 22/12/2026 08:30 | 39/2026 | [Achat de carburants et lubrifiants](2026-12-22_39-2026_433686.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 21/12/2026 16:00 | 21/2026 | [Achat du carburant pour les petits matériels du service des espaces verts et du BCH de la commune de Bouznika .](2026-12-21_21-2026_433443.md) | Commune urbaine de BOUZNIKA | BENSLIMANE |
 | 21/12/2026 15:00 | 16/2026 | [ACHAT DE CARBURANT](2026-12-21_16-2026_433788.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 21/12/2026 12:30 | 07/2026 | [ACHAT DE CARBURANT ET LUBRIFIANT AU PROFIT GROUPEMENT C.T AL WAHA](2026-12-21_07-2026_433181.md) | GROUPEMENTS DES COLLECTIVITES TERRITORIALES AL WAHA | TINGHIR |

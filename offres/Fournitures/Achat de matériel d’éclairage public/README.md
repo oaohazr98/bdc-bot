@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 10:00 | 28/2026 | [achat de petit matériels électriques au profit de la Commune Territoriale de Sidi Abderrazak.](2026-12-22_28-2026_433772.md) | Commune rurale de SIDI ABDERRAZAK | KHEMISSET |
-| 22/12/2026 11:00 | 08/2026 | [Fourniture de projecteurs solaires pour l’éclairage public à la commune de Bigoudine](2026-12-22_08-2026_432602.md) | C.T. de BIGOUDINE | TAROUDANNT |
-| 22/12/2026 12:00 | 20/2026 | [Achat de matériel d'entretien](2026-12-22_20-2026_432749.md) | Commune ICHAMRAREN | CHICHAOUA |
-| 22/12/2026 12:00 | 42/CCH/2026 | [Achat de néons LED flexibles décoratifs pour l’éclairage public au profit de la Commune de Chbanate.](2026-12-22_42-CCH-2026_433263.md) | COMMUNE CHBANATE | SIDI KACEM |
-| 22/12/2026 12:00 | 19/2026 | [achat de projecteurs led au profit des douars de la commune.](2026-12-22_19-2026_433257.md) | Commune M'NABHA | MARRAKECH |
 | 23/12/2026 12:00 | 11/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-23_11-2026_432921.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 23/12/2026 12:00 | 50/2026 | [FOURNITURE DES COFFRETS D'ECLAIRAGE PUBLIC AU PROFIT DE LA COMMUNE MOGRANE - PROVINCE DE KENITRA](2026-12-23_50-2026_434133.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
 | 23/12/2026 14:00 | 23/2026/C.S | [Achat de matériel d'éclairage public pour le compte de la Commune Selouane](2026-12-23_23-2026-C-S_434034.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
@@ -19,11 +14,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 37.2026 | [Achat de matériel d'entretien d'éclairage public.](2026-12-24_37-2026_434342.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 29/2026 | [Achat de matériels d'éclairage public au profit de la commune AGAFAY préfecture de Marrakech.](2026-12-24_29-2026_434134.md) | Commune AGAFAY | MARRAKECH |
 | 24/12/2026 12:00 | 25/2026/CEK/BC | [ACHAT DE MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC POUR LA COMMUNE D’EL-KSIBA.](2026-12-24_25-2026-CEK-BC_434379.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
+| 24/12/2026 12:00 | 05/2026 | [ACHAT DE MATERIEL POUR ECLAIRAGE PUBLIC.](2026-12-24_05-2026_434771.md) | Commune urbaine de DEBDOU | TAOURIRT |
 
-## Clôturés (104)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 20/2026 | [Achat de matériel d'entretien](2026-12-22_20-2026_432749.md) | Commune ICHAMRAREN | CHICHAOUA |
+| 22/12/2026 12:00 | 42/CCH/2026 | [Achat de néons LED flexibles décoratifs pour l’éclairage public au profit de la Commune de Chbanate.](2026-12-22_42-CCH-2026_433263.md) | COMMUNE CHBANATE | SIDI KACEM |
+| 22/12/2026 12:00 | 19/2026 | [achat de projecteurs led au profit des douars de la commune.](2026-12-22_19-2026_433257.md) | Commune M'NABHA | MARRAKECH |
+| 22/12/2026 11:00 | 08/2026 | [Fourniture de projecteurs solaires pour l’éclairage public à la commune de Bigoudine](2026-12-22_08-2026_432602.md) | C.T. de BIGOUDINE | TAROUDANNT |
+| 22/12/2026 10:00 | 28/2026 | [achat de petit matériels électriques au profit de la Commune Territoriale de Sidi Abderrazak.](2026-12-22_28-2026_433772.md) | Commune rurale de SIDI ABDERRAZAK | KHEMISSET |
 | 21/12/2026 13:30 | 32/2026 | [achat de matériel d'entretien pour éclairage public](2026-12-21_32-2026_432892.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 21/12/2026 12:00 | 68/2026 | [ACQUISITION DES LAMPES POUR ÉCLAIRAGE DES RUES ET CENTRE ANBAJ ET DOUAR OULAD ALI ET PERIPHERIES.](2026-12-21_68-2026_432523.md) | Commune rurale de BOUANANE | FIGUIG |
 | 21/12/2026 12:00 | 15/2026 | [achat des matériel d'éclairage public](2026-12-21_15-2026_432609.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
@@ -119,8 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 13:00 | 34/2026 | [Achat de matériel d'entretien d'ouvrage d’éclairage public](2026-12-13_34-2026_428338.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 12/12/2026 16:00 | 25/2026 | [Achat de matériels d’entretien d’éclairage public](2026-12-12_25-2026_427372.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 12/12/2026 14:00 | BC64/2026/CTAS | [Achat de matériel d'entretien (éclairage public)](2026-12-12_BC64-2026-CTAS_426968.md) | Commune rurale de AIN SBIT | KHEMISSET |
-| 12/12/2026 13:00 | 31/2026 | [Achat de matériel d’entretien d’éclairage public](2026-12-12_31-2026_426949.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
-| 12/12/2026 10:00 | 12/2026/CT/Ti | [Achat des lampes complètes pour maintenance et conservation de réseau de l’éclairage public pour la CT de Tiffert n’Ait ](2026-12-12_12-2026-CT-Ti_426631.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
-| 11/12/2026 16:00 | 24/2026 | [ACHAT DE PETIT MATERIEL D ENTRETIEN](2026-12-11_24-2026_426332.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 11/12/2026 15:30 | 14/2026 | [ACHAT DE MATERIELS D’ENTRETIEN POUR L’ECLAIRAGE PUBLIQUE](2026-12-11_14-2026_426330.md) | Commune DZOUZ | EL KELAA DES SRAGHNA |
-| 11/12/2026 15:00 | 36/2026 | [Fourniture éclairage Public](2026-12-11_36-2026_426279.md) | Collectivité Territoriale de AYACHA | LARACHE |

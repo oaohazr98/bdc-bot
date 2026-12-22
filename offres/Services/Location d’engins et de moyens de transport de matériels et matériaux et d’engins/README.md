@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 11:00 | 15/2026 | [Location des engins pour aménagement des pistes au territoire de la commune Moulay Aissa Ben Driss .](2026-12-22_15-2026_432854.md) | Commune rurale de MY AISSA BEN DRISS | AZILAL |
-| 22/12/2026 11:00 | 32/2026 | [Location de matériel de transport et engins au profit de la commune chahda](2026-12-22_32-2026_433874.md) | Commune CHAHDA | SAFI |
-| 22/12/2026 12:00 | 39/2026 | [Location de matériels de transport et engins pour le compte de la commune de Meknès](2026-12-22_39-2026_433436.md) | Commune urbaine de MEKNES | MEKNES |
 | 23/12/2026 14:00 | 32/2026/BC/CTN | [location d’engins pour entretien des pistes à la CT de Tamda Noumercid.](2026-12-23_32-2026-BC-CTN_433987.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 24/12/2026 08:30 | 31/2026 | [: Location des engins POUR AMENAGEMENT DES PISTES ET DES TERRAINS de la commune SIDI AISSA REGRAGUI](2026-12-24_31-2026_433726.md) | Commune SIDI AISSA REGRAGUI | ESSAOUIRA |
 | 24/12/2026 11:00 | 36/2026/BP/PFG | [Location des moyens de transport de tout-venant pour l'ouverture des pistes dans différentes CT de la province de Figuig](2026-12-24_36-2026-BP-PFG_434322.md) | Province de FIGUIG | MAROC, FIGUIG |
@@ -16,10 +13,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 49/ESEFO/2026 | [ACHAT DE LOGICIEL POUR LA FILIÈRE MATHEMATUQUE](2026-12-25_49-ESEFO-2026_427657.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 28/12/2026 11:00 | 25/2026 | [Location des engins pour aménagement de la piste reliant RN N°8(dar bekha) et RRN°2213 (assoufit) de la commune Mejji, P](2026-12-28_25-2026_434520.md) | Commune MEJJI | ESSAOUIRA |
 
-## Clôturés (58)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 12:00 | 39/2026 | [Location de matériels de transport et engins pour le compte de la commune de Meknès](2026-12-22_39-2026_433436.md) | Commune urbaine de MEKNES | MEKNES |
+| 22/12/2026 11:00 | 15/2026 | [Location des engins pour aménagement des pistes au territoire de la commune Moulay Aissa Ben Driss .](2026-12-22_15-2026_432854.md) | Commune rurale de MY AISSA BEN DRISS | AZILAL |
+| 22/12/2026 11:00 | 32/2026 | [Location de matériel de transport et engins au profit de la commune chahda](2026-12-22_32-2026_433874.md) | Commune CHAHDA | SAFI |
 | 21/12/2026 15:20 | 09/2026/CTBM | [LOCATION DE CAMIONS ET D’ENGINS POUR L’AMENAGEMENT D’UNE PISTE RELIANT DOUAR TRIFA A LA ROCADE MEDITERRANNEEENE SUR LE T](2026-12-21_09-2026-CTBM_432416.md) | Commune rurale de BNI MARGHNINE | DRIOUCH |
 | 21/12/2026 13:00 | 14/2026 | [LOCATION D’ENGINS POUR LE NETTOIEMENT LES PLAGES A LA COMMUNE CHBIKA](2026-12-21_14-2026_433293.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 21/12/2026 12:00 | 15/2026 | [LOCATION DE DEUX ENGINS ET UN CAMION AVEC CHAUFFEURS ET SANS GASOIL](2026-12-21_15-2026_432580.md) | Commune IMINDOUNIT | CHICHAOUA |
