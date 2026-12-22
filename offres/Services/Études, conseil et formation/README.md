@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (60)
+## ⏳ En cours (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:30 | 17/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE :TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PAS](2026-12-22_17-2026_433352.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
-| 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
 | 22/12/2026 19:00 | 18/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE : TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PA](2026-12-22_18-2026_433677.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 23/12/2026 10:00 | 55/CNESTEN/2026 | [Prestation de formation dans le domaine de calcul du budget d’incertitude de mesure selon l’approche GUM au profit du pe](2026-12-23_55-CNESTEN-2026_431390.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
 | 23/12/2026 10:00 | 54/CNESTEN/2026 | [Prestation des formations au profit du personnel du CNESTEN](2026-12-23_54-CNESTEN-2026_431380.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | KENITRA |
@@ -57,20 +55,35 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 72/CCISRSK/2026 | ❌ [formation en langue française au Profit de la Chambre de Commerce d’Industrie et de Services de la Région de Rabat-Salé-](2026-12-24_72-CCISRSK-2026_434110.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT, KENITRA, KHEMISSET |
 | 24/12/2026 12:00 | 33/DPK/2026 | [ETUDES CONSEIL ET FORMATION D’AMENAGEMENT DE CENTRE DEUXIEME CHANCE ABI LHASSAN ALMORRAKCHI NOUVELLE GENERATION A KENITR](2026-12-24_33-DPK-2026_434778.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
 | 24/12/2026 12:00 | 38/2026 | [Etude technique et suivi des travaux d’ aménagements et protection contre les inondation de 02 (deux) terrains de proxim](2026-12-24_38-2026_434701.md) | Commune territorial AGUINANE | TATA |
+| 24/12/2026 12:00 | 31/2026 | [Etude technique des pistes et un ouvrage hydrauliques sur oued ziz à la C T M'zizel](2026-12-24_31-2026_434773.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
+| 24/12/2026 13:15 | 82/2026/CMY | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N°40/2026/CMY. le président de la commune Moulay Yacoub déci](2026-12-24_82-2026-CMY_434906.md) | Commune urbaine de MOULAY-YACOUB | MOULAY-YACOUB |
+| 24/12/2026 13:20 | 83/2026/CMY | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N°58/2026/CMY. le président de la commune Moulay Yacoub déci](2026-12-24_83-2026-CMY_434932.md) | Commune urbaine de MOULAY-YACOUB | MOULAY-YACOUB |
+| 24/12/2026 13:30 | 45/2026/CMAC | [Etude Technique et suivi des travaux de construction des boutiques d'exposition à la commune territoriale Moulay Ali che](2026-12-24_45-2026-CMAC_434873.md) | Commune urbaine de MY ALI CHERIF | ERRACHIDIA |
+| 24/12/2026 13:30 | 13/BG/2026 | [Etudes techniques et suivi des travaux de construction d'un bâtiment pour les forces auxiliaires au niveau de la platefo](2026-12-24_13-BG-2026_434625.md) | WALI DE LA REGION DAKHLA OUED EDDAHAB GOUVERNEUR OUED EDDAHAB | OUED ED DAHAB |
+| 24/12/2026 15:00 | 15/2026/CRMEFCS | [Expertise technique concernant l’état des bâtiments du Centre Régional des Métiers de l’Éducation et de la Formation Cas](2026-12-24_15-2026-CRMEFCS_435054.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
+| 24/12/2026 15:00 | 05/2026 | [l’organisation de session de formation continue au profit du personnel du conseil provincial de Chefchaouen relevant du ](2026-12-24_05-2026_434844.md) | Province de CHEFCHAOUEN | CHEFCHAOUEN |
+| 24/12/2026 15:30 | 05/2026 | [ÉTUDES TECHNIQUES RELATIVES AUX TRAVAUX DE CONSTRUCTION DE LA PISTE RELIANT LA ROUTE PROVINCIALE RP 4708 AU DOUAR HMADA.](2026-12-24_05-2026_434917.md) | Commune rurale de OD ALI MANSOUR | TETOUAN |
 | 24/12/2026 16:00 | 167/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat](2026-12-24_167-2026-IAV_434506.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 24/12/2026 16:00 | 12/2026 | [ETUDES TECHNIQUES](2026-12-24_12-2026_435045.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
+| 24/12/2026 16:00 | 11/2026 | [ETUDES TECHNIQUES](2026-12-24_11-2026_435032.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
+| 24/12/2026 16:00 | 10/2026 | ❌ [ETUDES TECHNIQUES](2026-12-24_10-2026_435023.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
 | 25/12/2026 10:00 | 33-FONCT-2026 | [Organisation des sessions de formation au profit du personnel de l'Agence Urbaine d'Agadir au titre de l'exercice 2026](2026-12-25_33-FONCT-2026_433209.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 25/12/2026 10:30 | 16/OF/2026 | [Etude technique relative aux travaux de branchement individuel d’eau potable des douars à la Commune OULED FARES. Etude ](2026-12-25_16-OF-2026_434960.md) | Commune de OULAD FARES | MAROC, SETTAT |
 | 25/12/2026 11:30 | 52/2026 | [Études techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées à Fquih Ben Saleh releva](2026-12-25_52-2026_434484.md) | ENTRAIDE NATIONALE | FQUIH BEN SALAH |
 | 25/12/2026 12:00 | 23/2026 | [Organisation et Assistance aux concours de recrutement pour le compte de la Commune d'ABDELGHAYA SOUAHEL](2026-12-25_23-2026_434149.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 25/12/2026 12:00 | 22/2026 | [Etude Technique relative à l’aménagement de 23 ruelles à la commune de Toulal.](2026-12-25_22-2026_433376.md) | Commune urbaine de TOULAL | MAROC, MEKNES |
+| 25/12/2026 12:00 | 68/2026 | [Organisation des ateliers de formation relatifs aux procédures d’export et l’accès aux marchés au profit des unités de l](2026-12-25_68-2026_434866.md) | MAISON DE L’ARTISAN | FES, CASABLANCA, MARRAKECH, LAAYOUNE |
 | 25/12/2026 12:30 | 54/2026 | [Etudes techniques et suivi des travaux de réhabilitation et réaménagement d’un centre du jour pour personnes âgées et re](2026-12-25_54-2026_434452.md) | ENTRAIDE NATIONALE | BENI MELLAL |
 | 25/12/2026 13:30 | 56/2026 | [Etudes techniques et suivi des travaux de construction d’un centre du jour pour personnes âgées et retraitées à Larache ](2026-12-25_56-2026_434474.md) | ENTRAIDE NATIONALE | LARACHE |
 | 28/12/2026 10:00 | 14/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-28_14-2026_434099.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (264)
+## Clôturés (266)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
+| 22/12/2026 15:30 | 17/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE :TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PAS](2026-12-22_17-2026_433352.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 22/12/2026 14:00 | 10/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Foum Zaouia Béni ](2026-12-22_10-DR-BENIMELLAL-2026_433635.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
 | 22/12/2026 12:00 | 19/2026 | [Levé topographique de la parcelle du terrain collectif située à kaouane haut de la commune bouhlou province de TAZA.](2026-12-22_19-2026_432811.md) | Commune rurale de BOUHLOU | TAZA |
 | 22/12/2026 12:00 | 19/2026 | [Réalisation d'une étude technique complète pour la construction d'un terrain de proximité en gazon synthétique.](2026-12-22_19-2026_432722.md) | Commune DAR JAMAA | AL HAOUZ |
@@ -169,5 +182,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:30 | 58/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS À LA ](2026-12-18_58-BC-2026_431007.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 18/12/2026 10:00 | 57/BC/2026 | [ÉTUDES TECHNIQUES (MISSION A) RELATIVES AUX TRAVAUX DE MISE À NIVEAU DES ÉTABLISSEMENTS PIONNIERS 2027/2028 SITUÉS AUX C](2026-12-18_57-BC-2026_430997.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 18/12/2026 10:00 | 41-2026 | [Etude technique et suivi des travaux pour aménagement et entretien d'un jardin à Hay PAM MADAGH centre.](2026-12-18_41-2026_430872.md) | Commune MADAGH | BERKANE |
-| 18/12/2026 10:00 | 24/RABAT/2026 | [Elaboration des études techniques et suivi des travaux d'aménagement du centre d'éducation et de formation Tamesna à Skh](2026-12-18_24-RABAT-2026_431309.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | SKHIRATE-TEMARA |
-| 18/12/2026 09:00 | 39/2026 | [Réalisation d’une Étude Technique pour la construction des pistes suivantes : - piste reliant Bouydighane à Ksirt Chérif](2026-12-18_39-2026_430908.md) | Commune rurale de GUERS TIAALLALINE | MIDELT |

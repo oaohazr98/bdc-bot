@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 24/12/2026 09:00 | 1/2027 | [Achat et fourniture de matériels électriques pour l'entretien du réseau d'éclairage CT MALLALIENNE](2026-12-24_1-2027_434620.md) | Commune rurale de MALLALIENNE | TETOUAN |
+| 25/12/2026 10:00 | 135/ENSEM/2026 | [Achat et installation de câbles d'alimentation électriques pour la nouvelle résidence des étudiants (une caution bancair](2026-12-25_135-ENSEM-2026_434273.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 
 ## Clôturés (8)
 

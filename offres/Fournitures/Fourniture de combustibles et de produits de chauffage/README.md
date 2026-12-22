@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 22/BI/2026/STT | [Achat de gaz et de bouteilles de gaz au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_22-BI-2026-STT_425812.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 24/12/2026 12:00 | 58/2026 | [Achat de fourniture de combustibles pour Internat IFMSAS Oujda.](2026-12-24_58-2026_434450.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | AA62/2026 | [Achat de bois de chauffage](2026-12-24_AA62-2026_434689.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
+| 24/12/2026 15:00 | 53/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE» AU PROFIT DE L'INTERNAT L'ISMTRL TAOURIRT](2026-12-24_53-2026_435089.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 25/12/2026 11:00 | CFPKhenifra-35/2026 | [Recharge de bouteilles de gaz propane de 34 kg pour l’internat de l’ISTA 2 KHENIFRA du Complexe de Formation Professionn](2026-12-25_CFPKhenifra-35-2026_433923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 
 ## Clôturés (35)

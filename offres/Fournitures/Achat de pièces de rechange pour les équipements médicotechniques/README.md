@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 14:45 | 107/2026/ESTg/GSTTTA | [Fourniture et pose des batteries pour moteurs de chirurgie orthopédique marque Aesculap Acculan 3 TI-GA672 pour district](2026-12-24_107-2026-ESTg-GSTTTA_435070.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
 ## Clôturés (18)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 19:20 | 45/12/FNC/2026 | [Remise en état et de recharge des extincteurs.](2026-12-23_45-12-FNC-2026_434093.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 10:30 | 35/2026 | [Acquisition du matériel et des équipements nécessaires à la lutte contre les inondations et à la prévention des catastro](2026-12-24_35-2026_434468.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 24/12/2026 12:00 | 04/ZK/26 | [BARRIERES METALLIQUES - CADRE METALLIQUE GALVANISE TUBE DE 33mm²/ELEMENT VERTICAUX AUX BARRES MONTANTES . CONCUS CADRE G](2026-12-24_04-ZK-26_434630.md) | Commune rurale de ZAOUIAT LAKOUACEM | EL JADIDA |
+| 24/12/2026 15:00 | 18-2026 | [Recharge et Réparation des extincteurs installés dans les établissements de la formation professionnelle relevant du com](2026-12-24_18-2026_435042.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MDIQ FNIDEQ | MDIQ-FNIDEQ |
 
 ## Clôturés (20)
 

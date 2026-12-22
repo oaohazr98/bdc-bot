@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 23/12/2026 12:00 | 60/2026 | [Achat de fournitures informatiques, dans le cadre du PE N° 6/RS/2022.](2026-12-23_60-2026_433187.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 23/12/2026 12:00 | 50/RH/2026/EXP | [ACHAT DES LAMPES POUR VIDEOS PROJECTEURS AU PROFIT DES ETABLISSEMENTS PIONNIERS RELEVANT DE LA DIRECTION PROVINCIALE RHA](2026-12-23_50-RH-2026-EXP_434108.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
 | 23/12/2026 15:00 | 13/2026/CFTAZA | [Achat de la matière d’œuvre et petits outillage destinés à la formation pour les filières informatiques au profit du Com](2026-12-23_13-2026-CFTAZA_434101.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAZA | TAZA |
@@ -15,13 +14,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | BC89/2026 | [L’achat de diverses fournitures informatiques pour la Direction Régionale CNSS Guelmim Oued Noun](2026-12-24_BC89-2026_433759.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
 | 24/12/2026 11:00 | 44/2026/CL | [Achat de fourniture pour matériel technique et informatique](2026-12-24_44-2026-CL_434449.md) | Commune urbaine de LARACHE | LARACHE |
 | 24/12/2026 12:00 | consultation02/2026 | [Achat de fourniture informatiques au profit de la Faculté des Langues, Lettres et des Arts d'Errachidia](2026-12-24_consultation02-2026_433793.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 24/12/2026 12:00 | 70/2026/FSTBM | [Achat de disques SSD internes pour matériel informatique pour les structures de recherche et départements de la Faculté ](2026-12-24_70-2026-FSTBM_434635.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 24/12/2026 12:30 | 217/2026 | [Achat de fourniture informatique au profit de L'ENSA de Safi (IND)](2026-12-24_217-2026_434724.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 24/12/2026 13:00 | 62/2026 | [Achat de la matière d’œuvre destinées à la filière industrie graphique au profit de la cité des Métiers et Compétences T](2026-12-24_62-2026_434170.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 14:00 | 51/2026/AREP-CS | [FOURNITURE ET INSTALLATION DE PIÈCES DE RECHANGE (UNITÉS DE FIXATION ORIGINALES) POUR LA RÉPARATION DES PHOTOCOPIEURS RI](2026-12-24_51-2026-AREP-CS_434524.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 
-## Clôturés (102)
+## Clôturés (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:00 | 167/2026/FSJES/UMI | [ACHAT DES TONERS ORIGINAUX ET CERTIFIES DES IMPRIMANTES](2026-12-22_167-2026-FSJES-UMI_432570.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 22/12/2026 12:00 | 56/26 | [Achat de fournitures informatiques](2026-12-22_56-26_433665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 22/12/2026 11:00 | 37/2026 | [Achat de fourniture informatique et de logiciels au profit de l'école supérieure de Technologie Khénifra.](2026-12-22_37-2026_433190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 22/12/2026 10:00 | 11-2026-PRD-TETOUAN | [Achat de matières d’œuvres et petit outillage (Informatique) destinés à la formation en faveur du centre de formation si](2026-12-22_11-2026-PRD-TETOUAN_433565.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
@@ -121,4 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:10 | 55/2026/DRSPSRO | [Achat de DRUM destiné a DRSPSRO](2026-12-11_55-2026-DRSPSRO_426273.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 11/12/2026 15:00 | 233/26 | [ACHAT DE TONNER POUR SERVICE D'OPHTALMOLOGIE CHP JERADA](2026-12-11_233-26_426265.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 11/12/2026 15:00 | 10/2026 | [ACHAT DES TONERS](2026-12-11_10-2026_426010.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
-| 11/12/2026 13:00 | 05/2026 | ❌ [Acquisition de toners pour imprimantes et photocopieur pour le compte du service de la Formation Professionnelle de Této](2026-12-11_05-2026_425769.md) | CHEF DU SERVICE DE LA FORMATION PROFESSIONNELLE TETOUAN | TETOUAN |

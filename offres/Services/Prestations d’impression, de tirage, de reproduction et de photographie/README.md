@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (58)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 14:30 | 38/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-22_38-BC-2026_433897.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
-| 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
-| 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 22/12/2026 18:00 | 016/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté Sciences Humaines et Sociales de Safi.](2026-12-22_016-2026_433911.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 23/12/2026 09:00 | 020/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté des sciences appliquées de Safi.](2026-12-23_020-2026_433933.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 23/12/2026 10:00 | 57/2026 | [Impression de diplômes sécurisés pour le compte de l'Ecole Normale Supérieure de Fès.](2026-12-23_57-2026_433851.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
@@ -49,18 +46,32 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 32/12/FOC/26 | [Achat d’impression pour la FLASH AM](2026-12-24_32-12-FOC-26_434649.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 24/12/2026 12:00 | 31/12/FOC/26 | [Achat d’impression pour la FLASH AM](2026-12-24_31-12-FOC-26_434648.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 24/12/2026 13:00 | 23/FNC/2026/FSAO | [Prestation d’impression des actes du colloque international sur la poésie amazighe 2026.](2026-12-24_23-FNC-2026-FSAO_434794.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 24/12/2026 13:00 | 13/CPMAC/2026 | [Imprission sur des articles textiles et d'accessoires promotionnels personnalisés à l'effigie de la (CPMAC).](2026-12-24_13-CPMAC-2026_434907.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 24/12/2026 13:00 | 11/CPMAC/2026 | [Impression sur supports de communication institutionnelle et d'articles promotionnels personnalisés au logo de la CPMAC.](2026-12-24_11-CPMAC-2026_434878.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 24/12/2026 14:00 | 84/2026 | [Frais de publicité, d'impression et de production de supports audio-visuels relative à l’organisation de la foire provin](2026-12-24_84-2026_434583.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
+| 24/12/2026 14:00 | 24/2026 | [Frais d'impression un ouvrage en faveur d’équipe de recherche de laboratoire de LARGESS de la FEG d’El Jadida au titre d](2026-12-24_24-2026_434984.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
+| 24/12/2026 14:00 | 57/12/FNC2026 | [Impression d’ouvrage pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-24_57-12-FNC2026_434301.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 14:00 | 56/12/FNC2026 | [Impression d’ouvrage pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-24_56-12-FNC2026_434299.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 14:15 | 25/2026 | [Frais d'impression au profit de laboratoire de LARGESS de la FEG d’El Jadida au titre de l’année 2026.](2026-12-24_25-2026_435008.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 15:00 | 72/CAO/2026 | [Impression et pose d’une toile PVC imperméable pour le revêtement du pignon triangulaire du chapiteau](2026-12-24_72-CAO-2026_434852.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | TAOURIRT |
 | 24/12/2026 15:00 | 47/2026 | [Impression des cachets et impression sur Papiers et sur différents tissus au profit la Direction Provinciale du MENPFPQ ](2026-12-24_47-2026_434818.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
 | 24/12/2026 15:00 | 17/2026 | [Prestation d'impression des devoirs de contrôle continu au profit des élèves des établissements pionniers (Riyada) de la](2026-12-24_17-2026_434721.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
+| 24/12/2026 15:00 | 26/2026 | [Impression des feuilles d’examens au profit des FSJP de Ksar El Kebir et Tétouan et du FEG de Tétouan – Université Abdel](2026-12-24_26-2026_434961.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
+| 24/12/2026 15:00 | 47/2026 | [Impression d’ouvrage pour les Laboratoires de la Faculté des Lettres et des Sciences Humaines Saïs Fès 9081044](2026-12-24_47-2026_434416.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
 | 24/12/2026 16:00 | BC40/2026/ABHS | [Impression et édition des documents du Conseil d’Administration (Session 2026).](2026-12-24_BC40-2026-ABHS_433165.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 24/12/2026 17:00 | 48/2026 | ❌ [Impression d’ouvrage pour les Laboratoires de la Faculté des Lettres et des Sciences Humaines Saïs Fès 9081044](2026-12-24_48-2026_434996.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | MAROC, FES |
+| 25/12/2026 09:00 | 108/26 | [Impression de livre intitulé"التربية الدامجة في عصر التيكنولوجيا الذكية و التحديات الفرص الراهنة و الرهانات المستقبلية '](2026-12-25_108-26_434920.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
+| 25/12/2026 09:00 | 107/26 | [Impression de livre intitulé"الدرس البلاغي بالمغرب و منهج علمائه في تعريف المسطلح'' au profit de l'ENS de Meknès](2026-12-25_107-26_434914.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 25/12/2026 10:00 | 37/2026/AUKH | [Conception, Personnalisation, Impression et Fourniture des agendas et des Coffrets VIP et Standards pour le compte de l’](2026-12-25_37-2026-AUKH_434121.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 28/12/2026 14:45 | 13/12/FNC/2026 | [Impression des T-shirt et casquette sport pour le compte de la Présidence de l’Université Ibn Zohr.](2026-12-28_13-12-FNC-2026_434306.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (214)
+## Clôturés (217)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
+| 22/12/2026 14:30 | 38/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-22_38-BC-2026_433897.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 22/12/2026 12:00 | 39/ESTE/2026 | [Prestation d’impression](2026-12-22_39-ESTE-2026_433881.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 12:00 | 34/ESTE/2026 | [Prestation d'impression](2026-12-22_34-ESTE-2026_433871.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 12:00 | 25/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-22_25-2026_433870.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
@@ -158,6 +169,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | BC-31/AREP-DOE/2026 | [Impression de supports de communication pour le compte de l’AREP.](2026-12-16_BC-31-AREP-DOE-2026_430644.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 16/12/2026 17:00 | 37/2026 | [Impression des plaques signalétiques de bureau au profit du l’ISPITS LAAYOUNE](2026-12-16_37-2026_430517.md) | INSTITUT SUPERIEUR DES PROFESSIONS INFERMIERES ET DES TECHNIQUES DE SANTE - LAAYOUNE | LAAYOUNE |
 | 16/12/2026 17:00 | 101/2026/DMSPSD | [Diverses impressions destinées aux SRES relevant de la Délégation de la Santé et de la Protection Sociale de la Province](2026-12-16_101-2026-DMSPSD_430687.md) | Délégation Provinciale de Driouch | DRIOUCH |
-| 16/12/2026 16:30 | 9/2026 | [Impression des supports de communication pour le compte de la Direction de la Coopération, du Partenariat et de la Commu](2026-12-16_9-2026_430574.md) | DIRECTION DE LA COOPERATION DU PARTENARIAT ET DE LA COMMUNICATION | RABAT |
-| 16/12/2026 15:30 | 57/FSJESS/2026 | [Impression dans le cadre d'un événement](2026-12-16_57-FSJESS-2026_430466.md) | FACULTE DES SCIENCES JURIDIQUES,ECONOMIQUES ET SOCIALE – SOUISSI | MAROC, RABAT |
-| 16/12/2026 15:30 | 56/2026/INSEA | [Travaux d’impression personnalisée pour le compte de l’Institut National de Statistique et d’Economie Appliquée (INSEA).](2026-12-16_56-2026-INSEA_430441.md) | INSTITUT NATIONAL DE STATISTIQUE ET D'ECONOMIE APPLIQUEE | RABAT |

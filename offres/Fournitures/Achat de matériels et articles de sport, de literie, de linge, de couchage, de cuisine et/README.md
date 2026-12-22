@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 23/12/2026 13:00 | 25/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-23_25-2026_434215.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
@@ -18,11 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 60/2026 | [Achat d'articles de sport pour cite universitaire sais 1 Fès.](2026-12-24_60-2026_434220.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 24/12/2026 14:30 | 137/2026 | [Acquisition des articles de sport](2026-12-24_137-2026_435019.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 15:00 | 59/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-25_59-2026_434998.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 
-## Clôturés (187)
+## Clôturés (188)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
 | 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
 | 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -122,4 +124,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:15 | 24.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-14_24-2026-DPSI_429451.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
 | 14/12/2026 16:00 | 73/2026 | [Acquisition du matériel et des équipements de cuisine au profit des établissements de la deuxième chance relevant de la ](2026-12-14_73-2026_428073.md) | Direction Provinciale du MEN FES | FES |
 | 14/12/2026 16:00 | 06/2026/INDH | [Equipement d'atelier de cuisine du centre UNFM Ouislane Préfecture de Meknès](2026-12-14_06-2026-INDH_428749.md) | GOUVERNEUR DE LA PREFECTURE DE MEKNES | MEKNES |
-| 14/12/2026 14:00 | 28/2026 | [Achat de la matière d’œuvre et petit outillage « Articles de sport » pour le complexe de formation BERKANE.](2026-12-14_28-2026_427974.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |

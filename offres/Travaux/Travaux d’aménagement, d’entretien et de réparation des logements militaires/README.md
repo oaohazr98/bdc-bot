@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 14:30 | 24/2026 | [TRAVAUX D'AMENAGEMENTET DE REHABILITATION DES BATIMENTS ADMINISTRATIFS : BATIMENTS RELEVANT DES SERVICE DES FORCES AUXIL](2026-12-24_24-2026_435039.md) | PREFECTURE de SALE | SALE |
 
 ## Clôturés (2)
 

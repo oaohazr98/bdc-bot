@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 126/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-24_126-2026-CHM6M_434394.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | 125/2026/CHM6M | [Achat de pièces de rechange de matériel médico-technique pour les besoins de l'Hôpital Ibn Tofail, relevant du Centre Ho](2026-12-24_125-2026-CHM6M_434385.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | BCHMS/51/2026 | [ACHAT D'UN APPAREIL DE REEDUCATION PERINEALE](2026-12-24_BCHMS-51-2026_434729.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 24/12/2026 14:30 | 11/2026 | [Achat des Manodétendeurs avec débitmètre à bille de La District sanitaire de Sidi Bennour.](2026-12-24_11-2026_434705.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (78)

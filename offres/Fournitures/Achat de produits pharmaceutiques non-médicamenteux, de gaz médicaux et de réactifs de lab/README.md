@@ -6,15 +6,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 23/12/2026 12:00 | 17/2026/CRRAAGD | [Achat de gaz pour les laboratoires relevant du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_17-2026-CRRAAGD_434090.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 09:30 | 38/12/FNC/2026 | [Recharge des bouteilles de Gaz d'AZOTE, d’ARGON et d’Air synthétique pour le Département de Chimie de la Faculté des Sci](2026-12-24_38-12-FNC-2026_434564.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 12:00 | 71/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-24_71-2026_434756.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
+| 25/12/2026 10:00 | 104/2026/CRRAR | [Achat de produits pharmaceutiques (non médicamenteux) pour le Centre Régional de la Recherche Agronomique de Rabat.](2026-12-25_104-2026-CRRAR_434921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 
-## Clôturés (78)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |
 | 21/12/2026 12:00 | 14/2026/CAAT | [Achat de produits désinfectants au profit de la commune Ain Attig.](2026-12-21_14-2026-CAAT_432644.md) | Commune d' AIN ATTIG | SKHIRATE-TEMARA |
 | 21/12/2026 12:00 | 051/2026 | [Achat de réactifs de laboratoire au profit de la Cité d’Innovation et de Transfert de Technologies (CITT) de l’Universit](2026-12-21_051-2026_432837.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 34/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUE.](2026-12-24_34-2026_434551.md) | Commune rurale de SMIA | TAZA |
 | 24/12/2026 12:00 | 38/2026 | [Achat de Pièces de rechange et pneumatique pour les véhicules et engins.](2026-12-24_38-2026_434824.md) | Collectivité territoriale de OUED EL MAKHAZINE | KENITRA |
 | 24/12/2026 14:00 | 18/2026 | [acquisition des pieces de rechanges et pneumatique pour vehicules et engins de la commune tilmi](2026-12-24_18-2026_434836.md) | Commune rurale de TILMI | TINGHIR |
+| 24/12/2026 15:15 | 17/IDA/2026 | [FOURNITURE DES PIECES DE RECHANGE ET PNEUMATIQUE POUR VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE ](2026-12-24_17-IDA-2026_435063.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
 
 ## Clôturés (38)
 

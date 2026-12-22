@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,7 +17,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 49/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-23_49-2026_434436.md) | Commune MESKALA | ESSAOUIRA |
 | 24/12/2026 10:00 | 20/2026 | [ACHAT DE TOUT-VENANT AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION D'AMENAGEMENT](2026-12-24_20-2026_434606.md) | Province de EL HAJEB | EL-HAJEB |
 | 24/12/2026 12:30 | 29/2026 | [ACHAT DE PEINTURE](2026-12-24_29-2026_434849.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
+| 24/12/2026 14:00 | 41/CTASRIR/2026 | [Achat de chaux](2026-12-24_41-CTASRIR-2026_434919.md) | Commune d' ASRIR | GUELMIM |
 | 24/12/2026 15:00 | 29/2026 | [Achat de tout venant GNF pour le compte de la commune Ain Jemaa](2026-12-24_29-2026_434850.md) | COMMUNE AIN JEMAA | MEKNES |
+| 25/12/2026 12:00 | 33/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE](2026-12-25_33-2026_434761.md) | Commune urbaine de BOUFKRANE | MEKNES |
 
 ## Clôturés (160)
 

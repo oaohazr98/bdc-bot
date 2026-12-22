@@ -2,11 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 15:00 | 19/2026 | [fourniture et pose des plaques de signalisation verticales à Ia Commune Haddada](2026-12-23_19-2026_434310.md) | Collectivité territoriale de HADDADA | KENITRA |
+| 24/12/2026 13:00 | 12/CPMAC/2026 | [Acquisition de coffrets agendas et accessoires institutionnels personnalisés, année 2027](2026-12-24_12-CPMAC-2026_434902.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 24/12/2026 14:30 | 98/2026/CJ | [Fourniture de panneaux de signalisation routière et d’équipements de balisage](2026-12-24_98-2026-CJ_434982.md) | Commune urbaine de JERADA | JERADA |
 | 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 
 ## Clôturés (15)

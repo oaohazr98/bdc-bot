@@ -2,9 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (3)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 13:00 | 46/2026 | [Acquisition de sacs transparents réutilisables au profit de la Bibliothèque Nationale du Royaume du Maroc](2026-12-24_46-2026_434865.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
+| 24/12/2026 14:50 | 22/2026/CP | [Achat de sac en plastique pour le parc de conseil provincial de Boujdour.](2026-12-24_22-2026-CP_434332.md) | Province de BOUJDOUR | BOUJDOUR |
+| 24/12/2026 15:00 | 29/BI/2026/MRK | [Achat de produits d'emballage pour CRRA de Marrakech](2026-12-24_29-BI-2026-MRK_434959.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 
 ## Clôturés (8)
 

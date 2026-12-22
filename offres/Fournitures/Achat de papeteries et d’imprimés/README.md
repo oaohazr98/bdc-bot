@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | BCHSR/67/2026 | [Impression du bulletin d'information de l'Hôpital des spécialités Rabat.](2026-12-24_BCHSR-67-2026_432364.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 24/12/2026 11:00 | HMAS/8/2026 | [achat des imprimés](2026-12-24_HMAS-8-2026_433313.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 24/12/2026 13:00 | 08/12/FNC/2026 | [Travaux d’impression pour divers évènements organisé par la Faculté de Médecine et de Pharmacie de Laâyoune](2026-12-24_08-12-FNC-2026_434813.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 24/12/2026 13:00 | 1/FSJPTe/2026 | [Achat de Ramette Papier Blanc A4](2026-12-24_1-FSJPTe-2026_434752.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |
 
 ## Clôturés (79)
 

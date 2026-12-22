@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:30 | 41/2026 | [ACHAT DES CADEAUX REMIS EN PRIX A L’OCCASION DU TOURNOI DE FOOTBALL DU MOI DE RAMADAN POUR LE COMPTE DES TERRAINS DE PRO](2026-12-23_41-2026_434235.md) | Commune urbaine de BERKANE | BERKANE |
 | 24/12/2026 12:00 | 33/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-24_33-12-FOC-26_434650.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 24/12/2026 13:10 | 14/CPMAC/2026 | [Fourniture de trophées, personnalisés au logo et aux inscriptions de la CPMAC, destinés aux cérémonies et manifestations](2026-12-24_14-CPMAC-2026_434916.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 24/12/2026 13:30 | 39/206 | [Achat de cadeaux remis en prix pour le compte de l’Arrondissement Yacoub EL Mansour.](2026-12-24_39-206_434931.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
 | 24/12/2026 16:30 | 62/2026/SAD/GSTTTA | [Achat Des Drapeaux et Cadre contenant le Portrait Officiel de Sa Majesté le Roi Mohammed VI pour les besoins du Groupeme](2026-12-24_62-2026-SAD-GSTTTA_434544.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 10:00 | 152/2026 | [Tampon encreur 110 × 70 mm, encre noire](2026-12-25_152-2026_434703.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 

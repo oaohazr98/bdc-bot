@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 23/12/2026 13:00 | 30/2026/CAK | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-23_30-2026-CAK_434178.md) | Commune AKARMA | REHAMNA |
@@ -20,12 +19,16 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 56/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud.](2026-12-24_56-2026_434796.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
 | 24/12/2026 12:00 | 21/2026 | [AMENAGEMENT DE TROIS METFIYAS A LA COMMUNE TERRITORIALE TARGA NTOUCHKA](2026-12-24_21-2026_434733.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
 | 24/12/2026 12:00 | 75/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-24_75-2026_434050.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 24/12/2026 12:00 | 51/2026 | [Travaux d’aménagement du centre de Meskala – Province d’Essaouira](2026-12-24_51-2026_434747.md) | Commune MESKALA | ESSAOUIRA |
+| 24/12/2026 12:00 | 33/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-24_33-2026_434719.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
 | 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
+| 25/12/2026 16:00 | BC.35/2026 | [TRAVAUX DE REHABILITATION ET AMENAGEMENT D’UN DEPOT COMMUNAL](2026-12-25_BC-35-2026_434882.md) | Commune territorial AKKA IGHANE | TATA |
 
-## Clôturés (179)
+## Clôturés (180)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 22/12/2026 10:00 | 15/2026 | [Aménagement des pistes au douars : Aghroud Elia, Aghroud Soufla, Maalouma Oulad Ayad, Maalouma Ermel, Maalouma ghemara f](2026-12-22_15-2026_432710.md) | Commune rurale de S. YAHIA BNI ZEROUAL | TAOUNATE |
@@ -125,4 +128,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
 | 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
 | 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |
-| 15/12/2026 11:00 | 30/2026 | [voies urbaines : aménagement et signalisation des routes](2026-12-15_30-2026_425885.md) | COMMUNE OULED YAICH | BENI MELLAL |

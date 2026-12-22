@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:00 | EQUIP-UMF01/26 | [Acquisition de matériel informatique pour l’Unité mobile de formation N°10 relevant de la DRDT-OFPPT](2026-12-22_EQUIP-UMF01-26_430158.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | OUARZAZATE |
 | 23/12/2026 10:00 | 61/CNESTEN/2026 | [Acquisition et livraison de toners et de cartouches pour les imprimantes du CNESTEN](2026-12-23_61-CNESTEN-2026_433337.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 23/12/2026 12:00 | 14-12/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-23_14-12-2026_429147.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 23/12/2026 12:00 | FSBM_BC_141/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-23_FSBM_BC_141-26_434068.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
@@ -34,17 +33,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 34/12/FOC/26 | [ACHAT DE FOURNITURE INFORMATIQUE AU PROFIT DE LA FLASH.](2026-12-24_34-12-FOC-26_434652.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 24/12/2026 12:00 | 12/2026 | [ACHAT DE FOURNITURE POUR EINFORMATIQUE](2026-12-24_12-2026_434638.md) | Arrondissement de AL-FIDA | CASABLANCA |
 | 24/12/2026 12:00 | 117/FSTE-2026 | [Achat de fourniture informatique destiné au Département de Géosciences de la FST Errachidia](2026-12-24_117-FSTE-2026_434320.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 24/12/2026 12:00 | 40/2026 | [Achat de disque dur externe au profit de la FMSN](2026-12-24_40-2026_434748.md) | FONDATION MOHAMMED VI POUR LES OEUVRES SOCIALES DU PERSONNEL DE LA SURETE NATIONALE | RABAT |
+| 24/12/2026 12:00 | BC91/ESTBM/26 | [achat de fourniture informatique au compte d'ESTBM](2026-12-24_BC91-ESTBM-26_434127.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 24/12/2026 13:00 | 23/12/HB/2026 | [Achat de Fournitures Informatiques](2026-12-24_23-12-HB-2026_434753.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 14:00 | 52/2026/AREP-CS | [ACHAT DES TONERS AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS, REGION CASABLANCA-SETTAT](2026-12-24_52-2026-AREP-CS_434535.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 24/12/2026 14:00 | 44/2026 | [Achat des fournitures informatiques pour La Faculté d’Economie et de Gestion de Béni Mellal](2026-12-24_44-2026_434995.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
+| 24/12/2026 14:00 | 43/2026 | [Achat des fournitures informatiques pour La Faculté d’Economie et de Gestion de Béni Mellal](2026-12-24_43-2026_434988.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
+| 24/12/2026 14:00 | 90/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-24_90-2026-DRF_434952.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 24/12/2026 16:30 | 63/2026/SAD/GSTTTA | [L'ACHAT DE MANODETENDEURS AVEC BARBOTEURS.](2026-12-24_63-2026-SAD-GSTTTA_434547.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 16:30 | 20/2026 | [Achat de la Matière d'œuvre (Gestion et reseau) pour CFP Khouribga](2026-12-24_20-2026_434539.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 24/12/2026 20:00 | 22/FNC/2026/FSAO | [ACHAT DE LA FOURNITURE POUR MATERIEL INFORMATIQUE POUR BESOIN DE LA FACULTE.](2026-12-24_22-FNC-2026-FSAO_434496.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 25/12/2026 12:00 | 121/2026/DRANEF-MS | [Achat de fournitures informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Marrak](2026-12-25_121-2026-DRANEF-MS_434851.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
 
-## Clôturés (282)
+## Clôturés (283)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:00 | EQUIP-UMF01/26 | [Acquisition de matériel informatique pour l’Unité mobile de formation N°10 relevant de la DRDT-OFPPT](2026-12-22_EQUIP-UMF01-26_430158.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | OUARZAZATE |
 | 22/12/2026 14:00 | 71/CF/2026 | [Acquisition de fournitures informatiques pour la Faculté des Sciences de l'Éducation – Rabat ;](2026-12-22_71-CF-2026_432969.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 22/12/2026 12:00 | 07/12/FNC/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-22_07-12-FNC-2026_433180.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | 22/2026/DRCALSH | [Achat de fourniture pour matériel informatique au profit de la Direction Régionale du Conseil Agricole de Laayoune Sakia](2026-12-22_22-2026-DRCALSH_433262.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
@@ -144,4 +149,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 53/2026 | [Achat de fournitures pour matériel informatique, destine au Commandement Régional de la Protection Civile Rabat-Sale-Ken](2026-12-17_53-2026_430994.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 17/12/2026 12:00 | 16/2026/OFPPT/CMC-BMK | [Achat de matière d’œuvre pour la formation en réseau informatique et télécoms pour la Cité des Métiers et des Compétence](2026-12-17_16-2026-OFPPT-CMC-BMK_430677.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 17/12/2026 12:00 | 7/2026 | [Fournitures pour matériel technique et informatique](2026-12-17_7-2026_430668.md) | Commune SIDI AB LJALIL | ESSAOUIRA |
-| 17/12/2026 12:00 | 06/2026 | [Fournitures pour matériel technique et informatique](2026-12-17_06-2026_415328.md) | ETABLISSEMENT DE COOPERATAION INTERCOMMUNALE CHAMAL AL GHARBI | TETOUAN |

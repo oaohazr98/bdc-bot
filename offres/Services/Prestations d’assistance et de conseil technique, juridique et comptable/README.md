@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 24/12/2026 12:00 | 55/CUC/2026 | [Frais d'assistance technique](2026-12-24_55-CUC-2026_434673.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 24/12/2026 12:00 | 58/2026 | [Assistance technique des travaux d’aménagement et équipement d’un terrain de proximité relevant de la Commune Azaghar N’](2026-12-24_58-2026_434645.md) | REGION DE SOUS-MASSA | TAROUDANNT |
+| 24/12/2026 13:45 | 105/2026/CRRATNG | [Inventaire physique, le rapprochement physico comptable et la mise à jour du fichier des immobilisations du CRRA de Tang](2026-12-24_105-2026-CRRATNG_434949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, LARACHE, AL HOCEIMA |
 | 25/12/2026 09:00 | 81/2026/INRA | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations de l’administ](2026-12-25_81-2026-INRA_434647.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 29/2026 | [Achat de matériels d'éclairage public au profit de la commune AGAFAY préfecture de Marrakech.](2026-12-24_29-2026_434134.md) | Commune AGAFAY | MARRAKECH |
 | 24/12/2026 12:00 | 25/2026/CEK/BC | [ACHAT DE MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC POUR LA COMMUNE D’EL-KSIBA.](2026-12-24_25-2026-CEK-BC_434379.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
 | 24/12/2026 12:00 | 05/2026 | [ACHAT DE MATERIEL POUR ECLAIRAGE PUBLIC.](2026-12-24_05-2026_434771.md) | Commune urbaine de DEBDOU | TAOURIRT |
+| 25/12/2026 12:00 | 20/2026 | [ACHAT DE MATERIEL D’ENTRETIEN D’ELECTRICITE PUBLIQUE](2026-12-25_20-2026_434792.md) | Commune rurale de BOUHLOU | TAZA |
 
 ## Clôturés (109)
 

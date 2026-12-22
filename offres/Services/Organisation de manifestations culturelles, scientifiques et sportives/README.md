@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 79/CUT/2026 | [Achat d’Eau minéral pour les étudiants participe aux activités sportives de la Cité Universitaire de Tétouan.](2026-12-23_79-CUT-2026_434398.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 23/12/2026 16:00 | 24/2026 | [FRAIS D'ANIMATION ARTISTIQUE ET CULTURELLE](2026-12-23_24-2026_434470.md) | Commune de AGHBALOU | MIDELT |
 | 24/12/2026 12:00 | Consultation152-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-24_Consultation152-2026ENSAM_434584.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 24/12/2026 13:00 | 134/2026 | [Organisation de manifestations culturelles et sportives](2026-12-24_134-2026_434859.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 
 ## Clôturés (45)
 

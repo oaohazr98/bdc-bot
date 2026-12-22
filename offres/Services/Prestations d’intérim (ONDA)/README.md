@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 12:00 | DP_048/NDR/26 | [Externalisation des prestations rendues au niveau des comptoirs d’information, de gestion des flux et d’orientation des ](2026-12-23_DP_048-NDR-26_433368.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
+| 25/12/2026 09:00 | 0045/DP/EUN/2026 | [Externalisation des prestations rendues au niveau des comptoirs d’information au sein de l’aéroport Laâyoune Hassan 1er ](2026-12-25_0045-DP-EUN-2026_435079.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
 
 ## Clôturés (1)
 

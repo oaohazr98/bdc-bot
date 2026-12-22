@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (58)
+## ⏳ En cours (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -53,11 +53,27 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | BC-148-PR-2026 | [Prestations de réception et de restauration pour les commissions de passage de grade au profit de la Présidence de l’Uni](2026-12-24_BC-148-PR-2026_434497.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 24/12/2026 12:00 | BDC100/GISCAE/2026 | [Hébergement d’un invité de l’EMBA - Groupe ISCAE, dans un hôtel de 3 étoiles à Casablanca et ce, du 19 au 22 Février 202](2026-12-24_BDC100-GISCAE-2026_432707.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
 | 24/12/2026 12:00 | BDC98/GISCAE/2026 | [Hébergement d’un invité de l’EMBA - Groupe ISCAE, dans un hôtel de 3 étoiles à Casablanca et ce, du 07 au 10 Janvier 202](2026-12-24_BDC98-GISCAE-2026_432696.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
+| 24/12/2026 12:00 | 06/2026/CPM | ❌ [Prestation de restauration pour le compte du Conseil Préfectoral de Mohammedia.](2026-12-24_06-2026-CPM_434104.md) | PREFECTURE de MOHAMMEDIA | MOHAMMADIA |
 | 24/12/2026 12:30 | 48/2026/CAGCS | [Restauration au profit des membres de la Chambre d'Agriculture de la région Casablanca-Settat et des responsables des se](2026-12-24_48-2026-CAGCS_434240.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA |
 | 24/12/2026 12:30 | 33/2026 | [Accueil de la délégation capverdienne au Maroc, prestation d’hébergement et de restauration au profit de la commune de T](2026-12-24_33-2026_434841.md) | Commune urbaine de TAFRAOUT | TIZNIT |
 | 24/12/2026 12:30 | 06-2026 | [Achat de produit d'alimentation générale Dans le Cadre des examens de la session d'automne 2027](2026-12-24_06-2026_434828.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 24/12/2026 13:00 | 32/2026 | [Prestation d’hébergement et de restauration au profit de la commune de Tafraout :](2026-12-24_32-2026_434829.md) | Commune urbaine de TAFRAOUT | TIZNIT |
+| 24/12/2026 13:00 | 39/12/foc/26 | [Restauration au profit du personnel et des invités de la FLASH AM](2026-12-24_39-12-foc-26_434886.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 24/12/2026 13:00 | 38/12/FOC/26 | [ACHAT DE SERVICE D’HEBERGEMENT AU PROFIT DE LA FLASH](2026-12-24_38-12-FOC-26_434862.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | RABAT |
+| 24/12/2026 13:00 | 37/12/foc/26 | [ACHAT DE SERVICE D’HEBERGEMENT AU PROFIT DE LA FLASH](2026-12-24_37-12-foc-26_434857.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | TAROUDANNT |
+| 24/12/2026 13:30 | 96/2026 | [Prestation de restauration (déjeuners ou dîners) dans un établissement haut de gamme située à Tétouan, au profit des inv](2026-12-24_96-2026_434929.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 24/12/2026 13:30 | 95/2026 | [Prestation d'hébergement à Tétouan (Réservé aux Hotels situé à la ville de Tétouan) pour les invités de la Faculté des S](2026-12-24_95-2026_434922.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 24/12/2026 14:00 | 07/2026/CPM | [Prestation de restauration pour le compte du Conseil Préfectoral de Mohammedia.](2026-12-24_07-2026-CPM_434806.md) | PREFECTURE de MOHAMMEDIA | MOHAMMADIA |
+| 24/12/2026 14:00 | 709/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-24_709-2026_434990.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
+| 24/12/2026 14:00 | 23/2026/INV/DRCA-CS | [Restauration des participants aux journées de formation organisées par la Direction Régionale du Conseil Agricole de Cas](2026-12-24_23-2026-INV-DRCA-CS_434950.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA, SIDI BENNOUR |
+| 24/12/2026 14:00 | BC-121/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-24_BC-121-2026_434897.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 24/12/2026 14:00 | BC-120/2026 | [Frais d’hébergement au profit du personnel, des professeurs, des invités, des participants aux séminaires, colloques , e](2026-12-24_BC-120-2026_434889.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 24/12/2026 15:00 | 71/BA/IAV/2026 | [Prestation de restauration dans le cadre du Projet 1668.](2026-12-24_71-BA-IAV-2026_435027.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 24/12/2026 15:00 | 29/2026 | [Hébergement des participants aux formations continues pour le compte du Centre Régional des Métiers de l’Education et de](2026-12-24_29-2026_434999.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 24/12/2026 15:30 | 30/2026 | [Prestations de restauration pour les participants aux formations continues pour le compte du Centre Régional des Métiers](2026-12-24_30-2026_435061.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 24/12/2026 16:00 | 31/2026 | [Prestations de restauration pour le compte du Centre Régional des Métiers de l’Education et de la Formation Beni Mellal ](2026-12-24_31-2026_435086.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
+| 24/12/2026 16:00 | 63/26 | [prestation d’hôtelier , d'hébergements de réception et de restauration](2026-12-24_63-26_435022.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 16:00 | 23/2026/BP | [Prestations de réception et de restauration pendant l'organisation des réunions, journées d'études, congrès, cérémonies ](2026-12-24_23-2026-BP_434936.md) | Province de EL JADIDA | EL JADIDA |
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |

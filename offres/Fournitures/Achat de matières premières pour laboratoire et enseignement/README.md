@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 23/12/2026 12:30 | 11/1/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-23_11-1-FNC-2026_434174.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 23/12/2026 13:00 | 156/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRES ET ENSEIGNEMENT](2026-12-23_156-ESTS-2026_434097.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -20,11 +19,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 11:00 | 89/FSR/2026 | [Achat de matières premières dans le cadre du projet prima valonstones pour les besoins de la Faculté des Sciences 4 Aven](2026-12-24_89-FSR-2026_433506.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 24/12/2026 11:00 | 19/12/PUCD/2026 | [Achat de matière première au profit du laboratoire EBVRV/AP de la Faculté des Sciences d’El Jadida dans le cadre du proj](2026-12-24_19-12-PUCD-2026_434578.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 24/12/2026 12:00 | 21/12/fnc/2026 | [Achet de matière première et consommable pour le compte de L'ENSAA 2026](2026-12-24_21-12-fnc-2026_434666.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 12:00 | 92/FSR/2026 | [Achat de matières premières dans le cadre du projet ACQM pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battou](2026-12-24_92-FSR-2026_434690.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 13:30 | 93/FSR/2026 | [Achat de matières premières dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battout](2026-12-24_93-FSR-2026_434731.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 14:00 | 04/12/BC/2026 | [Achat de matières premières pour laboratoire et enseignement.](2026-12-24_04-12-BC-2026_434973.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
+| 24/12/2026 14:00 | 05/12/FNC/2026 | [Achat de matières premières pour la filière SVT.](2026-12-24_05-12-FNC-2026_434948.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 24/12/2026 15:00 | 139/2026 | [Acquisition de bobines](2026-12-24_139-2026_435051.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 15:00 | 21/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-24_21-12-PUCD-2026_434798.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 
-## Clôturés (52)
+## Clôturés (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 51/2026 | [Achat de matières d’œuvre et de matières premières pour laboratoire et enseignement.](2026-12-22_51-2026_432973.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 22/12/2026 12:00 | 054/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_054-2026_433675.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 22/12/2026 12:00 | 29-INV-2026 | [Achat de matières premières et de fournitures d’enseignement destinées aux travaux pratiques des étudiants de l'IPSM de ](2026-12-22_29-INV-2026_433818.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |

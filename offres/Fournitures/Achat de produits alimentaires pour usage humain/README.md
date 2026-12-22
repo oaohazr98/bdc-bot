@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 21:00 | 46/2026/ESEFBM | [Achat de produits alimentaires au profit de L'ESEF-BM](2026-12-23_46-2026-ESEFBM_434610.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
 | 24/12/2026 10:00 | CFPKhenifra-34/2026 | [Acquisition des produits alimentaires pour usage humain pour l’internat ISTA 2 KHENIFRA du Complexe de Formation Profess](2026-12-24_CFPKhenifra-34-2026_433774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 | 24/12/2026 12:00 | 66/2026 | [Achat de produits alimentaires pour l'ENCG Casablanca](2026-12-24_66-2026_434730.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
+| 24/12/2026 13:30 | 22/2026 | [Achat de produits alimentaires pour les invités de la Faculté d’économie et de gestion d’El Jadida au titre de l'année 2](2026-12-24_22-2026_433999.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 15:00 | 09/2026CFP | [Achat de produits alimentaires pour usage humain, destiné à la formation des filières de l’art culinaire au profit du co](2026-12-24_09-2026CFP_434698.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOUNATE | TAOUNATE |
 
 ## Clôturés (88)

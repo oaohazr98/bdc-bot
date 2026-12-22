@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 15:00 | 20/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces](2026-12-22_20-2026_433901.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 23/12/2026 12:00 | 111/FSTE-2026 | [Achat de matériel audio-visuel dans le cadre du Master TA SIDI](2026-12-23_111-FSTE-2026_433896.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 23/12/2026 14:00 | 03/2026/C.TT | [Achat des matériels de sonorisation, pour La Commune de Tan-Tan, Province de Tan-Tan.](2026-12-23_03-2026-C-TT_434105.md) | Commune urbaine de TAN-TAN | TAN-TAN |
@@ -22,13 +20,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 28/2026 | [Achat de matériel techniques et matériel de l'audiovisuel commune Bab Boudir Province de TAZA](2026-12-24_28-2026_434543.md) | COMMUNE BAB BOUDIR | TAZA |
 | 24/12/2026 12:00 | 54/26 | [Achat de matériels visuelles](2026-12-24_54-26_433646.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | AvisN81/2026 | [Installation d’un mur d’image à l’Annexe de Taourirt](2026-12-24_AvisN81-2026_434232.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED I | OUJDA-ANGAD |
+| 24/12/2026 13:00 | 03/12/BC/2026 | [Acquisition des écrans interactifs intelligents au profit du Complexe Horticole d’Agadir](2026-12-24_03-12-BC-2026_434563.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
+| 24/12/2026 16:00 | 62/26 | [Achat de matériels d'enseignements](2026-12-24_62-26_434933.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 24/12/2026 16:00 | 89/2026 | [Fourniture, pose, installation et mise en service d'un écran tactile interactif 55 pouces UHD 4K et téléviseur LED 4K de](2026-12-24_89-2026_434872.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 25/12/2026 09:00 | 28/2026 | [Acquisition de caméras de vidéosurveillance au profit de la Direction Régionale et des Directions Provinciales de l’Entr](2026-12-25_28-2026_434347.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 25/12/2026 12:00 | 117/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-25_117-2026_434883.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 
-## Clôturés (167)
+## Clôturés (169)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 22/12/2026 15:00 | 20/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces](2026-12-22_20-2026_433901.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 22/12/2026 12:30 | 13/2026 | [Achat de matériel didactique, pédagogique et audio-visuel pour le compte de la Direction Régionale de l’ONSSA de Souss M](2026-12-22_13-2026_433641.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | 24/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-22_24-ENCGM-2026_433399.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 28-INV-2026 | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-22_28-INV-2026_433813.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
@@ -127,5 +131,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 20/DPAS/2026 | [Achat télévision smart au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_20-DPAS-2026_429294.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
 | 14/12/2026 12:00 | 134/2026 | [projet STUDIO TIMIZAR au profit de l’autoentrepreneur MOHAMED ELGHAZI.](2026-12-14_134-2026_429271.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
 | 14/12/2026 12:00 | 118/INDH/2026 | [Équipement de l’École 2SCoding de Selouane en matériel audiovisuel, dans le cadre de l’INDH – Province de Nador.](2026-12-14_118-INDH-2026_428975.md) | GOUVERNEUR DE NADOR | NADOR |
-| 14/12/2026 12:00 | 19/DPAS/2026 | [Achat de télécommande de présentation au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_19-DPAS-2026_429286.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
-| 14/12/2026 11:00 | 24.FLAM.2026 | [Achat de matériel audiovisuel au profit de la Faculté de Langue Arabe de Marrakech . La présentation du catalogue est ob](2026-12-14_24-FLAM-2026_426815.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |

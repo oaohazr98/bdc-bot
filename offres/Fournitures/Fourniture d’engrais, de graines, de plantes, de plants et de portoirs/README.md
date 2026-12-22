@@ -6,18 +6,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 14:15 | 40/2026/DRANEF-DT | [La fourniture de 21 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-22_40-2026-DRANEF-DT_433548.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 23/12/2026 12:30 | 38/2026 | [ACHAT D’ARBRES ET PLANTES AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-23_38-2026_434159.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |
 | 23/12/2026 16:00 | 64/2026 | [Achat d’arbres et de plantes](2026-12-23_64-2026_434191.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
 | 23/12/2026 19:15 | 39/2026 | [ACHAT D’ARBRES ET PLANTES AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-23_39-2026_434590.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |
 | 24/12/2026 12:00 | BC14-2026 | [ACHAT D’ENGRAIS](2026-12-24_BC14-2026_434237.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
 | 24/12/2026 12:00 | BC13-2026 | [ACHAT DE GRAINES ET FLEURS DE PLANTATION](2026-12-24_BC13-2026_434229.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
 | 24/12/2026 12:00 | BC16-2026 | [ACHAT D’ARBRES ET DE PLANTES](2026-12-24_BC16-2026_434261.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
+| 24/12/2026 13:00 | 492/ENA/2026 | [Achats d'engrais pour la Ferme Pédagogique et de Recherche de l'ENA de Meknès](2026-12-24_492-ENA-2026_434880.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 
-## Clôturés (52)
+## Clôturés (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 14:15 | 40/2026/DRANEF-DT | [La fourniture de 21 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-22_40-2026-DRANEF-DT_433548.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 22/12/2026 10:00 | 96/2026/CRRAR | [Fourniture de plantes pour le Domaine Expérimental Jardin d'Essais Botaniques relevant du Centre Régional de la Recherch](2026-12-22_96-2026-CRRAR_432949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 10:00 | 26-INV-2026 | [Fourniture de plants ornementaux destinés au polygone pédagogique de production végétale de l’IPSM de Mohammedia.](2026-12-22_26-INV-2026_433807.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 21/12/2026 11:30 | 89/2026/CRRAR | [Fourniture d’engrais pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre de Projet PROMEDRICE & N](2026-12-21_89-2026-CRRAR_432023.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |

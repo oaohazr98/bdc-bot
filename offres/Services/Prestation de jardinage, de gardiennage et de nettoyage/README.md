@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -29,8 +29,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 3.2027 | [nettoyage des locaux de la DPT Guelmim 2027](2026-12-24_3-2027_434801.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | GUELMIM |
 | 24/12/2026 13:00 | 13/12/FNC/2026 | [Prestation de Nettoyage et entretien de propreté des bâtiments relevant de L'Ecole Supérieure de Technologie - Agadir ( ](2026-12-24_13-12-FNC-2026_434643.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 24/12/2026 13:00 | 12/12/FNC/2026 | [Prestation de jardinage et d'entretien des espaces verts et du terrain de Football de L'Ecole Supérieure de Technologie ](2026-12-24_12-12-FNC-2026_434637.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 14:50 | 13/2026 | [Hygiène et nettoyage des locaux des hôpitaux relevant du centre hospitalier provincial de Sidi Bennour du 01/01/2027 au ](2026-12-24_13-2026_435069.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 24/12/2026 15:00 | 01-01-FNC-2027 | [La prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Laâyoune. D](2026-12-24_01-01-FNC-2027_435092.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - LAAYOUNE | LAAYOUNE |
+| 24/12/2026 16:30 | 02/01/FNC/2027 | [Entretien des espaces verts de de la Faculté des Sciences Appliquées Ait Melloul Du 02/01/2027 Au 31/12/2027.](2026-12-24_02-01-FNC-2027_435048.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 24/12/2026 16:30 | 01/01/FNC/2027 | [Prestations de Nettoyage, d’entretien de propreté des locaux administratifs et pédagogiques de la FSA AM.](2026-12-24_01-01-FNC-2027_435040.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 25/12/2026 10:00 | 23/12/fnc/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale des Sciences Appliquées – Agadir Du 02/01/](2026-12-25_23-12-fnc-2026_435062.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 12:30 | 49/2026/CAGCS | [Nettoyage des locaux du siège administratif de la Chambre d'Agriculture de la région Casablanca-Settat à El Jadida et de](2026-12-25_49-2026-CAGCS_434641.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 28/12/2026 11:00 | 20-BCN-2026-CRIRSK | [Entretien des espaces verts des locaux abritant le siège du Centre Régional d’Investissement de la Région Rabat Salé Kén](2026-12-28_20-BCN-2026-CRIRSK_434711.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
+| 28/12/2026 11:00 | 102/2026/IMM | [PRESTATIONS DE NETTOYAGE A L’INSTITUT DES MINES DE MARRAKECH](2026-12-28_102-2026-IMM_435004.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
+| 28/12/2026 11:00 | 101/2026/IMM | [PRESTATIONS DE L'ENTRETIEN DES ESPACES VERT DE L'ENSEMBLE DE L'INSTITUT DES MINES DE MARRAKECH](2026-12-28_101-2026-IMM_434975.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 
 ## Clôturés (80)
 

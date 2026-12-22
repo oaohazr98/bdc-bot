@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 16:45 | BC070/2026 | [Achat de consommables pour imprimantes (Avec livraison au siège du FEC).](2026-12-25_BC070-2026_434736.md) | FONDS D'EQUIPEMENT COMMUNAL | RABAT |
 
 ## Clôturés (2)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 20/2026 | [FOURNITURE D’HABILLEMENT DES AGENTS](2026-12-23_20-2026_434046.md) | Commune rurale de S. AHMED LAAROUSSI | ES-SEMARA |
 | 23/12/2026 12:00 | 94/2026 | [L'achat de vêtements et d'équipements d'habillement pour la lutte antivectorielle](2026-12-23_94-2026_434037.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 24/12/2026 11:00 | 14/2026 | [HABILLEMENT DES AGENTS DROIT](2026-12-24_14-2026_434080.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
+| 24/12/2026 14:05 | 13/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-24_13-2026_435014.md) | Commune de AMERSID | MIDELT |
+| 24/12/2026 15:00 | 26/2026 | [Achat d’habillement des agents y ayant droit](2026-12-24_26-2026_435036.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 
 ## Clôturés (119)
 

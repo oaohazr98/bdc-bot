@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,8 +28,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 78/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-24_78-2026_434557.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 24/12/2026 12:00 | 75/2026 | [Achat de Hotte aspirante pour rejet externe pour les travaux pratiques de chimie au sein du département Génie des procéd](2026-12-24_75-2026_431752.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 24/12/2026 13:00 | 48/EXP/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT DESTINEES AU CENTRE DE LA DEUXIEME CHANCE RELEVANT DE LA DIRECTION PROVINCIALE DE SI](2026-12-24_48-EXP-2026_434839.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
+| 24/12/2026 13:00 | 68FC/2026/BIS | [Achat de matériel d'enseignement](2026-12-24_68FC-2026-BIS_434874.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 24/12/2026 14:00 | BC-119/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel dans le cadre projet PRIMA](2026-12-24_BC-119-2026_434879.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 24/12/2026 14:40 | AV-52-ESTS-2026 | [Achat de matériel d’enseignement](2026-12-24_AV-52-ESTS-2026_434904.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 24/12/2026 16:00 | 19/2026 | [Achat de la Matière d'œuvre (Blouse des stagiaires) pour Prison Locale Khouribga](2026-12-24_19-2026_433217.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 24/12/2026 16:00 | OFP/DRFM/CFSOCIAL/N07/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre d](2026-12-24_OFP-DRFM-CFSOCIAL-N07-2026_433962.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 25/12/2026 10:00 | 42/FMPE-2026 | [Achat de matériel d'enseignement destine a la FMPE](2026-12-25_42-FMPE-2026_434894.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 25/12/2026 12:00 | 56/2026 | [Achat de la plateforme de maintenance digitalisée pour Génie Industriel au profit de l’École Nationale Supérieure d’Arts](2026-12-25_56-2026_435038.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
+| 25/12/2026 12:00 | 55/2026 | [Achat de matériel scientifique pour Génie Electrique au profit de l’École Nationale Supérieure d’Arts et Métiers de Casa](2026-12-25_55-2026_435030.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
+| 25/12/2026 16:00 | 61/26 | [Achat de matériels d'enseignements](2026-12-25_61-26_434769.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (111)
 

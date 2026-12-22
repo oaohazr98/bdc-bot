@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 15:00 | 75/FMPM/2026 | [Prestation d’entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de la ](2026-12-22_75-FMPM-2026_433097.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 15:00 | 03/2026CFA | [Entretien et réparation d’une guillotine de la marque HACO (LI : 15357)](2026-12-22_03-2026CFA_433509.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
-| 22/12/2026 15:00 | 02/2026CFA | [Entretien et réparation du photocopieur Konica Minolta Bizhub 367 ( LI 5956)](2026-12-22_02-2026CFA_433493.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 09:00 | BC22/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DE TABLE DE RADIOLOGIE RELEVANT DU DISTRICT SANITAIRE EL JADIDA](2026-12-23_BC22-2026_433543.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 23/12/2026 09:30 | 99/2026/CRRAR | [Réparation et maintenance des équipements agricoles, scientifiques et de laboratoire du Centre Régional de la Recherche ](2026-12-23_99-2026-CRRAR_432939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 23/12/2026 10:00 | BC23/2026 | [REPARATION ET REMISE EN ETAT DE FONCTIONNEMENT DU LAVEUR DESINFECTEUR DU SERVICE DE L’EXPLORATION RELEVANT DU DISTRICT S](2026-12-23_BC23-2026_433550.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
@@ -42,14 +39,27 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 115/2026 | [La réparation et la maintenance préventive des appareils H.P.L.C du Laboratoire Régional d’Analyses et de Recherches de ](2026-12-24_115-2026_434128.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 24/12/2026 12:00 | 67/2026 | [Entretien et réparation des équipements et installation de climatisation de la Maison de l’Artisan](2026-12-24_67-2026_434477.md) | MAISON DE L’ARTISAN | RABAT |
 | 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
+| 24/12/2026 13:00 | Consultation153-2026ENSAM | [Achat de télécommande pour vidéoprojecteur au profit de L'ENSAM de Meknès](2026-12-24_Consultation153-2026ENSAM_434681.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 24/12/2026 14:00 | 116/2026 | [Entretien et réparation des matériels techniques relevant de la Direction Régionale de l’ONSSA – Région de Tanger-Tétoua](2026-12-24_116-2026_434986.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
+| 24/12/2026 14:35 | 12/2026 | [Fourniture, pose et mise en état de marche de trois groupes frigorifiques d’une chambre froide positive complète au nive](2026-12-24_12-2026_434717.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 08:00 | 63/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU POSTE TRANSFORMATEUR DE LA PRISON LOCALE DE TIFLET 02](2026-12-25_63-PLT02-2026_434740.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 25/12/2026 10:00 | 26/2026/AUST | [Entretien et maintenance annuelle des climatiseurs de l’Agence Urbaine de Skhirate-Témara.](2026-12-25_26-2026-AUST_433412.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
+| 25/12/2026 10:00 | 77/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-25_77-2026-TDL_434913.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 25/12/2026 10:00 | HER/36/2026 | [REPARATION INJECTEUR AUTOMATIQUE MARQUE : MEDRAD STELLANT SN: 87024083](2026-12-25_HER-36-2026_434822.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 10:30 | HER/43/2026 | [REPARATION DE THERMOSODEUSE](2026-12-25_HER-43-2026_434898.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 28/12/2026 10:30 | HER/37/2026 | [REPARATION DE CUVE](2026-12-28_HER-37-2026_434905.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 28/12/2026 11:00 | HER/42/2026 | [REPARATION DE GENERATEUR D'HEMODIALYSE](2026-12-28_HER-42-2026_434979.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 28/12/2026 11:15 | HER/41/2026 | [REPARATION DE TABLE DE RADIOLOGIE](2026-12-28_HER-41-2026_434923.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 
-## Clôturés (160)
+## Clôturés (163)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 15:00 | 75/FMPM/2026 | [Prestation d’entretien et réparation de matériel technique, de mobilier et des installations techniques au profit de la ](2026-12-22_75-FMPM-2026_433097.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 22/12/2026 15:00 | 03/2026CFA | [Entretien et réparation d’une guillotine de la marque HACO (LI : 15357)](2026-12-22_03-2026CFA_433509.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
+| 22/12/2026 15:00 | 02/2026CFA | [Entretien et réparation du photocopieur Konica Minolta Bizhub 367 ( LI 5956)](2026-12-22_02-2026CFA_433493.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
 | 22/12/2026 14:00 | 35/BC/2026 | [Entretien et remise à niveau des systèmes de chauffage central au profit des établissements relevant de la Direction pro](2026-12-22_35-BC-2026_433891.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 22/12/2026 12:00 | 55/2026/EACCE | [Réparation, vérification, configuration, remise en marche et test de bon fonctionnement de la GC-MSMS de marque Agilent,](2026-12-22_55-2026-EACCE_430968.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 22/12/2026 12:00 | 33/12/FNC/2026 | [Entretien et réparation de matériel scientifique pour EBME](2026-12-22_33-12-FNC-2026_433083.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -147,6 +157,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 16:00 | 94/2026/CRRATNG | [Réparation et mise en service des appareils de distillation](2026-12-14_94-2026-CRRATNG_427423.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
 | 14/12/2026 16:00 | 52/2026/CHRG | [Maintenance préventive et corrective d’unité de traitement et de distribution d’eau pour centre d’hémodialyse.](2026-12-14_52-2026-CHRG_429435.md) | Centre Hospitalier Régional de Guelmim | MAROC, GUELMIM |
 | 14/12/2026 16:00 | 68/2026 | [Entretien et réparation des matériels techniques pour l’hôpital provincial d’Azilal.](2026-12-14_68-2026_429370.md) | Centre Hospitalier Provincial d'Azilal | AZILAL |
-| 14/12/2026 15:30 | 93/2026/CRRATNG | [Réparation et mise en service des appareils de mesure et d’analyse de laboratoire](2026-12-14_93-2026-CRRATNG_427350.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, AL HOCEIMA |
-| 14/12/2026 15:00 | 12/2026 | [Réparation des vidéoprojecteurs au niveau du Complexe de Formation Professionnelle Tertiaire Ain Sebaa Hay Mohammadi, re](2026-12-14_12-2026_427921.md) | OFPPT/ COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE AIN SEBAA HAY MOHAMMADI | MAROC, CASABLANCA |
-| 14/12/2026 15:00 | 61/2026/FSTBM | [Entretien de matériel de bureaux de la salle de tirage de la Faculté des Sciences et Techniques Béni Mellal](2026-12-14_61-2026-FSTBM_421186.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
