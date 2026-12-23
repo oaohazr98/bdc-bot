@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 23:00 | 38/2026 | [Frais de réception de restauration au profit des invités et des participants au congrès international : (Environment and](2026-12-22_38-2026_433885.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 23/12/2026 12:00 | 19-12/2026 | [Prestation d’impression dans le cadre de l’organisation du Colloque CIGED'26](2026-12-23_19-12-2026_434086.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 23/12/2026 12:30 | 17/2026 | [Organisation et mise en place de la deuxième édition du Salon de l’Eau 2027, organisé par l’Agence du Bassin Hydraulique](2026-12-23_17-2026_433971.md) | AGENCE DU BASSIN HYDRAULIQUE DU GUIR-ZIZ-RHERRISS | ERRACHIDIA |
 | 23/12/2026 13:00 | 40/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_40-2026_432671.md) | COMMUNE MAJJATE | MEKNES |
@@ -19,10 +18,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | Consultation152-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-24_Consultation152-2026ENSAM_434584.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 13:00 | 134/2026 | [Organisation de manifestations culturelles et sportives](2026-12-24_134-2026_434859.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 
-## Clôturés (45)
+## Clôturés (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 23:00 | 38/2026 | [Frais de réception de restauration au profit des invités et des participants au congrès international : (Environment and](2026-12-22_38-2026_433885.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 22/12/2026 12:00 | 48/2026/FLSHO | [Frais d'organisation des colloques scientifiques](2026-12-22_48-2026-FLSHO_433205.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 22/12/2026 09:00 | 14/12/FNC/2026 | [Prestation relative à l’organisation d’événements Scientifiques au profit de l'EST Guelmim.](2026-12-22_14-12-FNC-2026_433814.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 21/12/2026 14:00 | Consultation143-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-21_Consultation143-2026ENSAM_432173.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

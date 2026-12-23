@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | AV-50-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-50-ESTS-2026_433374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:00 | AV-49-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-49-ESTS-2026_433356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:30 | 46/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-25_46-12-FNC-2026_435251.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 25/12/2026 12:00 | BC082-FSTS-2026 | [Achat des instruments de mesure et du système d’acquisition des données vibratoires dans le cadre du projet APRT à la Fa](2026-12-25_BC082-FSTS-2026_435339.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | BC076-FSTS-2026 | [Achat de calculateurs automobiles, d’équipements de diagnostic, de cartes électroniques et de capteurs dans le cadre du ](2026-12-25_BC076-FSTS-2026_435316.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 
 ## Clôturés (65)
 

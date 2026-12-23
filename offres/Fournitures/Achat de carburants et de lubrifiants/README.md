@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 17/2026 | [ACHAT DE CARBURANT](2026-12-24_17-2026_434660.md) | Commune IMINDOUNIT | CHICHAOUA |
 | 24/12/2026 15:00 | 16/IDA/2026 | [ACHAT DE CARBURANTS POUR VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE TERRITORIALE IDAOUGMAD PROVIN](2026-12-24_16-IDA-2026_434994.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
 | 24/12/2026 15:00 | 43/2026 | [l'Achat du carburant](2026-12-24_43-2026_434825.md) | Commune urbaine de BERRECHID | BERRECHID |
+| 25/12/2026 09:00 | 34/2026/TAGULEFT | [Achat de carburant.](2026-12-25_34-2026-TAGULEFT_435326.md) | Commune rurale de TAGLEFT | AZILAL |
+| 25/12/2026 11:00 | 34/2026 | [Achat de carburants](2026-12-25_34-2026_435317.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 
 ## Clôturés (79)

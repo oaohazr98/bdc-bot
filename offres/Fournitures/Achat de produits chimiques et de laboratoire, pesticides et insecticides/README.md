@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 22:00 | 42/2026 | [Achat de produits de désinfection, de pesticides et d'insecticides.](2026-12-22_42-2026_429059.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 11:30 | Bis17/fsan/26BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-23_Bis17-fsan-26BF_433411.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 23/12/2026 12:00 | 05/2026 | [Achat de produits chimiques pour le service d’hygiène de milieu relevant du district sanitaire de Sidi Bennour.](2026-12-23_05-2026_434089.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:00 | 24/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-23_24-2026_434088.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
@@ -22,13 +21,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 21:00 | 20/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-24_20-FNC-2026-FSAO_434481.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 24/12/2026 21:00 | BC069-FSTS-2026 | [Achat de réactifs, de solvants et de milieux de culture pour le département de biologie de la Faculté des Sciences et Te](2026-12-24_BC069-FSTS-2026_435046.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 09:00 | 15/2026 | [Achats des pesticides et insecticides](2026-12-25_15-2026_435255.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
+| 25/12/2026 10:00 | 54/2026 | [ACHAT DE PRODUITS DESINFECTANT](2026-12-25_54-2026_435329.md) | Commune BNI OUAL | SIDI KACEM |
 | 25/12/2026 12:00 | 0035-2026 | [Achat de produits chimiques, au profit de la direction régionale de l’Office National de Sécurité Sanitaire des Produits](2026-12-25_0035-2026_435033.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 25/12/2026 16:00 | BC070-FSTS-2026 | [Achat de réactifs, de solvants, de milieux de culture et de consommables pour le laboratoire AS de la Faculté des Scienc](2026-12-25_BC070-FSTS-2026_435055.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 16:00 | BC071-FSTS-2026 | [Achat de produits chimiques, de réactifs, de solvants et de colorants pour le laboratoire CAE de la Faculté des Sciences](2026-12-25_BC071-FSTS-2026_435060.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 
-## Clôturés (94)
+## Clôturés (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 22:00 | 42/2026 | [Achat de produits de désinfection, de pesticides et d'insecticides.](2026-12-22_42-2026_429059.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 | 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |
 | 21/12/2026 14:00 | DSSK/21/2026 | [ACHAT DE REACTIFS DE LABORATOIRE POUR L’UMP DE BELKSIRI RELEVANT DE LA DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-21-2026_433645.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |

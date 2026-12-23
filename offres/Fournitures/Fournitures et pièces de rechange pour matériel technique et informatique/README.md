@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -54,6 +54,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 08/PRD/CFRA | [Fourniture de la matière d'œuvre et petit outillage destinés à la filière d’informatique dans le cadre de la formation a](2026-12-25_08-PRD-CFRA_435216.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
 | 25/12/2026 10:30 | 07/12/FNC/2026 | [Achat de fournitures informatique pour l’ESEFJ.](2026-12-25_07-12-FNC-2026_435128.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 12:00 | 121/2026/DRANEF-MS | [Achat de fournitures informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Marrak](2026-12-25_121-2026-DRANEF-MS_434851.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
+| 26/12/2026 12:00 | 29/2026 | [Achat de fournitures pour matériel technique et informatique au profit de la Commune Territoriale de Sidi Abderrazak.](2026-12-26_29-2026_433915.md) | Commune rurale de SIDI ABDERRAZAK | KHEMISSET |
 
 ## Clôturés (283)
 

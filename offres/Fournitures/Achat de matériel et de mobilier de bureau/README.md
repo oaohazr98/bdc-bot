@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 22:00 | 43/2026 | [Achat de chaises semi métallique](2026-12-22_43-2026_429061.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 09:00 | 017/2026 | [Achat de mobilier de bureau au profit de la Faculté des Sciences appliquées de Safi.](2026-12-23_017-2026_433764.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 23/12/2026 10:00 | 99/2026 | [Acquisition des photocopieurs multifonctions A3 monochromes, destinés aux services administratifs du CHU Mohammed VI d'O](2026-12-23_99-2026_432592.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 23/12/2026 11:00 | SODEP/F/33/2026 | [Acquisition et livraison d'un téléviseur intelligent 4K UHD de 65 pouces, avec kit de présentation sans fil, pour la sal](2026-12-23_SODEP-F-33-2026_433261.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
@@ -82,6 +81,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:30 | 28/2026 | [Achat de matériel et de mobilier de bureau](2026-12-24_28-2026_435115.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
 | 24/12/2026 15:30 | 18/DR-CASABLANCA/2026 | [l’acquisition de matériel de bureau pour le centre de protection sociale commune Hed Soualem à Berrechid relevant de la ](2026-12-24_18-DR-CASABLANCA-2026_435109.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |
 | 24/12/2026 15:45 | 94/FNC/2026 | [Achat de scanners professionnels A3 au profit de la Faculté de Médecine et de Pharmacie d’Agadir.](2026-12-24_94-FNC-2026_434633.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 16:00 | 20/2026 | [Achat de mobilier de bureau.](2026-12-24_20-2026_434440.md) | Collectivité territoriale de HADDADA | KENITRA |
 | 24/12/2026 16:05 | BC39/DR-FES/2026 | [Achat de mobilier de bureau destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et aux Dire](2026-12-24_BC39-DR-FES-2026_433892.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 24/12/2026 17:00 | 18/fsan/26BF | [Achat de matériel de bureau pour le compte de la faculté des sciences appliquées de NADOR](2026-12-24_18-fsan-26BF_434735.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 25/12/2026 09:00 | 365FSTM/2026 | [Achat de matériel de bureau](2026-12-25_365FSTM-2026_435087.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -102,10 +102,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | ACH26-0043 | [La présente consultation de référencement, lancée par Casablanca Baia, concerne l’achat de bureaux, de chaises de bureau](2026-12-28_ACH26-0043_434832.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (550)
+## Clôturés (551)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 22:00 | 43/2026 | [Achat de chaises semi métallique](2026-12-22_43-2026_429061.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 22/12/2026 16:30 | 28/2026 | [Achat de nattes en plastique (HSIRA) pour la commune d’ELHanchane– Province d’Essaouira.](2026-12-22_28-2026_433299.md) | Commune urbaine de EL HANCHANE | ESSAOUIRA |
 | 22/12/2026 16:00 | 253/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-22_253-2026_433904.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 22/12/2026 15:00 | 81/2026/SAD/GSTTA | [L'Achat Mobilier de Bureau pour les besoins de l’Hôpital Universitaire Ahmed Bin Zayed Al Nahyan d’Oncologie relevant du](2026-12-22_81-2026-SAD-GSTTA_432502.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
@@ -205,4 +206,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 19/12/2026 22:30 | 78/2026 | [FOURNITURE ET POSE DU RAYONNAGE MÉTALLIQUE.](2026-12-19_78-2026_432934.md) | Commune territorial ISSAFEN | TATA |
 | 19/12/2026 17:30 | BC-261-ISSS-2026 | [Achat de mobilier de bureau au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Has](2026-12-19_BC-261-ISSS-2026_432491.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 19/12/2026 16:15 | 97/2026/INRH/CRT | [Achat de Smartphone Android destiné à la collecte de données en milieu maritime pour La pêche sentinelle-CR-TANGER](2026-12-19_97-2026-INRH-CRT_432816.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 19/12/2026 16:00 | 130/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-19_130-2026-ENSAO_432618.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |

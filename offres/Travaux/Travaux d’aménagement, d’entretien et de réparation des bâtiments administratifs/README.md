@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (103)
+## ⏳ En cours (104)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -104,6 +104,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 53/ESEFO/2026/BI | [Travaux d'Installation Électrique Basse Tension (TGBT vers Blocs 1 et 2 : Salles de TP Chimie/Biochimie & Atelier Électr](2026-12-25_53-ESEFO-2026-BI_434491.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 23/2026/CAGOR | [Travaux de réhabilitation, d’entretien et de réparation des locaux de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_23-2026-CAGOR_434817.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
 | 25/12/2026 12:00 | 123/2026/DRANEF-MS | [L’exécution des travaux d’entretien et d’aménagement du logement administratif du Directeur Régional de l’Agence Nationa](2026-12-25_123-2026-DRANEF-MS_435034.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
+| 25/12/2026 12:00 | 38/2026 | [Acquisition et installation de projecteurs solaires LED pour l’éclairage extérieur de L’ENCG Béni](2026-12-25_38-2026_435314.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE BENI MELLAL | MAROC, BENI MELLAL |
 | 25/12/2026 14:00 | HER/40/2026 | [TRAVAUX DE REVETEMENT DU SOL EN PVC POUR BLOC OPERATOIRE AU NIVEAU DE L'HOPITAL DES ENFANTS](2026-12-25_HER-40-2026_434985.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 16:00 | 07/2026/ANLCA | [Travaux d’aménagement des Locaux de l’Agence Nationale de Lutte Contre l’Analphabétisme – Délégation Provinciale de Taro](2026-12-25_07-2026-ANLCA_435016.md) | AGENCE NATIONALE DE LUTTE CONTRE L'ANALPHABETISME | TAROUDANNT |
 | 28/12/2026 09:45 | 21/2026/CP | [TRAVAUX D’AMÉNAGEMENT DU PARC PROVINCIAL ET DAR DIAFA A LA VILLE DE BOUJDOUR](2026-12-28_21-2026-CP_428420.md) | Province de BOUJDOUR | BOUJDOUR |

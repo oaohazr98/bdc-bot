@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (168)
+## ⏳ En cours (172)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 22:00 | 018/2026 | [Achat MacBook Neo au profil de la faculté des Sciences Appliquées de Safi](2026-12-22_018-2026_433928.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
-| 23/12/2026 08:00 | 055/2026 | [Achat de matériel informatique au profit Master spécialisés au sein de la faculté des lettres et des sciences humaines a](2026-12-23_055-2026_433746.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 23/12/2026 09:00 | 252-2026FMPO | [Achat de petits équipements dans le cadre de la formation continue en microchirurgie.](2026-12-23_252-2026FMPO_432879.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
 | 23/12/2026 09:00 | 021/2026 | [Acquisition de licences logicielles en mode SaaS – Solution d’Intelligence Artificielle Générative Claude Team](2026-12-23_021-2026_433940.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 23/12/2026 09:00 | 160/2026 | [Achat de matériels informatiques pour les porteurs de projet (SMART EDU+ AgriVision) • Le BC ne sera attribué au prestat](2026-12-23_160-2026_433930.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
@@ -166,6 +164,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 05/2026 | [Achat du matériel informatique.](2026-12-25_05-2026_435146.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES "SOUSS-MASSA DISTRIBUTION" | MAROC, AGADIR IDA OU TANANE |
 | 25/12/2026 12:00 | 128/2026/CHM6M | [Acquisition de manodétendeurs pour bouteilles de CO₂, de marque Air Liquide, déjà installés au niveau de l'hôpital Arraz](2026-12-25_128-2026-CHM6M_435017.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 25/12/2026 12:00 | 56/2026/DR4/ONSSA | [Acquisition de cachets techniques d’estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-25_56-2026-DR4-ONSSA_435241.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 25/12/2026 12:00 | BC083-FSTS-2026 | [Achat des composants mécaniques et des équipements de commande pour un banc d’essai de roulements dans le cadre du proje](2026-12-25_BC083-FSTS-2026_435340.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | 26V/2026/FDAS | [Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-25_26V-2026-FDAS_435327.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
+| 25/12/2026 12:00 | BC077-FSTS-2026 | [Achat de matériel d’arrosage automatique dans le cadre du projet Fihri de la Faculté des Sciences et Techniques de Setta](2026-12-25_BC077-FSTS-2026_435318.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | BC075-FSTS-2026 | [Achat d’une station de travail portable d’occasion dans le cadre du projet APRT 2026 de la Faculté des Sciences et Techn](2026-12-25_BC075-FSTS-2026_435313.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | BC073-FSTS-2026 | [Achat d’équipements et d’accessoires pour le banc d’essai et le réseau dans le cadre du projet AI4EnergySec de la Facult](2026-12-25_BC073-FSTS-2026_435310.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | BC072-FSTS-2026 | [Achat d’une station de calcul dédiée à l’intelligence artificielle dans le cadre du projet AI4EnergySec de la Faculté de](2026-12-25_BC072-FSTS-2026_435308.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 14:00 | 21/2026/CRRAAGD | [Achat de matériel agricole pour le Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-25_21-2026-CRRAAGD_435184.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
 | 25/12/2026 15:00 | 14/2026/SDR-CSD | [ACQUISITION DE MATERIEL INFORMATIQUE POUR LE COMPTE DE LA SOCIETE DE DEVELOPPEMENT REGIONAL CASABLANCA-SETTAT DEVELOPPEM](2026-12-25_14-2026-SDR-CSD_434592.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 25/12/2026 15:00 | BC/41/2026 | [Achat de matériel informatique](2026-12-25_BC-41-2026_434709.md) | AGENCE DE LOGEMENTS ET D'EQUIPEMENTS MILITAIRES | RABAT |
@@ -175,10 +179,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 16/2026/ABHL | [Renouvellement et extension de la solution de sauvegarde Veeam Data Platform Essentials Universal à une capacité totale ](2026-12-28_16-2026-ABHL_434901.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
 | 28/12/2026 12:00 | 45/2026 | [La fourniture, la livraison et la mise en service de quatre (04) scanners départementaux destinées aux besoins de l’Offi](2026-12-28_45-2026_435189.md) | OFFICE DES CHANGES | RABAT |
 
-## Clôturés (1062)
+## Clôturés (1064)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 08:00 | 055/2026 | [Achat de matériel informatique au profit Master spécialisés au sein de la faculté des lettres et des sciences humaines a](2026-12-23_055-2026_433746.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 22/12/2026 22:00 | 018/2026 | [Achat MacBook Neo au profil de la faculté des Sciences Appliquées de Safi](2026-12-22_018-2026_433928.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 22/12/2026 16:30 | 16/2026 | [Acquisition des ordinateurs de bureau pour le CRCF du CFP Khouribga](2026-12-22_16-2026_433153.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 22/12/2026 16:00 | 18/2026 | [Acquisition et mise en service d’un dispositif d’étiquetage et de gestion de l’inventaire physique des biens mobiliers e](2026-12-22_18-2026_431824.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, TAOURIRT |
 | 22/12/2026 16:00 | 42/2026 | [ACHAT DES BACS POUR LA COLLECTE DES DECHETS.](2026-12-22_42-2026_433907.md) | C.T. TAMALOUKT | TAROUDANNT |
@@ -277,5 +283,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 54/2026 | [Achat de matériel informatique au profit de l’Ecole Normale Supérieure de Fès.](2026-12-21_54-2026_433752.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 21/12/2026 12:00 | 252/2026 | [ACHAT DES ORDINATEURS DE BUREAU ( I5-14500 ) AVEC ÉCRAN 22 POUCE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_252-2026_433770.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 12:00 | 25/2026/ABHDON | [Acquisition, installation, configuration et mise en service des équipements et des logiciels de téléphonie ip au profit ](2026-12-21_25-2026-ABHDON_433757.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | OUARZAZATE, ZAGORA, GUELMIM |
-| 21/12/2026 12:00 | 24/2026/ABHDON | [Fourniture de supports et de matériel de communication destinés au service de communication et coopération de l’ABHDON, ](2026-12-21_24-2026-ABHDON_433753.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM |
-| 21/12/2026 11:30 | 93-BC-ENSA-2026 | [achat de matériel scientifique au profit de L’Ecole Nationale des Sciences Appliquées de Berrechid.](2026-12-21_93-BC-ENSA-2026_432769.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |

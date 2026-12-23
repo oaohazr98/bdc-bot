@@ -1021674,5 +1021674,2863 @@
   "pieces": [],
   "fiche": "offres/Fournitures/Achat de produits chimiques et de laboratoire, pesticides et insecticides/2026-12-25_BC070-FSTS-2026_435055.md",
   "ajoute_le": "22/12/2026 20:53"
+ },
+ "435340": {
+  "id": 435340,
+  "ref": "BC083-FSTS-2026",
+  "objet": "Achat des composants mécaniques et des équipements de commande pour un banc d’essai de roulements dans le cadre du projet APRT à la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "23/12/2026 08:03",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435340",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Moteur triphasé à cage",
+    "specs": "0,75 kW, 4 pôles, 230/400 V Δ/Y, 50 Hz, B3, IP55, isolation F, service S1, compatible variateur. WEG W22 ou équivalent.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#2",
+    "designation": "Variateur 0,75 kW",
+    "specs": "Entrée monophasée 200–240 V et sortie triphasée 200–240 V. Schneider ATV12H075M2 ou équivalent, adapté au courant moteur.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#3",
+    "designation": "Accouplement souple",
+    "specs": "Deux moyeux adaptés aux arbres fournis, couple admissible ≥ 10 N·m. Livré avec les fixations.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#4",
+    "designation": "Arbre usiné C45",
+    "specs": "Compatible avec les roulements 6204 et l’accouplement. Épaulements, entretoises et retenues inclus.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#5",
+    "designation": "Corps de paliers démontables pour roulements 6204",
+    "specs": "Avec surfaces de fixation des accéléromètres.",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#6",
+    "designation": "Roulements 6204",
+    "specs": "20 × 47 × 14 mm, même marque et même variante, pour montage et remplacement.",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#7",
+    "designation": "Ensemble de chargement radial réglable",
+    "specs": "Roulement auxiliaire, étrier et mesure de force. Plage visée de 100 à 500 N à valider avec le banc.",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#8",
+    "designation": "Bâti rigide",
+    "specs": "Livré avec supports réglables, visserie, fixations et carter des pièces tournantes.",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#9",
+    "designation": "Coffret électrique",
+    "specs": "Protections moteur et variateur, marche/arrêt, arrêt d’urgence, mise à la terre et câblage.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#10",
+    "designation": "Capteur de vitesse optique ou Hall",
+    "specs": "Livré avec cible, support, compteur matériel et interface de lecture.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#11",
+    "designation": "Lot de deux sondes de température de contact",
+    "specs": "Livré avec fixations et interface de lecture pour les paliers.",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-25_BC083-FSTS-2026_435340.md",
+  "ajoute_le": "23/12/2026 08:22"
+ },
+ "435339": {
+  "id": 435339,
+  "ref": "BC082-FSTS-2026",
+  "objet": "Achat des instruments de mesure et du système d’acquisition des données vibratoires dans le cadre du projet APRT à la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et",
+  "mise_en_ligne": "23/12/2026 08:02",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435339",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Accéléromètre IEPE monoaxial",
+    "specs": "100 mV/g, 50 g crête, 1–10 000 Hz à ±5 %, M5. CA-YD-181-10 / CA-YD-1811 ou équivalent. Livré avec un câble BNC, un goujon et un certificat.",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#2",
+    "designation": "Carte d’acquisition MCC 172 ou équivalent",
+    "specs": "2 voies IEPE simultanées, 24 bits, jusqu’à 51,2 kéch/s par voie, ±5 V, excitation intégrée.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#3",
+    "designation": "Lot d’adaptateurs BNC vers les entrées d’acquisition, raccordements et accessoires de fixation des capteurs.",
+    "specs": "Lot d’adaptateurs BNC vers les entrées d’acquisition, raccordements et accessoires de fixation des capteurs.",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#4",
+    "designation": "Raspberry Pi 5 ou équivalent",
+    "specs": "Mémoire 8 Go, compatible avec la carte d’acquisition.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#5",
+    "designation": "Ensemble comprenant une alimentation adaptée, refroidissement actif, boîtier et entretoises compatibles HAT.",
+    "specs": "Ensemble comprenant une alimentation adaptée, refroidissement actif, boîtier et entretoises compatibles HAT.",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#6",
+    "designation": "SSD 500 Go",
+    "specs": "Interface compatible Raspberry Pi.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#7",
+    "designation": "Lot de câblage réseau Ethernet et accessoires de raccordement.",
+    "specs": "Lot de câblage réseau Ethernet et accessoires de raccordement.",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et/2026-12-25_BC082-FSTS-2026_435339.md",
+  "ajoute_le": "23/12/2026 08:22"
+ },
+ "435332": {
+  "id": 435332,
+  "ref": "44/2026",
+  "objet": "Achat du Kits d'inauguration, Drapeau et Portrait au profit de l’académie régionale Dakhla Oued Eddahab.",
+  "acheteur": "ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB",
+  "lieu": "DAKHLA",
+  "categorie": "Fournitures",
+  "nature": "Fournitures pour inauguration et pose de premières pierres",
+  "mise_en_ligne": "22/12/2026 23:36",
+  "date_limite": "25/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435332",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Kits d'inauguration pour les évènements officiels comprenant le marteau de cérémonie doré, des coussins d'apparat des ciseaux rouge, ciseau doré, des Rubans rouge et vert en largeur de 8 cm et des coffrets de rangement +plateau doré traditionnel",
+    "specs": "Kits d'inauguration pour les évènements officiels comprenant le marteau de cérémonie doré, des coussins d'apparat des ciseaux rouge, ciseau doré, des Rubans rouge et vert en largeur de 8 cm et des coffrets de rangement +plateau doré traditionnel",
+    "Unité de mesure": "u",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Portrait Officiel de Sa Majesté le Roi MOHAMED VI 165*110 Avec Cadre doré, avec support",
+    "specs": "Portrait Officiel de Sa Majesté le Roi MOHAMED VI 165*110 Avec Cadre doré, avec support",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Drapeau Marocain avec socle en cuivre 2 mètre",
+    "specs": "Drapeau Marocain avec socle en cuivre 2 mètre",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delai d'execution ou date de livraison de la prestation : 04 jours Caution provisoire : 2000.00 Dhs ; la caution originale devra etre deposee physiquement, avant la date prevu de I'ouverture, au bureau de service des affaires administratives et financieres a l'Aref Dakhla Oued Eddahab, sis a Bd Mohamed Fadel Essemlali,Dakhla",
+   "Date et heure limites de reception des devis des concurrents : 25 /12/2026 a 10h00min Les plis des concurrents sont deposés par voie électronique dans le portail des marchés publics accessible a ladresse www.marchespublics.gov.ma.",
+   "Et dola Formation dol'Education DAKHLAOUED EDDAHAB"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis 44 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435332/58099802"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures pour inauguration et pose de premières pierres/2026-12-25_44-2026_435332.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435329": {
+  "id": 435329,
+  "ref": "54/2026",
+  "objet": "ACHAT DE PRODUITS DESINFECTANT",
+  "acheteur": "Commune BNI OUAL",
+  "lieu": "SIDI KACEM",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits chimiques et de laboratoire, pesticides et insecticides",
+  "mise_en_ligne": "22/12/2026 23:34",
+  "date_limite": "25/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435329",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "DETERGENT DESINFECTANT POUR SOLS",
+    "specs": "DETERGENT DESINFECTANT POUR SOLS",
+    "Unité de mesure": "LITRE",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "EAU DE JAVEL CONCENTREE",
+    "specs": "EAU DE JAVEL CONCENTREE",
+    "Unité de mesure": "LITRE",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "DESORDORISANT",
+    "specs": "DESORDORISANT",
+    "Unité de mesure": "LITRE",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "NETTETTOYANT SOL ET SURFACE",
+    "specs": "NETTETTOYANT SOL ET SURFACE",
+    "Unité de mesure": "LITRE",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "DESINFECTANT REPULSIF ANTI-SERPENTS OU SIMILAIRE",
+    "specs": "DESINFECTANT REPULSIF ANTI-SERPENTS OU SIMILAIRE",
+    "Unité de mesure": "LITRE",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "FRAICHE AIR",
+    "specs": "FRAICHE AIR",
+    "Unité de mesure": "LITRE",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS AVIS DESINF. 21.12.2026...pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435329/58099605"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits chimiques et de laboratoire, pesticides et insecticides/2026-12-25_54-2026_435329.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435327": {
+  "id": 435327,
+  "ref": "26V/2026/FDAS",
+  "objet": "Achat de matériels informatiques pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "22/12/2026 22:51",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435327",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ordinateur LENOVO AIO",
+    "specs": "LENOVO AIO ThinkCentre Neo 50a-27 – Écran 27'' – Intel Core Ultra 7 256V – 16 Go – 512 Go SSD – Windows 11 Pro – Noir Monitor Stand - Fiche technique obligatoire - Attestation de constructeur à transmettre à la FSJES Aïn Sebaâ avant la date limite de clôture de l'avis d'achat.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "3 Ans"
+   },
+   {
+    "num": "#2",
+    "designation": "Ordinateur HP OmniBook",
+    "specs": "HP OmniBook X Flip NG AI x360 Ultra 7-355 14.0'' 16Go 512Go SSD W11H Glacier Meteor Touch 12 Windows 11 Pro - Fiche technique obligatoire - Attestation de constructeur à transmettre à la FSJES Aïn Sebaâ avant la date limite de clôture de l'avis d'achat.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "3 Ans"
+   },
+   {
+    "num": "#3",
+    "designation": "Ordinateur LENOVO IdeaPad Slim",
+    "specs": "LENOVO IdeaPad Slim 3 15IWC11 – 15,3'' – Intel Core 7-350 – 16 Go – 512 Go SSD – Windows 11 Pro – Gris – Fiche technique obligatoire Attestation de constructeur à transmettre à la FSJES Aïn Sebaâ avant la date limite de clôture de l'avis d'achat.",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "2 ANS"
+   },
+   {
+    "num": "#4",
+    "designation": "Imprimante HP Laser",
+    "specs": "HP Laser M236sdn MFP – Multifonction 3 en 1 (impression, copie, numérisation) – Laser monochrome A4 – Réseau – Recto verso – 29 ppm Fiche technique obligatoire",
+    "Unité de mesure": "U",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 AN"
+   },
+   {
+    "num": "#5",
+    "designation": "Imprimante Multifonction Laser",
+    "specs": "Imprimante Multifonction Laser Couleur A3 Impression, copie et numérisation (fax en option) • Technologie : Laser couleur avec prise en charge du format A3 • Vitesse : Jusqu’à 30 pages/min en A4 couleur et noir & blanc • Qualité : Impression jusqu’à 1200 × 1200 dpi • Écran : Tactile couleur 10,1″ Smart Operation Panel sous Android • Numérisation : Vers email, dossier réseau et clé USB • Connectivité : Ethernet Gigabit, Wi-Fi en option, ports USB • Mobilité : Compatible AirPrint, Mopria et solutions Ricoh • Usage : PME et bureaux à volume d’impression moyen à élevé Fiche technique obligatoire",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 AN"
+   }
+  ],
+  "conditions": [
+   "Fiche technique obligatoire Attestation de constructeur à transmettre à la FSJES Aïn Sebaâ avant la date limite de clôture de l'avis d'achat.",
+   "Fiche technique obligatoire U 7 1 AN",
+   "Numérisation : Vers email, dossier réseau et clé USB",
+   "Fiche technique obligatoire U 1 1 AN",
+   "Lieu d'exécution :",
+   "Délai d’exécution ou Date de livraison de la prestation:",
+   "Date et heure limites de réception des devis des concurrents :",
+   "Les plis des concurrents sont déposés par voie électronique du portail de marches publics accessibles à l'adresse : www.marchespublics.gov.ma - Le Bon de commande sera attribué au soumissionnaire ayant présenté l’offre la plus avantageuse,",
+   "sous réserve de la remise d’une caution bancaire, constituée auprès de la CDG ou de tout autre organisme agrée, d’un montant de 5000 DHS (Cinq mille Dirhams), libellée au nom de la faculté des Sciences Juridiques, Economiques et Sociales Ain Sebaa, dans un délai ne dépassant pas 48 heures avant le 25/12/2026 à 12H.",
+   "L’original de la caution doit être déposé au bureau d’ordre de la faculté sis BP 2634, Beausite Ain SEBAA. Une copie scannée de la caution et de la fiche technique doivent être envoyées par email à l’adresse : financefsjesas@gmail.com"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achats materiels informatique 3 INV.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435327/58097715"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-25_26V-2026-FDAS_435327.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435326": {
+  "id": 435326,
+  "ref": "34/2026/TAGULEFT",
+  "objet": "Achat de carburant.",
+  "acheteur": "Commune rurale de TAGLEFT",
+  "lieu": "AZILAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "22/12/2026 22:43",
+  "date_limite": "25/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435326",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Gasoil 10 PPM",
+    "specs": "UNE STATION DE DISTRIBUTION DU GASOIL 10PPM",
+    "Unité de mesure": "L",
+    "Quantité": "2900",
+    "TVA (%)": "10",
+    "Garanties exigées": "Une caution bancaire d'un montant de mille dirhams"
+   }
+  ],
+  "conditions": [
+   "Lieu de livraison : Siège de la Commune Taguleft.",
+   "Délai d’exécution : le délai d’exécution global du bon de commande est fixé à trois (3) mois.",
+   "Garanties exigée : Les quantités du Gasoil doivent être fournies partiellement en fonction du besoin exprimé par l'administration, et ce au siège de la commune ait mazigh.",
+   "Modalité de règlement : le règlement s’effectuera après la réception totale des quantités mentionnées dans l’avis d’achat.",
+   "les conditions requises:",
+   "Après le classement automatique des offres financières par des marchés public et avant l'attribution de bon de commande le conçurent ayant présenté l'offre la moins distante et tenus de déposer ou maitre d'ouvrage une caution bancaire d'un montant de mille dirhams ( 1000,00 dh), dans un Délai de 48 heures à compte de la date et l'heur",
+   "d'envoi de l’invitation de confirmation de son offre.",
+   "Date et heure limites de réception des devis des concurrents: 25/12/2026 a 09 h00.",
+   "Les plis des concurrents doit être déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS BC N 34.2026 TAGULEFT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435326/58097422"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-25_34-2026-TAGULEFT_435326.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435320": {
+  "id": 435320,
+  "ref": "81/DPSS/2026",
+  "objet": "Achat de dossiers suspendues au profit de la direction provinciale du MENPFPQ de Sidi Slimane - province de Sidi Slimane -.",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE",
+  "lieu": "SIDI SLIMANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "22/12/2026 21:57",
+  "date_limite": "25/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435320",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "DOSSIERS SUSPENDUS",
+    "specs": "Dossiers Suspendus en carton/papier fort munies d’une réglette supérieure en plastique à crochets de suspension (longueur env. 34–35 cm) et d’une pièce/bande de maintien inférieure ou latérale (env. 15–16 cm). Dimensions approximatives mesurées sur échantillon : env. 33 × 33 cm (bord supérieur droit légèrement biseauté ).",
+    "Unité de mesure": "UNITE",
+    "Quantité": "2000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "ACADEMIE REGIONALE DE L'EDUCATION ET DE LA FORMATION REGION RABAT SALE KENITRA DIRECTION PROVINCIALE DE SIDI SLIMANE AVIS D’ACHAT SUR BON DE COMMANDE N° : 81/DPSS/2026",
+   "Objet de la prestation : Achat de dossiers suspendues au profit de la direction provinciale du MENPFPQ de Sidi Slimane - province de Sidi Slimane -.",
+   "Dossiers Suspendus en carton/papier fort munies d’une réglette supérieure en plastique à crochets de suspension (longueur env. 34–35 cm) et d’une pièce/bande de maintien inférieure ou latérale (env. 15–16 cm).",
+   "Dimensions approximatives mesurées sur échantillon :",
+   "Le concurrent ayant présenté l’offre la moins disante doit déposer un échantillon des articles pour validation dans un délai de 24h, apprès la réception de la lettre de confirmation via le portail des marchés publics.",
+   "Lieu de livraison : Direction provinciale de sidi slimane • Délai d’exécution: cinq (05) jours après la validation des échantillons objet de ce bon de commande par la commission.",
+   "Date et heure limites de réception des devis des concurrents :25/12/2026 à 09h00min",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse www.marchespublics.gov.ma Le Directeur Provincial"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC_DOCUMENTs_Suspendues_.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435320/58095703"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-25_81-DPSS-2026_435320.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435318": {
+  "id": 435318,
+  "ref": "BC077-FSTS-2026",
+  "objet": "Achat de matériel d’arrosage automatique dans le cadre du projet Fihri de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "23/12/2026 08:01",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435318",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Programmateur d’arrosage intérieur à 8 stations, 24/230 V, type Rain Bird",
+    "specs": "Programmateur d’arrosage intérieur à 8 stations, 24/230 V, type Rain Bird ou équivalent",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#2",
+    "designation": "Électrovanne de 1 pouce, 24 V AC, type Rain Bird",
+    "specs": "Électrovanne de 1 pouce, 24 V AC, type Rain Bird ou équivalent",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#3",
+    "designation": "Boîtes de jonction étanches (regards ou boîtes)",
+    "specs": "Boîtes de jonction étanches (regards ou boîtes)",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#4",
+    "designation": "Connecteurs étanches à gel",
+    "specs": "Connecteurs étanches à gel",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#5",
+    "designation": "Câble multiconducteur pour irrigation extérieure",
+    "specs": "Câble multiconducteur pour irrigation extérieure",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#6",
+    "designation": "Capteur de pluie compatible avec le programmateur",
+    "specs": "Capteur de pluie compatible avec le programmateur",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#7",
+    "designation": "Capteurs d’humidité du sol",
+    "specs": "Capteurs d’humidité du sol",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-25_BC077-FSTS-2026_435318.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435317": {
+  "id": 435317,
+  "ref": "34/2026",
+  "objet": "Achat de carburants",
+  "acheteur": "Commune urbaine de TAMALLALT",
+  "lieu": "EL KELAA DES SRAGHNA",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "22/12/2026 21:47",
+  "date_limite": "25/12/2026 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435317",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Gasoil",
+    "specs": "Gasoil ordinaire",
+    "Unité de mesure": "L",
+    "Quantité": "23600",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Essence",
+    "specs": "Essence super",
+    "Unité de mesure": "L",
+    "Quantité": "3000",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "N° Designation Caracteristiques et Unite Quantity Garanties exigees specifications 1 Gasoil Gasoil ordinaire L 23600 2 Essence Essence super L 3000",
+   "Lieu d'execution: Commune Tamelalet.",
+   "Delai d'execution ou date de livraison de la prestation: 3 Jours a compter du lendemain de la date de notificationaI'attributairedubondecommandeviseparlepercepteur Date et hure limites de reception des devis des concurents : 5.4/06..a11h Les plis des concurrents sont deposes par voie electronique dans le portail des marches publics"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis BC n°34-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435317/58095357"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-25_34-2026_435317.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435316": {
+  "id": 435316,
+  "ref": "BC076-FSTS-2026",
+  "objet": "Achat de calculateurs automobiles, d’équipements de diagnostic, de cartes électroniques et de capteurs dans le cadre du projet APRT 2026 de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et",
+  "mise_en_ligne": "23/12/2026 07:58",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435316",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Calculateurs et modules automobiles (ECU) d’occasion, testés et fonctionnels, de même modèle et de même série.",
+    "specs": "Calculateurs et modules automobiles (ECU) d’occasion, testés et fonctionnels, de même modèle et de même série. Ensemble composé d’un BCM, d’un DCU, d’un combiné d’instruments (Cluster), d’un boîtier de fusibles, d’un contrôleur ADAS et d’un module ABS. Chaque calculateur est livré avec 4 connecteurs.",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#2",
+    "designation": "Interface de diagnostic et de codage constructeur.",
+    "specs": "Interface de diagnostic et de codage constructeur. Livrée avec : câble de liaison OBD-II, alimentation, licence et mises à jour valides, mallette de transport.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#3",
+    "designation": "Programmateur de calculateurs ECU.",
+    "specs": "Programmateur de calculateurs ECU. Livré avec : câbles et adaptateurs de connexion, logiciel et licence activée.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#4",
+    "designation": "Adaptateur ou câble OBD-II vers USB.",
+    "specs": "Adaptateur ou câble OBD-II vers USB. Livré avec : pilotes et logiciel de communication.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#5",
+    "designation": "Carte STM32 Nucleo.",
+    "specs": "Carte STM32 Nucleo. Livrée avec : câbles USB de programmation.",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#6",
+    "designation": "Carte Raspberry Pi 4 modèle B.",
+    "specs": "Carte Raspberry Pi 4 modèle B. Livrée avec : alimentation USB-C 5 V/3 A, carte microSD ≥ 32 Go avec système installé, boîtier avec dissipateur, câble micro-HDMI.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#7",
+    "designation": "Carte ESP32.",
+    "specs": "Carte ESP32. Livrée avec : câbles USB, barrettes de broches.",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#8",
+    "designation": "STM32, processeur ARM Cortex-M3 32 bits, 72 MHz, 64 Ko.",
+    "specs": "STM32, processeur ARM Cortex-M3 32 bits, 72 MHz, 64 Ko. Livré avec : barrettes de broches.",
+    "Unité de mesure": "Unité",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#9",
+    "designation": "Carte d’extension pour bus CAN (MCP2515 CAN Bus Shield).",
+    "specs": "Carte d’extension pour bus CAN (MCP2515 CAN Bus Shield). Livrée avec : barrettes d'empilement, connecteur de bus CAN (DB9/bornier).",
+    "Unité de mesure": "Unité",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#10",
+    "designation": "Émetteur-récepteur CAN MCP2551.",
+    "specs": "Émetteur-récepteur CAN MCP2551.",
+    "Unité de mesure": "Unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#11",
+    "designation": "Capteur de courant INA219.",
+    "specs": "Capteur de courant INA219. Livré avec : barrettes de broches, câbles de liaison.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#12",
+    "designation": "Capteur de tension B25.",
+    "specs": "Capteur de tension B25. Livré avec : barrettes de broches, câbles de liaison.",
+    "Unité de mesure": "Unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#13",
+    "designation": "Capteur de température DS18B20.",
+    "specs": "Capteur de température DS18B20. Livré avec : résistances de rappel 4,7 kΩ, câbles de liaison.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#14",
+    "designation": "Capteur de vitesse LM393.",
+    "specs": "Capteur de vitesse LM393. Livré avec : câbles de liaison.",
+    "Unité de mesure": "Unité",
+    "Quantité": "13",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#15",
+    "designation": "Module de détection de vibrations SW-420.",
+    "specs": "Module de détection de vibrations SW-420. Livré avec : câbles de liaison.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#16",
+    "designation": "Capteur de vibrations piézoélectrique AH418.",
+    "specs": "Capteur de vibrations piézoélectrique AH418. Livré avec : câbles de liaison.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#17",
+    "designation": "Jauge de contrainte pour mesurer la dilatation des faisceaux.",
+    "specs": "Jauge de contrainte pour mesurer la dilatation des faisceaux. Livrée avec : module d'amplification/conditionnement (type HX711), colle de fixation.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#18",
+    "designation": "Module de détection de continuité et de mesure de résistance.",
+    "specs": "Module de détection de continuité et de mesure de résistance. Livré avec : cordons de test.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et/2026-12-25_BC076-FSTS-2026_435316.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435315": {
+  "id": 435315,
+  "ref": "21/2026",
+  "objet": "Achat de fournitures de bureau, de reprographies, informatiques et audio-visuelles du Lycée Qualifiant Mohamed VI de Marrakech.",
+  "acheteur": "LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH",
+  "lieu": "MAROC, MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "22/12/2026 22:06",
+  "date_limite": "25/12/2026 09:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435315",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Chemises à Rabat en deux couleurs de bonne qualité,",
+    "specs": "32/23 fermé, 42/35 ouvert cm minimum",
+    "Unité de mesure": "Unité",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#02",
+    "designation": "Paire de ciseaux de bureau Universal avec manche plastique,",
+    "specs": "17 cm Maped ou équivalent de bonne marque",
+    "Unité de mesure": "Unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#03",
+    "designation": "Rame Papier laser A4, 500 F,",
+    "specs": "21 x 29,7cm, 80g/m2 INACOPIA ELITE ou équivalent de bonne marque",
+    "Unité de mesure": "R500",
+    "Quantité": "134",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#04",
+    "designation": "Brosse pour tableau blanc 10 feuilles - ALGO",
+    "specs": "Brosse pour tableau blanc 10 feuilles - ALGO",
+    "Unité de mesure": "Unité",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#05",
+    "designation": "Règles plates en cristal 30 cm MAPED.",
+    "specs": "Modèle Cristal: Excellente résistance grâce à sa grande épaisseur. Graduations gravées ineffaçables. Bords antitaches. Graduation: 30 Cm",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "0",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#06",
+    "designation": "Boites de 1000 agrafes 24/6",
+    "specs": "Boites de 1000 agrafes 24/6",
+    "Unité de mesure": "Unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#07",
+    "designation": "Boites de 1000 Agrafes 8/4",
+    "specs": "Boites de 1000 Agrafes 8/4",
+    "Unité de mesure": "Unité",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#08",
+    "designation": "Stylos à bille BIC corps orange Cristal Fine,",
+    "specs": "à pointe fine de 0,8 mm, assurant une écriture précise, nette et durable. - Le stylo doit comporter un corps transparent hexagonal permettant de visualiser le niveau d’encre, avec capuchon et bouchon arrière assortis à la couleur de l’encre. - Encre à séchage rapide, en couleurs bleue.",
+    "Unité de mesure": "Unité",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#09",
+    "designation": "Papier autocollant format A4 (210 × 297 mm),",
+    "specs": "destiné à l’impression et à l’étiquetage des documents administratifs. - Ramette de 100 feuilles de papier autocollant blanc d’un grammage compris entre 70 et 100 g/m², compatible avec les imprimantes laser, jet d’encre et photocopieurs.",
+    "Unité de mesure": "Paquet de 100",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#10",
+    "designation": "Chemises CHRONO 180 g 24 x 32cm multi couleur",
+    "specs": "Chemises CHRONO 180 g 24 x 32cm multi couleur",
+    "Unité de mesure": "Paquet de 100",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#11",
+    "designation": "Toner Lexmark MS 431:",
+    "specs": "- Type : Toner originale Lexmark - Rendement : 3 000 pages (à un taux de couverture de 5%)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#12",
+    "designation": "Toner neuf de haute qualité Konica minolta bizhub 224e/284e/364e TN 322 Black",
+    "specs": "-Type : Toner originale Konica minolta -Rendement : 25 000 pages (à un taux de couverture de 5%)",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#13",
+    "designation": "Toner compatible neuf de haute qualité HP Laserjet Pro MFP M227 sdn (30A)",
+    "specs": "Toner compatible neuf de haute qualité HP Laserjet Pro MFP M227 sdn (30A)",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#14",
+    "designation": "Toner original Konica minolta bizhub bizhub TN 321 K \"Black\":",
+    "specs": "-Type : Toner noir originale Konica minolta -Rendement : 27 000 pages (à un taux de couverture de 5%)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#15",
+    "designation": "Cartouche d’encre noire Canon PG-40 :",
+    "specs": "- Type : Cartouche jet d’encre noire - Référence constructeur : PG-40 (0615B001) - Compatibilité : Imprimante Canon Pixma MP140 - Capacité : Standard / environ 195 pages à 5 % de couverture - Conditionnement : Neuf, original.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "19",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   },
+   {
+    "num": "#16",
+    "designation": "Cartouche d’encre couleur Canon CL-41 :",
+    "specs": "- Type : Cartouche jet d’encre tricolore (cyan, magenta, jaune) - Référence constructeur : CL-41 (0617B001)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les fournitures livrées doivent respecter les caractéristiques techniques et les quantités du tableau des besoins ainsi que, le cas échéant, les échantillons préalablement validés par la commission de réception."
+   }
+  ],
+  "conditions": [
+   "Académie Régionale d’Éducation et de Formation Marrakech Safi Direction Provinciale De Marrakech Lycée Qualifiant (Technique) Mohamed VI Avis d'achat sur bon de commande N°21/2026",
+   "Garantie de conformité des fournitures : Les fournitures livrées doivent être conformes aux caractéristiques techniques et aux quantités précisées dans le tableau des besoins ainsi que, pour les articles expressément concernés, aux échantillons préalablement validés par la commission de réception sur la base de ces mêmes caractéristiques.",
+   "Lieu d’exécution : Lycée Qualifiant Mohamed VI de Marrakech.",
+   "Date de livraison : Lundi 28 décembre 2026.",
+   "Date et heure limites de réception des devis des concurrents : Vendredi 25/12/2026 à 09 h 30.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Devis BC 21-2026 Achat de fournitures de bureau - Lycée Med VI.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435315/58095998"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-25_21-2026_435315.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435314": {
+  "id": 435314,
+  "ref": "38/2026",
+  "objet": "Acquisition et installation de projecteurs solaires LED pour l’éclairage extérieur de L’ENCG Béni",
+  "acheteur": "ECOLE NATIONALE DE COMMERCE ET DE GESTION DE BENI MELLAL",
+  "lieu": "MAROC, BENI MELLAL",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "22/12/2026 21:27",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435314",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Projecteurs solaires LED pour usage extérieur",
+    "specs": "Projecteurs solaires LED pour usage extérieur, présentant les caractéristiques techniques minimales suivantes : - Puissance : 200 W minimum (ou équivalent en performance lumineuse). - Panneau solaire photovoltaïque adapté. - Batterie rechargeable intégrée à grande autonomie. - Autonomie d’éclairage : 8 à 12 heures. - Résistance aux intempéries : indice de protection IP65. - Éclairage LED à haute luminosité, adapté aux grandes surfaces. - Système d’allumage automatique à la tombée de la nuit. - Télécommande de réglage et accessoires de fixation. NB : Installation et fixation des projecteurs sur les murs, et fourniture et mise en place de tous les accessoires et supports nécessaires à une fixation solide et sécurisée.",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie complète"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Acquisition et installation de projecteurs solaires LED pour l’éclairage extérieur de L’ENCG Béni Mellal.",
+   "NB : Installation et fixation des projecteurs sur les murs, et fourniture et mise en place de tous les accessoires et supports",
+   "Lieux de livraison : l'Ecole Nationale de Commerce et de Gestion de Béni Mellal, sise à Campus Universitaire M’ghila ;",
+   "Date et heure limites de la réception des devis des concurrents : 25/12/2026 à 12h00 ;",
+   "Délai d'exécution ou date de la livraison de la prestation : le 28/12/2026 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessibles à l'adresse : www.marchespublics.gov.ma ;",
+   "NB : Les devis signés par le concurrent doivent mentionner la dénomination ou l'identité du concurrent et son adresse et tel, le numéro d'inscription à la taxe professionnel, relevé de l'identité bancaire et le numéro d'affiliation à la CNSS.",
+   "pour finalité la gestion des fournisseurs dans le respect des conditions de la délibération de la CNDP N° 98-AU-2015 du 12 juin 2015."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 38_2026 paneaux ENCG BM.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435314/58094531"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-25_38-2026_435314.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435313": {
+  "id": 435313,
+  "ref": "BC075-FSTS-2026",
+  "objet": "Achat d’une station de travail portable d’occasion dans le cadre du projet APRT 2026 de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "23/12/2026 07:58",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435313",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Station de travail portable d’occasion HP ZBook, garantie 3 mois.",
+    "specs": "Intel Core i9 de 13ᵉ génération, série HX (jusqu’à 5,5 GHz), 32 Go DDR5, SSD de 1 To Gen 4, NVIDIA RTX A1000 (mémoire vidéo ≥ 6 Go), écran 16 pouces WUXGA IPS, clavier rétroéclairé, lecteur d’empreintes et caméra infrarouge. Chargeur secteur d'origine, batterie fonctionnelle, système d'exploitation installé et activé.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-25_BC075-FSTS-2026_435313.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435311": {
+  "id": 435311,
+  "ref": "BC074-FSTS-2026",
+  "objet": "Achat de fournitures de câblage automobile, de composants électroniques et de petit outillage dans le cadre du projet APRT 2026 de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "23/12/2026 07:58",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435311",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Câbles automobiles multisections (0,5 / 1,5 / 2,5 / 0,35), multiconducteurs (2,5 ou 4) et 5 × câble assemblé (0,14 core 0,01).",
+    "specs": "Câbles automobiles multisections (0,5 / 1,5 / 2,5 / 0,35), multiconducteurs (2,5 ou 4) et 5 × câble assemblé (0,14 core 0,01).",
+    "Unité de mesure": "m par Ø",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#2",
+    "designation": "Connecteurs automobiles standard de 2 à 16 cavités, connecteurs modulaires et de type M.",
+    "specs": "Connecteurs automobiles standard de 2 à 16 cavités, connecteurs modulaires et de type M. Livrés avec : outils nécessaires (pince à sertir, extracteur de contacts).",
+    "Unité de mesure": "Unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#3",
+    "designation": "Terminaux (Sn/Ag/Au), broches, joints et clips.",
+    "specs": "Terminaux (Sn/Ag/Au), broches, joints et clips. Livrés avec : outils nécessaires (pince à sertir adaptée, extracteurs).",
+    "Unité de mesure": "Kit par type",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#4",
+    "designation": "Gaines thermorétractables de diamètres 3,2 / 6,4 / 9,5 / 12,7 / 19 / 26 mm.",
+    "specs": "Gaines thermorétractables de diamètres 3,2 / 6,4 / 9,5 / 12,7 / 19 / 26 mm.",
+    "Unité de mesure": "m par Ø",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#5",
+    "designation": "Gaines de protection pour faisceaux de diamètres 8, 10 et 12 mm.",
+    "specs": "Gaines de protection pour faisceaux de diamètres 8, 10 et 12 mm.",
+    "Unité de mesure": "m par Ø",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#6",
+    "designation": "Ruban textile (18 unités) et ruban pour faisceaux (8 unités).",
+    "specs": "Ruban textile (18 unités) et ruban pour faisceaux (8 unités).",
+    "Unité de mesure": "Unité",
+    "Quantité": "26",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#7",
+    "designation": "Plaques de circuit imprimé (PCB) perforées double face, 10 × 15 cm (10 plaques) et 20 × 15 cm (10 plaques).",
+    "specs": "Plaques de circuit imprimé (PCB) perforées double face, 10 × 15 cm (10 plaques) et 20 × 15 cm (10 plaques).",
+    "Unité de mesure": "Plaque",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#8",
+    "designation": "Plaque de circuit imprimé simple face FR4, 15 × 20 cm.",
+    "specs": "Plaque de circuit imprimé simple face FR4, 15 × 20 cm.",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#9",
+    "designation": "Assortiment de 2 200 composants électroniques (référence indicative C05A522).",
+    "specs": "Assortiment de 2 200 composants électroniques (référence indicative C05A522). Livré avec : boîte de rangement à compartiments.",
+    "Unité de mesure": "Kit",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#10",
+    "designation": "Assortiment de 97 fusibles automobiles.",
+    "specs": "Assortiment de 97 fusibles automobiles. Livré avec : boîte de rangement, pince extractrice.",
+    "Unité de mesure": "Kit",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#11",
+    "designation": "Relais automobiles.",
+    "specs": "Relais automobiles. Livrés avec : supports (socles) de relais compatibles.",
+    "Unité de mesure": "Unité",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#12",
+    "designation": "Cordons, fils de mesure, pinces et câbles de connexion.",
+    "specs": "Cordons, fils de mesure, pinces et câbles de connexion.",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#13",
+    "designation": "Visserie, supports et accessoires de montage.",
+    "specs": "Visserie, supports et accessoires de montage.",
+    "Unité de mesure": "Lot",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-25_BC074-FSTS-2026_435311.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435310": {
+  "id": 435310,
+  "ref": "BC073-FSTS-2026",
+  "objet": "Achat d’équipements et d’accessoires pour le banc d’essai et le réseau dans le cadre du projet AI4EnergySec de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "23/12/2026 07:58",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435310",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Kit Raspberry Pi 5",
+    "specs": "Chaque kit comprend une carte Raspberry Pi 5 avec 4 Go de mémoire vive, une alimentation, un ventilateur et une carte microSD.",
+    "Unité de mesure": "Kit",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#2",
+    "designation": "Passerelle avec fonction pare-feu",
+    "specs": "Mini-PC équipé d’un processeur N100, de deux ports Ethernet et du logiciel OPNsense.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#3",
+    "designation": "Commutateur réseau administrable",
+    "specs": "8 ports Gigabit Ethernet, prise en charge des VLAN et de la recopie de port (port mirroring).",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#4",
+    "designation": "SSD externe",
+    "specs": "Capacité de 1 To, interface USB 3.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#5",
+    "designation": "Onduleur",
+    "specs": "Puissance apparente de 1 500 VA, régulation automatique de la tension (AVR) et interface USB.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   },
+   {
+    "num": "#6",
+    "designation": "Câblage et adaptateurs",
+    "specs": "Câbles réseau de catégorie 6, une multiprise et un adaptateur RS-485.",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-25_BC073-FSTS-2026_435310.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435309": {
+  "id": 435309,
+  "ref": "26/ENCGM/2026",
+  "objet": "Achat de matériel audiovisuel pour l'ENCG Marrakech",
+  "acheteur": "ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH",
+  "lieu": "MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "22/12/2026 21:22",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435309",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "SONY ALPHA 7 IV + OBJECTIF ZOOM 28-70 MM (ILCE-7M4K)",
+    "specs": "Livré avec : - Filtre ND variable 55 mm K&F Concept ou équivalent - Batterie supplémentaire Sony NP-FZ100 originale - Chargeur externe double compatible NP-FZ100 - 2 Cartes mémoire SD Lexar Professional 128 Go UHS-II V60 - Disque SSD externe Lexar SL300 – 1 To - Lecteur de cartes SD UHS-II USB-C 1 - Sac de transport professionnel rembourré - Lot d’accessoires : alimentation USB-C PD, câbles audio, rallonges électriques de 5 m, multiprise et kit de nettoyage pour caméra.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "DJI MIC 2 (2 TX + 1 RX + BOITIER DE RECHARGE)",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Microphone directionnel RØDE VideoMicro avec bonnette anti-vent",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Projecteur LED Godox SL60IID",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Softbox Godox SB-BW6090 - 60 x 90 cm",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Pied d'éclairage renforcé avec dispositif de lestage",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Trépied vidéo professionnel SmallRig AD-01 avec tête fluide",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Stabilisateur DJI RS 4 Mini Combo",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-25_26-ENCGM-2026_435309.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435308": {
+  "id": 435308,
+  "ref": "BC072-FSTS-2026",
+  "objet": "Achat d’une station de calcul dédiée à l’intelligence artificielle dans le cadre du projet AI4EnergySec de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "23/12/2026 07:58",
+  "date_limite": "25/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435308",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Station de calcul pour l’intelligence artificielle",
+    "specs": "La station comprend les composants et périphériques suivants. Carte graphique – RTX 5060 Ti avec 16 Go de mémoire vidéo. Processeur – Ryzen 7 9700X, 8 cœurs, socket AM5. Carte mère – B650M avec BIOS compatible avec les processeurs Ryzen série 9000. Mémoire vive – 32 Go DDR5-6000 EXPO, en deux barrettes de 16 Go. Stockage système – SSD NVMe PCIe 4.0 de 1 To, de type Kingston NV3. Alimentation – 650 W, certification 80 PLUS Bronze. Boîtier et refroidissement – Un boîtier ventilé et un ventirad compatible avec le socket AM5. Périphériques – Un écran de 24 pouces Full HD, un clavier et une souris. Tous les composants proposés doivent être compatibles entre eux.",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Envoyez les fiches techniques à fsts_boncommande@uhp.ac.ma avant la date limite de réception des devis. En cas de retard, d’absence ou de non-conformité des fiches, le soumissionnaire est écarté et le suivant est consulté par ordre de classement."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-25_BC072-FSTS-2026_435308.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435307": {
+  "id": 435307,
+  "ref": "29/2026",
+  "objet": "Travaux de branchement d'électricité de l'annexe du centre régional des métiers d'enseignement et de formation de la région Dakhla Oued Eddahab.",
+  "acheteur": "CENTRE REGIONAL DES METIERS DE L’EDUCATION ET DE LA FORMATION DE LA REGION DAKHLA OUED EDDAHAB",
+  "lieu": "DAKHLA",
+  "categorie": "Travaux",
+  "nature": "Travaux de branchement et d’extension du réseau d’eau potable et d’électricité",
+  "mise_en_ligne": "22/12/2026 21:03",
+  "date_limite": "25/12/2026 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435307",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Tranchée en terrain de toute nature",
+    "specs": "Ouverture de tranchée en terrain de toute nature, profondeur minimale réglementaire 0,80 m, largeur 0,40 m, y compris évacuation des déblais excédentaires, lit de sable de protection, pose de grillage avertisseur rouge de signalisation, remblayage méthodique et compactage soigné avec remise en état du sol à l'état initial.",
+    "Unité de mesure": "ml",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "Cautionnement provisoire"
+   },
+   {
+    "num": "#02",
+    "designation": "Câblage électrique",
+    "specs": "Fourniture et pose de câble électrique souterrain armé en cuivre de type U1000 RVFV 4x25 mm², adapté à la tension réglementaire, y compris toutes sujétions de pose, raccordement, mise en tête de câble, raccordements d'extrémités, essais et mise en service.",
+    "Unité de mesure": "ml",
+    "Quantité": "420",
+    "TVA (%)": "20",
+    "Garanties exigées": "Cautionnement provisoire"
+   },
+   {
+    "num": "#03",
+    "designation": "Fourreau / gaine annelée de protection",
+    "specs": "Fourniture et pose de fourreau / gaine annelée de protection en polyéthylène de couleur rouge de diamètre TPC Ø 90 mm, posé en fond de tranchée pour passage du câble électrique souterrain, y compris accessoires de raccordement.",
+    "Unité de mesure": "ml",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "Cautionnement provisoire"
+   },
+   {
+    "num": "#04",
+    "designation": "Raccordement et accessoires de branchement et de protection",
+    "specs": "Fourniture, pose et raccordement d'un ensemble complet d'accessoires de branchement et de protection, comprenant coffret de raccordement / de coupure générale, coupe-circuit, cosses de raccordement, manchons de jonction étanches, piquet de terre en acier cuivré avec câble de liaison, borne de raccordement, et toutes sujétions de montage et de raccordement au point d'alimentation et au tableau de l'école.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Cautionnement provisoire"
+   }
+  ],
+  "conditions": [
+   "d'enseignement et de formation de la région Dakhla Oued Eddahab.",
+   "minimale réglementaire 0,80 m, largeur 0,40 m, y compris évacuation des déblais excédentaires, lit de sable de protection, pose de grillage avertisseur rouge de signalisation, remblayage méthodique et compactage soigné avec remise en état du sol à",
+   "réglementaire, y compris toutes sujétions de pose, raccordement, mise en tête de câble, raccordements d'extrémités, essais et mise en service.",
+   "A) Lieu d’exécution : Siège Annexe du centre régional des métiers d'enseignement et de formation de la région Dakhla oued eddahab sis à Hay ANNAHDA, près de l’école IBNO ZOHR à Dakhla.",
+   "B) Visite du Lieu d’exécution : Le concurrent peut visiter le lieu d'exécution des prestations avant de déterminer l'offre.",
+   "C) Délai d’exécution : Le prestataire doit terminer tous les travaux incluant les essais, dans un délai maximum du 15 jours (Quiz jours).",
+   "D) Garantie exigée : Cautionnement provisoire",
+   "1) Le soumissionnaire doit déposer une caution provision original d’un montant du : 5000.00 dhs au bureau d’ordre du centre régional des métiers de l’éducation et de la formation de la région DAKHLA OUED EDDAHAB sis à Hay Molay Rachid près de la mosquée ANNASR.",
+   "2) Le cautionnement provisoire doit mentionner avec exactitude le numéro de cet avis d’achat et l’objet : Travaux de branchement d'électricité de l'annexe du centre régional des métiers d'enseignement et de formation de la région Dakhla Oued Eddahab.",
+   "3) La cautionnement provisoire doit être déposer avant 25/12/2026 09h:00min heure limite.",
+   "4) Le montant de la cautionnement provisoire reste acquis au maitre d'ouvrage, si le titulaire refuse d'exécuter la prestation objet de la présente bon de commande, la caution lui sera confisque ;",
+   "5) Le cautionnement provisoire sera restitué dès la réception de la prestation objet dudit bon de commande ;",
+   "E) Vérification et livraison globale :",
+   "1) Le maître d'ouvrage, en présence d’un représentant de la société, procède une visite de contrôle et de vérification de l'achèvement et des essais de fonctionnement de toutes les prestations objet du bon de commande avant de valider la réception.",
+   "défauts d’installation des articles installés, la livraison sera refusée, et le fournisseur doit à sa charge procéder aux mises au point et aux modifications nécessaires à la correction des défauts et anomalies constatés, ou, le cas échéant, pourvoir à son remplacement dans un délai de 7 (sept) jours.",
+   "3) La livraison n’aura lieu que si toute les prestations objet du bon de commande sont bien exécutées, il sera objet d'un procès-verbal signé par un comité désigné par le maitre d’ouvrage.",
+   "Date et heure limite de réception des devis des concurrents : 25/12/2026 à 09h:00min Dépôt des plis des concurrents : les plis des concurrents doivent être déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat N° 29-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435307/58093703"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux de branchement et d’extension du réseau d’eau potable et d’électricité/2026-12-25_29-2026_435307.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435290": {
+  "id": 435290,
+  "ref": "06/2026",
+  "objet": "PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SPORTIVES »",
+  "acheteur": "SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES",
+  "lieu": "MDIQ-FNIDEQ, LARACHE",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "22/12/2026 22:52",
+  "date_limite": "26/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435290",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Un (1) superviseur et Six (6) femmes de ménage",
+    "specs": "Trois sites : 1. Piscine couverte Larache 2. Piscine couverte Martil 3. Piscine couverte Mdiq - Un (1) superviseur commun aux trois sites. - Deux (2) femmes de ménage, par site, affectées chacune à l’un des deux postes de travail de huit (8) heures suivants : – Poste du matin : de 06h00 à 14h00 ; – Poste de l’après-midi : de 14h00 à 22h00",
+    "Unité de mesure": "Mois",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "devis dans les conditions définies au présent avis.",
+   "accompagnateurs) et comportent des espaces dont l’hygiène conditionne directement la santé des usagers :",
+   "femmes de ménage : visites inopinées et régulières de chaque piscine ; vérification de la présence, de la tenue et des équipements du personnel ; contrôle de la qualité du nettoyage et visa du registre de passage ;",
+   "4. DISPOSITIF DE NETTOYAGE ET DÉLAI D’EXÉCUTION SITES PISCINES EFFECTIF",
+   "Le délai d’exécution des prestations est fixé à trois (3) mois à compter de la date prescrite par l’ordre de service de commencement des prestations. Le prestataire assure le remplacement immédiat de toute femme de ménage absente, y compris pendant les repos hebdomadaires et les congés ; aucun poste ne peut rester inoccupé.",
+   "– Equipements obligatoires : chaque femme de ménage porte une tenue de travail aux couleurs de la société et un badge nominatif, et dispose des équipements de protection individuelle adaptés (gants, chaussures antidérapantes).",
+   "6. PIÈCES À FOURNIR PAR LES CONCURRENTS Les pièces exigées ci-dessous doivent être déposées dans un pli fermé portant la raison sociale du prestataire, le n° et l’objet du bon de commande, au bureau du chef de division des infrastructures sportives, à la direction du sport sise au siège du Ministère de la Jeunesse, de la Culture et des sports, Avenue IBN",
+   "Sina Agdal Rabat avant la date et l’heure limite de dépôt des offres.",
+   "Les concurrents n’ayant pas déposé lesdites pièces dans le délai prescrit seront systématiquement écartés.",
+   "– Caution bancaire d’un montant de 10 000,00 DH au nom du SEGMA ;",
+   "7. CONDITIONS D’EXÉCUTION ET DE RÈGLEMENT – Les prix sont forfaitaires mensuels, fermes et non révisables ; ils comprennent tous les frais, notamment les salaires du personnel et du superviseur, les tenues et équipements du personnel, le matériel et les produits de nettoyage ainsi que les frais de déplacement sur les 3 piscines citées ci-",
+   "– Le règlement sera effectué à terme échu, sur présentation d’une facture déposée électroniquement.",
+   "journées de nettoyage non assurées complètement. Le maître d’ouvrage peut exiger le remplacement de tout membre du personnel, y compris le superviseur, dont la tenue, le comportement ou la qualité du travail est jugé insatisfaisant.",
+   "– Le montant des salaires détaillé par le prestataire sur le sous-détail des prix ne peut être inférieur au salaire minimum légal en vigueur plus les charges sociales (CNSS et AMO) plus l’assurance contre les accidents du travail plus la marge bénéficiaire.",
+   "Important : Le montant des salaires détaillé par le prestataire sur le sous-détail des prix ne peut être inférieur au salaire minimum légal en vigueur plus les charges sociales (CNSS et AMO) plus l’assurance contre les accidents du travail plus la marge bénéficiaire."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 06-2026_AVIS D'ACHAT NETTOYAGE PISCINES.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435290/58089107"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2026-12-26_06-2026_435290.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435287": {
+  "id": 435287,
+  "ref": "05/2026",
+  "objet": "PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SPORTIVES »",
+  "acheteur": "SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES",
+  "lieu": "MDIQ-FNIDEQ, LARACHE",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "22/12/2026 22:51",
+  "date_limite": "26/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435287",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Un (1) superviseur et (9) neuf agents",
+    "specs": "Trois sites : 1. Piscine couverte Larache 2. Piscine couverte Martil 3. Piscine couverte Mdiq - Un (1) superviseur commun aux trois sites. - Trois (3) agents, par site, avec un agent de remplacement assurant les repos hebdomadaires et les congés, de manière à garantir une présence permanente. Les horaires de travail sont organisés, sur chaque site, en trois (3) postes successifs de huit (8) heures : – Poste du matin : de 06h00 à 14h00 ; – Poste de l’après-midi : de 14h00 à 22h00 ; – Poste de nuit : de 22h00 à 06h00.",
+    "Unité de mesure": "mois",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "devis dans les conditions définies au présent avis.",
+   "Ces équipements abritent des installations techniques sensibles (locaux de traitement d’eau, stockage de produits chimiques, chaufferies, centrales de traitement d’air) ainsi que du matériel et des équipements sportifs dont la préservation exige une surveillance permanente.",
+   "installations.",
+   "– Contrôler et filtrer les accès des usagers, du personnel, des visiteurs et des véhicules ;",
+   "– Assurer la surveillance des installations techniques et des locaux de stockage des produits chimiques ;",
+   "– Détecter et signaler sans délai tout incident, anomalie ou début de sinistre ;",
+   "filtrage des entrées et sorties ; tenue du registre des visiteurs et des véhicules ; contrôle de toute sortie de matériel, qui n’est autorisée que sur bon écrit du responsable du site.",
+   "4. DISPOSITIF DE GARDIENNAGE ET DÉLAI D’EXÉCUTION SITES PISCINES EFFECTIF",
+   "Le délai d’exécution des prestations est fixé à trois (3) mois à compter de la date prescrite par l’ordre de service de commencement des prestations. Le prestataire assure le remplacement immédiat de tout agent absent ; aucun poste ne peut rester inoccupé.",
+   "moralité, justifiant d’une formation ou d’une expérience en gardiennage et satisfaisant aux conditions prévues par la loi n° 27-06 relative aux activités de gardiennage et de transport de fonds ;",
+   "– Equipements obligatoires : chaque agent porte une tenue uniforme aux couleurs de la société et un badge nominatif, et dispose d’une lampe torche et d’un moyen de communication (téléphone ou talkie- walkie).",
+   "6. PIÈCES À FOURNIR PAR LES CONCURRENTS Les pièces exigées ci-dessous doivent être déposées dans un pli fermé portant la raison sociale du prestataire, le n° et l’objet du bon de commande, au bureau du chef de division des infrastructures sportives, à la direction du sport sise au siège du Ministère de la Jeunesse, de la Culture et des sports, Avenue IBN",
+   "Sina Agdal Rabat avant la date et l’heure limite de dépôt des offres.",
+   "Les concurrents n’ayant pas déposé lesdites pièces dans le délai prescrit seront systématiquement écartés.",
+   "– Caution bancaire d’un montant de 10 000,00 DH au nom du SEGMA ;",
+   "7. CONDITIONS D’EXÉCUTION ET DE RÈGLEMENT Avis d’achat n° 05/2026 — Page 3 / 4 – Les prix sont forfaitaires mensuels, fermes et non révisables ; ils comprennent tous les frais, notamment les salaires des agents et du superviseur, les tenues et équipements des agents ainsi que",
+   "– Le règlement sera effectué à terme échu, sur présentation d’une facture déposée électroniquement.",
+   "jours de gardiennage non assurés complètement. Le maître d’ouvrage peut exiger le remplacement de tout agent, y compris le superviseur, dont la tenue ou le comportement est jugé insatisfaisant.",
+   "– Le montant des salaires détaillé par le prestataire sur le sous-détail des prix ne peut être inférieur au salaire minimum légal en vigueur plus les charges sociales (CNSS et AMO) plus l’assurance contre les accidents du travail plus la marge bénéficiaire.",
+   "Important : Le montant des salaires détaillé par le prestataire sur le sous-détail des prix ne peut être inférieur au salaire minimum légal en vigueur plus les charges sociales (CNSS et AMO) plus l’assurance contre les accidents du travail plus la marge bénéficiaire."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 05-2026_AVIS D'ACHAT GARDIENNAGE PISCINES.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435287/58088890"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2026-12-26_05-2026_435287.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "435060": {
+  "id": 435060,
+  "ref": "BC071-FSTS-2026",
+  "objet": "Achat de produits chimiques, de réactifs, de solvants et de colorants pour le laboratoire CAE de la Faculté des Sciences et Techniques de Settat.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits chimiques et de laboratoire, pesticides et insecticides",
+  "mise_en_ligne": "22/12/2026 20:56",
+  "date_limite": "25/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435060",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Hydrogénosulfate de potassium (KHSO₄)",
+    "specs": "Hydrogénosulfate de potassium (KHSO₄)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#2",
+    "designation": "Bisulfate d’ammonium (NH₄HSO₄)",
+    "specs": "Bisulfate d’ammonium (NH₄HSO₄)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#3",
+    "designation": "Persulfate d’ammonium ((NH₄)₂S₂O₈)",
+    "specs": "Persulfate d’ammonium ((NH₄)₂S₂O₈)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#4",
+    "designation": "Bisulfate de sodium (NaHSO₄)",
+    "specs": "Bisulfate de sodium (NaHSO₄)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#5",
+    "designation": "Acide chlorhydrique (HCl)",
+    "specs": "Acide chlorhydrique (HCl)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#6",
+    "designation": "Acide nitrique (HNO₃)",
+    "specs": "Acide nitrique (HNO₃)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#7",
+    "designation": "Acide sulfurique (H₂SO₄)",
+    "specs": "Acide sulfurique (H₂SO₄)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#8",
+    "designation": "Acide phosphorique (H₃PO₄)",
+    "specs": "Acide phosphorique (H₃PO₄)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#9",
+    "designation": "Pyrosulfate de potassium (K₂S₂O₇)",
+    "specs": "Pyrosulfate de potassium (K₂S₂O₇)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#10",
+    "designation": "Chlorure de zinc (ZnCl₂)",
+    "specs": "Chlorure de zinc (ZnCl₂)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#11",
+    "designation": "Chlorure de magnésium (MgCl₂)",
+    "specs": "Chlorure de magnésium (MgCl₂)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#12",
+    "designation": "Chlorure de calcium (CaCl₂)",
+    "specs": "Chlorure de calcium (CaCl₂)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#13",
+    "designation": "Alginate de sodium – (C₆H₇NaO₆)ₙ",
+    "specs": "Alginate de sodium – (C₆H₇NaO₆)ₙ",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#14",
+    "designation": "Dihydrogénophosphate de potassium (KH₂PO₄)",
+    "specs": "Dihydrogénophosphate de potassium (KH₂PO₄)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#15",
+    "designation": "Peroxyde d’hydrogène (H₂O₂)",
+    "specs": "Peroxyde d’hydrogène (H₂O₂)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#16",
+    "designation": "Acide acétique (CH₃COOH)",
+    "specs": "Acide acétique (CH₃COOH)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#17",
+    "designation": "Alcool polyvinylique (PVA) en poudre",
+    "specs": "Alcool polyvinylique (PVA) en poudre",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#18",
+    "designation": "Bicarbonate de sodium (NaHCO₃)",
+    "specs": "Bicarbonate de sodium (NaHCO₃)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#19",
+    "designation": "Acide borique (H₃BO₃)",
+    "specs": "Acide borique (H₃BO₃)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#20",
+    "designation": "Sulfate de sodium (Na₂SO₄)",
+    "specs": "Sulfate de sodium (Na₂SO₄)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#21",
+    "designation": "Tétrahydridoborate de sodium (NaBH₄)",
+    "specs": "Tétrahydridoborate de sodium (NaBH₄)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#22",
+    "designation": "Hydroxyde de potassium (KOH)",
+    "specs": "Hydroxyde de potassium (KOH)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#23",
+    "designation": "Chlorure d’ammonium (NH₄Cl)",
+    "specs": "Chlorure d’ammonium (NH₄Cl)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#24",
+    "designation": "Chaux éteinte – hydroxyde de calcium (Ca(OH)₂)",
+    "specs": "Chaux éteinte – hydroxyde de calcium (Ca(OH)₂)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#25",
+    "designation": "Sulfate de fer(III) – Fe₂(SO₄)₃",
+    "specs": "Sulfate de fer(III) – Fe₂(SO₄)₃",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#26",
+    "designation": "Sulfate de fer(II) heptahydraté (FeSO₄·7H₂O)",
+    "specs": "Sulfate de fer(II) heptahydraté (FeSO₄·7H₂O)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#27",
+    "designation": "Carbonate de potassium (K₂CO₃)",
+    "specs": "Carbonate de potassium (K₂CO₃)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#28",
+    "designation": "Chlorure de fer(II) tétrahydraté (FeCl₂·4H₂O), 99 %",
+    "specs": "Chlorure de fer(II) tétrahydraté (FeCl₂·4H₂O), 99 %",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#29",
+    "designation": "Chlorure de fer(III) hexahydraté (FeCl₃·6H₂O), 99 %",
+    "specs": "Chlorure de fer(III) hexahydraté (FeCl₃·6H₂O), 99 %",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#30",
+    "designation": "Hydroxyde de sodium (NaOH)",
+    "specs": "Hydroxyde de sodium (NaOH)",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#31",
+    "designation": "Éthanol (C₂H₆O), 99,8 %",
+    "specs": "Éthanol (C₂H₆O), 99,8 %",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#32",
+    "designation": "Méthanol",
+    "specs": "Méthanol",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#33",
+    "designation": "Orange II (Acid Orange 7) – conditionnement de 25 g",
+    "specs": "Orange II (Acid Orange 7) – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#34",
+    "designation": "Bleu acide 25 (Acid Blue 25) – conditionnement de 25 g",
+    "specs": "Bleu acide 25 (Acid Blue 25) – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#35",
+    "designation": "Jaune acide 36 (jaune de métanil) – conditionnement de 25 g",
+    "specs": "Jaune acide 36 (jaune de métanil) – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#36",
+    "designation": "Rouge acide 88 – conditionnement de 25 g",
+    "specs": "Rouge acide 88 – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#37",
+    "designation": "Amido Black 10B – conditionnement de 25 g",
+    "specs": "Amido Black 10B – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#38",
+    "designation": "Orange de méthyle – conditionnement de 25 g",
+    "specs": "Orange de méthyle – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#39",
+    "designation": "Vert de malachite – conditionnement de 25 g",
+    "specs": "Vert de malachite – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#40",
+    "designation": "Jaune basique 28 – conditionnement de 25 g",
+    "specs": "Jaune basique 28 – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#41",
+    "designation": "Violet de cristal (Crystal Violet) – conditionnement de 25 g",
+    "specs": "Violet de cristal (Crystal Violet) – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#42",
+    "designation": "Safranine O – conditionnement de 25 g",
+    "specs": "Safranine O – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#43",
+    "designation": "Rhodamine B – conditionnement de 25 g",
+    "specs": "Rhodamine B – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#44",
+    "designation": "Rouge Congo – conditionnement de 25 g",
+    "specs": "Rouge Congo – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#45",
+    "designation": "Orange II – conditionnement de 25 g",
+    "specs": "Orange II – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#46",
+    "designation": "Rouge acide 1 – conditionnement de 25 g",
+    "specs": "Rouge acide 1 – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#47",
+    "designation": "Bleu acide 25 – conditionnement de 25 g",
+    "specs": "Bleu acide 25 – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#48",
+    "designation": "Jaune acide 36 – conditionnement de 25 g",
+    "specs": "Jaune acide 36 – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#49",
+    "designation": "Bleu patenté V – conditionnement de 25 g",
+    "specs": "Bleu patenté V – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#50",
+    "designation": "Rouge d’alizarine S – conditionnement de 25 g",
+    "specs": "Rouge d’alizarine S – conditionnement de 25 g",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#51",
+    "designation": "Acétone",
+    "specs": "Acétone",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#52",
+    "designation": "Dichromate de potassium (K₂Cr₂O₇)",
+    "specs": "Dichromate de potassium (K₂Cr₂O₇)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#53",
+    "designation": "Chlorure de potassium (KCl)",
+    "specs": "Chlorure de potassium (KCl)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#54",
+    "designation": "Chlorure de sodium (NaCl)",
+    "specs": "Chlorure de sodium (NaCl)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#55",
+    "designation": "Nitrate d’argent (AgNO₃)",
+    "specs": "Nitrate d’argent (AgNO₃)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#56",
+    "designation": "Nitrate de sodium (NaNO₃)",
+    "specs": "Nitrate de sodium (NaNO₃)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#57",
+    "designation": "Nitrate de potassium (KNO₃)",
+    "specs": "Nitrate de potassium (KNO₃)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#58",
+    "designation": "Sulfate de cuivre(II) pentahydraté (CuSO₄·5H₂O)",
+    "specs": "Sulfate de cuivre(II) pentahydraté (CuSO₄·5H₂O)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#59",
+    "designation": "Nitrate de cuivre(II) – Cu(NO₃)₂",
+    "specs": "Nitrate de cuivre(II) – Cu(NO₃)₂",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#60",
+    "designation": "Nitrate de nickel(II) hexahydraté – Ni(NO₃)₂·6H₂O",
+    "specs": "Nitrate de nickel(II) hexahydraté – Ni(NO₃)₂·6H₂O",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#61",
+    "designation": "Nitrate de plomb(II) – Pb(NO₃)₂",
+    "specs": "Nitrate de plomb(II) – Pb(NO₃)₂",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#62",
+    "designation": "Nitrate de mercure(II) – Hg(NO₃)₂",
+    "specs": "Nitrate de mercure(II) – Hg(NO₃)₂",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#63",
+    "designation": "Nitrate de cadmium tétrahydraté – Cd(NO₃)₂·4H₂O",
+    "specs": "Nitrate de cadmium tétrahydraté – Cd(NO₃)₂·4H₂O",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#64",
+    "designation": "Hydrogénoarséniate disodique heptahydraté (Na₂HAsO₄·7H₂O)",
+    "specs": "Hydrogénoarséniate disodique heptahydraté (Na₂HAsO₄·7H₂O)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#65",
+    "designation": "PVDF (FR904, 99,99 %)",
+    "specs": "PVDF (FR904, 99,99 %)",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#66",
+    "designation": "N,N-Diméthylacétamide (DMAc), 99,8 %",
+    "specs": "N,N-Diméthylacétamide (DMAc), 99,8 %",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#67",
+    "designation": "Polyvinylpyrrolidone (PVP, K30), masse moléculaire de 45 000 à 58 000 Da",
+    "specs": "Polyvinylpyrrolidone (PVP, K30), masse moléculaire de 45 000 à 58 000 Da",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#68",
+    "designation": "Acide bromoacétique, 99 %",
+    "specs": "Acide bromoacétique, 99 %",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#69",
+    "designation": "Acétonitrile (CH₃CN)",
+    "specs": "Acétonitrile (CH₃CN)",
+    "Unité de mesure": "L",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#70",
+    "designation": "Bromure de cétyltriméthylammonium (CTAB), 99 %",
+    "specs": "Bromure de cétyltriméthylammonium (CTAB), 99 %",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#71",
+    "designation": "Chlorure de zirconyle octahydraté",
+    "specs": "Chlorure de zirconyle octahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#72",
+    "designation": "Acide benzène-1,4-dicarboxylique",
+    "specs": "Acide benzène-1,4-dicarboxylique",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#73",
+    "designation": "1H-Pyrrole, 98 %",
+    "specs": "1H-Pyrrole, 98 %",
+    "Unité de mesure": "mL",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#74",
+    "designation": "N,N-Diméthylformamide",
+    "specs": "N,N-Diméthylformamide",
+    "Unité de mesure": "L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#75",
+    "designation": "Méthanol",
+    "specs": "Méthanol",
+    "Unité de mesure": "L",
+    "Quantité": "2.5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#76",
+    "designation": "Nitrate de fer(III) nonahydraté",
+    "specs": "Nitrate de fer(III) nonahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#77",
+    "designation": "Nitrate de nickel(II) hexahydraté",
+    "specs": "Nitrate de nickel(II) hexahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#78",
+    "designation": "Chlorure de zirconium(IV)",
+    "specs": "Chlorure de zirconium(IV)",
+    "Unité de mesure": "g",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#79",
+    "designation": "Acétate de cuivre anhydre",
+    "specs": "Acétate de cuivre anhydre",
+    "Unité de mesure": "g",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#80",
+    "designation": "2,2-Diphényl-1-picrylhydrazyle (DPPH)",
+    "specs": "2,2-Diphényl-1-picrylhydrazyle (DPPH)",
+    "Unité de mesure": "g",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#81",
+    "designation": "Acétate d’ammonium",
+    "specs": "Acétate d’ammonium",
+    "Unité de mesure": "kg",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#82",
+    "designation": "Eau ultrapure de résistivité ≥ 18,2 MΩ·cm",
+    "specs": "Eau ultrapure de résistivité ≥ 18,2 MΩ·cm",
+    "Unité de mesure": "L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#83",
+    "designation": "Chlorure de zirconyle octahydraté",
+    "specs": "Chlorure de zirconyle octahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#84",
+    "designation": "Acide benzène-1,4-dicarboxylique",
+    "specs": "Acide benzène-1,4-dicarboxylique",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#85",
+    "designation": "N,N-Diméthylformamide",
+    "specs": "N,N-Diméthylformamide",
+    "Unité de mesure": "L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#86",
+    "designation": "N,N-Diméthylformamide pour analyse, 99 %, en bouteille en verre étanche de 1 L",
+    "specs": "N,N-Diméthylformamide pour analyse, 99 %, en bouteille en verre étanche de 1 L",
+    "Unité de mesure": "L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#87",
+    "designation": "1H-Pyrrole, 98 %",
+    "specs": "1H-Pyrrole, 98 %",
+    "Unité de mesure": "mL",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#88",
+    "designation": "Nitrate de zinc hexahydraté",
+    "specs": "Nitrate de zinc hexahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#89",
+    "designation": "Nitrate d’argent",
+    "specs": "Nitrate d’argent",
+    "Unité de mesure": "g",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#90",
+    "designation": "Acétate d’éthyle",
+    "specs": "Acétate d’éthyle",
+    "Unité de mesure": "L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#91",
+    "designation": "Acide éthylènediaminetétraacétique (EDTA)",
+    "specs": "Acide éthylènediaminetétraacétique (EDTA)",
+    "Unité de mesure": "g",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#92",
+    "designation": "Acide cyanurique",
+    "specs": "Acide cyanurique",
+    "Unité de mesure": "g",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#93",
+    "designation": "Dioxyde de silicium",
+    "specs": "Dioxyde de silicium",
+    "Unité de mesure": "g",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#94",
+    "designation": "L-Lactate de sodium",
+    "specs": "L-Lactate de sodium",
+    "Unité de mesure": "g",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#95",
+    "designation": "Diméthylsulfoxyde",
+    "specs": "Diméthylsulfoxyde",
+    "Unité de mesure": "L",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#96",
+    "designation": "Nitrate de nickel(II) hexahydraté",
+    "specs": "Nitrate de nickel(II) hexahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#97",
+    "designation": "Nitrate de fer(III) nonahydraté",
+    "specs": "Nitrate de fer(III) nonahydraté",
+    "Unité de mesure": "g",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#98",
+    "designation": "Acide phosphorique",
+    "specs": "Acide phosphorique",
+    "Unité de mesure": "L",
+    "Quantité": "2.5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   },
+   {
+    "num": "#99",
+    "designation": "2,2-Diphényl-1-picrylhydrazyle (DPPH)",
+    "specs": "2,2-Diphényl-1-picrylhydrazyle (DPPH)",
+    "Unité de mesure": "g",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires sont tenus de transmettre les fiches techniques relatives à l’avis d’achat à l’adresse électronique suivante : fsts_boncommande@uhp.ac.ma, et ce, impérativement avant la date limite de réception des devis. Tout soumissionnaire n’ayant"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de produits chimiques et de laboratoire, pesticides et insecticides/2026-12-25_BC071-FSTS-2026_435060.md",
+  "ajoute_le": "23/12/2026 08:23"
+ },
+ "434853": {
+  "id": 434853,
+  "ref": "76/2026",
+  "objet": "Achat, Installation Et Mise En Marche De Matériel Médico-Technique Au Profit Des Etablissements Sanitaires Relevant Du District Sanitaire M’diq-Fnideq.",
+  "acheteur": "DISTRICT SANITAIRE M DIQ FNIDEQ",
+  "lieu": "MDIQ-FNIDEQ",
+  "categorie": "Fournitures",
+  "nature": "Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes",
+  "mise_en_ligne": "22/12/2026 15:28",
+  "date_limite": "24/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434853",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Appareil de traitement à Ultrasons avec applicateur main libre :",
+    "specs": "• Écran couleur tactile de 7 pouces minimum • Protocoles préétablis et encyclopédie thérapeutique avec images anatomiques en couleur • Gain de temps et d’énergie pour; opérateur avec l’applicateur main-libre • Têtes ergonomiques avec indicateurs audiovisuelles de qualité de contact. • Identification automatique de l’accessoire branché avec clignotement de l’applicateur • Applicateurs multifréquences avec chauffage: 1 et 3 MHz • Appareil léger, détachable de son chariot et alimenté par batterie • Chariot ergonomique avec 6 tiroirs et 4 roulettes avec freins. Caractéristiques techniques :  Nombre de canaux indépendants: 1  Nombre de têtes connectées simultanément: 2  Fréquence: 10 – 150 Hz  Facteur de marche 5%–100%  Intensité maximale en mode continu: 2 W/cm2  Intensité maximale en mode d’impulsion: 3 W/cm2  Dimensions 380 × 190 × 260 mm  Poids: 3 kg maximum  Alimentation secteur 100–240 V/CA, 50–60 Hz, et batterie intégrée Accessoires standards : - 1 chariot avec support pour 2 applicateurs, 6 tiroirs et 4 roulettes - 1 tête large 5 cm 2 1/3 MHz - 1 applicateur main libre avec 6 zones de balayage, 6x3cm2 - 1 flacon de gel 300 ml - 1 stylo pour écran - 1 cable d&#39; alimentation",
+    "Unité de mesure": "UNITE",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Appareil d’électrothérapie :",
+    "specs": "• Écran couleur tactile de 7 pouces minimum • Protocoles préétablis et encyclopédie thérapeutique avec images anatomiques en couleur • Large gamme de courants (18 types minimums): Electrodiagnostics, Galvanique, Diadynamique, Träbert, Faradique, Néofaradique, exponentiels, exponentiels avec montée, rectangulaire, Russe, stimulation, trapézoïdal, triangulaire, combiné, TENS, NPHV, Séquentiel, interférence 2-pôles, interférence 4-pôles, champ isoplanaire et vectoriel, Interrompu, Leduc, courant H, micro courant, surtensions à moyenne fréquence, Hufschmidt, Jantsch, HVT, IG, courant pulsé modulé, VMS, Kotz, EPIR… • Séquences programmables • Thérapie à haute tension • Modes courant constant et tension constante • Appareil léger, détachable de son chariot et alimenté par batterie • Chariot ergonomique avec 6 tiroirs et 4 roulettes avec freins. Caractéristiques techniques :  Nombre de canaux connectés simultanément: 2 avec 4 pôles  Dimensions 380 × 190 × 260 mm  Poids: 3 kg maximum  Alimentation secteur 100–240 V/CA, 50–60 Hz, et batterie intégrée Accessoires standards : - 1 chariot origine avec 6 tiroirs et 4 roulettes - 2 câbles d’électrothérapies pour4 électrodes - 4 électrodes en caoutchouc 5x7 cm - 4 éponges - 1 kit de sangles de fixation - 1 stylo pour écran - 1 câble ; alimentation Livré avec tous les accessoires nécessaires au bon fonctionnement de l'appareil,",
+    "Unité de mesure": "UNITE",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet : Achat, Installation Et Mise En Marche De Matériel Médico-Technique Au Profit Des Etablissements Sanitaires Relevant Du District Sanitaire M’diq-Fnideq.",
+   "1 chariot origine avec 6 tiroirs et 4 roulettes",
+   "Le fournisseur doit transmettre la fiche technique de l'article proposé avant la confirmation, afin de vérifier sa conformité aux spécifications exigées.",
+   "Lieu de livraison : District Sanitaire M’diq Fnideq • Délai de livraison : 5 jrs.",
+   "La date limite de réception des devis électroniquement : le 24/12/2026 à 16h00.",
+   "Les devis doivent être déposé par voie électronique dans le portail de marché public conformément au paragraphe 04 alinéa C de l’article 91 du décret 02-22-431 relatif aux marché publics."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'Achat BC N°76-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434853/58069691"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes/2026-12-24_76-2026_434853.md",
+  "ajoute_le": "23/12/2026 08:24"
+ },
+ "434440": {
+  "id": 434440,
+  "ref": "20/2026",
+  "objet": "Achat de mobilier de bureau.",
+  "acheteur": "Collectivité territoriale de HADDADA",
+  "lieu": "KENITRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "22/12/2026 15:28",
+  "date_limite": "24/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/434440",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fauteuil Bureau à Roulettes",
+    "specs": "Fauteuil bureau à roulettes Couleur : noir Revêtement : Simili cuir (PU) de haute qualité, anti-abrasion, résistant aux rayures et facile à entretenir. Coutures renforcées pour une durabilité maximale. Structure : -Structure en tube métallique renforcé) Ø 28à30 mm x ,5mm) -Finition en métal chromé sur la base et les supports métalliques. -Capacité de charge : 120 kg Assise & Dossier : -Mousse haute résilience, densité ≥30 kg/m³, anti-affaissement. -Dossier ergonomique avec soutien lombaire intégré. Mécanisme : Assise réglable en hauteur par vérin à gaz. Dossier inclinable avec système de blocage multi-positions. Accoudoirs : Fixes, avec support en métal solide intégré à la structure. Manchettes rembourrées et recouvertes de simili cuir(PU). Piètement & Roulettes : Base : Étoile à 5 branches en métal chromé, diamètre ≥70cm pour une stabilité optimale. Roulettes : Diamètre≥ 5 cm, résistantes aux sols durs et adaptées à un usage intensif. Dimensions minimales : Hauteur totale : 95 à 100cm./Assise : Environ 50cm X 48cm./Dossier : 57cm X50cm. Certificat de Garantie : Minimum 1 an Prestations incluses : Transport et montage compris",
+    "Unité de mesure": "U",
+    "Quantité": "52",
+    "TVA (%)": "20",
+    "Garanties exigées": "Échantillons obligatoires avant la date limite de dépôt des offres, faute de quoi l’offre sera écartée."
+   },
+   {
+    "num": "#2",
+    "designation": "Table basse",
+    "specs": "Table basse MDF haute densité 60CM/60CM -45CM de hauteur",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "No DESIGNATI Caracteristiques et specifications U Qtite Garanties ON exigees Fauteuilbureauaroulettes Couleur:noir",
+   "Revetement: Echantillons Simili cuir(PU)dehautequalite,anti-abrasion,resistant aux obligatoires rayuresetfacileaentretenir. avantladate Couturesrenforceespourunedurabilitemaximale. limite de",
+   "Structure: depot des -Structureentubemetalliquerenforce)_028a30mmx,5mm) offres, faute -Finitionenmetalchromesurlabaseetlessupportsmetalliques. de !onb -Capacite de charge : 120 kg I'offre sera",
+   "Assise&Dossier: ecartee.",
+   "Dossierergonomique avecsoutienlombaireintegre.",
+   "Bureaua Dossierinclinable avec systeme deblocagemulti-positions.",
+   "48cm./Dossier:57cmX50cm.",
+   "CertificatdeGarantie:Minimum1an Prestations incluses:Transport et montage compris.",
+   "Lieu delivraison:Commune deHaddada.(Complexe administratif AssamKm3.7route deTanger-Kenitra) /email:crhaddadal@gmail.com -Datedelivraisondelaprestation:5jours ***Les plis des concurrents sont deposes par voie electroniques dans le portail desmarches publics accessible"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS 20-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/434440/58078185"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-24_20-2026_434440.md",
+  "ajoute_le": "23/12/2026 08:24"
+ },
+ "433915": {
+  "id": 433915,
+  "ref": "29/2026",
+  "objet": "Achat de fournitures pour matériel technique et informatique au profit de la Commune Territoriale de Sidi Abderrazak.",
+  "acheteur": "Commune rurale de SIDI ABDERRAZAK",
+  "lieu": "KHEMISSET",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et pièces de rechange pour matériel technique et informatique",
+  "mise_en_ligne": "22/12/2026 23:09",
+  "date_limite": "26/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433915",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Clé 16 G",
+    "specs": "bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Toner 226 A",
+    "specs": "BON QUALITÉ",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Toner 255 A",
+    "specs": "BONNE Qualité",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Toner 255 A",
+    "specs": "BONNE Qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Toner 435 A",
+    "specs": "BONNE Qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Toner CE 413 A",
+    "specs": "Bonne Qualité",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Toner 280 A",
+    "specs": "Bonne Qualité",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Toner couleur W 2413A, 216A Rouge",
+    "specs": "Bonne Qualité",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Toner couleur W 2412A, 216A Jaune",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Toner couleur W 2411A, 216A Bleu",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Toner couleur W 2411A, 216A Bleu",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Toner couleur W 2410A, 216A Noire",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Toner couleur 126A Rouge",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Toner couleur 126A Bleu",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Toner couleur 126A Noire",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Toner 56 FSH 00",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Clavier",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Souris",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Câble pour ordinateur (fiches)",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Rallonge de 5 m (bon qualité)",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Toner Lexmark 56F5000",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Toner W-CF230A",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Toner W -CE255A",
+    "specs": "bonne qualité",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Montant total HT Montant TVA Montant total TTC *Lieu d’exécution : COMMUNE TERRITORIALE DE SIDI ABDERRAZAK",
+   "Délai d’exécution : 2 jours après l'engagement du bon de commande pour livrer la fourniture..",
+   "Date et heure limites de réception des devis des concurrents : 25/12/2026 à 10h00min ❖ Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma Exigence : Caution bancaire",
+   "Le concurrent doit fournir un cautionnement bancaire de 3 000,00 DH( trois Milles dirhams) au siège de la Commune Territoriale de Sidi Abderrazak, Province de Khemisset.",
+   "Ce cautionnement doit porter sur l’objet du présent bon de commande Achat de fournitures pour matériel technique et informatique au profit de la Commune Territoriale de Sidi Abderrazak,.",
+   "La caution bancaire sera libérée, sur demande du concurrent, à la suite d’une mainlevée délivrée par le maître d’ouvrage soit après écartement du concurrent soit dès la signature du procès-verbal de la réception de prestations demandées pour le concurrent retenu.",
+   "Date limite de réception du cautionnement bancaire avant la date et heure limite de réception des devis des concurrents. Toute offre ne respectant pas ces dispositions sera rejetée."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achah fournitures pour materiels techniqueq et informatiques.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433915/58098578"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures et pièces de rechange pour matériel technique et informatique/2026-12-26_29-2026_433915.md",
+  "ajoute_le": "23/12/2026 08:24"
  }
 }

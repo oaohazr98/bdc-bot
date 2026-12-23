@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (72)
+## ⏳ En cours (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:00 | 32/2026 | [Achat d'article de droguerie au profit de la commune de kaf el ghar.](2026-12-25_32-2026_435080.md) | Commune rurale de KAF EL GHAR | TAZA |
 | 25/12/2026 11:00 | 26/2026 | [Achat de fourniture électrique destine aux travaux d'entretien d'éclairage public dont les travaux seront réalisé par la](2026-12-25_26-2026_434618.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 25/12/2026 12:00 | 34/2026BC.CT.BINELOUIDANE | [Achat de matériaux d’entretien (eau).](2026-12-25_34-2026BC-CT-BINELOUIDANE_435265.md) | Commune rurale de BIN EL OUIDANE | MAROC |
+| 25/12/2026 12:00 | BC074-FSTS-2026 | [Achat de fournitures de câblage automobile, de composants électroniques et de petit outillage dans le cadre du projet AP](2026-12-25_BC074-FSTS-2026_435311.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 
 ## Clôturés (419)
 

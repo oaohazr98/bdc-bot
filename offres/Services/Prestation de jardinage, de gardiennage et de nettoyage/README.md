@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 22/12/2026 22:00 | 01/2027 | [Prestation de jardinage et de maintenance des espaces verts.](2026-12-22_01-2027_429069.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 23/12/2026 10:00 | OFP/DAL/DAG/SL/N03/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-23_OFP-DAL-DAG-SL-N03-2026_433158.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 23/12/2026 10:00 | 21-FCA-2026 | [Prestations de nettoyage des locaux administratifs de la fédération des chambres d’artisanat du Maroc.](2026-12-23_21-FCA-2026_433483.md) | Fédération des Chambres d'Artisanat | RABAT |
 | 23/12/2026 10:00 | 20-FCA-2026 | [Prestations du gardiennage et de surveillance du siège de la fédération des chambres d’artisanat du Maroc.](2026-12-23_20-FCA-2026_433473.md) | Fédération des Chambres d'Artisanat | RABAT |
@@ -38,15 +37,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 74/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-25_74-2026-DAAJ_435186.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
 | 25/12/2026 12:30 | 49/2026/CAGCS | [Nettoyage des locaux du siège administratif de la Chambre d'Agriculture de la région Casablanca-Settat à El Jadida et de](2026-12-25_49-2026-CAGCS_434641.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 25/12/2026 16:00 | 85/2026 | [Gardiennage et sécurité et nettoyage relative à l’organisation de la foire provinciale d’artisanat à Taroudant Du 23 au ](2026-12-25_85-2026_434640.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
+| 26/12/2026 10:00 | 06/2026 | [PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SP](2026-12-26_06-2026_435290.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
+| 26/12/2026 10:00 | 05/2026 | [PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES ](2026-12-26_05-2026_435287.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
 | 28/12/2026 10:00 | 50/2026 | [Nettoyage des locaux de police relevant du commandement de la prefecture de police de tetouan.](2026-12-28_50-2026_435201.md) | CHEF DE LA SURETE DE TETOUAN | MAROC, MDIQ-FNIDEQ, TETOUAN, LARACHE |
 | 28/12/2026 11:00 | 20-BCN-2026-CRIRSK | [Entretien des espaces verts des locaux abritant le siège du Centre Régional d’Investissement de la Région Rabat Salé Kén](2026-12-28_20-BCN-2026-CRIRSK_434711.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
 | 28/12/2026 11:00 | 102/2026/IMM | [PRESTATIONS DE NETTOYAGE A L’INSTITUT DES MINES DE MARRAKECH](2026-12-28_102-2026-IMM_435004.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 | 28/12/2026 11:00 | 101/2026/IMM | [PRESTATIONS DE L'ENTRETIEN DES ESPACES VERT DE L'ENSEMBLE DE L'INSTITUT DES MINES DE MARRAKECH](2026-12-28_101-2026-IMM_434975.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 
-## Clôturés (80)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 22/12/2026 22:00 | 01/2027 | [Prestation de jardinage et de maintenance des espaces verts.](2026-12-22_01-2027_429069.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 22/12/2026 12:00 | AA56/2026 | [Réalisation de la prestation de jardinage au niveau de la région Fès Meknès](2026-12-22_AA56-2026_432774.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 22/12/2026 12:00 | CMC-FM57/2026 | [Le gardiennage et surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise de](2026-12-22_CMC-FM57-2026_432836.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 22/12/2026 12:00 | 26/2026 | [Prestations de nettoyage du bâtiment abritant le Centre d’accompagnement pour la protection de l’enfance relevant de la ](2026-12-22_26-2026_433234.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (75)
+## ⏳ En cours (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -71,6 +71,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 128/2026/pssinara | [Achat des fournitures de bureau au profit de la Polyclinique CNSS INARA](2026-12-24_128-2026-pssinara_435153.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 24/12/2026 16:30 | 219/2026 | [Achat de fourniture de bureau au profit de l'ENSA de Safi (IND)](2026-12-24_219-2026_435076.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 24/12/2026 18:00 | 68/BA/2026 | [Achat de fourniture de bureau](2026-12-24_68-BA-2026_434631.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
+| 25/12/2026 09:00 | 81/DPSS/2026 | [Achat de dossiers suspendues au profit de la direction provinciale du MENPFPQ de Sidi Slimane - province de Sidi Slimane](2026-12-25_81-DPSS-2026_435320.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE | SIDI SLIMANE |
+| 25/12/2026 09:30 | 21/2026 | [Achat de fournitures de bureau, de reprographies, informatiques et audio-visuelles du Lycée Qualifiant Mohamed VI de Mar](2026-12-25_21-2026_435315.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 25/12/2026 10:00 | 154/2026 | [Achat de matière d’œuvre et de petit outillage «Consommables d’impression et de découpe grand format » au profit de CMC ](2026-12-25_154-2026_434750.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 153/2026 | [Achat de la fourniture bureau au profit de CMC de l'Oriental](2026-12-25_153-2026_434726.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 151/2026 | [Achat de matière d'œuvre et de petit outillage « achat de fournitures de bureau et de documentation » au profit de la CM](2026-12-25_151-2026_434700.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
