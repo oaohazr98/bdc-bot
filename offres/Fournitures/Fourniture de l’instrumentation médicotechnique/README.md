@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 11:00 | R2/BCHSR/49/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-49-2026_434023.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 28/12/2026 11:00 | R2/BCHSR/47/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-47-2026_434011.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 11:00 | BCHSR/64/2026 | [Achat d'instrumentation médico-technique.](2026-12-23_BCHSR-64-2026_431897.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 28/12/2026 11:00 | R2/BCHSR/49/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-49-2026_434023.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 28/12/2026 11:00 | R2/BCHSR/47/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-47-2026_434011.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-
-## Clôturés (30)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 22/12/2026 15:00 | 80/2026/SAD/GSTTTA | [L’Achat des instruments pour le service Chirurgie Pédiatrique Traumatologie-Orthopédie pour l’Hôpital Universitaire Mère](2026-12-22_80-2026-SAD-GSTTTA_432241.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 22/12/2026 12:00 | 53/2026 | [Achat de matières d’œuvre et fournitures d’instruments médicotechniques.](2026-12-22_53-2026_433038.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 21/12/2026 12:00 | 200/AE/2026 | [Acquisition d’un distributeur en boîtes de petri automatisé](2026-12-21_200-AE-2026_433115.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |

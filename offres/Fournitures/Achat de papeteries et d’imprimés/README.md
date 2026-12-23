@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:05 | 23/SBC/2026 | [Achat des imprimés au profit de la commune de Taza.](2026-12-23_23-SBC-2026_434041.md) | Commune urbaine de TAZA | TAZA |
-| 23/12/2026 13:00 | 46/2026/OUEZZANE | [Achat de fourniture de bureau.](2026-12-23_46-2026-OUEZZANE_434193.md) | Commune urbaine de OUEZZANE | OUEZZANE |
-| 23/12/2026 14:00 | 95/2026 | [L'achat des imprimées](2026-12-23_95-2026_434216.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 23/12/2026 14:30 | 86-2026-BF | [Prestation d’achat de papeterie pour le corps administratif.](2026-12-23_86-2026-BF_434336.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 23/12/2026 14:45 | 12/12/FNC/2026 | [Achat de rames de papier pour le compte de la Présidence de l’Université Ibn Zohr.](2026-12-23_12-12-FNC-2026_434297.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 16:30 | 21/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-23_21-FSJPKS-2026_434448.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
@@ -21,11 +18,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | 1/FSJPTe/2026 | [Achat de Ramette Papier Blanc A4](2026-12-24_1-FSJPTe-2026_434752.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |
 | 24/12/2026 16:00 | AVBC83/ENSC/2026 | [Achat de papeteries](2026-12-24_AVBC83-ENSC-2026_434642.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 25/12/2026 09:00 | 366FSTM/2026 | [Achat de papeteries](2026-12-25_366FSTM-2026_435135.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 13:00 | 97/2026 | [Achat des imprimés pour la Polyclinique ADDAMAN Oujda](2026-12-25_97-2026_435170.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 14:00 | 024-2026-ct | [achat de papeterie et imprimés](2026-12-25_024-2026-ct_435465.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
 
-## Clôturés (79)
+## Clôturés (82)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 14:00 | 95/2026 | [L'achat des imprimées](2026-12-23_95-2026_434216.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 23/12/2026 13:00 | 46/2026/OUEZZANE | [Achat de fourniture de bureau.](2026-12-23_46-2026-OUEZZANE_434193.md) | Commune urbaine de OUEZZANE | OUEZZANE |
+| 23/12/2026 12:05 | 23/SBC/2026 | [Achat des imprimés au profit de la commune de Taza.](2026-12-23_23-SBC-2026_434041.md) | Commune urbaine de TAZA | TAZA |
 | 22/12/2026 10:00 | 101/2026 | [ACHAT DE DOSSIER D'INSCRIPTION DE L'ÉTUDIANT AVEC IMPRESSION PERSONNALISÉE ( Constitution obligatoire d’une caution de 5](2026-12-22_101-2026_432319.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 22/12/2026 09:00 | 77/2026 | [Achat de papeterie au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_77-2026_433460.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 21/12/2026 12:00 | 78/2026 | [Achat des fournitures et impressions](2026-12-21_78-2026_429910.md) | Commune de Fquih Ben Salah | FQUIH BEN SALAH |

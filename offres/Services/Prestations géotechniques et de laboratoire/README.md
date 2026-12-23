@@ -2,26 +2,27 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 10:00 | 05/MSPS/2026/ANEPMS | [ETUDE GEOTECHNIQUE RELATIVE AUX TRAVAUX DE RECONSTRUCTION DU CENTRE DE SANTE URBAIN NIVEAU1 KASBA – PROVINCE DE MARRAKEC](2026-12-23_05-MSPS-2026-ANEPMS_432726.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DE MARRAKECH - SAFI | MARRAKECH |
-| 23/12/2026 11:00 | 85/2026/INRH/SIEGE/CASABLANCA | [Lancement d’une consultation relative à la réalisation d’un levé 3D, d’un diagnostic approfondi et d’une étude de stabil](2026-12-23_85-2026-INRH-SIEGE-CASABLANCA_433407.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
-| 23/12/2026 12:00 | 24-2026 | [Expertise technique et géotechnique, formulation des matériaux et réalisation des essais de laboratoire relatifs aux tra](2026-12-23_24-2026_431941.md) | Directeur regional de la culture de la region de Beni Mellal-Khenifra | BENI MELLAL |
-| 23/12/2026 12:00 | 30/2026 | [Étude géotechnique relative à l’aménagement d’un pont au quartier Waritzdigue.](2026-12-23_30-2026_432528.md) | Commune urbaine de DEMNATE | AZILAL |
 | 24/12/2026 10:00 | SODEP/S/34/2026 | [Réalisation d'essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des pistes de Talmest et ](2026-12-24_SODEP-S-34-2026_434515.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 24/12/2026 13:00 | 12/BG/2026 | [Etude géotechnique et contrôle de la qualité des travaux de construction d'un bâtiment pour les forces auxiliaires au ni](2026-12-24_12-BG-2026_434629.md) | WALI DE LA REGION DAKHLA OUED EDDAHAB GOUVERNEUR OUED EDDAHAB | OUED ED DAHAB |
 | 24/12/2026 14:00 | 72/BC/2026 | [Diagnostic et expertise technique des éléments de structure des locaux du dortoir de l’internat du lycée technique AL ID](2026-12-24_72-BC-2026_434909.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 25/12/2026 10:00 | SODEP/S/35/2026 | [Réalisation d’essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des deux pistes de Talmes](2026-12-25_SODEP-S-35-2026_434918.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 25/12/2026 15:00 | 36/2026/BP | [suivi essais et contrôle de la qualité des Travaux de construction d’un pont au douar Ait Khouya Aguelmam n’maimi à la c](2026-12-25_36-2026-BP_435141.md) | Province de KHENIFRA | KHENIFRA |
+| 25/12/2026 15:00 | 16/2026 | [Assistance technique et contrôle de la qualité des travaux d'aménagement et de dallage d'une piste au douar IMSKERN, com](2026-12-25_16-2026_435427.md) | Commune TANALT | CHTOUKA-AIT BAHA |
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (20)
+## Clôturés (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:00 | 24-2026 | [Expertise technique et géotechnique, formulation des matériaux et réalisation des essais de laboratoire relatifs aux tra](2026-12-23_24-2026_431941.md) | Directeur regional de la culture de la region de Beni Mellal-Khenifra | BENI MELLAL |
+| 23/12/2026 12:00 | 30/2026 | [Étude géotechnique relative à l’aménagement d’un pont au quartier Waritzdigue.](2026-12-23_30-2026_432528.md) | Commune urbaine de DEMNATE | AZILAL |
+| 23/12/2026 11:00 | 85/2026/INRH/SIEGE/CASABLANCA | [Lancement d’une consultation relative à la réalisation d’un levé 3D, d’un diagnostic approfondi et d’une étude de stabil](2026-12-23_85-2026-INRH-SIEGE-CASABLANCA_433407.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 23/12/2026 10:00 | 05/MSPS/2026/ANEPMS | [ETUDE GEOTECHNIQUE RELATIVE AUX TRAVAUX DE RECONSTRUCTION DU CENTRE DE SANTE URBAIN NIVEAU1 KASBA – PROVINCE DE MARRAKEC](2026-12-23_05-MSPS-2026-ANEPMS_432726.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DE MARRAKECH - SAFI | MARRAKECH |
 | 22/12/2026 15:00 | 35/2026 | [Essais de laboratoire et contrôle de la qualité des matériaux et des travaux de construction et d’aménagement des pistes](2026-12-22_35-2026_433653.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 22/12/2026 11:00 | 55/2026 | [Réalisation des essais de laboratoire et contrôle de la qualité des matériaux dans le cadre des travaux de mise à niveau](2026-12-22_55-2026_433795.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
 | 21/12/2026 12:00 | 250/2026 | [RECEPTION DE FONDS DE FOUILLES ET CONTROLE DE QUALITE DES TRAVAUX DE RECONSTRUCTION DU MUR DE SOUTENEMENT DE L'HOPITAL M](2026-12-21_250-2026_432681.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |

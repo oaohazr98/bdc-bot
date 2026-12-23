@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 10:00 | 102/2026 | [Achat de Capsules de café et d'Eau minérale ( Constitution obligatoire d’une caution de 500,00 DH au nom de l’EST de Mek](2026-12-23_102-2026_433029.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 23/12/2026 12:00 | 53/2026 | [Achat de produits alimentaires pour diverses réceptions organisées.](2026-12-23_53-2026_434010.md) | COMMUNE DE RISLANE | BERKANE |
-| 23/12/2026 12:00 | 147/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-23_147-2026_433970.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
-| 23/12/2026 12:30 | 10MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-23_10MOPLLOUDAYA-BF-2026_434075.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
-| 23/12/2026 14:00 | 05/2026/CFPSafi | [Achat de matière d'œuvre « produits alimentaires à usage humain » (EPICERIE) Pour l’ISTHT Safi relevant du Complexe de f](2026-12-23_05-2026-CFPSafi_434158.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 23/12/2026 16:30 | 352/2026 | [Fourniture de consommables pour la FMPDF](2026-12-23_352-2026_434500.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 23/12/2026 21:00 | 46/2026/ESEFBM | [Achat de produits alimentaires au profit de L'ESEF-BM](2026-12-23_46-2026-ESEFBM_434610.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
 | 24/12/2026 10:00 | CFPKhenifra-34/2026 | [Acquisition des produits alimentaires pour usage humain pour l’internat ISTA 2 KHENIFRA du Complexe de Formation Profess](2026-12-24_CFPKhenifra-34-2026_433774.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
@@ -19,11 +14,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 09/2026CFP | [Achat de produits alimentaires pour usage humain, destiné à la formation des filières de l’art culinaire au profit du co](2026-12-24_09-2026CFP_434698.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOUNATE | TAOUNATE |
 | 25/12/2026 10:00 | 63/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-25_63-2026_435267.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | MDIQ-FNIDEQ, TETOUAN, CHEFCHAOUEN, OUEZZANE |
 | 25/12/2026 11:00 | 57/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN POUR LES PERSONNES DEMUNIES DE LA COMMUNE MECHOUAR FES JDID](2026-12-25_57-2026_434893.md) | Commune urbaine de MECHOUAR FES JDID | FES |
+| 25/12/2026 12:00 | 53/2026/81700 | [ACHAT DES PRODUITS ALIMENTAIRES POUR LA POLYCLINIQUE CNSS SETTAT](2026-12-25_53-2026-81700_435477.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 25/12/2026 12:10 | 80/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-25_80-2026_435511.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
+| 25/12/2026 13:00 | 95/MR/2026 | [Frais de Réception et de Cérémonies Officielles](2026-12-25_95-MR-2026_435534.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
+| 25/12/2026 15:30 | 05-26-BF-MO-POISSON | [Achat de matières d’œuvre (produits alimentaires – poisson et fruits de mer) destinés à la CDC TOURISME relevant de la D](2026-12-25_05-26-BF-MO-POISSON_435379.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 
-## Clôturés (88)
+## Clôturés (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 14:00 | 05/2026/CFPSafi | [Achat de matière d'œuvre « produits alimentaires à usage humain » (EPICERIE) Pour l’ISTHT Safi relevant du Complexe de f](2026-12-23_05-2026-CFPSafi_434158.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
+| 23/12/2026 12:30 | 10MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-23_10MOPLLOUDAYA-BF-2026_434075.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 23/12/2026 12:00 | 53/2026 | [Achat de produits alimentaires pour diverses réceptions organisées.](2026-12-23_53-2026_434010.md) | COMMUNE DE RISLANE | BERKANE |
+| 23/12/2026 12:00 | 147/2026 | [ACQUISITION DE DIVERSES DENRÉES ALIMENTAIRES AU PROFIT DE LA COMMUNE D’AGHIR N’TAHALA](2026-12-23_147-2026_433970.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 23/12/2026 10:00 | 102/2026 | [Achat de Capsules de café et d'Eau minérale ( Constitution obligatoire d’une caution de 500,00 DH au nom de l’EST de Mek](2026-12-23_102-2026_433029.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 22/12/2026 12:00 | 26/2026 | [Acquisition d’équipement d de maison de médecin d’Aghbalou n’Kerdous Errachidia .](2026-12-22_26-2026_433723.md) | Commune rurale de AGHBALOU-NKERDOUS | ERRACHIDIA |
 | 22/12/2026 10:00 | 18MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation (Produits alimentaires à usage humain : Viande](2026-12-22_18MO-2026_433030.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 | 22/12/2026 09:00 | BC54/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-22_BC54-2026-91100_433444.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |

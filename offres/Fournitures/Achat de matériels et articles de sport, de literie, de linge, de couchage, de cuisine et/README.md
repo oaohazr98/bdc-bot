@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
-| 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
-| 23/12/2026 13:00 | 25/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-23_25-2026_434215.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
 | 23/12/2026 15:20 | 40/2026 | [L’Achat d’articles de sport au profit de la Commune de Berkane.](2026-12-23_40-2026_434231.md) | Commune urbaine de BERKANE | BERKANE |
 | 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 23/12/2026 16:15 | 20/2026/CFPALHOCEIMA | [Acquisition de petit Outillage de cuisine pour l’internat de l'ISTHT Al-Hoceima.](2026-12-23_20-2026-CFPALHOCEIMA_434478.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
@@ -23,12 +20,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:20 | 03-26-BF-FD-CMC | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie : Achat d’article](2026-12-24_03-26-BF-FD-CMC_435082.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 24/12/2026 16:30 | 82/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-24_82-2026-SAD-GSTTTA_435108.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 17:00 | 16/DR-BENIMELLAL/2026 | [Acquisition du matériel de cuisine destiné aux centres relevant à la Direction régionale et directions provinciales rele](2026-12-24_16-DR-BENIMELLAL-2026_435242.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL, KHOURIBGA |
+| 25/12/2026 12:20 | 22/DR-CASABLANCA/2026 | [l’acquisition du matériel pour le centre d’éducation et de formation El Koudia relevant de la direction préfectorale de ](2026-12-25_22-DR-CASABLANCA-2026_435199.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 25/12/2026 15:00 | 59/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-25_59-2026_434998.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 
-## Clôturés (188)
+## Clôturés (191)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 13:00 | 25/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-23_25-2026_434215.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
+| 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
+| 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
 | 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -126,6 +127,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 18:25 | 90/2026 | [Achat de matériels de cuisine au profit de la délégation préfectorale de la santé et de la protection sociale de Marrake](2026-12-14_90-2026_429513.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:30 | 10/2026 | [ACHAT DE MATERIEL DE SPORTS POUR LES ETABLISSEMENTS RELEVANT DE LA DIRECTION PROVINCIALE DE LA JEUNESSE A JERADA](2026-12-14_10-2026_429464.md) | DIRECETION PROVINCIALE DE LA JEUNESE ET SPORT DE JERADA | JERADA |
 | 14/12/2026 16:30 | BC/59/2026/CH | [Acquisition des draps pour lit au profit du personnel de l'entretien routier relevant de la DPETL de Chefchaouen, Provin](2026-12-14_BC-59-2026-CH_429465.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT CHEFCHAOUEN | CHEFCHAOUEN |
-| 14/12/2026 16:15 | 24.2026/DPSI | [ACHAT DE MATÉRIEL DE CUISINE ET DE BUANDERIE AU PROFIT DE LA COLONIE DE VACANCES MIRLEFT RELEVANT DE LA DIRECTION PROVIN](2026-12-14_24-2026-DPSI_429451.md) | Délégué Provincial de la Jeunesse et des Sports de Sidi Ifni | SIDI IFNI |
-| 14/12/2026 16:00 | 73/2026 | [Acquisition du matériel et des équipements de cuisine au profit des établissements de la deuxième chance relevant de la ](2026-12-14_73-2026_428073.md) | Direction Provinciale du MEN FES | FES |
-| 14/12/2026 16:00 | 06/2026/INDH | [Equipement d'atelier de cuisine du centre UNFM Ouislane Préfecture de Meknès](2026-12-14_06-2026-INDH_428749.md) | GOUVERNEUR DE LA PREFECTURE DE MEKNES | MEKNES |

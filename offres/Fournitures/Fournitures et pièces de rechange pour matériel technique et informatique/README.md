@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 10:00 | 61/CNESTEN/2026 | [Acquisition et livraison de toners et de cartouches pour les imprimantes du CNESTEN](2026-12-23_61-CNESTEN-2026_433337.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 23/12/2026 12:00 | 14-12/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-23_14-12-2026_429147.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
-| 23/12/2026 12:00 | FSBM_BC_141/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-23_FSBM_BC_141-26_434068.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 23/12/2026 12:00 | FSBM_BC_140/26 | [Achat de fournitures informatiques pour le département de géologie de la FSBM](2026-12-23_FSBM_BC_140-26_434053.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 23/12/2026 12:00 | 112/FSTE-2026 | [Achat de Fournitures Informatiques dans le cadre du Master TA SIDI](2026-12-23_112-FSTE-2026_433898.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 23/12/2026 12:00 | 83/ENSATE/2026 | [Achat de fournitures informatiques pour l'administration de l'ENSA de Tétouan](2026-12-23_83-ENSATE-2026_432626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 23/12/2026 12:00 | 134/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique .](2026-12-23_134-2026_434125.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
-| 23/12/2026 12:20 | 197/FSK/2026 | [Achat de Fournitures informatiques pour le département de Géologie (Pr. Mohamed Benammi)](2026-12-23_197-FSK-2026_434153.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 23/12/2026 12:30 | 8/1/FNC/2026 | [Achat de fournitures Informatiques pour le laboratoire 2GBEI](2026-12-23_8-1-FNC-2026_434186.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 23/12/2026 14:45 | 05-2026 | [Achat Toner Imprimante Multifonctions](2026-12-23_05-2026_434363.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 23/12/2026 15:30 | 062/2026 | [Achat de fournitures informatiques au profit Master spécialisés de la faculté des lettres et des sciences humaines Ain C](2026-12-23_062-2026_434410.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 23/12/2026 17:00 | 8/FNC/2026 | [Achat de fourniture informatique](2026-12-23_8-FNC-2026_434548.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
@@ -54,12 +45,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 08/PRD/CFRA | [Fourniture de la matière d'œuvre et petit outillage destinés à la filière d’informatique dans le cadre de la formation a](2026-12-25_08-PRD-CFRA_435216.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE AGOURAY - MEKNES | MEKNES |
 | 25/12/2026 10:30 | 07/12/FNC/2026 | [Achat de fournitures informatique pour l’ESEFJ.](2026-12-25_07-12-FNC-2026_435128.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 12:00 | 121/2026/DRANEF-MS | [Achat de fournitures informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Marrak](2026-12-25_121-2026-DRANEF-MS_434851.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
+| 25/12/2026 12:00 | 374FSTM/2026 | [Achat de fournitures informatiques](2026-12-25_374FSTM-2026_435469.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 12:00 | 76/ESTKS/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique au profit du laboratoire de recherche de l’Eco](2026-12-25_76-ESTKS-2026_435432.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 12:30 | 29/FEGKS/2026 | [Achat de fournitures informatiques au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-25_29-FEGKS-2026_435373.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 13:00 | 4/FSJPTe/2026 | [Achat des toner](2026-12-25_4-FSJPTe-2026_435497.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |
+| 25/12/2026 16:00 | 12/2026 | [Achat de Fourniture pour Matériel Technique et Informatique](2026-12-25_12-2026_435378.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
+| 25/12/2026 16:00 | 15/12/FNC/2026 | [Achat de Piles Bouton Lithium CR2032 3V pour PC.](2026-12-25_15-12-FNC-2026_435369.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 12:00 | 29/2026 | [Achat de fournitures pour matériel technique et informatique au profit de la Commune Territoriale de Sidi Abderrazak.](2026-12-26_29-2026_433915.md) | Commune rurale de SIDI ABDERRAZAK | KHEMISSET |
 
-## Clôturés (283)
+## Clôturés (292)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:30 | 8/1/FNC/2026 | [Achat de fournitures Informatiques pour le laboratoire 2GBEI](2026-12-23_8-1-FNC-2026_434186.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 12:20 | 197/FSK/2026 | [Achat de Fournitures informatiques pour le département de Géologie (Pr. Mohamed Benammi)](2026-12-23_197-FSK-2026_434153.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 23/12/2026 12:00 | 14-12/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-23_14-12-2026_429147.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 23/12/2026 12:00 | FSBM_BC_141/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-23_FSBM_BC_141-26_434068.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 12:00 | FSBM_BC_140/26 | [Achat de fournitures informatiques pour le département de géologie de la FSBM](2026-12-23_FSBM_BC_140-26_434053.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 12:00 | 112/FSTE-2026 | [Achat de Fournitures Informatiques dans le cadre du Master TA SIDI](2026-12-23_112-FSTE-2026_433898.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 23/12/2026 12:00 | 83/ENSATE/2026 | [Achat de fournitures informatiques pour l'administration de l'ENSA de Tétouan](2026-12-23_83-ENSATE-2026_432626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 23/12/2026 12:00 | 134/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique .](2026-12-23_134-2026_434125.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
+| 23/12/2026 10:00 | 61/CNESTEN/2026 | [Acquisition et livraison de toners et de cartouches pour les imprimantes du CNESTEN](2026-12-23_61-CNESTEN-2026_433337.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 22/12/2026 15:00 | EQUIP-UMF01/26 | [Acquisition de matériel informatique pour l’Unité mobile de formation N°10 relevant de la DRDT-OFPPT](2026-12-22_EQUIP-UMF01-26_430158.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | OUARZAZATE |
 | 22/12/2026 14:00 | 71/CF/2026 | [Acquisition de fournitures informatiques pour la Faculté des Sciences de l'Éducation – Rabat ;](2026-12-22_71-CF-2026_432969.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 22/12/2026 12:00 | 07/12/FNC/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-22_07-12-FNC-2026_433180.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
@@ -151,12 +157,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 14:00 | 14/DRCA/DOE/2026 | [Achat de fournitures et produits pour matériels informatique.](2026-12-17_14-DRCA-DOE-2026_431190.md) | Direction Regionale de l'Office National du Conseil Agricole de la Région Dakhla Oued Eddahab | DAKHLA |
 | 17/12/2026 13:30 | 112/2026 | [Acquisition des toners d'origine](2026-12-17_112-2026_431177.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 13:30 | 111/2026 | [Acquisition des toners d'origine](2026-12-17_111-2026_431175.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 17/12/2026 13:00 | 85/2026 | [Achat de fourniture informatique pour l'ENSM](2026-12-17_85-2026_431039.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
-| 17/12/2026 12:40 | 39/MDD/2026 | [Achat de fourniture informatique destinée aux diverses activités de l’éducation non formelle de la direction provinciale](2026-12-17_39-MDD-2026_430542.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE OUARZAZATE | OUARZAZATE |
-| 17/12/2026 12:00 | 26/2026/ISSF | [Achat de fournitures informatiques au profit de Institut des Sciences du Sport Fès.](2026-12-17_26-2026-ISSF_430554.md) | INSTITUT DES SCIENCES DU SPORT FES | MAROC, FES |
-| 17/12/2026 12:00 | 19-2026-CFP-TETOUAN2 | [Achat de matières d’œuvre et petit Outillage en Informatique destinés à la Formation en faveur des Etablissements (EFP) ](2026-12-17_19-2026-CFP-TETOUAN2_430061.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 2 | TETOUAN |
-| 17/12/2026 12:00 | 34/2026/PORTAIL | [achat de fourniture informatique au profit de la direction régionale de l’artisanat Meknès](2026-12-17_34-2026-PORTAIL_431027.md) | DELEGUE DE L'ARTISANAT MEKNES | MEKNES |
-| 17/12/2026 12:00 | 19/2026 | [Achat de fourniture informatique au profit du Conseil de la Province de Benslimane](2026-12-17_19-2026_431026.md) | Province de BENSLIMANE | BENSLIMANE |
-| 17/12/2026 12:00 | 53/2026 | [Achat de fournitures pour matériel informatique, destine au Commandement Régional de la Protection Civile Rabat-Sale-Ken](2026-12-17_53-2026_430994.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 17/12/2026 12:00 | 16/2026/OFPPT/CMC-BMK | [Achat de matière d’œuvre pour la formation en réseau informatique et télécoms pour la Cité des Métiers et des Compétence](2026-12-17_16-2026-OFPPT-CMC-BMK_430677.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 17/12/2026 12:00 | 7/2026 | [Fournitures pour matériel technique et informatique](2026-12-17_7-2026_430668.md) | Commune SIDI AB LJALIL | ESSAOUIRA |

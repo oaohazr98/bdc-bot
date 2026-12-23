@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:30 | 38/2026 | [ACHAT D’ARBRES ET PLANTES AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-23_38-2026_434159.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |
 | 23/12/2026 16:00 | 64/2026 | [Achat d’arbres et de plantes](2026-12-23_64-2026_434191.md) | Commune urbaine de ZAOUIAT CHEIKH | MAROC, BENI MELLAL |
 | 23/12/2026 19:15 | 39/2026 | [ACHAT D’ARBRES ET PLANTES AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-23_39-2026_434590.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |
 | 24/12/2026 12:00 | BC14-2026 | [ACHAT D’ENGRAIS](2026-12-24_BC14-2026_434237.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
@@ -16,10 +15,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 09:00 | 25/2026 | [ACHAT D'ARBRES ET PLANTES AU PROFIT DE LA COMMUNE AIT OUAFQA PROVINCE DE TIZNIT](2026-12-25_25-2026_434442.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 25/12/2026 12:00 | 18/2026 | [ACHAT DIVERS PLANTES ET ARBRES Y COMPRIS TRANSPORT AU CHEF LIEU DE LA COMMUNE OULAD CHRIF](2026-12-25_18-2026_435282.md) | COMMUNE OULAD CHRIF | TAZA |
 
-## Clôturés (53)
+## Clôturés (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:30 | 38/2026 | [ACHAT D’ARBRES ET PLANTES AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-23_38-2026_434159.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |
 | 22/12/2026 14:15 | 40/2026/DRANEF-DT | [La fourniture de 21 000 plants fruitiers au profit des agriculteurs, relevant de la Direction Régionale de l’Agence nati](2026-12-22_40-2026-DRANEF-DT_433548.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 22/12/2026 10:00 | 96/2026/CRRAR | [Fourniture de plantes pour le Domaine Expérimental Jardin d'Essais Botaniques relevant du Centre Régional de la Recherch](2026-12-22_96-2026-CRRAR_432949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 22/12/2026 10:00 | 26-INV-2026 | [Fourniture de plants ornementaux destinés au polygone pédagogique de production végétale de l’IPSM de Mohammedia.](2026-12-22_26-INV-2026_433807.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |

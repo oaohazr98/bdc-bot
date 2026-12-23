@@ -2,20 +2,20 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 06/2026 | [Recharge des extincteurs du HP Sidi Bennour, HP Zemamra et les centres de santés relevant du district sanitaire de Sidi ](2026-12-23_06-2026_434116.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 24/12/2026 10:00 | 52/2026CMC | [Recharge et entretien des extincteurs au profit de la CMC Casablanca](2026-12-24_52-2026CMC_434131.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 24/12/2026 13:00 | 13/2026/AUESS | [Remise en état et recharge des extincteurs.](2026-12-24_13-2026-AUESS_433847.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 24/12/2026 16:00 | 31/BI/2026/MRK | [Recharge extincteurs existants au niveau des locaux du Centre régional de la recherche agronomique de Marrakech et au ni](2026-12-24_31-BI-2026-MRK_435091.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 23:00 | 06/2026/ERMO/CFPSAFI | [Entretien, Vérification et Recharge des Extincteurs des EFP relevant du CFP Safi au titre de l'exercice 2026.](2026-12-25_06-2026-ERMO-CFPSAFI_434542.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 
-## Clôturés (28)
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:00 | 06/2026 | [Recharge des extincteurs du HP Sidi Bennour, HP Zemamra et les centres de santés relevant du district sanitaire de Sidi ](2026-12-23_06-2026_434116.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 21/12/2026 14:00 | 41/2026 | [Entretien, vérification, maintenance et réparation des installations de sécurité incendie, notamment des Robinets d’Ince](2026-12-21_41-2026_431901.md) | AGENCE NATIONALE D’EVALUATION ET D’ASSURANCE QUALITE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE | RABAT |
 | 21/12/2026 10:30 | 08/2026/BF/CFP | [L'entretien et réparation du matériel et outillage " Recharge, Vérification et Entretien des Extincteurs" des EFP releva](2026-12-21_08-2026-BF-CFP_432355.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 19/12/2026 12:00 | 107/2026/GST | [Recharge des extincteurs des différents locaux Pour le District Sanitaire De Ouazzane.](2026-12-19_107-2026-GST_432262.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |

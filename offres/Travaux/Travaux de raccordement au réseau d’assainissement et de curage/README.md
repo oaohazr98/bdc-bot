@@ -2,18 +2,18 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 15:00 | 42/2026 | [Travaux de raccordement au réseau d’assainissement de Cinq Etablissements qui sont : Lycée Qualifiant Abou Bakr Siddiq, ](2026-12-24_42-2026_431202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
+
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 12:00 | 33/2026 | [TRAVAUX RENFORCEMENT DU RESEAU D’ASSAINISSEMENT DANS LES QUARTIERS KHNICHET SUD ET OULED DOUAD](2026-12-23_33-2026_434114.md) | Commune KHNICHET | SIDI KACEM |
 | 23/12/2026 12:00 | 37/2026/CT | [Construction de Bassin d’eau pour l’irrigation aux Douars TISNASSE et Ait Baamer](2026-12-23_37-2026-CT_432634.md) | Commune rurale de TIFNI | MAROC, AZILAL |
-| 24/12/2026 15:00 | 42/2026 | [Travaux de raccordement au réseau d’assainissement de Cinq Etablissements qui sont : Lycée Qualifiant Abou Bakr Siddiq, ](2026-12-24_42-2026_431202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
-
-## Clôturés (12)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 21/12/2026 12:00 | 69/2026 | [TRAVAUX DE BRANCHEMENT AU RÉSEAU D'EAU POTABLE ET D'ASSAINISSEMENT DU LYCEE COLLEGIAL SALEK RAMDAN ALOUAT A LAAYOUNE](2026-12-21_69-2026_432338.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 21/12/2026 12:00 | 47/2026 | [Aménagement des canalisations du réseau au Douar Oulad Said](2026-12-21_47-2026_432920.md) | Commune LABRIKIYNE | REHAMNA |
 | 21/12/2026 10:30 | 29/2026 | [Branchement aux réseaux d’assainissement du siège de l’annexe de la commune ait Oum el bekht](2026-12-21_29-2026_433733.md) | Commune rurale de AIT OUM EL BEKHT | MAROC, BENI MELLAL |

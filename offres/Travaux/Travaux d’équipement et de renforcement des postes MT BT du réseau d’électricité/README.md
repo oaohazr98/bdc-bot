@@ -2,21 +2,21 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 31-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRES POUR 6 PUITS ET CHAQUE PUITS CONTIENT DE 10 (DIX) PANNEAU AVEC TOUS LES ÉQUIPEMENT E](2026-12-23_31-2026_433925.md) | Commune LABKHATI | SAFI |
 | 24/12/2026 10:00 | AMG26-031 | [Fourniture et main d'œuvre pour les travaux d'installation des équipements solaires pour l'alimentation en électricité d](2026-12-24_AMG26-031_432760.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 24/12/2026 15:00 | 60/2026 | [Transfert d'une ligne BT au profit d'un foyer sis au douar AGHALIL à la commune AIT OUADRIM](2026-12-24_60-2026_435085.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 24/12/2026 15:00 | 59/2026 | [Installation des poteaux et câblage au profit de 03 douars sis à la commune AIT OUADRIM](2026-12-24_59-2026_435071.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 24/12/2026 15:05 | 48/2026 | [Les travaux D’électrification en BT par compteur 2 fils 20 A de l’école primaire CHGUIRINE (annexe du groupe scolaire HO](2026-12-24_48-2026_434826.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
 | 25/12/2026 16:00 | 80/2026/TDL | [TRAVAUX DE DEPLACEMENT ET AUGMENTATION DE PUISSANCE D'UN H61 EXISTANT AUX DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA ](2026-12-25_80-2026-TDL_435096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 
-## Clôturés (16)
+## Clôturés (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:00 | 31-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRES POUR 6 PUITS ET CHAQUE PUITS CONTIENT DE 10 (DIX) PANNEAU AVEC TOUS LES ÉQUIPEMENT E](2026-12-23_31-2026_433925.md) | Commune LABKHATI | SAFI |
 | 22/12/2026 12:00 | CONS64/2026 | [Travaux de réalisation des installations électriques, d'alimentation et de distribution basse tension, ainsi que du rése](2026-12-22_CONS64-2026_431435.md) | CAISSE NATIONALE DE SECURITE SOCIALE | IFRANE |
 | 22/12/2026 11:00 | 21/2026 | ❌ [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-22_21-2026_433070.md) | Commune rurale de TAFTECHNA | ZAGORA |
 | 22/12/2026 11:00 | 22/2026 | [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-22_22-2026_433269.md) | Commune rurale de TAFTECHNA | ZAGORA |

@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 25/2026 | [Achat de peintures](2026-12-23_25-2026_433981.md) | Commune EL GOURAANI | SAFI |
-| 23/12/2026 12:00 | 38/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIN TAOUJDATE NB: Les concurents doivent deposer les fiches techniques et le c](2026-12-23_38-2026_433894.md) | Commune urbaine de AIN TAOUJDATE | EL-HAJEB |
-| 23/12/2026 12:00 | 05-FC-2026. | [Achat de matériaux de construction destinés aux travaux d'entretien et d'aménagement de l'Institut Prince Sidi Mohammed ](2026-12-23_05-FC-2026_433841.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
-| 23/12/2026 12:15 | 26BC2026 | [Achat de ciment](2026-12-23_26BC2026_434162.md) | Commune rurale de TILOUGGUITE | AZILAL |
-| 23/12/2026 12:30 | 46/2026/CAM | [Achat de produits bruts des carrières pour les besoins des services communaux à la commune Ait Melloul.](2026-12-23_46-2026-CAM_434177.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 23/12/2026 12:30 | 26/2026 | [Achat de ciment trottoirs et carreaux](2026-12-23_26-2026_433986.md) | Commune EL GOURAANI | SAFI |
-| 23/12/2026 14:15 | 38/2026 | [ACHAT DE PEINTURE.](2026-12-23_38-2026_434326.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
 | 23/12/2026 15:00 | 85/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-23_85-2026-CT_434140.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
 | 23/12/2026 16:00 | 49/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-23_49-2026_434436.md) | Commune MESKALA | ESSAOUIRA |
 | 24/12/2026 10:00 | 20/2026 | [ACHAT DE TOUT-VENANT AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION D'AMENAGEMENT](2026-12-24_20-2026_434606.md) | Province de EL HAJEB | EL-HAJEB |
@@ -23,11 +16,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:30 | 29/2026 | [Achat de ciment](2026-12-24_29-2026_435139.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 24/12/2026 15:30 | 28/2026 | [Achat de matériaux de construction pour l’entretien des cimetières.](2026-12-24_28-2026_435112.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 25/12/2026 12:00 | 33/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE](2026-12-25_33-2026_434761.md) | Commune urbaine de BOUFKRANE | MEKNES |
+| 25/12/2026 12:20 | 32/2026 | [Fourniture de peinture rouge Mamonia 30kg ( 1choix)](2026-12-25_32-2026_435464.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
 
-## Clôturés (160)
+## Clôturés (167)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 14:15 | 38/2026 | [ACHAT DE PEINTURE.](2026-12-23_38-2026_434326.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
+| 23/12/2026 12:30 | 46/2026/CAM | [Achat de produits bruts des carrières pour les besoins des services communaux à la commune Ait Melloul.](2026-12-23_46-2026-CAM_434177.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 23/12/2026 12:30 | 26/2026 | [Achat de ciment trottoirs et carreaux](2026-12-23_26-2026_433986.md) | Commune EL GOURAANI | SAFI |
+| 23/12/2026 12:15 | 26BC2026 | [Achat de ciment](2026-12-23_26BC2026_434162.md) | Commune rurale de TILOUGGUITE | AZILAL |
+| 23/12/2026 12:00 | 25/2026 | [Achat de peintures](2026-12-23_25-2026_433981.md) | Commune EL GOURAANI | SAFI |
+| 23/12/2026 12:00 | 38/2026 | [ACHAT DE PEINTURE AU PROFIT DE LA COMMUNE AIN TAOUJDATE NB: Les concurents doivent deposer les fiches techniques et le c](2026-12-23_38-2026_433894.md) | Commune urbaine de AIN TAOUJDATE | EL-HAJEB |
+| 23/12/2026 12:00 | 05-FC-2026. | [Achat de matériaux de construction destinés aux travaux d'entretien et d'aménagement de l'Institut Prince Sidi Mohammed ](2026-12-23_05-FC-2026_433841.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 22/12/2026 11:00 | 24/2026 | [ACHAT DE PEINTURE](2026-12-22_24-2026_433365.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 21/12/2026 17:30 | 17/2026/CBS | [Fourniture de brique rouge de 6 trous](2026-12-21_17-2026-CBS_433838.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 21/12/2026 17:25 | 16/2026/CBS | [Achat de sacs de ciment CPJ 45](2026-12-21_16-2026-CBS_433835.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
@@ -121,10 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:30 | BC/TA46/2026 | [Fourniture des matériaux de construction pour l’entretien du réseau routier de la Direction Provinciale de l’Equipement,](2026-12-14_BC-TA46-2026_429368.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
 | 14/12/2026 13:30 | 41/2026 | [achat des briques](2026-12-14_41-2026_428247.md) | Commune de Krifate | FQUIH BEN SALAH |
 | 14/12/2026 13:00 | 18/2026 | [Achat de peinture](2026-12-14_18-2026_426961.md) | Commune rurale de JAHJOUH | EL-HAJEB |
-| 14/12/2026 13:00 | 39/2026 | [Achat de matériaux de construction pour la Direction Provinciale de l’Équipement, du Transport et de la Logistique d’Oua](2026-12-14_39-2026_429071.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
-| 14/12/2026 13:00 | 41/BC/DRAC/2026 | [Achat de matière première en Bois pour les Etablissements de la Formation Professionnelle relavant de la Direction Régio](2026-12-14_41-BC-DRAC-2026_429330.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
-| 14/12/2026 12:45 | 155/2026 | [ACHAT DE PEINTURE POUR L’ENTRETIEN DES LOCAUX DES POSTES DE COMMANDEMENT RELEVANT DE LA PROVINCE DE BENSLIMANE .](2026-12-14_155-2026_428638.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 12:30 | 22/BP/2026 | [Achat de Peinture au profil du Conseil Provincial de Tétouan](2026-12-14_22-BP-2026_428687.md) | Province de TETOUAN | TETOUAN |
-| 14/12/2026 12:15 | 21/2026 | [ACHAT DE PRODUIT BRUT DE CARRIERES COMMUNE SIDI HCINE](2026-12-14_21-2026_426575.md) | Commune de SIDI HCINE | KHENIFRA |
-| 14/12/2026 12:10 | 27/2026 | [Achat de ciment pour la commune d’Ifrane.](2026-12-14_27-2026_426306.md) | Commune urbaine de IFRANE | IFRANE |
-| 14/12/2026 12:00 | 15/2026 | [Achat de produits de ferronneries, regards et buses](2026-12-14_15-2026_427182.md) | Commune SEFSAF | SIDI KACEM |

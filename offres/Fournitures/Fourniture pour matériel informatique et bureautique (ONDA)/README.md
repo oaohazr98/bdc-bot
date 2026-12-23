@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 12:00 | DP_042/DAL-DACH/2026 | [Fourniture d’un écran interactif.](2026-12-30_DP_042-DAL-DACH-2026_435472.md) | OFFICE NATIONAL DES AEROPORTS | NOUACEUR |
 
 ## Clôturés (2)
 

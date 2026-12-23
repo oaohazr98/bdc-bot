@@ -2,21 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (5)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 12:00 | 34/2026 | [Acquisition de huit motopompes diesel pour l’évacuation des eaux de pluies](2026-12-24_34-2026_434164.md) | Commune BOUGUEDRA | SAFI |
+| 24/12/2026 15:00 | 50/2026/AREP-CS | [ACHAT DE MATERIEL ELECTRIQUE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PREFECTURE DE CASABLANCA – REGION](2026-12-24_50-2026-AREP-CS_434509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 25/12/2026 12:00 | 21/2026 | [Achat pompe immergée Compris tours accessoire et cablage](2026-12-25_21-2026_435304.md) | Commune rurale de SMIMOU | ESSAOUIRA |
+| 25/12/2026 12:00 | BC079-FSTS-2026 | [Achat d’équipements d’alimentation, de protection et de stockage de l’énergie photovoltaïque dans le cadre du projet Fih](2026-12-25_BC079-FSTS-2026_435336.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 16:00 | 19/2026 | [Fourniture et installation d’une électropompe immergée de relevage des eaux chargées au siège du CRI de la Région de l’O](2026-12-25_19-2026_434860.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
+
+## Clôturés (60)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 12:00 | 05/2026 | [Achat des motopompes destiné aux éleveurs s relevant de la Région de Guelmim Oued Noun](2026-12-23_05-2026_434103.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE GUELMIM OUED NOUN | GUELMIM |
 | 23/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-23_24-2026_433944.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
-| 24/12/2026 12:00 | 34/2026 | [Acquisition de huit motopompes diesel pour l’évacuation des eaux de pluies](2026-12-24_34-2026_434164.md) | Commune BOUGUEDRA | SAFI |
-| 24/12/2026 15:00 | 50/2026/AREP-CS | [ACHAT DE MATERIEL ELECTRIQUE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PREFECTURE DE CASABLANCA – REGION](2026-12-24_50-2026-AREP-CS_434509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
-| 25/12/2026 12:00 | 21/2026 | [Achat pompe immergée Compris tours accessoire et cablage](2026-12-25_21-2026_435304.md) | Commune rurale de SMIMOU | ESSAOUIRA |
-| 25/12/2026 16:00 | 19/2026 | [Fourniture et installation d’une électropompe immergée de relevage des eaux chargées au siège du CRI de la Région de l’O](2026-12-25_19-2026_434860.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
-
-## Clôturés (58)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 22/12/2026 09:00 | 20/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-22_20-2026-CB_433011.md) | Commune rurale de BOURD | TAZA |
 | 21/12/2026 10:45 | 33/2026/CD/SMBC | [FOURNITURE, POSE ET RACCORDEMENT DES ÉQUIPEMENTS NÉCESSAIRES À L'INSTALLATION DE LA SALLE DE MATURATION DES FRUITS ET LÉ](2026-12-21_33-2026-CD-SMBC_433238.md) | Commune urbaine de ED-DAKHLA | OUED ED DAHAB, DAKHLA |
 | 21/12/2026 10:00 | 49/2026 | [ACHAT DES PLAQUES SOLAIRE AU PROFIT DES DOUARS TAKHOUCHTE; KLAT; TAMRADOUTE ; IMIDER ;TAFERNT ; TALMSSAOUT ET TAMDENST L](2026-12-21_49-2026_433441.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |

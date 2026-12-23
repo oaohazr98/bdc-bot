@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
-| 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
-| 23/12/2026 13:00 | 30/2026/CAK | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-23_30-2026-CAK_434178.md) | Commune AKARMA | REHAMNA |
 | 23/12/2026 15:00 | 36/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL](2026-12-23_36-2026_434325.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 23/12/2026 16:30 | 31/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-23_31-2026_434443.md) | Commune de LEHRI | KHENIFRA |
 | 24/12/2026 09:00 | 56/2026 | [AMENAGEMENT DES PISTES A LA C.T ZAOUIAT SAISS.](2026-12-24_56-2026_434615.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
@@ -24,12 +21,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 | 24/12/2026 16:30 | 36/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-24_36-cud-2026_435207.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
 | 25/12/2026 12:00 | 34/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-25_34-2026_435126.md) | Commune SOUIHLA | MAROC, MARRAKECH |
+| 25/12/2026 12:00 | 34-2026 | [AMENAGEMENT DES VOIES URBAINES ( AU MOYEN DE RALENTISSEURS DOS D’ANE](2026-12-25_34-2026_435419.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
+| 25/12/2026 12:30 | 57/2026 | [Travaux d'aménagement d'une zone extérieure de la cité universitaire](2026-12-25_57-2026_435495.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 25/12/2026 12:30 | 18/2026 | [TRAVAUX DE CONSTRUCTION DE DIX (10) BORNES-FONTAINES TRADITIONNELLES À DOUBLE NICHE, AU NIVEAU DE DIFFÉRENTS DOUARS RELE](2026-12-25_18-2026_435273.md) | Commune rurale de MOULAY ABDELKRIM | TAOUNATE |
+| 25/12/2026 14:00 | 26/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-25_26-2026_435367.md) | Commune BOURROUS | REHAMNA |
 | 25/12/2026 16:00 | BC.35/2026 | [TRAVAUX DE REHABILITATION ET AMENAGEMENT D’UN DEPOT COMMUNAL](2026-12-25_BC-35-2026_434882.md) | Commune territorial AKKA IGHANE | TATA |
+| 26/12/2026 12:00 | 004/2026 | [Entretien et réparation des établissement scolaires .](2026-12-26_004-2026_435424.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
 
-## Clôturés (180)
+## Clôturés (183)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 13:00 | 30/2026/CAK | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-23_30-2026-CAK_434178.md) | Commune AKARMA | REHAMNA |
+| 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
+| 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 22/12/2026 15:00 | 014/2026 | [Travaux de démolition et de reconstruction du mur du cimetière Sidi Daoui qui menace ruine et est situé sur le territoir](2026-12-22_014-2026_433832.md) | Collectivité territoriale de DAR BEL AMRI | SIDI SLIMANE |
 | 22/12/2026 12:00 | 24/2026/DRANEF-SM/CAB | [L'exécution des travaux d'entretien et d'aménagement du poste vigie dénommé Taourirte N'tidaf, situé dans la forêt d'Ait](2026-12-22_24-2026-DRANEF-SM-CAB_433821.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | CHTOUKA-AIT BAHA |
 | 22/12/2026 11:00 | 227/2026 | [Maintenance préventive et corrective de l'ensemble de l'infrastructure de câblage réseau et fibre optique reliant la sou](2026-12-22_227-2026_433088.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
@@ -127,6 +132,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 31/2026/CTL | [Travaux d’aménagement de citernes de captage des eaux pluviales(Métfias) dans des localités relevant de la commune de La](2026-12-16_31-2026-CTL_429332.md) | Commune de LABYAR | GUELMIM |
 | 16/12/2026 10:00 | BC08bis/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-16_BC08bis-2026DRANEFLSH_429760.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
-| 15/12/2026 15:00 | 99/2026/DRANEF-FM | [Travaux d’aménagement de l’enclos de serval de Sehb au niveau du Parc National d’Ifrane, Province d’Ifrane relevant de l](2026-12-15_99-2026-DRANEF-FM_426236.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | IFRANE |
-| 15/12/2026 14:00 | 22/2026 | [Fourniture et Pose Tampons et cadre en fonte ductile pour regards type de visite (classe D400) à la commune sidi redouan](2026-12-15_22-2026_428387.md) | Commune rurale de SIDI REDOUAN | OUEZZANE |
-| 15/12/2026 13:00 | 40/2026 | [Travaux de reprofilage du talus de déblai au PK 61+700 de la RN5 – Province de Laâyoune.](2026-12-15_40-2026_429668.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE | LAAYOUNE |

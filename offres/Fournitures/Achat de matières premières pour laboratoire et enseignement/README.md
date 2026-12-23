@@ -6,9 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
-| 23/12/2026 12:30 | 11/1/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-23_11-1-FNC-2026_434174.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 23/12/2026 13:00 | 156/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRES ET ENSEIGNEMENT](2026-12-23_156-ESTS-2026_434097.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 15:00 | 170FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-23_170FCT-FSAC-2026_434344.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 23/12/2026 15:00 | 234/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-23_234-2026_434263.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 23/12/2026 18:00 | Consultation149-2026ENSAM | [Achat de matières premières pour département matériaux au profit de L'ENSAM de Meknès](2026-12-23_Consultation149-2026ENSAM_433323.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
@@ -27,12 +24,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 21/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-24_21-12-PUCD-2026_434798.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 24/12/2026 15:00 | 140/2026 | [Acquisition de poudres d'alliage](2026-12-24_140-2026_435068.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 09:00 | 356FSTM/2026 | [Achat de matières premières](2026-12-25_356FSTM-2026_432612.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 12:00 | 145/2026 | [Acquisition de filaments pour impression 3D](2026-12-25_145-2026_435444.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 14:30 | 47/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-25_47-2026_435411.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 25/12/2026 15:00 | 45/12/FNC/2026 | [Achat de matières premières pour la Faculté des Sciences El Jadida.](2026-12-25_45-12-FNC-2026_435257.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 25/12/2026 16:00 | 14/12/FNC/2026 | [Recharge gaz propane et butane pour les besoins des laboratoires de département GBIE](2026-12-25_14-12-FNC-2026_435342.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (53)
+## Clôturés (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 13:00 | 156/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRES ET ENSEIGNEMENT](2026-12-23_156-ESTS-2026_434097.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 23/12/2026 12:30 | 11/1/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-23_11-1-FNC-2026_434174.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 22/12/2026 15:30 | 73/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_73-FMPM-2026_432757.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 51/2026 | [Achat de matières d’œuvre et de matières premières pour laboratoire et enseignement.](2026-12-22_51-2026_432973.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 22/12/2026 12:00 | 054/2026 | [Achat de matières premières pour le laboratoire de recherche dans le cadre du projet BRAINS.](2026-12-22_054-2026_433675.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |

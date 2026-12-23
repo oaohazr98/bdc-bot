@@ -2,17 +2,17 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 23/12/2026 16:00 | 130/2026 | [Achat de la prestation de traitement de linge pour la polyclinique CNSS Tanger](2026-12-23_130-2026_434446.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 12:00 | 155/2026/PSS/MOHAMMEDIA | [La prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS Mohammedia.](2026-12-23_155-2026-PSS-MOHAMMEDIA_434113.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 23/12/2026 16:00 | 130/2026 | [Achat de la prestation de traitement de linge pour la polyclinique CNSS Tanger](2026-12-23_130-2026_434446.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
-
-## Clôturés (10)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 21/12/2026 15:00 | 09/2026 | [Blanchissage et dégraissage du linge relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_09-2026_433117.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 21/12/2026 11:00 | 89/2026 | [La prestation de blanchissage au profit de la polyclinique CNSS Oujda du 01/01/2027 au 28/02/2027](2026-12-21_89-2026_431376.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 18/12/2026 15:00 | 108/2026 | [PRESTATION DE TRAITEMENT ET BLANCHISSAGE DU LINGE](2026-12-18_108-2026_430513.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |

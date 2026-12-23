@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 11:30 | Bis17/fsan/26BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-23_Bis17-fsan-26BF_433411.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
-| 23/12/2026 12:00 | 05/2026 | [Achat de produits chimiques pour le service d’hygiène de milieu relevant du district sanitaire de Sidi Bennour.](2026-12-23_05-2026_434089.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-| 23/12/2026 12:00 | 24/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-23_24-2026_434088.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
-| 23/12/2026 12:00 | 77/2026 | [ACHAT DES PRODUITS CHIMIQUES POUR L'AUTOMATE D'HEMATOLOGIE CELLTAC G INSTALLE A HR MOULAY ALI CHERIF](2026-12-23_77-2026_434017.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
-| 23/12/2026 12:00 | FSBM_BC_138/26 | [Achat de produits chimiques pour le département de chimie de la FSBM](2026-12-23_FSBM_BC_138-26_433989.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 23/12/2026 16:30 | 45/2026 | [Achat de produits insecticides.](2026-12-23_45-2026_434248.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
 | 23/12/2026 16:30 | 23/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-23_23-FONC-2026-ENSC_434489.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
 | 23/12/2026 21:00 | 49/2026/CUM | [Achat de fournitures d’entretien et de désinfection](2026-12-23_49-2026-CUM_434611.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
@@ -26,10 +21,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | BC070-FSTS-2026 | [Achat de réactifs, de solvants, de milieux de culture et de consommables pour le laboratoire AS de la Faculté des Scienc](2026-12-25_BC070-FSTS-2026_435055.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 16:00 | BC071-FSTS-2026 | [Achat de produits chimiques, de réactifs, de solvants et de colorants pour le laboratoire CAE de la Faculté des Sciences](2026-12-25_BC071-FSTS-2026_435060.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 
-## Clôturés (95)
+## Clôturés (100)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:00 | 05/2026 | [Achat de produits chimiques pour le service d’hygiène de milieu relevant du district sanitaire de Sidi Bennour.](2026-12-23_05-2026_434089.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 23/12/2026 12:00 | 24/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-23_24-2026_434088.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
+| 23/12/2026 12:00 | 77/2026 | [ACHAT DES PRODUITS CHIMIQUES POUR L'AUTOMATE D'HEMATOLOGIE CELLTAC G INSTALLE A HR MOULAY ALI CHERIF](2026-12-23_77-2026_434017.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 23/12/2026 12:00 | FSBM_BC_138/26 | [Achat de produits chimiques pour le département de chimie de la FSBM](2026-12-23_FSBM_BC_138-26_433989.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 11:30 | Bis17/fsan/26BF | [Achat de matière première pour l’Enseignement de la faculté des sciences appliquées de Nador.](2026-12-23_Bis17-fsan-26BF_433411.md) | FACULTE DES SCIENCES APPLIQUEES - NADOR | NADOR |
 | 22/12/2026 22:00 | 42/2026 | [Achat de produits de désinfection, de pesticides et d'insecticides.](2026-12-22_42-2026_429059.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 22/12/2026 10:00 | 53/2026/EACCE | [Achat de produits chimiques pour les laboratoires de Physico-Chimie de l’EACCE](2026-12-22_53-2026-EACCE_430931.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MEKNES, CASABLANCA, AGADIR IDA OU TANANE |
 | 22/12/2026 10:00 | 51/2026 | [ACHAT DE DESINFECTANTS](2026-12-22_51-2026_433785.md) | Commune BNI OUAL | SIDI KACEM |

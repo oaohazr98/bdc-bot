@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
-| 23/12/2026 12:00 | 111/FSTE-2026 | [Achat de matériel audio-visuel dans le cadre du Master TA SIDI](2026-12-23_111-FSTE-2026_433896.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 23/12/2026 14:00 | 03/2026/C.TT | [Achat des matériels de sonorisation, pour La Commune de Tan-Tan, Province de Tan-Tan.](2026-12-23_03-2026-C-TT_434105.md) | Commune urbaine de TAN-TAN | TAN-TAN |
 | 23/12/2026 15:00 | 78/CUT/2026 | [Achat de fourniture audio-visuel pour la Cité Universitaire de Tétouan.](2026-12-23_78-CUT-2026_434384.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 23/12/2026 15:00 | 159/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL FICHE TECHNIQUE A ENVOYER AVANT ATTRIBUTION DU BON DE COMMANDE](2026-12-23_159-ESTS-2026_434380.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 15:00 | 09/12/FNC/2026 | [Achat de matériel d'enseignement pour Amphis de l'Ecole.](2026-12-23_09-12-FNC-2026_434276.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
@@ -33,13 +30,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 09:00 | 07/ENA/2026 | [Acquisition de matériel audiovisuel pour le compte de l’École Nationale de l’Administration](2026-12-25_07-ENA-2026_425201.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
 | 25/12/2026 12:00 | 117/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-25_117-2026_434883.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 25/12/2026 12:00 | 26/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-25_26-ENCGM-2026_435309.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 25/12/2026 12:00 | 92/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-25_92-I2S-2026_435506.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 25/12/2026 12:30 | 80/2026 | [Acquisition de matériel audiovisuel pour le laboratoire LaSTI (ressources issues des primes de publications scientifique](2026-12-25_80-2026_435243.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 25/12/2026 18:00 | 022/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-25_022-2026_435406.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 25/12/2026 18:00 | 65/FNC/ESTSB/26 | [Achat de matériel audiovisuel et d’éclairage au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-25_65-FNC-ESTSB-26_435168.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 28/12/2026 10:00 | 81/2026/TDL | [Achat de Matériel audiovisuel.](2026-12-28_81-2026-TDL_435403.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 29/12/2026 12:00 | CONS65/2026 | [Acquisition d’un équipement photographique et audiovisuel destiné à la couverture des événements, réunions, conseils et ](2026-12-29_CONS65-2026_435169.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (169)
+## Clôturés (172)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 14:00 | 03/2026/C.TT | [Achat des matériels de sonorisation, pour La Commune de Tan-Tan, Province de Tan-Tan.](2026-12-23_03-2026-C-TT_434105.md) | Commune urbaine de TAN-TAN | TAN-TAN |
+| 23/12/2026 12:00 | 111/FSTE-2026 | [Achat de matériel audio-visuel dans le cadre du Master TA SIDI](2026-12-23_111-FSTE-2026_433896.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 22/12/2026 15:00 | 20/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces](2026-12-22_20-2026_433901.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 22/12/2026 12:30 | 13/2026 | [Achat de matériel didactique, pédagogique et audio-visuel pour le compte de la Direction Régionale de l’ONSSA de Souss M](2026-12-22_13-2026_433641.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
@@ -137,6 +142,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 22/BC-BG2/2026 | [Achat de matériel de sonorisation pour le compte de la province de Guelmim](2026-12-14_22-BC-BG2-2026_426554.md) | WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM | GUELMIM |
 | 14/12/2026 12:00 | 86/2026/CRRATNG | [Acquisition de fournitures informatiques pour projet MCRDV](2026-12-14_86-2026-CRRATNG_427240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 14/12/2026 12:00 | 8/2026 | [Achat de matériel audiovisuel pour le compte du Département du Développement Durable.](2026-12-14_8-2026_428335.md) | DIRECTION DE LA COOPERATION DU PARTENARIAT ET DE LA COMMUNICATION | RABAT |
-| 14/12/2026 12:00 | 20/DPAS/2026 | [Achat télévision smart au profit de la Direction Provinciale de l'artisanat de Salé](2026-12-14_20-DPAS-2026_429294.md) | DIRECTEUR PROVINCIAL DE L'ARTISANAT A SALE | SALE |
-| 14/12/2026 12:00 | 134/2026 | [projet STUDIO TIMIZAR au profit de l’autoentrepreneur MOHAMED ELGHAZI.](2026-12-14_134-2026_429271.md) | GOUVERNEUR DE LA PROVINCE DE TATA | TATA |
-| 14/12/2026 12:00 | 118/INDH/2026 | [Équipement de l’École 2SCoding de Selouane en matériel audiovisuel, dans le cadre de l’INDH – Province de Nador.](2026-12-14_118-INDH-2026_428975.md) | GOUVERNEUR DE NADOR | NADOR |

@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 0034-2026 | [Assistance technique et administrative à la Direction Régionale de l’ONSSA de Dakhla-Oued Eddahab](2026-12-23_0034-2026_433199.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
-| 23/12/2026 13:00 | 65/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-23_65-2026_434071.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 23/12/2026 14:45 | 49/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE RÉAMÉNAGEMENT DES CHEMINEMENTS PIÉTONS DÉGRADÉS AUX HAY OULED ZAERS, HAY AL HAYA](2026-12-23_49-2026_432271.md) | Commune urbaine de AIN AOUDA | SKHIRATE-TEMARA |
 | 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 | 23/12/2026 15:00 | 88/2026 | [Assistance technique pour l’instauration des corporations des métiers de l’artisanat dans la région Fès-Meknès](2026-12-23_88-2026_434266.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
@@ -23,12 +21,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 09:00 | 81/2026/INRA | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations de l’administ](2026-12-25_81-2026-INRA_434647.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |
+| 25/12/2026 15:00 | 11/2026 | [Assistance Comptable et Fiscale au titre de l’exercice 2027 au profit de l’Agence Urbaine d’Errachidia-Midelt ;](2026-12-25_11-2026_435393.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 28/12/2026 10:00 | 15/2026/ANDA | [Assistance comptable et fiscale de l’ANDA pour l'arrêté des comptes annuels au titre de l’exercice 2026](2026-12-28_15-2026-ANDA_435154.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
 
-## Clôturés (47)
+## Clôturés (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 13:00 | 65/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-23_65-2026_434071.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 23/12/2026 12:00 | 0034-2026 | [Assistance technique et administrative à la Direction Régionale de l’ONSSA de Dakhla-Oued Eddahab](2026-12-23_0034-2026_433199.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 22/12/2026 22:00 | 02/2027 | [Assistance Technique](2026-12-22_02-2027_429074.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 22/12/2026 13:00 | 29/INV/DRCAFM/2026 | [La réalisation de l’assistance technique pour le suivi et le contrôle des travaux d’aménagement des bâtiments administra](2026-12-22_29-INV-DRCAFM-2026_433051.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | TAZA |
 | 22/12/2026 12:00 | 22/2026/CRRAK | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-22_22-2026-CRRAK_433220.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |

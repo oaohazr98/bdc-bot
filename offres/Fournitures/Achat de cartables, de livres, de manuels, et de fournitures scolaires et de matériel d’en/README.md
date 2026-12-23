@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 20/2026/FLLAN | [Achat de matériel d'enseignement et de laboratoire: Vidéoprojecteur destiné aux laboratoires de recherche de la faculté](2026-12-23_20-2026-FLLAN_434014.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 23/12/2026 12:00 | 19/EXP/2026 | [Achat de Fournitures d’enseignement au profit des établissements scolaires primaires, secondaire collégial et secondaire](2026-12-23_19-EXP-2026_433969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BEN MSIK | CASABLANCA |
-| 23/12/2026 12:00 | 28/EXP/2026 | [Achat de Fournitures d'enseignement au profit des écoles pionnier (Activités TARL) 2éme tranche relevant de la direction](2026-12-23_28-EXP-2026_433955.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 12:00 | 114/FSTE-2026 | [Achat de matériel d'enseignement dans le cadre du Master TA SIDI](2026-12-23_114-FSTE-2026_433903.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 23/12/2026 12:00 | 28/LQIT/2026 | [Achat de matières et fournitures d'enseignement et pièces de rechange du Lycée Qualifiant Ibn Taymia de Marrakech](2026-12-23_28-LQIT-2026_433958.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
-| 23/12/2026 12:10 | 41/BC/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-23_41-BC-2026_434092.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
-| 23/12/2026 14:00 | 89/I2S/2026 | [Achat de matériel d’enseignement dans le cadre du projet de recherche « les plantes médicinales et récupération sportive](2026-12-23_89-I2S-2026_434250.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 23/12/2026 14:30 | 28/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-23_28-SB-BC-2026_434171.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 15:00 | 24/EXP/2026 | [Achat de Fournitures d'enseignement au profit des établissements scolaires relevant de la Direction Provinciale de TAOUR](2026-12-23_24-EXP-2026_433948.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:00 | 37/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-23_37-2026_434345.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
@@ -44,10 +37,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 55/2026 | [Achat de matériel scientifique pour Génie Electrique au profit de l’École Nationale Supérieure d’Arts et Métiers de Casa](2026-12-25_55-2026_435030.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 16:00 | 61/26 | [Achat de matériels d'enseignements](2026-12-25_61-26_434769.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 
-## Clôturés (111)
+## Clôturés (118)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 14:00 | 89/I2S/2026 | [Achat de matériel d’enseignement dans le cadre du projet de recherche « les plantes médicinales et récupération sportive](2026-12-23_89-I2S-2026_434250.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 23/12/2026 12:10 | 41/BC/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-23_41-BC-2026_434092.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 23/12/2026 12:00 | 20/2026/FLLAN | [Achat de matériel d'enseignement et de laboratoire: Vidéoprojecteur destiné aux laboratoires de recherche de la faculté](2026-12-23_20-2026-FLLAN_434014.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
+| 23/12/2026 12:00 | 19/EXP/2026 | [Achat de Fournitures d’enseignement au profit des établissements scolaires primaires, secondaire collégial et secondaire](2026-12-23_19-EXP-2026_433969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BEN MSIK | CASABLANCA |
+| 23/12/2026 12:00 | 28/EXP/2026 | [Achat de Fournitures d'enseignement au profit des écoles pionnier (Activités TARL) 2éme tranche relevant de la direction](2026-12-23_28-EXP-2026_433955.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 23/12/2026 12:00 | 114/FSTE-2026 | [Achat de matériel d'enseignement dans le cadre du Master TA SIDI](2026-12-23_114-FSTE-2026_433903.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 23/12/2026 12:00 | 28/LQIT/2026 | [Achat de matières et fournitures d'enseignement et pièces de rechange du Lycée Qualifiant Ibn Taymia de Marrakech](2026-12-23_28-LQIT-2026_433958.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 64/2026 | [Achat de matériel d’enseignement destiné aux TP de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_64-2026_433130.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 11:00 | 45/EXP/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT DESTINEES AU CENTRE DE LA DEUXIEME CHANCE RELEVANT DE LA DIRECTION PROVINCIALE DE SI](2026-12-22_45-EXP-2026_433750.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 22/12/2026 09:00 | 72/2026 | [Achat d'ouvrages destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal](2026-12-22_72-2026_432983.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
@@ -141,10 +141,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 29/EXP/Z/2026 | [Achat de matières et fournitures d’enseignement pour les établissements scolaires relevant de la Direction Provinciale d](2026-12-14_29-EXP-Z-2026_421539.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 14/12/2026 09:00 | 31/2026/BC/DCQANSK | [Achat de fourniture scolaire](2026-12-14_31-2026-BC-DCQANSK_429007.md) | DIRECTEUR DU CENTRE QUALIFICATION AGRICOLE NOUIRATE SIDIKACEM | SIDI KACEM |
 | 14/12/2026 09:00 | 44/EXP/2026 | [Achat de marqueurs effaçables destinés aux établissements scolaires relevant de la direction provinciale de Fquih Ben Sa](2026-12-14_44-EXP-2026_428797.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
-| 13/12/2026 18:30 | 08/2026/BF | [Acquisition de la matière d’œuvre et petit outillage pour la filière éducation spécialisé en petite enfance destiné à la](2026-12-13_08-2026-BF_426059.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
-| 13/12/2026 16:15 | 62/2026 | [Achat de produits et fournitures pour les ateliers éducatifs et professionnels des centres de formation par apprentissag](2026-12-13_62-2026_428799.md) | DIRECTION REGIONALE DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION ORIENTALE | OUJDA-ANGAD |
-| 13/12/2026 09:00 | 48/2026/CRODT | [ACHAT DES LIVRES COMME PRIX ET RÉCOMPENSES POUR LES GAGNANTS AUX CONCOURS D’APPRENTISSAGE PAR CŒUR DU SAINT CORAN ORGANI](2026-12-13_48-2026-CRODT_427837.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DRAA TAFILALET | ERRACHIDIA |
-| 12/12/2026 20:10 | 1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-12_1-12-12-INV-2026_427800.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
-| 12/12/2026 20:00 | BC167/2026ISADAC | [Achat de matériel et de fourniture scolaire au profit de l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle](2026-12-12_BC167-2026ISADAC_427788.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
-| 12/12/2026 18:00 | 49/ITSAOA/2026 | [ACHAT DE FOURNITURE SCOLAIRE POUR LES STAGIARES](2026-12-12_49-ITSAOA-2026_427666.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
-| 12/12/2026 16:00 | 44/2026 | [Achat de livre pour le compte de l'INAS](2026-12-12_44-2026_427326.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 23/12/2026 16:15 | 09/2026 | [Achat de Paravent Médical modulaire mobile pour les centres de santé, HP Sidi Bennour et HP Zemamra relevant de la Distr](2026-12-23_09-2026_434337.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 24/12/2026 10:00 | 96/2026 | [L'achat de petit matériel de lutte antivectorielle](2026-12-24_96-2026_434479.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 24/12/2026 12:00 | 124/2026/CHM6M | [Acquisition de containers de stérilisation sans consommables au profit du bloc opératoire pédiatrique de l'Hôpital Mère ](2026-12-24_124-2026-CHM6M_434366.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
@@ -19,11 +18,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:30 | 34/2026 | [Achat de thermomètre pour mesurer la température pour réfrigérateur de la pharmacie relevant du District Sanitaire Casa-](2026-12-24_34-2026_435213.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 24/12/2026 16:30 | 32/2026 | [Achat de paravent médical relevant du District Sanitaire Casa-Anfa.](2026-12-24_32-2026_435140.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 
-## Clôturés (78)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 22/12/2026 14:00 | 204/AE/2026 | [Acquisition de l' Extension du secours électrique à l'ensemble du nouveau bâtiment](2026-12-22_204-AE-2026_433151.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 21/12/2026 15:00 | 08/2026 | [Achat de matériels medico-hospitalier pour l’hôpital Mohammed v relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-21_08-2026_433086.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |

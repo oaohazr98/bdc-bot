@@ -2,22 +2,24 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 10:00 | 20/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULES ET ENGINS](2026-12-23_20-2026_433017.md) | Commune rurale de CHTOUKA | EL JADIDA |
 | 23/12/2026 16:20 | 02-26-BF-MO-AUTO-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-23_02-26-BF-MO-AUTO-CMC_434381.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 24/12/2026 09:30 | 33/2026 | [Achat des pneus pour les véhicules de service de la commune](2026-12-24_33-2026_434357.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 24/12/2026 12:00 | 34/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUE.](2026-12-24_34-2026_434551.md) | Commune rurale de SMIA | TAZA |
 | 24/12/2026 12:00 | 38/2026 | [Achat de Pièces de rechange et pneumatique pour les véhicules et engins.](2026-12-24_38-2026_434824.md) | Collectivité territoriale de OUED EL MAKHAZINE | KENITRA |
 | 24/12/2026 14:00 | 18/2026 | [acquisition des pieces de rechanges et pneumatique pour vehicules et engins de la commune tilmi](2026-12-24_18-2026_434836.md) | Commune rurale de TILMI | TINGHIR |
 | 24/12/2026 15:15 | 17/IDA/2026 | [FOURNITURE DES PIECES DE RECHANGE ET PNEUMATIQUE POUR VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE ](2026-12-24_17-IDA-2026_435063.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
+| 25/12/2026 12:00 | 14/2026 | [Entretien et réparation des engins et véhicules de la commune](2026-12-25_14-2026_435407.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
+| 25/12/2026 12:10 | 35/2026 | [ACHAT DES PNEU POUR LE BESOIN DES VEHICULES DE LA COMMUNE TIQQI](2026-12-25_35-2026_435527.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 
-## Clôturés (38)
+## Clôturés (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 10:00 | 20/2026 | [ACHAT DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULES ET ENGINS](2026-12-23_20-2026_433017.md) | Commune rurale de CHTOUKA | EL JADIDA |
 | 22/12/2026 12:00 | 29/2026 | [Achat des pneus pour véhicule de service, marque Hyundai Tucson modèle : 2022 numéro châssis TMAJB81AGNJ142421 Immatricu](2026-12-22_29-2026_433152.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 22/12/2026 12:00 | 58/2026 | [ACHAT DES PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES DE SERVICE ( NISSAN QUASHQAI J199305 )](2026-12-22_58-2026_433479.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 22/12/2026 12:00 | 24/2026 | [PIECES DE RECHANGE ET PNEUMATIQUE POUR LES VEHICULES ET ENGINS](2026-12-22_24-2026_433880.md) | Commune rurale de SIDI AHMED BENAISSA | SIDI KACEM |

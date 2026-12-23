@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 13:15 | 94/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-23_94-2026_434233.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 23/12/2026 15:20 | 21/12/HB/2026 | [Achat de Matériel scientifique](2026-12-23_21-12-HB-2026_434406.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 23/12/2026 16:35 | 353/2026 | [Simulateur Laparoscopique conçu pour l'entraînement des chirurgiens et internes aux techniques de chirurgie laparoscopiq](2026-12-23_353-2026_434518.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 23/12/2026 17:00 | 131/2026 | [Acquisition de matériel scientifique](2026-12-23_131-2026_434545.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -24,11 +23,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:30 | 46/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-25_46-12-FNC-2026_435251.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 12:00 | BC082-FSTS-2026 | [Achat des instruments de mesure et du système d’acquisition des données vibratoires dans le cadre du projet APRT à la Fa](2026-12-25_BC082-FSTS-2026_435339.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 12:00 | BC076-FSTS-2026 | [Achat de calculateurs automobiles, d’équipements de diagnostic, de cartes électroniques et de capteurs dans le cadre du ](2026-12-25_BC076-FSTS-2026_435316.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | 117/FSSM/2026 | [Achat de matériel scientifique au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-25_117-FSSM-2026_435524.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 25/12/2026 14:45 | 42/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida.HORS TAXE -H](2026-12-25_42-12-FNC-2026_435514.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 
-## Clôturés (65)
+## Clôturés (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 13:15 | 94/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-23_94-2026_434233.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 22/12/2026 16:00 | 68/2026/FSTBM | [Achat d'une Automate (complément pour goniomètre : l'appareil de mesure des angles de contact) pour le Laboratoire LGIIS](2026-12-22_68-2026-FSTBM_432869.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 22/12/2026 10:00 | 37/ESTE/2026 | [Achat de détecteurs de métaux](2026-12-22_37-ESTE-2026_433878.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 09:30 | 104/2026/CRRATNG | [Acquisition de matériel scientifique pour projet PRIMA](2026-12-22_104-2026-CRRATNG_432970.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |

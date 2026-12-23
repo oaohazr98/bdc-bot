@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 13:00 | 53/ESS/26 | [FOURNITURES DES PIECES DE RECHANGE DES INSTALLATIONS TECHNIQUES DE L’AERORORT ESSAOUIRA MOGADOR](2026-12-25_53-ESS-26_435546.md) | ONDA - AEROPORT ESSAOUIRA MOGADOR | ESSAOUIRA |
 
 ## Clôturés (1)
 

@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 11:30 | 100/2026/CRRAR | [Travaux de réfection, fourniture et installation d’un système d’irrigation goutte-à-goutte au niveau de deux serres agri](2026-12-23_100-2026-CRRAR_433927.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 | 23/12/2026 16:00 | 110/FSTE-2026 | [Installation de deux (2) réseaux frigorifiques en tubes cuivre comprenant chacun une unité extérieure et 8 Unités intéri](2026-12-23_110-FSTE-2026_433867.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 10:00 | 112/FSSM/2026 | [Travaux d'installation avec fourniture d' Électrovannes au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-24_112-FSSM-2026_434283.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 24/12/2026 10:00 | 20BI/2026/FSO | [Fourniture et pose de climatiseurs pour la Faculté des Sciences d’Oujda](2026-12-24_20BI-2026-FSO_434554.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
@@ -22,11 +21,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
 | 25/12/2026 11:40 | HER/44/2026 | [TRAVAUX DES INSTALLATIONS DE CLIMATISATION ET DE TRAITEMENT D'AIR](2026-12-25_HER-44-2026_435058.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 12:00 | 18/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du CRMEF-RSK.](2026-12-25_18-2026_435280.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 25/12/2026 12:00 | 78/ESTKS/2026 | [Fourniture et pose de projecteurs solaires LED pour éclairage extérieur au profit de l’Ecole Supérieure de Technologie d](2026-12-25_78-ESTKS-2026_435458.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 12:00 | 22/2026 | [Achat et installation des caméras de surveillance au siège de la Commune Ain Orma](2026-12-25_22-2026_435333.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
+| 25/12/2026 12:00 | BC078-FSTS-2026 | [Travaux d’aménagement de l’installation électrique dans le cadre du projet Fihri de la Faculté des Sciences et Technique](2026-12-25_BC078-FSTS-2026_435319.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 13:00 | 27/2026 | [Acquisition et installation d'un pont bascule au marché de gros au profit de la Commune de Safi – Province de Safi – Rég](2026-12-25_27-2026_435548.md) | Commune urbaine de SAFI | SAFI |
+| 25/12/2026 14:00 | 43/2026 | [Fourniture et Travaux d’installation des pompes de deux fourrages aux quartiers talaint 1 et laazib à la commune l’qliaa](2026-12-25_43-2026_435428.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
+| 25/12/2026 14:00 | 23/ONOUSC/2026 | [Travaux d'installation de rayonnage léger pour les locaux d’archives de l’ONOUSC.](2026-12-25_23-ONOUSC-2026_435423.md) | OFFICE NATIONAL DES OEUVRES UNIVERSITAIRES SOCALES ET CULTURELLES | MAROC, RABAT |
 
-## Clôturés (143)
+## Clôturés (144)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 23/12/2026 11:30 | 100/2026/CRRAR | [Travaux de réfection, fourniture et installation d’un système d’irrigation goutte-à-goutte au niveau de deux serres agri](2026-12-23_100-2026-CRRAR_433927.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | SKHIRATE-TEMARA |
 | 22/12/2026 14:00 | 27/26 | [Travaux d’aménagement et remis en état des regards en béton imprimé au souk hebdomadaire boukellal a la à la Commune de ](2026-12-22_27-26_433143.md) | Commune rurale de MEKNASSA ACHARQIA | MAROC, TAZA |
 | 22/12/2026 12:00 | AVISN50/2026 | [Fourniture et Installation électrique pour les salles des TP pour le compte de l’Ecole Nationale de l’Intelligence Artif](2026-12-22_AVISN50-2026_432739.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
@@ -126,4 +132,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 46/2026 | [achat et installation d’une pompe immergée avec accessoires au puits sis au douar ouled arrech..](2026-12-14_46-2026_427928.md) | Commune HIADNA | EL KELAA DES SRAGHNA |
 | 14/12/2026 10:00 | 45-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et remise en service des centrales de production d'oxygène](2026-12-14_45-2026_427430.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 14/12/2026 10:00 | 44-2026 | [Travaux de démontage, transfert, réinstallation, raccordement et Remise en service des centrales de production d’oxygène](2026-12-14_44-2026_427310.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
-| 14/12/2026 10:00 | 38/2026/SRERRACHIDIA/SAR/SI | [TRAVAUX D’INSTALLATION ET DE MISE EN SERVICE D’UN CLIMATISEUR A ACQUERIR SPLIT SYSTEME MURAL REVERSIBLE 12000 BTU AU BUR](2026-12-14_38-2026-SRERRACHIDIA-SAR-SI_428398.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
