@@ -2,23 +2,29 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 10:00 | 152/2026 | [Tampon encreur 110 × 70 mm, encre noire](2026-12-25_152-2026_434703.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 40/2026 | [Fournitures de trophées et plateaux d’honneur commémoratifs à l'occasion des activités, réunions et cérémonies officiell](2026-12-25_40-2026_435127.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 25/12/2026 10:00 | 31/EXP/Z/2026 | [ACHAT DE DRAPEAU NATIONAL DE SM POUR LE COMPTE DE LA DIRECTION PROVINCIALE DE L'AREF-F.M A TAZA](2026-12-25_31-EXP-Z-2026_435295.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 25/12/2026 12:00 | AVISN52/2026 | [Achat de Portrait officiel de Sa MAJESTE le Roi Mohamed VI que dieu le glorifie pour le compte de l’Ecole d’Intelligence](2026-12-25_AVISN52-2026_435507.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 25/12/2026 12:00 | 56/2026 | [Achat des prix et récompenses culturelles pour les étudiants de la cité universitaire](2026-12-25_56-2026_435447.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 25/12/2026 14:30 | 75/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-25_75-2026_435697.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 25/12/2026 16:00 | 86/2026 | [Achat d’objets d’Art, cadeaux à remettre à l'occasion de l'organisation de la foire provinciale d’artisanat à Taroudant ](2026-12-25_86-2026_435208.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 25/12/2026 16:00 | 09/CC/2026 | [ACHAT DE CADEAUX REMIS PAR MADAME LA PRESIDENTE A L’OCCASION DE LA VISITE DE DIVERSES DELEGATIONS INVITEES PAR LA COMMUN](2026-12-25_09-CC-2026_435496.md) | Commune urbaine de CASABLANCA | CASABLANCA |
+| 25/12/2026 16:30 | 47/2026 | [Achat de drapeaux](2026-12-25_47-2026_435811.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 25/12/2026 17:05 | BC-122/2026 | [Achat de trophée pour la présidence de l'université sultan moulay Slimane Béni Mellal](2026-12-25_BC-122-2026_435882.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 25/12/2026 18:30 | 46/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-25_46-2026_435503.md) | Commune rurale de LAQSIR | EL-HAJEB |
 | 26/12/2026 12:00 | 15A/2026 | [Achat de petite matérielle fongible de décoration et de pavoisement](2026-12-26_15A-2026_436059.md) | Commune rurale de IFERNI | DRIOUCH |
 | 26/12/2026 12:30 | 066/2026 | [achat de trophées personnalisés au profit de la formation et accompagnement des jeunes dans la création du contenu de la](2026-12-26_066-2026_436185.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 19:00 | 83/2026/EST/DST | [Achat de badges pour le personnel des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-26_83-2026-EST-DST_436576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 09:00 | consultation09/2026 | [Achat de portraits de SA MAJESTE au profit des facultés d'Errachidia](2026-12-28_consultation09-2026_436102.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 10:00 | 80/ONSSA/DRFM/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI et de drapeaux nationaux au profit de la Direction Régiona](2026-12-28_80-ONSSA-DRFM-2026_436210.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 28/12/2026 10:00 | 01/PG/2026 | [Achat de drapeaux et de portraits de Sa Majesté le Roi Mohammed VI au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_01-PG-2026_436586.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 12:00 | consultation10/2026 | [Achat de drapeaux au profit des facultés d'Errachidia](2026-12-28_consultation10-2026_436262.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 
 ## Clôturés (105)
 

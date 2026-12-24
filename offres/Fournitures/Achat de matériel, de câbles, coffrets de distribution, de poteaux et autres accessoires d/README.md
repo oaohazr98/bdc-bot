@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 10:00 | 135/ENSEM/2026 | [Achat et installation de câbles d'alimentation électriques pour la nouvelle résidence des étudiants (une caution bancair](2026-12-25_135-ENSEM-2026_434273.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
+| 25/12/2026 13:00 | 78/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-25_78-2026-EDST_435586.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 
 ## Clôturés (9)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,16 +21,35 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 02/12/HB/2026 | [ACHAT de bloc-notes, porte documents, chemises dans le cadre du projet « ibn khaldoun » pour le compte de la faculté des](2026-12-25_02-12-HB-2026_435412.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 12:00 | 13/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-25_13-2026_435350.md) | Arrondissement de AL-FIDA | CASABLANCA |
 | 25/12/2026 12:00 | 371FSTM/2026 | [Achat de fournitures de bureau](2026-12-25_371FSTM-2026_435293.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 12:00 | 41/2026/AUBM | [Fourniture et marquage de coffrets Notebook VIP (28 x 27 cm) en simili cuir avec 3 accessoires](2026-12-25_41-2026-AUBM_435486.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL |
+| 25/12/2026 12:00 | 3/FSJPTe/2026 | [Achat de fourniture de bureau](2026-12-25_3-FSJPTe-2026_435436.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |
+| 25/12/2026 12:00 | 06/BC/ANEPCO/FONC/2026 | [FOURNITURE DE BUREAU POUR LE COMPTE DE LA DIRECTION RÉGIONALE DE L’AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OU](2026-12-25_06-BC-ANEPCO-FONC-2026_435387.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OUEST | CASABLANCA |
+| 25/12/2026 12:00 | 07/12/FNC/2026 | [Achat de fournitures de bureau pour les laboratoires de recherche](2026-12-25_07-12-FNC-2026_435312.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 25/12/2026 12:00 | 21/2026 | [Achat de fournitures de bureau au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-25_21-2026_433937.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 25/12/2026 12:45 | 41/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-25_41-2026_435569.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |
 | 25/12/2026 13:00 | 23/2026 | [Achat de fourniture de bureau pour le compte de la Commune d’Ain Orma](2026-12-25_23-2026_435372.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
+| 25/12/2026 13:00 | 95/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-25_95-FLSHM-MOH-2026_435545.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 25/12/2026 13:00 | 108/FSTM/2026 | [Achat de fournitures de bureau (Enveloppes) au profit de la Faculté des Sciences et Techniques de Marrakech](2026-12-25_108-FSTM-2026_435322.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 25/12/2026 13:25 | 141/2026 | [Achat de ramette de chemise bulle pour le compte de la faculté des Sciences Juridiques Economiques et Sociales Aïn Chock](2026-12-25_141-2026_435395.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 25/12/2026 14:00 | Consultation163-2026ENSAM | [Achat de fourniture de bureau pour le compte de l'Ecole Nationale Supérieure d’Arts et Métiers-Meknès.](2026-12-25_Consultation163-2026ENSAM_435355.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 14:30 | 025-2026-ct | [fourniture de bureau](2026-12-25_025-2026-ct_435487.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
+| 25/12/2026 14:30 | 15/2026 | [Achat de cachets professionnels au profit du district sanitaire el fida mers sultan relevant du GST casa-settat](2026-12-25_15-2026_433961.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 25/12/2026 15:00 | 22/2026/CRRAAGD | [Achat de fournitures de bureau au profit du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-25_22-2026-CRRAAGD_435219.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 15:00 | 99/2026 | [Achat des fournitures de bureau](2026-12-25_99-2026_435193.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 15:00 | 29/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-25_29-2026_435693.md) | Commune OULAD IMLOUL | REHAMNA |
+| 25/12/2026 15:00 | 14/EXP/2026 | [Achat de fournitures de bureau au profil du siège de l’inspection provinciale relevant de la direction provinciale de Ta](2026-12-25_14-EXP-2026_435692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 25/12/2026 15:00 | 04/ARO/2026 | [Achat de Fournitures de Bureau pour l'Agence ANAPEC Régionale de l'Oriental - OUJDA](2026-12-25_04-ARO-2026_435646.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD |
+| 25/12/2026 16:30 | 25/GCTBKD/2026 | [Achat de fournitures de bureau au profit du Groupement des Collectivités Territoriales Béni Mellal-Khénifra de Distribut](2026-12-25_25-GCTBKD-2026_435746.md) | GROUPEMENT DES COLLECTIVITES TERRITORIELLES BENI MELLAL-KHENIFRA DE DISTRIBUTION | BENI MELLAL |
+| 25/12/2026 16:40 | 66/2026 | [« ACHAT DE FOURNITURES DE BUREAU AU PROFIT DES SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE L’AREF-DT](2026-12-25_66-2026_435492.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 17:00 | 31/2026 | [Achat de fournitures de bureau](2026-12-25_31-2026_435902.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 25/12/2026 17:00 | 33/FLAM/2026 | [Achat de fournitures de bureau au profit de la Faculté de Langue Arabe Marrakech](2026-12-25_33-FLAM-2026_435877.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 25/12/2026 17:00 | 40/AURS/2026 | [Achat de fournitures de bureau](2026-12-25_40-AURS-2026_435810.md) | AGENCE URBAINE DE RABAT-SALE | RABAT |
 | 25/12/2026 17:30 | 19/2026/DRCA-RSK | [Achat de fourniture de bureau](2026-12-25_19-2026-DRCA-RSK_435923.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KENITRA |
 | 25/12/2026 17:30 | 41/2026 | [Achat de fournitures de bureau, pour l’impression des contrôles continus du 2eme période de l’année scolaire 2026/2027 p](2026-12-25_41-2026_435917.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 17:40 | 53/EXP-FBS/2026 | [Achat de fournitures de bureau pour le siège de la direction provinciale et formation continue relevant de la direction ](2026-12-25_53-EXP-FBS-2026_435938.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 25/12/2026 19:00 | 03/2026 | [Achat de fournitures de bureau pour ANAPEC Région Rabat-Salé-Kénitra](2026-12-25_03-2026_435950.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE RABAT SALE KENITRA | RABAT |
+| 26/12/2026 11:00 | 02/PR/2026 | [Achat de fourniture de bureau.](2026-12-26_02-PR-2026_435760.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
+| 26/12/2026 12:00 | 30/2026 | [ACHAT DE FOURNITURES DE BUREAU (LA COMMUNE SIDIBOULAALAM)](2026-12-26_30-2026_435414.md) | Commune SIDI BOULAALAM | ESSAOUIRA |
 | 26/12/2026 14:00 | 145/2026/FPL | [Acquisition de fournitures de bureau destiné aux besoins administratifs et pédagogiques de la Faculté Polydisciplinaire ](2026-12-26_145-2026-FPL_436292.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 26/12/2026 14:00 | 28/2026 | [Achat de fournitures de bureau au profit de la Présidence de l’Université Abdelmalek Essaâdi– Tétouan.](2026-12-26_28-2026_436250.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 26/12/2026 14:00 | 68/FNC/ESTSB/26 | [Achat de fournitures de bureau et consommables administratifs au profit de l’École Supérieure de Technologie de Sidi Ben](2026-12-26_68-FNC-ESTSB-26_436156.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
@@ -43,6 +62,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:30 | 42/2026 | [ACHAT DE MATIERES, FOURNITURES D'ENSEIGNEMENT ET PIECES DE RECHANGE POUR LES LYCEES COLLEGIAL RELEVANT DE LA DIRECTION P](2026-12-26_42-2026_436320.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
 | 27/12/2026 11:00 | 17/2026 | [Achat de fourniture pour matériel technique et informatique pour le compte de l’AUOZT](2026-12-27_17-2026_436510.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
 | 27/12/2026 11:00 | 1/13/12/FNC/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-27_1-13-12-FNC-2026_436285.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
+| 27/12/2026 11:00 | 1-2026 | [Achat de fourniture de bureau au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières (FFPIEM)](2026-12-27_1-2026_435247.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
+| 28/12/2026 09:00 | 499/ENA/2026 | [Achat de fourniture de bureau pour l'ENA de Meknès( projet OPTIMUS)](2026-12-28_499-ENA-2026_435540.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 09:30 | 26/12/fnc/2026 | [Fourniture de bureau](2026-12-28_26-12-fnc-2026_436321.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 09:30 | 109/2026/CRRATNG | [Acquisition de fournitures informatiques pour le CRRA de Tanger](2026-12-28_109-2026-CRRATNG_436027.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:30 | 31/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-28_31-2026_435995.md) | AGENCE URBAINE DE TAZA | TAZA |
@@ -53,9 +74,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 14/2026 | [Achat de Fourniture de bureau au profit de la Faculté des Sciences Juridiques et Politiques d’El Jadida au titre de l'an](2026-12-28_14-2026_436187.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 10:00 | 68/11/FNC/2026 | [Achat de fourniture de bureau en faveur d’équipe de recherche ERGNC](2026-12-28_68-11-FNC-2026_436175.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 26/2026 | [Achat de fourniture de bureau au profit de la FEG d’El Jadida au titre de l’année 2026.](2026-12-28_26-2026_436142.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 10:00 | 35/12/PUCD/2026 | [Achat de fourniture de bureau au profit de la Faculté des Sciences d’El Jadida dans le cadre du projet MarCNoWA GMES AFR](2026-12-28_35-12-PUCD-2026_436553.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 11:00 | 31/LYBT/2026 | [Objet : Achat de fournitures de bureau](2026-12-28_31-LYBT-2026_436561.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
 | 28/12/2026 11:00 | BCINOGST/27/2026 | [Achat de fourniture de bureau et imprimée.](2026-12-28_BCINOGST-27-2026_436386.md) | GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH | RABAT |
 | 28/12/2026 11:00 | 47/FMD/2026 | [Achat de fourniture de bureau au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-28_47-FMD-2026_436096.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 28/12/2026 11:00 | 122/PUCA/2026 | [Achat de fourniture de bureau en faveur de la Présidence de l’Université Cadi Ayyad de Marrakech.](2026-12-28_122-PUCA-2026_434376.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 28/12/2026 11:30 | 28/12/PUCD/2026 | [Achat de fourniture de bureau au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida](2026-12-28_28-12-PUCD-2026_435958.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 12:00 | 26/2026/CRRAK | [Achat de fourniture de bureau](2026-12-28_26-2026-CRRAK_436208.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 28/12/2026 13:00 | 19/2026 | [Fournitures de bureau au profit de la commune de Souk l’Qolla](2026-12-28_19-2026_436144.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |

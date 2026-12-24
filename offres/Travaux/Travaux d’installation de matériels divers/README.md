@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,21 +16,29 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 78/ESTKS/2026 | [Fourniture et pose de projecteurs solaires LED pour éclairage extérieur au profit de l’Ecole Supérieure de Technologie d](2026-12-25_78-ESTKS-2026_435458.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 25/12/2026 12:00 | 22/2026 | [Achat et installation des caméras de surveillance au siège de la Commune Ain Orma](2026-12-25_22-2026_435333.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
 | 25/12/2026 12:00 | BC078-FSTS-2026 | [Travaux d’aménagement de l’installation électrique dans le cadre du projet Fihri de la Faculté des Sciences et Technique](2026-12-25_BC078-FSTS-2026_435319.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | 17/12/FNC/2026 | [Travaux d'installation d'un variateur de fréquence triphasé pour commande de pompe électrique.](2026-12-25_17-12-FNC-2026_435462.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 25/12/2026 13:00 | 27/2026 | [Acquisition et installation d'un pont bascule au marché de gros au profit de la Commune de Safi – Province de Safi – Rég](2026-12-25_27-2026_435548.md) | Commune urbaine de SAFI | SAFI |
 | 25/12/2026 14:00 | 43/2026 | [Fourniture et Travaux d’installation des pompes de deux fourrages aux quartiers talaint 1 et laazib à la commune l’qliaa](2026-12-25_43-2026_435428.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:00 | 23/ONOUSC/2026 | [Travaux d'installation de rayonnage léger pour les locaux d’archives de l’ONOUSC.](2026-12-25_23-ONOUSC-2026_435423.md) | OFFICE NATIONAL DES OEUVRES UNIVERSITAIRES SOCALES ET CULTURELLES | MAROC, RABAT |
+| 25/12/2026 15:10 | 63/ENCG-UMI-2026 | [FOURNITURE ET INSTALLATION DE TROIS CLIMATISSEURS SPLIT MURAL 12000BTU](2026-12-25_63-ENCG-UMI-2026_435050.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
+| 25/12/2026 15:40 | 94/2026 | [Travaux d' installation de Fontaine d'eau à l'ENSM](2026-12-25_94-2026_435807.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 25/12/2026 16:30 | 82/FMPM/2026 | [Travaux d’installation de matériel divers au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-25_82-FMPM-2026_435737.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 17:00 | 34/FLAM/2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-25_34-FLAM-2026_435886.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 25/12/2026 18:00 | 39/2026/ANRUR | [Fourniture et pose de climatiseurs au profit de l’ANRUR.](2026-12-25_39-2026-ANRUR_435914.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
+| 26/12/2026 13:00 | 1/10/12/FNC/2026 | [Fourniture et installation de deux citernes verticales de stockage d’eau au profit de la Faculté de Médecine et de Pharm](2026-12-26_1-10-12-FNC-2026_435711.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 26/12/2026 14:00 | 119/FSSM/2026 | [TRAVAUX D'INSTALLATION avec fourniture DES CLIMATISEURS au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-26_119-FSSM-2026_436220.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 26/12/2026 14:30 | 155/2026 | [Fourniture et installation de projecteurs d'extérieur](2026-12-26_155-2026_436315.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 26/12/2026 15:00 | 1/11/12/FNC/2026 | [Acquisition et installation d’extincteurs au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-26_1-11-12-FNC-2026_435795.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 28/12/2026 09:00 | 111/2026 | [Changement des installations fluides au profit de la polyclinique CNSS KENITRA](2026-12-28_111-2026_436203.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 28/12/2026 10:00 | 86/2026/TDL | [Travaux d'aménagement et d'installation du réseau d'irrigation pour une superficie de 2,5 hectares au domaine expériment](2026-12-28_86-2026-TDL_436007.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 85/2026/TDL | [Travaux d'aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-28_85-2026-TDL_436001.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 10:00 | 26/12/PUCD/2026 | [Fourniture et installation d'un système de vidéosurveillance au profit de la Présidence de l’Université Chouaib Doukkali](2026-12-28_26-12-PUCD-2026_435530.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 11:00 | 62/2026/EACCE | [Fourniture et pose de sèches mains automatiques au niveau du siège de l’EACCE y compris toutes sujétions.](2026-12-28_62-2026-EACCE_436312.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 28/12/2026 11:00 | 61/2026/EACCE | [Fourniture et pose des chauffe-eau au niveau du siège de l’EACCE y compris toutes sujétions.](2026-12-28_61-2026-EACCE_436300.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 28/12/2026 12:00 | AA022/2026/DRHMAS | [Renouvellement et mise à niveau des installations de câblage du réseau informatique et des installations électriques au ](2026-12-28_AA022-2026-DRHMAS_436473.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
 | 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
 ## Clôturés (152)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,10 +15,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 253-2026FMPO | [Achat de petits équipements dans le cadre de la formation continue en microchirurgie.](2026-12-25_253-2026FMPO_435383.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 370FSTM/2026 | [Achat de petit matériel et outillage](2026-12-25_370FSTM-2026_435284.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 12:00 | 369FSTM/2026 | [Achat de petit matériel et outillage](2026-12-25_369FSTM-2026_435281.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 12:00 | 372FSTM/2026 | [Achat de petit outillage](2026-12-25_372FSTM-2026_435426.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 12:00 | 74/ESTKS/2026 | [Achat de petit outillage pour la réalisation des travaux pratiques au profit de l’Ecole Supérieure de Technologie-El Kel](2026-12-25_74-ESTKS-2026_435400.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 12:00 | 364FSTM/2026 | [Achat de petit matériel et outillage](2026-12-25_364FSTM-2026_434675.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 12:00 | 51/FSTBM/2026 | [Achat de petit outillage pour laboratoires de recherche de la Faculté des Sciences et Techniques Béni Mellal](2026-12-25_51-FSTBM-2026_409825.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 25/12/2026 12:30 | 132/2026 | [Acquisition d'outillage](2026-12-25_132-2026_434746.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 13:00 | 119/FSTE-2026 | [Achat de petit outillage destiné au Département de Géosciences de la FST Errachidia](2026-12-25_119-FSTE-2026_435598.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 25/12/2026 13:00 | 88/ENSATE/2026 | [Achat de de petit outillage et autre matériel pour les travaux pratiques -Projet Recherche](2026-12-25_88-ENSATE-2026_435473.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 25/12/2026 13:15 | 66/2026 | [ACHAT DE PETITS MATERIEL DESTINE AU SERVICE D’HYGIENE LA COMMUNE DE DCHEIRA EL JIHADIA](2026-12-25_66-2026_434974.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
+| 25/12/2026 13:40 | 107/12/FNC | [Achat de Petit Outillage](2026-12-25_107-12-FNC_435625.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 25/12/2026 15:00 | 78/ONSSA/DRFM/2026 | [Achat des fournitures techniques vétérinaires au profit de la direction régionale de l’ONSSA Fès-Meknès](2026-12-25_78-ONSSA-DRFM-2026_435757.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 25/12/2026 15:00 | 0036-2026 | [Achat de fournitures techniques de prélèvements, au profit de la direction régionale de l’Office National de Sécurité Sa](2026-12-25_0036-2026_435580.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
+| 25/12/2026 15:30 | 163/ESTS/2026 | [FOURNITURE DE PETIT MATERIEL DE LABORATOIRE fiche technique obligatoire](2026-12-25_163-ESTS-2026_435780.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 25/12/2026 16:30 | 142/2026/FPL | [Achat de petit outillage:](2026-12-25_142-2026-FPL_435865.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 25/12/2026 17:05 | 63/2026/DR4/ONSSA | [Fourniture technique pour laboratoire](2026-12-25_63-2026-DR4-ONSSA_435910.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 26/12/2026 12:00 | 112/FSTM/2026 | [Achat de petit outillage et petit équipement pour la FSTM (L3G)](2026-12-26_112-FSTM-2026_436110.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 26/12/2026 12:00 | 381FSTM/2026 | [Achat de petit outillage](2026-12-26_381FSTM-2026_436074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 26/12/2026 12:00 | 71/2026/FSTBM | [Achat de composants électroniques et mécaniques pour les travaux pratiques du département de génie mécanique de la Facul](2026-12-26_71-2026-FSTBM_435720.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 26/12/2026 13:00 | 19/FNC/2026 | [Achat de petit outillage pour département ST](2026-12-26_19-FNC-2026_436231.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 26/12/2026 15:30 | 1/12/12/FNC/2026 | [Achat de fil de suture soie serti au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-26_1-12-12-FNC-2026_436132.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 26/12/2026 18:00 | 027/2026 | [Fourniture de verrerie et outillage de laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-26_027-2026_436527.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -29,6 +42,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 174/2026/FSO | [Achat de petit outillage et petit équipement pour la Faculté des Sciences d’Oujda](2026-12-28_174-2026-FSO_436413.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 10:00 | 63/2026 | [Achat de petit outillage et de petit équipement dans le cadre de projet SH2PEC PE N° 2/RS/2026.](2026-12-28_63-2026_436088.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 28/12/2026 10:00 | 45/FMD/2026 | [Achat de petit outillage au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-28_45-FMD-2026_436079.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 28/12/2026 12:00 | 43/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-28_43-FMPE-2026_435740.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 
 ## Clôturés (114)
 

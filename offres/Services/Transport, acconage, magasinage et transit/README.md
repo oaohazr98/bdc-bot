@@ -2,12 +2,16 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 10:00 | 66-2026-CNSSDRO | [Prestation de Transport vers les agences relevant de la Direction Régionale Orient, y compris le chargement et le déchar](2026-12-25_66-2026-CNSSDRO_435176.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 25/12/2026 14:00 | 22-12/2026 | [Prestation de transport des étudiants](2026-12-25_22-12-2026_435638.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 25/12/2026 16:00 | 236/2026 | [Billet d'avion Lisbonne-Tanger-Lisbonne](2026-12-25_236-2026_435775.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | TANGER-ASSILAH |
+| 26/12/2026 12:00 | 23-12/2026 | [Achat de billets de train et de TGV](2026-12-26_23-12-2026_435696.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 26/12/2026 13:00 | 25-12/2026 | [Achat de billets d’avion et de train](2026-12-26_25-12-2026_436190.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 26/12/2026 14:00 | 56/2026/CRRAM | [Achat de billet d’avion (ClimGenOlive)](2026-12-26_56-2026-CRRAM_434313.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 | 28/12/2026 10:55 | 85/ONSSA/DRFM/2026 | [Acheminement et transport d'échantillons de produits alimentaires d'origine animale et végétale et d'aliments pour anima](2026-12-28_85-ONSSA-DRFM-2026_436420.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TANGER-ASSILAH, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, CASABLANCA, BENSLIMANE |
 | 28/12/2026 15:00 | 85/2026 | [TRANSPORT DE FOURNITURE, MATERIEL, LIVRES ET MOBILIER AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF FM A FES.](2026-12-28_85-2026_436108.md) | Direction Provinciale du MEN FES | FES |
 

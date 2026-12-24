@@ -2,12 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 10:00 | 23-2026 | [ACHAT FONGIBLE DE LABORATOIRE POUR LES ETABLISSEMENTS SANITAIRES RELEVANT DU DISTRICT SANITAIRE DE NOUACEUR.](2026-12-25_23-2026_434744.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
 | 25/12/2026 12:00 | 128/2026 | [l’achat de consommables médical au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-25_128-2026_435165.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 25/12/2026 14:00 | HMAS-11-2026 | [Achat des fongibles de Laboratoire pour l’hôpital Moulay Abdellah de Salé](2026-12-25_HMAS-11-2026_435571.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 26/12/2026 12:00 | 14/2026 | [Achat de fourniture médicaux et fils chirurgicaux pour les établissements sanitaires relevant du district sanitaire de S](2026-12-26_14-2026_435829.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 11:00 | HMAS/11/2026 | [Achat des fongibles de Laboratoire pour l’hôpital Moulay Abdellah de Salé](2026-12-28_HMAS-11-2026_434800.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 28/12/2026 11:00 | BCHMS/58/2026 | [ACHAT DE FONGIBLES MEDICAUX](2026-12-28_BCHMS-58-2026_436078.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 28/12/2026 11:00 | BCHMS/57/2026 | [ACHAT DE FONGIBLES MEDICAUX](2026-12-28_BCHMS-57-2026_436070.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |

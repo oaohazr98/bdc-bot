@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,7 +11,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 53/2026/81700 | [ACHAT DES PRODUITS ALIMENTAIRES POUR LA POLYCLINIQUE CNSS SETTAT](2026-12-25_53-2026-81700_435477.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 25/12/2026 12:10 | 80/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-25_80-2026_435511.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
 | 25/12/2026 13:00 | 95/MR/2026 | [Frais de Réception et de Cérémonies Officielles](2026-12-25_95-MR-2026_435534.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
+| 25/12/2026 14:00 | 06/26 | [Achat de Produits alimentaires destinés à la réception des invités et visiteurs de la Fédération des Chambres Marocaines](2026-12-25_06-26_435572.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
+| 25/12/2026 15:00 | Consultation165-2026ENSAM | [Achat de café, sucre et Eau minérale pour le compte de l’ENSAM -MEKNES](2026-12-25_Consultation165-2026ENSAM_435481.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 15:30 | 05-26-BF-MO-POISSON | [Achat de matières d’œuvre (produits alimentaires – poisson et fruits de mer) destinés à la CDC TOURISME relevant de la D](2026-12-25_05-26-BF-MO-POISSON_435379.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 25/12/2026 17:00 | 94/ENSATE/2026 | [Achat de produits alimentaire au compte de l’ENSA de Tétouan.](2026-12-25_94-ENSATE-2026_435677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 27/12/2026 10:00 | 17/2026 | [Achat de produits d’alimentation humaine destinés à la Fondation des Œuvres Sociales des Fonctionnaires de la Direction ](2026-12-27_17-2026_436062.md) | FONDATION DES OEUVRES SOCIALES DES FONCTIONNAIRES DE LA DIRECTION GENERALE DE LA PROTECTION CIVILE | RABAT |
 | 28/12/2026 10:00 | 04/PR/2026 | [Frais de réception.](2026-12-28_04-PR-2026_436408.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
 | 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |

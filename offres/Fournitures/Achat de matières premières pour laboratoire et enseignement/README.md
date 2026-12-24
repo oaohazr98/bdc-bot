@@ -2,16 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 09:00 | 356FSTM/2026 | [Achat de matières premières](2026-12-25_356FSTM-2026_432612.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 12:00 | 145/2026 | [Acquisition de filaments pour impression 3D](2026-12-25_145-2026_435444.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 12:00 | 12/12/FNC/2026 | [Achat de matière première; Département chimie](2026-12-25_12-12-FNC-2026_435360.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 25/12/2026 14:00 | Consultation162-2026ENSAM | [Achat de matières premières pour département matériaux au profit de L'ENSAM de Meknès](2026-12-25_Consultation162-2026ENSAM_435349.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 14:30 | 47/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-25_47-2026_435411.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 25/12/2026 15:00 | 45/12/FNC/2026 | [Achat de matières premières pour la Faculté des Sciences El Jadida.](2026-12-25_45-12-FNC-2026_435257.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 16:00 | 14/12/FNC/2026 | [Recharge gaz propane et butane pour les besoins des laboratoires de département GBIE](2026-12-25_14-12-FNC-2026_435342.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
+| 25/12/2026 16:00 | 23/12/PUCD/2026 | [Achat de matière première au profit du laboratoire LB2VE de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-25_23-12-PUCD-2026_435510.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 25/12/2026 16:00 | 22/12/PUCD/2026 | [Achat de matière première au profit du laboratoire LEE-1 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-25_22-12-PUCD-2026_435455.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 25/12/2026 16:05 | 141/2026/FPL | [Achat de matières premières](2026-12-25_141-2026-FPL_435840.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 25/12/2026 16:30 | 25/12/PUCD/2026 | [Achat de matière première au profit du laboratoire LEE-2 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-25_25-12-PUCD-2026_435518.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 25/12/2026 16:30 | 24/12/PUCD/2026 | [Achat de matière première au profit du laboratoire LPCM de la Faculté des Sciences d’El Jadida dans le cadre du projet «](2026-12-25_24-12-PUCD-2026_435513.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 25/12/2026 17:00 | 143/2026/FPL | [Achat de matières premières](2026-12-25_143-2026-FPL_435892.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 26/12/2026 12:40 | 18/FNC/2026 | [Achat de matières premières pour département ST](2026-12-26_18-FNC-2026_436209.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 27/12/2026 20:00 | 18/12/HB/2026 | [Achat de matières premières - Projet de l'Académie Hassan II](2026-12-27_18-12-HB-2026_436076.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |

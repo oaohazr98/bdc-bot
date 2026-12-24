@@ -2,12 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 12:00 | 51/2026 | [Prestations D’entretien Des Espaces Verts Des Bâtiments Administratifs.](2026-12-25_51-2026_434759.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES | RABAT, SALE, BENSLIMANE |
 | 25/12/2026 12:00 | 148/2026 | [Acquisition et installation de matériels d’espace de jeu](2026-12-25_148-2026_435356.md) | Commune rurale de IRIGH N'TAHALA | TIZNIT |
+| 25/12/2026 14:15 | 42/2026/DRANEF-DT | [Fourniture et aménagement d’un point d’eau au niveau de la pépinière relevant de la Direction Provinciale de l’Agence Na](2026-12-25_42-2026-DRANEF-DT_435541.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
 | 25/12/2026 18:15 | 39/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-25_39-2026-DRANEF-CS_435942.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR |
 | 25/12/2026 20:20 | 25/2026 | [Achat et aménagement](2026-12-25_25-2026_435952.md) | Commune rurale de DAR CHAFFAI | SETTAT |
 | 26/12/2026 12:30 | 45/2026 | [Aménagement de l’espace vert de la cité universitaire KENITRA 2.](2026-12-26_45-2026_436182.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |

@@ -2,12 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 12:00 | 20/2026 | [ACHAT DE MATERIEL D’ENTRETIEN D’ELECTRICITE PUBLIQUE](2026-12-25_20-2026_434792.md) | Commune rurale de BOUHLOU | TAZA |
+| 25/12/2026 13:00 | 39/CAN/2026 | [Achat de matériel pour la maintenance et l’entretien de l’éclairage public de la Commune d’Ait Naamane, Province d’El-Ha](2026-12-25_39-CAN-2026_435603.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
+| 25/12/2026 13:35 | 26/2026 | [Achat de matériels d'entretien d'éclairage public.](2026-12-25_26-2026_435634.md) | Commune rurale de BNI LEIT | MAROC, TETOUAN |
 | 26/12/2026 12:00 | 16A/2026 | [Achat de matériel d’entretien.](2026-12-26_16A-2026_436061.md) | Commune rurale de IFERNI | DRIOUCH |
+| 29/12/2026 15:00 | 13/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-29_13-2026_436594.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
+| 31/12/2026 12:00 | 08/2026/O.G | ❌ [Décision d'annulation bc N° 03/2026/O.G](2026-12-31_08-2026-O-G_423650.md) | commune OULAD GOUAOUCH | KHOURIBGA |
 
 ## Clôturés (118)
 

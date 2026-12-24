@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 43/EXP/2026 | [Achat de produits d'hygiène et de désinfection pour les établissements scolaires](2026-12-25_43-EXP-2026_435488.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
 | 25/12/2026 12:00 | 16/12/FNC/2026 | [Achat de produits de nettoyage et d'hygiène destinés à l'entretien des locaux à usage de travaux pratiques (TP), pédagog](2026-12-25_16-12-FNC-2026_435377.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:00 | 98/2026 | [Achat de produits d’entretien](2026-12-25_98-2026_435174.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 16:00 | 43/2026 | [ACHAT DE PRODUIT D'ENTRETIEN MENAGER](2026-12-25_43-2026_435468.md) | Commune rurale de LAQSIR | EL-HAJEB |
+| 25/12/2026 17:00 | 47/2026 | [ACHAT DE BACS A ORDURES METALLIQUES .](2026-12-25_47-2026_435779.md) | Commune rurale de LAQSIR | EL-HAJEB |
+| 25/12/2026 17:00 | 38/2026 | [Achat de produits d4entretien ménager](2026-12-25_38-2026_435708.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 17:15 | 23/2026 | [Achat de produits de nettoyages au profit de la commune Dar chaffai](2026-12-25_23-2026_435921.md) | Commune rurale de DAR CHAFFAI | SETTAT |
 | 26/12/2026 13:30 | 31/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-26_31-FNC-2026_436177.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |

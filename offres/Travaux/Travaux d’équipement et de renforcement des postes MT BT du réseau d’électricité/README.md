@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 16:00 | 80/2026/TDL | [TRAVAUX DE DEPLACEMENT ET AUGMENTATION DE PUISSANCE D'UN H61 EXISTANT AUX DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA ](2026-12-25_80-2026-TDL_435096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 25/12/2026 16:00 | 49/2026 | [Fourniture et pose des cellules électrique bloc étanche ainsi que l'entretien et la réparation du poste de transformatio](2026-12-25_49-2026_435796.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
 
 ## Clôturés (21)
 

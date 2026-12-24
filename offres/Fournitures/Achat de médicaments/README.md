@@ -2,15 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 10:00 | HER/45/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-45-2026_435084.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 10:10 | HER/46/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-46-2026_435104.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 12:00 | 36/EXP/2026 | [Achat de matières et fourniture d'hygiène et de santé au profit des établissements scolaires ( Primaire et collège ) rel](2026-12-25_36-EXP-2026_405835.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
+| 25/12/2026 16:30 | 45/2026 | [Achat de médicaments](2026-12-25_45-2026_429065.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 26/12/2026 14:00 | 15/2026 | [ACHAT DE MEDICAMENTS](2026-12-26_15-2026_436271.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES LA PRESERVATION DE L'HYGIENE OUEZZANE | MAROC, OUEZZANE |
 | 26/12/2026 14:00 | 67/2026 | [Fourniture de médicaments et de consommables médicaux au profit du centre médical de la Cité Universitaire de Taza](2026-12-26_67-2026_436189.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 28/12/2026 09:30 | 15/2026 | [Achat de Médicament du District Sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_15-2026_436568.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 28/12/2026 10:00 | R1/BCHSR/66/2026 | [Achat de médicament.](2026-12-28_R1-BCHSR-66-2026_435782.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 28/12/2026 12:00 | 119/2026 | [Achat de médicaments pour la Cité Universitaire d’Agadir.](2026-12-28_119-2026_436305.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | BCHPAS/41/2026 | [ACHAT DE MEDICAMENTS](2026-12-28_BCHPAS-41-2026_436273.md) | HOPITAL ARRAZI - SALE | SALE |
 | 28/12/2026 12:00 | BCHPAS/40/2026 | [ACHAT DE MEDICAMENTS](2026-12-28_BCHPAS-40-2026_436269.md) | HOPITAL ARRAZI - SALE | SALE |

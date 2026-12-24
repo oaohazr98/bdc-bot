@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 12:00 | 14/2026 | [Entretien et réparation des engins et véhicules de la commune](2026-12-25_14-2026_435407.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 25/12/2026 12:10 | 35/2026 | [ACHAT DES PNEU POUR LE BESOIN DES VEHICULES DE LA COMMUNE TIQQI](2026-12-25_35-2026_435527.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
+| 25/12/2026 15:00 | 31/2026 | [Achat des pneus pour véhicule de service, marque Hyundai Tucson modèle : 2022 numéro châssis TMAJB81AGNJ142421 Immatricu](2026-12-25_31-2026_435735.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 28/12/2026 10:00 | 53/2026/BC/ORTAF | [ACHAT DE PIECES DE RECHANGE ET DE PNEUMATIQUE (2ème partie).](2026-12-28_53-2026-BC-ORTAF_435906.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 
 ## Clôturés (45)

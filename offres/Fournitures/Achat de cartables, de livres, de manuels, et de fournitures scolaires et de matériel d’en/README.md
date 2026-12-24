@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,15 +13,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 21BI/2026/FSO | [Achat de matériel d'enseignement pour la Faculté des Sciences d’Oujda](2026-12-25_21BI-2026-FSO_435279.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 56/2026 | [Achat de la plateforme de maintenance digitalisée pour Génie Industriel au profit de l’École Nationale Supérieure d’Arts](2026-12-25_56-2026_435038.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 12:00 | 55/2026 | [Achat de matériel scientifique pour Génie Electrique au profit de l’École Nationale Supérieure d’Arts et Métiers de Casa](2026-12-25_55-2026_435030.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
+| 25/12/2026 12:00 | 17/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour la filière « AIDE EDUCATEUR EN PRESCOLAIRE » au profit du C](2026-12-25_17-2026-CFPLKEK_435443.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
+| 25/12/2026 12:00 | 02FBPLLOUDAYA/BF/2026 | [Achat de fourniture de bureau pour le centre de formation au sein de la PL Loudaya relevant du Complexe de Formation Pro](2026-12-25_02FBPLLOUDAYA-BF-2026_435161.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 25/12/2026 14:00 | 06/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-25_06-12-INV-2026_435591.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 25/12/2026 14:00 | Consultation161-2026ENSAM | [Achat de matériel d'enseignement pour département AEEE au profit de L’ENSAM de Meknès](2026-12-25_Consultation161-2026ENSAM_435348.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 25/12/2026 15:00 | 23/cz/2026 | [Achat des livres pour la cérémonie d'excellence au profit de la commune zrarda](2026-12-25_23-cz-2026_435617.md) | COMMUNE RURALE DE ZRARDA | TAZA |
 | 25/12/2026 16:00 | 61/26 | [Achat de matériels d'enseignements](2026-12-25_61-26_434769.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 25/12/2026 16:00 | 13-2026 | [Achat de la matière d’œuvre et petit outillage et didactique pour la filière du Programme d'Innovation Entrepreneuriale ](2026-12-25_13-2026_435178.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE ET CONFECTION A MARRAKECH | MARRAKECH |
 | 26/12/2026 14:00 | 31/ENSSUP/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_31-ENSSUP-2026_435997.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 26/12/2026 17:15 | 61/2026 | [1.Acquisition de deux imprimantes pour le compte des établissements scolaires relevant de la direction provinciale de Be](2026-12-26_61-2026_436523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 23:00 | 12/2026/PLSAFI | [Achat de la matière d'œuvre et petit outillage et didactique "Fournitures Scolaires et matériel d'enseignement" pour la ](2026-12-26_12-2026-PLSAFI_436212.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 28/12/2026 09:00 | 03-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-28_03-26-BI-PRD_436368.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
+| 28/12/2026 09:00 | 11/2026 | [Achat de la matière d’œuvre et du petit outillage (FOURNITURES SCOLAIRES, DE BUREAU ET ACTIVITES CREATIVES )destinés à l](2026-12-28_11-2026_435641.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 28/12/2026 10:00 | 40/E/2026 | [Achat Des Brosses pour tableau blanc magnétiques Destinés Aux Établissements D’enseignement Primaire, secondaire Collégi](2026-12-28_40-E-2026_436151.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 28/12/2026 11:00 | 29/LYBT/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement](2026-12-28_29-LYBT-2026_436541.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
 | 28/12/2026 11:30 | 48/FMD/2026 | [Achat de matériel d'enseignement et du matériel scientifique de la Faculté de Médecine Dentaire de Rabat](2026-12-28_48-FMD-2026_436100.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 28/12/2026 12:00 | 122/FSTE-2026 | [Achat de matériel d'enseignement destiné au Département de Géosciences de la FST Errachidia](2026-12-28_122-FSTE-2026_436308.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 12:00 | 4/12/INV/2026 | [Achat de paillasses pour le compte de la Présidence de l’Université Ibn Zohr, dans le cadre du projet de l’Unité Régiona](2026-12-28_4-12-INV-2026_435624.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 
 ## Clôturés (140)
 

@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | 50/2026 | [Entretien et recharge des extincteurs.](2026-12-25_50-2026_435440.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 25/12/2026 17:00 | 35/FLAM/2026 | [Entretien et recharge d'extincteurs au profit de la Faculté de Langue Arabe Marrakech](2026-12-25_35-FLAM-2026_435895.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 25/12/2026 23:00 | 06/2026/ERMO/CFPSAFI | [Entretien, Vérification et Recharge des Extincteurs des EFP relevant du CFP Safi au titre de l'exercice 2026.](2026-12-25_06-2026-ERMO-CFPSAFI_434542.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 14:00 | 87-2026-BF | [Prestation de recharges des extincteurs au profit de la Faculté des Sciences et Techniques d’Al Hoceima.](2026-12-26_87-2026-BF_436276.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |

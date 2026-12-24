@@ -2,13 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 09:00 | 366FSTM/2026 | [Achat de papeteries](2026-12-25_366FSTM-2026_435135.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 13:00 | 97/2026 | [Achat des imprimés pour la Polyclinique ADDAMAN Oujda](2026-12-25_97-2026_435170.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 13:00 | 107/FSTM/2026 | [Achat de papeterie pour la Faculté des Sciences et Techniques de Marrakech](2026-12-25_107-FSTM-2026_435321.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 25/12/2026 14:00 | 024-2026-ct | [achat de papeterie et imprimés](2026-12-25_024-2026-ct_435465.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
+| 25/12/2026 15:00 | 20/2026 | [Achat des fournitures de bureau, produits d'impression, papetrie et imprimés.](2026-12-25_20-2026_435556.md) | Commune DAR JAMAA | AL HAOUZ |
 | 26/12/2026 12:00 | 065/2026 | [Achat de papeterie au profit de la formation et accompagnement des jeunes dans la création du contenu de la FLSH AC](2026-12-26_065-2026_436170.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 14:45 | 23/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-26_23-FSJPKS-2026_435980.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 26/12/2026 16:00 | 88-2026-BF | [Prestation d’achat de papeterie pour le corps pédagogique.](2026-12-26_88-2026-BF_436442.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |

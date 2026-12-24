@@ -2,9 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (2)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 18:00 | 45/2026 | [ACHAT DE PRODUIT DÉSINFECTANT](2026-12-25_45-2026_435489.md) | Commune rurale de LAQSIR | EL-HAJEB |
+| 27/12/2026 10:00 | 26/2026 | ❌ [ACHAT DE CONDUITE D’EAU](2026-12-27_26-2026_418208.md) | Commune IROHALEN | CHICHAOUA |
 
 ## Clôturés (4)
 

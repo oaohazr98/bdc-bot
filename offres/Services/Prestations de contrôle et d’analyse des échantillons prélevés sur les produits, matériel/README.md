@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 09:00 | 495/ENA/2026 | [Prestation de séquençage du génome complet d’échantillons bactériens au profit de l’ENA de Meknès (Projet OPTIMUS).](2026-12-28_495-ENA-2026_435028.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 
 ## Clôturés (24)
 

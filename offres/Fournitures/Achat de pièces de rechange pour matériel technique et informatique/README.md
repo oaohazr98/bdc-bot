@@ -2,14 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 02-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-25_02-26-BF-ERMO_435733.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 25/12/2026 15:50 | 260/2026 | [ACHAT DES TONERS POUR IMPRIMANTES POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_260-2026_435800.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 25/12/2026 16:00 | FSJESM/BF35/2026 | [Achat de fournitures d'informatique au profit des services de la Faculté des Sciences Juridiques, Économiques et Sociale](2026-12-25_FSJESM-BF35-2026_435644.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 17:30 | 60/2026/DR4/ONSSA | [Achat de pièces de rechange pour matériel technique et informatique](2026-12-25_60-2026-DR4-ONSSA_435226.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 26/12/2026 12:00 | BF07-2026 | [Acquisition de la matière d’œuvre et petit outillage informatique pour Le secteur Digitale et intelligence Artificielle ](2026-12-26_BF07-2026_436033.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEKNES | MEKNES |
 | 26/12/2026 15:00 | 143/2026 | [Achat de matériel informatique.](2026-12-26_143-2026_436317.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 26/12/2026 17:40 | 166/ESTS/2026 | [achat de pièces de rechange pour matériel technique et informatique](2026-12-26_166-ESTS-2026_436529.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 28/12/2026 10:00 | 26JZN0081 | [achat des pièces de rechanges pour la station de filtration.](2026-12-28_26JZN0081_436188.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 28/12/2026 10:00 | 82/2026/TDL | [Achat de fournitures informatique](2026-12-28_82-2026-TDL_435459.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 12:00 | 12/12/FNC/2026 | [Achat de Toner pour le compte de la Faculté de Médecine et de Pharmacie de Laayoune.](2026-12-28_12-12-FNC-2026_436362.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 28/12/2026 12:00 | 86/2026/SAD/GSTTTA | [L’Achat de ‘Fours Xerox’ pour le service de Radiologie](2026-12-28_86-2026-SAD-GSTTTA_435988.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
