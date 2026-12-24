@@ -155,19 +155,73 @@ def parse_list_page(html_text: str) -> list[Card]:
     return cards
 
 
-def list_all_cards(http: Http, max_pages: int = 100) -> list[Card]:
-    """Parcourt toutes les pages de la liste des avis d'achat en cours."""
+def list_slice(http: Http, page: int = 1, size: int = 50, **filters) -> tuple[list[Card], int]:
+    """Une page de la liste filtrée. Renvoie (avis, numéro de la dernière page)."""
+    params = {"page": page, "search_consultation_entreprise[pageSize]": size}
+    params.update({f"search_consultation_entreprise[{k}]": v for k, v in filters.items()})
+    r = http.get(LIST_URL, params=params)
+    time.sleep(0.15)
+    return parse_list_page(r.text), max([page, *map(int, re.findall(r"[?&;]page=(\d+)", r.text))])
+
+
+def crawl_pages(http: Http, by_id: dict[int, Card], size: int = 50, **filters) -> int:
+    """Toutes les pages d'une tranche. Renvoie le nombre de lignes affichées (doublons compris)."""
+    rows, page, last = 0, 1, 1
+    while page <= min(last, 200):
+        cards, last_seen = list_slice(http, page, size, **filters)
+        last = max(last, last_seen) if cards else page
+        rows += len(cards)
+        by_id.update((c.id, c) for c in cards)
+        page += 1
+    return rows
+
+
+def list_all_cards(http: Http) -> list[Card]:
+    """Tous les avis encore ouverts.
+
+    Le portail change l'ordre d'une page à l'autre : en suivant simplement les pages, des avis
+    reviennent deux fois et d'autres n'apparaissent jamais (environ 1 sur 6). On découpe donc
+    la liste en tranches qui tiennent sur une seule page : date limite, puis catégorie, puis
+    date de mise en ligne.
+    """
     by_id: dict[int, Card] = {}
-    for page in range(1, max_pages + 1):
-        r = http.get(LIST_URL, params={"page": page, "search_consultation_entreprise[pageSize]": 50})
-        cards = parse_list_page(r.text)
-        new = [c for c in cards if c.id not in by_id]
-        for c in new:
-            by_id[c.id] = c
-        log(f"  page {page}: {len(cards)} avis")
-        if not new or f"page={page + 1}" not in r.text:
-            break
-        time.sleep(0.7)
+    rows = crawl_pages(http, by_id)  # passage simple : filet de sécurité si les filtres changent
+    log(f"  passage simple : {len(by_id)} avis différents sur {rows} lignes")
+
+    today = datetime.now(MAROC_TZ).date()
+    day = lambda n: (today + timedelta(days=n)).isoformat()
+    # à partir de demain : la liste filtrée d'aujourd'hui contient surtout des avis déjà clôturés
+    by_limit = [{"dateLimiteStart": day(n), "dateLimiteEnd": day(n)} for n in range(1, 30)] + [{"dateLimiteStart": day(30)}]
+    by_cat = [{"categorie": c} for c in ("1", "2", "3")]
+    by_pub = [{"dateMiseEnLigneEnd": day(-7)}, {"dateMiseEnLigneStart": day(-6), "dateMiseEnLigneEnd": day(-4)}]
+    by_pub += [{"dateMiseEnLigneStart": day(-n), "dateMiseEnLigneEnd": day(-n)} for n in range(3, -1, -1)]
+
+    def walk(filters: dict, levels: list[list[dict]]):
+        cards, last = list_slice(http, **filters)
+        by_id.update((c.id, c) for c in cards)
+        if last <= 1:
+            return  # une seule page : tranche complète
+        if levels:
+            for f in levels[0]:
+                walk({**filters, **f}, levels[1:])
+            return
+        found: dict[int, Card] = {}
+        for size in (50, 30, 20, 10):  # changer la taille des pages déplace les doublons
+            n = crawl_pages(http, found, size, **filters)
+            if len(found) >= n:
+                break
+        else:
+            log(f"  tranche peut-être incomplète : {len(found)}/{n} {filters}")
+        by_id.update(found)
+
+    try:
+        for f in by_limit:
+            if len(by_id) >= rows:
+                break  # autant d'avis que de lignes : rien ne manque
+            walk(f, [by_cat, by_pub])
+    except RuntimeError as e:  # le portail a coupé : on garde ce qu'on a, la suite au prochain passage
+        log(f"  découpage interrompu : {e}")
+    log(f"  avec le découpage par dates : {len(by_id)} avis différents")
     return sorted(by_id.values(), key=lambda c: c.id)
 
 
@@ -596,10 +650,14 @@ def main():
         log("Premier lancement : seuls les avis publiés depuis "
             f"{cfg['heures_premier_lancement']} h seront envoyés")
     else:
-        prev = state.get("debut_derniere_execution")
-        prev_dt = datetime.fromisoformat(prev) if prev else started - timedelta(hours=24)
-        # marge de 48 h : un avis peut apparaître dans la liste après sa date de mise en ligne
-        cutoff = prev_dt - timedelta(hours=48)
+        cutoff = None  # un avis jamais vu et encore ouvert est toujours traité, même publié il y a longtemps
+        if not state.get("rattrapage_liste"):
+            # Une seule fois : reprendre les avis ouverts marqués « vus » sans avoir jamais été rangés
+            lost = {c.id for c in cards if str(c.id) not in db}
+            before = len(state["seen"])
+            state["seen"] = [i for i in state["seen"] if i not in lost]
+            log(f"Rattrapage : {before - len(state['seen'])} avis à reprendre")
+            state["rattrapage_liste"] = True
     state.setdefault("a_envoyer", [])  # avis rangés mais pas encore dans un rapport Telegram
     seen = set(state["seen"])
     new_cards = sorted((c for c in cards if c.id not in seen), key=lambda c: -c.id)
@@ -617,9 +675,9 @@ def main():
         bid = c.id
         try:
             d = fetch_detail(http, bid)
-            dt = parse_dt(d.mise_en_ligne)
-            if dt and dt < cutoff:
-                # publié avant : il avait juste échappé à la liste la dernière fois
+            dt, dl = parse_dt(d.mise_en_ligne), parse_dt(d.date_limite)
+            if (dl and dl < started) or (cutoff and dt and dt < cutoff):
+                # déjà clôturé, ou publié avant le premier lancement
                 stats["ancien"] += 1
             else:
                 res = process(http, sender, d, cfg)
