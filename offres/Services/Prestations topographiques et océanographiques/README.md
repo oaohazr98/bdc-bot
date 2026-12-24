@@ -2,22 +2,30 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 43/2026/CBD | [Étude technique relative à l’installation des candélabres et du réseau de câblage électrique pour l’éclairage public au ](2026-12-23_43-2026-CBD_434329.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
-| 23/12/2026 15:30 | 31/2026 | [Élaboration d’un levé topographique et un plan parcellaire d’assiette foncière qui abrite une STEP à la commune de ‎Kaf ](2026-12-23_31-2026_434400.md) | Commune rurale de KAF EL GHAR | TAZA |
-| 24/12/2026 12:00 | 47/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE À LA COMMUNE D’ERRACHIDIA](2026-12-24_47-2026_434392.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
-| 24/12/2026 12:00 | 15/2026/BC | [ETUDE topographique et technique des terrains non batis au niveau du territoire de la commune Had Soualem](2026-12-24_15-2026-BC_434694.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
-| 24/12/2026 13:00 | 49/CA/2026 | [Etude topographique détaillé et précise sur une longueur d’environ 29 km correspondant à l’emprise des pistes à la commu](2026-12-24_49-CA-2026_434815.md) | Commune rurale de AMERZGANE | OUARZAZATE |
 | 25/12/2026 10:00 | 38.2026 | [Etude Topographique Relative Au Projet D’arrêté D’alignement Emportant Accessibilité Concernant La Rocade Sud Du Rondpoi](2026-12-25_38-2026_434842.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
 | 25/12/2026 10:00 | 15/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-25_15-2026_435264.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 25/12/2026 16:30 | 17/CPA/2026 | [Etudes et prestation topographique relative à la démolition et la reconstruction du siège de l’annexe de la province d’A](2026-12-25_17-CPA-2026_435852.md) | Province de AOUSSERD | AOUSSERD |
+| 26/12/2026 15:25 | 5/12/INV/2026 | [Réalisation d’une étude topographique dans le cadre du projet de construction de la Faculté de Médecine Dentaire et de L](2026-12-26_5-12-INV-2026_436131.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
+| 26/12/2026 16:00 | 58/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du lycée Collégial Ouled Zidane et École ](2026-12-26_58-2026_436447.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 26/12/2026 16:15 | 60/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du École Primaire Lekhlaif - Satellite Ou](2026-12-26_60-2026_436475.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 26/12/2026 16:15 | 59/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du Satellite Boufekran et Satellite Echra](2026-12-26_59-2026_436464.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 27/12/2026 10:00 | 38/2026 | [Etude topographique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux)](2026-12-27_38-2026_436301.md) | Commune rurale de OULAD AISSA | EL JADIDA |
+| 28/12/2026 11:00 | 35/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-28_35-2026_436103.md) | Commune SOUIHLA | MAROC, MARRAKECH |
+| 28/12/2026 12:00 | 42/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-28_42-2026-AUBM_436267.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHOURIBGA |
 
-## Clôturés (64)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 13:00 | 49/CA/2026 | [Etude topographique détaillé et précise sur une longueur d’environ 29 km correspondant à l’emprise des pistes à la commu](2026-12-24_49-CA-2026_434815.md) | Commune rurale de AMERZGANE | OUARZAZATE |
+| 24/12/2026 12:00 | 47/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE À LA COMMUNE D’ERRACHIDIA](2026-12-24_47-2026_434392.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
+| 24/12/2026 12:00 | 15/2026/BC | [ETUDE topographique et technique des terrains non batis au niveau du territoire de la commune Had Soualem](2026-12-24_15-2026-BC_434694.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |
+| 23/12/2026 15:30 | 31/2026 | [Élaboration d’un levé topographique et un plan parcellaire d’assiette foncière qui abrite une STEP à la commune de ‎Kaf ](2026-12-23_31-2026_434400.md) | Commune rurale de KAF EL GHAR | TAZA |
+| 23/12/2026 15:00 | 43/2026/CBD | [Étude technique relative à l’installation des candélabres et du réseau de câblage électrique pour l’éclairage public au ](2026-12-23_43-2026-CBD_434329.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
 | 23/12/2026 14:00 | 64/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DE DEUX (02) BLOCS SANITAIRES AU SEIN DES ECOLES PRIMAIRES RELEVANT DE](2026-12-23_64-2026_434234.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 23/12/2026 13:30 | 63/2026 | [ETUDES TOPOGRAPHIQUES DES TRAVAUX DE CONSTRUCTION DE DEUX (02) SALLES DE L’ENSEIGNEMENT PRESCOLAIRE AU SEIN DES ETABLISS](2026-12-23_63-2026_434206.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
 | 23/12/2026 13:00 | 16/2026 | [Réalisation des prestations topographiques (Étude Technique) pour le contrôle des carrières situés dans la Commune Terri](2026-12-23_16-2026_433929.md) | Commune rurale de SADDINA | TETOUAN |

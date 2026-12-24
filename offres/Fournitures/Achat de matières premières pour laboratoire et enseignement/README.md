@@ -2,37 +2,45 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 170FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-23_170FCT-FSAC-2026_434344.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 23/12/2026 15:00 | 234/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-23_234-2026_434263.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 23/12/2026 18:00 | Consultation149-2026ENSAM | [Achat de matières premières pour département matériaux au profit de L'ENSAM de Meknès](2026-12-23_Consultation149-2026ENSAM_433323.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 24/12/2026 09:00 | 363FSTM/2026 | [Achat de matières premières](2026-12-24_363FSTM-2026_434454.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 24/12/2026 09:00 | 362FSTM/2026 | ❌ [Achat de matières premières](2026-12-24_362FSTM-2026_434445.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 24/12/2026 10:00 | 18/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El ](2026-12-24_18-12-PUCD-2026_434574.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 24/12/2026 11:00 | 91/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_91-FSR-2026_434331.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 24/12/2026 11:00 | 89/FSR/2026 | [Achat de matières premières dans le cadre du projet prima valonstones pour les besoins de la Faculté des Sciences 4 Aven](2026-12-24_89-FSR-2026_433506.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 24/12/2026 11:00 | 19/12/PUCD/2026 | [Achat de matière première au profit du laboratoire EBVRV/AP de la Faculté des Sciences d’El Jadida dans le cadre du proj](2026-12-24_19-12-PUCD-2026_434578.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 24/12/2026 12:00 | 21/12/fnc/2026 | [Achet de matière première et consommable pour le compte de L'ENSAA 2026](2026-12-24_21-12-fnc-2026_434666.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 24/12/2026 12:00 | 92/FSR/2026 | [Achat de matières premières dans le cadre du projet ACQM pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battou](2026-12-24_92-FSR-2026_434690.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 24/12/2026 13:30 | 93/FSR/2026 | [Achat de matières premières dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battout](2026-12-24_93-FSR-2026_434731.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 24/12/2026 14:00 | 04/12/BC/2026 | [Achat de matières premières pour laboratoire et enseignement.](2026-12-24_04-12-BC-2026_434973.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
-| 24/12/2026 14:00 | 05/12/FNC/2026 | [Achat de matières premières pour la filière SVT.](2026-12-24_05-12-FNC-2026_434948.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
-| 24/12/2026 15:00 | 139/2026 | [Acquisition de bobines](2026-12-24_139-2026_435051.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 24/12/2026 15:00 | 21/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-24_21-12-PUCD-2026_434798.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 24/12/2026 15:00 | 140/2026 | [Acquisition de poudres d'alliage](2026-12-24_140-2026_435068.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 09:00 | 356FSTM/2026 | [Achat de matières premières](2026-12-25_356FSTM-2026_432612.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 12:00 | 145/2026 | [Acquisition de filaments pour impression 3D](2026-12-25_145-2026_435444.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 14:30 | 47/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-25_47-2026_435411.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 25/12/2026 15:00 | 45/12/FNC/2026 | [Achat de matières premières pour la Faculté des Sciences El Jadida.](2026-12-25_45-12-FNC-2026_435257.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 16:00 | 14/12/FNC/2026 | [Recharge gaz propane et butane pour les besoins des laboratoires de département GBIE](2026-12-25_14-12-FNC-2026_435342.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
+| 25/12/2026 16:05 | 141/2026/FPL | [Achat de matières premières](2026-12-25_141-2026-FPL_435840.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 25/12/2026 17:00 | 143/2026/FPL | [Achat de matières premières](2026-12-25_143-2026-FPL_435892.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 26/12/2026 12:40 | 18/FNC/2026 | [Achat de matières premières pour département ST](2026-12-26_18-FNC-2026_436209.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 27/12/2026 20:00 | 18/12/HB/2026 | [Achat de matières premières - Projet de l'Académie Hassan II](2026-12-27_18-12-HB-2026_436076.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 09:00 | 382FSTM/2026 | [Achat de matières premières](2026-12-28_382FSTM-2026_436093.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 12:00 | 123/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-28_123-FSTE-2026_436329.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 15:00 | 85/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-28_85-FMPM-2026_436112.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 29/12/2026 11:00 | 32/LYBT/2026 | [Achat de matières premières](2026-12-29_32-LYBT-2026_436573.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 
-## Clôturés (56)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 15:00 | 139/2026 | [Acquisition de bobines](2026-12-24_139-2026_435051.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 15:00 | 21/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-24_21-12-PUCD-2026_434798.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 24/12/2026 15:00 | 140/2026 | [Acquisition de poudres d'alliage](2026-12-24_140-2026_435068.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 14:00 | 04/12/BC/2026 | [Achat de matières premières pour laboratoire et enseignement.](2026-12-24_04-12-BC-2026_434973.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
+| 24/12/2026 14:00 | 05/12/FNC/2026 | [Achat de matières premières pour la filière SVT.](2026-12-24_05-12-FNC-2026_434948.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 24/12/2026 13:30 | 93/FSR/2026 | [Achat de matières premières dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battout](2026-12-24_93-FSR-2026_434731.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 12:00 | 21/12/fnc/2026 | [Achet de matière première et consommable pour le compte de L'ENSAA 2026](2026-12-24_21-12-fnc-2026_434666.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 24/12/2026 12:00 | 92/FSR/2026 | [Achat de matières premières dans le cadre du projet ACQM pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battou](2026-12-24_92-FSR-2026_434690.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 11:00 | 91/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_91-FSR-2026_434331.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 11:00 | 89/FSR/2026 | [Achat de matières premières dans le cadre du projet prima valonstones pour les besoins de la Faculté des Sciences 4 Aven](2026-12-24_89-FSR-2026_433506.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 11:00 | 19/12/PUCD/2026 | [Achat de matière première au profit du laboratoire EBVRV/AP de la Faculté des Sciences d’El Jadida dans le cadre du proj](2026-12-24_19-12-PUCD-2026_434578.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 24/12/2026 10:00 | 18/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El ](2026-12-24_18-12-PUCD-2026_434574.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 24/12/2026 09:00 | 363FSTM/2026 | [Achat de matières premières](2026-12-24_363FSTM-2026_434454.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 24/12/2026 09:00 | 362FSTM/2026 | ❌ [Achat de matières premières](2026-12-24_362FSTM-2026_434445.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 23/12/2026 18:00 | Consultation149-2026ENSAM | [Achat de matières premières pour département matériaux au profit de L'ENSAM de Meknès](2026-12-23_Consultation149-2026ENSAM_433323.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 23/12/2026 15:00 | 170FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-23_170FCT-FSAC-2026_434344.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 23/12/2026 15:00 | 234/2026 | [ACHAT DE MATIERE PREMIERE](2026-12-23_234-2026_434263.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 23/12/2026 13:00 | 156/ESTS/2026 | [ACHAT DE MATIERES PREMIERES POUR LABORATOIRES ET ENSEIGNEMENT](2026-12-23_156-ESTS-2026_434097.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 12:30 | 11/1/FNC/2026 | [Achat de matières premières pour le laboratoire 2GBEI](2026-12-23_11-1-FNC-2026_434174.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 23/12/2026 11:00 | 120/PUCA/2026 | [Achat de matières premières pour la formation continue LPU Génie Civil à la Faculté des Sciences et Techniques de Marrak](2026-12-23_120-PUCA-2026_433056.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |

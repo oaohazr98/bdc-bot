@@ -2,29 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 29/EXP/2026 | [Achat de fournitures d’entretien et de désinfection au profit des établissements scolaires relevant de la Direction Prov](2026-12-23_29-EXP-2026_433964.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 15:00 | 34CUAR2026 | [Achat de produit d’hygiène (Eau de Javel) pour la cité universitaire Agdal](2026-12-23_34CUAR2026_434362.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
-| 23/12/2026 15:00 | 08/12/FNC/2026 | [ACHAT DE FOURNITURES ET DE PRODUITS D'ENTRETIEN ET DE NETTOYAGE](2026-12-23_08-12-FNC-2026_434169.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
-| 23/12/2026 19:00 | 15/FNC/2026 | [Achat de produits d'hygiènes et de désinfection](2026-12-23_15-FNC-2026_434589.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 24/12/2026 08:00 | 51/ONSSA/DR9/2026 | [Achat de produits d'hygiène et de désinfection pour le compte de la Direction Régionale de l’ONSSA, région de Béni Mella](2026-12-24_51-ONSSA-DR9-2026_434469.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION BNI MELLAL - KHENIFRA | BENI MELLAL |
-| 24/12/2026 08:00 | 19/BC/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-24_19-BC-2026_434599.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
-| 24/12/2026 12:00 | BC15-2026 | [ACHAT DE PRODUITS D’ENTRETIEN MENAGER.](2026-12-24_BC15-2026_434253.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
-| 24/12/2026 12:00 | HER/32/2026 | [ACHAT DE PRODUIT ANTISIPTIQUE](2026-12-24_HER-32-2026_434173.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 24/12/2026 12:00 | 22/2026/CR | [Achat de Produits Désinfectants](2026-12-24_22-2026-CR_434795.md) | Commune rurale de RGHIOUA | TAOUNATE |
-| 24/12/2026 12:00 | 05/12/FNC/2026 | [Achat de produits d’hygiène et de désinfection au profit de l’ENSIASD de Taroudant.](2026-12-24_05-12-FNC-2026_434743.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
-| 24/12/2026 12:00 | HER/34/2026 | [ACHAT DE PRODUITS D'ENTRETIEN](2026-12-24_HER-34-2026_434671.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 24/12/2026 13:00 | 16/2026 | [achat des produits d'entretien et de nettoyage](2026-12-24_16-2026_434890.md) | Commune rurale de SIDI BOULENOIR | OUJDA-ANGAD |
-| 24/12/2026 14:00 | 32/2026 | [Achat de détergent et produit de nettoyage](2026-12-24_32-2026_434714.md) | Commune rurale de OULAD SAID | SETTAT |
-| 24/12/2026 15:00 | 76/ONSSA/DRFM/2026 | [Achat de produit d'hygiène et de désinfection pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-24_76-ONSSA-DRFM-2026_434899.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
-| 24/12/2026 15:30 | 60/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-24_60-2026_435031.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 24/12/2026 16:00 | 51-2026 | [Achat de Produits de Désinfection](2026-12-24_51-2026_434911.md) | Commune TAGHJIJT | GUELMIM |
-| 24/12/2026 16:15 | OFP/DRFM/CFSOCIAL/N08/2026 | [Fournitures et produits d’entretien et de nettoyage ; fourniture /matière d’œuvre destinés à la formation au profit du C](2026-12-24_OFP-DRFM-CFSOCIAL-N08-2026_434579.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
-| 24/12/2026 18:20 | 52/EXP-FBS/2026 | [Achat des produits d'hygiène et de désinfection au profit du siège de la direction provinciale de fquih ben salah.](2026-12-24_52-EXP-FBS-2026_435278.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 25/12/2026 08:00 | 10/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage et didactique pour la formation au sein de l’ISTHT ESSAOUIRA relevant du ](2026-12-25_10-2026-BF-CFP_435275.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 11:00 | 06/2026/DRANEF-DOE | [Prestation d’achat de détergents et produits de nettoyage au profit de la Direction Régionale de l'Agence Nationale des ](2026-12-25_06-2026-DRANEF-DOE_434891.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DAKHLA OUED EDDAHAB | DAKHLA |
 | 25/12/2026 12:00 | 27/2026 | [Achat de produits d'entretien ménager](2026-12-25_27-2026_434628.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
@@ -32,12 +13,34 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 43/EXP/2026 | [Achat de produits d'hygiène et de désinfection pour les établissements scolaires](2026-12-25_43-EXP-2026_435488.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
 | 25/12/2026 12:00 | 16/12/FNC/2026 | [Achat de produits de nettoyage et d'hygiène destinés à l'entretien des locaux à usage de travaux pratiques (TP), pédagog](2026-12-25_16-12-FNC-2026_435377.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:00 | 98/2026 | [Achat de produits d’entretien](2026-12-25_98-2026_435174.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 17:15 | 23/2026 | [Achat de produits de nettoyages au profit de la commune Dar chaffai](2026-12-25_23-2026_435921.md) | Commune rurale de DAR CHAFFAI | SETTAT |
+| 26/12/2026 13:30 | 31/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-26_31-FNC-2026_436177.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (234)
+## Clôturés (253)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 18:20 | 52/EXP-FBS/2026 | [Achat des produits d'hygiène et de désinfection au profit du siège de la direction provinciale de fquih ben salah.](2026-12-24_52-EXP-FBS-2026_435278.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
+| 24/12/2026 16:15 | OFP/DRFM/CFSOCIAL/N08/2026 | [Fournitures et produits d’entretien et de nettoyage ; fourniture /matière d’œuvre destinés à la formation au profit du C](2026-12-24_OFP-DRFM-CFSOCIAL-N08-2026_434579.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
+| 24/12/2026 16:00 | 51-2026 | [Achat de Produits de Désinfection](2026-12-24_51-2026_434911.md) | Commune TAGHJIJT | GUELMIM |
+| 24/12/2026 15:30 | 60/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-24_60-2026_435031.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 24/12/2026 15:00 | 76/ONSSA/DRFM/2026 | [Achat de produit d'hygiène et de désinfection pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-24_76-ONSSA-DRFM-2026_434899.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 24/12/2026 14:00 | 32/2026 | [Achat de détergent et produit de nettoyage](2026-12-24_32-2026_434714.md) | Commune rurale de OULAD SAID | SETTAT |
+| 24/12/2026 13:00 | 16/2026 | [achat des produits d'entretien et de nettoyage](2026-12-24_16-2026_434890.md) | Commune rurale de SIDI BOULENOIR | OUJDA-ANGAD |
+| 24/12/2026 12:00 | BC15-2026 | [ACHAT DE PRODUITS D’ENTRETIEN MENAGER.](2026-12-24_BC15-2026_434253.md) | Arrondissement de MERS-SULTAN | CASABLANCA |
+| 24/12/2026 12:00 | HER/32/2026 | [ACHAT DE PRODUIT ANTISIPTIQUE](2026-12-24_HER-32-2026_434173.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 24/12/2026 12:00 | 22/2026/CR | [Achat de Produits Désinfectants](2026-12-24_22-2026-CR_434795.md) | Commune rurale de RGHIOUA | TAOUNATE |
+| 24/12/2026 12:00 | 05/12/FNC/2026 | [Achat de produits d’hygiène et de désinfection au profit de l’ENSIASD de Taroudant.](2026-12-24_05-12-FNC-2026_434743.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 24/12/2026 12:00 | HER/34/2026 | [ACHAT DE PRODUITS D'ENTRETIEN](2026-12-24_HER-34-2026_434671.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 24/12/2026 08:00 | 51/ONSSA/DR9/2026 | [Achat de produits d'hygiène et de désinfection pour le compte de la Direction Régionale de l’ONSSA, région de Béni Mella](2026-12-24_51-ONSSA-DR9-2026_434469.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION BNI MELLAL - KHENIFRA | BENI MELLAL |
+| 24/12/2026 08:00 | 19/BC/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-24_19-BC-2026_434599.md) | Commune rurale de LABOUIRAT | ASSA-ZAG |
+| 23/12/2026 19:00 | 15/FNC/2026 | [Achat de produits d'hygiènes et de désinfection](2026-12-23_15-FNC-2026_434589.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 23/12/2026 16:05 | 24/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-23_24-DR-LAAYOUNE-2026_433438.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
+| 23/12/2026 15:00 | 29/EXP/2026 | [Achat de fournitures d’entretien et de désinfection au profit des établissements scolaires relevant de la Direction Prov](2026-12-23_29-EXP-2026_433964.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 23/12/2026 15:00 | 34CUAR2026 | [Achat de produit d’hygiène (Eau de Javel) pour la cité universitaire Agdal](2026-12-23_34CUAR2026_434362.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
+| 23/12/2026 15:00 | 08/12/FNC/2026 | [ACHAT DE FOURNITURES ET DE PRODUITS D'ENTRETIEN ET DE NETTOYAGE](2026-12-23_08-12-FNC-2026_434169.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 14:00 | 96-BC-ENSA-2026 | [Achat de des produits de nettoyage pour l’ENSA de Berrechid](2026-12-23_96-BC-ENSA-2026_434150.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 23/12/2026 13:30 | 37/2026 | [ACHAT DE PRODUITS D'ENTRETIEN MENAGER](2026-12-23_37-2026_434259.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 23/12/2026 12:30 | 16/2026 | [ACHAT DES BAC ROULANT PLASTIQUES POUR LES BESOINS DE LA COMMUNE](2026-12-23_16-2026_433945.md) | Commune rurale de CHBIKA | TAN-TAN |
@@ -119,22 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 17/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-17_17-2026-DRANEF-GON_429922.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 17/12/2026 09:00 | 47/DRANEF.O/2026 | [Achat de détergents et produits de nettoyage pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_47-DRANEF-O-2026_429565.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
 | 17/12/2026 09:00 | 18/2026 | [Achat de produit d hygiène au profit des internes des Etablissements scolaires relevant de la direction provinciale de k](2026-12-17_18-2026_428481.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
-| 17/12/2026 09:00 | 25/LQIT/2026 | [Achat de produits d'hygiène et de désinfection du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-17_25-LQIT-2026_430801.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
-| 17/12/2026 09:00 | 33CT.SB/2026 | [Achat de produits d'entretien et nettoyage au profit de la CT Sidi Bourja pour 2026](2026-12-17_33CT-SB-2026_430707.md) | C.T. SIDI BORJA | TAROUDANNT |
-| 16/12/2026 16:00 | 11/2026 | [Achat de produits d'entretien Afférents à la Réalisation de Formation ASSASS ET L’ADMINISTRATION ASSOCIATIVE au Niveau d](2026-12-16_11-2026_430540.md) | Délégué Provincial de la Jeunesse et des Sports Guercif | GUERCIF |
-| 16/12/2026 15:50 | DREE/44/2026 | [Achat de fourniture de détergents et Nettoyage nécessaire pour le bon fonctionnement des services relevant de la directi](2026-12-16_DREE-44-2026_430526.md) | DIRECTEUR REGIONAL D'EQUIPEMENT GRAND CASA ET DIRECTEUR PROVINCIAL D'EQUIPEMENT DU GRAND CASA | CASABLANCA |
-| 16/12/2026 15:45 | 56/2026 | [Achat de matières et fournitures d’hygiène et de santé pour les lycées qualifiant relevant de la direction provinciale d](2026-12-16_56-2026_430544.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
-| 16/12/2026 15:30 | 16/CPA/2026 | [ACHAT DES PRODUITS D’ENTRETIEN MÉNAGER](2026-12-16_16-CPA-2026_430419.md) | Province de AOUSSERD | AOUSSERD |
-| 16/12/2026 15:10 | 110/2026 | [Achat de papier hygiénique](2026-12-16_110-2026_430443.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 15:00 | 22/2026 | [ACHAT DE PRODUITS DÉSINFECTANTS POUR LA COMMUNE MZOUDA.](2026-12-16_22-2026_430115.md) | Commune M'ZOUDA | CHICHAOUA |
-| 16/12/2026 15:00 | 22/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-16_22-2026_430395.md) | Commune de AGHBALOU | MIDELT |
-| 16/12/2026 14:45 | 55/2026 | [Achat de matières et fournitures d’hygiène et de santé pour les écoles primaires et les lycées collégiaux relevant de la](2026-12-16_55-2026_430372.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANTAN | TAN-TAN |
-| 16/12/2026 14:30 | 35/2026/DRANEF-DT | [Achat de détergents et produits de nettoyage au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêt](2026-12-16_35-2026-DRANEF-DT_430117.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
-| 16/12/2026 14:25 | 23BC2026/2 | [Fournitures et produits d'entretien et de nettoyage.](2026-12-16_23BC2026-2_430304.md) | Commune rurale de TILOUGGUITE | AZILAL |
-| 16/12/2026 14:00 | 10/BP/2026 | [ACHAT DE DETERGENTS ET PRODUITS DE NETTOYAGE AU PROFITE DU CONSEIL PREFECTORAL D’AGADIR IDA OUTANANE](2026-12-16_10-BP-2026_430248.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
-| 16/12/2026 14:00 | BC58/2026/DMSPSE. | [ACHAT DE PRODUIT DE NETTOYAGE](2026-12-16_BC58-2026-DMSPSE_430182.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ESSAOUIRA | ESSAOUIRA |
-| 16/12/2026 14:00 | 26/2026 | [achat de matériel de nettoyage et détergent](2026-12-16_26-2026_430098.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 16/12/2026 14:00 | AA50/2026 | [Achat de produits d’entretien pour la Direction régionale Fès Meknès](2026-12-16_AA50-2026_429934.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 16/12/2026 12:00 | 39-2026 | [Achat de produit d’entretien pour la Direction Provinciale de Ain Chock Hay Hassani Nouaceur](2026-12-16_39-2026_429639.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE D'ARRONDISSEMENT- AIN CHOCK HAY HASSANI NOICER | CASABLANCA |
-| 15/12/2026 23:15 | 52/2026 | [achat de produits d 'entretien et de nettoyage destinés à l 'entretien des bâtiments administratifs abritant les locaux ](2026-12-15_52-2026_429807.md) | 7003 - DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION FES | FES, SEFROU |
-| 15/12/2026 23:00 | 35CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage pour les filières du Secteur « TOURISME HOTELLERIE ET RESTAURATI](2026-12-15_35CFP-2026_427514.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |

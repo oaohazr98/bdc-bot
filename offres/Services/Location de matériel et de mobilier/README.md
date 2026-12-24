@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:40 | 42/2026 | [LOCATION DES MATERIELS DES FËTES AU PROFIT DU COMMUNE DE BERKANE.](2026-12-23_42-2026_434249.md) | Commune urbaine de BERKANE | BERKANE |
-| 24/12/2026 12:00 | 28/2026 | [location d'engins pour aménagement de pistes](2026-12-24_28-2026_434279.md) | Commune AGAFAY | MARRAKECH |
-| 24/12/2026 12:00 | 82/2026 | [Location de mobilier, matériel et équipements relative à l’organisation de la foire pour la Foire de l'Artisanat de Taro](2026-12-24_82-2026_434559.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 25/12/2026 12:00 | 110/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra.](2026-12-25_110-2026_434867.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 
-## Clôturés (15)
+## Clôturés (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 12:00 | 28/2026 | [location d'engins pour aménagement de pistes](2026-12-24_28-2026_434279.md) | Commune AGAFAY | MARRAKECH |
+| 24/12/2026 12:00 | 82/2026 | [Location de mobilier, matériel et équipements relative à l’organisation de la foire pour la Foire de l'Artisanat de Taro](2026-12-24_82-2026_434559.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
+| 23/12/2026 15:40 | 42/2026 | [LOCATION DES MATERIELS DES FËTES AU PROFIT DU COMMUNE DE BERKANE.](2026-12-23_42-2026_434249.md) | Commune urbaine de BERKANE | BERKANE |
 | 23/12/2026 11:00 | 38/2026 | [location de matériels des fêtes à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commu](2026-12-23_38-2026_432661.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 11:00 | 41/2026 | [location de matériels des fêtes à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commu](2026-12-23_41-2026_432898.md) | COMMUNE MAJJATE | MEKNES |
 | 21/12/2026 10:00 | 107/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra](2026-12-21_107-2026_432100.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, RABAT |

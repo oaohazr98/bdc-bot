@@ -2,22 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 35CUAR2026 | [Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de l’Agdal Rabat.](2026-12-23_35CUAR2026_434382.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
-| 23/12/2026 16:00 | 22/BI/2026/STT | [Achat de gaz et de bouteilles de gaz au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_22-BI-2026-STT_425812.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
-| 24/12/2026 12:00 | 58/2026 | [Achat de fourniture de combustibles pour Internat IFMSAS Oujda.](2026-12-24_58-2026_434450.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | AA62/2026 | [Achat de bois de chauffage](2026-12-24_AA62-2026_434689.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
-| 24/12/2026 15:00 | 53/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE» AU PROFIT DE L'INTERNAT L'ISMTRL TAOURIRT](2026-12-24_53-2026_435089.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 25/12/2026 11:00 | CFPKhenifra-35/2026 | [Recharge de bouteilles de gaz propane de 34 kg pour l’internat de l’ISTA 2 KHENIFRA du Complexe de Formation Professionn](2026-12-25_CFPKhenifra-35-2026_433923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 | 25/12/2026 23:00 | 08/2026/CFPSafi | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_08-2026-CFPSafi_435551.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
+| 25/12/2026 23:00 | 09/2026/CFPSAFI | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_09-2026-CFPSAFI_435936.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
+| 26/12/2026 16:00 | 79/2026 | [l’Achat de Combustible (Gasoil) pour les groupes électrogènes au profit des établissements sanitaires relevant du Distri](2026-12-26_79-2026_436284.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/03/2026 | [Achat de la matière d’œuvre et petits outillage pour la filière de Construction métallique des établissements du complex](2026-12-27_OFPPT-DRBK-CFPSSFBS-03-2026_436289.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
 
-## Clôturés (36)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 15:00 | 53/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE» AU PROFIT DE L'INTERNAT L'ISMTRL TAOURIRT](2026-12-24_53-2026_435089.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 24/12/2026 12:00 | 58/2026 | [Achat de fourniture de combustibles pour Internat IFMSAS Oujda.](2026-12-24_58-2026_434450.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | AA62/2026 | [Achat de bois de chauffage](2026-12-24_AA62-2026_434689.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |
+| 23/12/2026 16:00 | 22/BI/2026/STT | [Achat de gaz et de bouteilles de gaz au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_22-BI-2026-STT_425812.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
+| 23/12/2026 15:00 | 35CUAR2026 | [Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de l’Agdal Rabat.](2026-12-23_35CUAR2026_434382.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 23/12/2026 14:00 | 94/2026/DPTAOU | [Achat des bois de chauffage, au profit des différents établissements scolaires relevant de la Direction Provinciale de l](2026-12-23_94-2026-DPTAOU_434043.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 | 22/12/2026 12:00 | 119/2026/CHM6M | [Achat de fournitures de gaz propane pour les besoins du Centre de Recherche Clinique relevant du Centre Hospitalo-Univer](2026-12-22_119-2026-CHM6M_432305.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 21/12/2026 10:00 | 52/2026 | [Achat de combustible gasoil pour les chaudières de la cité universitaire SAISS 1-FES.](2026-12-21_52-2026_432977.md) | CITE UNIVERSITAIRE SAISS I FES | FES |

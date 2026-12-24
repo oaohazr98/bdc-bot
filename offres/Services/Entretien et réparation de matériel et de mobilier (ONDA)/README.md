@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:00 | DP_076/RBA/2026 | [Entretien, réparation et mise en service des barrières levantes automatiques de l’Aéroport Rabat-Salé. N.B : Une visite ](2026-12-28_DP_076-RBA-2026_436004.md) | ONDA - AEROPORT RABAT SALE | SALE |
 
 ## Clôturés (1)
 

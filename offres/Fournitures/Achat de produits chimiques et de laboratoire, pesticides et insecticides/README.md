@@ -2,29 +2,33 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 16:30 | 45/2026 | [Achat de produits insecticides.](2026-12-23_45-2026_434248.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
-| 23/12/2026 16:30 | 23/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-23_23-FONC-2026-ENSC_434489.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
-| 23/12/2026 21:00 | 49/2026/CUM | [Achat de fournitures d’entretien et de désinfection](2026-12-23_49-2026-CUM_434611.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
-| 24/12/2026 09:00 | 39/2026 | [achat de produits raticide](2026-12-24_39-2026_434447.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 24/12/2026 10:00 | 61/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-24_61-2026_434251.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 24/12/2026 15:00 | 49/2026/AREP-CS | [ACHAT DE FOURNITURES POUR TRAITEMENT RATICIDE ET INSECTIDE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PRE](2026-12-24_49-2026-AREP-CS_434505.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
-| 24/12/2026 20:00 | BC068-FSTS-2026 | [Achat de réactifs chimiques et de solvants pour le laboratoire LAVET de la Faculté des Sciences et Techniques de Settat.](2026-12-24_BC068-FSTS-2026_435041.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
-| 24/12/2026 21:00 | 20/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-24_20-FNC-2026-FSAO_434481.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 24/12/2026 21:00 | BC069-FSTS-2026 | [Achat de réactifs, de solvants et de milieux de culture pour le département de biologie de la Faculté des Sciences et Te](2026-12-24_BC069-FSTS-2026_435046.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 09:00 | 15/2026 | [Achats des pesticides et insecticides](2026-12-25_15-2026_435255.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
 | 25/12/2026 10:00 | 54/2026 | [ACHAT DE PRODUITS DESINFECTANT](2026-12-25_54-2026_435329.md) | Commune BNI OUAL | SIDI KACEM |
 | 25/12/2026 12:00 | 0035-2026 | [Achat de produits chimiques, au profit de la direction régionale de l’Office National de Sécurité Sanitaire des Produits](2026-12-25_0035-2026_435033.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 25/12/2026 16:00 | BC070-FSTS-2026 | [Achat de réactifs, de solvants, de milieux de culture et de consommables pour le laboratoire AS de la Faculté des Scienc](2026-12-25_BC070-FSTS-2026_435055.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 16:00 | BC071-FSTS-2026 | [Achat de produits chimiques, de réactifs, de solvants et de colorants pour le laboratoire CAE de la Faculté des Sciences](2026-12-25_BC071-FSTS-2026_435060.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 26/12/2026 17:00 | 025/2026 | [Achat de produits chimiques, matières premières pour la Faculté des Sciences Appliquées de Safi](2026-12-26_025-2026_436024.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 09:00 | 96/2026 | [achat de produit chimique pour département SVT DE l'ENSM](2026-12-28_96-2026_436369.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 28/12/2026 12:00 | 118/2026 | [Achat de produits chimiques de traitement à base de matière active phosphure de zinc pour le besoin de la Direction Régi](2026-12-28_118-2026_436025.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA, SETTAT |
+| 28/12/2026 12:30 | 109/12/FNC/2026 | [Achat de produits chimiques](2026-12-28_109-12-FNC-2026_436555.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
-## Clôturés (100)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 21:00 | 20/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-24_20-FNC-2026-FSAO_434481.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 24/12/2026 21:00 | BC069-FSTS-2026 | [Achat de réactifs, de solvants et de milieux de culture pour le département de biologie de la Faculté des Sciences et Te](2026-12-24_BC069-FSTS-2026_435046.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 24/12/2026 20:00 | BC068-FSTS-2026 | [Achat de réactifs chimiques et de solvants pour le laboratoire LAVET de la Faculté des Sciences et Techniques de Settat.](2026-12-24_BC068-FSTS-2026_435041.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 24/12/2026 15:00 | 49/2026/AREP-CS | [ACHAT DE FOURNITURES POUR TRAITEMENT RATICIDE ET INSECTIDE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PRE](2026-12-24_49-2026-AREP-CS_434505.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 24/12/2026 10:00 | 61/2026 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides pour cite universitaire sais 1 Fès.](2026-12-24_61-2026_434251.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
+| 24/12/2026 09:00 | 39/2026 | [achat de produits raticide](2026-12-24_39-2026_434447.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 23/12/2026 21:00 | 49/2026/CUM | [Achat de fournitures d’entretien et de désinfection](2026-12-23_49-2026-CUM_434611.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
+| 23/12/2026 16:30 | 45/2026 | [Achat de produits insecticides.](2026-12-23_45-2026_434248.md) | Commune urbaine de SKHIRATE | MAROC, SKHIRATE-TEMARA |
+| 23/12/2026 16:30 | 23/FONC/2026/ENSC | [Achat de produits chimiques](2026-12-23_23-FONC-2026-ENSC_434489.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
 | 23/12/2026 12:00 | 05/2026 | [Achat de produits chimiques pour le service d’hygiène de milieu relevant du district sanitaire de Sidi Bennour.](2026-12-23_05-2026_434089.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:00 | 24/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-23_24-2026_434088.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
 | 23/12/2026 12:00 | 77/2026 | [ACHAT DES PRODUITS CHIMIQUES POUR L'AUTOMATE D'HEMATOLOGIE CELLTAC G INSTALLE A HR MOULAY ALI CHERIF](2026-12-23_77-2026_434017.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
@@ -116,12 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:30 | 29/2026 | [achat de produit raticides](2026-12-12_29-2026_425299.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 12/12/2026 12:00 | 81/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-12_81-2026_426763.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 12/12/2026 12:00 | 03/PR/IS/2026 | [Achat de fournitures et produit de laboratoire pour le compte de l’Institut Scientifique, UM5, Avenue Ibn Battouta, Raba](2026-12-12_03-PR-IS-2026_426971.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |
-| 12/12/2026 12:00 | 55/WRLSH/PT/CPT/BC/2026 | [Achat de pesticide et insecticide au profit de conseil provincial de Tarfaya](2026-12-12_55-WRLSH-PT-CPT-BC-2026_426876.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 11/12/2026 18:30 | 88/DMSPSG/2026 | [ACHAT DE PRODUIT CHIMIQUES DE LABORATOIRE D’HYGIENE DU MILIEU RELEVANT DE LA DELEGATION PROVINCIALE DE LA SANTE ET DE LA](2026-12-11_88-DMSPSG-2026_426621.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
-| 11/12/2026 16:30 | 15/2026 | [ACHAT DE PRODUITS CHIMIQUES AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-11_15-2026_426498.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
-| 11/12/2026 16:00 | 65/2026/INH | [Achat de produits de Laboratoire](2026-12-11_65-2026-INH_425737.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
-| 11/12/2026 14:30 | 72/2026 | [Achat de produits des insecticides pour désinfecter les espaces- environnement relevant de la Province d Assa Zag](2026-12-11_72-2026_426188.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-| 11/12/2026 13:00 | 229/26 | [ACHAT DE DETERGENT PRE-DESINFECTANT POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_229-26_425872.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 11/12/2026 13:00 | 227/26 | [FOURNITURE DE GEL HYDROALCOOLIQUE DESINFECTANT POUR LA PHARMACIE DU CHP DE JERADA](2026-12-11_227-26_425658.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 11/12/2026 12:05 | 22/2026 | [Achat de Pecticides et Insecticides](2026-12-11_22-2026_425817.md) | Commune urbaine de ZAG | ASSA-ZAG |
-| 11/12/2026 12:00 | 13/2026/GOLF/ANNULATION | ❌ [Décision d'annulation de consultation de l' avis d'achat sur bon de commande N 13/2026/GOLF ayant pour objet : Achat de ](2026-12-11_13-2026-GOLF-ANNULATION_425633.md) | ROYAL GOLF DAR ES SALAM | RABAT |

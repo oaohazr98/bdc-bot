@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 10:00 | 135/ENSEM/2026 | [Achat et installation de câbles d'alimentation électriques pour la nouvelle résidence des étudiants (une caution bancair](2026-12-25_135-ENSEM-2026_434273.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
+
+## Clôturés (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 24/12/2026 09:00 | 1/2027 | [Achat et fourniture de matériels électriques pour l'entretien du réseau d'éclairage CT MALLALIENNE](2026-12-24_1-2027_434620.md) | Commune rurale de MALLALIENNE | TETOUAN |
-| 25/12/2026 10:00 | 135/ENSEM/2026 | [Achat et installation de câbles d'alimentation électriques pour la nouvelle résidence des étudiants (une caution bancair](2026-12-25_135-ENSEM-2026_434273.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
-
-## Clôturés (8)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 21/12/2026 12:00 | 12/2026 | [Achats de petit outillage et petit équipement.](2026-12-21_12-2026_433627.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
 | 21/12/2026 10:00 | 19/2026 | [ACHAT DE FOURNITURE GAINE TPC ROUGE AU PROFILE DE LA COMMUNE H’SSYIA](2026-12-21_19-2026_432884.md) | Commune rurale de H'SSYIA | TINGHIR |
 | 21/12/2026 10:00 | 74/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-21_74-2026-EDST_433387.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |

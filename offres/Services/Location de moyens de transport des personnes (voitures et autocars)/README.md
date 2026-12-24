@@ -2,23 +2,25 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 07/12/FNC/2026 | [Location de transport pour les raisons de services de la Faculté de Médecine et de Pharmacie de Laâyoune.](2026-12-23_07-12-FNC-2026_434314.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 24/12/2026 09:00 | 22/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira.](2026-12-24_22-2026_432652.md) | Commune TAFETACHTE | ESSAOUIRA |
-| 24/12/2026 10:00 | 114/FSSM/2026 | [Location de moyens de transport au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-24_114-FSSM-2026_434318.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 24/12/2026 14:30 | 28/2026 | [Location de matériel de transport et engins de travaux publics pour le compte de la commune Ain Jemaa](2026-12-24_28-2026_434827.md) | COMMUNE AIN JEMAA | MEKNES |
-| 24/12/2026 15:00 | 06-2026 | [Location d'un véhicule de tourisme (SUV) au profit de la Société d'Aménagement et de Transport de la Province de Benslim](2026-12-24_06-2026_435057.md) | SOCIETE D'AMENAGEMENT ET DE TRANSPORT DE LA PROVINCE DE BENSLIMANE | MAROC, BENSLIMANE |
-| 24/12/2026 18:00 | 64/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-24_64-2026_435237.md) | Commune JAIDATE | REHAMNA |
 | 25/12/2026 17:00 | 18/2026 | [Location sans chauffeur d'un SUV hybride de cinq places, avec carte carburant, pour les déplacements professionnels de l](2026-12-25_18-2026_435306.md) | SOCIETE DE DEVELOPPEMENT LOCAL MARRAKECH MOUSSAFIR | MARRAKECH |
 | 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
+| 28/12/2026 12:00 | 16/2026 | [Relatif à la location d’une voiture](2026-12-28_16-2026_436456.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
+| 28/12/2026 14:00 | 79/CF/2026 | [location de matériel de transport pour le compte de la Faculté des Sciences de l'Éducation.](2026-12-28_79-CF-2026_436235.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 
-## Clôturés (24)
+## Clôturés (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 18:00 | 64/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-24_64-2026_435237.md) | Commune JAIDATE | REHAMNA |
+| 24/12/2026 15:00 | 06-2026 | [Location d'un véhicule de tourisme (SUV) au profit de la Société d'Aménagement et de Transport de la Province de Benslim](2026-12-24_06-2026_435057.md) | SOCIETE D'AMENAGEMENT ET DE TRANSPORT DE LA PROVINCE DE BENSLIMANE | MAROC, BENSLIMANE |
+| 24/12/2026 14:30 | 28/2026 | [Location de matériel de transport et engins de travaux publics pour le compte de la commune Ain Jemaa](2026-12-24_28-2026_434827.md) | COMMUNE AIN JEMAA | MEKNES |
+| 24/12/2026 10:00 | 114/FSSM/2026 | [Location de moyens de transport au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-24_114-FSSM-2026_434318.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 24/12/2026 09:00 | 22/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira.](2026-12-24_22-2026_432652.md) | Commune TAFETACHTE | ESSAOUIRA |
+| 23/12/2026 15:00 | 07/12/FNC/2026 | [Location de transport pour les raisons de services de la Faculté de Médecine et de Pharmacie de Laâyoune.](2026-12-23_07-12-FNC-2026_434314.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 21/12/2026 12:00 | 29/2026/BC | [Location d un camion hydrocureuse pour le curage des fosses septique](2026-12-21_29-2026-BC_427840.md) | Commune de MESTI | SIDI IFNI |
 | 21/12/2026 10:00 | 72/ESTKS/2026 | [Location de moyen de Transport au Profil de l’Ecole Supérieure de Technologie – El Kelâa des Sraghna.](2026-12-21_72-ESTKS-2026_432755.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 21/12/2026 10:00 | 71/ESTKS/2026 | [Location de moyen de Transport au Profil de l’Ecole Supérieure de Technologie – El Kelâa des Sraghna](2026-12-21_71-ESTKS-2026_432747.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |

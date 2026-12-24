@@ -2,24 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 36/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL](2026-12-23_36-2026_434325.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 23/12/2026 16:30 | 31/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-23_31-2026_434443.md) | Commune de LEHRI | KHENIFRA |
-| 24/12/2026 09:00 | 56/2026 | [AMENAGEMENT DES PISTES A LA C.T ZAOUIAT SAISS.](2026-12-24_56-2026_434615.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
-| 24/12/2026 10:00 | 13-2026 | [Aménagement et entretien des ouvrages d'art sur oued Sfia Hadri1, Oued Sfia Hadri2, Issaiden et Lamkam](2026-12-24_13-2026_434483.md) | Commune rurale de SIDI LAHSEN | TAOURIRT |
-| 24/12/2026 10:00 | 44/CTBS/2026 | [TRAVAUX D’AMÉNAGEMENT DE LA PISTE ADAW AZOUGAGH VERS TIGHRAMET AU DOUAR ZAOUIA COMMUNE BEN SMIM .](2026-12-24_44-CTBS-2026_434596.md) | CT BEN SMIM | IFRANE |
-| 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | 32/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-24_32-2026_434471.md) | Commune de LEHRI | KHENIFRA |
-| 24/12/2026 12:00 | 56/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud.](2026-12-24_56-2026_434796.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
-| 24/12/2026 12:00 | 21/2026 | [AMENAGEMENT DE TROIS METFIYAS A LA COMMUNE TERRITORIALE TARGA NTOUCHKA](2026-12-24_21-2026_434733.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
-| 24/12/2026 12:00 | 75/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-24_75-2026_434050.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 24/12/2026 12:00 | 51/2026 | [Travaux d’aménagement du centre de Meskala – Province d’Essaouira](2026-12-24_51-2026_434747.md) | Commune MESKALA | ESSAOUIRA |
-| 24/12/2026 12:00 | 33/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-24_33-2026_434719.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
-| 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
-| 24/12/2026 16:30 | 36/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-24_36-cud-2026_435207.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
 | 25/12/2026 12:00 | 34/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-25_34-2026_435126.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 25/12/2026 12:00 | 34-2026 | [AMENAGEMENT DES VOIES URBAINES ( AU MOYEN DE RALENTISSEURS DOS D’ANE](2026-12-25_34-2026_435419.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
 | 25/12/2026 12:30 | 57/2026 | [Travaux d'aménagement d'une zone extérieure de la cité universitaire](2026-12-25_57-2026_435495.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
@@ -27,11 +13,37 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 14:00 | 26/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-25_26-2026_435367.md) | Commune BOURROUS | REHAMNA |
 | 25/12/2026 16:00 | BC.35/2026 | [TRAVAUX DE REHABILITATION ET AMENAGEMENT D’UN DEPOT COMMUNAL](2026-12-25_BC-35-2026_434882.md) | Commune territorial AKKA IGHANE | TATA |
 | 26/12/2026 12:00 | 004/2026 | [Entretien et réparation des établissement scolaires .](2026-12-26_004-2026_435424.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
+| 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
+| 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
+| 28/12/2026 10:00 | 241/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de 5 salles à l’extension F. N.B : l](2026-12-28_241-2026_436367.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 10:00 | 240/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de GREN LAB N.B : la](2026-12-28_240-2026_436346.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 10:00 | 239/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de 3 salles de BLOC G . N.B : la vis](2026-12-28_239-2026_436232.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 10:00 | 238/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de deux bureaux de l'administration.](2026-12-28_238-2026_436225.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 10:00 | 18/2026 | [ENTRETIEN D'ECLAIRAGE PUBLIC( FOURNITURE DE MATERIELS D'ECLAIRAGE PUBLIC)](2026-12-28_18-2026_436054.md) | Commune rurale de AIT OUALLAL | MEKNES |
+| 28/12/2026 10:00 | 28/2026/CRAL | [CHEMINS VICINAUX ET PISTES DE LA COMMUNE ABBOU LAKHAL.](2026-12-28_28-2026-CRAL_435965.md) | Commune rurale de ABBOU LAKHAL | FIGUIG |
+| 28/12/2026 11:00 | 22/2026/BCSB | [Entretien courant des voies : exécution des ralentisseurs de vitesse dans la ville de Sidi Bennour.](2026-12-28_22-2026-BCSB_436283.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
+| 28/12/2026 12:00 | 26/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-28_26-2026_436147.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
+| 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (183)
+## Clôturés (197)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
+| 24/12/2026 16:30 | 36/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-24_36-cud-2026_435207.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
+| 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 24/12/2026 12:00 | 32/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-24_32-2026_434471.md) | Commune de LEHRI | KHENIFRA |
+| 24/12/2026 12:00 | 56/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud.](2026-12-24_56-2026_434796.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
+| 24/12/2026 12:00 | 21/2026 | [AMENAGEMENT DE TROIS METFIYAS A LA COMMUNE TERRITORIALE TARGA NTOUCHKA](2026-12-24_21-2026_434733.md) | Commune rurale de TARGA N'TOUCHKA | CHTOUKA-AIT BAHA |
+| 24/12/2026 12:00 | 75/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-24_75-2026_434050.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 24/12/2026 12:00 | 51/2026 | [Travaux d’aménagement du centre de Meskala – Province d’Essaouira](2026-12-24_51-2026_434747.md) | Commune MESKALA | ESSAOUIRA |
+| 24/12/2026 12:00 | 33/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-24_33-2026_434719.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
+| 24/12/2026 10:00 | 13-2026 | [Aménagement et entretien des ouvrages d'art sur oued Sfia Hadri1, Oued Sfia Hadri2, Issaiden et Lamkam](2026-12-24_13-2026_434483.md) | Commune rurale de SIDI LAHSEN | TAOURIRT |
+| 24/12/2026 10:00 | 44/CTBS/2026 | [TRAVAUX D’AMÉNAGEMENT DE LA PISTE ADAW AZOUGAGH VERS TIGHRAMET AU DOUAR ZAOUIA COMMUNE BEN SMIM .](2026-12-24_44-CTBS-2026_434596.md) | CT BEN SMIM | IFRANE |
+| 24/12/2026 09:00 | 56/2026 | [AMENAGEMENT DES PISTES A LA C.T ZAOUIAT SAISS.](2026-12-24_56-2026_434615.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
+| 23/12/2026 16:30 | 31/2026 | [Aménagement des ouvrages D’art aux douars suivants : Talahyante - Tadaoute oumejoud – Bouymzdaoun – Safsaf – Taskarte – ](2026-12-23_31-2026_434443.md) | Commune de LEHRI | KHENIFRA |
+| 23/12/2026 15:00 | 36/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL](2026-12-23_36-2026_434325.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 23/12/2026 13:00 | 30/2026/CAK | [Travaux d’aménagement de la piste reliant RP2113 au douar sidi bouchta sur une longueur de 3.5 km](2026-12-23_30-2026-CAK_434178.md) | Commune AKARMA | REHAMNA |
 | 23/12/2026 12:00 | 133/2026 | [Fourniture et plantation d’arbres de type Melia azedarach et Bauhinia au niveau des voies publiques de la ville de Chefc](2026-12-23_133-2026_434033.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 23/12/2026 12:00 | 47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-23_47-2026_434006.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
@@ -118,17 +130,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 30/2026 | [Fourniture des panneaux solaires pour les douars de la commune afra.](2026-12-17_30-2026_430910.md) | Commune rurale de AFRA | ZAGORA |
 | 17/12/2026 12:00 | 31/2026 | [Acquisition d’un enclos en pierres pour stabiliser le sol et prévenir les inondations dans les douars timidert tangarfa ](2026-12-17_31-2026_430935.md) | Commune rurale de AFRA | ZAGORA |
 | 17/12/2026 12:00 | 26/2026 | [Entretien des voies communales](2026-12-17_26-2026_430458.md) | Commune AGAFAY | MARRAKECH |
-| 16/12/2026 16:10 | 81/2026 | [Construction de trois niches de protection pour le compte de la DPETL de MEKNES](2026-12-16_81-2026_430599.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 16/12/2026 16:00 | 20/2026 | [Travaux d’exécution des passages busés à la commune Nouirate](2026-12-16_20-2026_426851.md) | Commune NOUIRATE | SIDI KACEM |
-| 16/12/2026 16:00 | 07/2026/ABR | [Fournitures et pose des glissières de sécurité au niveau des pistes situées aux Douars Isrihan et Aït Driss – Qaidas d’I](2026-12-16_07-2026-ABR_430523.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |
-| 16/12/2026 15:00 | 37/2026 | [Entretien du réseau d'eau du siège de la commune](2026-12-16_37-2026_430135.md) | Commune rurale de SIDI AAYAD | MIDELT |
-| 16/12/2026 14:00 | 15/2026/DRA/LSH | [TRAVAUX D'AMENAGEMENT DE DEUX (2) UNITES DE VALORISATION DU COUSCOUS A TARFAYA ET FOUM EL OUED , PROVINCES DE TARFAYA ET](2026-12-16_15-2026-DRA-LSH_430250.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION LAAYOUNE-SAKYA AL HAMRA | TARFAYA |
-| 16/12/2026 13:30 | 47/2026 | [Travaux d'aménagement des allées en béton de la CUT](2026-12-16_47-2026_430179.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
-| 16/12/2026 13:00 | 18/2026 | [Entretien courant d’éclairage public de divers douars au niveau de la Commune de HADDADA](2026-12-16_18-2026_429097.md) | Collectivité territoriale de HADDADA | KENITRA |
-| 16/12/2026 13:00 | 39/2026 | [Travaux d’aménagement de deux Ponts au douar afrsou, commune d’Allyene.](2026-12-16_39-2026_430163.md) | Commune rurale de ALLYENE | MDIQ-FNIDEQ |
-| 16/12/2026 12:30 | 08/2026/DPA/4/SAHA | [TRAVAUX D’ENTRETIEN ET DE REPARATION D’UN RESERVOIR D’EAU SURELEVE A LA COMMUNE TERRITORIALE DE DIR ELKSIBA PROVINCE DE ](2026-12-16_08-2026-DPA-4-SAHA_429952.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BENIMELLAL | BENI MELLAL |
-| 16/12/2026 12:15 | 37/26 | [Aménagement et Entretien de route à la commune de Bni Harchen y compris ouvrages d'art](2026-12-16_37-26_426455.md) | Commune rurale de BNI HARCHEN | TETOUAN |
-| 16/12/2026 12:00 | 40/2026 | [ENTRETIEN DES CIMETIERES DE LA COMMUNE ( ANOUAL , LAKSIRAT ET BOUTIJJOUT) ET FOURNITURE DES PIERES TOMBALES](2026-12-16_40-2026_428971.md) | Commune rurale de BOUCHAOUENE | FIGUIG |
-| 16/12/2026 12:00 | 31/2026/CTL | [Travaux d’aménagement de citernes de captage des eaux pluviales(Métfias) dans des localités relevant de la commune de La](2026-12-16_31-2026-CTL_429332.md) | Commune de LABYAR | GUELMIM |
-| 16/12/2026 10:00 | BC08bis/2026DRANEFLSH | [Travaux de câblage informatique et téléphonique IP au profit de la Direction Régionale de l’Agence Nationale des Eaux et](2026-12-16_BC08bis-2026DRANEFLSH_429760.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 15/12/2026 18:00 | 44/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-15_44-2026_429756.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |

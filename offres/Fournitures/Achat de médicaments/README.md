@@ -2,21 +2,28 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 24/12/2026 10:00 | 62/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-24_62-2026_434298.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 24/12/2026 12:00 | 21/DSHH/2026/GST-CS | [FOURNITURE DE médicaments A L HÔPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-24_21-DSHH-2026-GST-CS_434783.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 24/12/2026 13:00 | 24/2026 | [Achat des médicaments pour District sanitaire Sidi Bernoussi](2026-12-24_24-2026_434819.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 24/12/2026 18:00 | 01/2027/ELARJAT1 | [Achat de médicaments pour les détenus de la prison locale EL ARJAT 1](2026-12-24_01-2027-ELARJAT1_435248.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 1 | SALE |
 | 25/12/2026 10:00 | HER/45/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-45-2026_435084.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 10:10 | HER/46/2026 | [ACHAT DE MEDICAMENTS](2026-12-25_HER-46-2026_435104.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 26/12/2026 14:00 | 15/2026 | [ACHAT DE MEDICAMENTS](2026-12-26_15-2026_436271.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES LA PRESERVATION DE L'HYGIENE OUEZZANE | MAROC, OUEZZANE |
+| 26/12/2026 14:00 | 67/2026 | [Fourniture de médicaments et de consommables médicaux au profit du centre médical de la Cité Universitaire de Taza](2026-12-26_67-2026_436189.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 28/12/2026 09:30 | 15/2026 | [Achat de Médicament du District Sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_15-2026_436568.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 28/12/2026 12:00 | 119/2026 | [Achat de médicaments pour la Cité Universitaire d’Agadir.](2026-12-28_119-2026_436305.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 12:00 | BCHPAS/41/2026 | [ACHAT DE MEDICAMENTS](2026-12-28_BCHPAS-41-2026_436273.md) | HOPITAL ARRAZI - SALE | SALE |
+| 28/12/2026 12:00 | BCHPAS/40/2026 | [ACHAT DE MEDICAMENTS](2026-12-28_BCHPAS-40-2026_436269.md) | HOPITAL ARRAZI - SALE | SALE |
+| 28/12/2026 12:00 | BCHPAS/39/2026 | [ACHAT DE MEDICAMENTS](2026-12-28_BCHPAS-39-2026_436268.md) | HOPITAL ARRAZI - SALE | SALE |
 
-## Clôturés (89)
+## Clôturés (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 18:00 | 01/2027/ELARJAT1 | [Achat de médicaments pour les détenus de la prison locale EL ARJAT 1](2026-12-24_01-2027-ELARJAT1_435248.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 1 | SALE |
+| 24/12/2026 13:00 | 24/2026 | [Achat des médicaments pour District sanitaire Sidi Bernoussi](2026-12-24_24-2026_434819.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 24/12/2026 12:00 | 21/DSHH/2026/GST-CS | [FOURNITURE DE médicaments A L HÔPITAL AL HASSANI RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-24_21-DSHH-2026-GST-CS_434783.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 24/12/2026 10:00 | 62/2026 | [Achat de médicaments au profit de la cite universitaire sais 1 Fès.](2026-12-24_62-2026_434298.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 23/12/2026 12:04 | 112/2026 | [Achat de médicaments.](2026-12-23_112-2026_434151.md) | CITE UNIVERSITAIRE D'EL JADIDA | EL JADIDA |
 | 23/12/2026 12:00 | 30/LQIT/2026 | [Achats de matières et fournitures d'hygiène et de Santé du Lycée Qualifiant Ibn Taymia de Marrakech .](2026-12-23_30-LQIT-2026_433960.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 23/12/2026 12:00 | 03/2026 | [Acquisition de médicaments pour les établissements sanitaires relevant du district sanitaire de Sidi Bennour](2026-12-23_03-2026_434019.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |

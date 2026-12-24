@@ -2,32 +2,34 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 14:45 | 49/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE RÉAMÉNAGEMENT DES CHEMINEMENTS PIÉTONS DÉGRADÉS AUX HAY OULED ZAERS, HAY AL HAYA](2026-12-23_49-2026_432271.md) | Commune urbaine de AIN AOUDA | SKHIRATE-TEMARA |
-| 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
-| 23/12/2026 15:00 | 88/2026 | [Assistance technique pour l’instauration des corporations des métiers de l’artisanat dans la région Fès-Meknès](2026-12-23_88-2026_434266.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
-| 23/12/2026 16:00 | 46/DR11/2026 | [mise à jour de l’inventaire physique des immobilisations de la direction régionale de l’ONSSA, région de Guelmim- Oued N](2026-12-23_46-DR11-2026_434377.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
-| 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
-| 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
-| 24/12/2026 12:00 | 55/CUC/2026 | [Frais d'assistance technique](2026-12-24_55-CUC-2026_434673.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
-| 24/12/2026 12:00 | 58/2026 | [Assistance technique des travaux d’aménagement et équipement d’un terrain de proximité relevant de la Commune Azaghar N’](2026-12-24_58-2026_434645.md) | REGION DE SOUS-MASSA | TAROUDANNT |
-| 24/12/2026 13:45 | 105/2026/CRRATNG | [Inventaire physique, le rapprochement physico comptable et la mise à jour du fichier des immobilisations du CRRA de Tang](2026-12-24_105-2026-CRRATNG_434949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, LARACHE, AL HOCEIMA |
-| 24/12/2026 14:00 | 57/2026/CRRAE | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA d’Errac](2026-12-24_57-2026-CRRAE_433924.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA, ZAGORA |
-| 24/12/2026 16:00 | 37/2026/ANRUR | [Prestations d’assistance et de conseil technique dans le domaine de l’ingénierie sociale pour l’accompagnement, la média](2026-12-24_37-2026-ANRUR_434757.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
-| 24/12/2026 16:30 | 08/ENA/2026 | [L'assistance comptable, fiscale et juridique de l'Ecole Nationale de l'Administration au titre de l'exercice 2027](2026-12-24_08-ENA-2026_434415.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
 | 25/12/2026 09:00 | 81/2026/INRA | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations de l’administ](2026-12-25_81-2026-INRA_434647.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |
 | 25/12/2026 15:00 | 11/2026 | [Assistance Comptable et Fiscale au titre de l’exercice 2027 au profit de l’Agence Urbaine d’Errachidia-Midelt ;](2026-12-25_11-2026_435393.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
+| 26/12/2026 16:00 | 68/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-26_68-2026_436211.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 28/12/2026 09:30 | 34/2026 | [Réalisation des prestations d’assistance et de conseil juridique et comptable de l’Agence Urbaine de Taza-Taounate au ti](2026-12-28_34-2026_435998.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 10:00 | 15/2026/ANDA | [Assistance comptable et fiscale de l’ANDA pour l'arrêté des comptes annuels au titre de l’exercice 2026](2026-12-28_15-2026-ANDA_435154.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
 
-## Clôturés (49)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 16:30 | 08/ENA/2026 | [L'assistance comptable, fiscale et juridique de l'Ecole Nationale de l'Administration au titre de l'exercice 2027](2026-12-24_08-ENA-2026_434415.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
+| 24/12/2026 16:00 | 37/2026/ANRUR | [Prestations d’assistance et de conseil technique dans le domaine de l’ingénierie sociale pour l’accompagnement, la média](2026-12-24_37-2026-ANRUR_434757.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
+| 24/12/2026 14:00 | 57/2026/CRRAE | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA d’Errac](2026-12-24_57-2026-CRRAE_433924.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA, ZAGORA |
+| 24/12/2026 13:45 | 105/2026/CRRATNG | [Inventaire physique, le rapprochement physico comptable et la mise à jour du fichier des immobilisations du CRRA de Tang](2026-12-24_105-2026-CRRATNG_434949.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH, LARACHE, AL HOCEIMA |
+| 24/12/2026 12:00 | 55/CUC/2026 | [Frais d'assistance technique](2026-12-24_55-CUC-2026_434673.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 24/12/2026 12:00 | 58/2026 | [Assistance technique des travaux d’aménagement et équipement d’un terrain de proximité relevant de la Commune Azaghar N’](2026-12-24_58-2026_434645.md) | REGION DE SOUS-MASSA | TAROUDANNT |
+| 24/12/2026 10:00 | CONS63/2026 | [Réalisation de l’inventaire de stock physique au titre de l’exercice 2026 avec valorisation et diagnostic du processus d](2026-12-24_CONS63-2026_431461.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
+| 23/12/2026 16:30 | 04/2026/4C | [Assistance à la tenue des opérations comptables, fiscales et sociales du Centre de Compétences Changement Climatique (4C](2026-12-23_04-2026-4C_432278.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
+| 23/12/2026 16:00 | 46/DR11/2026 | [mise à jour de l’inventaire physique des immobilisations de la direction régionale de l’ONSSA, région de Guelmim- Oued N](2026-12-23_46-DR11-2026_434377.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
+| 23/12/2026 15:00 | 48/2026/AREP-CS | [ASSISTANCE A LA REALISATION DE L'INVENTAIRE PHYSIQUE DES IMMOBILISATIONS DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS –](2026-12-23_48-2026-AREP-CS_432824.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 23/12/2026 15:00 | 88/2026 | [Assistance technique pour l’instauration des corporations des métiers de l’artisanat dans la région Fès-Meknès](2026-12-23_88-2026_434266.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
+| 23/12/2026 14:45 | 49/2026 | [ÉTUDE TECHNIQUE ET SUIVI DES TRAVAUX DE RÉAMÉNAGEMENT DES CHEMINEMENTS PIÉTONS DÉGRADÉS AUX HAY OULED ZAERS, HAY AL HAYA](2026-12-23_49-2026_432271.md) | Commune urbaine de AIN AOUDA | SKHIRATE-TEMARA |
 | 23/12/2026 13:00 | 65/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-23_65-2026_434071.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 23/12/2026 12:00 | 0034-2026 | [Assistance technique et administrative à la Direction Régionale de l’ONSSA de Dakhla-Oued Eddahab](2026-12-23_0034-2026_433199.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 22/12/2026 22:00 | 02/2027 | [Assistance Technique](2026-12-22_02-2027_429074.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |

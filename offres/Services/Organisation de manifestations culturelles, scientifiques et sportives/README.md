@@ -6,15 +6,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 79/CUT/2026 | [Achat d’Eau minéral pour les étudiants participe aux activités sportives de la Cité Universitaire de Tétouan.](2026-12-23_79-CUT-2026_434398.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 23/12/2026 16:00 | 24/2026 | [FRAIS D'ANIMATION ARTISTIQUE ET CULTURELLE](2026-12-23_24-2026_434470.md) | Commune de AGHBALOU | MIDELT |
-| 24/12/2026 12:00 | Consultation152-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-24_Consultation152-2026ENSAM_434584.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 24/12/2026 13:00 | 134/2026 | [Organisation de manifestations culturelles et sportives](2026-12-24_134-2026_434859.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 16:30 | 49/2026/FLSHO | [Frais d'organisation d’une Journée d'étude](2026-12-25_49-2026-FLSHO_435873.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 25/12/2026 17:00 | 73/2026 | [Pause café à l’occasion d'une visite de la commission provincial au prison locale de Rommani](2026-12-25_73-2026_435911.md) | DIRECTION DE LA PRISON LOCALE DE ROMMANI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 26/12/2026 12:00 | 379FSTM/2026 | [articles personnalisés destine au service communication](2026-12-26_379FSTM-2026_435973.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 27/12/2026 09:00 | 159/2026 | [Organisation de manifestations culturelles et sportives](2026-12-27_159-2026_436508.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 
-## Clôturés (53)
+## Clôturés (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 13:00 | 134/2026 | [Organisation de manifestations culturelles et sportives](2026-12-24_134-2026_434859.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 24/12/2026 12:00 | Consultation152-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-24_Consultation152-2026ENSAM_434584.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 23/12/2026 16:00 | 24/2026 | [FRAIS D'ANIMATION ARTISTIQUE ET CULTURELLE](2026-12-23_24-2026_434470.md) | Commune de AGHBALOU | MIDELT |
+| 23/12/2026 15:00 | 79/CUT/2026 | [Achat d’Eau minéral pour les étudiants participe aux activités sportives de la Cité Universitaire de Tétouan.](2026-12-23_79-CUT-2026_434398.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 23/12/2026 14:20 | 145/2026 | [Impression pour l'organisation d'une manifistation scientifique](2026-12-23_145-2026_434348.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 23/12/2026 14:00 | 70/ONSSA/DR-RSK/2026 | [Organisation d’une journée de séminaire professionnel consacrée au bilan des activités de l’année 2026 et à la planifica](2026-12-23_70-ONSSA-DR-RSK-2026_434061.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 23/12/2026 13:00 | 40/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-23_40-2026_432671.md) | COMMUNE MAJJATE | MEKNES |

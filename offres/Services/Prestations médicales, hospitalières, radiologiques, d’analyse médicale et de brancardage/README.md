@@ -2,16 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 16:15 | 30/2026/menara | [frais d’hospitalisation en faveur des indigents, interventions chirurgicales : HERNIE - VESICULE – GOITRE-Cholédoque-APP](2026-12-25_30-2026-menara_435863.md) | Arrondissement MENARA | MARRAKECH |
+| 25/12/2026 16:15 | 29/206/MENARA | [frais des opérations de circoncision en faveur des enfants dans une clinique à Marrakech](2026-12-25_29-206-MENARA_435847.md) | Arrondissement MENARA | MARRAKECH |
+
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 24/12/2026 12:00 | 116/2026 | [Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca r](2026-12-24_116-2026_434130.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-
-## Clôturés (6)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 23/12/2026 12:00 | 60/2026/DPLA | [Frais d'analyses médicales au profit des détenus malades de la prison locale d’Assilah](2026-12-23_60-2026-DPLA_433272.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
 | 18/12/2026 12:00 | 25JZN0075 | [Prestation médicale ( Parage orthopédique des éléphants).](2026-12-18_25JZN0075_431098.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 18/12/2026 10:00 | 113/2026 | [:Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca ](2026-12-18_113-2026_431029.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |

@@ -2,27 +2,34 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 15:30 | 41/2026 | [ACHAT DES CADEAUX REMIS EN PRIX A L’OCCASION DU TOURNOI DE FOOTBALL DU MOI DE RAMADAN POUR LE COMPTE DES TERRAINS DE PRO](2026-12-23_41-2026_434235.md) | Commune urbaine de BERKANE | BERKANE |
-| 24/12/2026 12:00 | 33/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-24_33-12-FOC-26_434650.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 24/12/2026 13:10 | 14/CPMAC/2026 | [Fourniture de trophées, personnalisés au logo et aux inscriptions de la CPMAC, destinés aux cérémonies et manifestations](2026-12-24_14-CPMAC-2026_434916.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
-| 24/12/2026 13:30 | 39/206 | [Achat de cadeaux remis en prix pour le compte de l’Arrondissement Yacoub EL Mansour.](2026-12-24_39-206_434931.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
-| 24/12/2026 16:30 | 62/2026/SAD/GSTTTA | [Achat Des Drapeaux et Cadre contenant le Portrait Officiel de Sa Majesté le Roi Mohammed VI pour les besoins du Groupeme](2026-12-24_62-2026-SAD-GSTTTA_434544.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 10:00 | 152/2026 | [Tampon encreur 110 × 70 mm, encre noire](2026-12-25_152-2026_434703.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
 | 25/12/2026 10:00 | 40/2026 | [Fournitures de trophées et plateaux d’honneur commémoratifs à l'occasion des activités, réunions et cérémonies officiell](2026-12-25_40-2026_435127.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 25/12/2026 12:00 | AVISN52/2026 | [Achat de Portrait officiel de Sa MAJESTE le Roi Mohamed VI que dieu le glorifie pour le compte de l’Ecole d’Intelligence](2026-12-25_AVISN52-2026_435507.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 25/12/2026 12:00 | 56/2026 | [Achat des prix et récompenses culturelles pour les étudiants de la cité universitaire](2026-12-25_56-2026_435447.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 25/12/2026 16:00 | 86/2026 | [Achat d’objets d’Art, cadeaux à remettre à l'occasion de l'organisation de la foire provinciale d’artisanat à Taroudant ](2026-12-25_86-2026_435208.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 25/12/2026 16:00 | 09/CC/2026 | [ACHAT DE CADEAUX REMIS PAR MADAME LA PRESIDENTE A L’OCCASION DE LA VISITE DE DIVERSES DELEGATIONS INVITEES PAR LA COMMUN](2026-12-25_09-CC-2026_435496.md) | Commune urbaine de CASABLANCA | CASABLANCA |
+| 25/12/2026 17:05 | BC-122/2026 | [Achat de trophée pour la présidence de l'université sultan moulay Slimane Béni Mellal](2026-12-25_BC-122-2026_435882.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 26/12/2026 12:00 | 15A/2026 | [Achat de petite matérielle fongible de décoration et de pavoisement](2026-12-26_15A-2026_436059.md) | Commune rurale de IFERNI | DRIOUCH |
+| 26/12/2026 12:30 | 066/2026 | [achat de trophées personnalisés au profit de la formation et accompagnement des jeunes dans la création du contenu de la](2026-12-26_066-2026_436185.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 26/12/2026 19:00 | 83/2026/EST/DST | [Achat de badges pour le personnel des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-26_83-2026-EST-DST_436576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 28/12/2026 09:00 | consultation09/2026 | [Achat de portraits de SA MAJESTE au profit des facultés d'Errachidia](2026-12-28_consultation09-2026_436102.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 10:00 | 80/ONSSA/DRFM/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI et de drapeaux nationaux au profit de la Direction Régiona](2026-12-28_80-ONSSA-DRFM-2026_436210.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 28/12/2026 12:00 | consultation10/2026 | [Achat de drapeaux au profit des facultés d'Errachidia](2026-12-28_consultation10-2026_436262.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 
-## Clôturés (99)
+## Clôturés (105)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 16:30 | 62/2026/SAD/GSTTTA | [Achat Des Drapeaux et Cadre contenant le Portrait Officiel de Sa Majesté le Roi Mohammed VI pour les besoins du Groupeme](2026-12-24_62-2026-SAD-GSTTTA_434544.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 24/12/2026 13:30 | 39/206 | [Achat de cadeaux remis en prix pour le compte de l’Arrondissement Yacoub EL Mansour.](2026-12-24_39-206_434931.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
+| 24/12/2026 13:10 | 14/CPMAC/2026 | [Fourniture de trophées, personnalisés au logo et aux inscriptions de la CPMAC, destinés aux cérémonies et manifestations](2026-12-24_14-CPMAC-2026_434916.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 24/12/2026 12:00 | 33/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-24_33-12-FOC-26_434650.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 23/12/2026 15:30 | 41/2026 | [ACHAT DES CADEAUX REMIS EN PRIX A L’OCCASION DU TOURNOI DE FOOTBALL DU MOI DE RAMADAN POUR LE COMPTE DES TERRAINS DE PRO](2026-12-23_41-2026_434235.md) | Commune urbaine de BERKANE | BERKANE |
+| 23/12/2026 15:00 | 26/EXP/2026 | [Achat des Portrait officiel de sa majesté avec cadre dore pour la direction provinciale de Taourirt – Académie régionale](2026-12-23_26-EXP-2026_433951.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 14:00 | 41/2026 | [Fourniture de badges personnalisés avec supports pour pointeuse biométrique ZKTeco K40 ou équivalent.](2026-12-23_41-2026_433966.md) | OFPPT/DIRECTION REGIONALE RABAT SALE KENITRA | RABAT |
 | 23/12/2026 13:00 | 40/2026/cm | [Achat d'objet d'art et cadeaux](2026-12-23_40-2026-cm_431356.md) | Commune urbaine de MEHDYA | KENITRA |
 | 23/12/2026 12:00 | 66/BA/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-23_66-BA-2026_433968.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
@@ -117,8 +124,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 14:00 | 57/ENCG-UMI/2026 | [Achat de trophée a l'occasion de la conférence internationale "PENSER AUJOURD'HUI L'ENTREPRISE DE DEMAIN ( HORIZON 2050 ](2026-12-11_57-ENCG-UMI-2026_425666.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MAROC, MEKNES |
 | 11/12/2026 13:00 | 23/2026 | [Achat de drapeaux pour La Direction Régionale de l'habitat et de la politique de la ville de Casablanca Settat.](2026-12-11_23-2026_425891.md) | DIRECTION REGIONALE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE DE LA REGION DE CASABLANCA SETTAT | CASABLANCA |
 | 11/12/2026 13:00 | 22/2026 | [achat de petit matériel fongible de décoration et de pavoisement](2026-12-11_22-2026_425757.md) | Commune rurale de OUTERBAT | MIDELT |
-| 11/12/2026 13:00 | 113/2026 | [Achat de drapeaux au profit de la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaire](2026-12-11_113-2026_425570.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
-| 11/12/2026 12:00 | 103/2026 | [Achat de drapeaux](2026-12-11_103-2026_425687.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
-| 11/12/2026 12:00 | 15/2026 | [ACHAT DES DRAPEAUX DU ROYAUME DU MAROC POUR LES CEREMONIES OFFICIELLES POUR LA DIRECTION PREFECTORALE DE L HABITAT ET DE](2026-12-11_15-2026_425636.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
-| 11/12/2026 12:00 | 37/2026 | [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-11_37-2026_425631.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |
-| 11/12/2026 12:00 | 38/2026 | ❌ [Achat de petit matériel fongible de décoration et de pavoisement](2026-12-11_38-2026_425549.md) | Commune urbaine de RIBAT EL KHEIR | SEFROU |

@@ -2,22 +2,29 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 16:25 | 160/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT FICHE TECHNIQUE SIGNEE ET CACHETEE AVEC PHOTO OBLIGATOIRE](2026-12-23_160-ESTS-2026_434453.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 23/12/2026 17:00 | 29/FNC/2026 | [Achat de matériel scientifique](2026-12-23_29-FNC-2026_434519.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
-| 24/12/2026 12:00 | 39/2026 | [Achat de Mobilier d’enseignement au profit du centre de la formation continue relevant de l’Académie Régionale de l’Educ](2026-12-24_39-2026_434420.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
-| 24/12/2026 12:30 | 45/DP/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la DP de Rabat](2026-12-24_45-DP-2026_434820.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
-| 24/12/2026 14:00 | 139/2026/FPL | [Acquisition, installation et mise en service de solutions smart classroom interactives destinées aux salles d’enseigneme](2026-12-24_139-2026-FPL_434930.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
-| 24/12/2026 17:00 | 9/12/HB/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT AU PROFIT DE L’ÉCOLE NATIONALE DE COMMERCE ET DE GESTION EL JADIDA.](2026-12-24_9-12-HB-2026_435074.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
 | 25/12/2026 09:00 | 50/26 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-25_50-26_434881.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
+| 26/12/2026 12:00 | 16/INV/2026/AZ | [Acquisition du Mobilier de Bureau au profit du siège de la Direction Provinciale et des Etablissements scolaires relevan](2026-12-26_16-INV-2026-AZ_436018.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'AZILAL | AZILAL |
+| 26/12/2026 16:20 | 32/FNC/2026 | [Achat de matériel scientifique](2026-12-26_32-FNC-2026_436461.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 26/12/2026 18:00 | 82/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-26_82-2026_436214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 27/12/2026 13:00 | 25/DSHH/GST-CS | [Acquisition de mobilier médico-hospitalier pour les établissements relevant du district sanitaire Hay Hassani](2026-12-27_25-DSHH-GST-CS_436559.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 28/12/2026 09:00 | 03-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées l’ISI Ma](2026-12-28_03-26-BI-MB_436130.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 28/12/2026 09:00 | 02-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées au CDC T](2026-12-28_02-26-BI-MB_436118.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 28/12/2026 16:00 | BC41/2026/ABHS | [Acquisition des matériels de communication et d’exposition pour le compte de l’Agence du bassin hydraulique du Sebou sis](2026-12-28_BC41-2026-ABHS_435837.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES, KENITRA |
 
-## Clôturés (34)
+## Clôturés (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 17:00 | 9/12/HB/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT AU PROFIT DE L’ÉCOLE NATIONALE DE COMMERCE ET DE GESTION EL JADIDA.](2026-12-24_9-12-HB-2026_435074.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
+| 24/12/2026 14:00 | 139/2026/FPL | [Acquisition, installation et mise en service de solutions smart classroom interactives destinées aux salles d’enseigneme](2026-12-24_139-2026-FPL_434930.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 24/12/2026 12:30 | 45/DP/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la DP de Rabat](2026-12-24_45-DP-2026_434820.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
+| 24/12/2026 12:00 | 39/2026 | [Achat de Mobilier d’enseignement au profit du centre de la formation continue relevant de l’Académie Régionale de l’Educ](2026-12-24_39-2026_434420.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
+| 23/12/2026 17:00 | 29/FNC/2026 | [Achat de matériel scientifique](2026-12-23_29-FNC-2026_434519.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 23/12/2026 16:25 | 160/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT FICHE TECHNIQUE SIGNEE ET CACHETEE AVEC PHOTO OBLIGATOIRE](2026-12-23_160-ESTS-2026_434453.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 13:30 | 26/FEGKS/2026 | [Achat de tableaux blancs mobiles au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-23_26-FEGKS-2026_434260.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 23/12/2026 12:00 | 35/FLSHT/2026 | [Achat de tableaux blancs magnétique.](2026-12-23_35-FLSHT-2026_433155.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
 | 23/12/2026 11:00 | 36/DRHAG/2026 | [Acquisition et pose de moquettes et tapis destinés aux salles de conférence, salles VIP et bureaux du siège et de l’anne](2026-12-23_36-DRHAG-2026_428430.md) | HAUT COMMISSARIAT AU PLAN | RABAT |

@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:00 | DP-082_FES/26 | [ENTRETIEN ET REPARATION VEHICULE](2026-12-28_DP-082_FES-26_436524.md) | ONDA - AEROPORT FES SAIS | MAROC, FES |
 
 ## Clôturés (1)
 

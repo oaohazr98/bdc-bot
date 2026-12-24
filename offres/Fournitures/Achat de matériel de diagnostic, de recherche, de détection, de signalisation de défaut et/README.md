@@ -6,18 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:20 | 21/12/HB/2026 | [Achat de Matériel scientifique](2026-12-23_21-12-HB-2026_434406.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 23/12/2026 16:35 | 353/2026 | [Simulateur Laparoscopique conçu pour l'entraînement des chirurgiens et internes aux techniques de chirurgie laparoscopiq](2026-12-23_353-2026_434518.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 23/12/2026 17:00 | 131/2026 | [Acquisition de matériel scientifique](2026-12-23_131-2026_434545.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 24/12/2026 09:00 | 28/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_28-12-FNC-2026_430580.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 09:45 | 39/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_39-12-FNC-2026_434569.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 12:00 | 94/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_94-FSR-2026_434772.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 24/12/2026 13:00 | 03/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT.](2026-12-24_03-12-FNC-2026_434777.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
-| 24/12/2026 13:00 | 24/12/HB/2026 | [Achat de Matériel scientifique](2026-12-24_24-12-HB-2026_434823.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 14:05 | 0161/HB/FSK/2026 | [Achat de matériel de mesure pour la Faculté des Sciences de Kénitra (FC : 20FC/2024)](2026-12-24_0161-HB-FSK-2026_435002.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 24/12/2026 14:30 | 41/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_41-12-FNC-2026_434704.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 16:00 | 78/2026/TDL | [Achat de matériel scientifique.](2026-12-24_78-2026-TDL_434972.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 24/12/2026 16:00 | 64/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-24_64-FNC-ESTSB-26_434190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 10:00 | AV-50-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-50-ESTS-2026_433374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:00 | AV-49-ESTS-2026 | [Achat de matériel scientifique.](2026-12-25_AV-49-ESTS-2026_433356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 25/12/2026 10:30 | 46/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-25_46-12-FNC-2026_435251.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -25,11 +13,35 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | BC076-FSTS-2026 | [Achat de calculateurs automobiles, d’équipements de diagnostic, de cartes électroniques et de capteurs dans le cadre du ](2026-12-25_BC076-FSTS-2026_435316.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 12:00 | 117/FSSM/2026 | [Achat de matériel scientifique au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-25_117-FSSM-2026_435524.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 25/12/2026 14:45 | 42/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida.HORS TAXE -H](2026-12-25_42-12-FNC-2026_435514.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 26/12/2026 12:00 | 113/FSTM/2026 | [Achat de matériel scientifique pour laboratoire L3G à la FSTM](2026-12-26_113-FSTM-2026_436111.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 26/12/2026 12:00 | 151/2026 | [Acquisition de matériel scientifique](2026-12-26_151-2026_436109.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 28/12/2026 09:00 | AVBC84/ENSC/2026 | [Achat de Caméra thermique infrarouge radiométrique et logiciel d’analyse](2026-12-28_AVBC84-ENSC-2026_436162.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 28/12/2026 10:00 | 69/2026 | [Achat de matériels scientifiques dans le cadre du projet PV-AgroCyc1e , PE N° 3/RS/2026](2026-12-28_69-2026_436347.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 28/12/2026 10:00 | 26/12/HB/2026 | [Achat de matériel scientifique](2026-12-28_26-12-HB-2026_436334.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 10:00 | 0168/HB/FSK/2026 | [Achat de matériel de mesure pour la Faculté des Sciences de Kénitra (FC : 58FC/2024)](2026-12-28_0168-HB-FSK-2026_436324.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 28/12/2026 10:00 | 65/2026 | [Achat de matériel scientifique dans le cadre du projet SH2PEC PE N° 2/RS/2026.](2026-12-28_65-2026_436092.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 28/12/2026 10:00 | 30/12/PUCD/2026 | [Achat de Matériel scientifique au profit du laboratoire labSIPE-2 de l’École Nationale des Sciences Appliquées d’El Jadi](2026-12-28_30-12-PUCD-2026_435961.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:00 | 29/12/PUCD/2026 | [Achat de Matériel scientifique au profit du laboratoire labSIPE-1 de l’École Nationale des Sciences Appliquées d’El Jadi](2026-12-28_29-12-PUCD-2026_435959.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 12:00 | 84/2026/TDL | [Achat de matériel scientifique.](2026-12-28_84-2026-TDL_435992.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 14:00 | 83/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-28_83-FMPM-2026_436029.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 29/12/2026 10:00 | 111/2026 | [Acquisition de microscope](2026-12-29_111-2026_436406.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (66)
+## Clôturés (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 16:00 | 78/2026/TDL | [Achat de matériel scientifique.](2026-12-24_78-2026-TDL_434972.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 24/12/2026 16:00 | 64/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-24_64-FNC-ESTSB-26_434190.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 24/12/2026 14:30 | 41/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_41-12-FNC-2026_434704.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 24/12/2026 14:05 | 0161/HB/FSK/2026 | [Achat de matériel de mesure pour la Faculté des Sciences de Kénitra (FC : 20FC/2024)](2026-12-24_0161-HB-FSK-2026_435002.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 24/12/2026 13:00 | 03/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT.](2026-12-24_03-12-FNC-2026_434777.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 24/12/2026 13:00 | 24/12/HB/2026 | [Achat de Matériel scientifique](2026-12-24_24-12-HB-2026_434823.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 24/12/2026 12:00 | 94/FSR/2026 | [Achat de matériel scientifique pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-24_94-FSR-2026_434772.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 24/12/2026 09:45 | 39/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_39-12-FNC-2026_434569.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 24/12/2026 09:00 | 28/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-24_28-12-FNC-2026_430580.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 23/12/2026 17:00 | 131/2026 | [Acquisition de matériel scientifique](2026-12-23_131-2026_434545.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 23/12/2026 16:35 | 353/2026 | [Simulateur Laparoscopique conçu pour l'entraînement des chirurgiens et internes aux techniques de chirurgie laparoscopiq](2026-12-23_353-2026_434518.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
+| 23/12/2026 15:20 | 21/12/HB/2026 | [Achat de Matériel scientifique](2026-12-23_21-12-HB-2026_434406.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 23/12/2026 13:15 | 94/2026 | [Achat de matériel scientifique pour le compte de la Faculté des Sciences de Tétouan.](2026-12-23_94-2026_434233.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 22/12/2026 16:00 | 68/2026/FSTBM | [Achat d'une Automate (complément pour goniomètre : l'appareil de mesure des angles de contact) pour le Laboratoire LGIIS](2026-12-22_68-2026-FSTBM_432869.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 22/12/2026 10:00 | 37/ESTE/2026 | [Achat de détecteurs de métaux](2026-12-22_37-ESTE-2026_433878.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |

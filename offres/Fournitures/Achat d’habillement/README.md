@@ -2,20 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 24/12/2026 11:00 | 14/2026 | [HABILLEMENT DES AGENTS DROIT](2026-12-24_14-2026_434080.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
-| 24/12/2026 14:05 | 13/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-24_13-2026_435014.md) | Commune de AMERSID | MIDELT |
-| 24/12/2026 15:00 | 26/2026 | [Achat d’habillement des agents y ayant droit](2026-12-24_26-2026_435036.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
-| 24/12/2026 15:30 | 25/2026 | [Achat d’habillement des agents y ayant droit de la commune ammelne](2026-12-24_25-2026_435102.md) | Commune rurale de AMMELNE | TIZNIT |
 | 25/12/2026 15:00 | 10/2026 | [Vêtements de travail au profit du Personnel de l’Agence Urbaine d’Errachidia-Midelt](2026-12-25_10-2026_435376.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
+| 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 26/12/2026 10:30 | 26/2026 | [ACHAT D’HABILLEMENT.](2026-12-26_26-2026_436014.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 28/12/2026 09:30 | 13/2026 | [Achat des Habillements pour district sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_13-2026_436500.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 28/12/2026 10:00 | 43/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-28_43-2026-INRH-CRDAKHLA_436117.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
+| 28/12/2026 12:00 | 119/2026 | [Achat d’habillement pour le compte de la Direction régionale de l’ONSSA de Casablanca Settat](2026-12-28_119-2026_436028.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 
-## Clôturés (124)
+## Clôturés (128)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 15:30 | 25/2026 | [Achat d’habillement des agents y ayant droit de la commune ammelne](2026-12-24_25-2026_435102.md) | Commune rurale de AMMELNE | TIZNIT |
+| 24/12/2026 15:00 | 26/2026 | [Achat d’habillement des agents y ayant droit](2026-12-24_26-2026_435036.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
+| 24/12/2026 14:05 | 13/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-24_13-2026_435014.md) | Commune de AMERSID | MIDELT |
+| 24/12/2026 11:00 | 14/2026 | [HABILLEMENT DES AGENTS DROIT](2026-12-24_14-2026_434080.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
 | 23/12/2026 12:00 | 13/2026 | [ACHAT D’HABILLEMENT](2026-12-23_13-2026_434057.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES LA PRESERVATION DE L'HYGIENE OUEZZANE | MAROC, OUEZZANE |
 | 23/12/2026 12:00 | 20/2026 | [FOURNITURE D’HABILLEMENT DES AGENTS](2026-12-23_20-2026_434046.md) | Commune rurale de S. AHMED LAAROUSSI | ES-SEMARA |
 | 23/12/2026 12:00 | 94/2026 | [L'achat de vêtements et d'équipements d'habillement pour la lutte antivectorielle](2026-12-23_94-2026_434037.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
@@ -112,7 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:40 | 0036/2026 | [ACHAT DES HABILLEMENTS AUX AGENTS Y AYANT DROIT.](2026-12-12_0036-2026_427648.md) | Commune rurale de TAOUNZA | AZILAL |
 | 12/12/2026 16:15 | 129/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-12_129-BG-2026_427594.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
 | 12/12/2026 15:30 | 23/2026 | [Achat d’habillement des jeunes pour le centre de sauvegarde de l’enfance relevant de la Direction Préfectorale de SKHIRA](2026-12-12_23-2026_427313.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |
-| 12/12/2026 14:00 | 41/2026 | [ACHAT DES TENUES D'HABILLEMENT DES OUVRIERS de la Délégation Préfectorale de la Promotion Nationale de Rabat](2026-12-12_41-2026_424926.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 12/12/2026 12:00 | Annulation/19/2026 | ❌ [DECISION D’ANNULATION DU BON DE COMMANDE N°19/2026 RELATIF A L’ACHAT DES HABILLEMENT DES AGENTS Y AYANT DROIT](2026-12-12_Annulation-19-2026_426813.md) | Commune rurale de BEN TAIEB | DRIOUCH |
-| 12/12/2026 12:00 | 76/2026/MIC | [Achat d'habillement pour les chauffeurs et les chaouchs du Ministère de l'Industrie, du Commerce, de l'Investissement et](2026-12-12_76-2026-MIC_426654.md) | MINISTERE DE L'INDUSTRIE, DU COMMERCE, DE L'ECONOMIE VERTE ET NUMERIQUE | RABAT |
-| 11/12/2026 19:00 | 03/PN/PA/2026.. | [ACHAT D"HABILLEMENT POUR LES AGENTS Y AYANT DROIT AFFECTES A LA DELEGATION PROVINCIALE DE LA PROMOTION NATIONALE](2026-12-11_03-PN-PA-2026_426618.md) | GOUVERNEUR DE LA PROVINCE D'AOUSSERD | AOUSSERD |

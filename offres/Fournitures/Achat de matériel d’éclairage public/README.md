@@ -2,22 +2,23 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 16:00 | 14/BC/2026 | [Achat du petit matériel électrique pour la commune de Tancherfi, Caidat Mestegmeur, Cercle El Aioun, Province de Taourir](2026-12-23_14-BC-2026_434378.md) | Commune rurale de TANCHERFI | TAOURIRT |
-| 23/12/2026 16:30 | 50/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-23_50-2026_434472.md) | Commune MESKALA | ESSAOUIRA |
-| 24/12/2026 10:00 | 37.2026 | [Achat de matériel d'entretien d'éclairage public.](2026-12-24_37-2026_434342.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
+| 25/12/2026 12:00 | 20/2026 | [ACHAT DE MATERIEL D’ENTRETIEN D’ELECTRICITE PUBLIQUE](2026-12-25_20-2026_434792.md) | Commune rurale de BOUHLOU | TAZA |
+| 26/12/2026 12:00 | 16A/2026 | [Achat de matériel d’entretien.](2026-12-26_16A-2026_436061.md) | Commune rurale de IFERNI | DRIOUCH |
+
+## Clôturés (118)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
 | 24/12/2026 12:00 | 29/2026 | [Achat de matériels d'éclairage public au profit de la commune AGAFAY préfecture de Marrakech.](2026-12-24_29-2026_434134.md) | Commune AGAFAY | MARRAKECH |
 | 24/12/2026 12:00 | 25/2026/CEK/BC | [ACHAT DE MATERIEL D'ENTRETIEN D'ECLAIRAGE PUBLIC POUR LA COMMUNE D’EL-KSIBA.](2026-12-24_25-2026-CEK-BC_434379.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
 | 24/12/2026 12:00 | 05/2026 | [ACHAT DE MATERIEL POUR ECLAIRAGE PUBLIC.](2026-12-24_05-2026_434771.md) | Commune urbaine de DEBDOU | TAOURIRT |
-| 25/12/2026 12:00 | 20/2026 | [ACHAT DE MATERIEL D’ENTRETIEN D’ELECTRICITE PUBLIQUE](2026-12-25_20-2026_434792.md) | Commune rurale de BOUHLOU | TAZA |
-
-## Clôturés (112)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 24/12/2026 10:00 | 37.2026 | [Achat de matériel d'entretien d'éclairage public.](2026-12-24_37-2026_434342.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
+| 23/12/2026 16:30 | 50/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-23_50-2026_434472.md) | Commune MESKALA | ESSAOUIRA |
+| 23/12/2026 16:00 | 14/BC/2026 | [Achat du petit matériel électrique pour la commune de Tancherfi, Caidat Mestegmeur, Cercle El Aioun, Province de Taourir](2026-12-23_14-BC-2026_434378.md) | Commune rurale de TANCHERFI | TAOURIRT |
 | 23/12/2026 14:00 | 23/2026/C.S | [Achat de matériel d'éclairage public pour le compte de la Commune Selouane](2026-12-23_23-2026-C-S_434034.md) | COLLECTIVITE TERRITORIALE SELOUANE | NADOR |
 | 23/12/2026 12:00 | 11/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-23_11-2026_432921.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 23/12/2026 12:00 | 50/2026 | [FOURNITURE DES COFFRETS D'ECLAIRAGE PUBLIC AU PROFIT DE LA COMMUNE MOGRANE - PROVINCE DE KENITRA](2026-12-23_50-2026_434133.md) | Collectivité territoriale MOGRANE | MAROC, KENITRA |
@@ -112,9 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 43/2026 | [Achat de matériels d'entretien d'éclairage public commune laaouinate province de jerada](2026-12-14_43-2026_429026.md) | Commune rurale de LAAOUINATE | JERADA |
 | 14/12/2026 09:05 | 35/2026 | [FOURNITURE DES LAMPES PROJECTEUR D'ENERGIE SOLAIRES INGELEC OU SIMILAIRE](2026-12-14_35-2026_426692.md) | Commune rurale de AIT BOUFOULE | MAROC, GUELMIM |
 | 14/12/2026 09:00 | 46/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-14_46-2026_427815.md) | Commune MESKALA | ESSAOUIRA |
-| 14/12/2026 09:00 | ASS22/2026 | [Achat de matériel d’entretien](2026-12-14_ASS22-2026_427535.md) | C.T. d'ASSADS | TAROUDANNT |
-| 14/12/2026 09:00 | 76/2026 | [Achat de matériel d'éclairage pour la Résidence de Mr le Gouverneur de la Province d'Assa Zag.](2026-12-14_76-2026_428432.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-| 14/12/2026 09:00 | 39/2026 | [ACHAT DE MATERIEL D’ENTRETIEN POUR LA COMMUNE D'AFERKAT EXERCICE 2026](2026-12-14_39-2026_428574.md) | Commune de AFERKAT | GUELMIM |
-| 13/12/2026 16:30 | 42-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 29-BC-2026 Le Président de la commune de boumalne dades d](2026-12-13_42-bc-2026_428593.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
-| 13/12/2026 15:00 | 49/2026 | [Achat de fourniture pour l'entretien d'éclairage public dans tous les douars de la commune.](2026-12-13_49-2026_427808.md) | Commune rurale de SIROUA | OUARZAZATE |
-| 13/12/2026 15:00 | 12/2026 | [achat de matériel d'entretien](2026-12-13_12-2026_426557.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |

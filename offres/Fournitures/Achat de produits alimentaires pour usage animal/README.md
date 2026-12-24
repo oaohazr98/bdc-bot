@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 12:05 | 41/2026 | [ACHAT DE NOURRITURE ET COMPLÉMENTS ALIMENTAIRES DES ANIMAUX DU PARC LAHBOUL](2026-12-25_41-2026_435522.md) | Commune urbaine de MEKNES | MEKNES |
+
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 23/12/2026 16:30 | 351/2026 | [Fourniture de consommables pour la FMPDF](2026-12-23_351-2026_434492.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
-| 25/12/2026 12:05 | 41/2026 | [ACHAT DE NOURRITURE ET COMPLÉMENTS ALIMENTAIRES DES ANIMAUX DU PARC LAHBOUL](2026-12-25_41-2026_435522.md) | Commune urbaine de MEKNES | MEKNES |
-
-## Clôturés (11)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 23/12/2026 14:00 | 81/2026/CMY | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N°24/2026/CMY. le président de la commune Moulay Yacoub déci](2026-12-23_81-2026-CMY_434165.md) | Commune urbaine de MOULAY-YACOUB | MOULAY-YACOUB |
 | 23/12/2026 13:00 | 14/2026 | [Achat d'aliments pour chiens et chats saisis au refuge des animaux errants.](2026-12-23_14-2026_434098.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES LA PRESERVATION DE L'HYGIENE OUEZZANE | MAROC, OUEZZANE |
 | 22/12/2026 10:00 | 27-INV-2026 | [Achat de produits Alimentaire pour l’atelier de la production animale de l’IPSM de Mohammedia](2026-12-22_27-INV-2026_433812.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |

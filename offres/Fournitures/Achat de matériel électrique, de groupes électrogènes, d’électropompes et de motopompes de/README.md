@@ -6,16 +6,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 24/12/2026 12:00 | 34/2026 | [Acquisition de huit motopompes diesel pour l’évacuation des eaux de pluies](2026-12-24_34-2026_434164.md) | Commune BOUGUEDRA | SAFI |
-| 24/12/2026 15:00 | 50/2026/AREP-CS | [ACHAT DE MATERIEL ELECTRIQUE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PREFECTURE DE CASABLANCA – REGION](2026-12-24_50-2026-AREP-CS_434509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 | 25/12/2026 12:00 | 21/2026 | [Achat pompe immergée Compris tours accessoire et cablage](2026-12-25_21-2026_435304.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 25/12/2026 12:00 | BC079-FSTS-2026 | [Achat d’équipements d’alimentation, de protection et de stockage de l’énergie photovoltaïque dans le cadre du projet Fih](2026-12-25_BC079-FSTS-2026_435336.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 16:00 | 19/2026 | [Fourniture et installation d’une électropompe immergée de relevage des eaux chargées au siège du CRI de la Région de l’O](2026-12-25_19-2026_434860.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 25/12/2026 20:00 | 32/2026 | [Fourniture , installation, raccordement et mise en service d’un onduleur triphasé de 120 kVA marque EATON ou similaire p](2026-12-25_32-2026_435954.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
+| 26/12/2026 17:00 | 28/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-26_28-2026_436511.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 
-## Clôturés (60)
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 15:00 | 50/2026/AREP-CS | [ACHAT DE MATERIEL ELECTRIQUE AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS – PREFECTURE DE CASABLANCA – REGION](2026-12-24_50-2026-AREP-CS_434509.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
+| 24/12/2026 12:00 | 34/2026 | [Acquisition de huit motopompes diesel pour l’évacuation des eaux de pluies](2026-12-24_34-2026_434164.md) | Commune BOUGUEDRA | SAFI |
 | 23/12/2026 12:00 | 05/2026 | [Achat des motopompes destiné aux éleveurs s relevant de la Région de Guelmim Oued Noun](2026-12-23_05-2026_434103.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE GUELMIM OUED NOUN | GUELMIM |
 | 23/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-23_24-2026_433944.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 22/12/2026 09:00 | 20/2026/CB | [ACHAT ET LIVRAISON DU MATÉRIEL ÉLECTRIQUE NÉCESSAIRE À L’ENTRETIEN ET À LA RÉPARATION DE L’ARMOIRE DE COMMANDE DE LA STA](2026-12-22_20-2026-CB_433011.md) | Commune rurale de BOURD | TAZA |

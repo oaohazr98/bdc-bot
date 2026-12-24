@@ -2,20 +2,23 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 24/12/2026 09:30 | 38/12/FNC/2026 | [Recharge des bouteilles de Gaz d'AZOTE, d’ARGON et d’Air synthétique pour le Département de Chimie de la Faculté des Sci](2026-12-24_38-12-FNC-2026_434564.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 12:00 | 71/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-24_71-2026_434756.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 25/12/2026 10:00 | 104/2026/CRRAR | [Achat de produits pharmaceutiques (non médicamenteux) pour le Centre Régional de la Recherche Agronomique de Rabat.](2026-12-25_104-2026-CRRAR_434921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 25/12/2026 10:00 | 64/2026 | [Achat de produits d’hygiène et de santé destinés aux services administratifs relevant de la direction provinciale de l’A](2026-12-25_64-2026_435223.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 25/12/2026 16:00 | 100/2026 | [Achat de produits pharmaceutiques](2026-12-25_100-2026_435195.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 26/12/2026 16:00 | 53/2026 | [Achat de produits pharmaceutique au profit du centre de santé de la cité universitaire de Settat](2026-12-26_53-2026_436453.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
+| 26/12/2026 18:30 | 139/CHPZ/2026 | [ACHAT DE KITS DE CATHÉTERS D’HÉMODIALYSE À DOUBLE LUMIÈRE POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_139-CHPZ-2026_436558.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
+| 26/12/2026 19:00 | BC-274-ISSS-2026 | [Achat de réactifs de laboratoire dans le cadre du projet simulation en santé de l’Institut Supérieur des Sciences de la ](2026-12-26_BC-274-ISSS-2026_436427.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 
-## Clôturés (80)
+## Clôturés (82)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 12:00 | 71/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-24_71-2026_434756.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
+| 24/12/2026 09:30 | 38/12/FNC/2026 | [Recharge des bouteilles de Gaz d'AZOTE, d’ARGON et d’Air synthétique pour le Département de Chimie de la Faculté des Sci](2026-12-24_38-12-FNC-2026_434564.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 23/12/2026 12:00 | 17/2026/CRRAAGD | [Achat de gaz pour les laboratoires relevant du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_17-2026-CRRAAGD_434090.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 22/12/2026 15:00 | 15/DSHH/2026/GST-CS | [ACHAT DE BANDELETTES REACTIVES POUR LE DOSAGE DE GLYCEMIE POUR LE DISTRICT SANITAIRE HAY HASSANI](2026-12-22_15-DSHH-2026-GST-CS_433416.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 22/12/2026 09:00 | 05/2026 | [Achat de produit dératisation](2026-12-22_05-2026_433282.md) | GROUPEMENT DES COMMUNES KISSANE | ZAGORA |

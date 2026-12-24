@@ -2,30 +2,34 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 14:30 | 11392/sar | [ACHAT DE GASOIL DESTINE AU FONCTIONNEMENT DES GROUPES ÉLECTROGÈNES AU SIÈGE DE LA SÛRETÉ RÉGIONALE DE TAZA,GMMO4/4 TAZA ](2026-12-23_11392-sar_434312.md) | CHEF DE LA SURETE REGIONALE TAZA | TAZA |
-| 24/12/2026 10:00 | 35/2026/BP/PFG | [Achat de carburant au profit du Conseil Provincial de Figuig](2026-12-24_35-2026-BP-PFG_434317.md) | Province de FIGUIG | MAROC, FIGUIG |
-| 24/12/2026 10:00 | 04/2026 | [ACHAT ET LIVRAISON DE CARBURANT – GASOIL - NECESSAIRE AU CHAUFFAGE DES DEUX PISCINES COUVERTES : MARTIL ET MDIQ RELEVANT](2026-12-24_04-2026_434600.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
-| 24/12/2026 10:00 | 05/2026 | [Achat de carburants.](2026-12-24_05-2026_434595.md) | Commune rurale de ANERGUI | MAROC, AZILAL |
+| 25/12/2026 09:00 | 34/2026/TAGULEFT | [Achat de carburant.](2026-12-25_34-2026-TAGULEFT_435326.md) | Commune rurale de TAGLEFT | AZILAL |
+| 25/12/2026 11:00 | 34/2026 | [Achat de carburants](2026-12-25_34-2026_435317.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
+| 25/12/2026 13:00 | 01/2026 | [Achat de carburant au profit de la Commune Territoriale Al Manzla](2026-12-25_01-2026_435520.md) | Commune rurale de AL MANZLA | TANGER-ASSILAH |
+| 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
+| 26/12/2026 11:00 | 18/2026 | [achat des carburants au profit des engins des groupements](2026-12-26_18-2026_435846.md) | Commune rurale de BNI FAGHLOUM | CHEFCHAOUEN |
+| 28/12/2026 10:00 | 15/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-28_15-2026_436294.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
+| 28/12/2026 12:00 | 24-2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2026-12-28_24-2026_436356.md) | Commune TAFETACHTE | ESSAOUIRA |
+| 28/12/2026 12:00 | 19/2026 | [ACHAT DE CARBURANTS (gasoil).](2026-12-28_19-2026_436030.md) | Commune rurale de OUAOUMANA | KHENIFRA |
+
+## Clôturés (97)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 15:00 | 16/IDA/2026 | [ACHAT DE CARBURANTS POUR VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE TERRITORIALE IDAOUGMAD PROVIN](2026-12-24_16-IDA-2026_434994.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
+| 24/12/2026 15:00 | 43/2026 | [l'Achat du carburant](2026-12-24_43-2026_434825.md) | Commune urbaine de BERRECHID | BERRECHID |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 24/12/2026 12:00 | 59/2026/DRKK | [Recharge des cartes de carburant pour les véhicules de la CNSS Direction Régionale Kenitra Khemisset concernant le Quatr](2026-12-24_59-2026-DRKK_434514.md) | CNSS DIRECTION REGIONALE DE KENITRA KHEMISSET | MAROC, KENITRA |
 | 24/12/2026 12:00 | 50/2026/CUM | [Achat de Combustibles (Gasoil) pour les besoins de fonctionnement de la Cité Universitaire de Meknès](2026-12-24_50-2026-CUM_434613.md) | CITE UNIVERSITAIRE MEKNES | MEKNES |
 | 24/12/2026 12:00 | 15/2026 | [Achat de Gasoil pour l'aménagement des pistes relevant de la commune de sidi boulanouar province de PREFECTURE OUJDA ANG](2026-12-24_15-2026_434697.md) | Commune rurale de SIDI BOULENOIR | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 17/2026 | [ACHAT DE CARBURANT](2026-12-24_17-2026_434660.md) | Commune IMINDOUNIT | CHICHAOUA |
-| 24/12/2026 15:00 | 16/IDA/2026 | [ACHAT DE CARBURANTS POUR VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE TERRITORIALE IDAOUGMAD PROVIN](2026-12-24_16-IDA-2026_434994.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
-| 24/12/2026 15:00 | 43/2026 | [l'Achat du carburant](2026-12-24_43-2026_434825.md) | Commune urbaine de BERRECHID | BERRECHID |
-| 25/12/2026 09:00 | 34/2026/TAGULEFT | [Achat de carburant.](2026-12-25_34-2026-TAGULEFT_435326.md) | Commune rurale de TAGLEFT | AZILAL |
-| 25/12/2026 11:00 | 34/2026 | [Achat de carburants](2026-12-25_34-2026_435317.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
-| 25/12/2026 13:00 | 01/2026 | [Achat de carburant au profit de la Commune Territoriale Al Manzla](2026-12-25_01-2026_435520.md) | Commune rurale de AL MANZLA | TANGER-ASSILAH |
-| 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
-
-## Clôturés (86)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 24/12/2026 10:00 | 35/2026/BP/PFG | [Achat de carburant au profit du Conseil Provincial de Figuig](2026-12-24_35-2026-BP-PFG_434317.md) | Province de FIGUIG | MAROC, FIGUIG |
+| 24/12/2026 10:00 | 04/2026 | [ACHAT ET LIVRAISON DE CARBURANT – GASOIL - NECESSAIRE AU CHAUFFAGE DES DEUX PISCINES COUVERTES : MARTIL ET MDIQ RELEVANT](2026-12-24_04-2026_434600.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
+| 24/12/2026 10:00 | 05/2026 | [Achat de carburants.](2026-12-24_05-2026_434595.md) | Commune rurale de ANERGUI | MAROC, AZILAL |
+| 23/12/2026 14:30 | 11392/sar | [ACHAT DE GASOIL DESTINE AU FONCTIONNEMENT DES GROUPES ÉLECTROGÈNES AU SIÈGE DE LA SÛRETÉ RÉGIONALE DE TAZA,GMMO4/4 TAZA ](2026-12-23_11392-sar_434312.md) | CHEF DE LA SURETE REGIONALE TAZA | TAZA |
 | 23/12/2026 14:00 | 33/2026/BC/CTN | [ACHAT DE CARBURANT.](2026-12-23_33-2026-BC-CTN_433994.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 23/12/2026 13:30 | 20/bp/2026 | [Achat de carburant](2026-12-23_20-bp-2026_434254.md) | PROVINCE DE MIDELT | MIDELT |
 | 23/12/2026 12:00 | 10/2026 | [Achat de carburant](2026-12-23_10-2026_434052.md) | Commune SIDI AB LJALIL | ESSAOUIRA |

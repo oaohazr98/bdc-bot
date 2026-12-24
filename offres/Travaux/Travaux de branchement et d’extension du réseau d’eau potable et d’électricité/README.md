@@ -2,23 +2,27 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:30 | 18/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_18-2026_434146.md) | Commune rurale de OUAOUMANA | KHENIFRA |
-| 24/12/2026 15:00 | 33/2026 | [Electrification en réseau basse tension d’un puits sis au village EL HARET CT M’ZEFROUNE province ouezzane](2026-12-24_33-2026_435015.md) | Commune rurale de MZEFROUNE | OUEZZANE |
-| 24/12/2026 15:00 | 68/2026/CM | [Travaux d’extension du réseau d’alimentation en eau potable par l’ajout de bornes fontaines dans 6 douars de la commune ](2026-12-24_68-2026-CM_434966.md) | COMMUNE MSILA | TAZA |
 | 25/12/2026 09:00 | 29/2026 | [Travaux de branchement d'électricité de l'annexe du centre régional des métiers d'enseignement et de formation de la rég](2026-12-25_29-2026_435307.md) | CENTRE REGIONAL DES METIERS DE L’EDUCATION ET DE LA FORMATION DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 25/12/2026 11:00 | 37/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ELWOROUD ET LOGEMENT CAÏD ANNEXE ELWOROUD A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_37-BG-2026_435194.md) | Gouverneur de la Province de Tinghir | TINGHIR |
 | 25/12/2026 11:00 | 38/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ENNASSIM ET LOGEMENT CAÏD ANNEXE ENNASSIM A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_38-BG-2026_435191.md) | Gouverneur de la Province de Tinghir | TINGHIR |
 | 25/12/2026 12:00 | 16/2026 | [Travaux de renforcement de l’alimentation en eau potable de l’EMFMBTP SETTAT.](2026-12-25_16-2026_435354.md) | OFPPT / ECOLE MOHAMMED VI DE FORMATION DANS LES METIERS DU BATIMENT ET DES TRAVAUX PUBLICS | MAROC, SETTAT |
 | 25/12/2026 16:00 | 79/2026/TDL | [TRAVAUX DE BRANCHEMENT 2EME CATEGORIE PT H61 100 KVA AU DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA – TADLA BENI-MELLA](2026-12-25_79-2026-TDL_435003.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 25/12/2026 17:30 | 51/BC2026 | [TRAVAUX DE BRANCHEMENT AU RESEAUX PUBLIC DE L’EAUX POTABLE DU CENTRE DE FORMATION DU PRESCOLAIRE RELEVANT DE LA DIRECTIO](2026-12-25_51-BC2026_435933.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
+| 25/12/2026 17:45 | 52/BC2026 | [Travaux d’électrification et branchement aux réseaux public d’électricité du centre de formation du préscolaire relevant](2026-12-25_52-BC2026_435937.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
+| 25/12/2026 18:00 | 53/BC2026 | [Travaux de séparation et branchement des compteurs d’eau et d’Electricité du Siège de la Direction provinciale de l’AREF](2026-12-25_53-BC2026_435946.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
+| 26/12/2026 12:00 | 378FSTM/2026 | [Travaux de plomberie et électricité à la FSTM](2026-12-26_378FSTM-2026_435969.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 
-## Clôturés (53)
+## Clôturés (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 15:00 | 33/2026 | [Electrification en réseau basse tension d’un puits sis au village EL HARET CT M’ZEFROUNE province ouezzane](2026-12-24_33-2026_435015.md) | Commune rurale de MZEFROUNE | OUEZZANE |
+| 24/12/2026 15:00 | 68/2026/CM | [Travaux d’extension du réseau d’alimentation en eau potable par l’ajout de bornes fontaines dans 6 douars de la commune ](2026-12-24_68-2026-CM_434966.md) | COMMUNE MSILA | TAZA |
+| 23/12/2026 15:30 | 18/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_18-2026_434146.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 23/12/2026 12:00 | 17/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_17-2026_433917.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 22/12/2026 15:00 | 34-2026 | [Electrification 1ier catégorie de deux logements sis au douar tigdit à la commune IDAOUIAZZA ( compteur 2 fils)](2026-12-22_34-2026_433174.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 22/12/2026 12:00 | 37/2026 | [Fourniture et pose de deux poteaux d’éclairage public, y compris luminaires LED, pointes lumineuses et jupes décoratives](2026-12-22_37-2026_432476.md) | Commune urbaine de BOUFKRANE | MEKNES |

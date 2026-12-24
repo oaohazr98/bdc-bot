@@ -2,12 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 10:00 | R4/BCHSR/15/2026 | [Achat d'instrumentation médico-technique](2026-12-28_R4-BCHSR-15-2026_436264.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 28/12/2026 10:30 | HER/50/2026 | [ACHAT D'INSTRUMENTATION MEDICO-TECHNIQUE](2026-12-28_HER-50-2026_436358.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | R2/BCHSR/49/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-49-2026_434023.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 28/12/2026 11:00 | R2/BCHSR/47/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-47-2026_434011.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 28/12/2026 11:00 | R1/BCHSR/58/2026 | [Achat d'instrumentation médico-technique](2026-12-28_R1-BCHSR-58-2026_436270.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 28/12/2026 11:00 | HPPS/8/2026 | [ACHAT DES INSTRUMENTATIONS DE POLYSOMNOGRAPHIE ALICE 6](2026-12-28_HPPS-8-2026_436158.md) | GST - HOPITAL DE PNEUMO PHTISIO SALE | MAROC, SALE |
+| 29/12/2026 14:00 | 85/2026/SAD/GSTTTA | [L’Achat des instruments de la greffe de cornée pour le service d’ophtalmologie.](2026-12-29_85-2026-SAD-GSTTTA_435986.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (31)
 

@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 29/12/2026 09:00 | 024/26 | [Travaux d'aménagement et d'entretien des bâtiments de l'Aéroport d'Ifrane](2026-12-29_024-26_435956.md) | ONDA - AEROPORT IFRANE | IFRANE |
 
 ## Clôturés (3)
 

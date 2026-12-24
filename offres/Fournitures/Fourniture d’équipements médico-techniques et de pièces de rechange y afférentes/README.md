@@ -2,28 +2,35 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 16:15 | 09/2026 | [Achat de Paravent Médical modulaire mobile pour les centres de santé, HP Sidi Bennour et HP Zemamra relevant de la Distr](2026-12-23_09-2026_434337.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-| 24/12/2026 10:00 | 96/2026 | [L'achat de petit matériel de lutte antivectorielle](2026-12-24_96-2026_434479.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 25/12/2026 20:00 | 33/2026 | [Fourniture, installation et mise en service d’un reprographe médical à 3 tiroirs pour le scanner afférent au service de ](2026-12-25_33-2026_435983.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
+| 26/12/2026 09:00 | 78/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-26_78-2026_435891.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 26/12/2026 15:00 | 45/2026 | [Achat de matériel d’orthopédie traumatologie pour le district sanitaire Ain Chock](2026-12-26_45-2026_436364.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 26/12/2026 18:40 | 140/CHPZ/2026 | [ACHAT DE PAPIER THERMIQUE POUR ÉLECTROCARDIOGRAPHE (ECG) POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_140-CHPZ-2026_436570.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
+| 27/12/2026 12:00 | 27/DSHH/2026/GST-CS | [ACQUISITION DE MATERIEL MEDICOTECHNIQUE POUR LES ESSP RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-27_27-DSHH-2026-GST-CS_436564.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+
+## Clôturés (90)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 24/12/2026 16:30 | 34/2026 | [Achat de thermomètre pour mesurer la température pour réfrigérateur de la pharmacie relevant du District Sanitaire Casa-](2026-12-24_34-2026_435213.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 24/12/2026 16:30 | 32/2026 | [Achat de paravent médical relevant du District Sanitaire Casa-Anfa.](2026-12-24_32-2026_435140.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 24/12/2026 16:00 | 256/2026 | [Achat d'un automate d’immunologiquement Multi-paramétriquement pour l'hôpital Mohamed v de chefchaouen](2026-12-24_256-2026_435157.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 24/12/2026 16:00 | 76/2026 | [Achat, Installation Et Mise En Marche De Matériel Médico-Technique Au Profit Des Etablissements Sanitaires Relevant Du D](2026-12-24_76-2026_434853.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 24/12/2026 14:30 | 11/2026 | [Achat des Manodétendeurs avec débitmètre à bille de La District sanitaire de Sidi Bennour.](2026-12-24_11-2026_434705.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 24/12/2026 12:00 | 124/2026/CHM6M | [Acquisition de containers de stérilisation sans consommables au profit du bloc opératoire pédiatrique de l'Hôpital Mère ](2026-12-24_124-2026-CHM6M_434366.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | 126/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-24_126-2026-CHM6M_434394.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | 125/2026/CHM6M | [Achat de pièces de rechange de matériel médico-technique pour les besoins de l'Hôpital Ibn Tofail, relevant du Centre Ho](2026-12-24_125-2026-CHM6M_434385.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 24/12/2026 12:00 | BCHMS/51/2026 | [ACHAT D'UN APPAREIL DE REEDUCATION PERINEALE](2026-12-24_BCHMS-51-2026_434729.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
-| 24/12/2026 14:30 | 11/2026 | [Achat des Manodétendeurs avec débitmètre à bille de La District sanitaire de Sidi Bennour.](2026-12-24_11-2026_434705.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-| 24/12/2026 16:00 | 256/2026 | [Achat d'un automate d’immunologiquement Multi-paramétriquement pour l'hôpital Mohamed v de chefchaouen](2026-12-24_256-2026_435157.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 24/12/2026 16:00 | 76/2026 | [Achat, Installation Et Mise En Marche De Matériel Médico-Technique Au Profit Des Etablissements Sanitaires Relevant Du D](2026-12-24_76-2026_434853.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
-| 24/12/2026 16:30 | 34/2026 | [Achat de thermomètre pour mesurer la température pour réfrigérateur de la pharmacie relevant du District Sanitaire Casa-](2026-12-24_34-2026_435213.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 24/12/2026 16:30 | 32/2026 | [Achat de paravent médical relevant du District Sanitaire Casa-Anfa.](2026-12-24_32-2026_435140.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
-| 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-
-## Clôturés (79)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 24/12/2026 10:00 | 96/2026 | [L'achat de petit matériel de lutte antivectorielle](2026-12-24_96-2026_434479.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
+| 23/12/2026 16:15 | 09/2026 | [Achat de Paravent Médical modulaire mobile pour les centres de santé, HP Sidi Bennour et HP Zemamra relevant de la Distr](2026-12-23_09-2026_434337.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:00 | 102/2026/ESTg/GSTTTA | [Achat du matériel médico-hospitalier destiné aux différentes formations sanitaires relevant du district sanitaire de Tan](2026-12-23_102-2026-ESTg-GSTTTA_431049.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 22/12/2026 14:00 | 204/AE/2026 | [Acquisition de l' Extension du secours électrique à l'ensemble du nouveau bâtiment](2026-12-22_204-AE-2026_433151.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 22/12/2026 12:00 | 120/2026/CHM6M | [Acquisition et installation d'une table opératoire mécanique multidisciplinaire pour les besoins de l'hôpital Arrazi rel](2026-12-22_120-2026-CHM6M_432307.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |

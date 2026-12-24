@@ -2,9 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (2)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:00 | 42/DP/AHU/2026 | [Travaux de réparation et de remise en état des pompes et équipements techniques](2026-12-28_42-DP-AHU-2026_436043.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
+| 28/12/2026 12:00 | DP_052/NDR/26 | [La maintenance préventive et corrective des systèmes de climatisation de l’Aéroport de Nador el Aroui](2026-12-28_DP_052-NDR-26_435953.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
 
 ## Clôturés (2)
 

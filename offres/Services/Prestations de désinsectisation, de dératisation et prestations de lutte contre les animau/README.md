@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 10:20 | 82/ONSSA/DRFM/2026 | [Prestations de lutte contre les ravageurs divers au profit des services de la Direction Régionale de l’ONSSA à Fès-Meknè](2026-12-28_82-ONSSA-DRFM-2026_436242.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, BOULEMANE, TAOUNATE, TAZA |
 
 ## Clôturés (1)
 

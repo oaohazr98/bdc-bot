@@ -2,26 +2,30 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 15:00 | 85/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-23_85-2026-CT_434140.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
-| 23/12/2026 16:00 | 49/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-23_49-2026_434436.md) | Commune MESKALA | ESSAOUIRA |
-| 24/12/2026 10:00 | 20/2026 | [ACHAT DE TOUT-VENANT AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION D'AMENAGEMENT](2026-12-24_20-2026_434606.md) | Province de EL HAJEB | EL-HAJEB |
-| 24/12/2026 12:00 | 97/2026/C.J | [Ciment DWAM 55](2026-12-24_97-2026-C-J_434678.md) | Commune urbaine de JERADA | JERADA |
-| 24/12/2026 12:30 | 29/2026 | [ACHAT DE PEINTURE](2026-12-24_29-2026_434849.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
-| 24/12/2026 14:00 | 41/CTASRIR/2026 | [Achat de chaux](2026-12-24_41-CTASRIR-2026_434919.md) | Commune d' ASRIR | GUELMIM |
-| 24/12/2026 15:00 | 29/2026 | [Achat de tout venant GNF pour le compte de la commune Ain Jemaa](2026-12-24_29-2026_434850.md) | COMMUNE AIN JEMAA | MEKNES |
-| 24/12/2026 15:30 | 29/2026 | [Achat de ciment](2026-12-24_29-2026_435139.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
-| 24/12/2026 15:30 | 28/2026 | [Achat de matériaux de construction pour l’entretien des cimetières.](2026-12-24_28-2026_435112.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 25/12/2026 12:00 | 33/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE](2026-12-25_33-2026_434761.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 25/12/2026 12:20 | 32/2026 | [Fourniture de peinture rouge Mamonia 30kg ( 1choix)](2026-12-25_32-2026_435464.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
+| 25/12/2026 18:00 | 56/2026 | [achat d’articles de peinture et accessoires pour la prison locale d’Essaouira 2](2026-12-25_56-2026_435924.md) | DIRECTEUR DE LA PRISON D'ESSAOUIRA | MAROC, ESSAOUIRA |
+| 26/12/2026 14:00 | 33/DATUTE/STE/2026 | [ACHAT DE CIMENT AU PROFIT DE LA COMMUNE DE TAZA PROVINCE DE TAZA,](2026-12-26_33-DATUTE-STE-2026_436126.md) | Commune urbaine de TAZA | TAZA |
+| 28/12/2026 11:00 | 31/2026 | [Achat de produit brut des carrières (fourniture de tout-venant roulé)](2026-12-28_31-2026_435853.md) | Commune rurale de BRACHOUA | KHEMISSET |
+| 28/12/2026 12:00 | 49/2026 | [Achat de produits de peinture , outillage d’application. La peinture est destinée aux travaux d’entretien ,de maintenanc](2026-12-28_49-2026_436373.md) | Arrondissement de BETTANA | SALE |
 
-## Clôturés (167)
+## Clôturés (176)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 24/12/2026 15:30 | 29/2026 | [Achat de ciment](2026-12-24_29-2026_435139.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
+| 24/12/2026 15:30 | 28/2026 | [Achat de matériaux de construction pour l’entretien des cimetières.](2026-12-24_28-2026_435112.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
+| 24/12/2026 15:00 | 29/2026 | [Achat de tout venant GNF pour le compte de la commune Ain Jemaa](2026-12-24_29-2026_434850.md) | COMMUNE AIN JEMAA | MEKNES |
+| 24/12/2026 14:00 | 41/CTASRIR/2026 | [Achat de chaux](2026-12-24_41-CTASRIR-2026_434919.md) | Commune d' ASRIR | GUELMIM |
+| 24/12/2026 12:30 | 29/2026 | [ACHAT DE PEINTURE](2026-12-24_29-2026_434849.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
+| 24/12/2026 12:00 | 97/2026/C.J | [Ciment DWAM 55](2026-12-24_97-2026-C-J_434678.md) | Commune urbaine de JERADA | JERADA |
+| 24/12/2026 10:00 | 20/2026 | [ACHAT DE TOUT-VENANT AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB POUR L'EXECUTION DE DIFFERENTES OPERARTION D'AMENAGEMENT](2026-12-24_20-2026_434606.md) | Province de EL HAJEB | EL-HAJEB |
+| 23/12/2026 16:00 | 49/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-23_49-2026_434436.md) | Commune MESKALA | ESSAOUIRA |
+| 23/12/2026 15:00 | 85/2026/CT | [ACHAT DE PEINTURE EN FAVEUR DE LA COMMUNE TEMSIA](2026-12-23_85-2026-CT_434140.md) | Commune de TEMSIA | MAROC, INEZGANE-AIT MELLOUL |
 | 23/12/2026 14:15 | 38/2026 | [ACHAT DE PEINTURE.](2026-12-23_38-2026_434326.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
 | 23/12/2026 12:30 | 46/2026/CAM | [Achat de produits bruts des carrières pour les besoins des services communaux à la commune Ait Melloul.](2026-12-23_46-2026-CAM_434177.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 23/12/2026 12:30 | 26/2026 | [Achat de ciment trottoirs et carreaux](2026-12-23_26-2026_433986.md) | Commune EL GOURAANI | SAFI |
@@ -113,12 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 15/12/2026 10:15 | 751/CAL/2026 | [achat de produits bruts des carrières](2026-12-15_751-CAL-2026_428616.md) | CT AIN LOUH | IFRANE |
 | 14/12/2026 16:00 | 47/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-14_47-2026_428624.md) | Commune MESKALA | ESSAOUIRA |
-| 14/12/2026 16:00 | 18/WRLSH/PT/CRT/2026 | [Achat de peinture pour le compte de la commune de TAH.](2026-12-14_18-WRLSH-PT-CRT-2026_429385.md) | Commune rurale de TAH | TARFAYA |
-| 14/12/2026 15:30 | 14/2026 | [Achat de peinture](2026-12-14_14-2026_428874.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
-| 14/12/2026 15:30 | 112/PMMP/PLA2/2026 | [Achat des articles de Ferronnerie au profit de la prison locale El Arjat 2](2026-12-14_112-PMMP-PLA2-2026_429400.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 2 | SALE |
-| 14/12/2026 15:25 | 161/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR LA CONFECTION DES CERCUEILS DANS LE CADRE DE LUTTE CONTRE LES CATASTROPHES NATUR](2026-12-14_161-2026_429419.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 15:00 | 33/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION AU PROFIT DE LA COMMUNE ASNI](2026-12-14_33-2026_427434.md) | Commune ASNI | AL HAOUZ |
-| 14/12/2026 15:00 | 160/2026 | [ACHAT DE MATERIAUX DE CONSTRUCTION POUR L’ENTRETIEN ET REPARATION DU LOGEMENT ADMINISTRTIF DU GOUVERNEUR DE LA PROVINCE ](2026-12-14_160-2026_428931.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 14/12/2026 14:30 | BC/TA46/2026 | [Fourniture des matériaux de construction pour l’entretien du réseau routier de la Direction Provinciale de l’Equipement,](2026-12-14_BC-TA46-2026_429368.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 14/12/2026 13:30 | 41/2026 | [achat des briques](2026-12-14_41-2026_428247.md) | Commune de Krifate | FQUIH BEN SALAH |
-| 14/12/2026 13:00 | 18/2026 | [Achat de peinture](2026-12-14_18-2026_426961.md) | Commune rurale de JAHJOUH | EL-HAJEB |

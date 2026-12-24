@@ -2,19 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 23/12/2026 19:20 | 45/12/FNC/2026 | [Remise en état et de recharge des extincteurs.](2026-12-23_45-12-FNC-2026_434093.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 24/12/2026 10:30 | 35/2026 | [Acquisition du matériel et des équipements nécessaires à la lutte contre les inondations et à la prévention des catastro](2026-12-24_35-2026_434468.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
-| 24/12/2026 12:00 | 04/ZK/26 | [BARRIERES METALLIQUES - CADRE METALLIQUE GALVANISE TUBE DE 33mm²/ELEMENT VERTICAUX AUX BARRES MONTANTES . CONCUS CADRE G](2026-12-24_04-ZK-26_434630.md) | Commune rurale de ZAOUIAT LAKOUACEM | EL JADIDA |
+| 28/12/2026 15:00 | C108-2026 | [Fourniture de chaussures de sécurité & Sabots de laboratoire](2026-12-28_C108-2026_435884.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
+
+## Clôturés (25)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
 | 24/12/2026 15:00 | 18-2026 | [Recharge et Réparation des extincteurs installés dans les établissements de la formation professionnelle relevant du com](2026-12-24_18-2026_435042.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MDIQ FNIDEQ | MDIQ-FNIDEQ |
-
-## Clôturés (21)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 24/12/2026 12:00 | 04/ZK/26 | [BARRIERES METALLIQUES - CADRE METALLIQUE GALVANISE TUBE DE 33mm²/ELEMENT VERTICAUX AUX BARRES MONTANTES . CONCUS CADRE G](2026-12-24_04-ZK-26_434630.md) | Commune rurale de ZAOUIAT LAKOUACEM | EL JADIDA |
+| 24/12/2026 10:30 | 35/2026 | [Acquisition du matériel et des équipements nécessaires à la lutte contre les inondations et à la prévention des catastro](2026-12-24_35-2026_434468.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
+| 23/12/2026 19:20 | 45/12/FNC/2026 | [Remise en état et de recharge des extincteurs.](2026-12-23_45-12-FNC-2026_434093.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 23/12/2026 13:00 | 40/2026 | [ACHAT DE MATÉRIEL ET D’ÉQUIPEMENTS DE LUTTE CONTRE LES INCENDIES AU PROFIT DE LA COMMUNE AGUERD.](2026-12-23_40-2026_433995.md) | Commune AGUERD | ESSAOUIRA |
 | 22/12/2026 13:30 | 32-2026 | [Achat et livraison de petit matériel contre incendie pour la commune IDAOUIAZZA](2026-12-22_32-2026_433039.md) | Commune rurale de IDA OU AAZZA | ESSAOUIRA |
 | 18/12/2026 15:00 | 47/2026/CUK1 | [Acquisition des détecteurs de fumée de la Cité Universitaire Kénitra 1.](2026-12-18_47-2026-CUK1_431914.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |

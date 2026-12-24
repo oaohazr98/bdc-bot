@@ -2,10 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | DP-083_FES/26 | [FOURNITURE D’OUTILLAGE ET PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-28_DP-083_FES-26_436540.md) | ONDA - AEROPORT FES SAIS | MAROC, FES |
 | 30/12/2026 12:00 | DP_042/DAL-DACH/2026 | [Fourniture d’un écran interactif.](2026-12-30_DP_042-DAL-DACH-2026_435472.md) | OFFICE NATIONAL DES AEROPORTS | NOUACEUR |
 
 ## Clôturés (2)

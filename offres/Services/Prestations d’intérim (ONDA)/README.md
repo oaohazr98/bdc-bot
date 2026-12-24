@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 09:00 | 0045/DP/EUN/2026 | [Externalisation des prestations rendues au niveau des comptoirs d’information au sein de l’aéroport Laâyoune Hassan 1er ](2026-12-25_0045-DP-EUN-2026_435079.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
+| 28/12/2026 10:00 | 038/ACHAT/ONDA/DKH/2026 | [Prestation rendue au niveau du comptoir d’information au sein de l’aéroport de Dakhla pour la période allant du 01/01/20](2026-12-28_038-ACHAT-ONDA-DKH-2026_436224.md) | ONDA - AEROPORT DAKHLA | OUED ED DAHAB, AOUSSERD, DAKHLA |
 
 ## Clôturés (2)
 
