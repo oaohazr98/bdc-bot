@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 173FCT-FSAC/2026 | [Soutenance de thèse, le lundi 28 décembre 2026 (Laboratoire de Physique des Matériaux Avancés et Thermiques -FSAC)](2026-12-25_173FCT-FSAC-2026_435632.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 25/12/2026 14:00 | 60/12/FNC2026 | [Achat d’articles affiche, dossier… en faveur d’équipe de recherche ERSS](2026-12-25_60-12-FNC2026_435001.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 15:00 | 44/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-25_44-2026_435732.md) | COMMUNE MAJJATE | MEKNES |
 | 25/12/2026 16:30 | 49/2026/FLSHO | [Frais d'organisation d’une Journée d'étude](2026-12-25_49-2026-FLSHO_435873.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:30 | 04RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-25_04RFM-2026_435814.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
 | 25/12/2026 17:00 | 73/2026 | [Pause café à l’occasion d'une visite de la commission provincial au prison locale de Rommani](2026-12-25_73-2026_435911.md) | DIRECTION DE LA PRISON LOCALE DE ROMMANI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
@@ -17,10 +14,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:25 | 38/12/FNC/2026 | [Location d'une Salle de conférence équipée dans un hôtel 4 étoiles à Agadir avec Pousse-cafés (30 Décembre 2026) LAGAGE](2026-12-27_38-12-FNC-2026_436860.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 14:00 | 175/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-28_175-2026-FSO_436805.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (58)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 44/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-25_44-2026_435732.md) | COMMUNE MAJJATE | MEKNES |
+| 25/12/2026 14:00 | 173FCT-FSAC/2026 | [Soutenance de thèse, le lundi 28 décembre 2026 (Laboratoire de Physique des Matériaux Avancés et Thermiques -FSAC)](2026-12-25_173FCT-FSAC-2026_435632.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 25/12/2026 14:00 | 60/12/FNC2026 | [Achat d’articles affiche, dossier… en faveur d’équipe de recherche ERSS](2026-12-25_60-12-FNC2026_435001.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 13:00 | 64/26 | [organisation manifestation culturelle et scientifiques](2026-12-25_64-26_435451.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 13:00 | 134/2026 | [Organisation de manifestations culturelles et sportives](2026-12-24_134-2026_434859.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 12:00 | Consultation152-2026ENSAM | [Prestations de réception et restauration pour laboratoires LMIMP le 29/12/2026 au profit de L'ENSAM de Meknès](2026-12-24_Consultation152-2026ENSAM_434584.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

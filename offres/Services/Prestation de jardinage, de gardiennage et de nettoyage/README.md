@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 58/12/FNC/2026 | [frais de nettoyage et d'entretien de propreté des locaux de la Faculté des Lettres et des Sciences Humaines d’Agadir Du ](2026-12-25_58-12-FNC-2026_434946.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 15:00 | 97/BG/2026 | [Prestations de nettoyage du siège de la Préfecture d'Arrondissement Hay Hassani -Casablanca- et de la piscine de la rési](2026-12-25_97-BG-2026_435716.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE HAY HASSANI | CASABLANCA |
 | 25/12/2026 16:00 | 85/2026 | [Gardiennage et sécurité et nettoyage relative à l’organisation de la foire provinciale d’artisanat à Taroudant Du 23 au ](2026-12-25_85-2026_434640.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 25/12/2026 16:00 | 2/1/FNC/2027 | [Prestation de service de jardinage et d’entretien des espaces verts de l’ESEF Ait Melloul (2 Agents) Du 01/01/2027 Au 31](2026-12-25_2-1-FNC-2027_435781.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 16:00 | 1/1/FNC/2027 | [Prestations de nettoyage des locaux de l'ESEF Aït Melloul (5 agents) pour une durée de12 mois (du 1er janvier 2027 au 31](2026-12-25_1-1-FNC-2027_435752.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -24,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 15:00 | 10/12/FNC/2026 | [Frais de nettoyage et d'entretien de propriété des locaux de Faculté de Médecine et de Pharmacie de Laâyoune du 04/01/20](2026-12-26_10-12-FNC-2026_436201.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 26/12/2026 18:00 | 24/FNC/2026/FSAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté des sciences appliquées ](2026-12-26_24-FNC-2026-FSAO_436404.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 28/12/2026 09:00 | 31/RABAT/2026 | [Prestations de gardiennage du bâtiment abritant le Centre Régional de Formation et de Développement des Capacités Ksibiy](2026-12-28_31-RABAT-2026_436434.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | SIDI SLIMANE |
+| 28/12/2026 09:00 | 384FSTM/2026 | [Nettoyage, Collecte, conditionnement, transport et traitement et des déchets chimiques issus des laboratoires de la FSTM](2026-12-28_384FSTM-2026_436873.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 10:00 | 50/2026 | [Nettoyage des locaux de police relevant du commandement de la prefecture de police de tetouan.](2026-12-28_50-2026_435201.md) | CHEF DE LA SURETE DE TETOUAN | MAROC, MDIQ-FNIDEQ, TETOUAN, LARACHE |
 | 28/12/2026 10:00 | 160/2026 | [Entretien et nettoyage des bâtiments administratifs, techniques et pédagogiques et de leurs dépendances dans les établis](2026-12-28_160-2026_436439.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 28/12/2026 10:00 | 41/2026/ADS/CRCASA | [Réalisation des prestations de nettoyage des locaux de l’agence de développement social.](2026-12-28_41-2026-ADS-CRCASA_435750.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION CASABLANCA-SETTAT | CASABLANCA, SETTAT |
@@ -41,15 +40,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 11/12/FNC/2026 | [Jardinage des Espaces Verts de l’ENSIASD Taroudant pour la période allant du 01/01/2027 jusqu’au 30/06/2027](2026-12-28_11-12-FNC-2026_436640.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 12:00 | 10/12/FNC/2026 | [Nettoyage des locaux au profit de l’ENSIASD Taroudant du 01/01/2027 au 30/06/2027](2026-12-28_10-12-FNC-2026_436637.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 12:00 | 12/12/FNC/2026 | [Nettoyage des locaux au profit de l’ENSIASD Taroudant du 01/01/2027 au 30/06/2027](2026-12-28_12-12-FNC-2026_436694.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 29/12/2026 10:00 | 15/ADS-CRDT/2026 | [Réalisation des prestations de nettoyage et d’entretien et d’embellissement des espaces verts dans le local de la coordi](2026-12-29_15-ADS-CRDT-2026_436768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DRAA - TAFILALET | ERRACHIDIA |
+| 29/12/2026 10:00 | 14/ADS-CRDT/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-29_14-ADS-CRDT-2026_436760.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DRAA - TAFILALET | ERRACHIDIA |
+| 29/12/2026 10:30 | HLAT/17/2026 | [PRESTATIONS DE GARDIENNAGE ET SURVEILLANCE DES BATIMENTS AU NIVEAU DES ANNEXES DE L'HOPITAL LALLA AICHA DE TEMARA RELEVA](2026-12-29_HLAT-17-2026_436870.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 29/12/2026 11:00 | HLAT/16/2026 | [EXTERNALISATION DES PRESTATIONS DE NETTOYAGE ET ENTRETIEN DES BÂTIMENTS AU NIVEAU DES ANNEXES DE L’HÔPITAL LALLA AICHA D](2026-12-29_HLAT-16-2026_436847.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 29/12/2026 12:00 | 12/CRICS/26 | [Prestation de jardinage et entretien des espaces verts du CRI Casablanca Settat y compris fourniture de plantes](2026-12-29_12-CRICS-26_435683.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
 | 29/12/2026 16:00 | 47/2026/OFPPT/DRBK | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-29_47-2026-OFPPT-DRBK_436516.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (117)
+## Clôturés (119)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 97/BG/2026 | [Prestations de nettoyage du siège de la Préfecture d'Arrondissement Hay Hassani -Casablanca- et de la piscine de la rési](2026-12-25_97-BG-2026_435716.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE HAY HASSANI | CASABLANCA |
+| 25/12/2026 14:00 | 58/12/FNC/2026 | [frais de nettoyage et d'entretien de propreté des locaux de la Faculté des Lettres et des Sciences Humaines d’Agadir Du ](2026-12-25_58-12-FNC-2026_434946.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 13:00 | 25/CRO/2026 | [Réalisation des prestations de nettoyage dans les locaux de la coordination régionale de l'Agence de Développement Socia](2026-12-25_25-CRO-2026_435421.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 12:30 | 49/2026/CAGCS | [Nettoyage des locaux du siège administratif de la Chambre d'Agriculture de la région Casablanca-Settat à El Jadida et de](2026-12-25_49-2026-CAGCS_434641.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
 | 25/12/2026 12:15 | 27/ADS-CRF/2026 | [Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l’ADS à la région de Fès et ](2026-12-25_27-ADS-CRF-2026_435394.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES | FES, MEKNES |
@@ -148,5 +153,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:30 | AA_BC_63_2026SPORT | [FRAIS DE SECURITE ET DE GARDIENNAGE PENDANT LA REALISATION DES COMPETITIONS SPORTIVE AU PROFIT DES ETABLISSEMENTS ET INF](2026-12-14_AA_BC_63_2026SPORT_428419.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 14/12/2026 10:00 | 109/2026/81000 | [Nettoyage approfondi et nettoyage de finition du bâtiment après achèvement des travaux d’aménagement](2026-12-14_109-2026-81000_427600.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 14/12/2026 10:00 | 151/2026 | [Prestations de nettoyage du salon permanant de l’artisanat à Kenitra.](2026-12-14_151-2026_426933.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
-| 14/12/2026 10:00 | 150/2026 | [Prestations du gardiennage et de surveillance du salon permanant de l’artisanat à Kenitra.](2026-12-14_150-2026_426914.md) | CHAMBRE DE L'ARTISANAT DE LA REGION RABAT SAL KENITRA | KENITRA |
-| 14/12/2026 10:00 | 317/2026 | [Prestations de gardiennage et de surveillance des locaux au profit de l'Agence Marocaine du Médicament et des Produits d](2026-12-14_317-2026_428859.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |

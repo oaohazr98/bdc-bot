@@ -2,28 +2,31 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | HMAS/12/2026 | [Achat des produits biologiques et chimiques de l’Automate MINDRAY BC 5800 et MINDRAY BC 3000 pour l’hôpital Moulay Abdel](2026-12-25_HMAS-12-2026_435593.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 25/12/2026 14:30 | HMAS/13/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-25_HMAS-13-2026_435619.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 25/12/2026 15:00 | HMAS/14/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « SYSMEX CS 1600i » et « I SMART 30 » pour l’hôpital](2026-12-25_HMAS-14-2026_435628.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 25/12/2026 15:30 | 78/2026 | ❌ [Décision d'annulation du BC 74/2026 relatif à l'objet : ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -1- DU CHP HASSAN](2026-12-25_78-2026_435797.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 25/12/2026 16:00 | 100/2026 | [Achat de produits pharmaceutiques](2026-12-25_100-2026_435195.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:00 | 164/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES](2026-12-25_164-ESTS-2026_435832.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 26/12/2026 16:00 | 53/2026 | [Achat de produits pharmaceutique au profit du centre de santé de la cité universitaire de Settat](2026-12-26_53-2026_436453.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 26/12/2026 18:30 | 139/CHPZ/2026 | [ACHAT DE KITS DE CATHÉTERS D’HÉMODIALYSE À DOUBLE LUMIÈRE POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_139-CHPZ-2026_436558.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 19:00 | BC-274-ISSS-2026 | [Achat de réactifs de laboratoire dans le cadre du projet simulation en santé de l’Institut Supérieur des Sciences de la ](2026-12-26_BC-274-ISSS-2026_436427.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 27/12/2026 14:00 | 46/2026 | [Achat d’oxygène médical pour centre hospitalier provincial RHAMNA](2026-12-27_46-2026_436881.md) | Centre Hospitalier Provincial Rehamna | REHAMNA |
 | 28/12/2026 09:00 | 494/ENA/2026 | [Achat de Réactifs de Laboratoire pour l'ENA de Meknès (Projet OPTIMUS)](2026-12-28_494-ENA-2026_435006.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 10:00 | 46-2026 | [achat de réactifs pour le dépistage du cancer du col de I 'utérus destines aux différents centres de santé relevant du D](2026-12-28_46-2026_436783.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 | 28/12/2026 10:00 | 179/2026 | [Achat Tests urinaires THC Pré-Dosage et de bétadine solution 5%pour le Laboratoire des Recherches Scientifiques et Clini](2026-12-28_179-2026_436488.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 28/12/2026 10:00 | 134/2026 | [L'achat des produits pharmaceutiques au profit de la polyclinique CNSS SIDI BERNOUSSI](2026-12-28_134-2026_436900.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 12:00 | 127/2026/CHM6M | [Acquisition d’une bouteille de gaz DLCO de 10 litres destinés aux mesures, à la calibration et à la vérification, adapté](2026-12-28_127-2026-CHM6M_435013.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 28/12/2026 12:00 | HMAS/13-2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-28_HMAS-13-2026_436866.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 
-## Clôturés (86)
+## Clôturés (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:30 | 78/2026 | ❌ [Décision d'annulation du BC 74/2026 relatif à l'objet : ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -1- DU CHP HASSAN](2026-12-25_78-2026_435797.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
+| 25/12/2026 15:00 | HMAS/14/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « SYSMEX CS 1600i » et « I SMART 30 » pour l’hôpital](2026-12-25_HMAS-14-2026_435628.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 25/12/2026 14:30 | HMAS/13/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-25_HMAS-13-2026_435619.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 25/12/2026 14:00 | HMAS/12/2026 | [Achat des produits biologiques et chimiques de l’Automate MINDRAY BC 5800 et MINDRAY BC 3000 pour l’hôpital Moulay Abdel](2026-12-25_HMAS-12-2026_435593.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 25/12/2026 13:20 | 65/2026 | [ACHAT DE PETITS MATERIEL ET PRODUITS PHARMACEUTIQUES DESTINE AU SERVICE D’YGIENE](2026-12-25_65-2026_434751.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
 | 25/12/2026 12:00 | 96/2026 | [Achat de produits pharmaceutiques](2026-12-25_96-2026_435159.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 25/12/2026 10:00 | 104/2026/CRRAR | [Achat de produits pharmaceutiques (non médicamenteux) pour le Centre Régional de la Recherche Agronomique de Rabat.](2026-12-25_104-2026-CRRAR_434921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |

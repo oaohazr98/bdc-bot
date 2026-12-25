@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
-| 25/12/2026 15:00 | 30/2026 | [ACHAT DE CARBURANT](2026-12-25_30-2026_435710.md) | Commune OULAD IMLOUL | REHAMNA |
 | 26/12/2026 11:00 | 18/2026 | [achat des carburants au profit des engins des groupements](2026-12-26_18-2026_435846.md) | Commune rurale de BNI FAGHLOUM | CHEFCHAOUEN |
 | 28/12/2026 10:00 | 15/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-28_15-2026_436294.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
 | 28/12/2026 12:00 | 24-2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2026-12-28_24-2026_436356.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE CARBURANTS (gasoil).](2026-12-28_19-2026_436030.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 
-## Clôturés (100)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
+| 25/12/2026 15:00 | 30/2026 | [ACHAT DE CARBURANT](2026-12-25_30-2026_435710.md) | Commune OULAD IMLOUL | REHAMNA |
 | 25/12/2026 13:00 | 01/2026 | [Achat de carburant au profit de la Commune Territoriale Al Manzla](2026-12-25_01-2026_435520.md) | Commune rurale de AL MANZLA | TANGER-ASSILAH |
 | 25/12/2026 11:00 | 34/2026 | [Achat de carburants](2026-12-25_34-2026_435317.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 | 25/12/2026 09:00 | 34/2026/TAGULEFT | [Achat de carburant.](2026-12-25_34-2026-TAGULEFT_435326.md) | Commune rurale de TAGLEFT | AZILAL |
@@ -115,5 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:00 | 160/2026/IAV | [Achat de gasoil dans le cadre du projet MCRDV 2025](2026-12-11_160-2026-IAV_425928.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 11/12/2026 15:50 | 68/ONSSA/DRFM/2026 | [Achat de carburant pour incinérateur du laboratoire régional des analyses et de recherches de Meknès](2026-12-11_68-ONSSA-DRFM-2026_426382.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 11/12/2026 12:30 | 40/2026 | [achat de carburants.](2026-12-11_40-2026_425839.md) | COMMUNE RAS TABOUDA | SEFROU |
-| 11/12/2026 12:00 | 13/CPA/2026 | [Achat de lubrifiants pour l’entretien les véhicules de service.](2026-12-11_13-CPA-2026_425516.md) | Province de AOUSSERD | AOUSSERD |
-| 11/12/2026 12:00 | 231/2026/CHPG | [Achat de produits énergétiques pour chauffage(carburants) pour chp guercif](2026-12-11_231-2026-CHPG_425396.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 13:00 | 25/DSHH/GST-CS | [Acquisition de mobilier médico-hospitalier pour les établissements relevant du district sanitaire Hay Hassani](2026-12-27_25-DSHH-GST-CS_436559.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 28/12/2026 09:00 | 03-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées l’ISI Ma](2026-12-28_03-26-BI-MB_436130.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 09:00 | 02-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées au CDC T](2026-12-28_02-26-BI-MB_436118.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 28/12/2026 12:00 | 117/2026/81000 | [Achat de mobilier pour la salle de formation](2026-12-28_117-2026-81000_436877.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 12:00 | 120/2026/81000 | [Achat de divers matériel pour la salle de formation](2026-12-28_120-2026-81000_436869.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 16:00 | BC41/2026/ABHS | [Acquisition des matériels de communication et d’exposition pour le compte de l’Agence du bassin hydraulique du Sebou sis](2026-12-28_BC41-2026-ABHS_435837.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES, KENITRA |
 | 29/12/2026 12:00 | C107-2026 | [Ensemble de mobilier pour salon d’attente et espace d’accueil+meuble de rangement en L](2026-12-29_C107-2026_435416.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |

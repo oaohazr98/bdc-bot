@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:00 | 10/2026 | [Vêtements de travail au profit du Personnel de l’Agence Urbaine d’Errachidia-Midelt](2026-12-25_10-2026_435376.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 26/12/2026 10:30 | 26/2026 | [ACHAT D’HABILLEMENT.](2026-12-26_26-2026_436014.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 27/12/2026 12:00 | 160/2026 | [Acquisition d'habillement pour les enseignants de laboratoires](2026-12-27_160-2026_436773.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -19,10 +18,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 
-## Clôturés (128)
+## Clôturés (129)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 10/2026 | [Vêtements de travail au profit du Personnel de l’Agence Urbaine d’Errachidia-Midelt](2026-12-25_10-2026_435376.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 15:30 | 25/2026 | [Achat d’habillement des agents y ayant droit de la commune ammelne](2026-12-24_25-2026_435102.md) | Commune rurale de AMMELNE | TIZNIT |
 | 24/12/2026 15:00 | 26/2026 | [Achat d’habillement des agents y ayant droit](2026-12-24_26-2026_435036.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 24/12/2026 14:05 | 13/2026 | [Achat d'Habillement des agents ayant droit.](2026-12-24_13-2026_435014.md) | Commune de AMERSID | MIDELT |
@@ -122,4 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 17:15 | 48/ITSAOA/2026 | [ACHAT D'HABILLEMENT](2026-12-12_48-ITSAOA-2026_427629.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 16:40 | 0036/2026 | [ACHAT DES HABILLEMENTS AUX AGENTS Y AYANT DROIT.](2026-12-12_0036-2026_427648.md) | Commune rurale de TAOUNZA | AZILAL |
 | 12/12/2026 16:15 | 129/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-12_129-BG-2026_427594.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 15:30 | 23/2026 | [Achat d’habillement des jeunes pour le centre de sauvegarde de l’enfance relevant de la Direction Préfectorale de SKHIRA](2026-12-12_23-2026_427313.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |

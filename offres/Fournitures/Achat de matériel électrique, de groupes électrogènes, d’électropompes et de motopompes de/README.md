@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:30 | 20/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-25_20-TOUB-2026_435698.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 25/12/2026 16:00 | 19/2026 | [Fourniture et installation d’une électropompe immergée de relevage des eaux chargées au siège du CRI de la Région de l’O](2026-12-25_19-2026_434860.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 16:00 | 110/2026/CRRAR | [Achat, fourniture et installation des équipements électriques et hydrauliques pour l’aménagement du bassin et du réseau ](2026-12-25_110-2026-CRRAR_435713.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | KHEMISSET |
 | 25/12/2026 20:00 | 32/2026 | [Fourniture , installation, raccordement et mise en service d’un onduleur triphasé de 120 kVA marque EATON ou similaire p](2026-12-25_32-2026_435954.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
@@ -14,10 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:30 | 08/2026. | [Achat et livraison de fournitures matériels électriques](2026-12-27_08-2026_436840.md) | Commune rurale de AMALOU | TAROUDANNT |
 | 28/12/2026 10:00 | 34/2026 | [Fournitures et pose d'une pompe immergé](2026-12-28_34-2026_436803.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
 
-## Clôturés (65)
+## Clôturés (66)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 14:30 | 20/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-25_20-TOUB-2026_435698.md) | C.T. de TOUBKAL | TAROUDANNT |
 | 25/12/2026 12:00 | 21/2026 | [Achat pompe immergée Compris tours accessoire et cablage](2026-12-25_21-2026_435304.md) | Commune rurale de SMIMOU | ESSAOUIRA |
 | 25/12/2026 12:00 | BC079-FSTS-2026 | [Achat d’équipements d’alimentation, de protection et de stockage de l’énergie photovoltaïque dans le cadre du projet Fih](2026-12-25_BC079-FSTS-2026_435336.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 12:00 | 83/2026 | [FOURNITURE, POSE ET MISE EN SERVICE DE QUATRE EXTRACTEURS D’AIR A L’ÉCOLE DE FORMATION DES GARDIENS DE PAIX DE MARRAKECH](2026-12-25_83-2026_435359.md) | PREFECTURE DE POLICE DE MARRAKECH | MARRAKECH |

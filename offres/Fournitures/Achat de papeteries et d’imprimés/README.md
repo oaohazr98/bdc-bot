@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 024-2026-ct | [achat de papeterie et imprimés](2026-12-25_024-2026-ct_435465.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
-| 25/12/2026 15:00 | 20/2026 | [Achat des fournitures de bureau, produits d'impression, papetrie et imprimés.](2026-12-25_20-2026_435556.md) | Commune DAR JAMAA | AL HAOUZ |
 | 26/12/2026 12:00 | 065/2026 | [Achat de papeterie au profit de la formation et accompagnement des jeunes dans la création du contenu de la FLSH AC](2026-12-26_065-2026_436170.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 14:45 | 23/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-26_23-FSJPKS-2026_435980.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 26/12/2026 16:00 | 88-2026-BF | [Prestation d’achat de papeterie pour le corps pédagogique.](2026-12-26_88-2026-BF_436442.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 26/12/2026 17:25 | 48/2025/cmcgon | [Edition et impression des ressources formatives destinées à la médiathèque du CMC Guelmim](2026-12-26_48-2025-cmcgon_436539.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM |
+| 27/12/2026 14:15 | 50/2026/DRPS | [: Impression des livrets de formation alternée et des livrets et contrats d'apprentissage du programme TADAROJ 2026-2027](2026-12-27_50-2026-DRPS_436942.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
 | 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -22,10 +21,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (96)
+## Clôturés (98)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 20/2026 | [Achat des fournitures de bureau, produits d'impression, papetrie et imprimés.](2026-12-25_20-2026_435556.md) | Commune DAR JAMAA | AL HAOUZ |
+| 25/12/2026 14:00 | 024-2026-ct | [achat de papeterie et imprimés](2026-12-25_024-2026-ct_435465.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
 | 25/12/2026 13:00 | 97/2026 | [Achat des imprimés pour la Polyclinique ADDAMAN Oujda](2026-12-25_97-2026_435170.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 25/12/2026 13:00 | 107/FSTM/2026 | [Achat de papeterie pour la Faculté des Sciences et Techniques de Marrakech](2026-12-25_107-FSTM-2026_435321.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 25/12/2026 09:00 | 366FSTM/2026 | [Achat de papeteries](2026-12-25_366FSTM-2026_435135.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |

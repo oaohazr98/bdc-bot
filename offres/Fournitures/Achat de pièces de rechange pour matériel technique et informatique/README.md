@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:00 | 02-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-25_02-26-BF-ERMO_435733.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 25/12/2026 15:50 | 260/2026 | [ACHAT DES TONERS POUR IMPRIMANTES POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_260-2026_435800.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 25/12/2026 16:00 | FSJESM/BF35/2026 | [Achat de fournitures d'informatique au profit des services de la Faculté des Sciences Juridiques, Économiques et Sociale](2026-12-25_FSJESM-BF35-2026_435644.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 17:30 | 60/2026/DR4/ONSSA | [Achat de pièces de rechange pour matériel technique et informatique](2026-12-25_60-2026-DR4-ONSSA_435226.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
@@ -14,16 +13,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 15:00 | 143/2026 | [Achat de matériel informatique.](2026-12-26_143-2026_436317.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 26/12/2026 17:40 | 166/ESTS/2026 | [achat de pièces de rechange pour matériel technique et informatique](2026-12-26_166-ESTS-2026_436529.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 27/12/2026 12:00 | 223/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-27_223-2026_436766.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 27/12/2026 15:00 | 56/12/FNC/2026 | [Achat de fournitures informatique](2026-12-27_56-12-FNC-2026_436895.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 10:00 | 26JZN0081 | [achat des pièces de rechanges pour la station de filtration.](2026-12-28_26JZN0081_436188.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 28/12/2026 10:00 | 82/2026/TDL | [Achat de fournitures informatique](2026-12-28_82-2026-TDL_435459.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 245/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-28_245-2026_436701.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 12:00 | 12/12/FNC/2026 | [Achat de Toner pour le compte de la Faculté de Médecine et de Pharmacie de Laayoune.](2026-12-28_12-12-FNC-2026_436362.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 28/12/2026 12:00 | 86/2026/SAD/GSTTTA | [L’Achat de ‘Fours Xerox’ pour le service de Radiologie](2026-12-28_86-2026-SAD-GSTTTA_435988.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (116)
+## Clôturés (117)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 02-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-25_02-26-BF-ERMO_435733.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 24/12/2026 16:30 | 71/ONSSA/DR-RSK/2026 | [Acquisition de pièces de rechange destinées à la réparation et à la remise en état du matériel informatique des services](2026-12-24_71-ONSSA-DR-RSK-2026_435204.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 24/12/2026 14:00 | 51/2026/AREP-CS | [FOURNITURE ET INSTALLATION DE PIÈCES DE RECHANGE (UNITÉS DE FIXATION ORIGINALES) POUR LA RÉPARATION DES PHOTOCOPIEURS RI](2026-12-24_51-2026-AREP-CS_434524.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
 | 24/12/2026 13:00 | 62/2026 | [Achat de la matière d’œuvre destinées à la filière industrie graphique au profit de la cité des Métiers et Compétences T](2026-12-24_62-2026_434170.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
@@ -123,4 +124,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 46/2026 | [Achat de toner pour le service Transport routier de la DPETL de Benslimane](2026-12-13_46-2026_427898.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE | BENSLIMANE |
 | 12/12/2026 16:30 | 08/FEGN/2026bis | [Achat de fournitures informatiques pour administration](2026-12-12_08-FEGN-2026bis_427343.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 12/12/2026 15:10 | 20/BC/2026 | [ACHAT DE PIECES DE RECHANGES AU PROFIT DE LA COMMUNE TIOUT](2026-12-12_20-BC-2026_427415.md) | C.T. TIOUT | MAROC, TAROUDANNT |
-| 12/12/2026 14:35 | 80/2026 | [Achat de fourniture informatique pour l'ENSM:](2026-12-12_80-2026_426761.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |

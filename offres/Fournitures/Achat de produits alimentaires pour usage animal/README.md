@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 10:00 | 177/2026 | [Achat de nourritures de lapin d'engraissement pour le Laboratoire des Recherches Scientifiques et Cliniques en Pathologi](2026-12-28_177-2026_436477.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 10/01/2027 10:00 | 01/BC/DAR/2026 | ❌ [ACQUISITION DE L’ALIMENT DE BETAIL ET LES PRODUITS MEDICAMENTEUX DANS LE CADRE DE PROGRAMME D’AMENAGEMENT ET REHABILITAT](2027-01-10_01-BC-DAR-2026_421844.md) | GOUVERNEUR DE ZAGOURA | ZAGORA |
+
+## Clôturés (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 14:45 | 26/2026/INV/DRCA-CS | [Achat d’aliments de bétail et de produits alimentaires pour usage animal pour FFS de la région de Casablanca Settat dans](2026-12-25_26-2026-INV-DRCA-CS_435734.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA, SETTAT |
-| 28/12/2026 10:00 | 177/2026 | [Achat de nourritures de lapin d'engraissement pour le Laboratoire des Recherches Scientifiques et Cliniques en Pathologi](2026-12-28_177-2026_436477.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 10/01/2027 10:00 | 01/BC/DAR/2026 | ❌ [ACQUISITION DE L’ALIMENT DE BETAIL ET LES PRODUITS MEDICAMENTEUX DANS LE CADRE DE PROGRAMME D’AMENAGEMENT ET REHABILITAT](2027-01-10_01-BC-DAR-2026_421844.md) | GOUVERNEUR DE ZAGOURA | ZAGORA |
-
-## Clôturés (13)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 25/12/2026 12:05 | 41/2026 | [ACHAT DE NOURRITURE ET COMPLÉMENTS ALIMENTAIRES DES ANIMAUX DU PARC LAHBOUL](2026-12-25_41-2026_435522.md) | Commune urbaine de MEKNES | MEKNES |
 | 23/12/2026 16:30 | 351/2026 | [Fourniture de consommables pour la FMPDF](2026-12-23_351-2026_434492.md) | FACULTE DE MEDECINE, DE PHARMACIE ET DE MEDECINE DENTAIRE DE FES | FES |
 | 23/12/2026 14:00 | 81/2026/CMY | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N°24/2026/CMY. le président de la commune Moulay Yacoub déci](2026-12-23_81-2026-CMY_434165.md) | Commune urbaine de MOULAY-YACOUB | MOULAY-YACOUB |

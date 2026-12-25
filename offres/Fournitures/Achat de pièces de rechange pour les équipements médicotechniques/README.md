@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 27/12/2026 10:00 | 52/2026 | [Achat De Piece De Rechange De Respirateur De Réanimation.](2026-12-27_52-2026_436614.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 28/12/2026 10:30 | 130/2026/PSSINARA | [l’achat de détendeurs d’oxygène à prise rapide pour bouteilles d’oxygène au profit de la Polyclinique CNSS INARA](2026-12-28_130-2026-PSSINARA_436822.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
+| 28/12/2026 11:00 | 53-2026 | [Achat des filtres et manches destinés aux isolateurs de chimiothérapie de marque NuAire PharmaGard, modèle NU-SPR797-400](2026-12-28_53-2026_436946.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 
 ## Clôturés (21)
 

@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (72)
+## ⏳ En cours (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | Consultation163-2026ENSAM | [Achat de fourniture de bureau pour le compte de l'Ecole Nationale Supérieure d’Arts et Métiers-Meknès.](2026-12-25_Consultation163-2026ENSAM_435355.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 25/12/2026 14:30 | 025-2026-ct | [fourniture de bureau](2026-12-25_025-2026-ct_435487.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
-| 25/12/2026 14:30 | 15/2026 | [Achat de cachets professionnels au profit du district sanitaire el fida mers sultan relevant du GST casa-settat](2026-12-25_15-2026_433961.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
-| 25/12/2026 15:00 | 22/2026/CRRAAGD | [Achat de fournitures de bureau au profit du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-25_22-2026-CRRAAGD_435219.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 15:00 | 99/2026 | [Achat des fournitures de bureau](2026-12-25_99-2026_435193.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 25/12/2026 15:00 | 29/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-25_29-2026_435693.md) | Commune OULAD IMLOUL | REHAMNA |
-| 25/12/2026 15:00 | 14/EXP/2026 | [Achat de fournitures de bureau au profil du siège de l’inspection provinciale relevant de la direction provinciale de Ta](2026-12-25_14-EXP-2026_435692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 25/12/2026 15:00 | 04/ARO/2026 | [Achat de Fournitures de Bureau pour l'Agence ANAPEC Régionale de l'Oriental - OUJDA](2026-12-25_04-ARO-2026_435646.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD |
 | 25/12/2026 16:30 | 25/GCTBKD/2026 | [Achat de fournitures de bureau au profit du Groupement des Collectivités Territoriales Béni Mellal-Khénifra de Distribut](2026-12-25_25-GCTBKD-2026_435746.md) | GROUPEMENT DES COLLECTIVITES TERRITORIELLES BENI MELLAL-KHENIFRA DE DISTRIBUTION | BENI MELLAL |
 | 25/12/2026 16:40 | 66/2026 | [« ACHAT DE FOURNITURES DE BUREAU AU PROFIT DES SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE L’AREF-DT](2026-12-25_66-2026_435492.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 17:00 | 31/2026 | [Achat de fournitures de bureau](2026-12-25_31-2026_435902.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
@@ -43,6 +35,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:00 | 18/2026 | [Achat de fournitures de bureau pour le compte de l’Agence Urbaine d’Ouarzazate-Zagora-Tinghir](2026-12-27_18-2026_436548.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
 | 27/12/2026 12:30 | 39/ENSAH/2026 | [Achat de fournitures de bureau au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-27_39-ENSAH-2026_436842.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 27/12/2026 13:00 | 50FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-27_50FCN2026_436845.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
+| 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 16:00 | 01/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-27_01-2026_434632.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 20:00 | 02/20 | [https://www.marchespublics.gov.ma/bdc/agent/consultation/show/434632](2026-12-27_02-20_436689.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 28/12/2026 08:00 | 131/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_131-2026_436780.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
@@ -62,6 +55,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 63/2026 | [AQUISITION DES RAMES DE PAPIERS POUR LES SERVICES RELEVANT DE LA DIRECTION PROVINCIALES DE BERRECHID.](2026-12-28_63-2026_436629.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 28/12/2026 10:00 | 38/2026/AKKA | [Achat de fourniture pour matériel informatique.](2026-12-28_38-2026-AKKA_436833.md) | Commune urbaine de AKKA | TATA |
 | 28/12/2026 10:00 | HLAT/14/2026 | [ACHAT DES ENVELOPPES DE RADIOLOGIE ET DES IMPRIMES TECHNIQUES POUR L'HOPITAL LALAL AICHA TEMARA](2026-12-28_HLAT-14-2026_436763.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 28/12/2026 10:00 | 117/26 | [Achat des ouvrages ou profit deL' ENS MEKNES](2026-12-28_117-26_436785.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 28/12/2026 10:15 | 23/2026 | [Achat des cachés administratifs destinés au fonctionnement des services relevant du District Sanitaire Casa-Anfa.](2026-12-28_23-2026_436460.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 28/12/2026 10:30 | 14/2026/AUESS | [Achat de fournitures de bureau.](2026-12-28_14-2026-AUESS_433860.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 28/12/2026 11:00 | 31/LYBT/2026 | [Objet : Achat de fournitures de bureau](2026-12-28_31-LYBT-2026_436561.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
@@ -74,15 +68,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 33/2026 | [Achat de Fournitures de bureau et informatique au profit des services administratives de la direction Provinciale de L’A](2026-12-28_33-2026_436744.md) | DIRECTION PROVINCIALE DE L'ACADEMIE REGIONALE DE L’EDUCATION ET DE LA FORMATION A LA PROVINCE D’AL-HOCEIMA | AL HOCEIMA |
 | 28/12/2026 13:00 | 19/2026 | [Fournitures de bureau au profit de la commune de Souk l’Qolla](2026-12-28_19-2026_436144.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
 | 28/12/2026 13:30 | 72/2026 | [Achat de boîtes à suggestions et à réclamations destinées aux différents centres de santé relevant de la délégation prov](2026-12-28_72-2026_436492.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
+| 28/12/2026 14:00 | 08/AMDIE/2026 | [Achat de fournitures de bureau pour le compte de l'AMDIE.](2026-12-28_08-AMDIE-2026_436921.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DES INVESTISSEMENTS ET DES EXPORTATIONS | RABAT |
+| 28/12/2026 14:00 | 26/2026/ABHSM | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DE L'ABHSM.](2026-12-28_26-2026-ABHSM_436684.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 29/12/2026 10:00 | 38/2026 | [Fournitures de bureau, Produits d'impressions](2026-12-29_38-2026_436852.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 12:00 | 27/2026/FDAS | [Achat de fournitures de bureau pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-29_27-2026-FDAS_436853.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (599)
+## Clôturés (607)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 22/2026/CRRAAGD | [Achat de fournitures de bureau au profit du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-25_22-2026-CRRAAGD_435219.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 25/12/2026 15:00 | 99/2026 | [Achat des fournitures de bureau](2026-12-25_99-2026_435193.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 15:00 | 29/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-25_29-2026_435693.md) | Commune OULAD IMLOUL | REHAMNA |
+| 25/12/2026 15:00 | 14/EXP/2026 | [Achat de fournitures de bureau au profil du siège de l’inspection provinciale relevant de la direction provinciale de Ta](2026-12-25_14-EXP-2026_435692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 25/12/2026 15:00 | 04/ARO/2026 | [Achat de Fournitures de Bureau pour l'Agence ANAPEC Régionale de l'Oriental - OUJDA](2026-12-25_04-ARO-2026_435646.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD |
+| 25/12/2026 14:30 | 025-2026-ct | [fourniture de bureau](2026-12-25_025-2026-ct_435487.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
+| 25/12/2026 14:30 | 15/2026 | [Achat de cachets professionnels au profit du district sanitaire el fida mers sultan relevant du GST casa-settat](2026-12-25_15-2026_433961.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
+| 25/12/2026 14:00 | Consultation163-2026ENSAM | [Achat de fourniture de bureau pour le compte de l'Ecole Nationale Supérieure d’Arts et Métiers-Meknès.](2026-12-25_Consultation163-2026ENSAM_435355.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 13:25 | 141/2026 | [Achat de ramette de chemise bulle pour le compte de la faculté des Sciences Juridiques Economiques et Sociales Aïn Chock](2026-12-25_141-2026_435395.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 25/12/2026 13:00 | 23/2026 | [Achat de fourniture de bureau pour le compte de la Commune d’Ain Orma](2026-12-25_23-2026_435372.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
 | 25/12/2026 13:00 | 95/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-25_95-FLSHM-MOH-2026_435545.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -175,11 +179,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 27//2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_27-2026_433939.md) | Commune rurale de TAFRAOUT ELMOULMOUD | TIZNIT |
 | 22/12/2026 14:00 | 72/CF/2026 | [Acquisition de fournitures de bureau pour la Faculté des Sciences de l'Éducation – Rabat](2026-12-22_72-CF-2026_433009.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 22/12/2026 13:00 | 72/FMPM/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-22_72-FMPM-2026_432738.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 12:30 | 25/2026/DRANEF-SM/SAF | [Fournitures de bureau, produits d’impression destinés aux besoins de la Direction Régionale de l’Agence Nationale des Ea](2026-12-22_25-2026-DRANEF-SM-SAF_433826.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 22/12/2026 12:00 | BC41/2026/ABHBC | [Achat de fournitures pour le matériel informatique pour l’Agence du Bassin Hydraulique du Bouregreg et de la Chaouia.](2026-12-22_BC41-2026-ABHBC_432662.md) | AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA | BENSLIMANE |
-| 22/12/2026 12:00 | 12/2026 | [Achat de fourniture de bureau pour le compte de la Direction Régionale de l’ONSSA de Souss-Massa.](2026-12-22_12-2026_433634.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
-| 22/12/2026 12:00 | 24/2026 | [Achat de fournitures de bureau dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة ال](2026-12-22_24-2026_431645.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
-| 22/12/2026 11:30 | 04/12/FNC/2026 | [Achat de Ramette de Papier.](2026-12-22_04-12-FNC-2026_433044.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 22/12/2026 11:00 | 118/2026 | [l’achat des imprimés de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-22_118-2026_432386.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
-| 22/12/2026 11:00 | BCINOGST/26/2026 | [Achat de cachet.](2026-12-22_BCINOGST-26-2026_433295.md) | GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH | RABAT |
-| 22/12/2026 10:00 | 155/2026/FSO | [Achat de fourniture bureautique pour la Faculté des Sciences d’Oujda](2026-12-22_155-2026-FSO_432859.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |

@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 30/2026 | [location des camions bennes double pont de 18m3 pour le transport des matériaux nécessaire à l’aménagement des pistes re](2026-12-25_30-2026_435389.md) | Province de BERKANE | BERKANE |
 | 28/12/2026 11:00 | 25/2026 | [Location des engins pour aménagement de la piste reliant RN N°8(dar bekha) et RRN°2213 (assoufit) de la commune Mejji, P](2026-12-28_25-2026_434520.md) | Commune MEJJI | ESSAOUIRA |
 | 28/12/2026 12:00 | 35/2026BC.CT.BINELOUIDANE | [LOCATION DE MATERIEL DE TRANSPORT ET ENGIN](2026-12-28_35-2026BC-CT-BINELOUIDANE_436416.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
 | 28/12/2026 15:00 | 36/2026/BC/CTN | [location d’engins pour entretien des pistes à la CT de Tamda Noumercid.](2026-12-28_36-2026-BC-CTN_436411.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 
-## Clôturés (68)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 14:00 | 30/2026 | [location des camions bennes double pont de 18m3 pour le transport des matériaux nécessaire à l’aménagement des pistes re](2026-12-25_30-2026_435389.md) | Province de BERKANE | BERKANE |
 | 25/12/2026 12:00 | 49/ESEFO/2026 | [ACHAT DE LOGICIEL POUR LA FILIÈRE MATHEMATUQUE](2026-12-25_49-ESEFO-2026_427657.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 24/12/2026 16:00 | 29/2026 | [Location des drones dans cadre de la lutte contre les populations de moustiques par pulvérisation aérienne -Province de ](2026-12-24_29-2026_435012.md) | Province de BERKANE | BERKANE |
 | 24/12/2026 12:00 | 20/2026 | [LOCATION D'UN CHARGEUR SUR PNEUS ET DE DEUX (2) CAMIONS BENNES BASCULANTES D'UNE CAPACITÉ DE 20 M³ CHACUN.](2026-12-24_20-2026_434737.md) | Commune rurale de BEN TAIEB | DRIOUCH |

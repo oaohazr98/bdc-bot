@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 44-ABHOER-2026 | [Acquisition de véhicules.](2026-12-25_44-ABHOER-2026_435563.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
-| 25/12/2026 15:00 | 20/2026 | [ACQUISITION D UN VEHICULE DE TRANSPORT SCOLAIRE AU PROFIT DE L ECOLE CORANIQUE ZAOUIT BEN HMIDA](2026-12-25_20-2026_435519.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
 | 25/12/2026 16:00 | BC35/2026/ABHS | [Achat et livraison d’un véhicule au profit de l’Agence du Bassin Hydraulique du Sebou sise à la préfecture de Fès, y com](2026-12-25_BC35-2026-ABHS_432706.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 26/12/2026 16:30 | 64/CHN/2026 | [CAMION EQUIPE D’une nacelle de 12m](2026-12-26_64-CHN-2026_436322.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
 | 28/12/2026 10:00 | 36/IGH/2026 | [ACQUISITION ET LIVRAISON D’UN PICKUP DOUBLE CABINE 4X4 DE MARQUE MITSUBISHI L200 4X4 GLX NP OU EQUIVALENT, AU PROFIT DE ](2026-12-28_36-IGH-2026_436490.md) | Commune urbaine de IRHERM | TAROUDANNT |
@@ -16,10 +14,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 20/2026/CTT | [Acquisition d’un motocycle triporteur utilitaire neuf au profit de la Commune Territoriale de Tadighoust.](2026-12-28_20-2026-CTT_435648.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
 | 28/12/2026 12:00 | 28/2026 | [ACQUISITION D’UN FOURGON MORTUAIRE POUR LA COMMUNE D’IZNAGUEN PROVINCE D’OUARZAZATE.](2026-12-28_28-2026_435729.md) | Commune rurale de IZNAGUEN | OUARZAZATE |
 
-## Clôturés (71)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 20/2026 | [ACQUISITION D UN VEHICULE DE TRANSPORT SCOLAIRE AU PROFIT DE L ECOLE CORANIQUE ZAOUIT BEN HMIDA](2026-12-25_20-2026_435519.md) | Commune ZAOUIAT BEN HMIDA | ESSAOUIRA |
+| 25/12/2026 14:00 | 44-ABHOER-2026 | [Acquisition de véhicules.](2026-12-25_44-ABHOER-2026_435563.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 25/12/2026 13:00 | 52-2026 | [Achat de véhicule de fonction pour les besoins de district sanitaire hôpital Lalla Meriem Larache.](2026-12-25_52-2026_435583.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 25/12/2026 12:00 | 77/2026/EDST | [Acquisition d’un véhicule de service Neuf de type SUV, à motorization diesel, 5 places Relevant du District Sanitaire de](2026-12-25_77-2026-EDST_434537.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 25/12/2026 11:00 | 21/2026/BCSB | [Acquisition des Motocycles et de pick-up au profit de la Commune de Sidi Bennour.](2026-12-25_21-2026-BCSB_434834.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |

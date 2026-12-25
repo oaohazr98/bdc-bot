@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 26/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-25_26-2026_435367.md) | Commune BOURROUS | REHAMNA |
-| 25/12/2026 14:00 | 40/CAN/2026 | [Travaux d’éclairage public des Douars relevant de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-25_40-CAN-2026_435610.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
-| 25/12/2026 14:45 | 44/2026/DRANEF-DT | [Entretien des portes nécessaires pour la mise en place d’un portail métallique à deux vantaux battants équipé d'une moto](2026-12-25_44-2026-DRANEF-DT_435579.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
-| 25/12/2026 15:30 | 26/2026 | [TRAVAUX D’AMENAGEMENT DES MURS DE CLOTURE DES CIMETIERES DE LA COMMUNE AIT OUFQA PROVINCE DE TIZNIT.](2026-12-25_26-2026_435755.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 25/12/2026 15:30 | 22/2026 | [ENTRETIEN COURANT DE RESEAU TELEPHONIQUE](2026-12-25_22-2026_435209.md) | Arrondissement ANFA | CASABLANCA |
 | 25/12/2026 16:00 | BC.35/2026 | [TRAVAUX DE REHABILITATION ET AMENAGEMENT D’UN DEPOT COMMUNAL](2026-12-25_BC-35-2026_434882.md) | Commune territorial AKKA IGHANE | TATA |
 | 25/12/2026 16:00 | 111/2026/CRRAR | [Travaux de terrassement et d'aménagement des réseaux de distribution d'eau pour l'irrigation du bassin du Domaine Expéri](2026-12-25_111-2026-CRRAR_435806.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | KHEMISSET |
 | 25/12/2026 17:00 | 66/26 | [forage et Equipement d'un puit](2026-12-25_66-26_435830.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
@@ -31,12 +26,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 39/2026 | [Travaux d’installation de barrière en acier au boulevard ibn khaldounde près de jardin public lalla khadija ala commune ](2026-12-28_39-2026_434732.md) | Commune urbaine de AIN TAOUJDATE | MAROC, EL-HAJEB |
 | 28/12/2026 12:00 | 26/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-28_26-2026_436147.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
 | 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 
-## Clôturés (202)
+## Clôturés (207)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:30 | 26/2026 | [TRAVAUX D’AMENAGEMENT DES MURS DE CLOTURE DES CIMETIERES DE LA COMMUNE AIT OUFQA PROVINCE DE TIZNIT.](2026-12-25_26-2026_435755.md) | Commune rurale de AIT OUAFQA | TIZNIT |
+| 25/12/2026 15:30 | 22/2026 | [ENTRETIEN COURANT DE RESEAU TELEPHONIQUE](2026-12-25_22-2026_435209.md) | Arrondissement ANFA | CASABLANCA |
+| 25/12/2026 14:45 | 44/2026/DRANEF-DT | [Entretien des portes nécessaires pour la mise en place d’un portail métallique à deux vantaux battants équipé d'une moto](2026-12-25_44-2026-DRANEF-DT_435579.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
+| 25/12/2026 14:00 | 26/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-25_26-2026_435367.md) | Commune BOURROUS | REHAMNA |
+| 25/12/2026 14:00 | 40/CAN/2026 | [Travaux d’éclairage public des Douars relevant de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-25_40-CAN-2026_435610.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 25/12/2026 12:30 | 57/2026 | [Travaux d'aménagement d'une zone extérieure de la cité universitaire](2026-12-25_57-2026_435495.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 25/12/2026 12:30 | 18/2026 | [TRAVAUX DE CONSTRUCTION DE DIX (10) BORNES-FONTAINES TRADITIONNELLES À DOUBLE NICHE, AU NIVEAU DE DIFFÉRENTS DOUARS RELE](2026-12-25_18-2026_435273.md) | Commune rurale de MOULAY ABDELKRIM | TAOUNATE |
 | 25/12/2026 12:00 | 34/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-25_34-2026_435126.md) | Commune SOUIHLA | MAROC, MARRAKECH |
@@ -132,8 +133,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 15:00 | BC/CFR/24/2026 | [MISE A NIVEAU DE L’INSTALLATION ELECTRIQUE DE LA SALLE TECHNIQUE PRINCIPALE DE LA CAISSE POUR LE FINANCEMENT ROUTIER](2026-12-17_BC-CFR-24-2026_430988.md) | CAISSE POUR LE FINANCEMENT ROUTIER | RABAT |
 | 17/12/2026 14:30 | 40/Ask/2026 | [Aménagement du Messala Aux Douars : TAMANART, TIMOUMNIN, AIT SMAIL Amalo Timskit Agnya Agadir Tighza ET IMIDER à la comm](2026-12-17_40-Ask-2026_431267.md) | C.T. D' ASKAOUEN | TAROUDANNT |
 | 17/12/2026 14:00 | 39/Ask/2026 | [TRAVAUX D'AMÉNAGEMENT, D'ÉLARGISSEMENTET DE CLÔTURE DU TERRAIN DE SPORT AU DOUAR TISKHT NAIT BRAHIM A LA COMMUNE D’ASKAO](2026-12-17_39-Ask-2026_431243.md) | C.T. D' ASKAOUEN | TAROUDANNT |
-| 17/12/2026 13:00 | 45/2026/CAE/PB | [AMENAGEMENT DES SEGUIAS.](2026-12-17_45-2026-CAE-PB_430176.md) | Commune rurale de AIT EL MANE | BOULEMANE |
-| 17/12/2026 13:00 | 61/WRLSH/PT/CPT/BC/2026 | [Travaux d'entretien du réseau téléphonique du conseil provincial de Tarfaya](2026-12-17_61-WRLSH-PT-CPT-BC-2026_431091.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
-| 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
-| 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |

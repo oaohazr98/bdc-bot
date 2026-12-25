@@ -2,10 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 09:00 | 141/CHPZ/2026 | [ACHAT D’AFFICHES SIGNALÉTIQUES ADHÉSIVES, DE BADGES ET DE BOÎTES DE RÉCLAMATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE](2026-12-28_141-CHPZ-2026_436987.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 28/12/2026 12:00 | 40/2026/ABHT | [Conception, impression, personnalisation et fourniture de supports de communication et de sensibilisation au profit de l](2026-12-28_40-2026-ABHT_436106.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 28/12/2026 12:00 | 118/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani](2026-12-28_118-2026-81000_436798.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:30 | 75/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-25_75-2026_435697.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 25/12/2026 16:00 | 86/2026 | [Achat d’objets d’Art, cadeaux à remettre à l'occasion de l'organisation de la foire provinciale d’artisanat à Taroudant ](2026-12-25_86-2026_435208.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 25/12/2026 16:00 | 09/CC/2026 | [ACHAT DE CADEAUX REMIS PAR MADAME LA PRESIDENTE A L’OCCASION DE LA VISITE DE DIVERSES DELEGATIONS INVITEES PAR LA COMMUN](2026-12-25_09-CC-2026_435496.md) | Commune urbaine de CASABLANCA | CASABLANCA |
 | 25/12/2026 16:30 | 47/2026 | [Achat de drapeaux](2026-12-25_47-2026_435811.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
@@ -24,10 +23,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 30/2026 | [ACHAT D’OBJET D’ART OU CADEAU REMIS EN PRIX.](2026-12-29_30-2026_436781.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 
-## Clôturés (110)
+## Clôturés (111)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 14:30 | 75/2026 | [Acquisition de Matériel de fête et pavoisement de la ville](2026-12-25_75-2026_435697.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
 | 25/12/2026 12:00 | AVISN52/2026 | [Achat de Portrait officiel de Sa MAJESTE le Roi Mohamed VI que dieu le glorifie pour le compte de l’Ecole d’Intelligence](2026-12-25_AVISN52-2026_435507.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 25/12/2026 12:00 | 56/2026 | [Achat des prix et récompenses culturelles pour les étudiants de la cité universitaire](2026-12-25_56-2026_435447.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 25/12/2026 10:00 | 152/2026 | [Tampon encreur 110 × 70 mm, encre noire](2026-12-25_152-2026_434703.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | NADOR |
@@ -127,4 +127,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 18:00 | 36/ENCGF/2026 | ❌ [Achat de fournitures électriques au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-11_36-ENCGF-2026_426603.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
 | 11/12/2026 16:00 | 06bis/2026/CT/Ti | [Achat de petit matériel fongible de décoration et de pavoisement (drapeaux et portraits) pour la CT de Tiffert n’Ait Ham](2026-12-11_06bis-2026-CT-Ti_426131.md) | Commune rurale de TIFFRT N'AIT HAMZA | MAROC, AZILAL |
 | 11/12/2026 16:00 | 234/26 | [ACHAT DE TROPHEES PERSONALISE EN BOIS](2026-12-11_234-26_426392.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 11/12/2026 16:00 | 14/2026 | [ACHAT DE PORTRAIT DE SA MAJESTE](2026-12-11_14-2026_426419.md) | Commune rurale de S. MOUSSA EL MAJDOUB | MOHAMMADIA |

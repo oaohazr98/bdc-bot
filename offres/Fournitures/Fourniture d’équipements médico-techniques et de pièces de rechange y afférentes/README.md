@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:15 | 07/12/FNC/2026 | [Achat de matériel médical au profit de l’ENSIASD de Taroudant](2026-12-25_07-12-FNC-2026_435761.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 25/12/2026 20:00 | 33/2026 | [Fourniture, installation et mise en service d’un reprographe médical à 3 tiroirs pour le scanner afférent au service de ](2026-12-25_33-2026_435983.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 26/12/2026 09:00 | 78/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-26_78-2026_435891.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 26/12/2026 15:00 | 45/2026 | [Achat de matériel d’orthopédie traumatologie pour le district sanitaire Ain Chock](2026-12-26_45-2026_436364.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
@@ -19,10 +18,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 09:00 | 158/2026/PSS/MOHAMMEDIA | [Travaux d’installation réseau fluides médicaux – fourniture et pose au profit de la polyclinique CNSS Mohammedia](2026-12-29_158-2026-PSS-MOHAMMEDIA_436791.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (92)
+## Clôturés (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:15 | 07/12/FNC/2026 | [Achat de matériel médical au profit de l’ENSIASD de Taroudant](2026-12-25_07-12-FNC-2026_435761.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 24/12/2026 16:30 | 34/2026 | [Achat de thermomètre pour mesurer la température pour réfrigérateur de la pharmacie relevant du District Sanitaire Casa-](2026-12-24_34-2026_435213.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |

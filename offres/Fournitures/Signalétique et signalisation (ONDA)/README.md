@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:00 | 45/DP/AHU/2026 | [Achat de manches à Air au profit de l’Aéroport Al Hoceima Chérif El Idrissi](2026-12-28_45-DP-AHU-2026_436960.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
 
 ## Clôturés (3)
 

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:45 | 42/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida.HORS TAXE -H](2026-12-25_42-12-FNC-2026_435514.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 16:00 | 17/HB/2026/MRK | [Achat de matériel scientifique pour laboratoire d’amélioration des plants du CRRA de Marrakech](2026-12-25_17-HB-2026-MRK_435813.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 16:00 | 140/2026/FPL | [Acquisition de matériel scientifique](2026-12-25_140-2026-FPL_435799.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 26/12/2026 12:00 | 113/FSTM/2026 | [Achat de matériel scientifique pour laboratoire L3G à la FSTM](2026-12-26_113-FSTM-2026_436111.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
@@ -29,10 +28,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 111/2026 | [Acquisition de microscope](2026-12-29_111-2026_436406.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 29/12/2026 14:00 | 88/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_88-FMPM-2026_436676.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (87)
+## Clôturés (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 14:45 | 42/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Physique de la Faculté des Sciences D’El Jadida.HORS TAXE -H](2026-12-25_42-12-FNC-2026_435514.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 13:40 | 25/12/HB/2026 | [Achat de Matériel scientifique](2026-12-25_25-12-HB-2026_435616.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 25/12/2026 12:00 | BC082-FSTS-2026 | [Achat des instruments de mesure et du système d’acquisition des données vibratoires dans le cadre du projet APRT à la Fa](2026-12-25_BC082-FSTS-2026_435339.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 12:00 | BC076-FSTS-2026 | [Achat de calculateurs automobiles, d’équipements de diagnostic, de cartes électroniques et de capteurs dans le cadre du ](2026-12-25_BC076-FSTS-2026_435316.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |

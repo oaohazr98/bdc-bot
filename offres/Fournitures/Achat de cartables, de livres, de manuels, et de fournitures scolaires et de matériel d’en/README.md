@@ -6,14 +6,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 06/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-25_06-12-INV-2026_435591.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 14:00 | Consultation161-2026ENSAM | [Achat de matériel d'enseignement pour département AEEE au profit de L’ENSAM de Meknès](2026-12-25_Consultation161-2026ENSAM_435348.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 25/12/2026 15:00 | 23/cz/2026 | [Achat des livres pour la cérémonie d'excellence au profit de la commune zrarda](2026-12-25_23-cz-2026_435617.md) | COMMUNE RURALE DE ZRARDA | TAZA |
 | 25/12/2026 16:00 | 61/26 | [Achat de matériels d'enseignements](2026-12-25_61-26_434769.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:00 | 13-2026 | [Achat de la matière d’œuvre et petit outillage et didactique pour la filière du Programme d'Innovation Entrepreneuriale ](2026-12-25_13-2026_435178.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE ET CONFECTION A MARRAKECH | MARRAKECH |
 | 26/12/2026 14:00 | 31/ENSSUP/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_31-ENSSUP-2026_435997.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 26/12/2026 17:15 | 61/2026 | [1.Acquisition de deux imprimantes pour le compte des établissements scolaires relevant de la direction provinciale de Be](2026-12-26_61-2026_436523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 23:00 | 12/2026/PLSAFI | [Achat de la matière d'œuvre et petit outillage et didactique "Fournitures Scolaires et matériel d'enseignement" pour la ](2026-12-26_12-2026-PLSAFI_436212.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
+| 27/12/2026 14:00 | 224/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-27_224-2026_436905.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 08:00 | 14/FEGN/2026 | [Achat de matériel d’enseignement pour la Faculté d’économie et de gestion de Nador](2026-12-28_14-FEGN-2026_434156.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 28/12/2026 09:00 | 03-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-28_03-26-BI-PRD_436368.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 28/12/2026 09:00 | 11/2026 | [Achat de la matière d’œuvre et du petit outillage (FOURNITURES SCOLAIRES, DE BUREAU ET ACTIVITES CREATIVES )destinés à l](2026-12-28_11-2026_435641.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
@@ -27,13 +25,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 4/12/INV/2026 | [Achat de paillasses pour le compte de la Présidence de l’Université Ibn Zohr, dans le cadre du projet de l’Unité Régiona](2026-12-28_4-12-INV-2026_435624.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | 01-26-BF-FS-MO-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-FS-MO-CMC_436700.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 12:00 | 2/IFMD/2026 | [Acquisition de matériel d’enseignement destiné aux travaux pratiques au profit de la faculté de médecine dentaire de Cas](2026-12-28_2-IFMD-2026_436246.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 28/12/2026 12:00 | 24/2026 | [Achat de la Matière d'œuvre (Blouse des stagiaires) pour Prison Locale Khouribga.](2026-12-28_24-2026_436948.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 29/12/2026 09:00 | 46/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-29_46-DP-2026_436896.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
 | 29/12/2026 12:00 | 4/IFMD/2026 | [Achat de matériel pédagogiques pour la faculté de médecine dentaire de Casablanca](2026-12-29_4-IFMD-2026_436256.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 29/12/2026 12:00 | 3/IFMD/2026 | [Achat de Matériel d’enseignement pour la Faculté de Médecine Dentaire de Casablanca](2026-12-29_3-IFMD-2026_436249.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 
-## Clôturés (149)
+## Clôturés (152)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 23/cz/2026 | [Achat des livres pour la cérémonie d'excellence au profit de la commune zrarda](2026-12-25_23-cz-2026_435617.md) | COMMUNE RURALE DE ZRARDA | TAZA |
+| 25/12/2026 14:00 | 06/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-25_06-12-INV-2026_435591.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 25/12/2026 14:00 | Consultation161-2026ENSAM | [Achat de matériel d'enseignement pour département AEEE au profit de L’ENSAM de Meknès](2026-12-25_Consultation161-2026ENSAM_435348.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 12:00 | 56/2026 | [Achat de la plateforme de maintenance digitalisée pour Génie Industriel au profit de l’École Nationale Supérieure d’Arts](2026-12-25_56-2026_435038.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 12:00 | 55/2026 | [Achat de matériel scientifique pour Génie Electrique au profit de l’École Nationale Supérieure d’Arts et Métiers de Casa](2026-12-25_55-2026_435030.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 12:00 | 17/2026/CFPLKEK | [Acquisition de la matière d’œuvre et du petit outillage pour la filière « AIDE EDUCATEUR EN PRESCOLAIRE » au profit du C](2026-12-25_17-2026-CFPLKEK_435443.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE LARACHE - KSER EL KEBIR | LARACHE |
@@ -131,6 +134,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:50 | 76/2026 | [ACHAT DE JEUX ÉDUCATIFS DESTINÉS AUX ATELIERS ÉDUCATIFS DES GARDERIES D’ENFANTS RELEVANT DU DÉPARTEMENT DE LA JEUNESSE –](2026-12-16_76-2026_430452.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL |
 | 16/12/2026 14:00 | 27/2026 | [achat de livres pour la remise en prix (pour les élèves d’enseignement primaire).](2026-12-16_27-2026_427354.md) | Commune rurale de BITIT | EL-HAJEB |
 | 16/12/2026 14:00 | 17/12/fnc/2026 | [achat de matériels d’enseignement au profit de l’ENSA-Agadir 2026.](2026-12-16_17-12-fnc-2026_430047.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 14:00 | 16/12/fnc/2026 | [achat de four tubulaire Carbolite Type TF1 12/60/450 1200°C](2026-12-16_16-12-fnc-2026_430033.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 16/12/2026 12:00 | 26/2026 | [achat de livres pour le remise en prix (enseignement secondaire).](2026-12-16_26-2026_427317.md) | Commune rurale de BITIT | EL-HAJEB |
-| 16/12/2026 12:00 | 48/2026/CQA-SAT | ❌ [Annulation de l'Avis d'achat sur Bon de Commande N° 26/2026/CQA-SAT (achat de fournitures scolaires et pédagogiques) – D](2026-12-16_48-2026-CQA-SAT_428974.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | Centre de Qualification Agricole de Souk Tlat Allal Tazi, Sidi Allal Tazi, province de Kénitra |

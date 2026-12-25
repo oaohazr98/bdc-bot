@@ -2,24 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 52/2026 | [Matériaux de construction.](2026-12-25_52-2026_435655.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
-| 25/12/2026 15:00 | 41/2026 | [ACHAT DE PEINTURE](2026-12-25_41-2026_435433.md) | Commune rurale de LAQSIR | EL-HAJEB |
-| 25/12/2026 15:30 | 42/2026 | [ACHAT DE CHAUX](2026-12-25_42-2026_435438.md) | Commune rurale de LAQSIR | EL-HAJEB |
 | 25/12/2026 18:00 | 56/2026 | [achat d’articles de peinture et accessoires pour la prison locale d’Essaouira 2](2026-12-25_56-2026_435924.md) | DIRECTEUR DE LA PRISON D'ESSAOUIRA | MAROC, ESSAOUIRA |
 | 26/12/2026 14:00 | 33/DATUTE/STE/2026 | [ACHAT DE CIMENT AU PROFIT DE LA COMMUNE DE TAZA PROVINCE DE TAZA,](2026-12-26_33-DATUTE-STE-2026_436126.md) | Commune urbaine de TAZA | TAZA |
+| 28/12/2026 10:00 | 10MO/2026 | [Achat de Matière d’Œuvre et Petit Outillage « Matériaux de construction » nécessaires pour la formation des établissemen](2026-12-28_10MO-2026_436644.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 28/12/2026 11:00 | 31/2026 | [Achat de produit brut des carrières (fourniture de tout-venant roulé)](2026-12-28_31-2026_435853.md) | Commune rurale de BRACHOUA | KHEMISSET |
 | 28/12/2026 12:00 | 49/2026 | [Achat de produits de peinture , outillage d’application. La peinture est destinée aux travaux d’entretien ,de maintenanc](2026-12-28_49-2026_436373.md) | Arrondissement de BETTANA | SALE |
 | 28/12/2026 12:00 | 62/2026 | [Achat de la matière d’œuvre pour la filière « Bâtiment ».](2026-12-28_62-2026_436724.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 29/12/2026 15:00 | C106-2026 | [FOURNITURE ET INSTALLATION D’UNE PORTE COUPE-FEU](2026-12-29_C106-2026_434754.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 
-## Clôturés (178)
+## Clôturés (181)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:30 | 42/2026 | [ACHAT DE CHAUX](2026-12-25_42-2026_435438.md) | Commune rurale de LAQSIR | EL-HAJEB |
+| 25/12/2026 15:00 | 41/2026 | [ACHAT DE PEINTURE](2026-12-25_41-2026_435433.md) | Commune rurale de LAQSIR | EL-HAJEB |
+| 25/12/2026 14:00 | 52/2026 | [Matériaux de construction.](2026-12-25_52-2026_435655.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 25/12/2026 12:20 | 32/2026 | [Fourniture de peinture rouge Mamonia 30kg ( 1choix)](2026-12-25_32-2026_435464.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
 | 25/12/2026 12:00 | 33/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE](2026-12-25_33-2026_434761.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 24/12/2026 15:30 | 29/2026 | [Achat de ciment](2026-12-24_29-2026_435139.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
@@ -117,6 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 36/2026 | [achat de produit de construction](2026-12-15_36-2026_429507.md) | Collectivité territoriale de OUIJJANE | TIZNIT |
 | 15/12/2026 12:00 | 32/2026 | [Achat de produit de ferronnerie pour la C.T Bab Marzouka](2026-12-15_32-2026_429640.md) | COMMUNE BAB MARZOUKA | MAROC, TAZA |
 | 15/12/2026 11:45 | 755/CAL/2026 | [Achat des matériaux de construction](2026-12-15_755-CAL-2026_428972.md) | CT AIN LOUH | IFRANE |
-| 15/12/2026 11:00 | 22/2026 | [Achat de la peinture, commune de Bitit.](2026-12-15_22-2026_426841.md) | Commune rurale de BITIT | EL-HAJEB |
-| 15/12/2026 11:00 | 52/2026/BG | [Achat de matériaux de constructions destinées à l’entretien et à la réparation des logements administratifs.](2026-12-15_52-2026-BG_427913.md) | GOUVERNEUR DE JERADA | JERADA |
-| 15/12/2026 10:30 | 11/2026 | [Achat de Ciment CPJ 45 au profit de la commune ait ouassif](2026-12-15_11-2026_428177.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |

@@ -2,21 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:00 | 58/2026/EACCE | [Maintenance du système de gestion de la comptabilité de l’EACCE Sage 1000 (10 utilisateurs) au titre de l’exercice 2027](2026-12-25_58-2026-EACCE_435206.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 28/12/2026 09:30 | 35/2026 | [Service de maintenance et d'assistance des progiciels GENERAFI, Sage Comptabilité 100 C (3 postes) et Sage Paie 100 Sala](2026-12-28_35-2026_435999.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 09:30 | 29/2026 | [La maintenance du progiciel du Parfeu pour le compte de l'Agence Urbaine de Taza-Taounate au titre de l'année 2027](2026-12-28_29-2026_435993.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 09:30 | 28/2026 | [La maintenance de l'antivirus pour le compte de l'Agence Urbaine de Taza-Taounate au titre de l'année 2027](2026-12-28_28-2026_435991.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 13:00 | 42/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-28_42-2026_435876.md) | Commune urbaine de MEKNES | MEKNES |
 | 30/12/2026 10:00 | 119/2026 | [La maintenance préventive et corrective du système de vidéosurveillance de la polyclinique CNSS EL JADIDA](2026-12-30_119-2026_436569.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (20)
+## Clôturés (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:00 | 58/2026/EACCE | [Maintenance du système de gestion de la comptabilité de l’EACCE Sage 1000 (10 utilisateurs) au titre de l’exercice 2027](2026-12-25_58-2026-EACCE_435206.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 25/12/2026 13:30 | 14/2026 | [Entretien du logiciel *ASSIRAH Version 3.5* pour la gestion des données des bureaux D’état civil central de la commune d](2026-12-25_14-2026_435302.md) | Commune rurale de JBABRA | MAROC, TAOUNATE |
 | 25/12/2026 11:00 | 59/2026/EACCE | [Maintenance du système Qualios de l'EACCE pour l’année 2027](2026-12-25_59-2026-EACCE_435215.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 24/12/2026 12:00 | 27/2026 | [Entretien du logiciels d état civil = ASSIRAH = de la Commune Laaouama](2026-12-24_27-2026_434770.md) | Commune LAAOUAMA | TANGER-ASSILAH |

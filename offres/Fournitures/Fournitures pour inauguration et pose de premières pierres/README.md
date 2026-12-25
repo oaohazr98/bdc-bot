@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 27/12/2026 14:00 | 45/2026 | [Achat du Kits d'inauguration, Drapeau et Portrait au profit de l’académie régionale Dakhla Oued Eddahab.](2026-12-27_45-2026_436901.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
 
 ## Clôturés (5)
 

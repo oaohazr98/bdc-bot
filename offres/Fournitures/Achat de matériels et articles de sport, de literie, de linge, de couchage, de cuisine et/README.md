@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 14:00 | 157/2026/PSS/MOHAMMEDIA | [Achat du linge au profit de la polyclinique CNSS Mohammedia.](2026-12-25_157-2026-PSS-MOHAMMEDIA_435637.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 25/12/2026 14:00 | 259/2026 | [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-25_259-2026_435618.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 25/12/2026 14:00 | 02-26-BF-FD | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie : Achat d’article](2026-12-25_02-26-BF-FD_435561.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 25/12/2026 14:30 | 20/IMANOR/2026 | [ACHAT DE MACHINES A CAFE A CAPSULE](2026-12-25_20-IMANOR-2026_433582.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |
-| 25/12/2026 15:00 | 59/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-25_59-2026_434998.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 25/12/2026 15:00 | 51/2026/DRDOE | [Acquisition d’un chariot de manutention à plateforme pour le transport de charge lourde au profit de la Direction Région](2026-12-25_51-2026-DRDOE_435703.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | OUED ED DAHAB |
-| 25/12/2026 15:00 | 105/2026 | [Achat d'articles de sport pour les activités sportives de l'École Supérieure de Technologie de Meknès ( Dépôt obligatoir](2026-12-25_105-2026_435544.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 25/12/2026 15:15 | 18/2026 | [Achat de linge pour le CHP MOHAMED BAOUAFI relevant du district sanitaire l fida mers sultan relevant de GST casa-settat](2026-12-25_18-2026_435762.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 25/12/2026 16:00 | BC76/2026/81300 | [ACHAT DE REFRIGERATEUR POUR SERVICE LABORATOIRE AU PROFIT DE LA POLYCLINIQUE CNSS ZIRAOUI](2026-12-25_BC76-2026-81300_435835.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 25/12/2026 16:00 | 20/DR-OUJDA/2026 | [L'Achat du matériel de la pâtisserie et de cuisine pour les centres sociaux relevant de la Direction Régionale de l’Entr](2026-12-25_20-DR-OUJDA-2026_435808.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD, BERKANE |
 | 25/12/2026 17:00 | 15/12/FNC/2026 | [Achat du matériel de cuisine pour l'ENCG Agadir](2026-12-25_15-12-FNC-2026_435874.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
@@ -31,14 +23,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 23/2026/OFPPT/CMC-BMK | [Fourniture des rideaux d’obscurcissement à la Cité des Métiers et des Compétences Béni Mellal-Khénifra.](2026-12-28_23-2026-OFPPT-CMC-BMK_435862.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 28/12/2026 09:00 | 12/2026 | [Achat de la matière d’œuvre et du petit outillage (EQUIPEMENTS DE PSYCHOMOTRICITE, SPORT ET D'APPRENTISSAGE) destinés à ](2026-12-28_12-2026_435664.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 28/12/2026 09:00 | 498/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-28_498-ENA-2026_435529.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 09:00 | 96/I2S/2026 | [Achat d’articles de sport complémentaires d'initiation et de sécurité pour l'apprentissage de la natation.](2026-12-28_96-I2S-2026_436995.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 28/12/2026 09:15 | 54/20026 | [Achat de matériel de literie et de couchage pour les différents services et formations sanitaires relevant de la délégat](2026-12-28_54-20026_436628.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 09:30 | 16/2026 | [Achat de literie et de couchage du District Sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_16-2026_436577.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 28/12/2026 09:30 | 80/BC/2026 | [Acquisition de matelas au profit des internats des lycées qualifiants relevant de la direction provinciale de l’Académie](2026-12-28_80-BC-2026_436907.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 28/12/2026 09:35 | 37/BC-ENSMR/2026 | [Achat des articles de sport pour la mini journée sportive organisée par les élèves ingénieurs de l'Ecole Nationale Supér](2026-12-28_37-BC-ENSMR-2026_435934.md) | ECOLE NATIONALE SUPERIEURE DES MINES DE RABAT | MAROC, RABAT |
 | 28/12/2026 10:00 | 39/FLSHT/2026 | [Achat de matériel de cuisine.](2026-12-28_39-FLSHT-2026_436441.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 10:00 | 48/2026/FLDM | [Achat des articles de sport au profit des étudiants de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de](2026-12-28_48-2026-FLDM_436400.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
 | 28/12/2026 10:00 | BC57/2026/91100 | [Acquisition d’une machine à café en grains pour la Direction Régionale de la CNSS Rabat-Salé.](2026-12-28_BC57-2026-91100_435894.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 28/12/2026 10:00 | 108/2026 | [Achat d’un lave-vaisselle au profit de l’École Supérieure de Technologie de Meknès (EST Meknès). - La fiche technique do](2026-12-28_108-2026_436379.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 28/12/2026 10:00 | 82/2026/INRA | [Achat de matériel et ustensiles de cuisine](2026-12-28_82-2026-INRA_436916.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 28/12/2026 11:00 | BCDSK/8/2026 | [ACHAT DE LITERIE ET COUCHAGE](2026-12-28_BCDSK-8-2026_436257.md) | DISTRICT SANITAIRE DE KENITRA | KENITRA |
+| 28/12/2026 11:00 | 36/DR-Marrakech/2026 | [Achat de matériel technique au profit des centres sociaux relevant de la Direction Régionale de l’Entraide Nationale de ](2026-12-28_36-DR-Marrakech-2026_436908.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 28/12/2026 12:00 | 114/2026/81000 | [Achat de divers matériel de cuisine pour la polyclinique CNSS Hay Hassani](2026-12-28_114-2026-81000_436455.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 12:00 | AA65/2026 | [Achat de matière d’œuvre et du petit outillage destinés à la formation pour le pôle THR de la CMC Fès- Meknès](2026-12-28_AA65-2026_436116.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 28/12/2026 12:00 | AA64/2026 | [Achat de matière d’œuvre et du petit outillage destinés à la formation pour le pôle THR de la CMC Fès- Meknès](2026-12-28_AA64-2026_435981.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
@@ -48,10 +44,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:30 | 87/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_87-2026-SAD-GSTTTA_436000.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 15:00 | 88/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_88-2026-SAD-GSTTTA_436627.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (209)
+## Clôturés (217)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:15 | 18/2026 | [Achat de linge pour le CHP MOHAMED BAOUAFI relevant du district sanitaire l fida mers sultan relevant de GST casa-settat](2026-12-25_18-2026_435762.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
+| 25/12/2026 15:00 | 59/2026 | [Achat d’articles de cuisine et de buanderie au profit de l’Ecole Normale Supérieure de Fès.](2026-12-25_59-2026_434998.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 25/12/2026 15:00 | 51/2026/DRDOE | [Acquisition d’un chariot de manutention à plateforme pour le transport de charge lourde au profit de la Direction Région](2026-12-25_51-2026-DRDOE_435703.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | OUED ED DAHAB |
+| 25/12/2026 15:00 | 105/2026 | [Achat d'articles de sport pour les activités sportives de l'École Supérieure de Technologie de Meknès ( Dépôt obligatoir](2026-12-25_105-2026_435544.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 25/12/2026 14:30 | 20/IMANOR/2026 | [ACHAT DE MACHINES A CAFE A CAPSULE](2026-12-25_20-IMANOR-2026_433582.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |
+| 25/12/2026 14:00 | 157/2026/PSS/MOHAMMEDIA | [Achat du linge au profit de la polyclinique CNSS Mohammedia.](2026-12-25_157-2026-PSS-MOHAMMEDIA_435637.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 25/12/2026 14:00 | 259/2026 | [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 23 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-25_259-2026_435618.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 25/12/2026 14:00 | 02-26-BF-FD | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie : Achat d’article](2026-12-25_02-26-BF-FD_435561.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 25/12/2026 12:20 | 22/DR-CASABLANCA/2026 | [l’acquisition du matériel pour le centre d’éducation et de formation El Koudia relevant de la direction préfectorale de ](2026-12-25_22-DR-CASABLANCA-2026_435199.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 25/12/2026 12:00 | 30/2026 | [Achat de machine à laver professionnel](2026-12-25_30-2026_435526.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 25/12/2026 12:00 | 48/2026 | [ACHAT D ARTICLES DE SPORT](2026-12-25_48-2026_435374.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
@@ -144,11 +148,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 72/2026 | [Achat de matériel de cuisine pour le centre national Abdelkarim Fellous relevant de la Direction préfectorale de la jeun](2026-12-16_72-2026_429988.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE LA JEUNESSE ET SPORTS A SALE | SALE |
 | 16/12/2026 12:00 | 150/2026/PSS/MOHAMMEDIA | [Achat polaires au profit de la polyclinique CNSS Mohammedia.](2026-12-16_150-2026-PSS-MOHAMMEDIA_429938.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 16/12/2026 12:00 | 27/2026 | [Achat des articles de sport pour organisation de tournois et manifestations sportives.](2026-12-16_27-2026_429857.md) | Commune urbaine de SIDI KACEM | SIDI KACEM |
-| 16/12/2026 12:00 | 89/ITSAIH/2026 | [Achat matériel de literie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – Al Hoceïma](2026-12-16_89-ITSAIH-2026_429841.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 16/12/2026 12:00 | 87/ITSAIH/2026 | [Achat de matériel de cuisine et de buanderie pour l’Institut des Techniciens Spécialisés en Agriculture d’Izemmouren – A](2026-12-16_87-ITSAIH-2026_429832.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 16/12/2026 12:00 | 12/2026/CRMEFCS | [Achat de literie pour Centre Régional des Métiers de l'Éducation et de la Formation Casablanca-Settat et ses annexes (Si](2026-12-16_12-2026-CRMEFCS_429964.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION de CASABLANCA SETTAT | CASABLANCA |
-| 16/12/2026 12:00 | 149/2026/PSS/MOHAMMEDIA | [Achat de couverture au profit de la polyclinique CNSS Mohammedia.](2026-12-16_149-2026-PSS-MOHAMMEDIA_429855.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 16/12/2026 10:00 | BCCUISCMC01/2026 | [Acquisition, installation et mise en service des équipements de la cuisine pédagogique du pôle Tourisme Hôtellerie Resta](2026-12-16_BCCUISCMC01-2026_417873.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
-| 16/12/2026 09:00 | 19/2026/ITAT/BC | [Achat de matériel et d'articles pour internat de l’ITA de Tiflet](2026-12-16_19-2026-ITAT-BC_429815.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE DE TIFLET | KHEMISSET |
-| 15/12/2026 22:00 | 33/2026 | [Achat d’articles de sport pour les établissements relevant de la direction provinciale de la jeunesse de la culture et d](2026-12-15_33-2026_429802.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS-SIDI BERNOUSSI | CASABLANCA |
-| 15/12/2026 21:25 | AABC/33/2026/IF | [Fourniture de couvertures de lit pour les abris de neige relevant de la DPETL d’Ifrane](2026-12-15_AABC-33-2026-IF_429794.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |

@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:15 | 79/ONSSA/DRFM/2026 | [Suivi et réception des Travaux d’aménagement du mur de clôture de siège de service du contrôle et de la protection des v](2026-12-25_79-ONSSA-DRFM-2026_435768.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TAZA |
 | 25/12/2026 15:49 | 39/2026 | [Suivi et contrôle des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudia,](2026-12-25_39-2026_435794.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 27/12/2026 13:00 | 85/2026/EDST | [Suivi des travaux d’aménagement des structures sanitaires, ruraux et urbains, relevant du district sanitaire de Tétouan.](2026-12-27_85-2026-EDST_436591.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 09:00 | 05/CS-DSC/2026 | ❌ [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019.](2026-12-28_05-CS-DSC-2026_436003.md) | Commune urbaine de SALE | SALE |
@@ -18,10 +17,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:30 | 04/CS-DSC/2026 | [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019](2026-12-28_04-CS-DSC-2026_436039.md) | Commune urbaine de SALE | SALE |
 | 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
-## Clôturés (51)
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 15:15 | 79/ONSSA/DRFM/2026 | [Suivi et réception des Travaux d’aménagement du mur de clôture de siège de service du contrôle et de la protection des v](2026-12-25_79-ONSSA-DRFM-2026_435768.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TAZA |
 | 25/12/2026 13:00 | 55/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de construction d’un centre du jour pour personnes â](2026-12-25_55-2026_434462.md) | ENTRAIDE NATIONALE | LARACHE |
 | 25/12/2026 12:00 | 53/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de réhabilitation et réaménagement d’un centre du jo](2026-12-25_53-2026_434441.md) | ENTRAIDE NATIONALE | BENI MELLAL |
 | 25/12/2026 12:00 | 04/2026 | [Expertise pour les travaux d'installation du matériel (scanner) au service de radiologie a l'hôpital Mohamed V District ](2026-12-25_04-2026_435211.md) | DISTRICT SANITAIRE MEKNES | MEKNES |

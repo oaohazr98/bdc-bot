@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 09:00 | 44/DP/AHU/2026 | [Travaux de réhabilitation des installations hydrauliques : remplacement d’une pompe verticale et d’une pompe submersible](2026-12-28_44-DP-AHU-2026_436951.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
 
 ## Clôturés (3)
 
