@@ -2,23 +2,24 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 15:50 | 40/2026 | [Essais de laboratoire et contrôle de la qualité des matériaux et des travaux de construction et d’aménagement des pistes](2026-12-25_40-2026_435809.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
-| 25/12/2026 16:30 | 18/CPA/2026 | [Etudes géotechniques du projet relatif à la démolition et la reconstruction du siège de l’annexe de la province d’Aousse](2026-12-25_18-CPA-2026_435860.md) | Province de AOUSSERD | AOUSSERD |
 | 27/12/2026 10:00 | 40/2026 | [Etude géotechnique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux) .](2026-12-27_40-2026_436326.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 11:00 | 42/2026 | [Etude géotechnique pour aménagement d’une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_42-2026_436589.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 28/12/2026 10:00 | BC-151-PR-2026 | [Expertise technique et diagnostic structurel du bâtiment de la Cité de Recherche et d’Innovation de l’Université Hassan ](2026-12-28_BC-151-PR-2026_435966.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 28/12/2026 10:00 | 10/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION DES PISTES ÉTUDE TECHNIQUE DES 13 FORAGES DE PUITS AU NIVEAU DE LA COMMUNE DE TOUABET ET](2026-12-28_10-2026_437079.md) | Commune ATOUABET | SAFI |
 | 28/12/2026 10:30 | 76/2026 | [Expertise technique du mur de cloture de l'école ALQODS à Laayoune](2026-12-28_76-2026_436436.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (30)
+## Clôturés (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 16:30 | 18/CPA/2026 | [Etudes géotechniques du projet relatif à la démolition et la reconstruction du siège de l’annexe de la province d’Aousse](2026-12-25_18-CPA-2026_435860.md) | Province de AOUSSERD | AOUSSERD |
+| 25/12/2026 15:50 | 40/2026 | [Essais de laboratoire et contrôle de la qualité des matériaux et des travaux de construction et d’aménagement des pistes](2026-12-25_40-2026_435809.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 15:00 | 36/2026/BP | [suivi essais et contrôle de la qualité des Travaux de construction d’un pont au douar Ait Khouya Aguelmam n’maimi à la c](2026-12-25_36-2026-BP_435141.md) | Province de KHENIFRA | KHENIFRA |
 | 25/12/2026 15:00 | 16/2026 | [Assistance technique et contrôle de la qualité des travaux d'aménagement et de dallage d'une piste au douar IMSKERN, com](2026-12-25_16-2026_435427.md) | Commune TANALT | CHTOUKA-AIT BAHA |
 | 25/12/2026 10:00 | SODEP/S/35/2026 | [Réalisation d’essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des deux pistes de Talmes](2026-12-25_SODEP-S-35-2026_434918.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |

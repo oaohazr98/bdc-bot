@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,7 +10,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 23:00 | 09/2026/CFPSAFI | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_09-2026-CFPSAFI_435936.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 16:00 | 79/2026 | [l’Achat de Combustible (Gasoil) pour les groupes électrogènes au profit des établissements sanitaires relevant du Distri](2026-12-26_79-2026_436284.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 26/12/2026 20:00 | 79/2026 | [Achat de carburant pour les hôpitaux relevant du Centre hospitalier régional Errachidia](2026-12-26_79-2026_436598.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 27/12/2026 16:00 | BC24/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-27_BC24-2026-ABHM_437063.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, BOULEMANE, MIDELT |
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/03/2026 | [Achat de la matière d’œuvre et petits outillage pour la filière de Construction métallique des établissements du complex](2026-12-27_OFPPT-DRBK-CFPSSFBS-03-2026_436289.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
+| 28/12/2026 10:00 | 20/2026 | [ACHAT DE BOIS DE CHAUFFAGE POUR LES ÉTABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE KHENIFRA](2026-12-28_20-2026_437032.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 
 ## Clôturés (43)
 

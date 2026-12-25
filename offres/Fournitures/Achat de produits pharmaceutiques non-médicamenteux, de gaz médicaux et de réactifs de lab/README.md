@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:00 | 100/2026 | [Achat de produits pharmaceutiques](2026-12-25_100-2026_435195.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 25/12/2026 16:00 | 164/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES](2026-12-25_164-ESTS-2026_435832.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 26/12/2026 16:00 | 53/2026 | [Achat de produits pharmaceutique au profit du centre de santé de la cité universitaire de Settat](2026-12-26_53-2026_436453.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
 | 26/12/2026 18:30 | 139/CHPZ/2026 | [ACHAT DE KITS DE CATHÉTERS D’HÉMODIALYSE À DOUBLE LUMIÈRE POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_139-CHPZ-2026_436558.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 19:00 | BC-274-ISSS-2026 | [Achat de réactifs de laboratoire dans le cadre du projet simulation en santé de l’Institut Supérieur des Sciences de la ](2026-12-26_BC-274-ISSS-2026_436427.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
@@ -19,10 +17,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 127/2026/CHM6M | [Acquisition d’une bouteille de gaz DLCO de 10 litres destinés aux mesures, à la calibration et à la vérification, adapté](2026-12-28_127-2026-CHM6M_435013.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | HMAS/13-2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-28_HMAS-13-2026_436866.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 
-## Clôturés (90)
+## Clôturés (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 16:00 | 100/2026 | [Achat de produits pharmaceutiques](2026-12-25_100-2026_435195.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 16:00 | 164/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES](2026-12-25_164-ESTS-2026_435832.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 25/12/2026 15:30 | 78/2026 | ❌ [Décision d'annulation du BC 74/2026 relatif à l'objet : ACHAT DE MÉDICAMENTS POUR LE SERVICE MATERNITÉ -1- DU CHP HASSAN](2026-12-25_78-2026_435797.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |
 | 25/12/2026 15:00 | HMAS/14/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « SYSMEX CS 1600i » et « I SMART 30 » pour l’hôpital](2026-12-25_HMAS-14-2026_435628.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 25/12/2026 14:30 | HMAS/13/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-25_HMAS-13-2026_435619.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |

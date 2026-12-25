@@ -2,12 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 27/12/2026 12:00 | 41/12/FOC/26 | [Achat d'accessoire et matériel artistiques et culturels nationaux](2026-12-27_41-12-FOC-26_436679.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 28/12/2026 09:00 | 114/2026 | [Fourniture et pose des rideaux en tissu pour les différents services de la polyclinique CNSS Kenitra](2026-12-28_114-2026_437114.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 28/12/2026 10:00 | 172/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - LPGES](2026-12-28_172-2026-FSO_436291.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 28/12/2026 15:30 | 02-26-BF-MO-TX-CMC | [Achat de la matière d’œuvre (textile) destinée à la formation des stagiaires de la Cité des Métiers et des Compétences M](2026-12-28_02-26-BF-MO-TX-CMC_436821.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 
 ## Clôturés (25)
 

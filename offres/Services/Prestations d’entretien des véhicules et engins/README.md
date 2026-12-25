@@ -6,12 +6,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:30 | 48/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-25_48-2026_435822.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
+| 28/12/2026 09:30 | 17/2026 | [ENTRETIEN ET REPARATION DE VEHICULES ET ENGINS](2026-12-28_17-2026_437003.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 
-## Clôturés (32)
+## Clôturés (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 16:30 | 48/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-25_48-2026_435822.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 25/12/2026 15:00 | 54/2026/DRDOE | [Entretien des véhicules de la Direction Régionale CNSS Dakhla Oued Eddahab et agences rattachées.](2026-12-25_54-2026-DRDOE_435673.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | DAKHLA |
 | 25/12/2026 12:00 | 42/2026 | [Entretien Et Réparation Du Parc automobile De La Direction Régionale CNSS Souss Massa et entités rattachées. Consistance](2026-12-25_42-2026_435430.md) | CNSS DIRECTION REGIONALE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 12:00 | 48/2026/CAM | [Grosses réparations et entretien d’un camion-nacelle immatriculé J 177302 relevant du parc automobile de la Commune d'Aï](2026-12-25_48-2026-CAM_435357.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |

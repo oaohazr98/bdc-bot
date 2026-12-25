@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 17:00 | 137/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-25_137-2026-ENSAO_435907.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 25/12/2026 18:00 | 022/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-25_022-2026_435406.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 25/12/2026 18:00 | 65/FNC/ESTSB/26 | [Achat de matériel audiovisuel et d’éclairage au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-25_65-FNC-ESTSB-26_435168.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 26/12/2026 09:00 | BC47/DR-FES/2026 | [Achat du Matériel AUDIO VISUEL destinés à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et aux ](2026-12-26_BC47-DR-FES-2026_435990.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
@@ -16,12 +15,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 27/12/2026 14:40 | 70-ESEFB-2026 | [Acquisition, installation et mise en service d’équipements audiovisuels et de conférence au profit de l’école supérieure](2026-12-27_70-ESEFB-2026_436939.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 27/12/2026 16:00 | 146/2026/FPL | [Acquisition et installation de supports d’affichage numérique pour les besoins de la Faculté Polydisciplinaire de Larach](2026-12-27_146-2026-FPL_436967.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 27/12/2026 16:30 | 140/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-27_140-2026-ENSAO_437088.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 28/12/2026 09:00 | 49/2026 | [Acquisition de kits de visioconférence pour le compte du Ministère de l’Intelligence Artificielle, de la Transformation ](2026-12-28_49-2026_436876.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
 | 28/12/2026 10:00 | 81/2026/TDL | [Achat de Matériel audiovisuel.](2026-12-28_81-2026-TDL_435403.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 171/2026/FSJES/UMI | [ACHAT DES Vidéoprojecteurs](2026-12-28_171-2026-FSJES-UMI_436263.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 28/12/2026 10:00 | 137/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-28_137-FSJESO-2026_436665.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 28/12/2026 10:00 | 122/FSSM/2026 | [Achat d’écrans d’affichage totem pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-28_122-FSSM-2026_436624.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 28/12/2026 10:00 | 35/2026 | [Achat de matériel audiovisuel au profit de l'Université Sidi Mohamed Ben Abdellah de Fès.](2026-12-28_35-2026_436782.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
+| 28/12/2026 10:00 | 83/2026/INRA | [Achat d'un appareil photo](2026-12-28_83-2026-INRA_437113.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 28/12/2026 10:30 | 49/2026/FLDM | [Achat d'accessoire et matériel artistiques au profit des étudiants de la Faculté des Lettres et des Sciences Humaines Dh](2026-12-28_49-2026-FLDM_436454.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
 | 28/12/2026 11:00 | 22/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-28_22-2026-CFPALHOCEIMA_436226.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 11:00 | 22/2026 | [achat de matériel audiovisuel,sonore et de mise en lumière](2026-12-28_22-2026_435596.md) | Commune rurale de TAFERSIT | DRIOUCH |
@@ -31,11 +32,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | AA023/2026/DRHMAS | [Acquisition de téléviseurs pour système d’affichage dynamique des agences rattachées à la Direction Régionale Hay Mohamm](2026-12-29_AA023-2026-DRHMAS_436495.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
 | 29/12/2026 12:00 | 101/2026 | [Achat de matériel audio-visuel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_101-2026_436917.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 29/12/2026 12:00 | 15/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-29_15-2026_436871.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
+| 29/12/2026 16:00 | BC45/2026/ABHS | [Fourniture de matériel de visioconférence pour besoins en communication de l’Agence du Bassin Hydraulique du Sebou sise ](2026-12-29_BC45-2026-ABHS_436731.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (204)
+## Clôturés (205)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:00 | 137/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-25_137-2026-ENSAO_435907.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 25/12/2026 15:00 | 022/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces.](2026-12-25_022-2026_435739.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 25/12/2026 14:30 | 81/FMPM/2026 | [Achat de Matériel Audiovisuel au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-25_81-FMPM-2026_435727.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 14:00 | 65/26 | [ACHAT DE MATÉRIEL AUDIOVISUELLE](2026-12-25_65-26_435587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
@@ -135,4 +138,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 19:00 | 14/2026 | [Achat du matériel audio-visuel pour les maisons des jeunes (NAHDA-ELKECHRIENE- ZOUMI- ASJEN- MOKRISSAT- -MASMOUDA) relev](2026-12-16_14-2026_430760.md) | Délégation provinciale de la jeunesse et des sports de Ouazzane | MAROC, OUEZZANE |
 | 16/12/2026 18:30 | 52/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_52-2026_430750.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
 | 16/12/2026 18:30 | 50/2026 | [Achat de matériel audiovisuel et de sonorisation pour le compte de la préfecture de Rabat](2026-12-16_50-2026_430743.md) | WALI DE LA REGION RABAT-SALE-ZEMOUR ZAIR ET GOUVERNEUR DE LA PREFECTURE DE RABAT | RABAT |
-| 16/12/2026 16:00 | 41/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_41-2026_430456.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |

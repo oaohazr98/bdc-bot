@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,8 +15,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | BCDSR/24/2026 | [Achat d'équipement médico technique pour le CRRAO.](2026-12-28_BCDSR-24-2026_436735.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 15:00 | 102/2026 | [Acquisition d’un autoclave vertical de laboratoire au profit de la Polyclinique CNSS Oujda](2026-12-28_102-2026_436481.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 28/12/2026 15:00 | 213/AE/2026 | [Acquisition et installation d’un groupe frigorifique complet pour la chambre froide positive de Tanger](2026-12-28_213-AE-2026_437108.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 28/12/2026 15:00 | 212/AE/2026 | [Acquisition et installation de projecteurs avec armoires de protection et de commande (Site Casa et Tanger ).](2026-12-28_212-AE-2026_437104.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 29/12/2026 09:00 | 158/2026/PSS/MOHAMMEDIA | [Travaux d’installation réseau fluides médicaux – fourniture et pose au profit de la polyclinique CNSS Mohammedia](2026-12-29_158-2026-PSS-MOHAMMEDIA_436791.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
 ## Clôturés (93)
 

@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:30 | 17/2026/DRCA-RSK | [Prestation d’assistance technique pour l’accompagnement technique des agriculteurs bénéficiaires du projet d’adoption de](2026-12-25_17-2026-DRCA-RSK_435868.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KHEMISSET, SIDI KACEM |
 | 26/12/2026 12:00 | 31/2026 | [Réalisation d’un levé topographique et établissement d’un plan parcellaire d’un terrain, au niveau de la commune de Tama](2026-12-26_31-2026_436055.md) | Commune territorial TAMANARTE | TATA |
 | 26/12/2026 12:00 | 30/2026 | [Réalisation d’une étude technique relative à l’aménagement d’une voie communale et des infrastructures avoisinantes. Ges](2026-12-26_30-2026_436052.md) | Commune territorial TAMANARTE | TATA |
 | 26/12/2026 14:00 | 23/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-26_23-2026-CRRAAGD_436297.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
@@ -39,12 +38,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 48/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-29_48-12-FNC-2026_436666.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 11:00 | 13/EHTP/2026 | [La réalisation de la formation sur le développement personnel au profit des étudiants de l'Ecole Hassania des Travaux Pu](2026-12-29_13-EHTP-2026_435155.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 29/12/2026 16:00 | BC44/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de l’Agence d](2026-12-29_BC44-2026-ABHS_436196.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (356)
+## Clôturés (357)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 16:30 | 17/2026/DRCA-RSK | [Prestation d’assistance technique pour l’accompagnement technique des agriculteurs bénéficiaires du projet d’adoption de](2026-12-25_17-2026-DRCA-RSK_435868.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KHEMISSET, SIDI KACEM |
 | 25/12/2026 15:30 | 55/2026 | [Suivi des TRAVAUX D’AEP AU PROFIT DE LA POPULATION DE LA REGION AIT DAOUD IGHIR MOUSSE DE LA CT AIT ISSAFEN, PROVINCE DE](2026-12-25_55-2026_435791.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 25/12/2026 15:00 | 29/2026 | [Etudes techniques et suivi des travaux d'aménagement du Siége et Annexe Administratif de la Direction Provinciale de l'E](2026-12-25_29-2026_435714.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | TAROUDANNT |
 | 25/12/2026 15:00 | 45/2026/DRANEF-DT | [l’étude et contrôle des travaux d’entretien et de réparation de trois logements administratifs relevant du patrimoine bâ](2026-12-25_45-2026-DRANEF-DT_435589.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
@@ -144,4 +145,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 57/2026 | [Organisation d’un Team Building au profit de la Chambre de Commerce d’Industrie et de Services Souss Massa](2026-12-22_57-2026_433303.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 22/12/2026 12:00 | 67/2026 | [ETUDE TECHNIQUE D'ÉQUIPEMENT DES PLACES DE STATIONNEMENT DES TRANSPORTS PUBLICS A LA COMMUNE D’AIT BAHA](2026-12-22_67-2026_433758.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
 | 22/12/2026 11:00 | 87/2026 | [Etude technique relative à la Préparation des documents pour les arrêtés de l'alignement des voies du quartier OUED EDDA](2026-12-22_87-2026_433183.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
-| 22/12/2026 10:00 | 34/2026 | [Suivi des Travaux d’aménagement et construction du piste reliant RN6 au point laknater lbouyad via douar masdoura et dou](2026-12-22_34-2026_432568.md) | COMMUNE BAB MARZOUKA | TAZA |

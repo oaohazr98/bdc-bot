@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:00 | 88-2026-BF | [Prestation d’achat de papeterie pour le corps pédagogique.](2026-12-26_88-2026-BF_436442.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 26/12/2026 17:25 | 48/2025/cmcgon | [Edition et impression des ressources formatives destinées à la médiathèque du CMC Guelmim](2026-12-26_48-2025-cmcgon_436539.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM |
 | 27/12/2026 14:15 | 50/2026/DRPS | [: Impression des livrets de formation alternée et des livrets et contrats d'apprentissage du programme TADAROJ 2026-2027](2026-12-27_50-2026-DRPS_436942.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 27/12/2026 15:00 | 51/2026/DRPS | [Edition, Fourniture et pose de la signalisation et signalétique des Établissements de Formation Professionnelle relevant](2026-12-27_51-2026-DRPS_436982.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
+| 27/12/2026 15:20 | BC-127/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Juridiques et Politiques Béni Mellal](2026-12-27_BC-127-2026_437001.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 27/12/2026 15:20 | BC-126/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Appliquées Béni Mellal](2026-12-27_BC-126-2026_436991.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 28/12/2026 09:00 | 95/12/FNC/2026 | [Fourniture et Impression des papiers à en-tête et d’enveloppes personnalisées](2026-12-28_95-12-FNC-2026_437035.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
 | 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |

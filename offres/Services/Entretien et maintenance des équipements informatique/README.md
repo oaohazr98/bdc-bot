@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,9 +11,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 14:10 | 37/12/FNC/2026 | [Entretien et maintenance des équipements informatique IRF SIC](2026-12-26_37-12-FNC-2026_436306.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 173/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda.](2026-12-28_173-2026-FSO_436365.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 10:00 | 24/2026 | [ENTRETIEN ET REPARATION COURANT DE MATERIEL INFORMATIQUE](2026-12-28_24-2026_436241.md) | Arrondissement ANFA | CASABLANCA |
+| 28/12/2026 10:05 | 42/I/2026 | [Fourniture et pose de matériels informatique au profit de la direction provinciale d'Ain chock](2026-12-28_42-I-2026_437110.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 28/12/2026 12:00 | 15/2026 | [L’exécution des prestations de refonte de l’architecture existante de l’infrastructure du SI](2026-12-28_15-2026_436452.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 28/12/2026 12:00 | 33/2026/DRANEFRSK | [Entretien et réparation de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et F](2026-12-28_33-2026-DRANEFRSK_436740.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 63/2026 | [Maintenance et réparation des photocopieurs, imprimantes et vidéoprojecteurs de CF Social.](2026-12-28_63-2026_436733.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 28/12/2026 21:00 | 229/2026 | [Entretien et maintenance des équipements informatiques au profit de l'ENSA Safi](2026-12-28_229-2026_437107.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 09:00 | 36/2026 | [Entretien et réparation de matériel informatique](2026-12-29_36-2026_436736.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 12:00 | 16/2026/DRANEFBMK | [Entretien et réparation du matériel informatique relevant de la Direction régionale de l’Agence nationale des eaux et fo](2026-12-29_16-2026-DRANEFBMK_436732.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA |
 

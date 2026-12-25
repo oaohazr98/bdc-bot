@@ -2,27 +2,28 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:00 | 43/2026 | [ACHAT DE PRODUIT D'ENTRETIEN MENAGER](2026-12-25_43-2026_435468.md) | Commune rurale de LAQSIR | EL-HAJEB |
-| 25/12/2026 17:00 | 47/2026 | [ACHAT DE BACS A ORDURES METALLIQUES .](2026-12-25_47-2026_435779.md) | Commune rurale de LAQSIR | EL-HAJEB |
-| 25/12/2026 17:00 | 38/2026 | [Achat de produits d4entretien ménager](2026-12-25_38-2026_435708.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 17:15 | 23/2026 | [Achat de produits de nettoyages au profit de la commune Dar chaffai](2026-12-25_23-2026_435921.md) | Commune rurale de DAR CHAFFAI | SETTAT |
 | 26/12/2026 13:30 | 31/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-26_31-FNC-2026_436177.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 27/12/2026 15:00 | 59/12/FNC/2026 | [Achat de produits de nettoyage et désinfection](2026-12-27_59-12-FNC-2026_436962.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 09:00 | 05PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-28_05PN-2026_436645.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 28/12/2026 09:00 | 502/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-28_502-ENA-2026_435736.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 09:00 | 504/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-28_504-ENA-2026_437022.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 10:00 | HMYR/8/2026 | [Achat des antiseptiques et produits désinfectants](2026-12-28_HMYR-8-2026_436401.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
 | 28/12/2026 10:30 | 27/2026 | [achat des produits de désinfection pour Le district sanitaire Sidi Bernoussi](2026-12-28_27-2026_436678.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (260)
+## Clôturés (263)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:00 | 47/2026 | [ACHAT DE BACS A ORDURES METALLIQUES .](2026-12-25_47-2026_435779.md) | Commune rurale de LAQSIR | EL-HAJEB |
+| 25/12/2026 17:00 | 38/2026 | [Achat de produits d4entretien ménager](2026-12-25_38-2026_435708.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
+| 25/12/2026 16:00 | 43/2026 | [ACHAT DE PRODUIT D'ENTRETIEN MENAGER](2026-12-25_43-2026_435468.md) | Commune rurale de LAQSIR | EL-HAJEB |
 | 25/12/2026 14:00 | 98/2026 | [Achat de produits d’entretien](2026-12-25_98-2026_435174.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 25/12/2026 12:00 | 27/2026 | [Achat de produits d'entretien ménager](2026-12-25_27-2026_434628.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 25/12/2026 12:00 | 23/2026/CRRAK | [Achat des produits d’entretien](2026-12-25_23-2026-CRRAK_435077.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
@@ -120,6 +121,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:15 | 72/CTAMRI/2026 | [ACHAT TUYAUX POUR ARROSAGE AU PROFIT DE LA COMMUNE](2026-12-17_72-CTAMRI-2026_431022.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 17/12/2026 12:00 | 44.2026 | [Achat de produits et de fournitures d’entretien et d’hygiène](2026-12-17_44-2026_430175.md) | Commune de TANGARFA | SIDI IFNI |
 | 17/12/2026 12:00 | 11/2026/CPN | [Achat de produits désinfectants pour le nettoyage des locaux de l'administration](2026-12-17_11-2026-CPN_429521.md) | Province de NADOR | MAROC, NADOR |
-| 17/12/2026 12:00 | 110/2026/81000 | [Achat produits & fournitures d'entretien pour la polyclinique CNSS Hay Hassani](2026-12-17_110-2026-81000_431028.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 17/12/2026 12:00 | 25/2026 | [ACHAT DE PRODUIT DESINFECTANTS](2026-12-17_25-2026_430981.md) | Commune rurale de JEMAA EL OUED | TETOUAN |
-| 17/12/2026 12:00 | 23/2026 | [ACHAT DE PRODUIT MENAGER](2026-12-17_23-2026_430963.md) | Commune rurale de JEMAA EL OUED | TETOUAN |

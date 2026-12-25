@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,10 +11,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:00 | 160/2026 | [Acquisition d'habillement pour les enseignants de laboratoires](2026-12-27_160-2026_436773.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 28/12/2026 09:00 | 51/2026 | [Achat d'articles d'habillement, de linge et de tissus pour les différents services et formations sanitaires relevant de ](2026-12-28_51-2026_436620.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 09:00 | consultation63/2026 | [ACHAT D'HABILLEMENT AU PROFIT DE LA PRESIDENCE.](2026-12-28_consultation63-2026_436745.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 28/12/2026 09:00 | consultation60/2026 | [Achat d'habillement de chantier au profit de l'Université Moulay Ismail.](2026-12-28_consultation60-2026_435721.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 28/12/2026 09:00 | 500/ENA/2026 | [Achat d'habillement pour l'ENA de Meknès](2026-12-28_500-ENA-2026_435685.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 09:30 | 13/2026 | [Achat des Habillements pour district sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_13-2026_436500.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 28/12/2026 10:00 | 43/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-28_43-2026-INRH-CRDAKHLA_436117.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
 | 28/12/2026 10:00 | BCDSK/9/2026 | [ACHAT D'HABILLEMENT POUR LE PERSONNEL SOIGNANT](2026-12-28_BCDSK-9-2026_436800.md) | DISTRICT SANITAIRE DE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 119/2026 | [Achat d’habillement pour le compte de la Direction régionale de l’ONSSA de Casablanca Settat](2026-12-28_119-2026_436028.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 28/12/2026 12:00 | 123/2026/81000 | [Achat de linge](2026-12-28_123-2026-81000_437076.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 

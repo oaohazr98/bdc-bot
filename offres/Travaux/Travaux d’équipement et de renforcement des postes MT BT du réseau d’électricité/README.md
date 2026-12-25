@@ -2,20 +2,21 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 27/12/2026 16:00 | 53/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE.](2026-12-27_53-2026-DRPS_437067.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 28/12/2026 10:00 | 11/2026/INV/BM | [Branchement 4F du lycée Moulay Smail au centre Kasbat Tadla province de Beni Mellal](2026-12-28_11-2026-INV-BM_436681.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
+| 29/12/2026 14:15 | BC79/2026/81300 | [Travaux de raccordement électrique du groupe électrogène de secours au 4ème étage et d’installation de l’éclairage au so](2026-12-29_BC79-2026-81300_436943.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 29/12/2026 14:20 | BC80/2026/81300 | [Travaux de remplacement partiel des tableaux électriques des chambres des patients de la Polyclinique CNSS Ziraoui](2026-12-29_BC80-2026-81300_436949.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+
+## Clôturés (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 16:00 | 80/2026/TDL | [TRAVAUX DE DEPLACEMENT ET AUGMENTATION DE PUISSANCE D'UN H61 EXISTANT AUX DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA ](2026-12-25_80-2026-TDL_435096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 25/12/2026 16:00 | 49/2026 | [Fourniture et pose des cellules électrique bloc étanche ainsi que l'entretien et la réparation du poste de transformatio](2026-12-25_49-2026_435796.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
-| 28/12/2026 10:00 | 11/2026/INV/BM | [Branchement 4F du lycée Moulay Smail au centre Kasbat Tadla province de Beni Mellal](2026-12-28_11-2026-INV-BM_436681.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
-| 29/12/2026 14:15 | BC79/2026/81300 | [Travaux de raccordement électrique du groupe électrogène de secours au 4ème étage et d’installation de l’éclairage au so](2026-12-29_BC79-2026-81300_436943.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 29/12/2026 14:20 | BC80/2026/81300 | [Travaux de remplacement partiel des tableaux électriques des chambres des patients de la Polyclinique CNSS Ziraoui](2026-12-29_BC80-2026-81300_436949.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-
-## Clôturés (21)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 15:05 | 48/2026 | [Les travaux D’électrification en BT par compteur 2 fils 20 A de l’école primaire CHGUIRINE (annexe du groupe scolaire HO](2026-12-24_48-2026_434826.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
 | 24/12/2026 15:00 | 60/2026 | [Transfert d'une ligne BT au profit d'un foyer sis au douar AGHALIL à la commune AIT OUADRIM](2026-12-24_60-2026_435085.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 24/12/2026 15:00 | 59/2026 | [Installation des poteaux et câblage au profit de 03 douars sis à la commune AIT OUADRIM](2026-12-24_59-2026_435071.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |

@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:30 | 142/2026/FPL | [Achat de petit outillage:](2026-12-25_142-2026-FPL_435865.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
-| 25/12/2026 17:05 | 63/2026/DR4/ONSSA | [Fourniture technique pour laboratoire](2026-12-25_63-2026-DR4-ONSSA_435910.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 26/12/2026 12:00 | 112/FSTM/2026 | [Achat de petit outillage et petit équipement pour la FSTM (L3G)](2026-12-26_112-FSTM-2026_436110.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 26/12/2026 12:00 | 381FSTM/2026 | [Achat de petit outillage](2026-12-26_381FSTM-2026_436074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 26/12/2026 12:00 | 71/2026/FSTBM | [Achat de composants électroniques et mécaniques pour les travaux pratiques du département de génie mécanique de la Facul](2026-12-26_71-2026-FSTBM_435720.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -19,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 09:00 | 156/2026 | [Acquisition des fournitures de laboratoire](2026-12-27_156-2026_436435.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 27/12/2026 12:00 | 180FCT-FSAC/2026 | [Achat de petit outillage pour laboratoire de Génie des Matériaux, des Procédés et de l'Environnement (GeMaPE-FSAC)](2026-12-27_180FCT-FSAC-2026_436609.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 27/12/2026 15:00 | 187FCT-FSAC/2026 | [Achat de petit outillage pour laboratoire Santé, Environnement et Biotechnologie (LSEB - FSAC)](2026-12-27_187FCT-FSAC-2026_436934.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 27/12/2026 16:30 | 139/2026/ENSAO | [Achat de petit outillage et d’équipements](2026-12-27_139-2026-ENSAO_437055.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 28/12/2026 09:00 | BC96/ESTBM/26 | [Achat de petite outillage pour Laboratoire d'Ingénierie et Technologie Appliqué (LITA) au compte d'ESTBM](2026-12-28_BC96-ESTBM-26_436566.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 09:00 | 385FSTM/2026 | [Achat de petit outillage](2026-12-28_385FSTM-2026_436984.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 09:00 | 503/ENA/2026 | [Achat de petit outillage de laboratoire pour l’ENA de Meknès](2026-12-28_503-ENA-2026_436770.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -31,15 +30,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | BC100/ESTBM/26 | [Achat de petite outillage pour Laboratoire d'Ingénierie et Technologie Appliqué (LITA) au compte d'ESTBM](2026-12-28_BC100-ESTBM-26_436958.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 10:00 | 62/2026 | [Achat de petit outillage et autre matériel au profit de l’Ecole Normale Supérieure de Fès.](2026-12-28_62-2026_436955.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 28/12/2026 10:05 | 90-2026-BF | [Achat de petit matériel et outillage pour laboratoire de recherche.](2026-12-28_90-2026-BF_436954.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 28/12/2026 11:00 | 37/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire labSIPE-3 de l’École Nationale des Sciences Appliquées d’El Jadida dan](2026-12-28_37-12-PUCD-2026_436817.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 12:00 | 43/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-28_43-FMPE-2026_435740.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 12:00 | 124/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-28_124-FSTE-2026_436807.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 29/12/2026 14:45 | 90/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_90-FMPM-2026_436811.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 26JZN0076 | [achat de fourniture de laboratoire, paramédical et de verrerie.](2026-12-29_26JZN0076_436695.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 
-## Clôturés (135)
+## Clôturés (137)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:05 | 63/2026/DR4/ONSSA | [Fourniture technique pour laboratoire](2026-12-25_63-2026-DR4-ONSSA_435910.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 25/12/2026 16:30 | 142/2026/FPL | [Achat de petit outillage:](2026-12-25_142-2026-FPL_435865.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 25/12/2026 15:30 | 163/ESTS/2026 | [FOURNITURE DE PETIT MATERIEL DE LABORATOIRE fiche technique obligatoire](2026-12-25_163-ESTS-2026_435780.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 25/12/2026 15:00 | 78/ONSSA/DRFM/2026 | [Achat des fournitures techniques vétérinaires au profit de la direction régionale de l’ONSSA Fès-Meknès](2026-12-25_78-ONSSA-DRFM-2026_435757.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 25/12/2026 15:00 | 0036-2026 | [Achat de fournitures techniques de prélèvements, au profit de la direction régionale de l’Office National de Sécurité Sa](2026-12-25_0036-2026_435580.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
@@ -138,5 +140,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 130/2026 | [FOURNITURE D'OUTILLAGE AU PROFIT DES EQUIPES D'ENTRETIEN ROUTIER DE LA DPETL DE SIDI KACEM](2026-12-16_130-2026_425235.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM | SIDI KACEM |
 | 16/12/2026 15:00 | 70/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_70-FMPM-2026_430312.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 14:00 | 86/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-16_86-2026_430251.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 15/12/2026 10:30 | 97/2026/LOARC | [Achat de verrerie de laboratoire (Lampes pour détecteurs et spectromètre UV-VIS)](2026-12-15_97-2026-LOARC_427695.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
-| 15/12/2026 10:15 | 96/2026/LOARC | [Achat de verrerie de laboratoire (Montage dithiocarbamates).](2026-12-15_96-2026-LOARC_427564.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |

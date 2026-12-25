@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (47)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:00 | 04/2026CFA | [Fourniture et pose de robinet de service pour sanitaire à filetage male ½, à montage mural](2026-12-25_04-2026CFA_435725.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 16:00 | 148/2026 | [Acquisition de fournitures de plomberie](2026-12-25_148-2026_435717.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 25/12/2026 16:00 | CMC-FM58/2026 | [Achat de matière d’œuvre et de petit outillage destinés à la formation pour la CMC Fès-Meknès](2026-12-25_CMC-FM58-2026_435660.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 25/12/2026 16:00 | 147/2026 | [Acquisition de fournitures de plomberie](2026-12-25_147-2026_435652.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 25/12/2026 16:35 | 67/2026 | [ACHAT D'ARTICLES DE DROGUERIE, D'ELECTRICITE ET DE MENUISERIE AU PROFIT DE LA DP DE L’AREF-DT A ERRACHIDIA.](2026-12-25_67-2026_435870.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 18:30 | 32/2026 | [achat de matériel de plomberie sanitaire](2026-12-25_32-2026_435951.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 25/12/2026 18:30 | 46/2026 | [Achat de matériel d’ entretien et réparation du réseau et des points d’eau à la commune territoriale laaouinate province](2026-12-25_46-2026_433856.md) | Commune rurale de LAAOUINATE | JERADA |
 | 26/12/2026 12:00 | AVISN54/2026 | [Achat de fournitures électrique pour le compte de l’Ecole de l’Intelligence Artificielle et du Digital Berkane.](2026-12-26_AVISN54-2026_435554.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
@@ -34,6 +29,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 53/2026 | [ACHAT DE LA MATIERE D’ŒUVRE « GENIE CLIMATIQUE » AU PROFIT DE ISTA NADOR.](2026-12-28_53-2026_436607.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 28/12/2026 09:00 | consultation61/2026 | [Achat d'articles d'électricité au profit de la Présidence l'Université Moulay Ismail Meknès.](2026-12-28_consultation61-2026_435803.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 28/12/2026 09:10 | 53/2026 | [Achat des boites de réclamation pour des centres de santé de Tinghir.](2026-12-28_53-2026_436626.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
+| 28/12/2026 09:30 | 18/2026 | [Achat de petits outillages et matière d’œuvre de la menuiserie aluminium, destinés à la formation au Complexe de Formati](2026-12-28_18-2026_437068.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
 | 28/12/2026 09:40 | 38/BC-ENSMR/2026 | [Fourniture de peinture pour l’organisation de la Mini Journée Sportive par de l’Ecole Nationale Supérieure des Mines de ](2026-12-28_38-BC-ENSMR-2026_435941.md) | ECOLE NATIONALE SUPERIEURE DES MINES DE RABAT | MAROC, RABAT |
 | 28/12/2026 10:00 | 18/2026 | [Achat de matières d’œuvre et de petits outillages destinés à la formation des filières de construction métallique des ét](2026-12-28_18-2026_436407.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
 | 28/12/2026 10:00 | 34/2026 | [Achat de la matière d’œuvre et petit outillage « Bois » pour le complexe de formation BERKANE.](2026-12-28_34-2026_436075.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
@@ -43,6 +39,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 49/EXP/2026 | [ACHAT DE FOURNITURES POUR Entretien et réparation des bâtiments administratifs DE LA DP DE SIDI IFNI AREF GON](2026-12-28_49-EXP-2026_436675.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |
 | 28/12/2026 10:00 | 243/2026 | [Achat d'un Perforateur](2026-12-28_243-2026_436657.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 235/2026 | [Achat de Débroussailleuse](2026-12-28_235-2026_434421.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 10:00 | 41/I/2026 | [Achat de fournitures et matières pour peinture des bâtiments administratifs au profit des établissements scolaires](2026-12-28_41-I-2026_437084.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
 | 28/12/2026 11:00 | 26JZN0082 | [ACHAT DE FOURNITURES ELECTRIQUES.](2026-12-28_26JZN0082_436207.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 28/12/2026 11:00 | 23/2026 | [ACHAT DE TUBE PEHD ET SES ACCESSOIRES POUR L’ ENTRETIENT DE RÉSEAU D'EAU](2026-12-28_23-2026_436157.md) | Commune rurale de BIZDAD | ESSAOUIRA |
 | 28/12/2026 11:30 | HER/28/2026 | [ACHAT DE FOURNITURE DE SIGNALISATION](2026-12-28_HER-28-2026_431348.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
@@ -55,11 +52,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 13:00 | 67/2026 | [Achat de matériaux de construction de fournitures électriques ; articles de plomberie et quincaillerie pour les services](2026-12-28_67-2026_436959.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 28/12/2026 14:00 | 25/2026/ABHSM | [ACHAT DE MATERIEL DE DROGUERIE EN FAVEUR DE L'ABHSM.](2026-12-28_25-2026-ABHSM_436658.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 29/12/2026 15:00 | 93/FMPM/2026 | [Achat d’articles de plomberie sanitaire au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_93-FMPM-2026_436820.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 29/12/2026 15:00 | 09/2026 | [Achat de matière d’œuvre et de petit outillage manuel destinés aux travaux pratiques de mécanique et d’électricité autom](2026-12-29_09-2026_436804.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
 
-## Clôturés (507)
+## Clôturés (512)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 16:35 | 67/2026 | [ACHAT D'ARTICLES DE DROGUERIE, D'ELECTRICITE ET DE MENUISERIE AU PROFIT DE LA DP DE L’AREF-DT A ERRACHIDIA.](2026-12-25_67-2026_435870.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
+| 25/12/2026 16:00 | 04/2026CFA | [Fourniture et pose de robinet de service pour sanitaire à filetage male ½, à montage mural](2026-12-25_04-2026CFA_435725.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
+| 25/12/2026 16:00 | 148/2026 | [Acquisition de fournitures de plomberie](2026-12-25_148-2026_435717.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 25/12/2026 16:00 | CMC-FM58/2026 | [Achat de matière d’œuvre et de petit outillage destinés à la formation pour la CMC Fès-Meknès](2026-12-25_CMC-FM58-2026_435660.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
+| 25/12/2026 16:00 | 147/2026 | [Acquisition de fournitures de plomberie](2026-12-25_147-2026_435652.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 15:20 | 45/2026/FLDM | [Achat de fournitures électriques au profit de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de Fès.](2026-12-25_45-2026-FLDM_435679.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
 | 25/12/2026 15:00 | 15/FLSHM/2026 | [Achat de fournitures électriques au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-25_15-FLSHM-2026_435744.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 25/12/2026 15:00 | 52/2026 | [Acquisition et installation d’une cuvette WC complète – Marque ROCA ou similaire au profit de l’agences Dakhla .](2026-12-25_52-2026_435719.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | DAKHLA |
@@ -155,8 +158,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:05 | 54/CUC/2026. | [Article et fourniture de quincaillerie](2026-12-22_54-CUC-2026_433861.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 22/12/2026 12:00 | 19/ON/2026 | [Achat de fournitures électrique pour entretien du réseau d'éclairage publique a la commune ouneine gestion 2026.](2026-12-22_19-ON-2026_432419.md) | C.T. de OUNEINE | MAROC, TAROUDANNT |
 | 22/12/2026 12:00 | 35/BC-ELEC/2026 | [ACHAT DE MATERIEL DE NETTOIEMENT POUR LE COMPTE DE LA COMMUNE DE TIT MELLIL](2026-12-22_35-BC-ELEC-2026_433241.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
-| 22/12/2026 10:00 | 36-2026-CFP-TETOUAN1 | [Fourniture d’articles de plomberie sanitaire pour entretien des établissements relevant du CFP TETOUAN 1.](2026-12-22_36-2026-CFP-TETOUAN1_432978.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
-| 22/12/2026 10:00 | PRD10/2026 | [Matière d'œuvre d'électricité de bâtiment.](2026-12-22_PRD10-2026_433869.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SALE 1 | SALE |
-| 22/12/2026 09:45 | 15/SAK/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE](2026-12-22_15-SAK-2026_433311.md) | Commune rurale de SIDI AHMED EL KHADIR | SETTAT |
-| 22/12/2026 09:00 | 52/2026 | [ACHAT DE LA MATIERE D'OEUVRE "ALUMINIUM" AU PROFIT DE CF TAOURIRT](2026-12-22_52-2026_433346.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
-| 21/12/2026 16:30 | 36/2026/DRANEF-CS | [Achat de matériaux pour le compte de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Casablanca-Setta](2026-12-21_36-2026-DRANEF-CS_433113.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA, EL JADIDA, BENSLIMANE, SETTAT |

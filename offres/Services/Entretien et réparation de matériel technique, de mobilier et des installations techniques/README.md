@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 16:40 | 17/2026 | [RÉPARATION ET REMISE EN ÉTAT DES AUTOCLAVES DES CENTRES DE SANTE IBN TOFAIL, MERS SULTAN, MASSIRA ET AL FIDA](2026-12-25_17-2026_435883.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
-| 25/12/2026 17:00 | 13/2026 | [Entretien du poste de transformation HTA/BT de l’Agence Urbaine d’Errachidia-Midelt, traitement de la fuite d’huile du t](2026-12-25_13-2026_435885.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 17:15 | 64/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-25_64-2026-DR4-ONSSA_435915.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 25/12/2026 17:30 | 61/2026/DR4/ONSSA | [Maintenance des installations techniques et téléphoniques](2026-12-25_61-2026-DR4-ONSSA_435371.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 18:00 | CFAZ24/2026 | [Entretien et réparation des blocs sanitaires au niveau de l'ISTHT EL HAOUZIA CF AZEMMOUR SIDI BENNOUR](2026-12-25_CFAZ24-2026_435602.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
@@ -27,6 +25,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 39/2026 | [Entretien et réparation d'un echographe avec deux sondes installé au centre de santé SBATA relevant du district sanitair](2026-12-28_39-2026_436377.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 28/12/2026 09:00 | 38/2026 | [Entretien et réparation d'un reprographe à sections installé au service d'imagerie médicale de l'hôpital Ben m'sick rele](2026-12-28_38-2026_436372.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 28/12/2026 09:00 | 37/2026 | [Entretien et réparation d'un amplificateur de brillance installé au niveau de bloc opératoire de l'hôpital, relevant du ](2026-12-28_37-2026_436293.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
+| 28/12/2026 09:00 | 36/ENSAT/2026 | [Réparation des chaises rabattables](2026-12-28_36-ENSAT-2026_436581.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:30 | 33/2026 | [Entretien et de réparation de l'ascenseur installé sur les locaux administratifs du siège de l'agence urbaine de Taza-Ta](2026-12-28_33-2026_435996.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 10:00 | 59/2026 | [Diagnostic et étude technique au niveau des installations électriques du siège de l’Agence Urbaine d’El Jadida-Sidi Benn](2026-12-28_59-2026_436542.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 28/12/2026 10:00 | 58/2026 | [Diagnostic, réparation, protection électrique et remise en service du panneau d’affichage électronique à LED de l’Agence](2026-12-28_58-2026_436535.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
@@ -56,11 +55,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 135/2026 | [intervention de remise en état et mise à niveau du dispositif de contrôle d’accès de l’ascenseur de la polyclinique CNSS](2026-12-29_135-2026_436889.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (221)
+## Clôturés (223)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:00 | 13/2026 | [Entretien du poste de transformation HTA/BT de l’Agence Urbaine d’Errachidia-Midelt, traitement de la fuite d’huile du t](2026-12-25_13-2026_435885.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
+| 25/12/2026 16:40 | 17/2026 | [RÉPARATION ET REMISE EN ÉTAT DES AUTOCLAVES DES CENTRES DE SANTE IBN TOFAIL, MERS SULTAN, MASSIRA ET AL FIDA](2026-12-25_17-2026_435883.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 25/12/2026 15:30 | 05/ARO/2026 | [ENTRETIEN ET MAINTENANCE DE L'ASCENSEUR DE L’AGENCE REGIONALE DE L’ORIENTAL DURANT L’ANNEE 2027.](2026-12-25_05-ARO-2026_435665.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD |
 | 25/12/2026 14:50 | 36/2026 | [Entretien et réparation d'une chambre froide installée au niveau de la pharmacie hospitalière de l'hôpital, relevant du ](2026-12-25_36-2026_435747.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 25/12/2026 14:45 | 35/2026 | [Entretien et réparation d'une chambre froide installée au niveau de la pharmacie hospitalière de l'hôpital, relevant du ](2026-12-25_35-2026_435742.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
@@ -159,5 +161,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 19/12/2026 15:05 | 13/DSHH/2026/GST-CS | [Réparation du matériel médico-technique reprographe Marque : AGFA Modèle : DRYSTAR 5302 N INV 491/18 au service de radio](2026-12-19_13-DSHH-2026-GST-CS_432694.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
 | 19/12/2026 12:00 | 104/2026/GST | [Entretien et maintenance du groupe électrogène de l’hôpital abou kacem zahraoui relevant du district sanitaire de ouazza](2026-12-19_104-2026-GST_432256.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
-| 18/12/2026 19:00 | 52/2026/CQA-SAT | [Réparation et entretien du matériel technique.](2026-12-18_52-2026-CQA-SAT_432230.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
-| 18/12/2026 16:00 | 22/2026 | [Entretien courant de matériel et mobilier de bureau](2026-12-18_22-2026_432158.md) | Commune rurale de OULAD FREIHA | SETTAT |

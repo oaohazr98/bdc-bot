@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 17:00 | 94/ENSATE/2026 | [Achat de produits alimentaire au compte de l’ENSA de Tétouan.](2026-12-25_94-ENSATE-2026_435677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 27/12/2026 10:00 | 17/2026 | [Achat de produits d’alimentation humaine destinés à la Fondation des Œuvres Sociales des Fonctionnaires de la Direction ](2026-12-27_17-2026_436062.md) | FONDATION DES OEUVRES SOCIALES DES FONCTIONNAIRES DE LA DIRECTION GENERALE DE LA PROTECTION CIVILE | RABAT |
 | 28/12/2026 10:00 | 04/PR/2026 | [Frais de réception.](2026-12-28_04-PR-2026_436408.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
 | 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
@@ -16,13 +15,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 106/2026 | [Achat de coffrets produits de terroir comme cadeaux remis aux délégations étrangères.](2026-12-28_106-2026_436894.md) | Commune urbaine de KENITRA | KENITRA |
 | 28/12/2026 12:00 | 69/26 | [Achat de produit alimentaires](2026-12-28_69-26_436706.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | 11MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-28_11MOPLLOUDAYA-BF-2026_436883.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 28/12/2026 12:00 | 42CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-28_42CFP-2026_437102.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 
-## Clôturés (107)
+## Clôturés (108)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:00 | 94/ENSATE/2026 | [Achat de produits alimentaire au compte de l’ENSA de Tétouan.](2026-12-25_94-ENSATE-2026_435677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 25/12/2026 15:30 | 05-26-BF-MO-POISSON | [Achat de matières d’œuvre (produits alimentaires – poisson et fruits de mer) destinés à la CDC TOURISME relevant de la D](2026-12-25_05-26-BF-MO-POISSON_435379.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 25/12/2026 15:00 | Consultation165-2026ENSAM | [Achat de café, sucre et Eau minérale pour le compte de l’ENSAM -MEKNES](2026-12-25_Consultation165-2026ENSAM_435481.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 14:00 | 06/26 | [Achat de Produits alimentaires destinés à la réception des invités et visiteurs de la Fédération des Chambres Marocaines](2026-12-25_06-26_435572.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
@@ -122,4 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 128/FSJESO/2026 | [Achat de produits alimentaires au profit de la FSJESO.](2026-12-11_128-FSJESO-2026_425677.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 11/12/2026 14:30 | BC23/2026 | [Achat des produits d'alimentation pour le personnel de l'entretien et déneigement du réseau routier relevant de la DPETL](2026-12-11_BC23-2026_425870.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
 | 11/12/2026 12:40 | 6/2026 | [ACHAT DE PRODUIT ALIMENTAIRE AU PROFIT DE LA DIRECTION DU LIVRE DES BIBLIOTHEQUES ET DES ARCHIVES](2026-12-11_6-2026_425917.md) | DIRECTEUR DU LIVRE , DES BIBLIOTHEQUES ET DES ARCHIVES | MAROC, RABAT |
-| 11/12/2026 12:00 | 26/2026/bg | [Achat de produits alimentaires](2026-12-11_26-2026-bg_425603.md) | GOUVERNEUR DE LA PROVINCE DE LARACHE | LARACHE |
