@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 20:00 | 32/2026 | [Fourniture , installation, raccordement et mise en service d’un onduleur triphasé de 120 kVA marque EATON ou similaire p](2026-12-25_32-2026_435954.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 26/12/2026 17:00 | 28/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-26_28-2026_436511.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 27/12/2026 12:30 | 08/2026. | [Achat et livraison de fournitures matériels électriques](2026-12-27_08-2026_436840.md) | Commune rurale de AMALOU | TAROUDANNT |
 | 27/12/2026 17:00 | 148/2026/FPL | [Acquisition de tondeuses pour l’entretien des espaces verts de la Faculté Polydisciplinaire de Larache](2026-12-27_148-2026-FPL_437025.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 10:00 | 34/2026 | [Fournitures et pose d'une pompe immergé](2026-12-28_34-2026_436803.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
 | 28/12/2026 18:00 | CFAZ25/2026 | [Fourniture, pose et mise en service d'une pompe submersible avec broyeur intégré, destinée au relevage des eaux usées no](2026-12-28_CFAZ25-2026_437005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 
-## Clôturés (68)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 20:00 | 32/2026 | [Fourniture , installation, raccordement et mise en service d’un onduleur triphasé de 120 kVA marque EATON ou similaire p](2026-12-25_32-2026_435954.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 25/12/2026 16:00 | 19/2026 | [Fourniture et installation d’une électropompe immergée de relevage des eaux chargées au siège du CRI de la Région de l’O](2026-12-25_19-2026_434860.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 16:00 | 110/2026/CRRAR | [Achat, fourniture et installation des équipements électriques et hydrauliques pour l’aménagement du bassin et du réseau ](2026-12-25_110-2026-CRRAR_435713.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | KHEMISSET |
 | 25/12/2026 14:30 | 20/TOUB/2026 | [ACHAT ET FOURNITURE DES PLAQUES D'ENERGIE SOLAIRE ET DES ACCESOIRES POUR STATIONS DE POMPAGES ET RELVAGE AU PROFIT CT TO](2026-12-25_20-TOUB-2026_435698.md) | C.T. de TOUBKAL | TAROUDANNT |

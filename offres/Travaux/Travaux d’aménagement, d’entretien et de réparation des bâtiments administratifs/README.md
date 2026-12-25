@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (89)
+## ⏳ En cours (101)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 17:15 | 50/BC2026 | [Travaux d’aménagement du Siège de la Direction provinciale de l’AREF Fès Meknès à EL HAJEB.](2026-12-25_50-BC2026_435916.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
-| 25/12/2026 17:15 | 150/2026 | [Travaux d'entretien d'un bloc sanitaire et du magasin de fournitures](2026-12-25_150-2026_435890.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 25/12/2026 18:45 | 23/DSHH/2026/GST-CS | [Travaux d'entretien et de réparation destiné aux différentes services du CHP EL HASSANI et aux centres de santé relevant](2026-12-25_23-DSHH-2026-GST-CS_435955.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 25/12/2026 22:00 | AAPBCN-19/2026-Portail/comm. | [Aménagement de l’entrée principale et réfection de la clôture du siège de la Commune de Tlite.](2026-12-25_AAPBCN-19-2026-Portail-comm_435843.md) | Commune territorial TLITE | TATA |
 | 26/12/2026 10:00 | 25/2026 | [Travaux d'entretien courant de bâtiments administratifs (Électricité, Peinture, Plomberie sanitaire et Menuiserie)](2026-12-26_25-2026_436011.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 26/12/2026 11:00 | 27/2026 | [TRAVAUX D'ENTRETIEN COURANT DE BATIMENTS ADMINISTRATIFS.](2026-12-26_27-2026_436015.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
@@ -28,6 +25,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 26/12/2026 17:00 | 12/12/FNC/2026 | [Travaux d'isolation phonique et d'éclairage solaire au profit de la FEGG.](2026-12-26_12-12-FNC-2026_436502.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 27/12/2026 12:00 | 02/SM/2026 | [TRAVAUX D'AMENAGEMENT ET DE REMISE EN ETAT DES AGENCES DE LA REGION SOUS-MASSA: AGENCE REGIONALE SM- LOCALE AGADIR- AGEN](2026-12-27_02-SM-2026_432565.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 27/12/2026 14:00 | 12/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-27_12-2026_436887.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
+| 27/12/2026 17:15 | 71/2026 | [Fourniture et pose d’une chambre froide pour le compte de la prison locale Ain sebaa 1](2026-12-27_71-2026_436957.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
 | 28/12/2026 09:00 | 94/I2S/2026 | [Fourniture, pose et mise en service de deux rideaux pare ballons motorisés sur les murs de fond de la salle de sport de ](2026-12-28_94-I2S-2026_436489.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 28/12/2026 09:00 | 93/I2S/2026 | [: Fabrication, livraison, pose et mise en service de deux enseignes lumineuses sur la façade de la salle couverte et de ](2026-12-28_93-I2S-2026_436485.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 28/12/2026 09:00 | 75/PLT/2026 | [Fourniture et pose d'un panneau de signalisation lumineux.](2026-12-28_75-PLT-2026_436069.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
@@ -38,6 +36,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | BC97/ESTBM/26 | [Acquisition et installation de projecteurs LED architecturaux pour l'éclairage extérieur au compte d'ESTBM](2026-12-28_BC97-ESTBM-26_436611.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 09:00 | 35/ENSAT/2026 | [Travaux d'aménagement de bâtiment Administratifs](2026-12-28_35-ENSAT-2026_436545.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 59/2026 | [REPARATION DE LA FUITE D’EAU DETECTEE AU NIVEAU DE BLOC SANITAIRE DU BUREAU DE L’ADJOINT AU CHEF SURETE DE LA SURETE PRO](2026-12-28_59-2026_436520.md) | CHEF DE LA SURETE SAFI | SAFI |
+| 28/12/2026 09:00 | BCDSR/30/2026 | [Travaux d'installation des climatiseurs au niveau du District Sanitaire de Rabat.](2026-12-28_BCDSR-30-2026_437122.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 28/12/2026 09:30 | 12/2026 | [TRAVAUX D’AMENAGEMENT DES LOCAUX DU DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI.](2026-12-28_12-2026_436344.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 28/12/2026 09:30 | 31/2026 | [Travaux d'entretien et de réparation du Centre d'accompagnement pour la protection de l'enfance relevant de la Direction](2026-12-28_31-2026_436135.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 09:45 | 21/2026/CP | [TRAVAUX D’AMÉNAGEMENT DU PARC PROVINCIAL ET DAR DIAFA A LA VILLE DE BOUJDOUR](2026-12-28_21-2026-CP_428420.md) | Province de BOUJDOUR | BOUJDOUR |
@@ -50,10 +49,19 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 52/2026 | [Réalisation d'une expertise technique du matériels, mobiliers, petit matériel, petit outillage et accessoires hors servi](2026-12-28_52-2026_435798.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 28/12/2026 10:00 | 203/HB/FSK/2026 | [Achat de fournitures et de supports de communication (20FC/2024)](2026-12-28_203-HB-FSK-2026_436823.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 28/12/2026 10:00 | 87/2026/EDST | [Travaux d’entretien de service de maternité d’hôpital civil Saniat R’mel relevant de la District Sanitaire de la provinc](2026-12-28_87-2026-EDST_436723.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 28/12/2026 10:00 | 34/2026 | [Fourniture et pose des plaques de signalisation aux diverses formations relevant du district sanitaire Mohammedia](2026-12-28_34-2026_437233.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
+| 28/12/2026 10:00 | 75/26 | [travaux d’aménagement](2026-12-28_75-26_437221.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 28/12/2026 10:00 | 41/ENSAH/2026 | [Travaux d’entretien et réparation des Salles Pédagogiques au profit de L’École Nationale des Sciences Appliquées d’Al Ho](2026-12-28_41-ENSAH-2026_437214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
+| 28/12/2026 10:00 | 184/2026 | [Fourniture et pose de garde-corps personnalisé pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_184-2026_437136.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 28/12/2026 10:00 | 115/FSTM/2026 | [Travaux d’aménagement d’une buvette au profit des fonctionnaires de la FSTM](2026-12-28_115-FSTM-2026_437124.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 28/12/2026 11:00 | 19-BCN-2026-CRIRSK | [Travaux d’entretien et réparation au niveau du Centre Régional d’Investissement de Rabat-Salé-Kénitra](2026-12-28_19-BCN-2026-CRIRSK_434696.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT |
 | 28/12/2026 11:00 | 74/2026 | [TRAVAUX D’AMENAGEMENT ET DE RÉHABILITATION DU SIEGE DE L'INSPECTION PROVINCIALE RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-28_74-2026_436255.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 28/12/2026 11:00 | 86/FMPM/2026 | [Travaux d’entretien et réparation des bâtiments administratifs au profit de la Faculté de Médecine et de Pharmacie de Ma](2026-12-28_86-FMPM-2026_436205.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 11:00 | 71/CCISRSK/2026 | [travaux d’aménagement d’un logement de la Chambre de commerce, d’industrie et de services de la région de Rabat Salé Ken](2026-12-28_71-CCISRSK-2026_435501.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
+| 28/12/2026 11:00 | 52/12/FNC/2026 | [Travaux d’entretien et de réparation des locaux administratifs de la Faculté des Sciences d’El Jadida.](2026-12-28_52-12-FNC-2026_437182.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 11:00 | 04-26-ERIUP-AERBA | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs : Travaux d’aménagement au Centre de Qu](2026-12-28_04-26-ERIUP-AERBA_437009.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | AL HAOUZ |
+| 28/12/2026 11:00 | 03-26-ERIUP-AERBA | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs : Travaux d’aménagement de l’ISTA Texti](2026-12-28_03-26-ERIUP-AERBA_437002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 28/12/2026 11:15 | 53/12/FNC/2026 | [Travaux de dépose et de remplacement des fenêtres existantes par de nouvelles fenêtres en aluminium au niveau des bâtime](2026-12-28_53-12-FNC-2026_437185.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 12:00 | 54/ESEFO/2026/BI | [Travaux d'entretien du bâtiment : fourniture et pose de stores intérieurs jour et nuit dans pour les bureaux, administra](2026-12-28_54-ESEFO-2026-BI_435228.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | 22/2026 | [AMENAGEMENT DU SIEGE COMMUNAL](2026-12-28_22-2026_436303.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
 | 28/12/2026 12:00 | 60/2026 | ["TRAVAUX D'AMENAGEMENT DE TERRAIN DE SPORT AU LYCEE COLLEGIAL YOUSSEF BEN TACHEFINE"](2026-12-28_60-2026_436154.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
@@ -74,11 +82,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | 136/ENSEM/2026 | [Fourniture et pose de parquet stratifié pour revêtement de studio audio-visuel](2026-12-28_136-ENSEM-2026_436593.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 28/12/2026 15:00 | 48/2026/OFPPT/DRBK | [Entretien des locaux administratifs du siège de la DRBK](2026-12-28_48-2026-OFPPT-DRBK_436814.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 28/12/2026 15:00 | 089/2026/9310 | [travaux d’aménagement et de réhabilitation des locaux au profit de la Direction Régionale et de l’Agence CNSS de Settat.](2026-12-28_089-2026-9310_437039.md) | CNSS DIRECTION REGIONALE SETTAT | SETTAT |
+| 28/12/2026 15:00 | 10/2026-ANAPEC-TTA | [Dépose, fourniture et pose des stores enrouleurs en tissu de l’agences de l'ANAPEC – M’diq-Fnideq](2026-12-28_10-2026-ANAPEC-TTA_437131.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | MDIQ-FNIDEQ |
 | 28/12/2026 16:00 | 72/FNC/ESTSB/26 | [Entretien, réparation et remise en service de l’ascenseur de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-28_72-FNC-ESTSB-26_437066.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 16:00 | 71/FNC/ESTSB/26 | [Travaux de traitement des désordres liés à l’humidité et de réfection des peintures intérieures de l’École Supérieure de](2026-12-28_71-FNC-ESTSB-26_436941.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 28/12/2026 16:00 | 20/DR-BENIMELLAL/2026 | [travaux d'aménagement du Centre d’éducation et de formation Naour Béni Mellal relevant de la direction régionale de l'En](2026-12-28_20-DR-BENIMELLAL-2026_437145.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 28/12/2026 16:30 | 105/2026/SIM | [FOURNITURE INSTALLATION ET MISE EN SERVICE DE DEUX CLIMATISEURS SPLIT - SYSTEME MURAL TYPE INVERTER MARQUE CARRIER OU EQ](2026-12-28_105-2026-SIM_436216.md) | PREFET DE LA POLICE RABAT-SALE | RABAT |
 | 29/12/2026 09:00 | BC98/ESTBM/26 | [Travaux d’aménagement des espaces verts et de jardinage pour le compte d'ESTBM](2026-12-29_BC98-ESTBM-26_436615.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 09:00 | 161/2026 | [Travaux d’entretien et de réparation de l’hôtel pédagogique de l’ISMTRL à Taourirt. NB : Une caution de 1 000,00 DHS doi](2026-12-29_161-2026_437014.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | TAOURIRT |
+| 29/12/2026 09:45 | 120/2026 | [Travaux d’aménagement de bâtiment administratif du SVP Chefchaouen relevant de la Direction Régionale de l’ONSSA, région](2026-12-29_120-2026_437159.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, CHEFCHAOUEN |
 | 29/12/2026 10:00 | 159/2026 | [Travaux d’aménagement du Centre d’orientation Professionnelle à ISMTRL Taourit.](2026-12-29_159-2026_436395.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | TAOURIRT |
 | 29/12/2026 10:00 | 158/2026 | [Travaux d’aménagement du Centre d’orientation Professionnelle à CMF OFFSHORING Oujda](2026-12-29_158-2026_436390.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
 | 29/12/2026 10:00 | 157/2026 | [Travaux d’aménagement du Centre d’orientation Professionnelle à l’ISTA Lazaret Oujda.](2026-12-29_157-2026_436375.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
@@ -87,6 +98,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 70/2026 | [: Vérification, entretien et recharge des extincteurs au profit de la prison locale TOULAL 2.](2026-12-29_70-2026_437020.md) | DIRECTEUR DE LA PRISON LOCALE DE TOULAL 2 | MEKNES |
 | 29/12/2026 12:00 | 22/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga.](2026-12-29_22-2026_436519.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 29/12/2026 12:00 | 18/IMANOR/2026 | [TRAVAUX DE PEINTURE EXTERIEURE DE LA FACADE DU BATIMENT DE L'IMANOR](2026-12-29_18-IMANOR-2026_430566.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |
+| 29/12/2026 12:00 | 15/INV/2026 | [Travaux de démolition de trois bâtiments administratifs et d’une clôture – Direction provinciale de Tanger Assilah](2026-12-29_15-INV-2026_437169.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 29/12/2026 13:00 | 131/2026/CHM6M | [Travaux de rénovation de la canalisation extérieur d’alimentation en eau potable, à l’arrière du bâtiment de la maternit](2026-12-29_131-2026-CHM6M_436690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
@@ -96,10 +108,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 09:00 | 110/2026 | [Aménagement du nouveau local de réanimation de la polyclinique cnss el jadida](2026-12-30_110-2026_436530.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (709)
+## Clôturés (712)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 18:45 | 23/DSHH/2026/GST-CS | [Travaux d'entretien et de réparation destiné aux différentes services du CHP EL HASSANI et aux centres de santé relevant](2026-12-25_23-DSHH-2026-GST-CS_435955.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 25/12/2026 17:15 | 50/BC2026 | [Travaux d’aménagement du Siège de la Direction provinciale de l’AREF Fès Meknès à EL HAJEB.](2026-12-25_50-BC2026_435916.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
+| 25/12/2026 17:15 | 150/2026 | [Travaux d'entretien d'un bloc sanitaire et du magasin de fournitures](2026-12-25_150-2026_435890.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 17:00 | 55/2026 | [Fourniture et pose des séparations en aluminium rempli de plexiglas, pour la division des zones de travail à la prison l](2026-12-25_55-2026_435900.md) | DIRECTEUR DE LA PRISON D'ESSAOUIRA | MAROC, ESSAOUIRA |
 | 25/12/2026 17:00 | 175/2026 | [Travaux de construction de pergola pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-25_175-2026_435897.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 25/12/2026 17:00 | 93/ENSATE/2026 | [Travaux de réparation et de remise en état des sanitaires de l’ENSA de Tétouan.](2026-12-25_93-ENSATE-2026_435672.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
@@ -197,6 +212,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 45-2026 | [réparation et remise en état des installations sanitaires des structures de santé (hôpital et centres de santé) relevant](2026-12-24_45-2026_434708.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 | 24/12/2026 10:00 | 30/2026 | [Travaux d’aménagement et d’entretien du bâtiment administratif du siège de l’annexe de Chefchaouen](2026-12-24_30-2026_432997.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | CHEFCHAOUEN |
 | 24/12/2026 10:00 | 49/2026 | [Fourniture et pose des stores au niveau de la Direction Centrale de l'ONSSA à Rabat.](2026-12-24_49-2026_433163.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES | RABAT |
-| 24/12/2026 10:00 | 57/2026 | [Entretien d’Aménagement de Bâtiment Administratif](2026-12-24_57-2026_433657.md) | Commune urbaine de AZROU | IFRANE |
-| 24/12/2026 10:00 | 19BI/2026/FSO | [Frais d’aménagement de la salle des serveurs du département informatique de la Faculté des Sciences d'Oujda.](2026-12-24_19BI-2026-FSO_434074.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 24/12/2026 10:00 | 46/2026 | [Travaux d’entretien d’Abattoir de bouchbel](2026-12-24_46-2026_434407.md) | Commune de EL HAMMAM | MAROC, KHENIFRA |

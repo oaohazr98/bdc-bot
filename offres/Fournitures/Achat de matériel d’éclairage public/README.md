@@ -2,13 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 26/12/2026 12:00 | 16A/2026 | [Achat de matériel d’entretien.](2026-12-26_16A-2026_436061.md) | Commune rurale de IFERNI | DRIOUCH |
 | 27/12/2026 16:30 | 19//2026 | [Achat de matériel d’éclairage public](2026-12-27_19-2026_437106.md) | Commune Rurale de M'Talssa | DRIOUCH |
 | 28/12/2026 10:30 | 39/2026/AKKA | [ACQUISITION DES MOTIFS DCORATIF POUR LES CANDELABRES DES ECLAIRAGE PUBLICS.](2026-12-28_39-2026-AKKA_436846.md) | Commune urbaine de AKKA | TATA |
+| 28/12/2026 13:30 | 54/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-28_54-2026_437251.md) | Commune MESKALA | ESSAOUIRA |
 | 29/12/2026 15:00 | 13/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-29_13-2026_436594.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 31/12/2026 12:00 | 08/2026/O.G | ❌ [Décision d'annulation bc N° 03/2026/O.G](2026-12-31_08-2026-O-G_423650.md) | commune OULAD GOUAOUCH | KHOURIBGA |
 

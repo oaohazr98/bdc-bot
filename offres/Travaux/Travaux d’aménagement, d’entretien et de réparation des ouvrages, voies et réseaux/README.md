@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 27/12/2026 12:00 | 49/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE.](2026-12-27_49-2026-DRPS_436699.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 27/12/2026 16:00 | 52/2026/DRPS | [Travaux de construction d'un terrain de sport et élévation de mur de clôture de l'ISTA ASSA.](2026-12-27_52-2026-DRPS_437016.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | ASSA-ZAG |
+| 27/12/2026 19:30 | 81/2026 | [Réparation d'une fuite d'eau potable au niveau du réseau de l’eau potable sur une conduite de diamètre nominal Ø160 mm a](2026-12-27_81-2026_437228.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
 | 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
 | 28/12/2026 09:00 | 01/2027 | [AMENAGEMENT DES PISTES A LA CT SEBT SAISS](2026-12-28_01-2027_435324.md) | Commune rurale de SEBT SAISS | EL JADIDA |

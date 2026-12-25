@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,9 +11,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:00 | 76/2026 | [Assistance technique (Maçon professionnel de carrelage pour pose de carrelage au sol, mural et toi d'une bâche à eau à l](2026-12-27_76-2026_436288.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 09:30 | 34/2026 | [Réalisation des prestations d’assistance et de conseil juridique et comptable de l’Agence Urbaine de Taza-Taounate au ti](2026-12-28_34-2026_435998.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 10:00 | 15/2026/ANDA | [Assistance comptable et fiscale de l’ANDA pour l'arrêté des comptes annuels au titre de l’exercice 2026](2026-12-28_15-2026-ANDA_435154.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
+| 28/12/2026 10:00 | 25/2026/CRRAAGD | [Assistance comptable et fiscale (la tenue de la comptabilité générale, l’analytique et des déclarations fiscales (TVA, I](2026-12-28_25-2026-CRRAAGD_437150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 28/12/2026 12:00 | 53/2026/BC/AMSSNuR | [La réalisation de l'inventaire physique des immobilisations, des stocks et des valeurs disponibles en caisses au titre d](2026-12-28_53-2026-BC-AMSSNuR_433596.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
 | 29/12/2026 12:00 | 210/IS/2026 | [MISSION D'ASSISTANCE À L'ARRÊTÉ DES COMPTES COMPTABLES DE L’EXERCICE 2026.](2026-12-29_210-IS-2026_436778.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 29/12/2026 12:00 | 18/2026 | [Réalisation de la prestation du passage du FSEC au plan comptable des assurances (PCA)](2026-12-29_18-2026_437205.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
+| 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
 
 ## Clôturés (66)
 

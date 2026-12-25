@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 14/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-28_14-2026_434099.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
 | 28/12/2026 10:00 | 28/2026/CRRAK | [La réalisation d’une session de formation présentiel portant sur le management et pilotage des activités de recherche au](2026-12-28_28-2026-CRRAK_436422.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | TANGER-ASSILAH |
 | 28/12/2026 10:00 | 30/2026 | [étude technique des pistes et ouvrages d’arts.](2026-12-28_30-2026_436363.md) | Commune ASSAHRIJ | EL KELAA DES SRAGHNA |
+| 28/12/2026 10:00 | 334/SM/CSJ/2026 | [SUIVIE DE L’EXECUTION DES TRAVAUX DES MARCHE SUIVANTS : TRAVAUX RELATIVES A LA FOURNITURE ET POSE DES LUMINAIRES ECONOMI](2026-12-28_334-SM-CSJ-2026_436002.md) | COMMUNE SIDI JABER | BENI MELLAL |
 | 28/12/2026 10:30 | 04/2026 | [Étude technique relative aux travaux d’aménagement et de revêtement en bicouche des Pistes relevant de la commune de Sid](2026-12-28_04-2026_435817.md) | Commune rurale de SIDI ABDELKHALEQ | BERRECHID |
 | 28/12/2026 10:45 | 84/ONSSA/DRFM/2026 | [La réalisation des prestations de L’audit interne, selon la norme ISO 9001 version 2015, du Système de Management de la ](2026-12-28_84-ONSSA-DRFM-2026_436398.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 28/12/2026 11:00 | 18/2026/BP | [Études topographiques et géotechniques relatives au projet de construction de deux Centres de proximité de la Protection](2026-12-28_18-2026-BP_436137.md) | Province de ASSA-ZAG | ASSA-ZAG |
@@ -32,6 +33,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 26/2026/CEK/BC | [Étude technique et suivi des travaux d’aménagement d’un centre touristique durable du site de Taghbalout – Commune d’El ](2026-12-28_26-2026-CEK-BC_436281.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
 | 28/12/2026 12:00 | 31/2026 | [:étude technique et suivi des travaux d’achèvement de la restructuration des quartiers sous équipes : - karia lakdima- 2](2026-12-28_31-2026_435844.md) | Commune urbaine de KARIA BA MOHAMED | TAOUNATE |
 | 28/12/2026 12:00 | 30/2026/AREPO | [Elaboration des études et suivi des travaux d’installation et la mise en service du matériel d’audio-visuel, affichage e](2026-12-28_30-2026-AREPO_435731.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE L'ORIENTAL | NADOR |
+| 28/12/2026 12:30 | 170/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat.](2026-12-28_170-2026-IAV_437091.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 28/12/2026 14:00 | 18/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Kasba Tadla Béni ](2026-12-28_18-DR-BENIMELLAL-2026_436848.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 29/12/2026 10:00 | 121/FSSM/2026 | [Études techniques des travaux d’aménagement des toilettes de la Faculté des Sciences Semlalia de Marrakech (24 toilettes](2026-12-29_121-FSSM-2026_436260.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 10:00 | 19/2026 | [Etudes techniques et suivi des travaux relatifs à la réfection de l’étanchéité de l’annexe de Kenitra du Centre Régional](2026-12-29_19-2026_436667.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | KENITRA |

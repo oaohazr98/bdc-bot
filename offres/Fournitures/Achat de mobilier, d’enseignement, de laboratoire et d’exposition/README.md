@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 03-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées l’ISI Ma](2026-12-28_03-26-BI-MB_436130.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 09:00 | 02-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées au CDC T](2026-12-28_02-26-BI-MB_436118.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 10:00 | AV-56-ESTS-2026 | [Achat de mobilier d’enseignement : bureaux et fauteuils enseignant](2026-12-28_AV-56-ESTS-2026_435498.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 28/12/2026 11:00 | 58/BC/2026 | [ACQUISITION DE MOBILIER D’ENSEIGNEMENT AU PROFIT DU CENTRE DU 2ème CHANCE AU COLLEGE BANI RELEVANT DE LA DIRECTION PROVI](2026-12-28_58-BC-2026_437216.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
 | 28/12/2026 12:00 | 117/2026/81000 | [Achat de mobilier pour la salle de formation](2026-12-28_117-2026-81000_436877.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 12:00 | 120/2026/81000 | [Achat de divers matériel pour la salle de formation](2026-12-28_120-2026-81000_436869.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 16:00 | BC41/2026/ABHS | [Acquisition des matériels de communication et d’exposition pour le compte de l’Agence du bassin hydraulique du Sebou sis](2026-12-28_BC41-2026-ABHS_435837.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES, KENITRA |

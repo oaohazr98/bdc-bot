@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:15 | 92-2026-BF | [Achat de matériel d’enseignement dans le cadre de renforcement des effectifs des étudiants inscrits dans les domaines de](2026-12-28_92-2026-BF_437090.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 11:00 | 29/LYBT/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement](2026-12-28_29-LYBT-2026_436541.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
 | 28/12/2026 11:30 | 48/FMD/2026 | [Achat de matériel d'enseignement et du matériel scientifique de la Faculté de Médecine Dentaire de Rabat](2026-12-28_48-FMD-2026_436100.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 28/12/2026 11:45 | 55/12/FNC/2026 | [Acquisition de tableaux muraux double surface (craie et marqueur) au profit de la Faculté des Sciences d’El Jadida.](2026-12-28_55-12-FNC-2026_437191.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 12:00 | 122/FSTE-2026 | [Achat de matériel d'enseignement destiné au Département de Géosciences de la FST Errachidia](2026-12-28_122-FSTE-2026_436308.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 12:00 | 4/12/INV/2026 | [Achat de paillasses pour le compte de la Présidence de l’Université Ibn Zohr, dans le cadre du projet de l’Unité Régiona](2026-12-28_4-12-INV-2026_435624.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | 01-26-BF-FS-MO-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-FS-MO-CMC_436700.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -28,6 +29,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 28EXP/KH/2026 | [Achat de fournitures scolaires au profit les centres de l’éducation non formelle à la DP de Khouribga](2026-12-28_28EXP-KH-2026_437019.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHOURIBGA | KHOURIBGA |
 | 29/12/2026 09:00 | 46/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-29_46-DP-2026_436896.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
 | 29/12/2026 09:00 | 51/26 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-29_51-26_437053.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
+| 29/12/2026 10:00 | AV-59-ESTS-2026 | [Achat de matériel d’enseignement](2026-12-29_AV-59-ESTS-2026_436867.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 29/12/2026 12:00 | 4/IFMD/2026 | [Achat de matériel pédagogiques pour la faculté de médecine dentaire de Casablanca](2026-12-29_4-IFMD-2026_436256.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 29/12/2026 12:00 | 3/IFMD/2026 | [Achat de Matériel d’enseignement pour la Faculté de Médecine Dentaire de Casablanca](2026-12-29_3-IFMD-2026_436249.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 

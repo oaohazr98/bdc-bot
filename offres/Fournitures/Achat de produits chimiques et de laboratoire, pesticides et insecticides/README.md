@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | BC084-FSTS-2026 | [Achat de produits chimiques et de réactifs de laboratoire destinés au Laboratoire de Biochimie, Neurosciences, Ressource](2026-12-28_BC084-FSTS-2026_436738.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 28/12/2026 12:30 | 109/12/FNC/2026 | [Achat de produits chimiques](2026-12-28_109-12-FNC-2026_436555.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 14:00 | 211/FZE/2026 | [Achat de produits de laboratoire pour le service de Microbiologie](2026-12-28_211-FZE-2026_436712.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 29/12/2026 10:00 | 89/ONSSA/DRFM/2026 | [Achat de produits biologiques et chimiques pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-29_89-ONSSA-DRFM-2026_437111.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 
 ## Clôturés (121)
 

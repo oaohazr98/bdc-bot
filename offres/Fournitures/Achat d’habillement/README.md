@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 26/12/2026 10:30 | 26/2026 | [ACHAT D’HABILLEMENT.](2026-12-26_26-2026_436014.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 27/12/2026 12:00 | 160/2026 | [Acquisition d'habillement pour les enseignants de laboratoires](2026-12-27_160-2026_436773.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 28/12/2026 09:00 | 51/2026 | [Achat d'articles d'habillement, de linge et de tissus pour les différents services et formations sanitaires relevant de ](2026-12-28_51-2026_436620.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
@@ -18,13 +17,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | BCDSK/9/2026 | [ACHAT D'HABILLEMENT POUR LE PERSONNEL SOIGNANT](2026-12-28_BCDSK-9-2026_436800.md) | DISTRICT SANITAIRE DE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 119/2026 | [Achat d’habillement pour le compte de la Direction régionale de l’ONSSA de Casablanca Settat](2026-12-28_119-2026_436028.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 28/12/2026 12:00 | 123/2026/81000 | [Achat de linge](2026-12-28_123-2026-81000_437076.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 13:00 | BC27/2026/ABHM | [Achat d’habillement](2026-12-28_BC27-2026-ABHM_437248.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
+| 29/12/2026 12:00 | 57/2026/81700 | [ACHAT d’HABILLEMENT DE TRAVAL AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_57-2026-81700_437181.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 
-## Clôturés (129)
+## Clôturés (130)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 15:00 | 10/2026 | [Vêtements de travail au profit du Personnel de l’Agence Urbaine d’Errachidia-Midelt](2026-12-25_10-2026_435376.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 15:30 | 25/2026 | [Achat d’habillement des agents y ayant droit de la commune ammelne](2026-12-24_25-2026_435102.md) | Commune rurale de AMMELNE | TIZNIT |
 | 24/12/2026 15:00 | 26/2026 | [Achat d’habillement des agents y ayant droit](2026-12-24_26-2026_435036.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
@@ -124,4 +126,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | 85/ITSAIH/2026 | [Achat d’habillements pour les élèves de l’ITSA d’Izemmouren – Al Hoceima.](2026-12-13_85-ITSAIH-2026_427878.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
 | 12/12/2026 17:15 | 48/ITSAOA/2026 | [ACHAT D'HABILLEMENT](2026-12-12_48-ITSAOA-2026_427629.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |
 | 12/12/2026 16:40 | 0036/2026 | [ACHAT DES HABILLEMENTS AUX AGENTS Y AYANT DROIT.](2026-12-12_0036-2026_427648.md) | Commune rurale de TAOUNZA | AZILAL |
-| 12/12/2026 16:15 | 129/BG/2026 | [Fourniture et la confection des gilets professionnelles au profit de la province de Settat.](2026-12-12_129-BG-2026_427594.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |

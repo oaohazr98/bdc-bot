@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,12 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 95/12/FNC/2026 | [Fourniture et Impression des papiers à en-tête et d’enveloppes personnalisées](2026-12-28_95-12-FNC-2026_437035.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
+| 28/12/2026 10:00 | 186/2026 | [Achat de Ramette de papier A4 pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_186-2026_437220.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 11:00 | 20/2026/MEFPP/AC/FB | [Achat de papeterie spécifique pour le compte de l’Administration Centrale du Ministère de l’Économie, des Finances et de](2026-12-28_20-2026-MEFPP-AC-FB_436035.md) | MINISTERE DE L'ECONOMIE, ET DES FINANCES | RABAT |
 | 28/12/2026 12:00 | 113/2026 | [Achat des imprimés de bureau pour la polyclinique CNSS KENITRA](2026-12-28_113-2026_436857.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 28/12/2026 15:00 | 84/FMPM/2026 | [Achat de papeterie au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-28_84-FMPM-2026_436107.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 15:00 | 83/2026 | [ACQUISITION DE FOURNITURE D’ENSEIGNEMENT ET D’IMPRESSION POUR L’IMPRESSION DES CONTROLES CONTINUS DES ETABLISSEMENTS PIO](2026-12-28_83-2026_435940.md) | Direction Provinciale du MEN FES | FES |
 | 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
+| 30/12/2026 09:00 | BC61/2026/91100 | [Edition en couleur des imprimés pour les agences rattachées à la Direction Régionale CNSS Rabat Salé.](2026-12-30_BC61-2026-91100_437164.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
 ## Clôturés (98)

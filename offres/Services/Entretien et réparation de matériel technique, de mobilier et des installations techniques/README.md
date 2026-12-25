@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 17:15 | 64/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-25_64-2026-DR4-ONSSA_435915.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
-| 25/12/2026 17:30 | 61/2026/DR4/ONSSA | [Maintenance des installations techniques et téléphoniques](2026-12-25_61-2026-DR4-ONSSA_435371.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 25/12/2026 18:00 | CFAZ24/2026 | [Entretien et réparation des blocs sanitaires au niveau de l'ISTHT EL HAOUZIA CF AZEMMOUR SIDI BENNOUR](2026-12-25_CFAZ24-2026_435602.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 26/12/2026 10:00 | 118/FSSM/2026 | [Prestation d’entretien et de réparation des extracteurs d’air et des hottes de paillasse au profit de la Faculté des Sci](2026-12-26_118-FSSM-2026_435653.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 26/12/2026 12:00 | 33/EXP/Z/2026 | ❌ [Entretien et réparation du matériel du bureau pour le compte de la Direction Provinciale de l’AREF-F.M à TAZA](2026-12-26_33-EXP-Z-2026_436141.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 26/12/2026 12:00 | 15/2026 | [Réparation du video-colonoscope Marque FUJINON Modèle EC-530FL N° Série 1C654K048 au niveau de l’Hôpital Provincial Dist](2026-12-26_15-2026_435944.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
@@ -36,6 +33,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 21/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima .](2026-12-28_21-2026-CFPALHOCEIMA_436081.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 10:00 | 121/PUCA/2026 | [Diagnostic, réparation et rétablissement des performances analytiques du système UHPLC-MS/MS Thermo Scientific de la Cit](2026-12-28_121-PUCA-2026_434369.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 28/12/2026 10:00 | 37/2026 | [Entretien et réparation du matériel et outillages du Complexe de Formation de Berkane – Fourniture, installation et mise](2026-12-28_37-2026_436831.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
+| 28/12/2026 10:00 | 70/BA/2026 | [Entretien et réparation courant de matériel informatique](2026-12-28_70-BA-2026_437224.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
+| 28/12/2026 10:00 | 97/2026/DPTAOU | [ENTRETIEN ET REPARATION DES PUPITRES SCOLAIRES ET DES LITS SEMI METALIQUES AUX PROFIT DES ETABLISSEMENTS SCOLAIRES RELEV](2026-12-28_97-2026-DPTAOU_436602.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 | 28/12/2026 10:30 | HER/37/2026 | [REPARATION DE CUVE](2026-12-28_HER-37-2026_434905.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | HER/42/2026 | [REPARATION DE GENERATEUR D'HEMODIALYSE](2026-12-28_HER-42-2026_434979.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | 55/2026/81700 | [Réparation table de radiologie horizontale marque CONTROL X avec changement des pièces défectueuses](2026-12-28_55-2026-81700_436173.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
@@ -47,9 +46,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 25/2026/CRRAK | [Entretien et réparation des climatiseurs installés au niveau des unités relevant du CRRA de Kenitra.](2026-12-28_25-2026-CRRAK_436199.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 129/2026/CHM6M | [Entretien et réparation des chaise et table des réfectoire des services pour les besoins de l'hôpital Ibn Nafis relevant](2026-12-28_129-2026-CHM6M_435968.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | 110/2026/ESTg/GSTTTA | [Réparation des deux moteurs de chirurgie orthopédique marque Aesculap modèle Acculan 3 TI-GA672 et un MOTEUR de NEUROCHI](2026-12-28_110-2026-ESTg-GSTTTA_435687.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 28/12/2026 12:00 | 96/2026/DPTAOU | [MAINTENANCE ET ENTRETIEN DE MATERIEL INFORMATIQUE ET ELECTRONIQUE DE FRIGERATEURS AUX PROFIT DES SERVICES ADMINISTRATIFS](2026-12-28_96-2026-DPTAOU_436601.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 | 28/12/2026 14:00 | 27/2026/ABHSM | [Entretien et réparation du mobilier de bureau en faveur de l'ABHSM.](2026-12-28_27-2026-ABHSM_436692.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 15:00 | OFPPT/DRBK/CFPGA/13/2026 | [Entretien et réparation du matériel et outillage au profit de l’ISTA OUAOUIZERTH relevant du complexe de formation profe](2026-12-28_OFPPT-DRBK-CFPGA-13-2026_436710.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 28/12/2026 16:00 | FSJESM/BF36/2026 | [Travaux de réhabilitation et de remise en état des fauteuils de la salle de conférences de la Faculté des Sciences Jurid](2026-12-28_FSJESM-BF36-2026_436616.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 16:00 | 45-ABHOER-2026 | [Entretien et réparation des climatiseurs de l’Agence du Bassin Hydraulique de l’Oum Er-Rabia.](2026-12-28_45-ABHOER-2026_437105.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 29/12/2026 12:00 | HER/47/2026 | [REPARATION DES RESPIRATEURS DE REANIMATION](2026-12-29_HER-47-2026_435678.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 29/12/2026 12:00 | 84/FLB/2026 | [Réparation et maintenance de matériel technique Visite des lieux obligatoire : Lundi 28 décembre 2026 de 10h00 à 12h00](2026-12-29_84-FLB-2026_436743.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 12:00 | 135/2026 | [intervention de remise en état et mise à niveau du dispositif de contrôle d’accès de l’ascenseur de la polyclinique CNSS](2026-12-29_135-2026_436889.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
@@ -57,10 +58,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (223)
+## Clôturés (226)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 18:00 | CFAZ24/2026 | [Entretien et réparation des blocs sanitaires au niveau de l'ISTHT EL HAOUZIA CF AZEMMOUR SIDI BENNOUR](2026-12-25_CFAZ24-2026_435602.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
+| 25/12/2026 17:30 | 61/2026/DR4/ONSSA | [Maintenance des installations techniques et téléphoniques](2026-12-25_61-2026-DR4-ONSSA_435371.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 25/12/2026 17:15 | 64/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-25_64-2026-DR4-ONSSA_435915.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 25/12/2026 17:00 | 13/2026 | [Entretien du poste de transformation HTA/BT de l’Agence Urbaine d’Errachidia-Midelt, traitement de la fuite d’huile du t](2026-12-25_13-2026_435885.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 16:40 | 17/2026 | [RÉPARATION ET REMISE EN ÉTAT DES AUTOCLAVES DES CENTRES DE SANTE IBN TOFAIL, MERS SULTAN, MASSIRA ET AL FIDA](2026-12-25_17-2026_435883.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 25/12/2026 15:30 | 05/ARO/2026 | [ENTRETIEN ET MAINTENANCE DE L'ASCENSEUR DE L’AGENCE REGIONALE DE L’ORIENTAL DURANT L’ANNEE 2027.](2026-12-25_05-ARO-2026_435665.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD |
@@ -158,6 +162,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 08:00 | 127/2026 | [Entretien et répartition des biens mobiliers de fauteuil en simili cuir au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-21_127-2026_432487.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 19/12/2026 22:00 | 81/2026 | [entretien courant de matériel et mobilier de bureau](2026-12-19_81-2026_432897.md) | Commune de BOUMIA | MIDELT |
 | 19/12/2026 15:30 | 14/DSHH/2026/GST-CS | [Entretien et Réparation du matériel médico-technique- automate d’hématologie Marque : SYSMEX Modèle : XT 1800i N INV 701](2026-12-19_14-DSHH-2026-GST-CS_432719.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 19/12/2026 15:05 | 13/DSHH/2026/GST-CS | [Réparation du matériel médico-technique reprographe Marque : AGFA Modèle : DRYSTAR 5302 N INV 491/18 au service de radio](2026-12-19_13-DSHH-2026-GST-CS_432694.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 19/12/2026 12:00 | 87/2026 | [Fourniture et pose des bâches anti-chaleur et anti-UV destinées à la protection des panneaux solaires thermiques pendant](2026-12-19_87-2026_432406.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 19/12/2026 12:00 | 104/2026/GST | [Entretien et maintenance du groupe électrogène de l’hôpital abou kacem zahraoui relevant du district sanitaire de ouazza](2026-12-19_104-2026-GST_432256.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,11 +11,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 19:00 | BC-274-ISSS-2026 | [Achat de réactifs de laboratoire dans le cadre du projet simulation en santé de l’Institut Supérieur des Sciences de la ](2026-12-26_BC-274-ISSS-2026_436427.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 27/12/2026 14:00 | 46/2026 | [Achat d’oxygène médical pour centre hospitalier provincial RHAMNA](2026-12-27_46-2026_436881.md) | Centre Hospitalier Provincial Rehamna | REHAMNA |
 | 28/12/2026 09:00 | 494/ENA/2026 | [Achat de Réactifs de Laboratoire pour l'ENA de Meknès (Projet OPTIMUS)](2026-12-28_494-ENA-2026_435006.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 09:00 | 133/2026 | [Achat des produits pharmaceutiques](2026-12-28_133-2026_434760.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 28/12/2026 10:00 | 46-2026 | [achat de réactifs pour le dépistage du cancer du col de I 'utérus destines aux différents centres de santé relevant du D](2026-12-28_46-2026_436783.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 | 28/12/2026 10:00 | 179/2026 | [Achat Tests urinaires THC Pré-Dosage et de bétadine solution 5%pour le Laboratoire des Recherches Scientifiques et Clini](2026-12-28_179-2026_436488.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 10:00 | 134/2026 | [L'achat des produits pharmaceutiques au profit de la polyclinique CNSS SIDI BERNOUSSI](2026-12-28_134-2026_436900.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
+| 28/12/2026 10:00 | 130/2026 | [l'achat des produits pharmaceutique au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_130-2026_436784.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 12:00 | 127/2026/CHM6M | [Acquisition d’une bouteille de gaz DLCO de 10 litres destinés aux mesures, à la calibration et à la vérification, adapté](2026-12-28_127-2026-CHM6M_435013.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | HMAS/13-2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-28_HMAS-13-2026_436866.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 29/12/2026 12:00 | 81/2026/SAPP/GSTTTA | [achat des tubes de prélèvement sanguin EDTA pour les services hospitaliers](2026-12-29_81-2026-SAPP-GSTTTA_437207.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (92)
 

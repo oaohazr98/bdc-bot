@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 18:00 | 39/2026/ANRUR | [Fourniture et pose de climatiseurs au profit de l’ANRUR.](2026-12-25_39-2026-ANRUR_435914.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 26/12/2026 13:00 | 1/10/12/FNC/2026 | [Fourniture et installation de deux citernes verticales de stockage d’eau au profit de la Faculté de Médecine et de Pharm](2026-12-26_1-10-12-FNC-2026_435711.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 26/12/2026 14:00 | 119/FSSM/2026 | [TRAVAUX D'INSTALLATION avec fourniture DES CLIMATISEURS au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-26_119-FSSM-2026_436220.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 26/12/2026 14:30 | 155/2026 | [Fourniture et installation de projecteurs d'extérieur](2026-12-26_155-2026_436315.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -22,16 +21,21 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 64/2026 | [Fourniture, installation et mise en service des équipements destinés à la modernisation, au renforcement et à l’extensio](2026-12-28_64-2026_436859.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
 | 28/12/2026 10:00 | 28/2026/INV/DRCA-CS | [Travaux d’installation de matériels divers au bâtiment de l’annexe du siège de la Direction Régionale du Conseil Agricol](2026-12-28_28-2026-INV-DRCA-CS_437046.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | CASABLANCA |
 | 28/12/2026 10:00 | consultation08/2026 | [acquisition, installation et mise en service des climatiseurs](2026-12-28_consultation08-2026_436053.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 10:00 | 73/26 | [installation des clims](2026-12-28_73-26_437175.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 28/12/2026 11:00 | 62/2026/EACCE | [Fourniture et pose de sèches mains automatiques au niveau du siège de l’EACCE y compris toutes sujétions.](2026-12-28_62-2026-EACCE_436312.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 28/12/2026 11:00 | 61/2026/EACCE | [Fourniture et pose des chauffe-eau au niveau du siège de l’EACCE y compris toutes sujétions.](2026-12-28_61-2026-EACCE_436300.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 28/12/2026 11:00 | 40/12/PUCD/2026 | [Installation d’équipement pour les Gaz au profit de la Plateforme Technologique de l’Université Chouaib Doukkali d’El Ja](2026-12-28_40-12-PUCD-2026_436868.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 11:30 | 15/2026 | [TRAVAUX D’ENTRETIENS DES CLOTURES DES CIMITIERES AU TERRITOIRE DE LA COMMUNE AIT OUASSIF PROVINCE DE TINGHIR.](2026-12-28_15-2026_436978.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 28/12/2026 11:30 | 41/2026/AKKA | [Fourniture et pose d’un abri.](2026-12-28_41-2026-AKKA_436864.md) | Commune urbaine de AKKA | TATA |
+| 28/12/2026 11:30 | 54/12/FNC/2026 | [Fourniture et installation de projecteurs d'extérieur au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_54-12-FNC-2026_437188.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 12:00 | AA022/2026/DRHMAS | [Renouvellement et mise à niveau des installations de câblage du réseau informatique et des installations électriques au ](2026-12-28_AA022-2026-DRHMAS_436473.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
 | 28/12/2026 12:00 | 52/2026 | [l’acquisition et installation d’un extracteur à air au siège de la sûreté provinciale d’El Jadida](2026-12-28_52-2026_436064.md) | CHEF DE LA SURETE D'EL JADIDA | EL JADIDA |
 | 28/12/2026 12:00 | 121/2026/81000 | [Acquisition et installation déshabilloir de déshabillage au profit de la Polyclinique CNSS Hay Hassani.](2026-12-28_121-2026-81000_437034.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 12:00 | 56/12/FNC/2026 | [Travaux d’installation du matériel de climatisation au profit de la Faculté des Sciences d’El Jadida.](2026-12-28_56-12-FNC-2026_437192.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 14:00 | 97/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-28_97-2026-PSSAGADIR_436928.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 14:00 | 96/2026/2PSSAGADIR | [Fourniture et installation d’une centrale d’oxygène 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-28_96-2026-2PSSAGADIR_436923.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
+| 29/12/2026 10:00 | 22/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du Centre Régional ](2026-12-29_22-2026_437119.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 29/12/2026 12:00 | 119/2026/81000 | [Acquisition de plans d’évacuation, de la signalisation de sécurité incendie et des affiches hospitalières au profit de l](2026-12-29_119-2026-81000_436914.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
@@ -39,10 +43,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (170)
+## Clôturés (171)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 18:00 | 39/2026/ANRUR | [Fourniture et pose de climatiseurs au profit de l’ANRUR.](2026-12-25_39-2026-ANRUR_435914.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 25/12/2026 17:00 | 34/FLAM/2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-25_34-FLAM-2026_435886.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 25/12/2026 16:30 | 82/FMPM/2026 | [Travaux d’installation de matériel divers au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-25_82-FMPM-2026_435737.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 15:40 | 94/2026 | [Travaux d' installation de Fontaine d'eau à l'ENSM](2026-12-25_94-2026_435807.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
@@ -142,4 +147,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 15/12/2026 12:00 | 34/BC-ELEC/2026 | [Fourniture Et Installation Des Caméras De Surveillance au profit de la commune de TIT MELLIL](2026-12-15_34-BC-ELEC-2026_425892.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 15/12/2026 12:00 | 43/BC/DRAC/2026 | [Installation système de stockage informatique centralisé en réseau (NAS), au profit de la Direction Régionale de l’Artis](2026-12-15_43-BC-DRAC-2026_429500.md) | DELEGUE DE L'ARTISANAT DE LA GRANDE WILAYA DE CASA | CASABLANCA |
-| 15/12/2026 12:00 | AA_BC_69_2026SPORT | [ACHAT D’ARTICLES DE PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIFS ET SON ADMINISTRATION RELEV](2026-12-15_AA_BC_69_2026SPORT_429635.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |

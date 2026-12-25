@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 09:30 | 17/2026 | [ENTRETIEN ET REPARATION DE VEHICULES ET ENGINS](2026-12-28_17-2026_437003.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
+| 28/12/2026 10:00 | 164/2026 | [Entretien du véhicule de service N° Immatriculation : (M 147750) RENAULT KANGOO.](2026-12-28_164-2026_437133.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
 
 ## Clôturés (33)
 

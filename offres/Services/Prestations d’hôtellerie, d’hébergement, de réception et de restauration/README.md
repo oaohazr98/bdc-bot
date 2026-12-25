@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 17:30 | 31/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-25_31-2026_435878.md) | Commune OULAD IMLOUL | REHAMNA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 | 26/12/2026 10:00 | 14/2026 | [Prestation de restauration relatives aux préparatifs pour la compagne du pèlerinage 1448H pour le compte de la division ](2026-12-26_14-2026_435784.md) | DIVISION DU PELERINAGE ET DES AFFAIRES SOCIALES | CASABLANCA |
 | 26/12/2026 12:00 | AVISN53/2026 | [Frais d’organisation de la journée d’échange et d’accompagnement pédagogique des élevés ingénieurs pour le compte de l’E](2026-12-26_AVISN53-2026_435537.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
@@ -23,12 +22,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 13:00 | 62/2026/CRRAE | [Hébergement au profit du personnel de Centre Régional de la Recherche Agronomique d’Errachidia.](2026-12-27_62-2026-CRRAE_436757.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | MEKNES, RABAT, KENITRA, CASABLANCA, MARRAKECH, ZAGORA |
 | 27/12/2026 13:00 | 26-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2026-12-27_26-12-2026_436728.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 27/12/2026 16:20 | 27-12/2026 | [Achat de billets de train et de TGV](2026-12-27_27-12-2026_437077.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 27/12/2026 20:00 | 82/2026 | [Organisation D'une Cérémonie En L'honneur Des Retraités Relevant du District Sanitaire M'diq Fnideq](2026-12-27_82-2026_437241.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 28/12/2026 09:00 | 36/2026/BC/CARTTH | [Réception Hébergement et Restauration pour foire Chefchaouen2027](2026-12-28_36-2026-BC-CARTTH_436352.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | CHEFCHAOUEN |
 | 28/12/2026 09:00 | 22J/EXP/2026 | [Prestations de restauration et de réception au profit des formateurs, organisateurs et cadres pédagogiques et administra](2026-12-28_22J-EXP-2026_436922.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'EL JADIDA | EL JADIDA |
 | 28/12/2026 10:00 | 54/2026/BC/ORTAF | [Prestations de restauration et d’hébergement relatives aux concours de recrutement, aux examens d’aptitude professionnel](2026-12-28_54-2026-BC-ORTAF_435922.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 28/12/2026 10:00 | 02/PG/2026 | [Hébergement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_02-PG-2026_436590.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 10:00 | 24/2026/BP | [Prestations de réception et de restauration pendant l'organisation des réunions, journées d'études, congrès, cérémonies ](2026-12-28_24-2026-BP_436762.md) | Province de EL JADIDA | EL JADIDA |
 | 28/12/2026 10:00 | 176/2026 | [Frais d'organisation d'un séminaire organisé par le laboratoire d’immunologie clinique, d’infection et d’auto-immunité d](2026-12-28_176-2026_436469.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 28/12/2026 10:00 | 69/BA/2026 | [Frais de réception et de restauration au profit de la commune de Bni Arouss](2026-12-28_69-BA-2026_437201.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
+| 28/12/2026 10:00 | 71/26 | [frais de réception](2026-12-28_71-26_437132.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 28/12/2026 11:00 | 34/ENSSUP/2026 | [Pauses-Café au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_34-ENSSUP-2026_436578.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 11:00 | 35/ENSSUP/2026 | [Restauration au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_35-ENSSUP-2026_436580.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 11:00 | 98/2026 | [Frais de réception et restauration à l’occasion des festivités année AMAZIGH 2027](2026-12-28_98-2026_436642.md) | Commune urbaine de TIZNIT | TIZNIT |
@@ -47,13 +49,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 13:00 | 09/2026-ANAPEC-TTA | [Organisation d’un séminaire scientifique sous le thème : « Promotion des mesures de promotion de l’emploi dans la région](2026-12-28_09-2026-ANAPEC-TTA_436713.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 14:00 | 15/CPMAC/2026 | [: Prestation de réception et de restauration à l’occasion de l’assemblée générale de la CPMAC d’Agadir du 29/12/2026.](2026-12-28_15-CPMAC-2026_437073.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 28/12/2026 14:00 | 21/2026 | [Mise à disposition d’une logistique adéquate pour l’organisation des sessions de formation en faveur du personnel de l’A](2026-12-28_21-2026_437060.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
+| 28/12/2026 15:00 | 68/2026/CRISM | [Prestation de réception et restauration pour le Centre Régional d’Investissement Souss Massa.](2026-12-28_68-2026-CRISM_437225.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 28/12/2026 15:00 | 106-BC-ENSA-2026 | [prestation de restauration au profit de l’ENSA de Berrechid](2026-12-28_106-BC-ENSA-2026_437173.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 15:30 | 60/12/FNC/2026 | [Réception et Restauration de l’Ecole Supérieure de l’Education et de la Formation d’Ait Melloul (Formation et Conférence](2026-12-28_60-12-FNC-2026_436971.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 16:00 | RMS/05/2026 | [L’organisation logistique et la restauration afférentes aux séminaires, destinés au personnel de l’ANAPEC ainsi qu’aux p](2026-12-28_RMS-05-2026_436089.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION MARRAKECH SAFI | MARRAKECH |
+| 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (497)
+## Clôturés (498)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:30 | 31/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-25_31-2026_435878.md) | Commune OULAD IMLOUL | REHAMNA |
 | 25/12/2026 16:30 | 18/2026/DRCA-RSK | [Prestation de restauration des participants aux journées de formation organisées dans le cadre de l’assistance technique](2026-12-25_18-2026-DRCA-RSK_435872.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KHEMISSET, SIDI KACEM |
 | 25/12/2026 16:30 | 136/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-25_136-2026-ENSAO_435869.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:30 | 135/2026/ENSAO | [JOURNÉE SCIENTIFIQUE DU SPORT & REMISE DES TROPHÉES Maroc 2030 : l’ingénierie entre en jeu](2026-12-25_135-2026-ENSAO_435861.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
@@ -153,4 +160,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 18/2026/CRRAAGD | [Prestation d'hébergement au profit du personnel du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_18-2026-CRRAAGD_434096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | RABAT, AGADIR IDA OU TANANE, GUELMIM |
 | 23/12/2026 11:00 | 25/2026 | [Hébergement et restauration au profit des participants aux activités organisées par l’AREF MS.](2026-12-23_25-2026_433422.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
 | 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 22/12/2026 14:00 | 72/2026 | [PRESTATION D HEBERGEMENT ET RESTAURATION AU PROFIT DES ACTIVITES ORGANISES PAR LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-22_72-2026_433743.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |

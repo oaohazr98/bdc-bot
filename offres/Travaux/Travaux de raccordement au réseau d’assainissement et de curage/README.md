@@ -2,16 +2,15 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 18:15 | 54/BC/2026 | [TRAVAUX DE RACCORDEMENT ET BRANCHEMENT AU RESEAUX PUBLIC D'ASSAINISSEMENT DU CENTRE DE FORMATION DU PRESCOLAIRE RELEVANT](2026-12-25_54-BC-2026_435949.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
-
-## Clôturés (15)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 15:00 | 42/2026 | [Travaux de raccordement au réseau d’assainissement de Cinq Etablissements qui sont : Lycée Qualifiant Abou Bakr Siddiq, ](2026-12-24_42-2026_431202.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOHAMMADIA | MOHAMMADIA |
 | 23/12/2026 12:00 | 33/2026 | [TRAVAUX RENFORCEMENT DU RESEAU D’ASSAINISSEMENT DANS LES QUARTIERS KHNICHET SUD ET OULED DOUAD](2026-12-23_33-2026_434114.md) | Commune KHNICHET | SIDI KACEM |
 | 23/12/2026 12:00 | 37/2026/CT | [Construction de Bassin d’eau pour l’irrigation aux Douars TISNASSE et Ait Baamer](2026-12-23_37-2026-CT_432634.md) | Commune rurale de TIFNI | MAROC, AZILAL |

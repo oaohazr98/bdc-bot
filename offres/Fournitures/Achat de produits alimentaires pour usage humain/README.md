@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,12 +11,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 28/12/2026 10:00 | 22/2026/OFPPT/CMC-BMK | [Acquisition des matières d’œuvres (Poissons et fruits de mer) pour la formation des filières du secteur tourisme, hôtell](2026-12-28_22-2026-OFPPT-CMC-BMK_435896.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 28/12/2026 10:00 | 106/2026 | [Achat de Capsules de café et d'Eau minérale - Envoi de la fiche produit des capsules et de l'eau obligatoire à l'adresse](2026-12-28_106-2026_436057.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 28/12/2026 10:00 | 185/2026 | [Achat de produits alimentaires pour la Faculté de Médecine et de Pharmacie de Casablanca.](2026-12-28_185-2026_437199.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 10:30 | BC58/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-28_BC58-2026-91100_435898.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 28/12/2026 11:00 | 106/2026 | [Achat de coffrets produits de terroir comme cadeaux remis aux délégations étrangères.](2026-12-28_106-2026_436894.md) | Commune urbaine de KENITRA | KENITRA |
 | 28/12/2026 12:00 | 69/26 | [Achat de produit alimentaires](2026-12-28_69-26_436706.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | 11MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-28_11MOPLLOUDAYA-BF-2026_436883.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 28/12/2026 12:00 | 42CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-28_42CFP-2026_437102.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
+| 28/12/2026 12:00 | 26/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-28_26-2026_437098.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 28/12/2026 12:00 | 25/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Pain](2026-12-28_25-2026_437087.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
+| 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 
 ## Clôturés (108)

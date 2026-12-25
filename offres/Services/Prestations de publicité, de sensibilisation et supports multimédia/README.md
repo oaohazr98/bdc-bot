@@ -6,13 +6,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 17:20 | 59/2026/DR4/ONSSA | [Frais de conception, de production et de diffusion d'affiches et de spots publicitaires](2026-12-25_59-2026-DR4-ONSSA_435220.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 28/12/2026 17:40 | BC25/2026/ABHM | [Frais de production et de diffusion de support de communication / Réunion du Conseil du Bassin Hydraulique de la Moulouy](2026-12-28_BC25-2026-ABHM_437180.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | BERKANE |
 | 29/12/2026 12:00 | 71/2026 | [Publicité et référencement de l’Application Mobile ARTISWAY dédiée aux points d’intérêt en lien avec l’artisanat.](2026-12-29_71-2026_436726.md) | MAISON DE L’ARTISAN | RABAT |
 
-## Clôturés (10)
+## Clôturés (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 17:20 | 59/2026/DR4/ONSSA | [Frais de conception, de production et de diffusion d'affiches et de spots publicitaires](2026-12-25_59-2026-DR4-ONSSA_435220.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 23/12/2026 16:00 | BC36/2026/ABHS | [Conception, la réalisation et la pose des panneaux de signalisation (sensibilisation et information) aux alentours des r](2026-12-23_BC36-2026-ABHS_429742.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | BOULEMANE, TAZA, KENITRA, KHEMISSET, SIDI KACEM |
 | 21/12/2026 11:00 | 55/2026 | [Conception graphique, fabrication, impression, finition et installation de deux (02) banderoles grand format destinées à](2026-12-21_55-2026_432526.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 21/12/2026 10:30 | 31/2026 | [Réalisation d’un film institutionnel au profit de l’Université Sidi Mohamed Ben Abdellah de Fès.](2026-12-21_31-2026_433501.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
