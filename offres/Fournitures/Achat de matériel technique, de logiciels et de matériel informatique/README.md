@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (204)
+## ⏳ En cours (209)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -148,8 +148,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 18:00 | 28/BI/2026/STT | [Achat de matériels scientifiques et de laboratoire au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-26_28-BI-2026-STT_436472.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 26/12/2026 18:00 | 09/2026/INV/BM | [ACQUISITION DES TABLETTES DESTINES AUX ETABLISSEMENTS PIONNIERS RELEVANT DE LA DIRECTION PROVINCIALE DE BENI MELLAL](2026-12-26_09-2026-INV-BM_436309.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
 | 26/12/2026 20:00 | Consultation169-2026ENSAM | [Achat de matériel informatique pour le compte de l’ENSAM de Meknès](2026-12-26_Consultation169-2026ENSAM_436592.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
+| 27/12/2026 10:00 | 51/2026 | [Achat et l’acquisition et la mise en place d’une solution intégrée de la gestion des ressources humaines.](2026-12-27_51-2026_436613.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | AOUSSERD |
 | 27/12/2026 12:00 | 30/ENCGM/2026 | [Acquisition d’un ordinateur portable au profit de l’École Nationale de Commerce et de Gestion (ENCG) de Marrakech.](2026-12-27_30-ENCGM-2026_436339.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 27/12/2026 12:00 | 29/ENCGM/2026 | [Acquisition de tablettes numériques au profit de l'École Nationale de Commerce et de Gestion (ENCG) de Marrakech.](2026-12-27_29-ENCGM-2026_435566.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 27/12/2026 12:00 | 182FCT-FSAC/2026 | [Achat de Matériel informatique pour Laboratoire de Physique des Hautes Énergies et Matière Condensée(LPHEMaC-FSAC)](2026-12-27_182FCT-FSAC-2026_436618.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 08:30 | 30/RABAT/2026 | [Acquisition de matériel de confection pour les centres relevant de la direction Régionale de l'Entraide Nationale de la ](2026-12-28_30-RABAT-2026_436202.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 28/12/2026 09:00 | 34/ENSAT/2026 | [Achat de matériel Informatique](2026-12-28_34-ENSAT-2026_436457.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 05-26-BI-MI | [Achat du matériel technico pédagogiques : Achat de matériels informatiques « vidéoprojecteurs » au profit du CQP SAFI re](2026-12-28_05-26-BI-MI_436228.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -185,6 +187,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 129/2026 | [Mise en sécurité générateurs et fluides médicaux au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_129-2026_436282.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 11:00 | 102-BC-ENSA-2026 | [achat d’une station de calcul au profit de l’Ecole Nationale des Sciences Appliquées de Berrechid.](2026-12-28_102-BC-ENSA-2026_436251.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 11:00 | BCHMS/59/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-28_BCHMS-59-2026_436098.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 28/12/2026 11:00 | 15/2026/AUESS | [Achat de matériel informatique.](2026-12-28_15-2026-AUESS_436638.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 28/12/2026 11:30 | 32/2026 | [Achat de matériel technique](2026-12-28_32-2026_436550.md) | Commune rurale de BRACHOUA | KHEMISSET |
 | 28/12/2026 11:30 | 37/BC-ELEC/2026 | [ACHAT DES PLAQUES DE DENOMINATION DES RUES POUR LE COMPTE DE LA COMMUNE DE TIT MELLIL](2026-12-28_37-BC-ELEC-2026_436194.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
 | 28/12/2026 12:00 | 16/2026/ABHL | [Renouvellement et extension de la solution de sauvegarde Veeam Data Platform Essentials Universal à une capacité totale ](2026-12-28_16-2026-ABHL_434901.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
@@ -199,6 +202,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 50/2026/FLSHO | [Achats de matériels informatiques](2026-12-28_50-2026-FLSHO_436128.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | AV-57-ESTS-2026 | [Achat de matériel informatique](2026-12-28_AV-57-ESTS-2026_436124.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 28/12/2026 12:00 | 07/2026 | [Equipement du centre d’entretien, de maintenance et de remisage des autobus de Tétouan – Fourniture et installation de c](2026-12-28_07-2026_436605.md) | ETABLISSEMENT DE COOPERATAION INTERCOMMUNALE CHAMAL AL GHARBI | TETOUAN |
+| 28/12/2026 12:00 | 18/INV/2026/AZ | [Acquisition des Tablettes au profit des Etablissements pionniers du cycle primaire relevant de La Direction Provinciale ](2026-12-28_18-INV-2026-AZ_436639.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'AZILAL | AZILAL |
 | 28/12/2026 13:30 | 13/2026/SRHBCM/BM | [ACHAT DE FOURNITURES POUR ENTRETIEN COURANT DE MATERIEL TECHNIQUE :entretien des équipements de signalisation tricolore.](2026-12-28_13-2026-SRHBCM-BM_436161.md) | Commune urbaine de LAATTAOUIA | EL KELAA DES SRAGHNA |
 | 28/12/2026 13:30 | 20/2026 | [Acquisition de deux odinateurs](2026-12-28_20-2026_436155.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
 | 28/12/2026 14:00 | 14/2026/SRHBCM/BM | [ACHAT DE PETIT MATERIEL DE SIGNALISATION.](2026-12-28_14-2026-SRHBCM-BM_436183.md) | Commune urbaine de LAATTAOUIA | EL KELAA DES SRAGHNA |
@@ -206,6 +210,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | 86/2026 | [ACQUISITION DE MATERIEL INFORMATIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF FM A FES.](2026-12-28_86-2026_436496.md) | Direction Provinciale du MEN FES | FES |
 | 28/12/2026 16:00 | 21/2026 | [Acquisition et mise en service d’un dispositif d’étiquetage et de gestion de l’inventaire physique des biens mobiliers e](2026-12-28_21-2026_435848.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, TAOURIRT |
 | 28/12/2026 16:00 | 20/2026 | [Acquisition, livraison, installation et mise en service d’équipements de réseau et de sécurité informatique, et de licen](2026-12-28_20-2026_435833.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 28/12/2026 16:00 | 08/12/FNC/2026 | [Achat de matériels informatiques au profit de l’ENSIASD Taroudant](2026-12-28_08-12-FNC-2026_436610.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 29/12/2026 10:00 | 050/2026 | [Acquisition de matériel informatique au profit de AMEE](2026-12-29_050-2026_436418.md) | AGENCE MAROCAINE POUR L’EFFICACITE ENERGETIQUE | RABAT |
 | 29/12/2026 12:30 | 23/2026 | [Acquisition des ordinateurs de bureau pour le CRCF du CFP Khouribga.](2026-12-29_23-2026_436522.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 30/12/2026 12:00 | 26/2026 | ❌ [achat de fourniture pour matériel informatique au profit du Conseil Provincial de Berkane -Province de Berkane-](2026-12-30_26-2026_416635.md) | Province de BERKANE | BERKANE |

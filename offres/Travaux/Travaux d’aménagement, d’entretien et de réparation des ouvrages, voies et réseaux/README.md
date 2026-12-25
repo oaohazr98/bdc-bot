@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
 | 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
+| 28/12/2026 09:00 | 01/2027 | [AMENAGEMENT DES PISTES A LA CT SEBT SAISS](2026-12-28_01-2027_435324.md) | Commune rurale de SEBT SAISS | EL JADIDA |
 | 28/12/2026 10:00 | 241/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de 5 salles à l’extension F. N.B : l](2026-12-28_241-2026_436367.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 240/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de GREN LAB N.B : la](2026-12-28_240-2026_436346.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 239/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de 3 salles de BLOC G . N.B : la vis](2026-12-28_239-2026_436232.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |

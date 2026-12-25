@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | 140/2026/FPL | [Acquisition de matériel scientifique](2026-12-25_140-2026-FPL_435799.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 26/12/2026 12:00 | 113/FSTM/2026 | [Achat de matériel scientifique pour laboratoire L3G à la FSTM](2026-12-26_113-FSTM-2026_436111.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 26/12/2026 12:00 | 151/2026 | [Acquisition de matériel scientifique](2026-12-26_151-2026_436109.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 27/12/2026 12:00 | 181FCT-FSAC/2026 | [Achat de Matériel scientifique pour laboratoire de Génie des Matériaux, des Procédés et de l'Environnement (GeMaPE-FSAC)](2026-12-27_181FCT-FSAC-2026_436612.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 09:00 | AVBC84/ENSC/2026 | [Achat de Caméra thermique infrarouge radiométrique et logiciel d’analyse](2026-12-28_AVBC84-ENSC-2026_436162.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 28/12/2026 09:00 | 496/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès (Project OPTIMUS)](2026-12-28_496-ENA-2026_435078.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 10:00 | 69/2026 | [Achat de matériels scientifiques dans le cadre du projet PV-AgroCyc1e , PE N° 3/RS/2026](2026-12-28_69-2026_436347.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 08/2026 | [Achat de la matière d’œuvre et du petit outillage (OUTILLAGE GENERALISTE, MECANIQUE ET QUINCAILLERIE ) destinés à les ét](2026-12-28_08-2026_435558.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 28/12/2026 09:00 | 06/2026 | [Achat de la matière d’œuvre et du petit outillage pour la filière d'éléctricité( COURANTS FAIBLES, SECURITE ELECTRONIQUE](2026-12-28_06-2026_435478.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 28/12/2026 09:00 | 05/2026 | [Achat de la matière d’œuvre et du petit outillage pour la filière d'électricité( ELECTRICITE GENERALE, CABLES ET APPAREI](2026-12-28_05-2026_435410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
+| 28/12/2026 09:10 | 53/2026 | [Achat des boites de réclamation pour des centres de santé de Tinghir.](2026-12-28_53-2026_436626.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 10:00 | 18/2026 | [Achat de matières d’œuvre et de petits outillages destinés à la formation des filières de construction métallique des ét](2026-12-28_18-2026_436407.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
 | 28/12/2026 10:00 | 34/2026 | [Achat de la matière d’œuvre et petit outillage « Bois » pour le complexe de formation BERKANE.](2026-12-28_34-2026_436075.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 28/12/2026 10:00 | AV-55-ESTS-2026 | [Achat de fournitures électriques](2026-12-28_AV-55-ESTS-2026_435480.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |

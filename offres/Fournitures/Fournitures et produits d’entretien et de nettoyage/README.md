@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 08:00 | 10/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage et didactique pour la formation au sein de l’ISTHT ESSAOUIRA relevant du ](2026-12-25_10-2026-BF-CFP_435275.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 25/12/2026 11:00 | 06/2026/DRANEF-DOE | [Prestation d’achat de détergents et produits de nettoyage au profit de la Direction Régionale de l'Agence Nationale des ](2026-12-25_06-2026-DRANEF-DOE_434891.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DAKHLA OUED EDDAHAB | DAKHLA |
 | 25/12/2026 12:00 | 27/2026 | [Achat de produits d'entretien ménager](2026-12-25_27-2026_434628.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
 | 25/12/2026 12:00 | 23/2026/CRRAK | [Achat des produits d’entretien](2026-12-25_23-2026-CRRAK_435077.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
@@ -21,10 +20,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (253)
+## Clôturés (254)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 08:00 | 10/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage et didactique pour la formation au sein de l’ISTHT ESSAOUIRA relevant du ](2026-12-25_10-2026-BF-CFP_435275.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
 | 24/12/2026 18:20 | 52/EXP-FBS/2026 | [Achat des produits d'hygiène et de désinfection au profit du siège de la direction provinciale de fquih ben salah.](2026-12-24_52-EXP-FBS-2026_435278.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 24/12/2026 16:15 | OFP/DRFM/CFSOCIAL/N08/2026 | [Fournitures et produits d’entretien et de nettoyage ; fourniture /matière d’œuvre destinés à la formation au profit du C](2026-12-24_OFP-DRFM-CFSOCIAL-N08-2026_434579.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 24/12/2026 16:00 | 51-2026 | [Achat de Produits de Désinfection](2026-12-24_51-2026_434911.md) | Commune TAGHJIJT | GUELMIM |
@@ -124,4 +124,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | BCHPAS/25/2026 | [ACHAT DE PRODUITS D'HYGIENE](2026-12-17_BCHPAS-25-2026_428360.md) | HOPITAL ARRAZI - SALE | SALE |
 | 17/12/2026 09:00 | 17/2026/DRANEF/GON | [Achat de produits de nettoyage pour le siège de la Direction Régionale de l’Agence Nationale des Eaux et Forets Guelmim ](2026-12-17_17-2026-DRANEF-GON_429922.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 17/12/2026 09:00 | 47/DRANEF.O/2026 | [Achat de détergents et produits de nettoyage pour les besoins de la DRANFE.O, Préfecture d’Oujda-Angad](2026-12-17_47-DRANEF-O-2026_429565.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE L'ORIENTAL | OUJDA-ANGAD |
-| 17/12/2026 09:00 | 18/2026 | [Achat de produit d hygiène au profit des internes des Etablissements scolaires relevant de la direction provinciale de k](2026-12-17_18-2026_428481.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |

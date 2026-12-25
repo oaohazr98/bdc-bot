@@ -2,13 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 15:00 | 10/2026 | [Vêtements de travail au profit du Personnel de l’Agence Urbaine d’Errachidia-Midelt](2026-12-25_10-2026_435376.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 26/12/2026 10:30 | 26/2026 | [ACHAT D’HABILLEMENT.](2026-12-26_26-2026_436014.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 28/12/2026 09:00 | 51/2026 | [Achat d'articles d'habillement, de linge et de tissus pour les différents services et formations sanitaires relevant de ](2026-12-28_51-2026_436620.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 09:30 | 13/2026 | [Achat des Habillements pour district sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_13-2026_436500.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 28/12/2026 10:00 | 43/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-28_43-2026-INRH-CRDAKHLA_436117.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
 | 28/12/2026 12:00 | 119/2026 | [Achat d’habillement pour le compte de la Direction régionale de l’ONSSA de Casablanca Settat](2026-12-28_119-2026_436028.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |

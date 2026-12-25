@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (108)
+## ⏳ En cours (110)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -80,6 +80,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:30 | 78/BC/2026 | [ACHAT DE MATÉRIEL DE BUREAU AU PROFIT DU SIÈGE DE LA DIRECTION PROVINCIALE D’AGADIR IDAOUTANANE RELEVANT DE L’ACADÉMIE R](2026-12-26_78-BC-2026_436450.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 26/12/2026 17:00 | 177FCT-FSAC/2026 | [Achat de mobilier de bureau pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatique,](2026-12-26_177FCT-FSAC-2026_436503.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 17:00 | 16/FLSHM/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-26_16-FLSHM-2026_436471.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 27/12/2026 12:00 | 216/2026 | [Achat de mobilier de bureau au profit de l'ENSA Safi (IND)](2026-12-27_216-2026_434656.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 08:30 | 107/2026/CRRATNG | [Acquisition de mobilier de bureau pour le CRRA de Tanger](2026-12-28_107-2026-CRRATNG_436021.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 52/2026 | [Acquisition de mobilier de bureau. au profit de la chambre d’artisanat région guelmim oued-noun](2026-12-28_52-2026_436099.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |
 | 28/12/2026 09:00 | 39/2026 | [Achat de banquettes pour salles d’attente au profit de l’Hôpital Régional Moulay Youssef relevant du District Sanitaire ](2026-12-28_39-2026_436031.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
@@ -105,6 +106,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 108/2026/ESTg/GSTTTA | [achat de mobilier de bureau pour district sanitaire de Tanger.](2026-12-28_108-2026-ESTg-GSTTTA_435777.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 207/IS/2026 | [Fourniture de tables pour le laboratoire Biobank.](2026-12-28_207-IS-2026_435764.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 28/12/2026 12:00 | 74/CCISRSK/2026 | [ACHAT DE Matériel De Bureau Pour la Chambre de Commerce, d’Industrie et de Services de la Région de Rabat-Salé-Kenitra (](2026-12-28_74-CCISRSK-2026_434926.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
+| 28/12/2026 12:00 | 17/INV/2026/AZ | [ACQUISITION DU MATERIEL D ENSEIGNEMENT AU PROFIT DES ETABLISSEMENTS SCOLAIRES.](2026-12-28_17-INV-2026-AZ_436635.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'AZILAL | AZILAL |
 | 28/12/2026 12:30 | 70/2026 | [Achat Fauteuil Visiteur.](2026-12-28_70-2026_436143.md) | Commune rurale de MANSOURA | CHEFCHAOUEN |
 | 28/12/2026 13:00 | 109/2026/ESTg/GSTTTA | [Achat de matériel de bureau pour district sanitaire de Tanger](2026-12-28_109-2026-ESTg-GSTTTA_435842.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 28/12/2026 14:30 | 80/FMPM/2026 | [Achat de Matériel de bureau au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-28_80-FMPM-2026_435668.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |

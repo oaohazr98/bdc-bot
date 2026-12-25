@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | 1/1/FNC/2027 | [Prestations de nettoyage des locaux de l'ESEF Aït Melloul (5 agents) pour une durée de12 mois (du 1er janvier 2027 au 31](2026-12-25_1-1-FNC-2027_435752.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 16:00 | 45/ADS-CRRSK/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de la Coordination Régionale de l’Agence de Déve](2026-12-25_45-ADS-CRRSK-2026_435578.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
 | 25/12/2026 16:00 | 44/ADS-CRRSK/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-25_44-ADS-CRRSK-2026_435568.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
+| 25/12/2026 16:00 | 0037-2026 | [Entretien des espaces verts du site des services provinciaux de Dakhla, au profit de la direction régionale de l’Office ](2026-12-25_0037-2026_435623.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 26/12/2026 10:00 | 06/2026 | [PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SP](2026-12-26_06-2026_435290.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
 | 26/12/2026 10:00 | 05/2026 | [PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES ](2026-12-26_05-2026_435287.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
 | 26/12/2026 12:00 | 35/2026/BKH | [Entretien courant des espaces verts, des jardins et des forêts au profit de la Commune Beni Kloug.](2026-12-26_35-2026-BKH_436104.md) | Commune rurale de BNI KHLOUG | SETTAT |
@@ -40,8 +41,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 102/2026/IMM | [PRESTATIONS DE NETTOYAGE A L’INSTITUT DES MINES DE MARRAKECH](2026-12-28_102-2026-IMM_435004.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 | 28/12/2026 11:00 | 101/2026/IMM | [PRESTATIONS DE L'ENTRETIEN DES ESPACES VERT DE L'ENSEMBLE DE L'INSTITUT DES MINES DE MARRAKECH](2026-12-28_101-2026-IMM_434975.md) | INSTITUT DES MINES DE MARRAKECH | MARRAKECH |
 | 28/12/2026 11:00 | 33/CRA-ADS/2026 | [Réalisation des prestations de nettoyage des locaux de la coordination régionale de l’ADS Région Souss Massa à Agadir.](2026-12-28_33-CRA-ADS-2026_436348.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION SOUSS MASSA | AGADIR IDA OU TANANE |
+| 28/12/2026 11:00 | 06/ADS-CRMS/2026 | [Réalisation des prestations de nettoyage et d'entretien et d'embellissement des espaces verts dans les locaux de La Coor](2026-12-28_06-ADS-CRMS-2026_436625.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH, SAFI |
+| 28/12/2026 11:30 | 07/ADS-CRMS/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l'Agence de Dévelop](2026-12-28_07-ADS-CRMS-2026_436632.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH, SAFI |
 | 28/12/2026 11:55 | 34/CRA-ADS/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la coordination régionale de l’ADS Région Souss ](2026-12-28_34-CRA-ADS-2026_436355.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION SOUSS MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | OFP/DAL/DAD/SL/N04/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-28_OFP-DAL-DAD-SL-N04-2026_436134.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
+| 28/12/2026 12:00 | 11/12/FNC/2026 | [Jardinage des Espaces Verts de l’ENSIASD Taroudant pour la période allant du 01/01/2027 jusqu’au 30/06/2027](2026-12-28_11-12-FNC-2026_436640.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 28/12/2026 12:00 | 10/12/FNC/2026 | [Nettoyage des locaux au profit de l’ENSIASD Taroudant du 01/01/2027 au 30/06/2027](2026-12-28_10-12-FNC-2026_436637.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 29/12/2026 12:00 | 12/CRICS/26 | [Prestation de jardinage et entretien des espaces verts du CRI Casablanca Settat y compris fourniture de plantes](2026-12-29_12-CRICS-26_435683.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
 | 29/12/2026 16:00 | 47/2026/OFPPT/DRBK | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-29_47-2026-OFPPT-DRBK_436516.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 12:30 | 066/2026 | [achat de trophées personnalisés au profit de la formation et accompagnement des jeunes dans la création du contenu de la](2026-12-26_066-2026_436185.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 19:00 | 83/2026/EST/DST | [Achat de badges pour le personnel des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-26_83-2026-EST-DST_436576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 09:00 | consultation09/2026 | [Achat de portraits de SA MAJESTE au profit des facultés d'Errachidia](2026-12-28_consultation09-2026_436102.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 09:05 | 52/2026 | [Achat des badges avec collier pour les fonctionnaires de la santé](2026-12-28_52-2026_436622.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 10:00 | 80/ONSSA/DRFM/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI et de drapeaux nationaux au profit de la Direction Régiona](2026-12-28_80-ONSSA-DRFM-2026_436210.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 28/12/2026 10:00 | 01/PG/2026 | [Achat de drapeaux et de portraits de Sa Majesté le Roi Mohammed VI au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_01-PG-2026_436586.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 12:00 | consultation10/2026 | [Achat de drapeaux au profit des facultés d'Errachidia](2026-12-28_consultation10-2026_436262.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (78)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -75,12 +75,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 68/11/FNC/2026 | [Achat de fourniture de bureau en faveur d’équipe de recherche ERGNC](2026-12-28_68-11-FNC-2026_436175.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 26/2026 | [Achat de fourniture de bureau au profit de la FEG d’El Jadida au titre de l’année 2026.](2026-12-28_26-2026_436142.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 10:00 | 35/12/PUCD/2026 | [Achat de fourniture de bureau au profit de la Faculté des Sciences d’El Jadida dans le cadre du projet MarCNoWA GMES AFR](2026-12-28_35-12-PUCD-2026_436553.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:00 | 63/2026 | [AQUISITION DES RAMES DE PAPIERS POUR LES SERVICES RELEVANT DE LA DIRECTION PROVINCIALES DE BERRECHID.](2026-12-28_63-2026_436629.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 28/12/2026 10:30 | 14/2026/AUESS | [Achat de fournitures de bureau.](2026-12-28_14-2026-AUESS_433860.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 28/12/2026 11:00 | 31/LYBT/2026 | [Objet : Achat de fournitures de bureau](2026-12-28_31-LYBT-2026_436561.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
 | 28/12/2026 11:00 | BCINOGST/27/2026 | [Achat de fourniture de bureau et imprimée.](2026-12-28_BCINOGST-27-2026_436386.md) | GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH | RABAT |
 | 28/12/2026 11:00 | 47/FMD/2026 | [Achat de fourniture de bureau au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-28_47-FMD-2026_436096.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 28/12/2026 11:00 | 122/PUCA/2026 | [Achat de fourniture de bureau en faveur de la Présidence de l’Université Cadi Ayyad de Marrakech.](2026-12-28_122-PUCA-2026_434376.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
 | 28/12/2026 11:30 | 28/12/PUCD/2026 | [Achat de fourniture de bureau au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida](2026-12-28_28-12-PUCD-2026_435958.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 12:00 | 26/2026/CRRAK | [Achat de fourniture de bureau](2026-12-28_26-2026-CRRAK_436208.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
+| 28/12/2026 12:00 | 09/12/FNC/2026 | [Achat de fourniture de bureau au profit de l’ENSIASD Taroudant](2026-12-28_09-12-FNC-2026_436621.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 13:00 | 19/2026 | [Fournitures de bureau au profit de la commune de Souk l’Qolla](2026-12-28_19-2026_436144.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
 | 28/12/2026 13:30 | 72/2026 | [Achat de boîtes à suggestions et à réclamations destinées aux différents centres de santé relevant de la délégation prov](2026-12-28_72-2026_436492.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |

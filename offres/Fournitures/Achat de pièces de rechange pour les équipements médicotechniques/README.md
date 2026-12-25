@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 11:00 | 106/2026 | [Achat de pièces de rechange pour les fluides médicaux au profit du Centre Hospitalo-Universitaire Mohammed VI d’Oujda](2026-12-25_106-2026_435227.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 27/12/2026 10:00 | 52/2026 | [Achat De Piece De Rechange De Respirateur De Réanimation.](2026-12-27_52-2026_436614.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 
 ## Clôturés (20)
 
