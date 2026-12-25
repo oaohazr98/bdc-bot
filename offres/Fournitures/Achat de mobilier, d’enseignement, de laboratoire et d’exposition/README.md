@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 50/26 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-25_50-26_434881.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
-| 25/12/2026 12:00 | 01-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées aux Etab](2026-12-25_01-26-BI-MB_435417.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 26/12/2026 12:00 | 16/INV/2026/AZ | [Acquisition du Mobilier de Bureau au profit du siège de la Direction Provinciale et des Etablissements scolaires relevan](2026-12-26_16-INV-2026-AZ_436018.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'AZILAL | AZILAL |
 | 26/12/2026 16:20 | 32/FNC/2026 | [Achat de matériel scientifique](2026-12-26_32-FNC-2026_436461.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 26/12/2026 18:00 | 82/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-26_82-2026_436214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
@@ -18,10 +16,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | C107-2026 | [Ensemble de mobilier pour salon d’attente et espace d’accueil+meuble de rangement en L](2026-12-29_C107-2026_435416.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 
-## Clôturés (40)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | 01-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées aux Etab](2026-12-25_01-26-BI-MB_435417.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 25/12/2026 09:00 | 50/26 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-25_50-26_434881.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
 | 24/12/2026 17:00 | 9/12/HB/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT AU PROFIT DE L’ÉCOLE NATIONALE DE COMMERCE ET DE GESTION EL JADIDA.](2026-12-24_9-12-HB-2026_435074.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
 | 24/12/2026 14:00 | 139/2026/FPL | [Acquisition, installation et mise en service de solutions smart classroom interactives destinées aux salles d’enseigneme](2026-12-24_139-2026-FPL_434930.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 24/12/2026 12:30 | 45/DP/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la DP de Rabat](2026-12-24_45-DP-2026_434820.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |

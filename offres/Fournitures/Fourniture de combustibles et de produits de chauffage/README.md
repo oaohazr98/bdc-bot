@@ -2,22 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 11:00 | CFPKhenifra-35/2026 | [Recharge de bouteilles de gaz propane de 34 kg pour l’internat de l’ISTA 2 KHENIFRA du Complexe de Formation Professionn](2026-12-25_CFPKhenifra-35-2026_433923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
-| 25/12/2026 12:00 | 22/2026 | [FRAIS DE CHAUFFAGE ET PRODUIT DE CHAUFFAGE](2026-12-25_22-2026_434976.md) | Commune de AIT BEN YACOUB | MIDELT |
 | 25/12/2026 23:00 | 08/2026/CFPSafi | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_08-2026-CFPSafi_435551.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 25/12/2026 23:00 | 09/2026/CFPSAFI | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_09-2026-CFPSAFI_435936.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 16:00 | 79/2026 | [l’Achat de Combustible (Gasoil) pour les groupes électrogènes au profit des établissements sanitaires relevant du Distri](2026-12-26_79-2026_436284.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 26/12/2026 20:00 | 79/2026 | [Achat de carburant pour les hôpitaux relevant du Centre hospitalier régional Errachidia](2026-12-26_79-2026_436598.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/03/2026 | [Achat de la matière d’œuvre et petits outillage pour la filière de Construction métallique des établissements du complex](2026-12-27_OFPPT-DRBK-CFPSSFBS-03-2026_436289.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
 
-## Clôturés (41)
+## Clôturés (43)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | 22/2026 | [FRAIS DE CHAUFFAGE ET PRODUIT DE CHAUFFAGE](2026-12-25_22-2026_434976.md) | Commune de AIT BEN YACOUB | MIDELT |
+| 25/12/2026 11:00 | CFPKhenifra-35/2026 | [Recharge de bouteilles de gaz propane de 34 kg pour l’internat de l’ISTA 2 KHENIFRA du Complexe de Formation Professionn](2026-12-25_CFPKhenifra-35-2026_433923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 | 24/12/2026 15:00 | 53/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE» AU PROFIT DE L'INTERNAT L'ISMTRL TAOURIRT](2026-12-24_53-2026_435089.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 24/12/2026 12:00 | 58/2026 | [Achat de fourniture de combustibles pour Internat IFMSAS Oujda.](2026-12-24_58-2026_434450.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | AA62/2026 | [Achat de bois de chauffage](2026-12-24_AA62-2026_434689.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | IFRANE |

@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 13:00 | 109/FSTM/2026 | [Achat de produits d’impression pour la FSTM](2026-12-25_109-FSTM-2026_435323.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 25/12/2026 13:30 | 140/2026 | [Achat de ruban pour les imprimantes à carte et l’archive de la scolarité de la faculté des Sciences Juridiques Economiqu](2026-12-25_140-2026_435384.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 25/12/2026 14:30 | ACH26-0044 | [Consultation de référencement pour impression carnet de verbalisation.](2026-12-25_ACH26-0044_435588.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 25/12/2026 15:30 | 53/2026 | [Achat de toners](2026-12-25_53-2026_435763.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 25/12/2026 16:00 | 65/2026 | [Achat de toners destinés au centre provincial d’examens, aux services administratifs à la formation continue, aux écoles](2026-12-25_65-2026_435574.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |
@@ -17,11 +15,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 99/2026 | [Acquisition de consommables pour imprimantes de cartes HITI CS-200E et ZEBRA ZC300 au profit de la Faculté des Sciences ](2026-12-28_99-2026_436261.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 28/12/2026 10:00 | 74-EXP-2026 | [ACHAT DE FOURNITURES DE REPROGRAPHIE DESTINEES AUX SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE NADOR](2026-12-28_74-EXP-2026_435448.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE NADOR | NADOR |
 | 28/12/2026 10:30 | 83/ONSSA/DRFM/2026 | [Achat de produits d'impression pour le compte de la Direction Régional de l’ONSSA Fès – Meknès](2026-12-28_83-ONSSA-DRFM-2026_436275.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
+| 28/12/2026 10:45 | 47/12/FNC/2026 | [Acquisition de produit d’Impression au profit de la Faculté des Sciences d’El Jadida.](2026-12-28_47-12-FNC-2026_436682.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 12:00 | 01-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d'œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-MO-IMPRESSION-CMC_436696.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 
-## Clôturés (74)
+## Clôturés (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:30 | 140/2026 | [Achat de ruban pour les imprimantes à carte et l’archive de la scolarité de la faculté des Sciences Juridiques Economiqu](2026-12-25_140-2026_435384.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 25/12/2026 13:00 | 109/FSTM/2026 | [Achat de produits d’impression pour la FSTM](2026-12-25_109-FSTM-2026_435323.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 24/12/2026 17:30 | 50/EXP-FBS/2026 | [Achat des toners pour le siege de la direction provinciale et les etablissements scolaires relevant de la direction prov](2026-12-24_50-EXP-FBS-2026_435256.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 24/12/2026 16:00 | 30/BI/2026/MRK | [Achat de fournitures de bureau et produits d’impression du CRRA de Marrakech.](2026-12-24_30-BI-2026-MRK_435067.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 24/12/2026 13:00 | 2/FSJPTe/2026 | [Achat d'encre et de Master](2026-12-24_2-FSJPTe-2026_434776.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |

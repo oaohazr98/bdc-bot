@@ -2,23 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (59)
+## ⏳ En cours (53)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 10:00 | 26/2026/AUST | [Entretien et maintenance annuelle des climatiseurs de l’Agence Urbaine de Skhirate-Témara.](2026-12-25_26-2026-AUST_433412.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
-| 25/12/2026 10:00 | 77/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-25_77-2026-TDL_434913.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 25/12/2026 10:00 | HER/36/2026 | [REPARATION INJECTEUR AUTOMATIQUE MARQUE : MEDRAD STELLANT SN: 87024083](2026-12-25_HER-36-2026_434822.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 10:30 | HER/43/2026 | [REPARATION DE THERMOSODEUSE](2026-12-25_HER-43-2026_434898.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 11:00 | 64/2026 | [Entretien et remise en état des quatre (4) serres existantes de la ferme pédagogique de la Cité des Métiers et des Compé](2026-12-25_64-2026_435272.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 12:00 | 25/2026/CAGOR | [l’entretien et la réparation du matériel technique et électronique de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_25-2026-CAGOR_435123.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
-| 25/12/2026 12:00 | 10/12/FNC/2026 | [Entretien et réparation des photocopieurs au profit de la FEGG.](2026-12-25_10-12-FNC-2026_435343.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
-| 25/12/2026 12:05 | 41/2026 | [Réparation Et Entretien Des Climatiseurs pour la Direction Provinciale de Benslimane.](2026-12-25_41-2026_435352.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
-| 25/12/2026 13:00 | 110/FSTM/2026 | [Entretien et réparation des photocopieuses (Pièces et Main-d'œuvre) pour la FSTM](2026-12-25_110-FSTM-2026_435325.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 25/12/2026 13:30 | 67/2026 | [Entretien et réparation de trois (03) chaudières, de leurs ballons de stockage d’eau chaude sanitaire (ECS) et des circu](2026-12-25_67-2026_435442.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 13:30 | 08/2026/CFPTC | [Entretien et réparation des immeubles (éclairage, serrurerie, robinetterie et peinture) de l’établissement de formation ](2026-12-25_08-2026-CFPTC_435567.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 14:00 | 68/2026 | [Entretien et réparation des équipements technico-pédagogiques de la Cité des Métiers et des Compétences (CMC) Tanger – p](2026-12-25_68-2026_435533.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 14:00 | 04/2026-ANAPEC-TTA | [Prestation de service d’entretien et maintenance d’«Ascenseur» de l’Agence Régionale de l’ANAPEC Tanger-Tétouan-Al Hocei](2026-12-25_04-2026-ANAPEC-TTA_435160.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
 | 25/12/2026 14:45 | 35/2026 | [Entretien et réparation d'une chambre froide installée au niveau de la pharmacie hospitalière de l'hôpital, relevant du ](2026-12-25_35-2026_435742.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
@@ -37,9 +24,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 26/12/2026 16:00 | 68/26 | [Entretient et réparation du matériels et mobilier](2026-12-26_68-26_436361.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
+| 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 27/12/2026 13:00 | 84/2026/EST/DST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-27_84-2026-EST-DST_436587.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 27/12/2026 13:00 | 19/2026 | [Entretien et réparations des installations techniques, électriques, électroniques, sanitaires et divers dans le siège de](2026-12-27_19-2026_436528.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE, TINGHIR, ZAGORA |
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/02/2026 | [Entretien et réparation du matériel et outillage des établissements du complexe de la formation professionnelle Souk Seb](2026-12-27_OFPPT-DRBK-CFPSSFBS-02-2026_436253.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
+| 28/12/2026 08:30 | 34/EXP/Z/2026 | [Entretien et réparation du matériel du bureau pour le compte de la Direction Provinciale de l’AREF-F.M à TAZA](2026-12-28_34-EXP-Z-2026_436444.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 28/12/2026 09:00 | 40/2026 | [Entretien et réparation d'un autoclave de paillasse installé à l'unité bucco-dentaire de le centre de santé CITE DJEMAA ](2026-12-28_40-2026_436381.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 28/12/2026 09:00 | 39/2026 | [Entretien et réparation d'un echographe avec deux sondes installé au centre de santé SBATA relevant du district sanitair](2026-12-28_39-2026_436377.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 28/12/2026 09:00 | 38/2026 | [Entretien et réparation d'un reprographe à sections installé au service d'imagerie médicale de l'hôpital Ben m'sick rele](2026-12-28_38-2026_436372.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
@@ -53,6 +42,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 36/2026 | [Entretien et réparation du matériel et outillage du Complexe de Formation de Berkane – Fourniture, installation et mise ](2026-12-28_36-2026_436115.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 28/12/2026 10:00 | 21/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima .](2026-12-28_21-2026-CFPALHOCEIMA_436081.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 10:00 | 121/PUCA/2026 | [Diagnostic, réparation et rétablissement des performances analytiques du système UHPLC-MS/MS Thermo Scientific de la Cit](2026-12-28_121-PUCA-2026_434369.md) | PRESIDENT DE L'UNIVERSITE CADI AYYAD | MARRAKECH |
+| 28/12/2026 10:00 | 37/2026 | [Entretien et réparation du matériel et outillages du Complexe de Formation de Berkane – Fourniture, installation et mise](2026-12-28_37-2026_436831.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERKANE | BERKANE |
 | 28/12/2026 10:30 | HER/37/2026 | [REPARATION DE CUVE](2026-12-28_HER-37-2026_434905.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | HER/42/2026 | [REPARATION DE GENERATEUR D'HEMODIALYSE](2026-12-28_HER-42-2026_434979.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | 55/2026/81700 | [Réparation table de radiologie horizontale marque CONTROL X avec changement des pièces défectueuses](2026-12-28_55-2026-81700_436173.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
@@ -63,13 +53,30 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 25/2026/CRRAK | [Entretien et réparation des climatiseurs installés au niveau des unités relevant du CRRA de Kenitra.](2026-12-28_25-2026-CRRAK_436199.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 129/2026/CHM6M | [Entretien et réparation des chaise et table des réfectoire des services pour les besoins de l'hôpital Ibn Nafis relevant](2026-12-28_129-2026-CHM6M_435968.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | 110/2026/ESTg/GSTTTA | [Réparation des deux moteurs de chirurgie orthopédique marque Aesculap modèle Acculan 3 TI-GA672 et un MOTEUR de NEUROCHI](2026-12-28_110-2026-ESTg-GSTTTA_435687.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 28/12/2026 15:00 | OFPPT/DRBK/CFPGA/13/2026 | [Entretien et réparation du matériel et outillage au profit de l’ISTA OUAOUIZERTH relevant du complexe de formation profe](2026-12-28_OFPPT-DRBK-CFPGA-13-2026_436710.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 28/12/2026 16:00 | FSJESM/BF36/2026 | [Travaux de réhabilitation et de remise en état des fauteuils de la salle de conférences de la Faculté des Sciences Jurid](2026-12-28_FSJESM-BF36-2026_436616.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 12:00 | HER/47/2026 | [REPARATION DES RESPIRATEURS DE REANIMATION](2026-12-29_HER-47-2026_435678.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 29/12/2026 12:00 | 84/FLB/2026 | [Réparation et maintenance de matériel technique Visite des lieux obligatoire : Lundi 28 décembre 2026 de 10h00 à 12h00](2026-12-29_84-FLB-2026_436743.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (202)
+## Clôturés (215)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:30 | 67/2026 | [Entretien et réparation de trois (03) chaudières, de leurs ballons de stockage d’eau chaude sanitaire (ECS) et des circu](2026-12-25_67-2026_435442.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 25/12/2026 13:30 | 08/2026/CFPTC | [Entretien et réparation des immeubles (éclairage, serrurerie, robinetterie et peinture) de l’établissement de formation ](2026-12-25_08-2026-CFPTC_435567.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 25/12/2026 13:00 | 110/FSTM/2026 | [Entretien et réparation des photocopieuses (Pièces et Main-d'œuvre) pour la FSTM](2026-12-25_110-FSTM-2026_435325.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 25/12/2026 12:05 | 41/2026 | [Réparation Et Entretien Des Climatiseurs pour la Direction Provinciale de Benslimane.](2026-12-25_41-2026_435352.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
+| 25/12/2026 12:00 | 25/2026/CAGOR | [l’entretien et la réparation du matériel technique et électronique de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_25-2026-CAGOR_435123.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 25/12/2026 12:00 | 10/12/FNC/2026 | [Entretien et réparation des photocopieurs au profit de la FEGG.](2026-12-25_10-12-FNC-2026_435343.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
+| 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 11:00 | 64/2026 | [Entretien et remise en état des quatre (4) serres existantes de la ferme pédagogique de la Cité des Métiers et des Compé](2026-12-25_64-2026_435272.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 10:30 | HER/43/2026 | [REPARATION DE THERMOSODEUSE](2026-12-25_HER-43-2026_434898.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 10:00 | 26/2026/AUST | [Entretien et maintenance annuelle des climatiseurs de l’Agence Urbaine de Skhirate-Témara.](2026-12-25_26-2026-AUST_433412.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
+| 25/12/2026 10:00 | 77/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-25_77-2026-TDL_434913.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 25/12/2026 10:00 | HER/36/2026 | [REPARATION INJECTEUR AUTOMATIQUE MARQUE : MEDRAD STELLANT SN: 87024083](2026-12-25_HER-36-2026_434822.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 08:00 | 63/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU POSTE TRANSFORMATEUR DE LA PRISON LOCALE DE TIFLET 02](2026-12-25_63-PLT02-2026_434740.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
 | 24/12/2026 16:30 | OFP/DRFM/CFSOCIAL/N09/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques; prestation destinée à la for](2026-12-24_OFP-DRFM-CFSOCIAL-N09-2026_434581.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 24/12/2026 15:30 | 113/2026/81000 | [Acquisition de prestations d’impression de revêtements muraux décoratifs (papier peint).](2026-12-24_113-2026-81000_435043.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
@@ -157,16 +164,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:30 | 22/2026/AUS | [Entretien et Rétablissement du Standard Téléphonique, appartenant à l’Agence Urbaine de Settat, de marque Alcatel](2026-12-18_22-2026-AUS_431758.md) | AGENCE URBAINE DE SETTAT | SETTAT |
 | 18/12/2026 14:00 | 121/2026 | [Entretien et réparation des biens immobiliers pour le Hall du RDC, bureau et local de la facturation](2026-12-18_121-2026_431917.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 18/12/2026 13:00 | 41/BC/2026 | [ENTRETIEN ET REPARATION DU MATERIEL, RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI ET DE L’AREF DE CASABLANCA-S](2026-12-18_41-BC-2026_431820.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
-| 18/12/2026 12:15 | 61/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-18_61-BC-2026_431316.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
-| 18/12/2026 12:00 | 71/2026/AUTTT | [Entretien et réparation du matériel de bureau de l’Agence Urbaine de Taroudannt-Tiznit-Tata .(Avec constitution de la ca](2026-12-18_71-2026-AUTTT_431537.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
-| 18/12/2026 12:00 | 113/2026 | [Entretien et maintenance des chauffes -eau à la Cité Universitaire d’Agadir](2026-12-18_113-2026_431761.md) | CITE UNIVERSITAIRE D'AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 12:00 | 18/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima](2026-12-18_18-2026-CFPALHOCEIMA_431749.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
-| 18/12/2026 12:00 | 23/12/FOC/2026 | [Entretien et réparation de mobilier de bureau, de l'enseignement et de laboratoire](2026-12-18_23-12-FOC-2026_431643.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 18/12/2026 12:00 | BCHMS-48-2026 | [Réparation et mise en état de 5 couveuses néonatales](2026-12-18_BCHMS-48-2026_431621.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
-| 18/12/2026 11:00 | 61/2026/DRHSOHH | [Prestations d'entretien courant, de remise en état de menuiserie et de petite maintenance des locaux des agences relevan](2026-12-18_61-2026-DRHSOHH_426796.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
-| 18/12/2026 11:00 | 28/EXP-GF/2026 | [Entretien et réparation du mobilier de bureau du siège de la direction provinciale de Guercif -AREF de l’oriental.](2026-12-18_28-EXP-GF-2026_431335.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |
-| 18/12/2026 10:00 | 53/2026/EXP | [ENTRETIEN ET MAINTENANCE PREVENTIVE DES DISPOSITIFS DE VIDEOPROJECTEURS AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT ](2026-12-18_53-2026-EXP_431124.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG | ASSA-ZAG |
-| 18/12/2026 10:00 | 009/2026CFPALFIDA | [Entretien et réparation de la machine MASSICOT PERFECTA 92 du CFP AL FIDA](2026-12-18_009-2026CFPALFIDA_431481.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EL FIDA | MAROC, CASABLANCA |
-| 17/12/2026 21:00 | 28/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-17_28-2026_431538.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |
-| 17/12/2026 18:00 | 23/2026/ABHDON | [Prestation d’entretien, de diagnostic et de remise en service de l’ascenseur SCHINDLER (535 kg / 7 personnes) installé a](2026-12-17_23-2026-ABHDON_431502.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM |
-| 17/12/2026 18:00 | 27/2026 | [Entretien et réparation du mobilier et du matériel](2026-12-17_27-2026_431470.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch | DRIOUCH |

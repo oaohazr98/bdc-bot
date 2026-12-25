@@ -2,12 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 16:00 | 80/2026/TDL | [TRAVAUX DE DEPLACEMENT ET AUGMENTATION DE PUISSANCE D'UN H61 EXISTANT AUX DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA ](2026-12-25_80-2026-TDL_435096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 25/12/2026 16:00 | 49/2026 | [Fourniture et pose des cellules électrique bloc étanche ainsi que l'entretien et la réparation du poste de transformatio](2026-12-25_49-2026_435796.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
+| 28/12/2026 10:00 | 11/2026/INV/BM | [Branchement 4F du lycée Moulay Smail au centre Kasbat Tadla province de Beni Mellal](2026-12-28_11-2026-INV-BM_436681.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
 
 ## Clôturés (21)
 

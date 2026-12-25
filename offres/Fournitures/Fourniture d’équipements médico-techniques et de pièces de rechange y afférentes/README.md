@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
-| 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 25/12/2026 15:15 | 07/12/FNC/2026 | [Achat de matériel médical au profit de l’ENSIASD de Taroudant](2026-12-25_07-12-FNC-2026_435761.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 25/12/2026 20:00 | 33/2026 | [Fourniture, installation et mise en service d’un reprographe médical à 3 tiroirs pour le scanner afférent au service de ](2026-12-25_33-2026_435983.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 26/12/2026 09:00 | 78/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-26_78-2026_435891.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
@@ -15,13 +13,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 18:40 | 140/CHPZ/2026 | [ACHAT DE PAPIER THERMIQUE POUR ÉLECTROCARDIOGRAPHE (ECG) POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_140-CHPZ-2026_436570.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 27/12/2026 10:00 | 53/2026 | [Achat Manodétendeur pour bouteille d'oxygène adaptable au respirateur de réanimation 1er choix.](2026-12-27_53-2026_436619.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 27/12/2026 12:00 | 27/DSHH/2026/GST-CS | [ACQUISITION DE MATERIEL MEDICOTECHNIQUE POUR LES ESSP RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-27_27-DSHH-2026-GST-CS_436564.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 28/12/2026 09:00 | BCDSR/24/2026 | [Achat d'équipement médico technique pour le CRRAO.](2026-12-28_BCDSR-24-2026_436735.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 28/12/2026 15:00 | 102/2026 | [Acquisition d’un autoclave vertical de laboratoire au profit de la Polyclinique CNSS Oujda](2026-12-28_102-2026_436481.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 29/12/2026 09:00 | 158/2026/PSS/MOHAMMEDIA | [Travaux d’installation réseau fluides médicaux – fourniture et pose au profit de la polyclinique CNSS Mohammedia](2026-12-29_158-2026-PSS-MOHAMMEDIA_436791.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (90)
+## Clôturés (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 25/12/2026 10:00 | 102/2026 | [Acquisition et installation d’une centrifugeuse pour microplaques au profit de l’antenne de transfusion relevant du Cent](2026-12-25_102-2026_433492.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 24/12/2026 16:30 | 34/2026 | [Achat de thermomètre pour mesurer la température pour réfrigérateur de la pharmacie relevant du District Sanitaire Casa-](2026-12-24_34-2026_435213.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 24/12/2026 16:30 | 32/2026 | [Achat de paravent médical relevant du District Sanitaire Casa-Anfa.](2026-12-24_32-2026_435140.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 24/12/2026 16:00 | 256/2026 | [Achat d'un automate d’immunologiquement Multi-paramétriquement pour l'hôpital Mohamed v de chefchaouen](2026-12-24_256-2026_435157.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |

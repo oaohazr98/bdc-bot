@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 81/2026/INRA | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations de l’administ](2026-12-25_81-2026-INRA_434647.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
-| 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
-| 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |
 | 25/12/2026 14:00 | 20/2026/CRRAAGD | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_20-2026-CRRAAGD_434965.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, LAAYOUNE |
 | 25/12/2026 15:00 | 11/2026 | [Assistance Comptable et Fiscale au titre de l’exercice 2027 au profit de l’Agence Urbaine d’Errachidia-Midelt ;](2026-12-25_11-2026_435393.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 26/12/2026 16:00 | 68/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-26_68-2026_436211.md) | CITE UNIVERSITAIRE TAZA | TAZA |
@@ -16,11 +13,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:00 | 76/2026 | [Assistance technique (Maçon professionnel de carrelage pour pose de carrelage au sol, mural et toi d'une bâche à eau à l](2026-12-27_76-2026_436288.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 09:30 | 34/2026 | [Réalisation des prestations d’assistance et de conseil juridique et comptable de l’Agence Urbaine de Taza-Taounate au ti](2026-12-28_34-2026_435998.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 10:00 | 15/2026/ANDA | [Assistance comptable et fiscale de l’ANDA pour l'arrêté des comptes annuels au titre de l’exercice 2026](2026-12-28_15-2026-ANDA_435154.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
+| 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
+| 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
 
-## Clôturés (61)
+## Clôturés (64)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |
+| 25/12/2026 11:00 | 11/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-25_11-2026-AUESS_433839.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
+| 25/12/2026 09:00 | 81/2026/INRA | [l’inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations de l’administ](2026-12-25_81-2026-INRA_434647.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 24/12/2026 16:30 | 08/ENA/2026 | [L'assistance comptable, fiscale et juridique de l'Ecole Nationale de l'Administration au titre de l'exercice 2027](2026-12-24_08-ENA-2026_434415.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
 | 24/12/2026 16:00 | 37/2026/ANRUR | [Prestations d’assistance et de conseil technique dans le domaine de l’ingénierie sociale pour l’accompagnement, la média](2026-12-24_37-2026-ANRUR_434757.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
 | 24/12/2026 14:00 | 57/2026/CRRAE | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du CRRA d’Errac](2026-12-24_57-2026-CRRAE_433924.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA, ZAGORA |

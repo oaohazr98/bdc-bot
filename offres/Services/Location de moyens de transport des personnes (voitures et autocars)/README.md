@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 14:00 | 19/2026 | [Location de 05 véhicules automobile Dacia Logan ou équivalent, pour les besoins de déplacements professionnels du person](2026-12-25_19-2026_435621.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 25/12/2026 17:00 | 18/2026 | [Location sans chauffeur d'un SUV hybride de cinq places, avec carte carburant, pour les déplacements professionnels de l](2026-12-25_18-2026_435306.md) | SOCIETE DE DEVELOPPEMENT LOCAL MARRAKECH MOUSSAFIR | MARRAKECH |
+| 28/12/2026 09:00 | 383FSTM/2026 | [Location de matériel de transport](2026-12-28_383FSTM-2026_436797.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 28/12/2026 12:00 | 16/2026 | [Relatif à la location d’une voiture](2026-12-28_16-2026_436456.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 28/12/2026 14:00 | 79/CF/2026 | [location de matériel de transport pour le compte de la Faculté des Sciences de l'Éducation.](2026-12-28_79-CF-2026_436235.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |

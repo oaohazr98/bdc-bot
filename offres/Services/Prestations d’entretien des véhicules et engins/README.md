@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 15:00 | 54/2026/DRDOE | [Entretien des véhicules de la Direction Régionale CNSS Dakhla Oued Eddahab et agences rattachées.](2026-12-25_54-2026-DRDOE_435673.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | DAKHLA |
+| 25/12/2026 16:30 | 48/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-25_48-2026_435822.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
+
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 12:00 | 42/2026 | [Entretien Et Réparation Du Parc automobile De La Direction Régionale CNSS Souss Massa et entités rattachées. Consistance](2026-12-25_42-2026_435430.md) | CNSS DIRECTION REGIONALE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 25/12/2026 12:00 | 48/2026/CAM | [Grosses réparations et entretien d’un camion-nacelle immatriculé J 177302 relevant du parc automobile de la Commune d'Aï](2026-12-25_48-2026-CAM_435357.md) | Commune urbaine de AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 25/12/2026 15:00 | 54/2026/DRDOE | [Entretien des véhicules de la Direction Régionale CNSS Dakhla Oued Eddahab et agences rattachées.](2026-12-25_54-2026-DRDOE_435673.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | DAKHLA |
-| 25/12/2026 16:30 | 48/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-25_48-2026_435822.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
-
-## Clôturés (29)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 16:30 | 18/IDA/2026 | [ENTRETIEN ET REPARATION POUR LES VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE IDAOUGMAD PROVINCE TA](2026-12-24_18-IDA-2026_435202.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
 | 24/12/2026 12:30 | 59/2026 | [RÉPARATION D’UNE AMBULANCE RELEVANT DU PARC AUTOMOBILE DE LA COMMUNE EL GANZRA.](2026-12-24_59-2026_434616.md) | Commune rurale de EL GANZRA | KHEMISSET |
 | 24/12/2026 09:00 | 28/2026INC | [Prestation d’entretien et réparation de matériel de transport de l’Institut National du Cheval Prince Héritier Moulay El](2026-12-24_28-2026INC_434461.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL INSTITUT NATIONAL DU CHEVAL PRINCE HERITIER MOULAY ELHASSAN DAR SALAM RABAT | RABAT |

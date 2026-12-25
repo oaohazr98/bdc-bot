@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 28/2026 | [Acquisition de caméras de vidéosurveillance au profit de la Direction Régionale et des Directions Provinciales de l’Entr](2026-12-25_28-2026_434347.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
-| 25/12/2026 09:00 | 07/ENA/2026 | [Acquisition de matériel audiovisuel pour le compte de l’École Nationale de l’Administration](2026-12-25_07-ENA-2026_425201.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
-| 25/12/2026 12:00 | 117/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-25_117-2026_434883.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-| 25/12/2026 12:00 | 26/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-25_26-ENCGM-2026_435309.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
-| 25/12/2026 12:00 | 92/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-25_92-I2S-2026_435506.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 25/12/2026 12:00 | 81/2026 | [Acquisition de matériel audiovisuel pour les amphithéâtres de l'ENSA KHouribga.](2026-12-25_81-2026_435422.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
-| 25/12/2026 12:30 | 80/2026 | [Acquisition de matériel audiovisuel pour le laboratoire LaSTI (ressources issues des primes de publications scientifique](2026-12-25_80-2026_435243.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
-| 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 25/12/2026 13:00 | 28-INV-2026. | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-25_28-INV-2026_435577.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 25/12/2026 14:00 | 65/26 | [ACHAT DE MATÉRIEL AUDIOVISUELLE](2026-12-25_65-26_435587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 14:30 | 81/FMPM/2026 | [Achat de Matériel Audiovisuel au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-25_81-FMPM-2026_435727.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 15:00 | 022/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces.](2026-12-25_022-2026_435739.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
@@ -28,17 +19,29 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 28/12/2026 10:00 | 81/2026/TDL | [Achat de Matériel audiovisuel.](2026-12-28_81-2026-TDL_435403.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 171/2026/FSJES/UMI | [ACHAT DES Vidéoprojecteurs](2026-12-28_171-2026-FSJES-UMI_436263.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
+| 28/12/2026 10:00 | 137/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-28_137-FSJESO-2026_436665.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
+| 28/12/2026 10:00 | 122/FSSM/2026 | [Achat d’écrans d’affichage totem pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-28_122-FSSM-2026_436624.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 28/12/2026 10:30 | 49/2026/FLDM | [Achat d'accessoire et matériel artistiques au profit des étudiants de la Faculté des Lettres et des Sciences Humaines Dh](2026-12-28_49-2026-FLDM_436454.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
 | 28/12/2026 11:00 | 22/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-28_22-2026-CFPALHOCEIMA_436226.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 11:00 | 22/2026 | [achat de matériel audiovisuel,sonore et de mise en lumière](2026-12-28_22-2026_435596.md) | Commune rurale de TAFERSIT | DRIOUCH |
+| 28/12/2026 11:00 | 40/2026/AKKA | [Acquisition des caméras de surveillance.](2026-12-28_40-2026-AKKA_436851.md) | Commune urbaine de AKKA | TATA |
 | 28/12/2026 12:30 | 108/12/FNC/2026 | [Achat de matériel audio-visuel](2026-12-28_108-12-FNC-2026_436543.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 12:00 | CONS65/2026 | [Acquisition d’un équipement photographique et audiovisuel destiné à la couverture des événements, réunions, conseils et ](2026-12-29_CONS65-2026_435169.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 29/12/2026 12:00 | AA023/2026/DRHMAS | [Acquisition de téléviseurs pour système d’affichage dynamique des agences rattachées à la Direction Régionale Hay Mohamm](2026-12-29_AA023-2026-DRHMAS_436495.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
 
-## Clôturés (192)
+## Clôturés (201)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:00 | 104/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger](2026-12-25_104-2026-ESTg-GSTTTA_432646.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 25/12/2026 13:00 | 28-INV-2026. | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-25_28-INV-2026_435577.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
+| 25/12/2026 12:30 | 80/2026 | [Acquisition de matériel audiovisuel pour le laboratoire LaSTI (ressources issues des primes de publications scientifique](2026-12-25_80-2026_435243.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 25/12/2026 12:00 | 117/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-25_117-2026_434883.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 25/12/2026 12:00 | 26/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-25_26-ENCGM-2026_435309.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 25/12/2026 12:00 | 92/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-25_92-I2S-2026_435506.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
+| 25/12/2026 12:00 | 81/2026 | [Acquisition de matériel audiovisuel pour les amphithéâtres de l'ENSA KHouribga.](2026-12-25_81-2026_435422.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 25/12/2026 09:00 | 28/2026 | [Acquisition de caméras de vidéosurveillance au profit de la Direction Régionale et des Directions Provinciales de l’Entr](2026-12-25_28-2026_434347.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 25/12/2026 09:00 | 07/ENA/2026 | [Acquisition de matériel audiovisuel pour le compte de l’École Nationale de l’Administration](2026-12-25_07-ENA-2026_425201.md) | ECOLE NATIONALE DE L'ADMINISTRATION | RABAT |
 | 24/12/2026 20:30 | 57/2026/BC/AMSSNuR | [Acquisition, installation, intégration, configuration et mise en service de solutions audio, visioconférence et affichag](2026-12-24_57-2026-BC-AMSSNuR_435298.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 24/12/2026 17:00 | 9/12/FNC/2026 | [Achat de matériel de sonorisation portable au profite de la FEGG.](2026-12-24_9-12-FNC-2026_435230.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 24/12/2026 17:00 | 14/FLSHM/2026 | [Achat de matériel audiovisuel au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-24_14-FLSHM-2026_435229.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
@@ -130,12 +133,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:00 | 17/2026 | [ACHAT FOURNITURES,INSTALATIONET MISE ENSERVICE D'ECRANS](2026-12-16_17-2026_428578.md) | Arrondissement EL MAARIF | CASABLANCA |
 | 16/12/2026 15:30 | 24/TZ/2026 | [Acquisition et installation d'un système de vidéosurveillance composé de deux (02) caméras au profit du service de l'éta](2026-12-16_24-TZ-2026_430481.md) | C.T. TAZEMMOURT | TAROUDANNT |
 | 16/12/2026 15:15 | 27/2026 | [Achat de matériels audio-visuels et accessoires pour la cité universitaire souissi 1 Rabat](2026-12-16_27-2026_430413.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 16/12/2026 15:00 | 35/2026 | [ACHAT DE MATERIEL TECHNIQUE ET MATERIEL DE L AUDIOVISUEL](2026-12-16_35-2026_430341.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 16/12/2026 14:30 | 49/OR2026 | [Achat de matériel audio-visuel au profit du Ministère Délégué Chargé de l'Artisanat et de l’Economie Solidaire](2026-12-16_49-OR2026_430329.md) | Minisètre de l'Artisanat | RABAT |
-| 16/12/2026 13:15 | 97/HB/2026 | [Achat de matériel audiovisuel VOIR L'AVIS D'ACHAT](2026-12-16_97-HB-2026_430216.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
-| 16/12/2026 13:00 | 52/2026 | [Achat de matériels audio visuel](2026-12-16_52-2026_427086.md) | DIRECTEUR REGIONAL DE L'ARTISANAT - GUELMIM | GUELMIM |
-| 16/12/2026 12:00 | 26/2026 | [Achat du matériel audio-visuel destiné à l’équipement de centre d’accueil Assalam, relevant de la direction provinciale ](2026-12-16_26-2026_429909.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR | MAROC, BOUJDOUR |
-| 16/12/2026 12:00 | 104/2026 | [Acquisition d'un casque audio sans fil](2026-12-16_104-2026_429882.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 16/12/2026 12:00 | 22/DPAK/2026 | [Achat tv smart au profit de l'annexe de la direction provinciale de l artisanat khemisset](2026-12-16_22-DPAK-2026_429888.md) | DELEGUE DE L'ARTISANAT - KHEMISSET | KHEMISSET |
-| 16/12/2026 09:00 | 43/2026 | [Achat de materiel audiovisuel.](2026-12-16_43-2026_429771.md) | DIRECTION REGIONALE DE LA JEUNESSE ET SPORTS DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
-| 15/12/2026 15:00 | 62/2026 | [Acquisition de matériel audiovisuel au profit de la Direction Régionale du Département de la Jeunesse de Guelmim-Oued No](2026-12-15_62-2026_429662.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |

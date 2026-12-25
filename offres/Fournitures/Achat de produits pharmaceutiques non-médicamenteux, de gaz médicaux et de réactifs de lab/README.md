@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 10:00 | 104/2026/CRRAR | [Achat de produits pharmaceutiques (non médicamenteux) pour le Centre Régional de la Recherche Agronomique de Rabat.](2026-12-25_104-2026-CRRAR_434921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-| 25/12/2026 10:00 | 64/2026 | [Achat de produits d’hygiène et de santé destinés aux services administratifs relevant de la direction provinciale de l’A](2026-12-25_64-2026_435223.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
-| 25/12/2026 12:00 | 96/2026 | [Achat de produits pharmaceutiques](2026-12-25_96-2026_435159.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 25/12/2026 13:20 | 65/2026 | [ACHAT DE PETITS MATERIEL ET PRODUITS PHARMACEUTIQUES DESTINE AU SERVICE D’YGIENE](2026-12-25_65-2026_434751.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:00 | HMAS/12/2026 | [Achat des produits biologiques et chimiques de l’Automate MINDRAY BC 5800 et MINDRAY BC 3000 pour l’hôpital Moulay Abdel](2026-12-25_HMAS-12-2026_435593.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 25/12/2026 14:30 | HMAS/13/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-25_HMAS-13-2026_435619.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 25/12/2026 15:00 | HMAS/14/2026 | [Achat des produits biologiques et chimiques des Automates Marques : « SYSMEX CS 1600i » et « I SMART 30 » pour l’hôpital](2026-12-25_HMAS-14-2026_435628.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
@@ -20,12 +16,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 18:30 | 139/CHPZ/2026 | [ACHAT DE KITS DE CATHÉTERS D’HÉMODIALYSE À DOUBLE LUMIÈRE POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_139-CHPZ-2026_436558.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 19:00 | BC-274-ISSS-2026 | [Achat de réactifs de laboratoire dans le cadre du projet simulation en santé de l’Institut Supérieur des Sciences de la ](2026-12-26_BC-274-ISSS-2026_436427.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 28/12/2026 09:00 | 494/ENA/2026 | [Achat de Réactifs de Laboratoire pour l'ENA de Meknès (Projet OPTIMUS)](2026-12-28_494-ENA-2026_435006.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 10:00 | 46-2026 | [achat de réactifs pour le dépistage du cancer du col de I 'utérus destines aux différents centres de santé relevant du D](2026-12-28_46-2026_436783.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
+| 28/12/2026 10:00 | 179/2026 | [Achat Tests urinaires THC Pré-Dosage et de bétadine solution 5%pour le Laboratoire des Recherches Scientifiques et Clini](2026-12-28_179-2026_436488.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 12:00 | 127/2026/CHM6M | [Acquisition d’une bouteille de gaz DLCO de 10 litres destinés aux mesures, à la calibration et à la vérification, adapté](2026-12-28_127-2026-CHM6M_435013.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 
-## Clôturés (82)
+## Clôturés (86)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:20 | 65/2026 | [ACHAT DE PETITS MATERIEL ET PRODUITS PHARMACEUTIQUES DESTINE AU SERVICE D’YGIENE](2026-12-25_65-2026_434751.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
+| 25/12/2026 12:00 | 96/2026 | [Achat de produits pharmaceutiques](2026-12-25_96-2026_435159.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 10:00 | 104/2026/CRRAR | [Achat de produits pharmaceutiques (non médicamenteux) pour le Centre Régional de la Recherche Agronomique de Rabat.](2026-12-25_104-2026-CRRAR_434921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 25/12/2026 10:00 | 64/2026 | [Achat de produits d’hygiène et de santé destinés aux services administratifs relevant de la direction provinciale de l’A](2026-12-25_64-2026_435223.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 24/12/2026 12:00 | 71/2026 | [Achat des Produits de Premiers Soins Pour les Internats des Etablissements Solaires Relevant de la Direction Provinciale](2026-12-24_71-2026_434756.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 24/12/2026 09:30 | 38/12/FNC/2026 | [Recharge des bouteilles de Gaz d'AZOTE, d’ARGON et d’Air synthétique pour le Département de Chimie de la Faculté des Sci](2026-12-24_38-12-FNC-2026_434564.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 23/12/2026 12:00 | 17/2026/CRRAAGD | [Achat de gaz pour les laboratoires relevant du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_17-2026-CRRAAGD_434090.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |

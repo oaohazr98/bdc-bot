@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 34/2026/TAGULEFT | [Achat de carburant.](2026-12-25_34-2026-TAGULEFT_435326.md) | Commune rurale de TAGLEFT | AZILAL |
-| 25/12/2026 11:00 | 34/2026 | [Achat de carburants](2026-12-25_34-2026_435317.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
-| 25/12/2026 13:00 | 01/2026 | [Achat de carburant au profit de la Commune Territoriale Al Manzla](2026-12-25_01-2026_435520.md) | Commune rurale de AL MANZLA | TANGER-ASSILAH |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 | 25/12/2026 15:00 | 30/2026 | [ACHAT DE CARBURANT](2026-12-25_30-2026_435710.md) | Commune OULAD IMLOUL | REHAMNA |
 | 26/12/2026 11:00 | 18/2026 | [achat des carburants au profit des engins des groupements](2026-12-26_18-2026_435846.md) | Commune rurale de BNI FAGHLOUM | CHEFCHAOUEN |
@@ -16,10 +13,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 24-2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2026-12-28_24-2026_436356.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE CARBURANTS (gasoil).](2026-12-28_19-2026_436030.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 
-## Clôturés (97)
+## Clôturés (100)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:00 | 01/2026 | [Achat de carburant au profit de la Commune Territoriale Al Manzla](2026-12-25_01-2026_435520.md) | Commune rurale de AL MANZLA | TANGER-ASSILAH |
+| 25/12/2026 11:00 | 34/2026 | [Achat de carburants](2026-12-25_34-2026_435317.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
+| 25/12/2026 09:00 | 34/2026/TAGULEFT | [Achat de carburant.](2026-12-25_34-2026-TAGULEFT_435326.md) | Commune rurale de TAGLEFT | AZILAL |
 | 24/12/2026 15:00 | 16/IDA/2026 | [ACHAT DE CARBURANTS POUR VEHICULES ET ENGINS DESTINEES AU TRANSPORT SCOLAIRE DE LA COMMUNE TERRITORIALE IDAOUGMAD PROVIN](2026-12-24_16-IDA-2026_434994.md) | C.T. de IDA OUGOUMMAD | TAROUDANNT |
 | 24/12/2026 15:00 | 43/2026 | [l'Achat du carburant](2026-12-24_43-2026_434825.md) | Commune urbaine de BERRECHID | BERRECHID |
 | 24/12/2026 12:00 | 23-2026 | [Achat de gasoil au profit de la commune tafettachte](2026-12-24_23-2026_433825.md) | Commune TAFETACHTE | ESSAOUIRA |

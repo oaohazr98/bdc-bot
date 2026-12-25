@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 366FSTM/2026 | [Achat de papeteries](2026-12-25_366FSTM-2026_435135.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 25/12/2026 13:00 | 97/2026 | [Achat des imprimés pour la Polyclinique ADDAMAN Oujda](2026-12-25_97-2026_435170.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 25/12/2026 13:00 | 107/FSTM/2026 | [Achat de papeterie pour la Faculté des Sciences et Techniques de Marrakech](2026-12-25_107-FSTM-2026_435321.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 25/12/2026 14:00 | 024-2026-ct | [achat de papeterie et imprimés](2026-12-25_024-2026-ct_435465.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
 | 25/12/2026 15:00 | 20/2026 | [Achat des fournitures de bureau, produits d'impression, papetrie et imprimés.](2026-12-25_20-2026_435556.md) | Commune DAR JAMAA | AL HAOUZ |
 | 26/12/2026 12:00 | 065/2026 | [Achat de papeterie au profit de la formation et accompagnement des jeunes dans la création du contenu de la FLSH AC](2026-12-26_065-2026_436170.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
@@ -17,16 +14,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 17:25 | 48/2025/cmcgon | [Edition et impression des ressources formatives destinées à la médiathèque du CMC Guelmim](2026-12-26_48-2025-cmcgon_436539.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM |
 | 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
+| 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 11:00 | 20/2026/MEFPP/AC/FB | [Achat de papeterie spécifique pour le compte de l’Administration Centrale du Ministère de l’Économie, des Finances et de](2026-12-28_20-2026-MEFPP-AC-FB_436035.md) | MINISTERE DE L'ECONOMIE, ET DES FINANCES | RABAT |
+| 28/12/2026 12:00 | 113/2026 | [Achat des imprimés de bureau pour la polyclinique CNSS KENITRA](2026-12-28_113-2026_436857.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 28/12/2026 15:00 | 84/FMPM/2026 | [Achat de papeterie au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-28_84-FMPM-2026_436107.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 15:00 | 83/2026 | [ACQUISITION DE FOURNITURE D’ENSEIGNEMENT ET D’IMPRESSION POUR L’IMPRESSION DES CONTROLES CONTINUS DES ETABLISSEMENTS PIO](2026-12-28_83-2026_435940.md) | Direction Provinciale du MEN FES | FES |
 | 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (93)
+## Clôturés (96)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:00 | 97/2026 | [Achat des imprimés pour la Polyclinique ADDAMAN Oujda](2026-12-25_97-2026_435170.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 25/12/2026 13:00 | 107/FSTM/2026 | [Achat de papeterie pour la Faculté des Sciences et Techniques de Marrakech](2026-12-25_107-FSTM-2026_435321.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 25/12/2026 09:00 | 366FSTM/2026 | [Achat de papeteries](2026-12-25_366FSTM-2026_435135.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 24/12/2026 16:00 | AVBC83/ENSC/2026 | [Achat de papeteries](2026-12-24_AVBC83-ENSC-2026_434642.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 24/12/2026 13:00 | 08/12/FNC/2026 | [Travaux d’impression pour divers évènements organisé par la Faculté de Médecine et de Pharmacie de Laâyoune](2026-12-24_08-12-FNC-2026_434813.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 24/12/2026 13:00 | 1/FSJPTe/2026 | [Achat de Ramette Papier Blanc A4](2026-12-24_1-FSJPTe-2026_434752.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TETOUAN | MDIQ-FNIDEQ |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,8 +13,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 12:00 | BF07-2026 | [Acquisition de la matière d’œuvre et petit outillage informatique pour Le secteur Digitale et intelligence Artificielle ](2026-12-26_BF07-2026_436033.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEKNES | MEKNES |
 | 26/12/2026 15:00 | 143/2026 | [Achat de matériel informatique.](2026-12-26_143-2026_436317.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 26/12/2026 17:40 | 166/ESTS/2026 | [achat de pièces de rechange pour matériel technique et informatique](2026-12-26_166-ESTS-2026_436529.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 27/12/2026 12:00 | 223/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-27_223-2026_436766.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 10:00 | 26JZN0081 | [achat des pièces de rechanges pour la station de filtration.](2026-12-28_26JZN0081_436188.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 | 28/12/2026 10:00 | 82/2026/TDL | [Achat de fournitures informatique](2026-12-28_82-2026-TDL_435459.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 10:00 | 245/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-28_245-2026_436701.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 12:00 | 12/12/FNC/2026 | [Achat de Toner pour le compte de la Faculté de Médecine et de Pharmacie de Laayoune.](2026-12-28_12-12-FNC-2026_436362.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 28/12/2026 12:00 | 86/2026/SAD/GSTTTA | [L’Achat de ‘Fours Xerox’ pour le service de Radiologie](2026-12-28_86-2026-SAD-GSTTTA_435988.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 

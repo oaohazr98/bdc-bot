@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 17:20 | 59/2026/DR4/ONSSA | [Frais de conception, de production et de diffusion d'affiches et de spots publicitaires](2026-12-25_59-2026-DR4-ONSSA_435220.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 29/12/2026 12:00 | 71/2026 | [Publicité et référencement de l’Application Mobile ARTISWAY dédiée aux points d’intérêt en lien avec l’artisanat.](2026-12-29_71-2026_436726.md) | MAISON DE L’ARTISAN | RABAT |
 
 ## Clôturés (10)
 

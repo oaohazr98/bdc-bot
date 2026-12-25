@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 10:00 | 63/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-25_63-2026_435267.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | MDIQ-FNIDEQ, TETOUAN, CHEFCHAOUEN, OUEZZANE |
-| 25/12/2026 11:00 | 57/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN POUR LES PERSONNES DEMUNIES DE LA COMMUNE MECHOUAR FES JDID](2026-12-25_57-2026_434893.md) | Commune urbaine de MECHOUAR FES JDID | FES |
-| 25/12/2026 12:00 | 53/2026/81700 | [ACHAT DES PRODUITS ALIMENTAIRES POUR LA POLYCLINIQUE CNSS SETTAT](2026-12-25_53-2026-81700_435477.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
-| 25/12/2026 12:10 | 80/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-25_80-2026_435511.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
-| 25/12/2026 13:00 | 95/MR/2026 | [Frais de Réception et de Cérémonies Officielles](2026-12-25_95-MR-2026_435534.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 14:00 | 06/26 | [Achat de Produits alimentaires destinés à la réception des invités et visiteurs de la Fédération des Chambres Marocaines](2026-12-25_06-26_435572.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
 | 25/12/2026 15:00 | Consultation165-2026ENSAM | [Achat de café, sucre et Eau minérale pour le compte de l’ENSAM -MEKNES](2026-12-25_Consultation165-2026ENSAM_435481.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 15:30 | 05-26-BF-MO-POISSON | [Achat de matières d’œuvre (produits alimentaires – poisson et fruits de mer) destinés à la CDC TOURISME relevant de la D](2026-12-25_05-26-BF-MO-POISSON_435379.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -19,12 +14,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 04/PR/2026 | [Frais de réception.](2026-12-28_04-PR-2026_436408.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
 | 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 28/12/2026 10:00 | 22/2026/OFPPT/CMC-BMK | [Acquisition des matières d’œuvres (Poissons et fruits de mer) pour la formation des filières du secteur tourisme, hôtell](2026-12-28_22-2026-OFPPT-CMC-BMK_435896.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 28/12/2026 10:00 | 106/2026 | [Achat de Capsules de café et d'Eau minérale - Envoi de la fiche produit des capsules et de l'eau obligatoire à l'adresse](2026-12-28_106-2026_436057.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 28/12/2026 10:30 | BC58/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-28_BC58-2026-91100_435898.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 28/12/2026 12:00 | 69/26 | [Achat de produit alimentaires](2026-12-28_69-26_436706.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
 
-## Clôturés (99)
+## Clôturés (104)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:00 | 95/MR/2026 | [Frais de Réception et de Cérémonies Officielles](2026-12-25_95-MR-2026_435534.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
+| 25/12/2026 12:10 | 80/2026 | [Achat de lait pour les Nourrissons de la Prison locale Tan-Tan](2026-12-25_80-2026_435511.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
+| 25/12/2026 12:00 | 53/2026/81700 | [ACHAT DES PRODUITS ALIMENTAIRES POUR LA POLYCLINIQUE CNSS SETTAT](2026-12-25_53-2026-81700_435477.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 25/12/2026 11:00 | 57/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN POUR LES PERSONNES DEMUNIES DE LA COMMUNE MECHOUAR FES JDID](2026-12-25_57-2026_434893.md) | Commune urbaine de MECHOUAR FES JDID | FES |
+| 25/12/2026 10:00 | 63/2026 | [Achat de produits alimentaires « VIANDES, VOLAILLES ET ŒUFS FRAIS » destinés aux internats relevant de la direction régi](2026-12-25_63-2026_435267.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | MDIQ-FNIDEQ, TETOUAN, CHEFCHAOUEN, OUEZZANE |
 | 24/12/2026 15:00 | 09/2026CFP | [Achat de produits alimentaires pour usage humain, destiné à la formation des filières de l’art culinaire au profit du co](2026-12-24_09-2026CFP_434698.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOUNATE | TAOUNATE |
 | 24/12/2026 13:30 | 22/2026 | [Achat de produits alimentaires pour les invités de la Faculté d’économie et de gestion d’El Jadida au titre de l'année 2](2026-12-24_22-2026_433999.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 12:00 | 66/2026 | [Achat de produits alimentaires pour l'ENCG Casablanca](2026-12-24_66-2026_434730.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
@@ -120,7 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 12:00 | 118/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-11_118-2026-ISTAHTT_425556.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
 | 11/12/2026 12:00 | 117/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-11_117-2026-ISTAHTT_425539.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
 | 11/12/2026 12:00 | 116/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-11_116-2026-ISTAHTT_425513.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
-| 11/12/2026 12:00 | 101/2026/PFG/BG | [Achat des denrées alimentaires à usage humain au profit des indigents de la province de Figuig](2026-12-11_101-2026-PFG-BG_425473.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |
-| 11/12/2026 12:00 | 27/2026 | [Achat de produits alimentaires pour usage humain](2026-12-11_27-2026_425394.md) | Commune de TIMOULAY | GUELMIM |
-| 11/12/2026 10:30 | 29/2026 | [Achat des produits alimentaires pour les besoins de la direction provinciale de l’équipement, du transport et de logisti](2026-12-11_29-2026_425350.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT OUARZAZAT | OUARZAZATE |
-| 10/12/2026 16:10 | 89/2026/PSSAGADIR | [Achat de chocolats et de produits alimentaires destinés à l’accueil des invités de la polyclinique CNSS Agadir .](2026-12-10_89-2026-PSSAGADIR_425231.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |

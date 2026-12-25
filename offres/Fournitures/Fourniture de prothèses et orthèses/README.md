@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 09:00 | BCDSR/25/2026 | [Achats d'articles d'orthopédie de rééducation.](2026-12-28_BCDSR-25-2026_436737.md) | DISTRICT SANITAIRE RABAT | RABAT |
 
 ## Clôturés (5)
 

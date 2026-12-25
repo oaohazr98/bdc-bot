@@ -2,16 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
-| 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
-| 25/12/2026 12:00 | 45/2026 | [Prestation de restauration dans le cadre d’une journée de formation au profit du corps administratif de la FEG USMS ,qui](2026-12-25_45-2026_435404.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 25/12/2026 12:00 | 06/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES LABORATOIRES DE RECHERCHE](2026-12-25_06-12-FNC-2026_433644.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 12:00 | 05/12/FNC/2026 | [RECEPTION DES INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTÉ CHARIAA](2026-12-25_05-12-FNC-2026_433498.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 12:00 | 04//12/FNC/2026 | [RECEPTION DES PARTICIPANTS ET INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTE CHARIAA](2026-12-25_04-12-FNC-2026_433467.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:00 | 66/12/FNC/2025 | [frais de restauration des invitées de la faculté des lettres et des sciences humaines](2026-12-25_66-12-FNC-2025_435594.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 14:00 | 65/12/FNC/2026 | [frais de réception des invitées de la faculté des lettres et des sciences humaines](2026-12-25_65-12-FNC-2026_435585.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 14:00 | 64/12/FNC/2026 | [frais de restauration des invitées de la faculté des lettres et des sciences humaines](2026-12-25_64-12-FNC-2026_435582.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -43,23 +37,41 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 18:00 | 18/12/FNC/2026 | [Hébergement du personnel de l'ENCG Agadir à Rabat (réunion réseau des ENCGs)](2026-12-26_18-12-FNC-2026_436532.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 18:35 | BC-123/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-26_BC-123-2026_436494.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 27/12/2026 12:00 | 67/2026 | [Frais de réception dans le cadre de la Journée d’accueil des doctorants – 2ème édition à l'ENCG CASABLANCA](2026-12-27_67-2026_436534.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
+| 27/12/2026 12:00 | 42/12/FOC/2026 | [OFFRE DE RECEPTION AU PROFIT DE LA FLASH](2026-12-27_42-12-FOC-2026_436686.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 27/12/2026 13:00 | 13/12/FNC/2026 | [Frais d’hébergement des invités pour le compte de la Faculté de Médecine et de pharmacie de Laayoune](2026-12-27_13-12-FNC-2026_436828.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 27/12/2026 13:00 | 62/2026/CRRAE | [Hébergement au profit du personnel de Centre Régional de la Recherche Agronomique d’Errachidia.](2026-12-27_62-2026-CRRAE_436757.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | MEKNES, RABAT, KENITRA, CASABLANCA, MARRAKECH, ZAGORA |
 | 28/12/2026 09:00 | 36/2026/BC/CARTTH | [Réception Hébergement et Restauration pour foire Chefchaouen2027](2026-12-28_36-2026-BC-CARTTH_436352.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | CHEFCHAOUEN |
 | 28/12/2026 10:00 | 54/2026/BC/ORTAF | [Prestations de restauration et d’hébergement relatives aux concours de recrutement, aux examens d’aptitude professionnel](2026-12-28_54-2026-BC-ORTAF_435922.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 28/12/2026 10:00 | 02/PG/2026 | [Hébergement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_02-PG-2026_436590.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 28/12/2026 10:00 | 24/2026/BP | [Prestations de réception et de restauration pendant l'organisation des réunions, journées d'études, congrès, cérémonies ](2026-12-28_24-2026-BP_436762.md) | Province de EL JADIDA | EL JADIDA |
+| 28/12/2026 10:00 | 176/2026 | [Frais d'organisation d'un séminaire organisé par le laboratoire d’immunologie clinique, d’infection et d’auto-immunité d](2026-12-28_176-2026_436469.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 11:00 | 34/ENSSUP/2026 | [Pauses-Café au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_34-ENSSUP-2026_436578.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 11:00 | 35/ENSSUP/2026 | [Restauration au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_35-ENSSUP-2026_436580.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 28/12/2026 11:00 | 98/2026 | [Frais de réception et restauration à l’occasion des festivités année AMAZIGH 2027](2026-12-28_98-2026_436642.md) | Commune urbaine de TIZNIT | TIZNIT |
+| 28/12/2026 11:30 | 99/2026 | [Frais de restauration à l’occasion des festivités année AMAZIGH 2027](2026-12-28_99-2026_436643.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 28/12/2026 12:00 | 05FNC2027 | [Service d’hébergement pour l'EST Dakhla pour l’année 2027.](2026-12-28_05FNC2027_434383.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN, OUEZZANE, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE, BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA, ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA, GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 28/12/2026 12:00 | 02FNC2027 | [Service de de restauration pour l'EST Dakhla. pour l’année 2027.](2026-12-28_02FNC2027_434328.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 28/12/2026 12:00 | 01FNC2027 | [Service d’hébergement pour l'EST Dakhla pour l’année 2027.](2026-12-28_01FNC2027_434309.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 28/12/2026 12:00 | 21/2026 | [PRESTATION DE RESTAURATION AU PROFIT DES ELEVES INTERNE DU LYCEE HASSAN II](2026-12-28_21-2026_436421.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | 03/2026/BP | [Frais de réception pause - café à l’occasion des réunions et manifestations organisées par le conseil provincial de Safi](2026-12-28_03-2026-BP_436295.md) | Province de SAFI | SAFI |
 | 28/12/2026 12:00 | R1/BC-DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2027 au ](2026-12-28_R1-BC-DSS-2-2026_435597.md) | DISTRICT SANITAIRE SALE | SALE |
+| 28/12/2026 12:00 | 70/26 | [frais de réception](2026-12-28_70-26_436771.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 28/12/2026 12:00 | 52/2026/SDRL | [Hebergement et restauration des membres des comites judiciaires dans le cadre de l’organisation des audiences et des sem](2026-12-28_52-2026-SDRL_436647.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
+| 28/12/2026 12:00 | 100/2026 | [Frais d’hébergement et restauration à l’occasion des festivités année AMAZIGH 2027.](2026-12-28_100-2026_436646.md) | Commune urbaine de TIZNIT | TIZNIT |
+| 28/12/2026 12:30 | 53/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2026-12-28_53-2026-DPJL_436650.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | DAKHLA |
+| 28/12/2026 13:00 | 09/2026-ANAPEC-TTA | [Organisation d’un séminaire scientifique sous le thème : « Promotion des mesures de promotion de l’emploi dans la région](2026-12-28_09-2026-ANAPEC-TTA_436713.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 16:00 | RMS/05/2026 | [L’organisation logistique et la restauration afférentes aux séminaires, destinés au personnel de l’ANAPEC ainsi qu’aux p](2026-12-28_RMS-05-2026_436089.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION MARRAKECH SAFI | MARRAKECH |
 
-## Clôturés (472)
+## Clôturés (478)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
+| 25/12/2026 12:00 | 45/2026 | [Prestation de restauration dans le cadre d’une journée de formation au profit du corps administratif de la FEG USMS ,qui](2026-12-25_45-2026_435404.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
+| 25/12/2026 12:00 | 06/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES LABORATOIRES DE RECHERCHE](2026-12-25_06-12-FNC-2026_433644.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 25/12/2026 12:00 | 05/12/FNC/2026 | [RECEPTION DES INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTÉ CHARIAA](2026-12-25_05-12-FNC-2026_433498.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 25/12/2026 12:00 | 04//12/FNC/2026 | [RECEPTION DES PARTICIPANTS ET INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTE CHARIAA](2026-12-25_04-12-FNC-2026_433467.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 24/12/2026 16:00 | 31/2026 | [Prestations de restauration pour le compte du Centre Régional des Métiers de l’Education et de la Formation Beni Mellal ](2026-12-24_31-2026_435086.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 24/12/2026 16:00 | 63/26 | [prestation d’hôtelier , d'hébergements de réception et de restauration](2026-12-24_63-26_435022.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 16:00 | 23/2026/BP | [Prestations de réception et de restauration pendant l'organisation des réunions, journées d'études, congrès, cérémonies ](2026-12-24_23-2026-BP_434936.md) | Province de EL JADIDA | EL JADIDA |
@@ -154,9 +166,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 26/2026 | [Frais de Restauration et de Réception à l’occasion des Réunion des Membre Communal et des Commission communal et provinc](2026-12-21_26-2026_432860.md) | Commune SIDI KAOUKI | ESSAOUIRA |
 | 21/12/2026 12:00 | 21/BC/2026 | [Prestation de réception à l’occasion de l’organisation du 1er congrès provincial concernant le transport scolaire à la P](2026-12-21_21-BC-2026_432893.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 12:00 | 22/BC/2026 | [Prestation de restauration à l’occasion de l’organisation du 1er congrès provincial concernant le transport scolaire à l](2026-12-21_22-BC-2026_432895.md) | Province de AL HOCEIMA | AL HOCEIMA |
-| 21/12/2026 12:00 | 22/FONC/2026/ENSC | [Prestation de réception et de restauration](2026-12-21_22-FONC-2026-ENSC_433377.md) | ECOLE NATIONALE SUPERIEURE DE CHIMIE - KENITRA | KENITRA |
-| 21/12/2026 12:00 | 55/2026 | [la realisation des prestations de restauration.](2026-12-21_55-2026_433625.md) | Commune SOUR EL AAZ | EL KELAA DES SRAGHNA |
-| 21/12/2026 12:00 | 70/2026 | [PRESTATION D HEBERGEMENT ET RESTAURATION AU PROFIT DES ACTIVITES ORGANISES PAR LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-21_70-2026_432956.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 21/12/2026 11:15 | 98/2026ESTF | [RESTAURATION EXTERNE À L’OCCASION DE LA JOURNÉE INTERNATIONALE DE RECHERCHE EN INGÉNIERIE (JIRI 2026), PRÉVUE LE 23 DÉCE](2026-12-21_98-2026ESTF_433578.md) | ECOLE SUPERIEURE DE TECHNOLOGIE FES | MAROC, FES |
-| 21/12/2026 11:00 | 008/2026 | [Prestation de restauration au profit de la Faculté d'Economie et de Gestion de Safi](2026-12-21_008-2026_432335.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |
-| 21/12/2026 11:00 | 41/2026 | [Réception destinée aux différentes réunions des directeurs, des inspecteurs, des chefs de service et des cadres de l’ARE](2026-12-21_41-2026_432669.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |

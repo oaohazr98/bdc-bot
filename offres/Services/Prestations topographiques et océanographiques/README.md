@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 10:00 | 38.2026 | [Etude Topographique Relative Au Projet D’arrêté D’alignement Emportant Accessibilité Concernant La Rocade Sud Du Rondpoi](2026-12-25_38-2026_434842.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
-| 25/12/2026 10:00 | 15/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-25_15-2026_435264.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-| 25/12/2026 12:00 | BC/31/2026 | [Consultation relative à la prestation de prise de vues aériennes couleur par drone et établissement de plans de restitut](2026-12-25_BC-31-2026_435439.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 25/12/2026 16:00 | 41/2026 | [Suivi topographique des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudi](2026-12-25_41-2026_435815.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 16:30 | 17/CPA/2026 | [Etudes et prestation topographique relative à la démolition et la reconstruction du siège de l’annexe de la province d’A](2026-12-25_17-CPA-2026_435852.md) | Province de AOUSSERD | AOUSSERD |
 | 25/12/2026 16:30 | 42/2026 | [Études parcellaires et relevés topographiques au douar Laâyoune.](2026-12-25_42-2026_435819.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
@@ -21,10 +18,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 35/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-28_35-2026_436103.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | 42/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-28_42-2026-AUBM_436267.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHOURIBGA |
 
-## Clôturés (69)
+## Clôturés (72)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:00 | BC/31/2026 | [Consultation relative à la prestation de prise de vues aériennes couleur par drone et établissement de plans de restitut](2026-12-25_BC-31-2026_435439.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
+| 25/12/2026 10:00 | 38.2026 | [Etude Topographique Relative Au Projet D’arrêté D’alignement Emportant Accessibilité Concernant La Rocade Sud Du Rondpoi](2026-12-25_38-2026_434842.md) | Commune rurale AHL ANGAD | OUJDA-ANGAD |
+| 25/12/2026 10:00 | 15/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-25_15-2026_435264.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 24/12/2026 13:00 | 49/CA/2026 | [Etude topographique détaillé et précise sur une longueur d’environ 29 km correspondant à l’emprise des pistes à la commu](2026-12-24_49-CA-2026_434815.md) | Commune rurale de AMERZGANE | OUARZAZATE |
 | 24/12/2026 12:00 | 47/2026 | [RÉALISATION D’UN LEVÉ TOPOGRAPHIQUE À LA COMMUNE D’ERRACHIDIA](2026-12-24_47-2026_434392.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
 | 24/12/2026 12:00 | 15/2026/BC | [ETUDE topographique et technique des terrains non batis au niveau du territoire de la commune Had Soualem](2026-12-24_15-2026-BC_434694.md) | Commune Urbaine Had Soualem | MAROC, BERRECHID |

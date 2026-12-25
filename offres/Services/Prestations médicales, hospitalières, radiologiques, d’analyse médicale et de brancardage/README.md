@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 16:15 | 30/2026/menara | [frais d’hospitalisation en faveur des indigents, interventions chirurgicales : HERNIE - VESICULE – GOITRE-Cholédoque-APP](2026-12-25_30-2026-menara_435863.md) | Arrondissement MENARA | MARRAKECH |
 | 25/12/2026 16:15 | 29/206/MENARA | [frais des opérations de circoncision en faveur des enfants dans une clinique à Marrakech](2026-12-25_29-206-MENARA_435847.md) | Arrondissement MENARA | MARRAKECH |
+| 28/12/2026 10:00 | 131/2026/PSSINARA | [prestation de transport de sang au profit de la Polyclinique CNSS INARA,](2026-12-28_131-2026-PSSINARA_436837.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 
 ## Clôturés (7)
 

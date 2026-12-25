@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 15/2026 | [Achats des pesticides et insecticides](2026-12-25_15-2026_435255.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
-| 25/12/2026 10:00 | 54/2026 | [ACHAT DE PRODUITS DESINFECTANT](2026-12-25_54-2026_435329.md) | Commune BNI OUAL | SIDI KACEM |
-| 25/12/2026 12:00 | 0035-2026 | [Achat de produits chimiques, au profit de la direction régionale de l’Office National de Sécurité Sanitaire des Produits](2026-12-25_0035-2026_435033.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
-| 25/12/2026 12:00 | 19/2026 | [Achat de produits chimiques, biologiques et de laboratoire, destinés au Laboratoire Régional d’Analyses et des Recherche](2026-12-25_19-2026_435362.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
-| 25/12/2026 12:00 | 53/FSTBM/2026 | [Achat de fournitures et produits de laboratoire pour laboratoires de recherche de la Faculté des Sciences et Techniques ](2026-12-25_53-FSTBM-2026_409827.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 25/12/2026 12:00 | 52/FSTBM/2026 | [Achat de produits chimiques et fournitures de laboratoire pour structures et laboratoires de recherche de la Faculté des](2026-12-25_52-FSTBM-2026_409826.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 25/12/2026 13:10 | 64/2026 | [ACHAT DE PRODUITS PESTICIDE INSECTICIDE (DESINFECTANT/DESINSECTANT).](2026-12-25_64-2026_434713.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:45 | 25/2026/INV/DRCA-CS | [Achat des produits phytosanitaires pour FFS de la région de Casablanca Settat dans le cadre du programme de la consolida](2026-12-25_25-2026-INV-DRCA-CS_435718.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA, BENSLIMANE, SETTAT |
 | 25/12/2026 14:50 | 43/2026 | [ACHAT DE PESTICIDES ET INSECTICIDES](2026-12-25_43-2026_435748.md) | Commune de LAQSABI TAGOUST | GUELMIM |
 | 25/12/2026 15:00 | Consultation164-2026ENSAM | [Achat des composants électroniques pour département math .informatique au profit de L'ENSAM de Meknès](2026-12-25_Consultation164-2026ENSAM_435471.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
@@ -21,14 +14,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 17:00 | 025/2026 | [Achat de produits chimiques, matières premières pour la Faculté des Sciences Appliquées de Safi](2026-12-26_025-2026_436024.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 12:00 | 179FCT-FSAC/2026 | [Achat de produits chimiques pour laboratoire de Génie des Matériaux, des Procédés et de l'Environnement (GeMaPE-FSAC)](2026-12-27_179FCT-FSAC-2026_436604.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 09:00 | 96/2026 | [achat de produit chimique pour département SVT DE l'ENSM](2026-12-28_96-2026_436369.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 28/12/2026 09:30 | 50/12/FNC/2026 | [Achat de produits chimiques et de réactifs de laboratoire pour le Département de Biologie de la Faculté des Sciences d’E](2026-12-28_50-12-FNC-2026_436685.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 10:00 | 12/2026/TDL/CHB | [Achat de produits chimiques.](2026-12-28_12-2026-TDL-CHB_435812.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 10:00 | 181/2026 | [Achat de produits chimiques pour le Laboratoire des Recherches Scientifiques et Cliniques en Pathologies Cancéreuses de ](2026-12-28_181-2026_436498.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 12:00 | 118/2026 | [Achat de produits chimiques de traitement à base de matière active phosphure de zinc pour le besoin de la Direction Régi](2026-12-28_118-2026_436025.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA, SETTAT |
+| 28/12/2026 12:00 | BC086-FSTS-2026 | [Achat de solvants et de réactifs chimiques pour le laboratoire PCPM de la Faculté des Sciences et Techniques de Settat.](2026-12-28_BC086-FSTS-2026_436755.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 28/12/2026 12:00 | BC085-FSTS-2026 | [Achat de résines de chromatographie pour les laboratoires de la Faculté des Sciences et Techniques de Settat dans le cad](2026-12-28_BC085-FSTS-2026_436749.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 28/12/2026 12:00 | BC084-FSTS-2026 | [Achat de produits chimiques et de réactifs de laboratoire destinés au Laboratoire de Biochimie, Neurosciences, Ressource](2026-12-28_BC084-FSTS-2026_436738.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 28/12/2026 12:30 | 109/12/FNC/2026 | [Achat de produits chimiques](2026-12-28_109-12-FNC-2026_436555.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 14:00 | 211/FZE/2026 | [Achat de produits de laboratoire pour le service de Microbiologie](2026-12-28_211-FZE-2026_436712.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 
-## Clôturés (109)
+## Clôturés (116)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:10 | 64/2026 | [ACHAT DE PRODUITS PESTICIDE INSECTICIDE (DESINFECTANT/DESINSECTANT).](2026-12-25_64-2026_434713.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
+| 25/12/2026 12:00 | 0035-2026 | [Achat de produits chimiques, au profit de la direction régionale de l’Office National de Sécurité Sanitaire des Produits](2026-12-25_0035-2026_435033.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
+| 25/12/2026 12:00 | 19/2026 | [Achat de produits chimiques, biologiques et de laboratoire, destinés au Laboratoire Régional d’Analyses et des Recherche](2026-12-25_19-2026_435362.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
+| 25/12/2026 12:00 | 53/FSTBM/2026 | [Achat de fournitures et produits de laboratoire pour laboratoires de recherche de la Faculté des Sciences et Techniques ](2026-12-25_53-FSTBM-2026_409827.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 25/12/2026 12:00 | 52/FSTBM/2026 | [Achat de produits chimiques et fournitures de laboratoire pour structures et laboratoires de recherche de la Faculté des](2026-12-25_52-FSTBM-2026_409826.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 25/12/2026 10:00 | 54/2026 | [ACHAT DE PRODUITS DESINFECTANT](2026-12-25_54-2026_435329.md) | Commune BNI OUAL | SIDI KACEM |
+| 25/12/2026 09:00 | 15/2026 | [Achats des pesticides et insecticides](2026-12-25_15-2026_435255.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
 | 24/12/2026 21:00 | 20/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-24_20-FNC-2026-FSAO_434481.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 24/12/2026 21:00 | BC069-FSTS-2026 | [Achat de réactifs, de solvants et de milieux de culture pour le département de biologie de la Faculté des Sciences et Te](2026-12-24_BC069-FSTS-2026_435046.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 24/12/2026 20:00 | BC068-FSTS-2026 | [Achat de réactifs chimiques et de solvants pour le laboratoire LAVET de la Faculté des Sciences et Techniques de Settat.](2026-12-24_BC068-FSTS-2026_435041.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
@@ -122,10 +128,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:30 | 167/2026 | [Achat des produits chimique pour l’Institut Supérieur des Professions Infirmières et Techniques de santé GUELMIM](2026-12-14_167-2026_429188.md) | DIRECTEUR DE L'INSTITUT SUPERIEURE DES PROFISSIONS INFERMIERES ET TECHNIQUES DE SANTE AGADIR | GUELMIM |
 | 14/12/2026 09:00 | 68/2026/INH | [Achat de produits Biologiques](2026-12-14_68-2026-INH_426923.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
 | 14/12/2026 09:00 | 67/2026/INH | [Achat de produits biologiques](2026-12-14_67-2026-INH_426920.md) | INSTITUT NATIONAL D'HYGIENE | RABAT |
-| 14/12/2026 09:00 | 45/2026 | [Achat d’Insecticide](2026-12-14_45-2026_428327.md) | Commune urbaine de BENSLIMANE | BENSLIMANE |
-| 14/12/2026 09:00 | 72/2026 | [Achat des produits chimiques destinés au laboratoire LSP-SE relevant de la Direction régionale de la santé et de la prot](2026-12-14_72-2026_429027.md) | Directeur Régional de la Santé, région Marrakech Safi | MARRAKECH |
-| 13/12/2026 13:55 | 36/2026 | [ACHAT DE PECTICIES ET INSECTICIDES](2026-12-13_36-2026_428442.md) | Commune de LAQSABI TAGOUST | GUELMIM |
-| 12/12/2026 16:30 | BC-219-ISSS-2026 | [Achat de consommables de laboratoire dans le cadre du projet « Conception d’un système embarqué intelligent pour la clas](2026-12-12_BC-219-ISSS-2026_426034.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 12/12/2026 16:30 | 29/2026 | [achat de produit raticides](2026-12-12_29-2026_425299.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 12/12/2026 12:00 | 81/2026 | [achat de produit chimique pour les jeunes chercheur de l'ENSM](2026-12-12_81-2026_426763.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
-| 12/12/2026 12:00 | 03/PR/IS/2026 | [Achat de fournitures et produit de laboratoire pour le compte de l’Institut Scientifique, UM5, Avenue Ibn Battouta, Raba](2026-12-12_03-PR-IS-2026_426971.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |

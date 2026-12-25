@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 12:00 | 34/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-25_34-2026_435126.md) | Commune SOUIHLA | MAROC, MARRAKECH |
-| 25/12/2026 12:00 | 34-2026 | [AMENAGEMENT DES VOIES URBAINES ( AU MOYEN DE RALENTISSEURS DOS D’ANE](2026-12-25_34-2026_435419.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
-| 25/12/2026 12:00 | 071-2026 | [Aménagement des voies urbaines](2026-12-25_071-2026_435341.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
-| 25/12/2026 12:30 | 57/2026 | [Travaux d'aménagement d'une zone extérieure de la cité universitaire](2026-12-25_57-2026_435495.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
-| 25/12/2026 12:30 | 18/2026 | [TRAVAUX DE CONSTRUCTION DE DIX (10) BORNES-FONTAINES TRADITIONNELLES À DOUBLE NICHE, AU NIVEAU DE DIFFÉRENTS DOUARS RELE](2026-12-25_18-2026_435273.md) | Commune rurale de MOULAY ABDELKRIM | TAOUNATE |
 | 25/12/2026 14:00 | 26/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-25_26-2026_435367.md) | Commune BOURROUS | REHAMNA |
 | 25/12/2026 14:00 | 40/CAN/2026 | [Travaux d’éclairage public des Douars relevant de la Commune d’Ait Naamane, Province d’El-Hajeb](2026-12-25_40-CAN-2026_435610.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
 | 25/12/2026 14:45 | 44/2026/DRANEF-DT | [Entretien des portes nécessaires pour la mise en place d’un portail métallique à deux vantaux battants équipé d'une moto](2026-12-25_44-2026-DRANEF-DT_435579.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |
@@ -21,6 +16,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 17:00 | 66/26 | [forage et Equipement d'un puit](2026-12-25_66-26_435830.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 26/12/2026 12:00 | 004/2026 | [Entretien et réparation des établissement scolaires .](2026-12-26_004-2026_435424.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
 | 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 27/12/2026 12:00 | 49/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE.](2026-12-27_49-2026-DRPS_436699.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
 | 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
 | 28/12/2026 09:00 | 01/2027 | [AMENAGEMENT DES PISTES A LA CT SEBT SAISS](2026-12-28_01-2027_435324.md) | Commune rurale de SEBT SAISS | EL JADIDA |
@@ -32,14 +28,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 28/2026/CRAL | [CHEMINS VICINAUX ET PISTES DE LA COMMUNE ABBOU LAKHAL.](2026-12-28_28-2026-CRAL_435965.md) | Commune rurale de ABBOU LAKHAL | FIGUIG |
 | 28/12/2026 11:00 | 22/2026/BCSB | [Entretien courant des voies : exécution des ralentisseurs de vitesse dans la ville de Sidi Bennour.](2026-12-28_22-2026-BCSB_436283.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 11:00 | 30/2026 | [TRAVAUX D’AMÉNAGEMENT D’UN TERRAIN DE PROXIMITÉ À LA COMMUNE DE LAHRAOUIYINE.](2026-12-28_30-2026_436596.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 28/12/2026 11:00 | 39/2026 | [Travaux d’installation de barrière en acier au boulevard ibn khaldounde près de jardin public lalla khadija ala commune ](2026-12-28_39-2026_434732.md) | Commune urbaine de AIN TAOUJDATE | MAROC, EL-HAJEB |
 | 28/12/2026 12:00 | 26/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-28_26-2026_436147.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
 | 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 
-## Clôturés (197)
+## Clôturés (202)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 12:30 | 57/2026 | [Travaux d'aménagement d'une zone extérieure de la cité universitaire](2026-12-25_57-2026_435495.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 25/12/2026 12:30 | 18/2026 | [TRAVAUX DE CONSTRUCTION DE DIX (10) BORNES-FONTAINES TRADITIONNELLES À DOUBLE NICHE, AU NIVEAU DE DIFFÉRENTS DOUARS RELE](2026-12-25_18-2026_435273.md) | Commune rurale de MOULAY ABDELKRIM | TAOUNATE |
+| 25/12/2026 12:00 | 34/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-25_34-2026_435126.md) | Commune SOUIHLA | MAROC, MARRAKECH |
+| 25/12/2026 12:00 | 34-2026 | [AMENAGEMENT DES VOIES URBAINES ( AU MOYEN DE RALENTISSEURS DOS D’ANE](2026-12-25_34-2026_435419.md) | Commune urbaine de TAROUDANT | MAROC, TAROUDANNT |
+| 25/12/2026 12:00 | 071-2026 | [Aménagement des voies urbaines](2026-12-25_071-2026_435341.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
 | 24/12/2026 16:30 | 51/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-24_51-2026-BC-ORTAF_434060.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 | 24/12/2026 16:30 | 36/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-24_36-cud-2026_435207.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
 | 24/12/2026 12:00 | 47/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-24_47-2026-FLSHO_432159.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
@@ -135,8 +137,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:15 | 16/2026 | [Construction d'une borne fontaine ( Al Ababssa) à douar Ait Lahcen Ichou](2026-12-17_16-2026_430784.md) | Commune rurale de AIT MALEK | KHEMISSET |
 | 17/12/2026 12:00 | 20/2026 | [Réalisation d'un poteau d'incendie au niveau du Centre Souk Lgour- Province d'El Hajeb.](2026-12-17_20-2026_428127.md) | Commune rurale de AIT BOUBIDMANE | MAROC, EL-HAJEB |
 | 17/12/2026 12:00 | 31/2026 | [Entretien du réseau d’assainissement au centre de Bni Ayat Province Azilal](2026-12-17_31-2026_430081.md) | Commune rurale de BNI A'YAT | AZILAL |
-| 17/12/2026 12:00 | 32/2026 | [Entretien courant d'ouvrage d'électricité public pour tout le territoire de la commune Ain kerma oued Rommane.](2026-12-17_32-2026_431050.md) | Commune rurale de OUED ROMMANE | MEKNES |
-| 17/12/2026 12:00 | 86/2026 | [Fourniture et pose de matériel divers pour l’entretien et la réparation des terrains de sport de la Cité Universitaire M](2026-12-17_86-2026_430943.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 17/12/2026 12:00 | 30/2026 | [Fourniture des panneaux solaires pour les douars de la commune afra.](2026-12-17_30-2026_430910.md) | Commune rurale de AFRA | ZAGORA |
-| 17/12/2026 12:00 | 31/2026 | [Acquisition d’un enclos en pierres pour stabiliser le sol et prévenir les inondations dans les douars timidert tangarfa ](2026-12-17_31-2026_430935.md) | Commune rurale de AFRA | ZAGORA |
-| 17/12/2026 12:00 | 26/2026 | [Entretien des voies communales](2026-12-17_26-2026_430458.md) | Commune AGAFAY | MARRAKECH |

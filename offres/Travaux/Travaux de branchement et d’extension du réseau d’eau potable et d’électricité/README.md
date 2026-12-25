@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 29/2026 | [Travaux de branchement d'électricité de l'annexe du centre régional des métiers d'enseignement et de formation de la rég](2026-12-25_29-2026_435307.md) | CENTRE REGIONAL DES METIERS DE L’EDUCATION ET DE LA FORMATION DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
-| 25/12/2026 11:00 | 37/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ELWOROUD ET LOGEMENT CAÏD ANNEXE ELWOROUD A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_37-BG-2026_435194.md) | Gouverneur de la Province de Tinghir | TINGHIR |
-| 25/12/2026 11:00 | 38/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ENNASSIM ET LOGEMENT CAÏD ANNEXE ENNASSIM A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_38-BG-2026_435191.md) | Gouverneur de la Province de Tinghir | TINGHIR |
-| 25/12/2026 12:00 | 16/2026 | [Travaux de renforcement de l’alimentation en eau potable de l’EMFMBTP SETTAT.](2026-12-25_16-2026_435354.md) | OFPPT / ECOLE MOHAMMED VI DE FORMATION DANS LES METIERS DU BATIMENT ET DES TRAVAUX PUBLICS | MAROC, SETTAT |
-| 25/12/2026 13:30 | 38/2026 | [Extension d’eau potable aux douar Ait hassou Adghagh](2026-12-25_38-2026_435547.md) | Commune TIZGUITE | IFRANE |
 | 25/12/2026 15:00 | 38/2026/CT | [Extension du réseau d’électricité.](2026-12-25_38-2026-CT_435691.md) | Commune rurale de TIFNI | MAROC, AZILAL |
 | 25/12/2026 15:30 | 27/2026 | [ALIMENTATION EN EAU POTABLE POUR LA POPULATION DU DOUAR TOUKAL TAMGOUNTE IGUILIZ A LA COMMUNE AIT OUAFQA, PROVINCE DE TI](2026-12-25_27-2026_435767.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 25/12/2026 16:00 | 79/2026/TDL | [TRAVAUX DE BRANCHEMENT 2EME CATEGORIE PT H61 100 KVA AU DOMAINE EXPERIMENTAL AFOURER RELEVANT DU CRRA – TADLA BENI-MELLA](2026-12-25_79-2026-TDL_435003.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -19,11 +14,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 25/12/2026 17:45 | 52/BC2026 | [Travaux d’électrification et branchement aux réseaux public d’électricité du centre de formation du préscolaire relevant](2026-12-25_52-BC2026_435937.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 25/12/2026 18:00 | 53/BC2026 | [Travaux de séparation et branchement des compteurs d’eau et d’Electricité du Siège de la Direction provinciale de l’AREF](2026-12-25_53-BC2026_435946.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 26/12/2026 12:00 | 378FSTM/2026 | [Travaux de plomberie et électricité à la FSTM](2026-12-26_378FSTM-2026_435969.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 10:00 | 70/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-28_70-2026_436186.md) | Commune AGHBAL | BERKANE |
 
-## Clôturés (56)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:30 | 38/2026 | [Extension d’eau potable aux douar Ait hassou Adghagh](2026-12-25_38-2026_435547.md) | Commune TIZGUITE | IFRANE |
+| 25/12/2026 12:00 | 16/2026 | [Travaux de renforcement de l’alimentation en eau potable de l’EMFMBTP SETTAT.](2026-12-25_16-2026_435354.md) | OFPPT / ECOLE MOHAMMED VI DE FORMATION DANS LES METIERS DU BATIMENT ET DES TRAVAUX PUBLICS | MAROC, SETTAT |
+| 25/12/2026 11:00 | 37/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ELWOROUD ET LOGEMENT CAÏD ANNEXE ELWOROUD A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_37-BG-2026_435194.md) | Gouverneur de la Province de Tinghir | TINGHIR |
+| 25/12/2026 11:00 | 38/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ENNASSIM ET LOGEMENT CAÏD ANNEXE ENNASSIM A LA CT KELAAT M’GOUNA RELEVAN](2026-12-25_38-BG-2026_435191.md) | Gouverneur de la Province de Tinghir | TINGHIR |
+| 25/12/2026 09:00 | 29/2026 | [Travaux de branchement d'électricité de l'annexe du centre régional des métiers d'enseignement et de formation de la rég](2026-12-25_29-2026_435307.md) | CENTRE REGIONAL DES METIERS DE L’EDUCATION ET DE LA FORMATION DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 24/12/2026 15:00 | 33/2026 | [Electrification en réseau basse tension d’un puits sis au village EL HARET CT M’ZEFROUNE province ouezzane](2026-12-24_33-2026_435015.md) | Commune rurale de MZEFROUNE | OUEZZANE |
 | 24/12/2026 15:00 | 68/2026/CM | [Travaux d’extension du réseau d’alimentation en eau potable par l’ajout de bornes fontaines dans 6 douars de la commune ](2026-12-24_68-2026-CM_434966.md) | COMMUNE MSILA | TAZA |
 | 23/12/2026 15:30 | 18/2026 | [Travaux d’alimentation en eau potable par L’équipement, et la création de quatre (4) puits aux douars de Tafdoult, Aoura](2026-12-23_18-2026_434146.md) | Commune rurale de OUAOUMANA | KHENIFRA |

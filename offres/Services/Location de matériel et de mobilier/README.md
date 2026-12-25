@@ -2,16 +2,20 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (4)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 09:30 | 36/BC-ENSMR/2026 | [Location de matériel et d’outillage pour la Mini Journée Sportive organisée par les élèves ingénieurs de l’Ecole Nationa](2026-12-28_36-BC-ENSMR-2026_435930.md) | ECOLE NATIONALE SUPERIEURE DES MINES DE RABAT | MAROC, RABAT |
+| 28/12/2026 10:30 | 97/2026 | [Location de matériel de fête à l’occasion des festivités année AMAZIGH 2027 pendant 5 jours dans les espaces désignées](2026-12-28_97-2026_436641.md) | Commune urbaine de TIZNIT | TIZNIT |
+| 28/12/2026 11:00 | 134/2026 | [Location des photocopieurs et imprimantes pour la polyclinique CNSS Tanger](2026-12-28_134-2026_436787.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 12:00 | 117/2026 | [location des imprimantes et photocopieurs u compris le consommable nécessaire pour la polyclinique cnss el jadida](2026-12-30_117-2026_436514.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+
+## Clôturés (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 25/12/2026 12:00 | 110/2026 | [Location d’un appareil de phacoémulsification pour une durée de 12 mois au profit de la polyclinique CNSS Kenitra.](2026-12-25_110-2026_434867.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
-
-## Clôturés (18)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 12:00 | 28/2026 | [location d'engins pour aménagement de pistes](2026-12-24_28-2026_434279.md) | Commune AGAFAY | MARRAKECH |
 | 24/12/2026 12:00 | 82/2026 | [Location de mobilier, matériel et équipements relative à l’organisation de la foire pour la Foire de l'Artisanat de Taro](2026-12-24_82-2026_434559.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 23/12/2026 15:40 | 42/2026 | [LOCATION DES MATERIELS DES FËTES AU PROFIT DU COMMUNE DE BERKANE.](2026-12-23_42-2026_434249.md) | Commune urbaine de BERKANE | BERKANE |

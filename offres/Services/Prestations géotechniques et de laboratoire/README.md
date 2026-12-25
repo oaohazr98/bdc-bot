@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 10:00 | SODEP/S/35/2026 | [Réalisation d’essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des deux pistes de Talmes](2026-12-25_SODEP-S-35-2026_434918.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 25/12/2026 15:00 | 36/2026/BP | [suivi essais et contrôle de la qualité des Travaux de construction d’un pont au douar Ait Khouya Aguelmam n’maimi à la c](2026-12-25_36-2026-BP_435141.md) | Province de KHENIFRA | KHENIFRA |
 | 25/12/2026 15:00 | 16/2026 | [Assistance technique et contrôle de la qualité des travaux d'aménagement et de dallage d'une piste au douar IMSKERN, com](2026-12-25_16-2026_435427.md) | Commune TANALT | CHTOUKA-AIT BAHA |
 | 25/12/2026 15:50 | 40/2026 | [Essais de laboratoire et contrôle de la qualité des matériaux et des travaux de construction et d’aménagement des pistes](2026-12-25_40-2026_435809.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
@@ -18,10 +17,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (27)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 10:00 | SODEP/S/35/2026 | [Réalisation d’essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des deux pistes de Talmes](2026-12-25_SODEP-S-35-2026_434918.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 24/12/2026 14:00 | 72/BC/2026 | [Diagnostic et expertise technique des éléments de structure des locaux du dortoir de l’internat du lycée technique AL ID](2026-12-24_72-BC-2026_434909.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 24/12/2026 13:00 | 12/BG/2026 | [Etude géotechnique et contrôle de la qualité des travaux de construction d'un bâtiment pour les forces auxiliaires au ni](2026-12-24_12-BG-2026_434629.md) | WALI DE LA REGION DAKHLA OUED EDDAHAB GOUVERNEUR OUED EDDAHAB | OUED ED DAHAB |
 | 24/12/2026 10:00 | SODEP/S/34/2026 | [Réalisation d'essais et de contrôles de laboratoire des ouvrages hydrauliques et de protection des pistes de Talmest et ](2026-12-24_SODEP-S-34-2026_434515.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |

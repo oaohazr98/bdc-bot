@@ -2,22 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 09:00 | 161/2026 | [Fourniture et installation d'une pompe immergée 15 CV, type ATX 1224, en inox, diamètre 6 pouces ou équivalent, y compri](2026-12-25_161-2026_435297.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
-| 25/12/2026 09:00 | 14/2026 | [Implantation des panneaux de signalisation](2026-12-25_14-2026_435296.md) | Commune rurale de MECHRAA BEN ABBOU | SETTAT |
-| 25/12/2026 10:00 | 17/2026 | ❌ [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h](2026-12-25_17-2026_435253.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-| 25/12/2026 10:00 | 115/FSSM/2026 | [Achat et installation d’une Panneaux d’affichage LED au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-25_115-FSSM-2026_434838.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
-| 25/12/2026 11:40 | HER/44/2026 | [TRAVAUX DES INSTALLATIONS DE CLIMATISATION ET DE TRAITEMENT D'AIR](2026-12-25_HER-44-2026_435058.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 12:00 | 18/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du CRMEF-RSK.](2026-12-25_18-2026_435280.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-| 25/12/2026 12:00 | 78/ESTKS/2026 | [Fourniture et pose de projecteurs solaires LED pour éclairage extérieur au profit de l’Ecole Supérieure de Technologie d](2026-12-25_78-ESTKS-2026_435458.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 25/12/2026 12:00 | 22/2026 | [Achat et installation des caméras de surveillance au siège de la Commune Ain Orma](2026-12-25_22-2026_435333.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
-| 25/12/2026 12:00 | BC078-FSTS-2026 | [Travaux d’aménagement de l’installation électrique dans le cadre du projet Fihri de la Faculté des Sciences et Technique](2026-12-25_BC078-FSTS-2026_435319.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
-| 25/12/2026 12:00 | 17/12/FNC/2026 | [Travaux d'installation d'un variateur de fréquence triphasé pour commande de pompe électrique.](2026-12-25_17-12-FNC-2026_435462.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 25/12/2026 13:00 | 27/2026 | [Acquisition et installation d'un pont bascule au marché de gros au profit de la Commune de Safi – Province de Safi – Rég](2026-12-25_27-2026_435548.md) | Commune urbaine de SAFI | SAFI |
 | 25/12/2026 14:00 | 43/2026 | [Fourniture et Travaux d’installation des pompes de deux fourrages aux quartiers talaint 1 et laazib à la commune l’qliaa](2026-12-25_43-2026_435428.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
 | 25/12/2026 14:00 | 23/ONOUSC/2026 | [Travaux d'installation de rayonnage léger pour les locaux d’archives de l’ONOUSC.](2026-12-25_23-ONOUSC-2026_435423.md) | OFFICE NATIONAL DES OEUVRES UNIVERSITAIRES SOCALES ET CULTURELLES | MAROC, RABAT |
 | 25/12/2026 15:10 | 63/ENCG-UMI-2026 | [FOURNITURE ET INSTALLATION DE TROIS CLIMATISSEURS SPLIT MURAL 12000BTU](2026-12-25_63-ENCG-UMI-2026_435050.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
@@ -30,20 +18,37 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 26/12/2026 14:30 | 155/2026 | [Fourniture et installation de projecteurs d'extérieur](2026-12-26_155-2026_436315.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 15:00 | 1/11/12/FNC/2026 | [Acquisition et installation d’extincteurs au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-26_1-11-12-FNC-2026_435795.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 28/12/2026 09:00 | 111/2026 | [Changement des installations fluides au profit de la polyclinique CNSS KENITRA](2026-12-28_111-2026_436203.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 28/12/2026 09:00 | 05/2026-ANAPEC-TTA | [Installation du local technique et aménagement du réseau informatique de la Direction Régional de l’ANAPEC Tanger-Tétoua](2026-12-28_05-2026-ANAPEC-TTA_436394.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 09:30 | 06/2026-ANAPEC-TTA | [Installation du local technique et aménagement du réseau informatique de l’agence d’ANAPEC Tétouan.](2026-12-28_06-2026-ANAPEC-TTA_436415.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TETOUAN |
 | 28/12/2026 10:00 | 86/2026/TDL | [Travaux d'aménagement et d'installation du réseau d'irrigation pour une superficie de 2,5 hectares au domaine expériment](2026-12-28_86-2026-TDL_436007.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 85/2026/TDL | [Travaux d'aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-28_85-2026-TDL_436001.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 26/12/PUCD/2026 | [Fourniture et installation d'un système de vidéosurveillance au profit de la Présidence de l’Université Chouaib Doukkali](2026-12-28_26-12-PUCD-2026_435530.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:00 | 183/2026 | [Travaux d’installation, de matériel divers au profit de la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_183-2026_436531.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 11:00 | 62/2026/EACCE | [Fourniture et pose de sèches mains automatiques au niveau du siège de l’EACCE y compris toutes sujétions.](2026-12-28_62-2026-EACCE_436312.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 28/12/2026 11:00 | 61/2026/EACCE | [Fourniture et pose des chauffe-eau au niveau du siège de l’EACCE y compris toutes sujétions.](2026-12-28_61-2026-EACCE_436300.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
 | 28/12/2026 12:00 | AA022/2026/DRHMAS | [Renouvellement et mise à niveau des installations de câblage du réseau informatique et des installations électriques au ](2026-12-28_AA022-2026-DRHMAS_436473.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
+| 28/12/2026 12:00 | 52/2026 | [l’acquisition et installation d’un extracteur à air au siège de la sûreté provinciale d’El Jadida](2026-12-28_52-2026_436064.md) | CHEF DE LA SURETE D'EL JADIDA | EL JADIDA |
 | 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (152)
+## Clôturés (164)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 13:00 | 27/2026 | [Acquisition et installation d'un pont bascule au marché de gros au profit de la Commune de Safi – Province de Safi – Rég](2026-12-25_27-2026_435548.md) | Commune urbaine de SAFI | SAFI |
+| 25/12/2026 12:00 | 18/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du CRMEF-RSK.](2026-12-25_18-2026_435280.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 25/12/2026 12:00 | 78/ESTKS/2026 | [Fourniture et pose de projecteurs solaires LED pour éclairage extérieur au profit de l’Ecole Supérieure de Technologie d](2026-12-25_78-ESTKS-2026_435458.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 25/12/2026 12:00 | 22/2026 | [Achat et installation des caméras de surveillance au siège de la Commune Ain Orma](2026-12-25_22-2026_435333.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
+| 25/12/2026 12:00 | BC078-FSTS-2026 | [Travaux d’aménagement de l’installation électrique dans le cadre du projet Fihri de la Faculté des Sciences et Technique](2026-12-25_BC078-FSTS-2026_435319.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
+| 25/12/2026 12:00 | 17/12/FNC/2026 | [Travaux d'installation d'un variateur de fréquence triphasé pour commande de pompe électrique.](2026-12-25_17-12-FNC-2026_435462.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 25/12/2026 11:40 | HER/44/2026 | [TRAVAUX DES INSTALLATIONS DE CLIMATISATION ET DE TRAITEMENT D'AIR](2026-12-25_HER-44-2026_435058.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 25/12/2026 11:30 | BCHPAS/38/2026 | [INSTALLATIONS TECHNIQUES DIVERS AU NIVEAU DE L'HÔPITAL UNIVERSITAIRE PSYCHIATRIQUE AR-RAZI SALE](2026-12-25_BCHPAS-38-2026_434395.md) | HOPITAL ARRAZI - SALE | SALE |
+| 25/12/2026 10:00 | 17/2026 | ❌ [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h](2026-12-25_17-2026_435253.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 25/12/2026 10:00 | 115/FSSM/2026 | [Achat et installation d’une Panneaux d’affichage LED au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-25_115-FSSM-2026_434838.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 25/12/2026 09:00 | 161/2026 | [Fourniture et installation d'une pompe immergée 15 CV, type ATX 1224, en inox, diamètre 6 pouces ou équivalent, y compri](2026-12-25_161-2026_435297.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
+| 25/12/2026 09:00 | 14/2026 | [Implantation des panneaux de signalisation](2026-12-25_14-2026_435296.md) | Commune rurale de MECHRAA BEN ABBOU | SETTAT |
 | 24/12/2026 15:30 | 138/2026 | [Fourniture et installation des extincteurs](2026-12-24_138-2026_435044.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 15:00 | 42/2026 | [Fourniture et Travaux d’installation des pompes de deux fourrages aux quartiers talaint 1 et laazib à la commune l’qliaa](2026-12-24_42-2026_435081.md) | Commune Urbaine de LQLIAA | INEZGANE-AIT MELLOUL |
 | 24/12/2026 12:00 | 22/12/fnc/2026 | [installation électrique pour les quatre salles K1-K2-K3-K6 au profit de l’ENSA-A 2026.](2026-12-24_22-12-fnc-2026_434672.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
@@ -132,15 +137,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 14/12/2026 21:00 | 5/2026 | [Installation de panneaux de signalisation faisant suite à la nouvelle structure gouvernementale et relevant de la Direct](2026-12-14_5-2026_429557.md) | DIRECTEUR REGIONAL DU MINISTERE DE L'ENERGIE ET MINES TANGER | TANGER-ASSILAH, TETOUAN, AL HOCEIMA |
 | 14/12/2026 20:00 | 255/2026DMSPSNADOR | [Travaux d’installation d'un système de distribution des tickets numérotés.](2026-12-14_255-2026DMSPSNADOR_429529.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 14/12/2026 16:00 | 26/2026 | [« Entretien et réparation des immeubles » au profit de l’ISTA Génie Mécanique Maârif Casablanca, Complexe Anfa (fournitu](2026-12-14_26-2026_426620.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
-| 14/12/2026 16:00 | 20/2026 | [Travaux d’installation de matériels divers ( matériel technique des ateliers de l’ISAT de Dakhla ,matériel et équipement](2026-12-14_20-2026_427781.md) | DIRECTION REGIONALE L'ARTISANAT ET DE L'ECONOMIE SOCIALE DAKHLA OUED EDDAHABDD | OUED ED DAHAB, DAKHLA |
-| 14/12/2026 15:00 | 35/2026/DPJT | [Fourniture et installation des moniteurs de visualisation au profit des Tribunaux de la Circonscription Judicaire de Tan](2026-12-14_35-2026-DPJT_429333.md) | DIRECTION PROVINCIALE DE LA JUSTICE A TANGER | TANGER-ASSILAH |
-| 14/12/2026 14:00 | 62/2026 | [TRAVAUX D’INSTALLATION D’UN SYSTEME DE VIDEOSURVEILLANCE AUX LOCAUX RELEVANT DE LA DIRECTION PROVINCIALE DE L'EQUIPEMENT](2026-12-14_62-2026_429251.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
-| 14/12/2026 13:00 | 42/ENCGF/2026 | [Travaux d’installation du matériel audio-visuel au profit de l’Ecole Nationale de Commerce et de Gestion de Fès.](2026-12-14_42-ENCGF-2026_427128.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION FES | FES |
-| 14/12/2026 13:00 | AA_BC_67_2026SPORT | [TRAVAUX D’INSTALLATION ET ENTRETIEN DES ARTICLES PLOMBRIE ET OUTILLAGE DE QUINCAILLERIE POUR LES INFRASTRUCTURES SPORTIF](2026-12-14_AA_BC_67_2026SPORT_429275.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 14/12/2026 12:30 | AA_BC_66_2026SPORT | [TRAVAUX D’INSTALLATION ET ENTRETIEN ELECTRIQUES ELECTRONIQUES ET TECHNIQUES POUR LES INFRASTRUCTURES SPORTIFS ET SON ADM](2026-12-14_AA_BC_66_2026SPORT_429270.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
-| 14/12/2026 12:00 | BC15/2026/DPAK | [ACQUISITION ET INSTALLATION D’UN CHAUFFE-EAU ÉLECTRIQUE AU PROFIT DES SERVICES DE LA DIRECTION PROVINCIALE DE L’AGRICULT](2026-12-14_BC15-2026-DPAK_427539.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHENIFRA | KHENIFRA |
-| 14/12/2026 12:00 | 237/26 | [FOURNITURE ET POSE DES CHAUFFE-EAU ELECTRIQUE AUX SERVICES DU CHP DE JERADA](2026-12-14_237-26_428675.md) | Centre Hospitalier Provincial de Jerada | JERADA |
-| 14/12/2026 12:00 | 32/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-14_32-2026_420012.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-| 14/12/2026 12:00 | 106/ISITT/2026 | [Travaux d'installation de climatiseurs réversibles au profit de l'Institut Supérieur International du Tourisme de Tanger](2026-12-14_106-ISITT-2026_429260.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |
-| 14/12/2026 11:00 | 05/12/PUCD/2026 | [Fourniture et installation d'un système de vidéosurveillance au profit de la Présidence de l’Université Chouaib Doukkali](2026-12-14_05-12-PUCD-2026_426512.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 14/12/2026 11:00 | 19/2026 | [ACQUISITION ET POSE DE CAMERA DE SURVEILLANCE POUR LA COMMUNE FOUM JEMAA.](2026-12-14_19-2026_426758.md) | Commune rurale de FOUM JEMAA | AZILAL |

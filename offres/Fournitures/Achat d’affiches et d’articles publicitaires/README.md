@@ -2,20 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 40/2026/ABHT | [Conception, impression, personnalisation et fourniture de supports de communication et de sensibilisation au profit de l](2026-12-28_40-2026-ABHT_436106.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
+| 28/12/2026 12:00 | 118/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani](2026-12-28_118-2026-81000_436798.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+
+## Clôturés (22)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 25/12/2026 13:00 | 35/2026 | [Achat et pose de supports de signalétique au profit du District Sanitaire Casa-Anfa (Hôpital régional Moulay Youssef et ](2026-12-25_35-2026_435565.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 | 25/12/2026 12:00 | BDC86/GISCAE/2026 | [Articles publicitaires.](2026-12-25_BDC86-GISCAE-2026_416128.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
 | 25/12/2026 12:00 | BDC90/GISCAE/2026 | [Conception, réalisation et impression des supports de communications.](2026-12-25_BDC90-GISCAE-2026_419216.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |
-| 25/12/2026 13:00 | 35/2026 | [Achat et pose de supports de signalétique au profit du District Sanitaire Casa-Anfa (Hôpital régional Moulay Youssef et ](2026-12-25_35-2026_435565.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 28/12/2026 12:00 | 40/2026/ABHT | [Conception, impression, personnalisation et fourniture de supports de communication et de sensibilisation au profit de l](2026-12-28_40-2026-ABHT_436106.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
-
-## Clôturés (18)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 14:30 | 98/2026/CJ | [Fourniture de panneaux de signalisation routière et d’équipements de balisage](2026-12-24_98-2026-CJ_434982.md) | Commune urbaine de JERADA | JERADA |
 | 24/12/2026 13:00 | 12/CPMAC/2026 | [Acquisition de coffrets agendas et accessoires institutionnels personnalisés, année 2027](2026-12-24_12-CPMAC-2026_434902.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 23/12/2026 15:00 | 19/2026 | [fourniture et pose des plaques de signalisation verticales à Ia Commune Haddada](2026-12-23_19-2026_434310.md) | Collectivité territoriale de HADDADA | KENITRA |

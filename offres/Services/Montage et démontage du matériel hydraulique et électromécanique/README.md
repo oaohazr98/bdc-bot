@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:00 | 116/2026/81000 | [Prestations de vidange, de dégazage, de nettoyage et de mise hors service de la citerne de gasoil, y compris son démonta](2026-12-28_116-2026-81000_436669.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 
 ## Clôturés (2)
 
