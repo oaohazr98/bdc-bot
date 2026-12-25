@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (101)
+## ⏳ En cours (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -96,9 +96,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 120/FSSM/2026 | [Entretien et réparation du sol de type « Maghssoul » (mignonette lavée) à la Faculté des Sciences Semlalia de Marrakech](2026-12-29_120-FSSM-2026_436243.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 10:00 | 47-2026 | [TRAVAUX DE SIGNALISATION DIRECTIONNELLE PAR PEINTURE AU SOL, DEPUIS LE PORTAIL PRINCIPAL VERS LES DIFFERENTS SERVICES DE](2026-12-29_47-2026_437095.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 | 29/12/2026 10:00 | 70/2026 | [: Vérification, entretien et recharge des extincteurs au profit de la prison locale TOULAL 2.](2026-12-29_70-2026_437020.md) | DIRECTEUR DE LA PRISON LOCALE DE TOULAL 2 | MEKNES |
+| 29/12/2026 10:00 | 16/DR-Tanger/2026 | [Travaux d’aménagement des façades extérieures et de remise à niveau des installations électriques du siège de la Directi](2026-12-29_16-DR-Tanger-2026_437218.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 12:00 | 22/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga.](2026-12-29_22-2026_436519.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 29/12/2026 12:00 | 18/IMANOR/2026 | [TRAVAUX DE PEINTURE EXTERIEURE DE LA FACADE DU BATIMENT DE L'IMANOR](2026-12-29_18-IMANOR-2026_430566.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |
 | 29/12/2026 12:00 | 15/INV/2026 | [Travaux de démolition de trois bâtiments administratifs et d’une clôture – Direction provinciale de Tanger Assilah](2026-12-29_15-INV-2026_437169.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
+| 29/12/2026 12:00 | 59/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-29_59-2026_436714.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 | 29/12/2026 13:00 | 131/2026/CHM6M | [Travaux de rénovation de la canalisation extérieur d’alimentation en eau potable, à l’arrière du bâtiment de la maternit](2026-12-29_131-2026-CHM6M_436690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |

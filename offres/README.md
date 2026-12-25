@@ -1,17 +1,17 @@
 # Bons de commande par domaine
 
-Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
+Mis à jour le 25/12/2026 à 20:57. **1429** avis en cours.
 
-## 🛒 Fournitures (909 en cours)
+## 🛒 Fournitures (912 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
 | [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **181** | 1480 |
 | [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **94** | 782 |
 | [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **75** | 691 |
-| [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **50** | 564 |
+| [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **51** | 565 |
 | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **41** | 263 |
-| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **39** | 389 |
+| [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **40** | 390 |
 | [Fourniture de verrerie, petit matériel et outillage de laboratoire](Fournitures/Fourniture%20de%20verrerie%2C%20petit%20mat%C3%A9riel%20et%20outillage%20de%20laboratoire/README.md) | **34** | 171 |
 | [Achat de matériel audiovisuel, sonore et de mise en lumière](Fournitures/Achat%20de%20mat%C3%A9riel%20audiovisuel%2C%20sonore%20et%20de%20mise%20en%20lumi%C3%A8re/README.md) | **28** | 235 |
 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en](Fournitures/Achat%20de%20cartables%2C%20de%20livres%2C%20de%20manuels%2C%20et%20de%20fournitures%20scolaires%20et%20de%20mat%C3%A9riel%20d%E2%80%99en/README.md) | **26** | 180 |
@@ -60,6 +60,7 @@ Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
 | [Fournitures électriques (ONDA)](Fournitures/Fournitures%20%C3%A9lectriques%20%28ONDA%29/README.md) | **1** | 5 |
 | [Matériel et installations logistiques (ONDA)](Fournitures/Mat%C3%A9riel%20et%20installations%20logistiques%20%28ONDA%29/README.md) | **1** | 2 |
 | [Matériel médical pour unité médicale d’urgence (ONDA)](Fournitures/Mat%C3%A9riel%20m%C3%A9dical%20pour%20unit%C3%A9%20m%C3%A9dicale%20d%E2%80%99urgence%20%28ONDA%29/README.md) | **1** | 2 |
+| [Matériel électrique, de groupes électrogènes, d’électropompes et de motopompes (ONDA)](Fournitures/Mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20%28ONDA%29/README.md) | **1** | 2 |
 | [Signalétique et signalisation (ONDA)](Fournitures/Signal%C3%A9tique%20et%20signalisation%20%28ONDA%29/README.md) | **1** | 4 |
 | [Achat de cartes géographiques, topographiques, géologiques et de photographies aériennes](Fournitures/Achat%20de%20cartes%20g%C3%A9ographiques%2C%20topographiques%2C%20g%C3%A9ologiques%20et%20de%20photographies%20a%C3%A9riennes/README.md) | **0** | 2 |
 | [Achat de matériel de navigation et de transmission](Fournitures/Achat%20de%20mat%C3%A9riel%20de%20navigation%20et%20de%20transmission/README.md) | **0** | 6 |
@@ -78,7 +79,6 @@ Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
 | [Matériel de bureau (ONDA)](Fournitures/Mat%C3%A9riel%20de%20bureau%20%28ONDA%29/README.md) | **0** | 1 |
 | [Matériel de sonorisation de téléphonie et de télécommunication (ONDA)](Fournitures/Mat%C3%A9riel%20de%20sonorisation%20de%20t%C3%A9l%C3%A9phonie%20et%20de%20t%C3%A9l%C3%A9communication%20%28ONDA%29/README.md) | **0** | 2 |
 | [Matériel informatique et pièces de rechange (ONDA)](Fournitures/Mat%C3%A9riel%20informatique%20et%20pi%C3%A8ces%20de%20rechange%20%28ONDA%29/README.md) | **0** | 1 |
-| [Matériel électrique, de groupes électrogènes, d’électropompes et de motopompes (ONDA)](Fournitures/Mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20%28ONDA%29/README.md) | **0** | 1 |
 | [Matériels de lutte contre l’incendie (ONDA)](Fournitures/Mat%C3%A9riels%20de%20lutte%20contre%20l%E2%80%99incendie%20%28ONDA%29/README.md) | **0** | 1 |
 | [Mobilier de bureau (ONDA)](Fournitures/Mobilier%20de%20bureau%20%28ONDA%29/README.md) | **0** | 1 |
 | [Mobilier d’aérogare (ONDA)](Fournitures/Mobilier%20d%E2%80%99a%C3%A9rogare%20%28ONDA%29/README.md) | **0** | 2 |
@@ -86,13 +86,13 @@ Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
 | [Pièces de rechange pour matériel technique (ONDA)](Fournitures/Pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20%28ONDA%29/README.md) | **0** | 2 |
 | [Produits alimentaires pour usage humain et animal (ONDA)](Fournitures/Produits%20alimentaires%20pour%20usage%20humain%20et%20animal%20%28ONDA%29/README.md) | **0** | 1 |
 
-## 🧰 Services (335 en cours)
+## 🧰 Services (338 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20technique%2C%20de%20mobilier%20et%20des%20installations%20techniques/README.md) | **51** | 277 |
 | [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **49** | 547 |
-| [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **48** | 347 |
+| [Prestations d’impression, de tirage, de reproduction et de photographie](Services/Prestations%20d%E2%80%99impression%2C%20de%20tirage%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **49** | 348 |
 | [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **38** | 163 |
 | [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **36** | 393 |
 | [Prestations topographiques et océanographiques](Services/Prestations%20topographiques%20et%20oc%C3%A9anographiques/README.md) | **13** | 88 |
@@ -103,8 +103,8 @@ Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
 | [Prestations de remise en état et de recharge des extincteurs](Services/Prestations%20de%20remise%20en%20%C3%A9tat%20et%20de%20recharge%20des%20extincteurs/README.md) | **8** | 42 |
 | [Prestations géotechniques et de laboratoire](Services/Prestations%20g%C3%A9otechniques%20et%20de%20laboratoire/README.md) | **8** | 40 |
 | [Entretien et maintenance de logiciels et de progiciels](Services/Entretien%20et%20maintenance%20de%20logiciels%20et%20de%20progiciels/README.md) | **5** | 26 |
+| [Location de moyens de transport des personnes (voitures et autocars)](Services/Location%20de%20moyens%20de%20transport%20des%20personnes%20%28voitures%20et%20autocars%29/README.md) | **5** | 37 |
 | [Location de matériel et de mobilier](Services/Location%20de%20mat%C3%A9riel%20et%20de%20mobilier/README.md) | **4** | 23 |
-| [Location de moyens de transport des personnes (voitures et autocars)](Services/Location%20de%20moyens%20de%20transport%20des%20personnes%20%28voitures%20et%20autocars%29/README.md) | **4** | 36 |
 | [Organisation de manifestations culturelles, scientifiques et sportives](Services/Organisation%20de%20manifestations%20culturelles%2C%20scientifiques%20et%20sportives/README.md) | **4** | 68 |
 | [Location d’engins et de moyens de transport de matériels et matériaux et d’engins](Services/Location%20d%E2%80%99engins%20et%20de%20moyens%20de%20transport%20de%20mat%C3%A9riels%20et%20mat%C3%A9riaux%20et%20d%E2%80%99engins/README.md) | **3** | 72 |
 | [Entretien et réparation des équipements et installation technique (ONDA)](Services/Entretien%20et%20r%C3%A9paration%20des%20%C3%A9quipements%20et%20installation%20technique%20%28ONDA%29/README.md) | **2** | 4 |
@@ -116,6 +116,7 @@ Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
 | [Entretien, dépoussiérage et traitement chimique des archives et des livres](Services/Entretien%2C%20d%C3%A9poussi%C3%A9rage%20et%20traitement%20chimique%20des%20archives%20et%20des%20livres/README.md) | **1** | 1 |
 | [Etalonnage et calibrage des appareils de mesure (ONDA)](Services/Etalonnage%20et%20calibrage%20des%20appareils%20de%20mesure%20%28ONDA%29/README.md) | **1** | 3 |
 | [Etudes et conseil (ONDA)](Services/Etudes%20et%20conseil%20%28ONDA%29/README.md) | **1** | 2 |
+| [Gestion multiservices des bâtiments (ONDA)](Services/Gestion%20multiservices%20des%20b%C3%A2timents%20%28ONDA%29/README.md) | **1** | 1 |
 | [Montage et démontage du matériel hydraulique et électromécanique](Services/Montage%20et%20d%C3%A9montage%20du%20mat%C3%A9riel%20hydraulique%20et%20%C3%A9lectrom%C3%A9canique/README.md) | **1** | 3 |
 | [Prestations de contrôle et d’analyse des échantillons prélevés sur les produits, matériel](Services/Prestations%20de%20contr%C3%B4le%20et%20d%E2%80%99analyse%20des%20%C3%A9chantillons%20pr%C3%A9lev%C3%A9s%20sur%20les%20produits%2C%20mat%C3%A9riel/README.md) | **1** | 25 |
 | [Prestations de désinsectisation, de dératisation et prestations de lutte contre les animau](Services/Prestations%20de%20d%C3%A9sinsectisation%2C%20de%20d%C3%A9ratisation%20et%20prestations%20de%20lutte%20contre%20les%20animau/README.md) | **1** | 2 |
@@ -142,20 +143,20 @@ Mis à jour le 25/12/2026 à 20:53. **1420** avis en cours.
 | [Services cloud](Services/Services%20cloud/README.md) | **0** | 2 |
 | [Traduction simultanée et traduction des documents et des œuvres littéraires, scientifiques](Services/Traduction%20simultan%C3%A9e%20et%20traduction%20des%20documents%20et%20des%20%C5%93uvres%20litt%C3%A9raires%2C%20scientifiques/README.md) | **0** | 2 |
 
-## 🏗️ Travaux (176 en cours)
+## 🏗️ Travaux (179 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **101** | 813 |
+| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **103** | 815 |
 | [Travaux d’installation de matériels divers](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers/README.md) | **36** | 207 |
 | [Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20ouvrages%2C%20voies%20et%20r%C3%A9seaux/README.md) | **25** | 235 |
 | [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **4** | 72 |
 | [Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20des%20espaces%20verts%20avec%20ou%20sans%20fourniture%20de%20graines%20et%20plantes/README.md) | **4** | 79 |
 | [Travaux d’équipement et de renforcement des postes MT BT du réseau d’électricité](Travaux/Travaux%20d%E2%80%99%C3%A9quipement%20et%20de%20renforcement%20des%20postes%20MT%20BT%20du%20r%C3%A9seau%20d%E2%80%99%C3%A9lectricit%C3%A9/README.md) | **4** | 27 |
+| [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **1** | 17 |
 | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs (ONDA)](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs%20%28ONDA%29/README.md) | **1** | 4 |
 | [Travaux d’installation de matériels divers (ONDA)](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers%20%28ONDA%29/README.md) | **1** | 4 |
 | [Travaux de branchement et d’extension du réseau d’eau potable et d’électricité (ONDA)](Travaux/Travaux%20de%20branchement%20et%20d%E2%80%99extension%20du%20r%C3%A9seau%20d%E2%80%99eau%20potable%20et%20d%E2%80%99%C3%A9lectricit%C3%A9%20%28ONDA%29/README.md) | **0** | 1 |
-| [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **0** | 16 |
 | [Travaux de signalétique et de signalisation (ONDA)](Travaux/Travaux%20de%20signal%C3%A9tique%20et%20de%20signalisation%20%28ONDA%29/README.md) | **0** | 2 |
 | [Travaux d’aménagement et d’entretien des installations militaires](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20et%20d%E2%80%99entretien%20des%20installations%20militaires/README.md) | **0** | 3 |
 | [Travaux d’aménagement, d’entretien et de réparation des bâtiments techniques (ONDA)](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20techniques%20%28ONDA%29/README.md) | **0** | 7 |

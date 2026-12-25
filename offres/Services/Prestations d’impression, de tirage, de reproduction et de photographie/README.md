@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | 2026/DP/14 | [PRESTATIONS D’IMPRESSIONS](2026-12-28_2026-DP-14_436672.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 28/12/2026 14:30 | 88/ONSSA/DRFM/2026 | [Prestations de conception, Edition et impression pour le compte de la direction régionale de l’ONSSA de Fès-Meknès](2026-12-28_88-ONSSA-DRFM-2026_437062.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 28/12/2026 14:45 | 13/12/FNC/2026 | [Impression des T-shirt et casquette sport pour le compte de la Présidence de l’Université Ibn Zohr.](2026-12-28_13-12-FNC-2026_434306.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 15:00 | 60/2026 | [Conception et impression d’ouvrage](2026-12-28_60-2026_436734.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 | 28/12/2026 16:00 | BC42/2026/ABHS | [Conception et impression des supports de communication de l’Agence du bassin du Sebou.](2026-12-28_BC42-2026-ABHS_436080.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 28/12/2026 16:00 | 61Bis/2026 | [Publications et impressions pour le compte de l’Ecole Normale Supérieure de Fès.](2026-12-28_61Bis-2026_436812.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 28/12/2026 16:00 | 46-ABHOER-2026 | [Edition et impression de documents.](2026-12-28_46-ABHOER-2026_437112.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |

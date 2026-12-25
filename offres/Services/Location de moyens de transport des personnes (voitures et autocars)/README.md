@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 09:00 | 383FSTM/2026 | [Location de matériel de transport](2026-12-28_383FSTM-2026_436797.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 11:00 | 01/2027 | [Location d’une voiture légère sans chauffeur pour les raisons de service de la commune territoriale de Sidi M’Hamed Ou M](2026-12-28_01-2027_437252.md) | Commune rurale de S. M'HAMED OU MARZOUQ | ESSAOUIRA |
 | 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 28/12/2026 12:00 | 16/2026 | [Relatif à la location d’une voiture](2026-12-28_16-2026_436456.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 28/12/2026 14:00 | 79/CF/2026 | [location de matériel de transport pour le compte de la Faculté des Sciences de l'Éducation.](2026-12-28_79-CF-2026_436235.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |

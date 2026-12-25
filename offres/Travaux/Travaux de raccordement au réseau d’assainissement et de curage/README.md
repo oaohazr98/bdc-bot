@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 29/12/2026 12:00 | 20/2026/CBS | [Curage du réseau d’assainissement de la Commune de Bni Smih](2026-12-29_20-2026-CBS_436636.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 
 ## Clôturés (16)
 

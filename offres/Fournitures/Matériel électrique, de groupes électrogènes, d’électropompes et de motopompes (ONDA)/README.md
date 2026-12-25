@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 29/12/2026 18:00 | 040/ACHAT/ONDA/DKH/2026 | [FOURNITURE ET POSE DE MOTOPOMPE ET RENOVATION DES CONDUITES EN INOX ET CIRCUITS RIA DE L’AEROPORT DAKHLA](2026-12-29_040-ACHAT-ONDA-DKH-2026_437253.md) | ONDA - AEROPORT DAKHLA | MAROC, DAKHLA |
 
 ## Clôturés (1)
 
