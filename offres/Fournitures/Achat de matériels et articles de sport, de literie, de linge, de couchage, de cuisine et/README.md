@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 15:00 | 16/12/FNC/2026 | [Achat d’articles de sport au profit de l’École Supérieure de Technologie de Guelmim.](2026-12-26_16-12-FNC-2026_435007.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 26/12/2026 15:50 | 54/12/FNC/2026 | [Achat des articles de sport](2026-12-26_54-12-FNC-2026_436387.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 26/12/2026 17:00 | 12/2026 | [Achat de petit outillage et d’articles de cuisine, de service en restauration, de management hôtelier appliqué et de lin](2026-12-26_12-2026_436038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 27/12/2026 12:00 | 56/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-27_56-2026_436019.md) | Commune BNI OUAL | SIDI KACEM |
 | 27/12/2026 21:40 | 36/FNC/2026 | [Achat d'articles de sport pour le compte de l'ENCG DAKHLA](2026-12-27_36-FNC-2026_437264.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
@@ -45,14 +43,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | 149/2026/FPL | [Achat d’articles de sport au profit de la Faculté Polydisciplinaire de Larache.](2026-12-28_149-2026-FPL_437327.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 15:00 | 82/2026 | [Acquisition du matériel et des équipements de cuisine au profit des services administratifs relevant de la direction pro](2026-12-28_82-2026_435927.md) | Direction Provinciale du MEN FES | FES |
 | 29/12/2026 09:00 | BC60/2026/91100 | [Achat de petit matériel de cuisine pour la Direction Régionale CNSS Rabat-Salé.](2026-12-29_BC60-2026-91100_437075.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 29/12/2026 10:00 | 38CUAR2026 | [Achat de matériel de sport pour la Cité Universitaire Agdal](2026-12-29_38CUAR2026_437366.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 29/12/2026 12:00 | 56/2026/81700 | [ACHAT DE LINGE HOSPITALIER AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT](2026-12-29_56-2026-81700_437167.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 29/12/2026 14:30 | 87/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_87-2026-SAD-GSTTTA_436000.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 15:00 | 88/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_88-2026-SAD-GSTTTA_436627.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (226)
+## Clôturés (228)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 15:50 | 54/12/FNC/2026 | [Achat des articles de sport](2026-12-26_54-12-FNC-2026_436387.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 26/12/2026 15:00 | 16/12/FNC/2026 | [Achat d’articles de sport au profit de l’École Supérieure de Technologie de Guelmim.](2026-12-26_16-12-FNC-2026_435007.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 26/12/2026 13:00 | 36CUAR2026 | [Achat de matériel de sport pour la Cité Universitaire Agdal](2026-12-26_36CUAR2026_436204.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 26/12/2026 12:00 | 07/2026/CFPSafi | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie (Matière d'œuvre ](2026-12-26_07-2026-CFPSafi_435493.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 10:00 | 30/2026 | [ACHAT DE MATERIEL DES FETES ET PAVOISEMENT,](2026-12-26_30-2026_436017.md) | Commune rurale de S. ALI BEN HAMDOUCHE | MAROC, EL JADIDA |
@@ -151,5 +152,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:00 | 71/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-17_71-CUT-2026_430401.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 16/12/2026 23:35 | 69/2026 | [ACHAT DE MATÉRIEL DE LITERIE ET DE COUCHAGE](2026-12-16_69-2026_430836.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
 | 16/12/2026 20:20 | 46/jeunesse/2026 | [Achat de matériels de laiterie et de couchage pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA](2026-12-16_46-jeunesse-2026_430795.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 16/12/2026 16:30 | 71/2026 | [Achat de matériel de buanderie pour la colonie de vacances EL ALIA relevant de la direction Provinciale du ministère de ](2026-12-16_71-2026_430576.md) | DIRECETEURE PROVINCIAL DE LA JEUNESSE ET DES SPORTS DE MOHAMMADIA | MOHAMMADIA |
-| 16/12/2026 16:00 | 41/2026 | [Achat d’articles de sport pour la FEG USMS.](2026-12-16_41-2026_430298.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |

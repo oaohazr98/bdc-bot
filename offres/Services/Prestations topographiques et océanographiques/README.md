@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 15:25 | 5/12/INV/2026 | [Réalisation d’une étude topographique dans le cadre du projet de construction de la Faculté de Médecine Dentaire et de L](2026-12-26_5-12-INV-2026_436131.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
-| 26/12/2026 16:00 | 58/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du lycée Collégial Ouled Zidane et École ](2026-12-26_58-2026_436447.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
-| 26/12/2026 16:15 | 60/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du École Primaire Lekhlaif - Satellite Ou](2026-12-26_60-2026_436475.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
-| 26/12/2026 16:15 | 59/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du Satellite Boufekran et Satellite Echra](2026-12-26_59-2026_436464.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 27/12/2026 10:00 | 38/2026 | [Etude topographique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux)](2026-12-27_38-2026_436301.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 10:00 | 43/2026 | [etude topographique pour aménagement d'une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_43-2026_436595.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 28/12/2026 11:00 | 35/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-28_35-2026_436103.md) | Commune SOUIHLA | MAROC, MARRAKECH |
@@ -20,10 +16,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | SODEP/S/36/2026 | [Contrôle topographique des travaux de construction de deux (02) pistes dans la commune de Rbaa El Fouki, province de Taz](2026-12-28_SODEP-S-36-2026_436892.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 
-## Clôturés (75)
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:15 | 60/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du École Primaire Lekhlaif - Satellite Ou](2026-12-26_60-2026_436475.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 26/12/2026 16:15 | 59/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du Satellite Boufekran et Satellite Echra](2026-12-26_59-2026_436464.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 26/12/2026 16:00 | 58/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du lycée Collégial Ouled Zidane et École ](2026-12-26_58-2026_436447.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
+| 26/12/2026 15:25 | 5/12/INV/2026 | [Réalisation d’une étude topographique dans le cadre du projet de construction de la Faculté de Médecine Dentaire et de L](2026-12-26_5-12-INV-2026_436131.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 16:30 | 17/CPA/2026 | [Etudes et prestation topographique relative à la démolition et la reconstruction du siège de l’annexe de la province d’A](2026-12-25_17-CPA-2026_435852.md) | Province de AOUSSERD | AOUSSERD |
 | 25/12/2026 16:30 | 42/2026 | [Études parcellaires et relevés topographiques au douar Laâyoune.](2026-12-25_42-2026_435819.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 16:00 | 41/2026 | [Suivi topographique des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudi](2026-12-25_41-2026_435815.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |

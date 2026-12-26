@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 25/2026 | [Réalisation d’une expertise technique de la chaussée de la RN19 au niveau de la traversée de la ville de Nador, (section](2026-12-28_25-2026_436360.md) | Commune urbaine de NADOR | NADOR |
 | 28/12/2026 11:30 | 04/CS-DSC/2026 | [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019](2026-12-28_04-CS-DSC-2026_436039.md) | Commune urbaine de SALE | SALE |
 | 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 12:00 | 13/2026 | [EXPERTISE TECHNIQUE, DIAGNOSTIC ET AUSCULTATION DU BÂTI DU SIÈGE EXISTANT DE LA COMMUNE OULED HCINE (CONSTRUCTION ANCIEN](2026-12-29_13-2026_437375.md) | Commune rurale de OULED HCINE | EL JADIDA |
 
 ## Clôturés (53)
 

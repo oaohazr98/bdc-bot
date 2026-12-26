@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 14:30 | 41/ESTE/2026 | [Prestation d'impression](2026-12-26_41-ESTE-2026_436325.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 26/12/2026 15:30 | 69-ESEFB-2026 | [Prestation d’Impression des Documents au profit de l’école supérieure de l’éducation et de la formation de Berrechid.](2026-12-26_69-ESEFB-2026_436342.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
-| 26/12/2026 16:00 | 112/26 | [Impression de livre intitulé"المقاربات البيداغوجية الأسس والاجراءات au profit de l'ENS de Meknès](2026-12-26_112-26_435601.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 26/12/2026 17:00 | 138/2026/ENSAO | [Impression pour la cérémonie de remise des diplômes](2026-12-26_138-2026-ENSAO_436486.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 26/12/2026 18:00 | 83/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit des laboratoires de la Faculté des lettres et d](2026-12-26_83-flb-2026_436480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 26/12/2026 18:35 | BC-124/2026 | [Impression d’attestations au profit de la Présidence de l'Université sultan moulay Slimane de Béni Mellal](2026-12-26_BC-124-2026_436499.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
@@ -55,10 +52,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (306)
+## Clôturés (309)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:00 | 112/26 | [Impression de livre intitulé"المقاربات البيداغوجية الأسس والاجراءات au profit de l'ENS de Meknès](2026-12-26_112-26_435601.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
+| 26/12/2026 15:30 | 69-ESEFB-2026 | [Prestation d’Impression des Documents au profit de l’école supérieure de l’éducation et de la formation de Berrechid.](2026-12-26_69-ESEFB-2026_436342.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 26/12/2026 14:30 | 41/ESTE/2026 | [Prestation d'impression](2026-12-26_41-ESTE-2026_436325.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 26/12/2026 13:05 | 28/2026 | [Frais d’impression dans le cadre de l’organisation des Doctoriales organisées par le laboratoire LARGESS de la Faculté d](2026-12-26_28-2026_436163.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 13:00 | 27/2026 | [Frais d’impression dans le cadre de l’organisation de la journée d’études organisée par le laboratoire LARGESS de la Fac](2026-12-26_27-2026_436149.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 12:00 | 063/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-26_063-2026_436150.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | MOHAMMADIA |
@@ -156,6 +156,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 25/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-22_25-2026_433870.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 22/12/2026 10:00 | 12/12/PUCD/2026 | [Prestation d’impression d’un ouvrage au profit de la Présidence de l’UCD dans le cadre du Projet Covid-19 (PE n°5/2023).](2026-12-22_12-12-PUCD-2026_433652.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 22/12/2026 10:00 | BC-145-PR-2026 | [Prestations d’impressions des agenda et cartes de vœux pour l’université.](2026-12-22_BC-145-PR-2026_433610.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
-| 22/12/2026 10:00 | AV-48-ESTS-2026 | [Coffrets notebook avec impression du logo de l’École.](2026-12-22_AV-48-ESTS-2026_433343.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
-| 22/12/2026 09:00 | 34/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-22_34-12-FNC-2026_433802.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 21/12/2026 14:00 | BC-144-PR-2026 | [Prestations d’impressions à l’occasion de : Conférence presse décembre 2026](2026-12-21_BC-144-PR-2026_433589.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |

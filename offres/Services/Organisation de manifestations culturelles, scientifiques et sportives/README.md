@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 12:25 | 38/12/FNC/2026 | [Location d'une Salle de conférence équipée dans un hôtel 4 étoiles à Agadir avec Pousse-cafés (30 Décembre 2026) LAGAGE](2026-12-27_38-12-FNC-2026_436860.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:30 | 21/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-28_21-2026_437260.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 14:00 | 175/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-28_175-2026-FSO_436805.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 29/12/2026 10:00 | 37CUAR2026 | [frais d’organisation de manifestations culturelles et sportives à la Cité Universitaire Agdal Rabat](2026-12-29_37CUAR2026_437359.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 
 ## Clôturés (65)
 

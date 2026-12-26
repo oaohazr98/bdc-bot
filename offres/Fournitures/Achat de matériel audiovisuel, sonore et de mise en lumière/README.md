@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 16:00 | 64/ENCG-UMI-2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-26_64-ENCG-UMI-2026_436307.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 27/12/2026 14:40 | 70-ESEFB-2026 | [Acquisition, installation et mise en service d’équipements audiovisuels et de conférence au profit de l’école supérieure](2026-12-27_70-ESEFB-2026_436939.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 27/12/2026 16:00 | 146/2026/FPL | [Acquisition et installation de supports d’affichage numérique pour les besoins de la Faculté Polydisciplinaire de Larach](2026-12-27_146-2026-FPL_436967.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
@@ -26,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:30 | 108/12/FNC/2026 | [Achat de matériel audio-visuel](2026-12-28_108-12-FNC-2026_436543.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 14:00 | 26/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-28_26-2026_437294.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 15:00 | 23/DR-BENIMELLAL/2026 | [Acquisition du matériel de sonorisation destiné au siège de la Direction régionale de l'Entraide Nationale à la région d](2026-12-28_23-DR-BENIMELLAL-2026_437235.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
+| 29/12/2026 10:00 | 42/2026 | [ACQUISITION DES DETECTEURS DE SMARTPHONE ETEINT OU ALLUME AU PROFIT DE L’ECOLE SUPERIEURE DE TECHNOLOGIE KHENIFRA](2026-12-29_42-2026_437318.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 29/12/2026 10:30 | 91/2026 | [Fourniture, pose, installation et mise en service d'un écran tactile interactif 55 pouces UHD 4K et téléviseur LED 4K de](2026-12-29_91-2026_437187.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 29/12/2026 12:00 | CONS65/2026 | [Acquisition d’un équipement photographique et audiovisuel destiné à la couverture des événements, réunions, conseils et ](2026-12-29_CONS65-2026_435169.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 29/12/2026 12:00 | AA023/2026/DRHMAS | [Acquisition de téléviseurs pour système d’affichage dynamique des agences rattachées à la Direction Régionale Hay Mohamm](2026-12-29_AA023-2026-DRHMAS_436495.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
@@ -35,10 +35,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 15:00 | 26/2026 | [Acquisition de téléviseurs connectés (Smart TV) destinés à être offerts en guise de présents lors de la cérémonie d’homm](2026-12-29_26-2026_437289.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 29/12/2026 16:00 | BC45/2026/ABHS | [Fourniture de matériel de visioconférence pour besoins en communication de l’Agence du Bassin Hydraulique du Sebou sise ](2026-12-29_BC45-2026-ABHS_436731.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (210)
+## Clôturés (211)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:00 | 64/ENCG-UMI-2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-26_64-ENCG-UMI-2026_436307.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 26/12/2026 13:00 | 30/ENSSUP/2026 | [Achat de matériel audiovisuel, sonore et de mise en lumière au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_30-ENSSUP-2026_435989.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 26/12/2026 12:00 | 08/2026/INV/BM | [ACHAT DE MATERIELS AUDIOVISUEL AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-26_08-2026-INV-BM_436022.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
 | 26/12/2026 09:00 | BC47/DR-FES/2026 | [Achat du Matériel AUDIO VISUEL destinés à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et aux ](2026-12-26_BC47-DR-FES-2026_435990.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
@@ -138,4 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 09:45 | 27/12/FNC/2026 | [Acquisition de Matériel Audiovisuel pour le Département de Biologie de la Faculté des Sciences D’El Jadida.](2026-12-17_27-12-FNC-2026_430565.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
-| 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |

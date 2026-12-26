@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
-| 26/12/2026 16:00 | 68/26 | [Entretient et réparation du matériels et mobilier](2026-12-26_68-26_436361.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 27/12/2026 13:00 | 84/2026/EST/DST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-27_84-2026-EST-DST_436587.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
@@ -52,14 +50,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | HER/47/2026 | [REPARATION DES RESPIRATEURS DE REANIMATION](2026-12-29_HER-47-2026_435678.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 29/12/2026 12:00 | 84/FLB/2026 | [Réparation et maintenance de matériel technique Visite des lieux obligatoire : Lundi 28 décembre 2026 de 10h00 à 12h00](2026-12-29_84-FLB-2026_436743.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 12:00 | 135/2026 | [intervention de remise en état et mise à niveau du dispositif de contrôle d’accès de l’ascenseur de la polyclinique CNSS](2026-12-29_135-2026_436889.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 29/12/2026 12:00 | HLAT/18/2026 | [ENTRETIEN ET REPARATION DES PHOTOCOPIEURS](2026-12-29_HLAT-18-2026_437361.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 29/12/2026 16:00 | 61/2026/81700 | [remise en état de fauteuils convertibles en une seule place avec habillage en simili cuir](2026-12-29_61-2026-81700_437372.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (230)
+## Clôturés (232)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 26/12/2026 16:00 | 68/26 | [Entretient et réparation du matériels et mobilier](2026-12-26_68-26_436361.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 26/12/2026 13:00 | 76/PLT/2026 | [Travaux de maintenance et de réparation d'une borne automatique de distribution de tickets d'attente](2026-12-26_76-PLT-2026_436083.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 26/12/2026 12:00 | 33/EXP/Z/2026 | ❌ [Entretien et réparation du matériel du bureau pour le compte de la Direction Provinciale de l’AREF-F.M à TAZA](2026-12-26_33-EXP-Z-2026_436141.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 26/12/2026 12:00 | 15/2026 | [Réparation du video-colonoscope Marque FUJINON Modèle EC-530FL N° Série 1C654K048 au niveau de l’Hôpital Provincial Dist](2026-12-26_15-2026_435944.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
@@ -158,5 +160,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 79/2026 | [RÉPARATION DES GROUPES ÉLECTROGÈNES DE L’HÔPITAL AZZAMOURI DE KENITRA](2026-12-21_79-2026_433597.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 21/12/2026 10:00 | 73/2026/EDST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-21_73-2026-EDST_433388.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
-| 21/12/2026 09:00 | 38CFP/2026 | [Entretien et Réparation du Matériels et Outillages pour les établissements du Complexe de Formation Professionnelle Sett](2026-12-21_38CFP-2026_431332.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
-| 21/12/2026 09:00 | 48/26 | [REPARATION DE MATERIEL DU BUREAU ET DES CLIMATISEURS AU PROFIT DE LA DIRECTION PROVINCIALE DE SKHIRAT TEMARA](2026-12-21_48-26_432144.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |

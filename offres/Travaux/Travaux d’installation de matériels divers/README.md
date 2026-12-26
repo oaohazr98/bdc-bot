@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 14:30 | 155/2026 | [Fourniture et installation de projecteurs d'extérieur](2026-12-26_155-2026_436315.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 26/12/2026 15:00 | 1/11/12/FNC/2026 | [Acquisition et installation d’extincteurs au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-26_1-11-12-FNC-2026_435795.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 28/12/2026 09:00 | 111/2026 | [Changement des installations fluides au profit de la polyclinique CNSS KENITRA](2026-12-28_111-2026_436203.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 28/12/2026 09:00 | 05/2026-ANAPEC-TTA | [Installation du local technique et aménagement du réseau informatique de la Direction Régional de l’ANAPEC Tanger-Tétoua](2026-12-28_05-2026-ANAPEC-TTA_436394.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 112/2026 | [Changement des installations fluides au profit de la polyclinique CNSS KENITRA](2026-12-28_112-2026_436836.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
@@ -41,10 +39,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (173)
+## Clôturés (175)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 15:00 | 1/11/12/FNC/2026 | [Acquisition et installation d’extincteurs au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-26_1-11-12-FNC-2026_435795.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
+| 26/12/2026 14:30 | 155/2026 | [Fourniture et installation de projecteurs d'extérieur](2026-12-26_155-2026_436315.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 14:00 | 119/FSSM/2026 | [TRAVAUX D'INSTALLATION avec fourniture DES CLIMATISEURS au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-26_119-FSSM-2026_436220.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 26/12/2026 13:00 | 1/10/12/FNC/2026 | [Fourniture et installation de deux citernes verticales de stockage d’eau au profit de la Faculté de Médecine et de Pharm](2026-12-26_1-10-12-FNC-2026_435711.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 25/12/2026 18:00 | 39/2026/ANRUR | [Fourniture et pose de climatiseurs au profit de l’ANRUR.](2026-12-25_39-2026-ANRUR_435914.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
@@ -143,5 +143,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 16/12/2026 10:00 | consultation107/2026 | [INSTALLATION DE STORES](2026-12-16_consultation107-2026_428700.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 16/12/2026 10:00 | consultation106/2026 | [INSTALLATION DE CLIMATISEURS](2026-12-16_consultation106-2026_428684.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 15/12/2026 23:10 | 40/TA/BC/2026 | [Fourniture et installation des climatiseurs pour la DPETL de TAOURIRT](2026-12-15_40-TA-BC-2026_429809.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
-| 15/12/2026 16:00 | 27/2026 | [Entretien et réparation des immeubles : Remise en service de l’éclairage des salles de cours et des ateliers et installa](2026-12-15_27-2026_427410.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
-| 15/12/2026 14:00 | 44/2026 | [Fourniture, installation et mise en service d’un système de vidéosurveillance.](2026-12-15_44-2026_429335.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |

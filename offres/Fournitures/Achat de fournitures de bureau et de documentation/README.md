@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 15:15 | 31/2026/Menara | [Achat de fournitures de bureau](2026-12-26_31-2026-Menara_436380.md) | Arrondissement MENARA | MAROC, MARRAKECH |
 | 26/12/2026 16:30 | 176FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatiq](2026-12-26_176FCT-FSAC-2026_436497.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 16:30 | 138/CHPZ/2026 | [ACHAT DE SUPPORTS DE SIGNALÉTIQUE ET DE COMMUNICATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_138-CHPZ-2026_436459.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 16:30 | 45/2026 | [ACHAT DE FOURNITURES DE BUREAU, DE REPROGRAPHIE, ET INFORMATIQUES POUR LES LYCEES COLLEGIAL RELEVANT DE LA DIRECTION PRO](2026-12-26_45-2026_436405.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
@@ -77,6 +76,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 10/FSJPM/2026 | [Achat de fournitures de bureau pour le compte de l’administration](2026-12-28_10-FSJPM-2026_437331.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 16:00 | 10/FEGM/2026 | [Achat de fournitures de bureau pour le compte de l’administration](2026-12-28_10-FEGM-2026_437329.md) | FACULTE D'ECONOMIE ET DE GESTION DE MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 16:20 | BC78/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-28_BC78-2026-81300_437109.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 28/12/2026 16:30 | 031/FLLAS/2026 | [Achat de fourniture de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-28_031-FLLAS-2026_437373.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 28/12/2026 17:00 | 22/2026 | [ACHAT DES RAMES DE PAPIER A4](2026-12-28_22-2026_437316.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 29/12/2026 10:00 | 38/2026 | [Fournitures de bureau, Produits d'impressions](2026-12-29_38-2026_436852.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | BC-152-PR-2026 | [Achat de fournitures de bureau, de papeterie et de fournitures pour les examens, dossier inscription des étudiants au pr](2026-12-29_BC-152-PR-2026_437222.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
@@ -88,10 +88,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (621)
+## Clôturés (622)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 15:15 | 31/2026/Menara | [Achat de fournitures de bureau](2026-12-26_31-2026-Menara_436380.md) | Arrondissement MENARA | MAROC, MARRAKECH |
 | 26/12/2026 14:00 | 145/2026/FPL | [Acquisition de fournitures de bureau destiné aux besoins administratifs et pédagogiques de la Faculté Polydisciplinaire ](2026-12-26_145-2026-FPL_436292.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 26/12/2026 14:00 | 28/2026 | [Achat de fournitures de bureau au profit de la Présidence de l’Université Abdelmalek Essaâdi– Tétouan.](2026-12-26_28-2026_436250.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 26/12/2026 14:00 | 68/FNC/ESTSB/26 | [Achat de fournitures de bureau et consommables administratifs au profit de l’École Supérieure de Technologie de Sidi Ben](2026-12-26_68-FNC-ESTSB-26_436156.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
@@ -191,4 +192,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 13:00 | 45/2026/OUEZZANE | [Achat de fournitures de bureau.](2026-12-23_45-2026-OUEZZANE_434183.md) | Commune urbaine de OUEZZANE | OUEZZANE |
 | 23/12/2026 12:30 | 15/2026 | [ACHAT DE FOURNITURES DE BUREAU](2026-12-23_15-2026_433943.md) | Commune rurale de CHBIKA | TAN-TAN |
 | 23/12/2026 12:10 | 51/2026 | [ACHAT DE FOURNITURES DE BUREAU,DE REPROGRAPHIE INFORMATIQUE ET AUDIO VISUELLES](2026-12-23_51-2026_434144.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
-| 23/12/2026 12:05 | 85/2026 | [Achat des agendas et étuis en cuir véritable de chèvre à l’occasion de la nouvelle année 2027](2026-12-23_85-2026_434082.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |

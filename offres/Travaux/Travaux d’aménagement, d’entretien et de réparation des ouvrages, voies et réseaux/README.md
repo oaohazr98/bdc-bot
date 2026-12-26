@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 27/12/2026 12:00 | 49/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE.](2026-12-27_49-2026-DRPS_436699.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 27/12/2026 16:00 | 52/2026/DRPS | [Travaux de construction d'un terrain de sport et élévation de mur de clôture de l'ISTA ASSA.](2026-12-27_52-2026-DRPS_437016.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | ASSA-ZAG |
 | 27/12/2026 19:30 | 81/2026 | [Réparation d'une fuite d'eau potable au niveau du réseau de l’eau potable sur une conduite de diamètre nominal Ø160 mm a](2026-12-27_81-2026_437228.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
@@ -33,10 +32,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 
-## Clôturés (211)
+## Clôturés (212)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 26/12/2026 12:00 | 004/2026 | [Entretien et réparation des établissement scolaires .](2026-12-26_004-2026_435424.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
 | 25/12/2026 17:00 | 66/26 | [forage et Equipement d'un puit](2026-12-25_66-26_435830.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:00 | BC.35/2026 | [TRAVAUX DE REHABILITATION ET AMENAGEMENT D’UN DEPOT COMMUNAL](2026-12-25_BC-35-2026_434882.md) | Commune territorial AKKA IGHANE | TATA |
@@ -136,4 +136,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |
 | 17/12/2026 19:00 | 26/BC/CPZ/2026 | [TRAVAUX D’AMÉNAGEMENT DU BÂTIMENT EXISTANT DU VILLAGE DE LA POTERIE, DANS LA PROVINCE DE ZAGORA, COMPRENANT LA RÉALISATI](2026-12-17_26-BC-CPZ-2026_431303.md) | Province de ZAGORA | ZAGORA |
 | 17/12/2026 16:30 | 26-2026 | [ACHAT ET POSE DES PANNEAUX SOLAIRE](2026-12-17_26-2026_431395.md) | Commune OULAD IMLOUL | REHAMNA |
-| 17/12/2026 16:00 | 30/2026 | [AMENAGEMENT D’UN OUVRAGES D’ART AUX DOUARS EL MENZAAA A AIT HMAD OUBOULMAN.](2026-12-17_30-2026_431396.md) | Commune de LEHRI | KHENIFRA |

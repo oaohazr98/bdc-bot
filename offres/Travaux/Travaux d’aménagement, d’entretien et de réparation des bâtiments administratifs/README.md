@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (99)
+## ⏳ En cours (97)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 15:00 | 142/2026 | [Fourniture et pose de Chauffe-eau électrique.](2026-12-26_142-2026_436302.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
-| 26/12/2026 15:30 | 21/DR-OUJDA/2026 | [Travaux d’aménagement du complexe social 6 Novembre relevant de la Direction Régionale de l’Entraide Nationale de la rég](2026-12-26_21-DR-OUJDA-2026_436328.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD |
-| 26/12/2026 15:30 | 01COP/2026 | [Travaux d’aménagement dédiés aux COP de L’ISTA TIZNIT relevant du Complexe de Formation Professionnelle Tiznit-Tafraout ](2026-12-26_01COP-2026_435871.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 26/12/2026 15:35 | 02COP/2026 | [Travaux d’aménagement dédiés aux COP de L’ISTA TIZNIT relevant du Complexe de Formation Professionnelle Tiznit-Tafraout ](2026-12-26_02COP-2026_435875.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 26/12/2026 16:20 | 65/CHN/2026 | [Entretien courant de bâtiments administratifs.](2026-12-26_65-CHN-2026_436397.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
 | 26/12/2026 17:00 | 261/2026 | [TRAVAUX DE PEINTURE DES LOCAUX DES ETABLISSEMENTS DE L'HOPITAL MOHAMED V SOINS DE SANTE PRIMAIRE ET LOGEMENTS DE FONCTIO](2026-12-26_261-2026_436513.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 26/12/2026 17:00 | 12/12/FNC/2026 | [Travaux d'isolation phonique et d'éclairage solaire au profit de la FEGG.](2026-12-26_12-12-FNC-2026_436502.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 27/12/2026 12:00 | 02/SM/2026 | [TRAVAUX D'AMENAGEMENT ET DE REMISE EN ETAT DES AGENCES DE LA REGION SOUS-MASSA: AGENCE REGIONALE SM- LOCALE AGADIR- AGEN](2026-12-27_02-SM-2026_432565.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
@@ -81,6 +76,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 71/FNC/ESTSB/26 | [Travaux de traitement des désordres liés à l’humidité et de réfection des peintures intérieures de l’École Supérieure de](2026-12-28_71-FNC-ESTSB-26_436941.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 16:00 | 20/DR-BENIMELLAL/2026 | [travaux d'aménagement du Centre d’éducation et de formation Naour Béni Mellal relevant de la direction régionale de l'En](2026-12-28_20-DR-BENIMELLAL-2026_437145.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 28/12/2026 16:00 | 46/12/PUCD/2026 | [Travaux d’aménagement des locaux du Pôle des études doctorales, situé à la Faculté des sciences relevant de l’Université](2026-12-28_46-12-PUCD-2026_437229.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 16:20 | 82/CUT/2026 | [Entretien Et Réparation Circuit D’athlétisme De La Cité Universitaire De Tétouan.](2026-12-28_82-CUT-2026_437377.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 16:30 | 105/2026/SIM | [FOURNITURE INSTALLATION ET MISE EN SERVICE DE DEUX CLIMATISEURS SPLIT - SYSTEME MURAL TYPE INVERTER MARQUE CARRIER OU EQ](2026-12-28_105-2026-SIM_436216.md) | PREFET DE LA POLICE RABAT-SALE | RABAT |
 | 29/12/2026 09:00 | BC98/ESTBM/26 | [Travaux d’aménagement des espaces verts et de jardinage pour le compte d'ESTBM](2026-12-29_BC98-ESTBM-26_436615.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 09:00 | 161/2026 | [Travaux d’entretien et de réparation de l’hôtel pédagogique de l’ISMTRL à Taourirt. NB : Une caution de 1 000,00 DHS doi](2026-12-29_161-2026_437014.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | TAOURIRT |
@@ -103,13 +99,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:00 | 62/SAM/2026 | [FOURNITURE ET INSTALLATION DE RAYONNAGE METALIQUE POUR LA SALLE D’ARCHIVE DU MINISTERE DELEGUE AUPRES DU MINISTRE DE L'A](2026-12-29_62-SAM-2026_436707.md) | DOMAINE DES PECHES MARITIMES | RABAT |
 | 29/12/2026 14:45 | BC82/2026/81300 | [Construction d'un local technique pour le générateur d’oxygène médical au profit de la polyclinique CNSS Ziraoui](2026-12-29_BC82-2026-81300_436981.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 15:00 | 109/2026/CRRAR | [Travaux d’agencement, d’aménagement et de rénovation des locaux administratifs et des installations du Centre Régional d](2026-12-29_109-2026-CRRAR_436979.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 29/12/2026 16:00 | 59/2026/81700 | [Réparation et mise à niveau des locaux et services de la polyclinique CNSS SETTAT](2026-12-29_59-2026-81700_437364.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 09:00 | 110/2026 | [Aménagement du nouveau local de réanimation de la polyclinique cnss el jadida](2026-12-30_110-2026_436530.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
+| 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (722)
+## Clôturés (727)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:20 | 65/CHN/2026 | [Entretien courant de bâtiments administratifs.](2026-12-26_65-CHN-2026_436397.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
+| 26/12/2026 15:35 | 02COP/2026 | [Travaux d’aménagement dédiés aux COP de L’ISTA TIZNIT relevant du Complexe de Formation Professionnelle Tiznit-Tafraout ](2026-12-26_02COP-2026_435875.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
+| 26/12/2026 15:30 | 21/DR-OUJDA/2026 | [Travaux d’aménagement du complexe social 6 Novembre relevant de la Direction Régionale de l’Entraide Nationale de la rég](2026-12-26_21-DR-OUJDA-2026_436328.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD |
+| 26/12/2026 15:30 | 01COP/2026 | [Travaux d’aménagement dédiés aux COP de L’ISTA TIZNIT relevant du Complexe de Formation Professionnelle Tiznit-Tafraout ](2026-12-26_01COP-2026_435871.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
+| 26/12/2026 15:00 | 142/2026 | [Fourniture et pose de Chauffe-eau électrique.](2026-12-26_142-2026_436302.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 26/12/2026 14:00 | 81/CUT/2026 | [Entretien Et Réparation Circuit D’athlétisme De La Cité Universitaire De Tétouan.](2026-12-26_81-CUT-2026_436299.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 26/12/2026 14:00 | 24/2026/CRRAAGD | [Travaux d’aménagement des bâtiments relevant du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-26_24-2026-CRRAAGD_436298.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA |
 | 26/12/2026 14:00 | 05RFM/2026 | [Travaux d’aménagement de réparation et d’entretien des agences ANAPEC : Fès](2026-12-26_05RFM-2026_436169.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
@@ -205,8 +208,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 30/2026 | [Entretien et réparation des portes et fenêtres de différents services de l'hôpital Ben M'Sick, relevant du District sani](2026-12-24_30-2026_434953.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 24/12/2026 14:00 | 52/2026 | [Prestations de démolition, maçonnerie, revêtements et menuiserie, Fourniture, installation, raccordement et mise en serv](2026-12-24_52-2026_434928.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 24/12/2026 13:00 | 46/2026/annulation | ❌ [Annulation de l’avis d’achat relatif aux travaux d’aménagement de la salle de réunion.](2026-12-24_46-2026-annulation_434900.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
-| 24/12/2026 13:00 | 71/SIA/2026 | [Remplacement d’une vitre cassée suite aux dégâts matériels causés par une tierce personne au niveau d’une fenêtre de la ](2026-12-24_71-SIA-2026_434762.md) | CHEF DE LA SURETE NATIONALE A FES | FES |
-| 24/12/2026 12:00 | 07/2026 | [TRAVAUX D'AMÉNAGEMENT DE MUR DE CLÔTURE À L'ÉCOLE LAHOUASKA RELEVANT DE LA COMMUNE BNI TSIRISS – PROVINCE DE SIDI BENNOU](2026-12-24_07-2026_434401.md) | Commune rurale de BNI TSIRISS | SIDI BENNOUR |
-| 24/12/2026 12:00 | 45/2026 | [Installation d’ascenseur - 02 niveaux (R+1) pour la nouvelle gare routière](2026-12-24_45-2026_434391.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
-| 24/12/2026 12:00 | 13/FLSHM/2026 | [Aménagement des fenêtres au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-24_13-FLSHM-2026_434553.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 24/12/2026 12:00 | 29/INV/2026 | [Aménagement du siège de la direction provinciale du MENPS de MDIQ-FNIDEQ préfecture MDIQ-FNIDEQ, au titre de l’exercice ](2026-12-24_29-INV-2026_434588.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MDIQ-FNIDEQ | MDIQ-FNIDEQ |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 28/12/2026 14:00 | QF05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-28_QF05-2026_437272.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 28/12/2026 14:00 | 110/2026 | [Achat d'eau minérale, Thé en grains, Café en poudre et sucre en morceaux](2026-12-28_110-2026_437302.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 28/12/2026 15:30 | 44/EXP/2026 | [Approvisionnement de matières et fournitures d'alimentation pour travaux pratiques au profit du Lycée Qualifiant ZOLIKHA](2026-12-28_44-EXP-2026_437362.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
 | 28/12/2026 17:00 | 03/PG/2026 | [Achat de produits alimentaires pour usage humain au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_03-PG-2026_437256.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |

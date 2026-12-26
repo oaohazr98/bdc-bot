@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 15:00 | 11/12/FNC/2026 | [Prestation de jardinage et d'entretien de l’espace vert de la Faculté de Médecine et de Pharmacie de Laayoune pour la pé](2026-12-26_11-12-FNC-2026_436259.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 26/12/2026 15:00 | 10/12/FNC/2026 | [Frais de nettoyage et d'entretien de propriété des locaux de Faculté de Médecine et de Pharmacie de Laâyoune du 04/01/20](2026-12-26_10-12-FNC-2026_436201.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 26/12/2026 18:00 | 24/FNC/2026/FSAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté des sciences appliquées ](2026-12-26_24-FNC-2026-FSAO_436404.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 28/12/2026 09:00 | 31/RABAT/2026 | [Prestations de gardiennage du bâtiment abritant le Centre Régional de Formation et de Développement des Capacités Ksibiy](2026-12-28_31-RABAT-2026_436434.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | SIDI SLIMANE |
 | 28/12/2026 09:00 | 384FSTM/2026 | [Nettoyage, Collecte, conditionnement, transport et traitement et des déchets chimiques issus des laboratoires de la FSTM](2026-12-28_384FSTM-2026_436873.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -28,6 +26,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 11/12/FNC/2026 | [Jardinage des Espaces Verts de l’ENSIASD Taroudant pour la période allant du 01/01/2027 jusqu’au 30/06/2027](2026-12-28_11-12-FNC-2026_436640.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 12:00 | 10/12/FNC/2026 | [Nettoyage des locaux au profit de l’ENSIASD Taroudant du 01/01/2027 au 30/06/2027](2026-12-28_10-12-FNC-2026_436637.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 12:00 | 12/12/FNC/2026 | [Nettoyage des locaux au profit de l’ENSIASD Taroudant du 01/01/2027 au 30/06/2027](2026-12-28_12-12-FNC-2026_436694.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 28/12/2026 15:00 | 07/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-28_07-2026-4C_437358.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
+| 28/12/2026 15:15 | 48/2026 | [Prestation de nettoyage professionnel approfondi après achèvement des travaux de construction De l’établissement de soin](2026-12-28_48-2026_437341.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 29/12/2026 10:00 | 15/ADS-CRDT/2026 | [Réalisation des prestations de nettoyage et d’entretien et d’embellissement des espaces verts dans le local de la coordi](2026-12-29_15-ADS-CRDT-2026_436768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DRAA - TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | 14/ADS-CRDT/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-29_14-ADS-CRDT-2026_436760.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DRAA - TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | 35/2026 | [Dégagement du sable et de déchets accumulés et de nettoyage du cimetière LAKHOIY à la ville El Marsa](2026-12-29_35-2026_437036.md) | Commune urbaine de EL MARSA | LAAYOUNE |
@@ -39,10 +39,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (131)
+## Clôturés (133)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 15:00 | 11/12/FNC/2026 | [Prestation de jardinage et d'entretien de l’espace vert de la Faculté de Médecine et de Pharmacie de Laayoune pour la pé](2026-12-26_11-12-FNC-2026_436259.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 26/12/2026 15:00 | 10/12/FNC/2026 | [Frais de nettoyage et d'entretien de propriété des locaux de Faculté de Médecine et de Pharmacie de Laâyoune du 04/01/20](2026-12-26_10-12-FNC-2026_436201.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 26/12/2026 13:00 | 34/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale de Commerce et de Gestion - DAKHLA Du 02/0](2026-12-26_34-FNC-2026_435521.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 13:00 | 01-01-FNC-2027 | [a prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 0](2026-12-26_01-01-FNC-2027_435509.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 13:00 | 02-01-FNC-2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-26_02-01-FNC-2027_435504.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
@@ -141,5 +143,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 1..2027 | [gardiennage des locaux de la DRT agadir 15 Janvier 2027 AU 27 Décembre 2027](2026-12-16_1-2027_430015.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | AGADIR IDA OU TANANE |
 | 15/12/2026 15:00 | 14/2026 | [Prestations de nettoyage et de désinfection des différents locaux et services hospitaliers de l’Hôpital Mohamed BAOUAFI ](2026-12-15_14-2026_428997.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
-| 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
-| 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |

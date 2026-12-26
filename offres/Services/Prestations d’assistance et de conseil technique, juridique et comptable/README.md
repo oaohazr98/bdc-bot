@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 16:00 | 68/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-26_68-2026_436211.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 27/12/2026 11:00 | 3-2026 | [Prestation de conseil et d'assistance à la tenue de la comptabilité générale, des déclarations fiscales et l'arrêtés des](2026-12-27_3-2026_435261.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 27/12/2026 12:00 | 76/2026 | [Assistance technique (Maçon professionnel de carrelage pour pose de carrelage au sol, mural et toi d'une bâche à eau à l](2026-12-27_76-2026_436288.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 09:30 | 34/2026 | [Réalisation des prestations d’assistance et de conseil juridique et comptable de l’Agence Urbaine de Taza-Taounate au ti](2026-12-28_34-2026_435998.md) | AGENCE URBAINE DE TAZA | TAZA |
@@ -14,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 25/2026/CRRAAGD | [Assistance comptable et fiscale (la tenue de la comptabilité générale, l’analytique et des déclarations fiscales (TVA, I](2026-12-28_25-2026-CRRAAGD_437150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 11:00 | 22/2026 | [Assistance pour la réalisation de l’opération de l’inventaire physique des stocks.](2026-12-28_22-2026_437263.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 12:00 | 53/2026/BC/AMSSNuR | [La réalisation de l'inventaire physique des immobilisations, des stocks et des valeurs disponibles en caisses au titre d](2026-12-28_53-2026-BC-AMSSNuR_433596.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
+| 28/12/2026 15:30 | 36/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-28_36-2026_436688.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 28/12/2026 16:00 | 06/12/BC/2026 | [Prestation d'assistance et d'accompagnement à l'amélioration de l'organisation et de la gestion administrative des activ](2026-12-28_06-12-BC-2026_437304.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
 | 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
@@ -21,10 +21,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 18/2026 | [Réalisation de la prestation du passage du FSEC au plan comptable des assurances (PCA)](2026-12-29_18-2026_437205.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
 
-## Clôturés (66)
+## Clôturés (67)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:00 | 68/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-26_68-2026_436211.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 25/12/2026 15:00 | 11/2026 | [Assistance Comptable et Fiscale au titre de l’exercice 2027 au profit de l’Agence Urbaine d’Errachidia-Midelt ;](2026-12-25_11-2026_435393.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 14:00 | 20/2026/CRRAAGD | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_20-2026-CRRAAGD_434965.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, LAAYOUNE |
 | 25/12/2026 12:00 | 94/2026/CRRAR | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_94-2026-CRRAR_432700.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT, SKHIRATE-TEMARA |

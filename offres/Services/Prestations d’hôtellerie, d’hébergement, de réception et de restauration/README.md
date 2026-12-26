@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (47)
+## ⏳ En cours (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 14:30 | consultation07/2026 | [Organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 28 /29 Décembre 2026](2026-12-26_consultation07-2026_436049.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
-| 26/12/2026 15:00 | consultation06/2026 | [Organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 30 /31 Décembre 2026](2026-12-26_consultation06-2026_436042.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 26/12/2026 16:55 | BC64-2026 | [Pause café et service a l'occasion d'une visite de la commission provinciale a l'établissement](2026-12-26_BC64-2026_436509.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 26/12/2026 18:00 | 18/12/FNC/2026 | [Hébergement du personnel de l'ENCG Agadir à Rabat (réunion réseau des ENCGs)](2026-12-26_18-12-FNC-2026_436532.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 18:35 | BC-123/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-26_BC-123-2026_436494.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
@@ -51,13 +49,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | 106-BC-ENSA-2026 | [prestation de restauration au profit de l’ENSA de Berrechid](2026-12-28_106-BC-ENSA-2026_437173.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 15:30 | 60/12/FNC/2026 | [Réception et Restauration de l’Ecole Supérieure de l’Education et de la Formation d’Ait Melloul (Formation et Conférence](2026-12-28_60-12-FNC-2026_436971.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 16:00 | RMS/05/2026 | [L’organisation logistique et la restauration afférentes aux séminaires, destinés au personnel de l’ANAPEC ainsi qu’aux p](2026-12-28_RMS-05-2026_436089.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION MARRAKECH SAFI | MARRAKECH |
+| 28/12/2026 16:00 | 40/FLSHT/2026 | [Hébergement](2026-12-28_40-FLSHT-2026_437332.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
+| 28/12/2026 16:15 | 41/FLSHT/2026 | [Restauration au profit de la faculté des lettres et des sciences humaines de Tétouan](2026-12-28_41-FLSHT-2026_437334.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
+| 29/12/2026 09:30 | 111/12/FNC/2026 | [Prestations de réception dans le cadre d’une journée de formation continue et d’une journée doctorale](2026-12-29_111-12-FNC-2026_437376.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (503)
+## Clôturés (505)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 15:00 | consultation06/2026 | [Organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 30 /31 Décembre 2026](2026-12-26_consultation06-2026_436042.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 26/12/2026 14:30 | consultation07/2026 | [Organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 28 /29 Décembre 2026](2026-12-26_consultation07-2026_436049.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 26/12/2026 13:15 | 30/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_30-2026_436178.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 13:10 | 29/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_29-2026_436171.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 12:00 | AVISN53/2026 | [Frais d’organisation de la journée d’échange et d’accompagnement pédagogique des élevés ingénieurs pour le compte de l’E](2026-12-26_AVISN53-2026_435537.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
@@ -156,5 +159,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:15 | 40/BC/2026 | [ORGANISATION DE PAUSES-CAFÉ AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF-DT DE MIDELT](2026-12-23_40-BC-2026_434004.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 23/12/2026 12:00 | 39/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_39-2026_432663.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 12:00 | 42/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_42-2026_432902.md) | COMMUNE MAJJATE | MEKNES |
-| 23/12/2026 12:00 | consultation115/2026 | [CHAMBRE D'HOTEL 4* A MEKNES SOUTENANCE DE DOCTORAT](2026-12-23_consultation115-2026_433773.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
-| 23/12/2026 12:00 | 74/2026/BP | [Prestation de restauration et hébergement dans le cadre de la formation au profit des fonctionnaires des collectivités t](2026-12-23_74-2026-BP_434029.md) | CONSEIL PROVINCIAL DE SIDI IFNI | SIDI IFNI |
