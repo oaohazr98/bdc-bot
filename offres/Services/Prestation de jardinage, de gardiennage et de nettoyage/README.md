@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 13:00 | 34/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale de Commerce et de Gestion - DAKHLA Du 02/0](2026-12-26_34-FNC-2026_435521.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
-| 26/12/2026 13:00 | 01-01-FNC-2027 | [a prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 0](2026-12-26_01-01-FNC-2027_435509.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
-| 26/12/2026 13:00 | 02-01-FNC-2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-26_02-01-FNC-2027_435504.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 15:00 | 11/12/FNC/2026 | [Prestation de jardinage et d'entretien de l’espace vert de la Faculté de Médecine et de Pharmacie de Laayoune pour la pé](2026-12-26_11-12-FNC-2026_436259.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 26/12/2026 15:00 | 10/12/FNC/2026 | [Frais de nettoyage et d'entretien de propriété des locaux de Faculté de Médecine et de Pharmacie de Laâyoune du 04/01/20](2026-12-26_10-12-FNC-2026_436201.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 26/12/2026 18:00 | 24/FNC/2026/FSAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté des sciences appliquées ](2026-12-26_24-FNC-2026-FSAO_436404.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
@@ -42,10 +39,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (128)
+## Clôturés (131)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 13:00 | 34/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale de Commerce et de Gestion - DAKHLA Du 02/0](2026-12-26_34-FNC-2026_435521.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
+| 26/12/2026 13:00 | 01-01-FNC-2027 | [a prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 0](2026-12-26_01-01-FNC-2027_435509.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
+| 26/12/2026 13:00 | 02-01-FNC-2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-26_02-01-FNC-2027_435504.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 12:00 | 35/2026/BKH | [Entretien courant des espaces verts, des jardins et des forêts au profit de la Commune Beni Kloug.](2026-12-26_35-2026-BKH_436104.md) | Commune rurale de BNI KHLOUG | SETTAT |
 | 26/12/2026 10:00 | 06/2026 | [PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SP](2026-12-26_06-2026_435290.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
 | 26/12/2026 10:00 | 05/2026 | [PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES ](2026-12-26_05-2026_435287.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
@@ -143,6 +143,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 15/12/2026 13:15 | 8/12/FNC/2026 | [Travaux d’aménagement et d’entretien annuel des espaces verts de la Présidence et de ses services communs (Nouveau Compl](2026-12-15_8-12-FNC-2026_425868.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 13:15 | 7/12/FNC/2026 | [Prestations de nettoyage et d’entretien de la propreté des locaux administratifs de la Présidence de l’Université Ibn Zo](2026-12-15_7-12-FNC-2026_425857.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 15/12/2026 12:00 | 31/CTCSG/2026 | [: gardiennage, de surveillance des sites et installation et de contrôle d’accès au niveau de l’entrée du cimetiere algho](2026-12-15_31-CTCSG-2026_428070.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
-| 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |

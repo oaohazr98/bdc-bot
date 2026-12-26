@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 13:10 | 29/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_29-2026_436171.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 26/12/2026 13:15 | 30/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_30-2026_436178.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 14:30 | consultation07/2026 | [Organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 28 /29 Décembre 2026](2026-12-26_consultation07-2026_436049.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 26/12/2026 15:00 | consultation06/2026 | [Organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 30 /31 Décembre 2026](2026-12-26_consultation06-2026_436042.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 26/12/2026 16:55 | BC64-2026 | [Pause café et service a l'occasion d'une visite de la commission provinciale a l'établissement](2026-12-26_BC64-2026_436509.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
@@ -47,6 +45,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 13:00 | 09/2026-ANAPEC-TTA | [Organisation d’un séminaire scientifique sous le thème : « Promotion des mesures de promotion de l’emploi dans la région](2026-12-28_09-2026-ANAPEC-TTA_436713.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 14:00 | 15/CPMAC/2026 | [: Prestation de réception et de restauration à l’occasion de l’assemblée générale de la CPMAC d’Agadir du 29/12/2026.](2026-12-28_15-CPMAC-2026_437073.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 28/12/2026 14:00 | 21/2026 | [Mise à disposition d’une logistique adéquate pour l’organisation des sessions de formation en faveur du personnel de l’A](2026-12-28_21-2026_437060.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
+| 28/12/2026 14:00 | 028/FLLAS/2026 | [Prestation de restauration au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-28_028-FLLAS-2026_437335.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 28/12/2026 14:30 | 43/2026 | [La restauration collective du personnel et des invites participants à l'occasion des examen des divers réunions,formatio](2026-12-28_43-2026_437343.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA | MEDIOUNA |
 | 28/12/2026 15:00 | 68/2026/CRISM | [Prestation de réception et restauration pour le Centre Régional d’Investissement Souss Massa.](2026-12-28_68-2026-CRISM_437225.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 15:00 | 106-BC-ENSA-2026 | [prestation de restauration au profit de l’ENSA de Berrechid](2026-12-28_106-BC-ENSA-2026_437173.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 15:30 | 60/12/FNC/2026 | [Réception et Restauration de l’Ecole Supérieure de l’Education et de la Formation d’Ait Melloul (Formation et Conférence](2026-12-28_60-12-FNC-2026_436971.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -54,10 +54,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (501)
+## Clôturés (503)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 13:15 | 30/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_30-2026_436178.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
+| 26/12/2026 13:10 | 29/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_29-2026_436171.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 12:00 | AVISN53/2026 | [Frais d’organisation de la journée d’échange et d’accompagnement pédagogique des élevés ingénieurs pour le compte de l’E](2026-12-26_AVISN53-2026_435537.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 26/12/2026 10:00 | 14/2026 | [Prestation de restauration relatives aux préparatifs pour la compagne du pèlerinage 1448H pour le compte de la division ](2026-12-26_14-2026_435784.md) | DIVISION DU PELERINAGE ET DES AFFAIRES SOCIALES | CASABLANCA |
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
@@ -156,5 +158,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 42/2026 | [Réception et restauration à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte de la Commune de ](2026-12-23_42-2026_432902.md) | COMMUNE MAJJATE | MEKNES |
 | 23/12/2026 12:00 | consultation115/2026 | [CHAMBRE D'HOTEL 4* A MEKNES SOUTENANCE DE DOCTORAT](2026-12-23_consultation115-2026_433773.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
 | 23/12/2026 12:00 | 74/2026/BP | [Prestation de restauration et hébergement dans le cadre de la formation au profit des fonctionnaires des collectivités t](2026-12-23_74-2026-BP_434029.md) | CONSEIL PROVINCIAL DE SIDI IFNI | SIDI IFNI |
-| 23/12/2026 12:00 | 22/2026 | [Frais de restauration et de réception (activités du conseil communal )](2026-12-23_22-2026_433992.md) | Commune SIDI MANSOUR | REHAMNA |
-| 23/12/2026 12:00 | 11/2026 | [Frais d'hébergement, de restauration et de réception.](2026-12-23_11-2026_433914.md) | Commune rurale de TALSINT | FIGUIG |

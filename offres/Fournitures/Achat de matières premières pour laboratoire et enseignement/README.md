@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:40 | 18/FNC/2026 | [Achat de matières premières pour département ST](2026-12-26_18-FNC-2026_436209.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 27/12/2026 16:00 | 03/2026 | [Achat de matières premières](2026-12-27_03-2026_436730.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 20:00 | 18/12/HB/2026 | [Achat de matières premières - Projet de l'Académie Hassan II](2026-12-27_18-12-HB-2026_436076.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 09:00 | 382FSTM/2026 | [Achat de matières premières](2026-12-28_382FSTM-2026_436093.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -17,6 +16,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 29/12/fnc/2026 | [Achat de matière première et consommable pour le compte de L'ENSAA 2026.](2026-12-28_29-12-fnc-2026_436919.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | 55/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE ET CONSOMMABLE SCIENTIFIQUE - (VERRERIE)](2026-12-28_55-ESEFO-2026_435858.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | 44/12/PUCD/2026 | [Achat de matière première pour ICP-AES au profit de la Plat-forme Technologique de l’Université Chouaib Doukkali d’El Ja](2026-12-28_44-12-PUCD-2026_437223.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 13:00 | 150/2026/FPL | [Achat de la matière première projet ARISER (marché de service recherche et développement)](2026-12-28_150-2026-FPL_437330.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 28/12/2026 13:45 | 94-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-28_94-2026-BF_437342.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 15:00 | 85/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-28_85-FMPM-2026_436112.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 11:00 | 32/LYBT/2026 | [Achat de matières premières](2026-12-29_32-LYBT-2026_436573.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 29/12/2026 12:00 | 100/FSR/2026 | [Achat de matières premières dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Ba](2026-12-29_100-FSR-2026_437057.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -24,10 +25,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 13:30 | 87/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_87-FMPM-2026_436671.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:45 | 91/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_91-FMPM-2026_436815.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (86)
+## Clôturés (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:40 | 18/FNC/2026 | [Achat de matières premières pour département ST](2026-12-26_18-FNC-2026_436209.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 25/12/2026 17:00 | 143/2026/FPL | [Achat de matières premières](2026-12-25_143-2026-FPL_435892.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 25/12/2026 16:30 | 25/12/PUCD/2026 | [Achat de matière première au profit du laboratoire LEE-2 de la Faculté des Sciences d’El Jadida dans le cadre du projet ](2026-12-25_25-12-PUCD-2026_435518.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 25/12/2026 16:30 | 24/12/PUCD/2026 | [Achat de matière première au profit du laboratoire LPCM de la Faculté des Sciences d’El Jadida dans le cadre du projet «](2026-12-25_24-12-PUCD-2026_435513.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |

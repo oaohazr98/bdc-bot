@@ -6,18 +6,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 14:00 | 87-2026-BF | [Prestation de recharges des extincteurs au profit de la Faculté des Sciences et Techniques d’Al Hoceima.](2026-12-26_87-2026-BF_436276.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 26/12/2026 17:00 | 114/FSTM/2026 | [Prestations de remise en état et de recharge des extincteurs à la FSTM](2026-12-26_114-FSTM-2026_436388.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 28/12/2026 10:00 | 96/2026 | [Entretien et recharge d’extincteurs situés aux divers services de la commune de Tiznit.](2026-12-28_96-2026_436084.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 28/12/2026 11:00 | 09/2026/CFPTC | [Recharge et Entretien des extincteurs installés dans les établissements de formation professionnelle relevant du CFP Tex](2026-12-28_09-2026-CFPTC_437202.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 30/12/fnc/2026 | [Les extincteurs](2026-12-28_30-12-fnc-2026_436927.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 14:00 | 78/CF/2026 | [Recharge et vérification des extincteurs de la Faculté des Sciences de l'Éducation – Rabat ;](2026-12-28_78-CF-2026_436229.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
+| 28/12/2026 15:00 | 23/FLSHM/2026 | [Prestation de recharge, vérification et entretien des extincteurs au profit de la faculté des lettres et des sciences hu](2026-12-28_23-FLSHM-2026_437350.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 30/12/2026 12:00 | ACH26-0045 | [Demande de devis pour la vérification et la recharge des extincteurs des fourrières](2026-12-30_ACH26-0045_436371.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (35)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 14:00 | 87-2026-BF | [Prestation de recharges des extincteurs au profit de la Faculté des Sciences et Techniques d’Al Hoceima.](2026-12-26_87-2026-BF_436276.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 25/12/2026 23:00 | 06/2026/ERMO/CFPSAFI | [Entretien, Vérification et Recharge des Extincteurs des EFP relevant du CFP Safi au titre de l'exercice 2026.](2026-12-25_06-2026-ERMO-CFPSAFI_434542.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 25/12/2026 17:00 | 35/FLAM/2026 | [Entretien et recharge d'extincteurs au profit de la Faculté de Langue Arabe Marrakech](2026-12-25_35-FLAM-2026_435895.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 25/12/2026 12:00 | 50/2026 | [Entretien et recharge des extincteurs.](2026-12-25_50-2026_435440.md) | CITE UNIVERSITAIRE SAISS III FES | FES |

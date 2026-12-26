@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 13:00 | 76/PLT/2026 | [Travaux de maintenance et de réparation d'une borne automatique de distribution de tickets d'attente](2026-12-26_76-PLT-2026_436083.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 26/12/2026 16:00 | 68/26 | [Entretient et réparation du matériels et mobilier](2026-12-26_68-26_436361.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
@@ -45,6 +44,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 110/2026/ESTg/GSTTTA | [Réparation des deux moteurs de chirurgie orthopédique marque Aesculap modèle Acculan 3 TI-GA672 et un MOTEUR de NEUROCHI](2026-12-28_110-2026-ESTg-GSTTTA_435687.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 96/2026/DPTAOU | [MAINTENANCE ET ENTRETIEN DE MATERIEL INFORMATIQUE ET ELECTRONIQUE DE FRIGERATEURS AUX PROFIT DES SERVICES ADMINISTRATIFS](2026-12-28_96-2026-DPTAOU_436601.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 | 28/12/2026 14:00 | 27/2026/ABHSM | [Entretien et réparation du mobilier de bureau en faveur de l'ABHSM.](2026-12-28_27-2026-ABHSM_436692.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 28/12/2026 14:00 | 42/2026 | [entretien et réparation de mobilier au sein de la direction provinciale mediouna aref casa-settat](2026-12-28_42-2026_437338.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA | MEDIOUNA |
 | 28/12/2026 15:00 | OFPPT/DRBK/CFPGA/13/2026 | [Entretien et réparation du matériel et outillage au profit de l’ISTA OUAOUIZERTH relevant du complexe de formation profe](2026-12-28_OFPPT-DRBK-CFPGA-13-2026_436710.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
 | 28/12/2026 15:00 | 87/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-28_87-2026-TDL_437236.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 16:00 | FSJESM/BF36/2026 | [Travaux de réhabilitation et de remise en état des fauteuils de la salle de conférences de la Faculté des Sciences Jurid](2026-12-28_FSJESM-BF36-2026_436616.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
@@ -56,10 +56,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (229)
+## Clôturés (230)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 13:00 | 76/PLT/2026 | [Travaux de maintenance et de réparation d'une borne automatique de distribution de tickets d'attente](2026-12-26_76-PLT-2026_436083.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 26/12/2026 12:00 | 33/EXP/Z/2026 | ❌ [Entretien et réparation du matériel du bureau pour le compte de la Direction Provinciale de l’AREF-F.M à TAZA](2026-12-26_33-EXP-Z-2026_436141.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 26/12/2026 12:00 | 15/2026 | [Réparation du video-colonoscope Marque FUJINON Modèle EC-530FL N° Série 1C654K048 au niveau de l’Hôpital Provincial Dist](2026-12-26_15-2026_435944.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 26/12/2026 10:00 | 118/FSSM/2026 | [Prestation d’entretien et de réparation des extracteurs d’air et des hottes de paillasse au profit de la Faculté des Sci](2026-12-26_118-FSSM-2026_435653.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -159,4 +160,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 21/12/2026 09:00 | 38CFP/2026 | [Entretien et Réparation du Matériels et Outillages pour les établissements du Complexe de Formation Professionnelle Sett](2026-12-21_38CFP-2026_431332.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
 | 21/12/2026 09:00 | 48/26 | [REPARATION DE MATERIEL DU BUREAU ET DES CLIMATISEURS AU PROFIT DE LA DIRECTION PROVINCIALE DE SKHIRAT TEMARA](2026-12-21_48-26_432144.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
-| 21/12/2026 09:00 | 88/12/FNC/2026 | [Entretien et réparation des photocopieurs, y compris Pièces de rechange](2026-12-21_88-12-FNC-2026_433431.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |

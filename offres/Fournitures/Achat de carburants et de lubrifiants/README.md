@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 24-2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2026-12-28_24-2026_436356.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE CARBURANTS (gasoil).](2026-12-28_19-2026_436030.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 28/12/2026 12:00 | 33/2026 | [achat de carburant](2026-12-28_33-2026_437232.md) | Commune rurale de MAAZIZ | KHEMISSET |
+| 28/12/2026 13:00 | 32/2026/menara | [Achat des carburants de l’Arrondissement Ménara](2026-12-28_32-2026-menara_437324.md) | Arrondissement MENARA | MARRAKECH |
 
 ## Clôturés (103)
 

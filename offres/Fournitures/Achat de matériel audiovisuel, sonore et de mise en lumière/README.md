@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 13:00 | 30/ENSSUP/2026 | [Achat de matériel audiovisuel, sonore et de mise en lumière au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_30-ENSSUP-2026_435989.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 26/12/2026 16:00 | 64/ENCG-UMI-2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-26_64-ENCG-UMI-2026_436307.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 27/12/2026 14:40 | 70-ESEFB-2026 | [Acquisition, installation et mise en service d’équipements audiovisuels et de conférence au profit de l’école supérieure](2026-12-27_70-ESEFB-2026_436939.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
@@ -33,12 +32,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 101/2026 | [Achat de matériel audio-visuel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_101-2026_436917.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 29/12/2026 12:00 | 15/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-29_15-2026_436871.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 29/12/2026 12:00 | 111/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger.](2026-12-29_111-2026-ESTg-GSTTTA_437156.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 29/12/2026 15:00 | 26/2026 | [Acquisition de téléviseurs connectés (Smart TV) destinés à être offerts en guise de présents lors de la cérémonie d’homm](2026-12-29_26-2026_437289.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 29/12/2026 16:00 | BC45/2026/ABHS | [Fourniture de matériel de visioconférence pour besoins en communication de l’Agence du Bassin Hydraulique du Sebou sise ](2026-12-29_BC45-2026-ABHS_436731.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (209)
+## Clôturés (210)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 13:00 | 30/ENSSUP/2026 | [Achat de matériel audiovisuel, sonore et de mise en lumière au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_30-ENSSUP-2026_435989.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 26/12/2026 12:00 | 08/2026/INV/BM | [ACHAT DE MATERIELS AUDIOVISUEL AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-26_08-2026-INV-BM_436022.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
 | 26/12/2026 09:00 | BC47/DR-FES/2026 | [Achat du Matériel AUDIO VISUEL destinés à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et aux ](2026-12-26_BC47-DR-FES-2026_435990.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 25/12/2026 18:00 | 022/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-25_022-2026_435406.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -138,4 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
 | 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |
 | 16/12/2026 21:00 | 65-ESEFB-2026 | [Achat d’appareils de prise de vue numériques et de leurs accessoires destinés aux activités pédagogiques, scientifiques ](2026-12-16_65-ESEFB-2026_430799.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
-| 16/12/2026 19:30 | 56/2026/DPJSK | [ACQUISITION DE MATERIEL DIDACTIQUE ET AUDIOVISUEL (TELEVISEURS) DESTINE AUX FORMATIONS ORGANISEES AU PROFIT DES MAISONS ](2026-12-16_56-2026-DPJSK_430781.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET SPORT DE SIDI KACEM | SIDI KACEM |

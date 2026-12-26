@@ -1231478,5 +1231478,1817 @@
   "pieces": [],
   "fiche": "offres/Fournitures/Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab/2026-12-28_19-2026_435116.md",
   "ajoute_le": "26/12/2026 12:30"
+ },
+ "437352": {
+  "id": 437352,
+  "ref": "150/2026",
+  "objet": "Achat de mobilier de bureau au profit de la buvette des enseignants de la faculté des lettres et des sciences humaines beni mellal",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL",
+  "lieu": "MAROC, BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "26/12/2026 14:04",
+  "date_limite": "28/12/2026 14:10",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437352",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Salon marocain 1ére choix, blanc cassé (5,50m + 3,50m), tissu stretch anti-allergique, mousse haute densité qualité supérieure 5 Basma. Confort moelleux, soutien mi-ferme, légèreté et résilience exceptionnelles.",
+    "specs": "Salon marocain 1ére choix, blanc cassé (5,50m + 3,50m), tissu stretch anti-allergique, mousse haute densité qualité supérieure 5 Basma. Confort moelleux, soutien mi-ferme, légèreté et résilience exceptionnelles.",
+    "Unité de mesure": "Mètre",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Fauteuils 1ére choix, blanc cassé (4*2 , 2*2.35 , 1*2.80 , 1*2.40 , 1*1.96 ), tissu stretch anti-allergique, mousse haute densité qualité supérieure 5 Basma. Confort moelleux, soutien mi-ferme, légèreté et résilience exceptionnelles.",
+    "specs": "Fauteuils 1ére choix, blanc cassé (4*2 , 2*2.35 , 1*2.80 , 1*2.40 , 1*1.96 ), tissu stretch anti-allergique, mousse haute densité qualité supérieure 5 Basma. Confort moelleux, soutien mi-ferme, légèreté et résilience exceptionnelles.",
+    "Unité de mesure": "Mètre",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-28_150-2026_437352.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437351": {
+  "id": 437351,
+  "ref": "149/2026",
+  "objet": "Travaux d’entretien et réparations du buvette des enseignants de la faculté des lettres et sciences humaines de Beni Mellal",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL",
+  "lieu": "MAROC, BENI MELLAL",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "26/12/2026 13:57",
+  "date_limite": "28/12/2026 14:10",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437351",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Changement des Serrures encastrable porte de bois complet",
+    "specs": "Changement des Serrures encastrable porte de bois complet",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Changement des Canaux Serrure encastrable de haute sécurité",
+    "specs": "Changement des Canaux Serrure encastrable de haute sécurité",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Changement des Robinets service1/2 Bonne qualité de premier choix",
+    "specs": "Changement des Robinets service1/2 Bonne qualité de premier choix",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Entretien et maintenance des installations électriques y compris : mise en conformité des installations électriques, Changement Panel LED INGELEC Adaptable Rond Encastré Lumière Blanche, Changement Prises électriques,",
+    "specs": "Entretien et maintenance des installations électriques y compris : mise en conformité des installations électriques, Changement Panel LED INGELEC Adaptable Rond Encastré Lumière Blanche, Changement Prises électriques",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Peinture y compris brossage, dressage, rebouchage : deux couches de peinture Maths couleur au choix de l’administration",
+    "specs": "Peinture y compris brossage, dressage, rebouchage : deux couches de peinture Maths couleur au choix de l’administration",
+    "Unité de mesure": "mètre carré",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Peinture sur bois y compris grattage, brossage, dressage, rebouchage : deux couches de peinture laquée couleur au choix de l’administration",
+    "specs": "Peinture sur bois y compris grattage, brossage, dressage, rebouchage : deux couches de peinture laquée couleur au choix de l’administration",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Entretien de plâtre",
+    "specs": "Entretien de plâtre",
+    "Unité de mesure": "metre carré",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Entretien le comptoir de cuisine en ciment et marbre",
+    "specs": "Entretien le comptoir de cuisine en ciment et marbre",
+    "Unité de mesure": "metre carré",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Entretien et réparations différentes Fenêtre en aluminium",
+    "specs": "Entretien et réparations différentes Fenêtre en aluminium",
+    "Unité de mesure": "metre carré",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Entretien et réparations Sous comptoir en aluminium",
+    "specs": "Entretien et réparations Sous comptoir en aluminium",
+    "Unité de mesure": "metre carré",
+    "Quantité": "0.7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-28_149-2026_437351.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437350": {
+  "id": 437350,
+  "ref": "23/FLSHM/2026",
+  "objet": "Prestation de recharge, vérification et entretien des extincteurs au profit de la faculté des lettres et des sciences humaines de Marrakech",
+  "acheteur": "Faculté des lettres et des sciences humaines Marrakech",
+  "lieu": "MARRAKECH",
+  "categorie": "Services",
+  "nature": "Prestations de remise en état et de recharge des extincteurs",
+  "mise_en_ligne": "26/12/2026 13:59",
+  "date_limite": "28/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437350",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Recharge, vérification et entretien des extincteurs",
+    "specs": "À poudre polyvalente 09 kg",
+    "Unité de mesure": "Unité",
+    "Quantité": "23",
+    "TVA (%)": "20",
+    "Garanties exigées": "Qualité 1er choix"
+   },
+   {
+    "num": "#2",
+    "designation": "Recharge, vérification et entretien des extincteurs",
+    "specs": "À poudre polyvalente 06 kg",
+    "Unité de mesure": "Unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "Qualité 1er choix"
+   },
+   {
+    "num": "#3",
+    "designation": "Recharge, vérification et entretien des extincteurs",
+    "specs": "CO2 Dioxide de Carbonne 05 kg",
+    "Unité de mesure": "Unité",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "Qualité 1er choix"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 01 Recharge, vérification et entretien des extincteurs",
+   "Lieu d'exécution: Faculté des Lettres et des Sciences Humaines Marrakech Délai d'exécutionoudatedelivraisondelaprestation:"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 23-flshm-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437350/58251233"
+   }
+  ],
+  "fiche": "offres/Services/Prestations de remise en état et de recharge des extincteurs/2026-12-28_23-FLSHM-2026_437350.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437348": {
+  "id": 437348,
+  "ref": "72/BC/2026",
+  "objet": "Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignement primaire et de l'enseignement secondaire collégial relevant de la direction provinciale de l’Académie Régionale de l’Education et de la Formation Souss Massa à Inzegane- Ait Melloul - Préfecture d'Inzegane ait melloul",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL",
+  "lieu": "INEZGANE-AIT MELLOUL",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "26/12/2026 13:41",
+  "date_limite": "29/12/2026 14:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437348",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Impression couleur des examens du contrôle continu – Primaire -format A3",
+    "specs": "Format A3, Impression couleur, recto-verso, papier 80 g, selon le modèle fourni par la Direction",
+    "Unité de mesure": "Feuille R/V",
+    "Quantité": "260000",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#02",
+    "designation": "Impression couleur des examens du contrôle continu — Primaire — format A4",
+    "specs": "Format A4, Impression couleur, recto.verso, papier 80 g, selon le modèle fourni par la Direction",
+    "Unité de mesure": "Feuille R/V",
+    "Quantité": "160000",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#03",
+    "designation": "Impression couleur des examens du contrôle continu -Collège -format A3",
+    "specs": "Format A3, Impression couleur, recto-verso, papier 80 g, selon le modèle fourni par la Direction",
+    "Unité de mesure": "Feuille R/V",
+    "Quantité": "100000",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#04",
+    "designation": "Impression couleur des examens du contrôle continu- Collège- format A4",
+    "specs": "Format A4, Impression couleur, recto.verso, papier 80 g, selon le modèle fourni par la Direction",
+    "Unité de mesure": "Feuille R/V",
+    "Quantité": "50000",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   }
+  ],
+  "conditions": [
+   "l'AcademieRegionale del'Education etde la Formation SoussMassa a Inzegane-AitMelloul-Prefecture d'Inzegane ait melloul.",
+   "Unite de Garanties N° Designation Caracteristiques etspecifications mesure Qte exigees FormatA3,Impressioncouleur,recto- Impression couleur",
+   "Lieu d'execution: Le centre provincial d'examens relevant de la DirectionProvinciale de l'academie regionale deIéducationet de la formation soussmassa a InzeganeAit Melloul,Sis a AvenueMoulay AbdellahInzegane.",
+   "Conditionsparticulieres:",
+   "Prix:ils comprennent lepapier,1'encre,1impression,le tri,le conditionnement,1’emballage,le transport t lalivraison.",
+   "Conditionnement:plis fermes et etiquetes par etablissement,niveau et matiere,selonla repartition remiseparl'administration.",
+   "Delaid'execution ou datede livraison de laprestation:O2jours a compter du lendemain dela date denotification dubon de commande.",
+   "Date etheure limites dereception des devis des concurrents:29 DECEMBRE 2026a 14:30 Lesplis desconcurrents sont deposesparvoie electronique dans le portail des marchéspublics accessible a 1'adressewww.marchespublics.goy.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "bc-72-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437348/58251037"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-29_72-BC-2026_437348.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437347": {
+  "id": 437347,
+  "ref": "148/2026",
+  "objet": "Travaux d’entretien et réparations du buvette des enseignants de la faculté des lettres et sciences humaines de Beni Mellal",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL",
+  "lieu": "MAROC, BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "26/12/2026 13:41",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437347",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Changement des Serrures encastrable porte de bois complet",
+    "specs": "Changement des Serrures encastrable porte de bois complet",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Changement des Canaux Serrure encastrable de haute sécurité",
+    "specs": "Changement des Canaux Serrure encastrable de haute sécurité",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Changement des Robinets service1/2 Bonne qualité de premier choix",
+    "specs": "Changement des Robinets service1/2 Bonne qualité de premier choix",
+    "Unité de mesure": "Unité",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Entretien et maintenance des installations électriques y compris : mise en conformité des installations électriques, Changement Panel LED INGELEC Adaptable Rond Encastré Lumière Blanche, Changement Prises électriques,",
+    "specs": "Entretien et maintenance des installations électriques y compris : mise en conformité des installations électriques, Changement Panel LED INGELEC Adaptable Rond Encastré Lumière Blanche, Changement Prises électriques",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Peinture y compris brossage, dressage, rebouchage : deux couches de peinture Maths couleur au choix de l’administration",
+    "specs": "Peinture y compris brossage, dressage, rebouchage : deux couches de peinture Maths couleur au choix de l’administration",
+    "Unité de mesure": "Metre carré",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Peinture sur bois y compris grattage, brossage, dressage, rebouchage : deux couches de peinture laquée couleur au choix de l’administration",
+    "specs": "Peinture sur bois y compris grattage, brossage, dressage, rebouchage : deux couches de peinture laquée couleur au choix de l’administration",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Entretien de plâtre",
+    "specs": "Entretien de plâtre",
+    "Unité de mesure": "Metre carré",
+    "Quantité": "120",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Entretien le comptoir de cuisine en ciment et marbre",
+    "specs": "Entretien le comptoir de cuisine en ciment et marbre",
+    "Unité de mesure": "Metre carré",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Entretien et réparations différentes Fenêtre en aluminium",
+    "specs": "Entretien et réparations différentes Fenêtre en aluminium",
+    "Unité de mesure": "Metre carré",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Entretien et réparations Sous comptoir en aluminium",
+    "specs": "Entretien et réparations Sous comptoir en aluminium",
+    "Unité de mesure": "Metre carré",
+    "Quantité": "0.7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-28_148-2026_437347.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437346": {
+  "id": 437346,
+  "ref": "50/2026",
+  "objet": "ACHAT DE MOBILIER DE BUREAU POUR DES CLASSES DES RESSOURCES DE QUALIFICATION ET SOUTIEN DP BOUJDOUR",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOUJDOUR",
+  "lieu": "MAROC",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "26/12/2026 13:31",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437346",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "TABLE DE RÉUNION 2,40 M",
+    "specs": "Table de réunion de grande capacité, conçue pour un usage professionnel avec intégration discrète du câblage. Dimensions 2400 × 1194 × 750 mm * Forme : Plateau rectangulaire avec angles arrondis. * Plateau : Panneaux MDF revêtus de mélamine. * Épaisseur du plateau : 32 mm. * Chants : Bords arrondis avec finition ABS antichoc, ton clair assorti. * Structure / piétement : Base pleine centrale en panneaux mélaminés avec renfort intérieur assurant une bonne stabilité. * Passe-câbles : Goulotte centrale encastrée avec trappe d’accès pour câbles électriques, data et multimédia. * Électrification : Possibilité d’intégrer des prises courant fort, USB, RJ45 et HDMI. * Usage recommandé : Salle de réunion, bureau de direction, salle de conférence.",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "BUREAU 1,60 m",
+    "specs": "Désignation : Bureau administratif en panneaux stratifiés, avec caisson de rangement latéral. Dimensions approximatives : • Longueur : 1,60 m • Profondeur : 0,80 m à 0,90 m • Hauteur : 0,75 m Structure : • Structure réalisée en panneaux de bois aggloméré mélaminé ou MDF stratifié. • Plateau principal de forte rigidité. • Voile de fond frontal assurant la stabilité et l’esthétique. • Chants protégés par bandes ABS anti-chocs. Plateau : • Plateau supérieur rectangulaire. • Finition imitation bois gris / taupe. • Équipé de 2 obturateurs passe-câbles intégrés pour informatique et bureautique. Caisson latéral : • Caisson de rangement avec trois terroirs • Retour avec : o tiroirs de rangement o placard avec porte battante, ou o étagères ouvertes de séparation. • Coulisses métalliques pour tiroirs. • Poignées métalliques. Piétement / support : • Joues latérales pleines en panneaux stratifiés. • Renforts inférieurs pour bonne stabilité. • Patins de réglage ou appuis fixes au sol. • Convient pour : bureau administratif, direction, accueil, secrétariat, service technique. Prescription de qualité : • Matériaux de bonne qualité, robustes et adaptés à un usage professionnel. • Assemblage par quincaillerie métallique résistante. • Finition soignée, sans arêtes vives ni défaut apparent.",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "TERROIRS DE 4 PORTE AVEC COFFRE FORT",
+    "specs": "TEROIR Classeur de bureau avec coffre-fort intégré Product Dimension: Hauteur : 1320 CM Largeur : 470CM Profondeur : 600CM Épaisseur 0.6Mm Verrouiller Mécanisme de verrouillage central21 Color: Light Gris avec des poignie noir Sécurité : Équipé d'un système de verrouillage centralisé pour les tiroirs et d'une serrure séparée pour le coffre-fort supérieur. Matériau : Fabriqué en acier laminé à froid avec une finition en peinture époxy, tiroirs de rangement avec coffre-fort sucurise integre Poignées noires Serrures en métal, Serrure principale normale avec 2 clés antirouille",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "TABLE INDIVUDIELLE",
+    "specs": "1. Structure métallique en tube 25 mm, 2. Épaisseur 1.5mm, revêtu Epoxy, 3. Couleur au choix du maître d’ouvrage 4. Plateau stratifié, protégé par des alèses en hêtre, finition vernis. 5. Dimensions : (L x l x H) : 70cmx50cmx60cm",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "CHAISE SEMI METALLIQUE DOS ROND",
+    "specs": "DIMENSIONS : Assise : 365X365 mm hors tout Dossier : 390X390 mm hors tout. Hauteur du sol à l’assise : 425mm Hauteur du sol au dossier : 840mm",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-28_50-2026_437346.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437345": {
+  "id": 437345,
+  "ref": "44/2026",
+  "objet": "Achat des Ordinateurs de Bureau et des Imprimantes pour les établissements scolaires relevant de la direction provinciale mediouna AREF casa-settat",
+  "acheteur": "CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA",
+  "lieu": "MEDIOUNA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "26/12/2026 13:29",
+  "date_limite": "28/12/2026 14:45",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437345",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ordinateur de Bureau",
+    "specs": "Composant:Spécifications minimales Disposition:Tour ou Mini Tour Microprocesseur:Intel Corei5, 14ème génération, 64 bits, Mémoire cache 18 MB Mémoire vive:8Go DDR4 (1x8Go) Extensible à 32 Go Disque Dur:500 Go SSD Graveur CD/DVD:Graveur de DVD interne Carte graphique:Carte graphique qualité UHD. Son:Hautparleurs intégré. Connectivités:USB : 6 ports dont au moins 4 ports du type 3.2 ; 1 x LAN (Giga Ethernet) ; Wi-Fi 6 et Bluetooth intégrés ; ports d'entrée et sortie audio Jack, Port HDMI et Port VGA et Display port intégré à la carte mère. Ecran:21 pouces au minimum FHD 1920 X 1080 Port HDMI et Port VGA, secteur d’alimentation intégrée Clavier:Clavier Azerty bilingue Arabe Français, avec caractères gravés, de la même marque et même couleur que l’unité centrale. Souris:1 souris optique filaire à deux boutons, avec molette de la même marque et même couleur que l’unité centrale. Accessoires:Câblage et autre accessoire nécessaire au bon fonctionnement du pc. Garantie minimale:(01) un an pièces et main d’œuvres (le fournisseur est tenu de mettre à la disposition des établissements scolaires bénéficiaires, un numéro d’appel « hotline » pour la prise en charge des réclamations concernant les pannes). Logiciel:Système d’exploitation : Microsoft Windows 11 Pro (National AcademicOnly ) -64 bits en Français(Programme Shape the future) ; installé et Activé.. :Microsoft office Pro Plus 2021– Partners in Learning (Academic Volume Licensing )- 64 bits ; installé et Activé...",
+    "Unité de mesure": "u",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "1an"
+   },
+   {
+    "num": "#2",
+    "designation": "Imprimante",
+    "specs": "Caractéristiques techniques minimales Imprimante Monochrome Laser De marque Reconnue Mondialement Configuration minimale Fonction:Impression noir Type:Monochrome Format:A4 RAM:256 Mo au minimum Qualité d’impression noire:600 X 600 DPI Vitesse d’impression noire:(Normal A4) : 40 PPM au minimum Alimentation papier:Capacité en entrée papier : 250 feuilles Capacité en sortie papier : 100 feuilles Connectivité:1 Port USB 2.0 Port Ethernet intégré Recto verso: Automatique Accessoires: Câble d’alimentation électrique, câble USB 3.0 A male vers B Male CD d’installation compatible avec Windows 11 fourni avec clé USB Toner de démarrage: Toner supplémentaire autre que celui livré par l’imprimante Garantie minimale:(01) un an pièces et main d’œuvres (le fournisseur est tenu de mettre à la disposition des établissements scolaires bénéficiaires, un numéro d’appel « hotline »pour la prise en charge des réclamations concernant les pannes)",
+    "Unité de mesure": "u",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 AN"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-28_44-2026_437345.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437344": {
+  "id": 437344,
+  "ref": "43/ENSAH/2026",
+  "objet": "Achat d’articles de plomberie sanitaire, au profit de l’École Nationale des Sciences Appliquées d’Al Hoceima",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA",
+  "lieu": "AL HOCEIMA",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "26/12/2026 13:27",
+  "date_limite": "28/12/2026 13:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437344",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "ROBINET SERVICE Chrome 1/2 1er choix",
+    "specs": "ROBINET SERVICE Chrome 1/2 1er choix Livré avec rosace de finition Inclus ruban d'étanchéité PTFE",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#02",
+    "designation": "Mécanisme de chasse d’eau à poussoir latéral 1er choix",
+    "specs": "Mécanisme de chasse d’eau à poussoir latéral 1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#03",
+    "designation": "Flexible 1/2 Male X3/8 Femelle 40CM",
+    "specs": "• Acier inoxydable tressé • Longueur 40 cm • Raccord Mâle 1/2\" • Raccord Femelle 3/8\" • Pour circuit d'eau",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#04",
+    "designation": "Flexible Chaufeau 12 /12 Femelle 50Cm",
+    "specs": "• Flexible en inox tressé • Longueur de 50 cm • Raccords Femelle/Femelle 12/17 • Pour alimentation chauffe-eau",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#05",
+    "designation": "Flexible M+Lg 3/8Fx35 10M",
+    "specs": "• Flexible en inox tressé • Longueur de 50 cm • Raccords Femelle/Femelle 12/17 • Pour alimentation chauffe-eau",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#06",
+    "designation": "Robinet Équerre 1/2 X 1/2 Double-Lin",
+    "specs": "• Flexible en inox tressé • Longueur de 50 cm • Raccords Femelle/Femelle 12/17",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#07",
+    "designation": "TUYAU D'ARROSAGE DIAM 19 MM 50 Mètre",
+    "specs": "TUYAU D'ARROSAGE - Longueur: 50métre / 19mm de diamètre",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   }
+  ],
+  "conditions": [
+   "d'échantillon des articles demandés par le maître d’ouvrage",
+   "de l’offre dans un délai de 24h.",
+   "▪ Lieu d’exécution : L’Ecole Nationale des Sciences Appliquées d’Al Hoceima, sis centre ait Youssef ou Ali, Ajdir, Al Hoceima.",
+   "▪ Délai d’exécution ou date de livraison de la prestation : 05 jours.",
+   "▪ Date et heure limites de réception des devis des concurrents : 28/12/2026 à 13h30.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse https://www.marchespublics.gov.ma Fait à Al Hoceima, Le 26/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "43_ENSAH_2026_AVIS.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437344/58250854"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-28_43-ENSAH-2026_437344.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437343": {
+  "id": 437343,
+  "ref": "43/2026",
+  "objet": "La restauration collective du personnel et des invites participants à l'occasion des examen des divers réunions,formations séminaires ou tout évènement organisé par la direction provinciale de Mediouna relevant de l'académie régionale d'éducation et de formation de la région casablanca - settat",
+  "acheteur": "CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA",
+  "lieu": "MEDIOUNA",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "26/12/2026 13:25",
+  "date_limite": "28/12/2026 14:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437343",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Petit déjeuner",
+    "specs": "Thé à la menthe 1verre de 30cl Café au lait chaud 1tasse de 30cl Viennoiserie 70g Mini baguette 100g Mlaoui ou harcha 150g Confiture Pot de 24g Fromage fondu Portion 16g Huile d’olive 30ml Jus de fruit 100% naturel 1verre 50 cl Bouteille d'eau minérale 33cl Viennoiseries, Mlaoui, Beghrir, Harcha et cupcake doivent être individuels, frais et de bonne qualité Beurre, Confiture et fromage en portions.",
+    "Unité de mesure": "personne",
+    "Quantité": "2000",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Déjeuner type 1 : Tagine aux viandes de bœuf",
+    "specs": "Hors d’œuvre varié composé de : Pomme de terre 500g Oignons100g, Tomates 500g, Carottes 500g, Betteraves 500g, Concombre 500g, Salade verte 100g, Mais 100g, Riz au thon 250g, Œufs durs 5 unités, 4 bols de Sauces pour accompagnement 60g chacun Plat principale composé de : Tagine viande de bœuf 3kg bien cuite garni du pruneaux ou abricots secs (500g), amande et sésame Accompagnements : 3 plats : tomates + poivrons (Taktouka) 250g chacun, 3 plats : carotte à la marocaine (épicé) 250g chacun, 3 plats : Salade épinards au citron confit 250g chacun, 3 plats : Zaalouk de courgette rouge aux amendes 250g chacun, Boisson gazeuse 3x1L, 20Pains ronds 150g chacun, Bouteille d'eau minérale 2x1,5L Dessert : Banane 1,5 kg Pomme 1,5 kg Orange ou fruit de saison 1,5 kg",
+    "Unité de mesure": "table de 10 personne",
+    "Quantité": "45",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Déjeuner : Poulet rôti façon marocaine",
+    "specs": "Salade niçoise composée de : Pomme de terre 500g Oignons100g, Tomates 500g, Carottes 500g, Betteraves 500g, Concombre 500g, Salade verte 100g, Mais 100g, Riz au thon 250g, Œufs durs 5 unités, 4 bols de Sauces pour accompagnement 60g chacun Plat principale composé de : 4 poulet rôti (Farcis) 2 kg chacun, Olives 250g Avec sauce daghmira garni du citron confit Accompagnements : 4 plats pomme de terre frites 250g chacun, 4 plats riz épicé aux poivrons et petit pois 250g chacun, 4 plats : Zaalouk de courgette rouge aux amendes 250g chacun, Boisson gazeuse 3x1L, 20 Pains ronds 150g chacun, Bouteille d'eau minérale 2x1,5L Dessert : Banane 1,5 kg Pomme 1,5 kg Orange ou fruit de saison 1,5 kg",
+    "Unité de mesure": "table de 10personne",
+    "Quantité": "45",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2026-12-28_43-2026_437343.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437342": {
+  "id": 437342,
+  "ref": "94-2026-BF",
+  "objet": "Achat de matières premières pour les travaux pratiques des laboratoires.",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA",
+  "lieu": "AL HOCEIMA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matières premières pour laboratoire et enseignement",
+  "mise_en_ligne": "26/12/2026 13:27",
+  "date_limite": "28/12/2026 13:45",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437342",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Nitrate d'argent",
+    "specs": "Nitrate d'argent",
+    "Unité de mesure": "100 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#02",
+    "designation": "Iodure de potassium",
+    "specs": "Iodure de potassium",
+    "Unité de mesure": "500 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#03",
+    "designation": "Sulfate de calcium (CaSO₄)",
+    "specs": "Sulfate de calcium (CaSO₄)",
+    "Unité de mesure": "500 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#04",
+    "designation": "Sulfate d’argent",
+    "specs": "Sulfate d’argent",
+    "Unité de mesure": "100g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#05",
+    "designation": "Gel de silice – Granules adsorbant l'humidité",
+    "specs": "Gel de silice – Granules adsorbant l'humidité",
+    "Unité de mesure": "500 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#06",
+    "designation": "Murexide",
+    "specs": "Murexide",
+    "Unité de mesure": "10 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#07",
+    "designation": "ACÉTATE DE CUIVRE (II) MONOHYDRATÉ 99 % AR – 100 g",
+    "specs": "ACÉTATE DE CUIVRE (II) MONOHYDRATÉ 99 % AR – 100 g",
+    "Unité de mesure": "100 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#08",
+    "designation": "ALPHA-NAPHTOL (1-NAPHTHOL)",
+    "specs": "Formule chimique C₁₀H₈O, CAS 90-15-3, masse molaire 144,17 g/mol, pureté ≥ 99 %, qualité analytique AR, conditionnement en flacon de 100 g.",
+    "Unité de mesure": "100 g",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#09",
+    "designation": "2,2-DIPHENYL-1-PICRYLHYDRAZYL (DPPH)",
+    "specs": "Formule chimique C₁₈H₁₂N₅O₆, CAS 1898-66-4, masse molaire 394,32 g/mol, radical libre stable, qualité analytique, pureté ≥ 95 %, présentation en poudre, conditionnement en flacon de 100 g.",
+    "Unité de mesure": "100 g",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   },
+   {
+    "num": "#10",
+    "designation": "ESTERASE FROM BACILLUS SUBTILIS (RECOMBINANT)",
+    "specs": "Enzyme estérase recombinante exprimée dans E. coli, activité spécifique ≥ 10 U/mg, CAS 9016-18-6, qualité recherche, conditionnement en flacon de 10 mg, conservation à −20 °C.",
+    "Unité de mesure": "10 mg",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le fournisseur doit soumettre la documentation et fiche technique pour validation dans un délai maximum de 24 heures à compter de la réception de la confirmation par email : fsth.fonctionnement @gmail.com Le fournisseur doit livrer les fournitures demand"
+   }
+  ],
+  "conditions": [
+   "Ref. Designation Unite de Quantite Garanties exigees mesure 01 Nitrate d'argent 100g 06 Le fournisseur doit 02 Iodure de potassium 500 g 06 soumettre la",
+   "fiche technique 04 Sulfate d'argent 100g 06 pour validation 05 Gel de silice - Granules adsorbant l'humidite 500 g 06 dans un delai 06 Murexide 10g 06 maximum de 24",
+   "qualite analytique AR, conditionnement en Le fournisseur doit flacon de 100 g. livrer les fournitures 2,2-DIPHENYL-1-PICRYLHYDRAZYL demandees en",
+   "stable, qualité analytique, pureté ≥ 95 %, delais convenus, sans retard ni présentation en poudre, conditionnement en defaut.",
+   "★ Service La Livraison a ESTERASEFROMBACILLUSSUBTILIS domicile au centre (RECOMBINANT) Ait Youssef ou Ali, Ajdir,Al Hoceima.",
+   "9016-18-6, qualite recherche, conditionnement les agences de en flacon de 10 mg, conservation a -20 °C. livraison n'est acceptee Lieu d'execution : Faculté des Sciences et Techniques d'Al Hoceima, sis centre ait Youssef ou Ali, Ajdir, Al",
+   "Delai d'execution ou date de livraison de la prestation : 20 Jours.",
+   "Date et heure limites de reception des devis des concurrents : 28/12/2026 a 13h45.",
+   "Les plis des concurrents sont deposes par voie électroniques dans le portail des marches publics accessible a 1'adresse www.marchepublics.gov.ma(*).",
+   "NB : Les devis signes par le concurrent doivent mentionner la denomination ou l'identite du concurrent et son adresse et tel, le numero d'inscription a la taxe professionnel, releve de l'identite bancaire et le numero d'affiliation a la CNSS."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat N°94 2026 BF.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437342/58250859"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matières premières pour laboratoire et enseignement/2026-12-28_94-2026-BF_437342.md",
+  "ajoute_le": "26/12/2026 14:14"
+ },
+ "437340": {
+  "id": 437340,
+  "ref": "29/DSHH/2026/GST-CS",
+  "objet": "Fourniture et pose de stores enrouleurs et de caches à l’Hôpital Al Hassani et au Centre Médical de Proximité (CMP) de Lissasfa, relevant du District Sanitaire Hay Hassani",
+  "acheteur": "DISTRICT SANITAIRE HAY HASSANI",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "26/12/2026 13:41",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437340",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et pose de Store enrouleur",
+    "specs": "- COMPOSITION : 30% POLYESTER + 70% PVC - LARGEUR 300 CM - EPAISSEUR 0.75MM+5% - POIDS 520G/M2 - CHAINE 48*46 - RESISTANCE A LA RUPTURE ; CHAINE 1600N/5CM, TRAME 1500N/5CM. .",
+    "Unité de mesure": "M2",
+    "Quantité": "1012",
+    "TVA (%)": "20",
+    "Garanties exigées": "Il est exigé aux concurents la production d’une caution bancaire d’un montant de 2 000 DH. laquelle doit être déposée auprès du District Sanitaire Hay Hassani, avant l'ouverture des offres etPar ailleurs, la présentation des échantillons est obligatoire"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et pose de Cache pour store",
+    "specs": ": Cache pour store avec une bande du même tissu que le store, de bonne qualité, avec pose.",
+    "Unité de mesure": "(m linéaire)",
+    "Quantité": "689",
+    "TVA (%)": "20",
+    "Garanties exigées": "Il est exigé aux concurents la production d’une caution bancaire d’un montant de 2 000 DH. laquelle doit être déposée auprès du District Sanitaire Hay Hassani, avant l'ouverture des offres etPar ailleurs, la présentation des échantillons est obligatoire"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-29_29-DSHH-2026-GST-CS_437340.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437339": {
+  "id": 437339,
+  "ref": "42/ENSAH/2026",
+  "objet": "Achat de fournitures électriques au profit de l’école nationale des sciences appliquées d’Al Hoceima",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA",
+  "lieu": "AL HOCEIMA",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "26/12/2026 13:19",
+  "date_limite": "28/12/2026 13:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437339",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Ampoule Filetage LED Simple 12W 6500K 1er Choix",
+    "specs": "Ampoule Filetage LED Simple 12W 6500K 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#02",
+    "designation": "Ampoule A Baïonnette LED Simple 11W 6500K 1er Choix",
+    "specs": "Ampoule A Baïonnette LED Simple 11W 6500K 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doive"
+   },
+   {
+    "num": "#03",
+    "designation": "PANEL LED ENCASTRE ROND 36W 6500K 1er Choix",
+    "specs": "PANEL LED ENCASTRE ROND 36W 6500K 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doivent"
+   },
+   {
+    "num": "#04",
+    "designation": "Câbles Electrique Souple 2*1.5mm²",
+    "specs": "Câbles Electrique Souple En Cuivre Isolé 2*1.5mm² De 50 Mètres",
+    "Unité de mesure": "Rouleau",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#05",
+    "designation": "Câbles Electrique Souple 4*2.5mm²",
+    "specs": "Câbles Electrique Souple En Cuivre Isolé 2*2.5mm² De 50 Mètres",
+    "Unité de mesure": "Rouleau",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#06",
+    "designation": "Prise De Courant Tropic 2P Etanche Apparente En Saillie Avec Boîtier 1er Choix",
+    "specs": "Prise De Courant Tropic 2P Etanche Apparente En Saillie Avec Boîtier 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#07",
+    "designation": "Fiche Electrique Femelle Démontable Avec Serre-Câble 1er Choix",
+    "specs": "Fiche Electrique Femelle Démontable 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#08",
+    "designation": "Disjoncteur Modulaire 1P+N, Courbe C, Calibre 10 A 1er Choix",
+    "specs": "Disjoncteur Modulaire 1P+N, Courbe C, Calibre 10 A 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   },
+   {
+    "num": "#09",
+    "designation": "Disjoncteur Modulaire 1P+N, Courbe C, Calibre 16 A 1er Choix",
+    "specs": "Disjoncteur Modulaire 1P+N, Courbe C, Calibre 16 A 1er Choix",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le Titulaire doit présenter, pour validation, le catalogue d'échantillon des articles demandés par le maître d’ouvrage et l’envoi par email à : support.ensah@uae.ac.ma avant de confirmation de l’offre dans un délai de 24h. Tous les articles livrés doi"
+   }
+  ],
+  "conditions": [
+   "Garantie Exigée 01 Ampoule Filetage LED Simple 12W 6500K 1er Choix",
+   "d'échantillon des articles demandés par le maître d’ouvrage et",
+   "l’offre dans un délai de 24h.",
+   "▪ Lieu d’exécution : L’Ecole Nationale des Sciences Appliquées d’Al Hoceima, sis centre ait Youssef ou Ali, Ajdir, Al Hoceima.",
+   "▪ Délai d’exécution ou date de livraison de la prestation : 05 jours.",
+   "▪ Date et heure limites de réception des devis des concurrents : 28/12/2026 à 13h30.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse https://www.marchespublics.gov.ma. Fait à Al Hoceima, Le: 26/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "42_ENSAH_2026 AVIS.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437339/58250695"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-28_42-ENSAH-2026_437339.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437338": {
+  "id": 437338,
+  "ref": "42/2026",
+  "objet": "entretien et réparation de mobilier au sein de la direction provinciale mediouna aref casa-settat",
+  "acheteur": "CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA",
+  "lieu": "MEDIOUNA",
+  "categorie": "Services",
+  "nature": "Entretien et réparation de matériel technique, de mobilier et des installations techniques",
+  "mise_en_ligne": "26/12/2026 13:18",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437338",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "entretien et réparation des Chaises de réunion",
+    "specs": "entretien et réparation des Chaises de réunion",
+    "Unité de mesure": "u",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "entretien et réparation des bureaux",
+    "specs": "entretien et réparation des bureaux",
+    "Unité de mesure": "u",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Entretien et réparation de matériel technique, de mobilier et des installations techniques/2026-12-28_42-2026_437338.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437337": {
+  "id": 437337,
+  "ref": "27/2026/DRANEF-SM/SAF",
+  "objet": "Achat de matériels informatiques et de logiciels pour le compte de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa.",
+  "acheteur": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "26/12/2026 13:20",
+  "date_limite": "29/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437337",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "PC portable Core i5 15,6″ HP ou équivalent • Processeur : Intel Core i5 (13ᵉ génération) • Mémoire RAM : 8 Go DDR5 • Disque dur : 512 Go SSD M.2 PCIe NVMe • Carte graphique : Intel® UHD Graphics • Connectivité : USB 2.0, USB 3.2 Gen 1 (5 Gbit/s), 2× USB-C™ 3.2 Gen 1, HDMI 1.4, prise audio universelle • Système d’exploitation : FreeDOS • Clavier : Français (AZERTY) / Arabe • Adaptateur réseau Ethernet 1000 Mbit/s USB 3.0 vers Gigabit Ethernet (réf. 470-ABBT ou équivalent) • Microsoft Windows 11 Professionnel 64 bits Français (licence originale + support d’installation, réf. FQC-10532) – 1 licence • Microsoft Office Professionnel Plus 2021 ou version plus récente 2024 (licence originale + support d’installation) – 1 PC • Sacoche 15,6″ originale de marque HP ou équivalent reconnu",
+    "specs": "PC portable Core i5 15,6″ HP ou équivalent • Processeur : Intel Core i5 (13ᵉ génération) • Mémoire RAM : 8 Go DDR5 • Disque dur : 512 Go SSD M.2 PCIe NVMe • Carte graphique : Intel® UHD Graphics • Connectivité : USB 2.0, USB 3.2 Gen 1 (5 Gbit/s), 2× USB-C™ 3.2 Gen 1, HDMI 1.4, prise audio universelle • Système d’exploitation : FreeDOS • Clavier : Français (AZERTY) / Arabe • Adaptateur réseau Ethernet 1000 Mbit/s USB 3.0 vers Gigabit Ethernet (réf. 470-ABBT ou équivalent) • Microsoft Windows 11 Professionnel 64 bits Français (licence originale + support d’installation, réf. FQC-10532) – 1 licence • Microsoft Office Professionnel Plus 2021 ou version plus récente 2024 (licence originale + support d’installation) – 1 PC • Sacoche 15,6″ originale de marque HP ou équivalent reconnu",
+    "Unité de mesure": "U",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "CONDITIONS REQUISES DE PARTICIPATION Pièces à déposer au bureau d’ordre Les concurrents sont tenus de déposer, au bureau d’ordre de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa (DRANEF-SM), avant la date et l’heure limite"
+   },
+   {
+    "num": "#2",
+    "designation": "Ordinateur de bureau Core i5 avec écran 22″ HP ou équivalent • Processeur : Intel Core i5 (13ᵉ génération) • Mémoire RAM : 8 Go DDR4-3200 MHz • Disque dur : 512 Go SSD NVMe™ M.2 • Carte graphique : Intel® UHD 770 Graphics • Réseau : carte combinée Realtek Wi-Fi 6 RTL8852BE (2×2) et Bluetooth® 5.3 ou équivalent • Connectivité avant : 2 ports USB Type-A (10 Gbit/s), 2 ports USB Type-A (5 Gbit/s), 1 port USB Type-C®, 1 port USB 2.0 Type-A, 1 prise combinée casque/micro • Connectivité arrière : 2 ports USB 2.0 Type-A, 1 port HDMI, 1 port DisplayPort™, 1 port RJ-45, 1 connecteur d’alimentation, 1 port série, 1 entrée auxiliaire, 1 sortie auxiliaire • Écran : HP P22v G5 21,5″ ou équivalent • Clavier et souris filaires – AZERTY Français / Arabe + tapis de souris • Système d’exploitation : FreeDOS • Microsoft Windows 11 Professionnel 64 bits Français (licence originale + support d’installation, réf. FQC-10532) – 1 licence • Microsoft Office Professionnel Plus 2021 ou version plus récente 2024 (licence originale + support d’installation) – 1 PC",
+    "specs": "Ordinateur de bureau Core i5 avec écran 22″ HP ou équivalent • Processeur : Intel Core i5 (13ᵉ génération) • Mémoire RAM : 8 Go DDR4-3200 MHz • Disque dur : 512 Go SSD NVMe™ M.2 • Carte graphique : Intel® UHD 770 Graphics • Réseau : carte combinée Realtek Wi-Fi 6 RTL8852BE (2×2) et Bluetooth® 5.3 ou équivalent • Connectivité avant : 2 ports USB Type-A (10 Gbit/s), 2 ports USB Type-A (5 Gbit/s), 1 port USB Type-C®, 1 port USB 2.0 Type-A, 1 prise combinée casque/micro • Connectivité arrière : 2 ports USB 2.0 Type-A, 1 port HDMI, 1 port DisplayPort™, 1 port RJ-45, 1 connecteur d’alimentation, 1 port série, 1 entrée auxiliaire, 1 sortie auxiliaire • Écran : HP P22v G5 21,5″ ou équivalent • Clavier et souris filaires – AZERTY Français / Arabe + tapis de souris • Système d’exploitation : FreeDOS • Microsoft Windows 11 Professionnel 64 bits Français (licence originale + support d’installation, réf. FQC-10532) – 1 licence • Microsoft Office Professionnel Plus 2021 ou version plus récente 2024 (licence originale + support d’installation) – 1 PC",
+    "Unité de mesure": "U",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "CONDITIONS REQUISES DE PARTICIPATION Pièces à déposer au bureau d’ordre Les concurrents sont tenus de déposer, au bureau d’ordre de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa (DRANEF-SM), avant la date et l’heure limite"
+   },
+   {
+    "num": "#3",
+    "designation": "Imprimante laser monochrome Canon ou équivalent • Technologie : laser monochrome • Vitesse d’impression noir : jusqu’à 18 ppm (format A4) • Connectivité : USB 2.0 haut débit • Qualité d’impression noir : jusqu’à 2400 × 600 dpi • Bac multifonction : 150 feuilles • Poids : 5 kg ; Dimensions : 364 × 249 × 199 mm • Accessoire : câble USB 2.0 pour imprimante inclus",
+    "specs": "Imprimante laser monochrome Canon ou équivalent • Technologie : laser monochrome • Vitesse d’impression noir : jusqu’à 18 ppm (format A4) • Connectivité : USB 2.0 haut débit • Qualité d’impression noir : jusqu’à 2400 × 600 dpi • Bac multifonction : 150 feuilles • Poids : 5 kg ; Dimensions : 364 × 249 × 199 mm • Accessoire : câble USB 2.0 pour imprimante inclus",
+    "Unité de mesure": "U",
+    "Quantité": "21",
+    "TVA (%)": "20",
+    "Garanties exigées": "CONDITIONS REQUISES DE PARTICIPATION Pièces à déposer au bureau d’ordre Les concurrents sont tenus de déposer, au bureau d’ordre de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa (DRANEF-SM), avant la date et l’heure limite"
+   },
+   {
+    "num": "#4",
+    "designation": "Ordinateur de bureau All-in-One 27″ HP ou équivalent • Processeur : Intel Core Ultra 5 • Mémoire RAM : 16 Go • Disque dur : 512 Go SSD PCIe® NVMe™ M.2 • Carte graphique : Intel® UHD Graphics • Écran : tactile Full HD de 27 pouces / 68,6 cm (1920 × 1080) • Connectivité : 2× USB Type-A (5 Gbit/s), 2× USB 2.0 Type-A, RJ-45, 2× HDMI 1.4 • Équipements intégrés : webcam, microphones et haut-parleurs • Clavier et souris filaires – AZERTY Français / Arabe • Système d’exploitation : FreeDOS • Microsoft Windows 11 Professionnel 64 bits Français (licence originale + support d’installation, réf. FQC-10532) – 1 licence • Microsoft Office Professionnel Plus 2021 ou version plus récente 2024 (licence originale + support d’installation) – 1 PC",
+    "specs": "Ordinateur de bureau All-in-One 27″ HP ou équivalent • Processeur : Intel Core Ultra 5 • Mémoire RAM : 16 Go • Disque dur : 512 Go SSD PCIe® NVMe™ M.2 • Carte graphique : Intel® UHD Graphics • Écran : tactile Full HD de 27 pouces / 68,6 cm (1920 × 1080) • Connectivité : 2× USB Type-A (5 Gbit/s), 2× USB 2.0 Type-A, RJ-45, 2× HDMI 1.4 • Équipements intégrés : webcam, microphones et haut-parleurs • Clavier et souris filaires – AZERTY Français / Arabe • Système d’exploitation : FreeDOS • Microsoft Windows 11 Professionnel 64 bits Français (licence originale + support d’installation, réf. FQC-10532) – 1 licence • Microsoft Office Professionnel Plus 2021 ou version plus récente 2024 (licence originale + support d’installation) – 1 PC",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "CONDITIONS REQUISES DE PARTICIPATION Pièces à déposer au bureau d’ordre Les concurrents sont tenus de déposer, au bureau d’ordre de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa (DRANEF-SM), avant la date et l’heure limite"
+   }
+  ],
+  "conditions": [
+   "support d’installation, réf. FQC-10532) – 1 licence",
+   "originale + support d’installation) – 1 PC",
+   "Sacoche 15,6″ originale de marque HP ou équivalent reconnu U 25 2",
+   "originale + support d’installation) – 1 PC U 07 2/3",
+   "originale + support d’installation) – 1 PC U 1 Total HT",
+   "LIEU, DÉLAIS ET MODALITÉS DE RÉCEPTION DES DEVIS",
+   "Lieu de livraison : Agadir.",
+   "Date limite de réception des devis : 29/12/2026 à 15h00.",
+   "Délai d’exécution : 1 mois.",
+   "CONDITIONS REQUISES DE PARTICIPATION Pièces à déposer au bureau d’ordre Les concurrents sont tenus de déposer, au bureau d’ordre de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa (DRANEF-SM), avant la date et l’heure limites de réception des devis,",
+   "les pièces suivantes :",
+   "Les prospectus ou notices techniques des articles proposés pour l’ensemble des prix ;",
+   "Une caution bancaire d’un montant de 5 000,00 DH (cinq mille dirhams), établie au nom de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa.",
+   "Tout concurrent ne produisant pas les pièces susmentionnées dans les délais impartis sera écarté de la procédure de mise en concurrence.",
+   "État du matériel, garantie et libération de la caution L’ensemble du matériel, des accessoires et des logiciels livrés au titre du présent bon de commande doit être neuf, d’origine, de première main, jamais utilisé et issu des dernières séries de fabrication. Le matériel doit être livré dans son emballage d’origine scellé et accompagné de ses manuels, certificats d’authenticité et",
+   "licences originales. Tout matériel reconditionné, remis à neuf ou d’occasion sera systématiquement rejeté.",
+   "Le titulaire s’engage à assurer une garantie minimale d’un (1) an, pièces et main-d’œuvre comprises, à compter de la date de réception des fournitures. Pendant cette période, le titulaire est tenu de procéder, à ses frais et dans les meilleurs délais, à la réparation ou au remplacement à l’identique (par du matériel neuf) de tout équipement ou composant présentant un défaut de fabrication ou un dysfonctionnement.",
+   "La caution sera libérée au profit du titulaire après l’écoulement du délai de garantie d’un (1) an, sous réserve qu’il ait rempli l’ensemble de ses obligations contractuelles et qu’aucune réserve ou défaut ne demeure en suspens."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_Achat_BC_27-2026_DRANEF-SM.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437337/58250704"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-29_27-2026-DRANEF-SM-SAF_437337.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437336": {
+  "id": 437336,
+  "ref": "23/2026",
+  "objet": "ACHAT DE FOURNITURE D'ENSEIGNEMENT",
+  "acheteur": "LYCEE QUALIFIANT HASSAN II - MARRAKECH",
+  "lieu": "MAROC, MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en",
+  "mise_en_ligne": "26/12/2026 13:13",
+  "date_limite": "28/12/2026 17:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437336",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "MARQUEUR BLEU",
+    "specs": "MARQUEUR BLEU MARQUE MON AMI",
+    "Unité de mesure": "UNITE",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "BON QUALITE"
+   },
+   {
+    "num": "#02",
+    "designation": "MARQUEUR NOIR",
+    "specs": "MARQUEUR NOIR MARQUE MON AMI",
+    "Unité de mesure": "UNITE",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "BON QUALITE"
+   },
+   {
+    "num": "#03",
+    "designation": "MARQUEUR VERT ET ROUGE",
+    "specs": "MARQUEUR VERT ET ROUGE MARQUE MON AMI",
+    "Unité de mesure": "UNITE",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "BON QUALITE"
+   },
+   {
+    "num": "#04",
+    "designation": "BROSSE",
+    "specs": "BROSSE POUR TABLEAU MAGNITIQUE",
+    "Unité de mesure": "UNITE",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "BON QUALITE"
+   }
+  ],
+  "conditions": [
+   ",Consistance de la prestation : Achat de fourniture d'enseignement et piece de rechange pour lycée Hassan 2 N° Designation Caracteristqueetspecifications Unite Quantite Quantite voir devis",
+   "DESIGNATIONS Unite Qte (HT) Montant En HT DHS 1 Marqueur a tableau bleu (mon ami) Unite 100",
+   "2 Marqueur a tableau noir (mon ami) Unite 100 3 Marqueur a tableau 50 VERT 50ROUGE (mon ami) Unite 100 4 Brosse pour tabieau magnitique Unite 50 Total Hors Taxe",
+   ",Lieu d'execution Lycee qualifiant HassanIl Delaid\"execution3joursmaximum Dateetheure limites dereception desconcurrentsle28/12/2025 a 17 h30 ,Les plis des concurrents sont deposes par voie electronique dans le portail des"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Document 137.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437336/58250588"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en/2026-12-28_23-2026_437336.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437335": {
+  "id": 437335,
+  "ref": "028/FLLAS/2026",
+  "objet": "Prestation de restauration au profit de la Faculté des Langues, Lettres et Arts de Safi.",
+  "acheteur": "FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI",
+  "lieu": "MAROC, SAFI",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "26/12/2026 13:14",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437335",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Pause-Café",
+    "specs": "Boisson : • Café de qualité supérieure, préparé à partir de café en grains ou en capsules, type Nespresso ou équivalent, avec mise à disposition d'une machine à café adaptée et thé de qualité supérieure, avec et sans sucre, servi chaud. • Jus de fruits naturels fraîchement préparés, sans colorants ni arômes artificiels, comprenant au minimum trois variétés parmi les suivantes : orange, avocat, citron, banane et fraise. • Eau minérale naturelle en bouteilles individuelles de 33 cl. Assortiment salé : Un assortiment riche et diversifié de pièces salées individuelles, au choix parmi les variétés suivantes : • Mini-pastillas salées au poulet et aux fruits de mer ; • Briouates salées assorties ; • Nems variés ; • Mini-pizzas assorties ; • Mini-club sandwiches variés ; • Vol-au-vent garnis aux crevettes et aux champignons. Assortiment sucré : • Petites pâtisseries à base de génoise, d'amandes et de mousses variées, comprenant au minimum quatre variétés distinctes. • Assortiment de gâteaux traditionnels et modernes aux amandes, préparés avec des ingrédients de premier choix.",
+    "Unité de mesure": "Personne",
+    "Quantité": "50",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Déjeuner",
+    "specs": "Entrée : Salade royale Salade royale composée et présentée de manière gastronomique, comprenant obligatoirement : • Une variété de légumes frais et de saison ; • Des fruits frais et des fruits secs ; • Des fruits de mer variés (crevettes, calamars et autres produits de la mer) ; • De la charcuterie de qualité supérieure. Plat principal : Souris d’agneau aux fruits caramélisés Pour chaque table de dix (10) personnes, le plat principal devra comprendre dix (10) souris d’agneau, à raison d’une souris par personne, répondant aux exigences suivantes : • Souris d’agneau fraîches, de premier choix et de qualité supérieure. • Viande tendre, soigneusement préparée et cuite lentement afin d’obtenir une texture fondante. • Accompagnement gastronomique composé d’un assortiment de pruneaux, d’abricots secs, de figues et de poires caramélisées, préparés dans une sauce délicatement miellée et subtilement parfumée à la cannelle. • Garniture agrémentée d’amandes effilées grillées. • Présentation raffinée et soignée, mettant en valeur l'harmonie des saveurs et la qualité du plat. Dessert : Au choix : • Une corbeille généreuse de fruits frais et variés, de saison, soigneusement lavés et présentés ; ou • Un gâteau glacé de qualité supérieure, avec une présentation soignée et une quantité suffisante pour dix personnes par table. Boissons : Pour chaque table de dix personnes : • Deux bouteilles d'eau minérale naturelle de 1,5 litre ; • Trois grandes bouteilles de limonade de qualité reconnue.",
+    "Unité de mesure": "Table (10 personnes)",
+    "Quantité": "3",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Un assortimcnl richc cl divcniifié dc pièces salécs individuelles. âu chorx parmi les vadétés suivantes :",
+   "gastronomique, comprenant ôbligatoirement :",
+   "Les produits alimentaires rloivent être frais, de premier choix et conformes aux exigences tJ'hygiène, rJe salubrité et de sécurité sanitaire en vigueur.",
+   "Les produits doivent être préparés, conservés, transportés et livÉs dans des conditions garantissant leur fraîcheur, leur qualité ct lcur sécurité sanitaire.",
+   "Lieu d'€xécution : FACULTE DES LANGUES, DE§ LETTRES ET DEs ARTS DE SAFI Campus universitaire de Sidi Bouzid, 8.p.4 j62 -46000 Safi. L4aroc 2",
+   "Conditions spécifiques :",
+   "Délai d'exécution ou date de livraison de la prestation : la date de notification du bon de commande Jusqu'à le 311031?027.",
+   "Oate et heure limites de réception des devls des concurrents : Le 2811212026 à 14h00 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse : www.marchespublics.qov.ma a"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 028-FLLAS-2026.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437335/58250606"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2026-12-28_028-FLLAS-2026_437335.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437333": {
+  "id": 437333,
+  "ref": "151/2026/FPL",
+  "objet": "Achat de matériel scientifique Dans le cadre du projet Medacornet.",
+  "acheteur": "FACULTE POLYDISCIPLINAIRE A LARACHE",
+  "lieu": "LARACHE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et",
+  "mise_en_ligne": "26/12/2026 13:10",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437333",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Art 1",
+    "specs": "- Lame bords biseautés et marge dépolie Premium Line, 26 x 76 mm (1,0 - 1,2), 50 unit. Qualité supérieure à prix abordable pour applications de routine en pathologie, histologie, cytologie et d’autres domaines qui requièrent une qualité élevée. Fabriquée en verre clair lavé, avec bords biseautés et coins à 45°. Dimensions : 25 x 75 mm, épaisseur 1.0-1.2 mm. Chaque lame porte la sérigraphie « labbox » sur une face. Conditionnée en boite carton de 50 lames protégées par une double cellophane",
+    "Unité de mesure": "unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#2",
+    "designation": "Art 2",
+    "specs": "- PS 200 R1 Balance de précision 0,001g (max 200g)",
+    "Unité de mesure": "unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   }
+  ],
+  "conditions": [
+   "Garanties exigés 1 - Lame bords biseautés et marge dépolie",
+   "la sérigraphie « labbox » sur une face. Conditionnée en boite carton de 50 lames protégées par une double cellophane 10",
+   " Date et heure de livraison : Le 31/12/2026  Lieu de livraison : Faculté Polydisciplinaire à Larache.",
+   " Date limite de réception des devis des concurrents : Le 28/12/2026.",
+   " Les plis des concurrents sont déposés par voie électronique dans le portail des Marchés Publics accessible via l’adresse : www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 151-2026-FPL (2).zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437333/58250562"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et/2026-12-28_151-2026-FPL_437333.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437331": {
+  "id": 437331,
+  "ref": "10/FSJPM/2026",
+  "objet": "Achat de fournitures de bureau pour le compte de l’administration",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE MARRAKECH",
+  "lieu": "MAROC, MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "26/12/2026 13:05",
+  "date_limite": "28/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437331",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Cachet Trodat Printy 4913 avec conception",
+    "specs": "néant",
+    "Unité de mesure": "unité",
+    "Quantité": "90",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Cachet rond COLOP Printer R 30 avec conception",
+    "specs": "néant",
+    "Unité de mesure": "unité",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Cachet Oval 5.5*3 .5 avec conception",
+    "specs": "néant",
+    "Unité de mesure": "unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu de livraison:LaFaculte des SciencesJuridiques,etPolitiques deMarrakech.",
+   "Delai d'execution:Quatrejours."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat FJPM.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437331/58250458"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-28_10-FSJPM-2026_437331.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437330": {
+  "id": 437330,
+  "ref": "150/2026/FPL",
+  "objet": "Achat de la matière première projet ARISER (marché de service recherche et développement)",
+  "acheteur": "FACULTE POLYDISCIPLINAIRE A LARACHE",
+  "lieu": "LARACHE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matières premières pour laboratoire et enseignement",
+  "mise_en_ligne": "26/12/2026 12:58",
+  "date_limite": "28/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437330",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Art 1",
+    "specs": "Tourbe",
+    "Unité de mesure": "Sachets de 20 kg",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   }
+  ],
+  "conditions": [
+   "Garanties exigés 1 Tourbe 10",
+   " Date et heure de livraison : Le 31/12/2026  Lieu de livraison : Faculté Polydisciplinaire à Larache.",
+   " Date limite de réception des devis des concurrents : Le 28/12/2026.",
+   " Les plis des concurrents sont déposés par voie électronique dans le portail des Marchés Publics accessible via l’adresse : www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 150-2026-FPL - Copie.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437330/58250380"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matières premières pour laboratoire et enseignement/2026-12-28_150-2026-FPL_437330.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437329": {
+  "id": 437329,
+  "ref": "10/FEGM/2026",
+  "objet": "Achat de fournitures de bureau pour le compte de l’administration",
+  "acheteur": "FACULTE D'ECONOMIE ET DE GESTION DE MARRAKECH",
+  "lieu": "MAROC, MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "26/12/2026 12:55",
+  "date_limite": "28/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437329",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Cachet Trodat Printy 4913 avec conception",
+    "specs": "néant",
+    "Unité de mesure": "unité",
+    "Quantité": "70",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Cachet rond COLOP Printer R 30 avec conception",
+    "specs": "néant",
+    "Unité de mesure": "unité",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Cachet Oval 5.5*3 .5 avec conception",
+    "specs": "Néant",
+    "Unité de mesure": "unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu de livraison:La Faculte d'Economie etde Gestion de Marrakech.",
+   "Delaid'execution:Quatrejours."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437329/58250334"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-28_10-FEGM-2026_437329.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437328": {
+  "id": 437328,
+  "ref": "59/BC/2026",
+  "objet": "ACQUISITION DE MATÉRIEL DE BUREAU AU PROFIT DU SIEGE DE LA DIRECTION PROVINCIALE DE L’AREF SOUSS MASSA A TATA.",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA",
+  "lieu": "TATA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "26/12/2026 12:51",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437328",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "PHOTOCOPIEUR LASER MULTIFONCTION MONOCHROME A3.",
+    "specs": "De marque reconnue mondialement; - Fonctionnalité : Photocopieur Imprimante multifonction monochrome ; - Couleur d’impression : Monochrome (noir et blanc) ; - Vitesse d’impression (A4 / A3) : Jusqu’à 28 ppm (A4) / Jusqu’à 14 ppm (A3) Format papier : A3 ; - Type de technologie : Laser monochrome (Toner polymérisé Simitri® HD) ; - Résolution maximale : 1 800 (équivalent) x 600 dpi ; - Formats de papier supportés : A6-A3; formats personnalisés ; - Capacité papier standard / max : 1 100 feuilles / 3 600 feuilles (standard/max) ; - Mémoire système : 2 048 Mo / 4 096 Mo (standard/max) RAM ; - Stockage : 250 Go (standard) ; - Connectivité intégrée : 10/100/1 000-Base-T Ethernet; USB 2.0; Wi-Fi 802.11 b/g/n/ac (en option) ; - Grammage du papier : De 60 à 220 g/m² - Interface utilisateur : Écran tactile couleur de 7 pouces / 800 x 480 ; - Numérisation (Scan) : Jusqu’à 45/45 images/min en recto (noir et blanc/couleur) ; - Fonctionnalités de base : Copie, impression, numérisation couleur (jusqu’à 45 originaux/min).",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "MACHINE A SPIRALE METALLIQUE.",
+    "specs": "- De marque reconnue ; - Type de spirale : Métallique ; - Capacité de perforation : 15 feuilles ; - Nombre de trous : 34 ; - Dimensions : 405 x 290 x 165 mm ; - Couleur : Noir ; - Avantages : Fiable, robuste et idéale pour des documents nécessitant une reliure durable et de qualité professionnelle.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "MASSICOT MANUEL COUPE PAPIER A3 – METALLIQUE.",
+    "specs": "- De marque reconnue ; - Longueur de coupe de 448 mm, idéale pour formats A6 à A3 ; - Hauteur de coupe 2 mm (jusqu’à 20 feuilles 80g/m² en une seule opération) ; - Lame Pression de serrage efficace pour maintenir le papier en place ; - Protection ABS transparente pour un usage sécurisé ; - Graduation claire en mm/inch et indication de formats standards A6 à A3 ; - Base stable en métal pour une utilisation intensive en bureautique ou en reprographie ; - en acier robuste type knife pour une coupe précise et durable.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "De marque reconnue ;",
+   "De marque reconnue;",
+   "3.LIEU D'EXECUTION:LA DIRECTIONPROVINCIALE DEL'ACADEMIE REGIONALE DEL'EDUCATION ET DE LAFORMATIONSOUSSMASSAATATA.",
+   "4. DELAI D'EXECUTION DE LA PRESTATION :Le delai consacre pour la realisation de la prestation prevues dans le present avis d'achat est de 20 JoURS.",
+   "Les plis des concurrents sont deposes par voie électronique dans le portail des marches publics accessible a I'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT SUR BON DE COMMANDE N° 59-BC-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437328/58250259"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-28_59-BC-2026_437328.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437327": {
+  "id": 437327,
+  "ref": "149/2026/FPL",
+  "objet": "Achat d’articles de sport au profit de la Faculté Polydisciplinaire de Larache.",
+  "acheteur": "FACULTE POLYDISCIPLINAIRE A LARACHE",
+  "lieu": "LARACHE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et",
+  "mise_en_ligne": "26/12/2026 12:47",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437327",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Art 1",
+    "specs": "Ballons de football MIKASA – Taille 4",
+    "Unité de mesure": "unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#2",
+    "designation": "Art 2",
+    "specs": "Ballons de football MIKASA – Taille 5",
+    "Unité de mesure": "unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#3",
+    "designation": "Art 3",
+    "specs": "Cartons d'arbitrage de football (jaunes et rouges)",
+    "Unité de mesure": "Lots",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#4",
+    "designation": "Art 4",
+    "specs": "Chronomètre",
+    "Unité de mesure": "unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#5",
+    "designation": "Art 5",
+    "specs": "Trousse de premiers secours",
+    "Unité de mesure": "unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#6",
+    "designation": "Art 6",
+    "specs": "Trophées pour tournoi",
+    "Unité de mesure": "unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#7",
+    "designation": "Art 7",
+    "specs": "Médailles pour tournoi: 10 médailles d'or, 10 d'argent et 10 de bronze",
+    "Unité de mesure": "unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#8",
+    "designation": "Art 8",
+    "specs": "Échiquiers avec pièces d'échecs pour tournoi d'échecs",
+    "Unité de mesure": "unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#9",
+    "designation": "Art 9",
+    "specs": "Horloges d'échecs pour tournoi d'échecs",
+    "Unité de mesure": "unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#10",
+    "designation": "Art 10",
+    "specs": "Ballons de basketball MIKASA, taille officielle : taille 6 pour femmes et taille 7 pour hommes",
+    "Unité de mesure": "unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   },
+   {
+    "num": "#11",
+    "designation": "Art 11",
+    "specs": "Maillots et shorts pour 4 équipes, avec 4 couleurs différentes, à raison de 10 tenues par équipe",
+    "Unité de mesure": "unité",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Respect de la désignation"
+   }
+  ],
+  "conditions": [
+   "Garanties exigés 1 Ballons de football MIKASA – Taille 4 2",
+   "Échiquiers avec pièces d'échecs pour tournoi d'échecs 10 U -respect de la",
+   " Date et heure de livraison : Le 31/12/2026  Lieu de livraison : Faculté Polydisciplinaire à Larache.",
+   " Date limite de réception des devis des concurrents : Le 28/12/2026.",
+   " Les plis des concurrents sont déposés par voie électronique dans le portail des Marchés Publics accessible via l’adresse : www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 149-2026-FPL.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437327/58250181"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2026-12-28_149-2026-FPL_437327.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437325": {
+  "id": 437325,
+  "ref": "027/FLLAS/2026",
+  "objet": "Achat de mobilier de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.",
+  "acheteur": "FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI",
+  "lieu": "MAROC, SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "26/12/2026 12:41",
+  "date_limite": "28/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437325",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Fourniture et installation d’un ensemble de Bureau de direction avec Meuble de rangement, Table basse et fauteuil direction",
+    "specs": "Fourniture et installation d’un ensemble de mobilier de direction comprenant un bureau avec retour, un meuble de rangement, une table basse et un fauteuil ergonomique : - Bureau de direction avec retour Bureau en MDF avec revêtement mélaminé résistant aux rayures, de dimensions L 180 × P 80 × H 75 cm, avec plateau d’une épaisseur comprise entre 40 et 58 mm. Coloris au choix du maître d’ouvrage. Retour comprenant deux tiroirs et un compartiment fermé par une porte battante, ou trois tiroirs, équipé de coulisses, de poignées et de charnières selon la configuration. Chants visibles protégés par une bande PVC de 0,8 mm d’épaisseur, collée et arasée. Sous-main avec profilé chromé. Module de connectique intégré dans un boîtier en aluminium, assurant le passage des câbles et comprenant un port USB-A, un port USB-C, une prise réseau RJ45 et deux prises d’alimentation électrique, avec câblage et accessoires nécessaires à leur fonctionnement. - Meuble de rangement assorti Meuble en MDF avec finition mélaminée assortie au bureau, de dimensions L 160 × P 40 × H 90 cm, comprenant des compartiments avec tablettes et portes battantes, équipés de charnières et de poignées adaptées. Structure rigide, chants visibles protégés et dispositifs de stabilisation compris. - Table basse assortie Table basse de dimensions L 60 × P 60 × H 45 cm, en MDF avec finition mélaminée assortie à l’ensemble, chants protégés et piètement assurant une bonne stabilité. - Fauteuil de direction ergonomique à dossier haut Fauteuil à dossier haut avec soutien lombaire, assise rembourrée, hauteur réglable par vérin à gaz, mécanisme d’inclinaison avec blocage et réglage de la tension, accoudoirs et piètement à cinq branches sur roulettes adaptées au sol. Revêtement résistant à l’usure et facile à entretenir, coloris au choix du maître d’ouvrage. Le prix comprend la fourniture, le transport, la livraison, le montage, les raccordements du module de connectique, les réglages et la mise en place de l’ensemble sur le site désigné par le maître d’ouvrage, avec toute la quincaillerie et les accessoires nécessaires.",
+    "Unité de mesure": "unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 an"
+   },
+   {
+    "num": "#02",
+    "designation": "Fourniture et installation d’un bureau de direction en L avec caisson mobile à tiroirs et fauteuil de direction",
+    "specs": "Bureau de direction de conception moderne, réalisé en MDF avec revêtement mélaminé résistant aux rayures, comprenant un plateau principal de dimensions L 160 × P 80 × H 75 cm et un retour formant une configuration en L. Plateau d’une épaisseur comprise entre 40 et 58 mm. Coloris au choix du maître d’ouvrage. Chants visibles protégés par une bande PVC de 0,8 mm d’épaisseur, collée et arasée, sans arêtes vives. Bureau équipé d’un sous-main avec profilé chromé et d’un passe-câbles intégré. Structure et assemblages assurant la rigidité et la stabilité de l’ensemble. Caisson mobile assorti, comprenant trois tiroirs montés sur coulisses, avec poignées et roulettes adaptées au déplacement du meuble. Fourni avec : - Un fauteuil direction ergonomique à dossier haut de très bonne qualité Le prix comprend la fourniture, le transport, la livraison, le montage, les réglages et la mise en place sur le site désigné par le maître d’ouvrage, avec toute la quincaillerie et les accessoires nécessaires.",
+    "Unité de mesure": "unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 an"
+   }
+  ],
+  "conditions": [
+   "installation d'un ensemble de Bureau de direction avec Meuble de",
+   "Fruteuil de directioo ergooooique à dossier hrut tautcuil à dossicr haul ovec souticn lombaire, assisc rcmbourrtc, hautcur réglablc par vi.rin à gaz, mécaltismc d'inclinaison avec blocage el réglage de la tension,",
+   "Lieu d'exécution : FACULTE DES LANGUES, DES LETTRES ET DES ARTS DE SAF| Campus universitaire de Sidi Bouzid, B.p. 4162 - 46000 Safi, Maroc n Gara nties Exieées:",
+   "Le mobilier fourni doit bénéficier d'une garantie constructeur minimale d'un (.1) an, couvrant les défauts de fabrication et les éventuelles défaillances constatées pendant la période de garantie, à compter de la date de réception provisoire du matériel.",
+   "Délai d'exécution : 7 jours Date et heure limites de réception des devis des concurrents : Le 2gt12l2oz6 à 13l1oo Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accesstble âdaplécs âu sol. Rcvêtement résistânt à I'usure ct facilc à",
+   "I c prix comprcnd la foumiture. lc transpon. la livraison, lc montÂge. les raccordcmcnls du module dc connecliquc.",
+   "F'ourniturc el instâllation d'un bureau de din:ction en L ayec caisson mobile à tiroirs et"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 027-FLLAS-2026-.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437325/58250047"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-28_027-FLLAS-2026_437325.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437324": {
+  "id": 437324,
+  "ref": "32/2026/menara",
+  "objet": "Achat des carburants de l’Arrondissement Ménara",
+  "acheteur": "Arrondissement MENARA",
+  "lieu": "MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de carburants et de lubrifiants",
+  "mise_en_ligne": "26/12/2026 12:36",
+  "date_limite": "28/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437324",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Gasoil",
+    "specs": "Carburant diesel destiné aux véhicules et engins fonctionnant au moteur diesel du parc de l’arrondissement.",
+    "Unité de mesure": "LITRE",
+    "Quantité": "5000",
+    "TVA (%)": "20",
+    "Garanties exigées": "VOIR AVIS"
+   },
+   {
+    "num": "#2",
+    "designation": "Super",
+    "specs": "Essence sans plomb destinée aux véhicules légers à moteur essence.",
+    "Unité de mesure": "LITRE",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "VOIR AVIS"
+   },
+   {
+    "num": "#3",
+    "designation": "Mélange",
+    "specs": "Carburant composé d’essence et d’huile de lubrification destiné aux moteurs à deux temps (cyclomoteurs, tronçonneuses, débroussailleuses du service technique).",
+    "Unité de mesure": "LITRE",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "VOIR AVIS"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution: Stations-services situant au territoire de la commune de Marrakech",
+   "Délai d’exécution: 365 jours, à compter du lendemain de la date de notification de bon de commande à l’attributaire.",
+   "Date et heure limites de réception des devis : 28/12/2026 à 13h:00min Garanties exigées :",
+   "✓ Le concurrent doit avoir obligatoirement un contrat de partenariat commercial entre lui et une des sociétés de distribution du carburant accréditées au Maroc et à envoyer par Email de l’Arrondissement servicedesmarches.arrond.menara@gmail.com avant date et heure limites de réception des devis (N.B :",
+   "vise à réduire les délais et les coûts liés aux déplacements des véhicules.",
+   "Les plis des concurrents sont déposés par voie électronique sur le portail des marchés publics accessible via l’adresse web : https://www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_Achat_Bon_de_Commande_Carburants_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437324/58249891"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de carburants et de lubrifiants/2026-12-28_32-2026-menara_437324.md",
+  "ajoute_le": "26/12/2026 14:15"
+ },
+ "437289": {
+  "id": 437289,
+  "ref": "26/2026",
+  "objet": "Acquisition de téléviseurs connectés (Smart TV) destinés à être offerts en guise de présents lors de la cérémonie d’hommage aux fonctionnaires de la commune territoriale d’Ida-Gougmar admis à la retraite.",
+  "acheteur": "Collectivité territoriale de IDA OU GOUGMAR",
+  "lieu": "TIZNIT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "26/12/2026 12:32",
+  "date_limite": "29/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437289",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Acquisition de téléviseurs LED Smart 32 pouces de marque Samsung ou similaire.",
+    "specs": "Téléviseurs LED Smart de marque Samsung ou similaire ayant les caractéristiques suivantes : - Téléviseur LED Smart 32 pouces (81 cm). - Ecran plat. - Format 16:9. - Résolution HD 1366 × 768 pixels minimum. - Smart TV avec Wi-Fi intégré et port LAN (Ethernet). - Récepteur numérique intégré (TNT DVB-T2 et satellite DVB-S2) et tuner analogique. - Connectique : 2 ports HDMI et 1 port USB minimum. - Son : puissance de sortie 10 W RMS minimum. - Alimentation : 220–240 V, 50/60 Hz. - Menus en arabe et en français. - Livré avec télécommande et piles. - câble d'alimentation et support mural VESA.",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "Caution exigée - Voir les garanties exigées sur l'avis d'achat ci-joint"
+   }
+  ],
+  "conditions": [
+   "N° Designation Caracteristiques et Specifications Unite Quantite Garanties Prix Exigees Televiseurs LED Smart de marque Samsung ou similaireayantlescaracteristiquessuivantes:",
+   "Ecran plat. -Format 16:9. -TeleviseurLEDSmart32pouces (81 cm). Voir les garanties exigees sur lavis LEDSmart 32pouces Acquisitiondeteleviseurs -ResolutionHD1366×768pixelsminimum. -SmartTVavecWi-FiintegreetportLAN(Ethernet). Caution exigee d'achat ci-joint 01 -Recepteurnumeriqueintegre(TNTDVB-T2etsatellite U 08 demarqueSamsung ou",
+   "Lieu d'execution : Siege de la commune territorial d'Ida-Gougmar, Cercle d'Anezi, Caidat d'Ida- Gougmar, Province de Tiznit.",
+   "Delai d'execution ou la date de livraison de la prestation : O5 Jours a compter du lendemain de la date denotificationdubondecommande.",
+   "Date et heure limite de reception des devis des concurrents : Mardi 29 Decembre 2026 a 15h00.",
+   "Garanties Exigees :",
+   "1- Une caution bancaire d'un montant de : 2.000,00 (Deux Mille) dirhams doit étre établie au nom de la commune territorial d'ida-Gougmar, et doit étre scanne et transmis par voie électronique a l'adresse suivante : c.r.idagougmar@gmail.com, avant la date et heure de remise de devis, a defaut, 1'offre du concurent sera écarte.",
+   "N.B:la caution bancaire sera restituee au fournisseur apres l'execution des prestations, le montant reste acquisaumaitred'ouvragedanslecasoi lefournisseurneréalisepassesobligationsobjetdupresent bondecommandedansledelaiimparti;",
+   "2- Les fiches techniques et catalogues des teléviseurs demandes sont obligatoires et doivent etre scannes et transmis par voie électronique a l'adresse suivante : c.r.idagougmar@gmail.com, avant la date et heure de remise de devis, a defaut, tout soumissionnaire n'ayant pas respecte ce delai ou ayant transmis des fiches techniques non conformes sera automatiquement écarte de la procedure, et la demande sera adressee au",
+   "3-La livraison est a la charge du fournisseur au siege de la commune.",
+   "Les plis des concurrents sont deposés par voie électronique dans le portail des marchés publics accessible a I'adresse : www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "SCAN-Avis-d'achat-26-2026-Acquisition de téléviseurs Smart TV.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437289/58249842"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-29_26-2026_437289.md",
+  "ajoute_le": "26/12/2026 14:16"
+ },
+ "437278": {
+  "id": 437278,
+  "ref": "190/2026",
+  "objet": "Achat de consommables et de pièces de rechange pour imprimantes et photocopieurs au profit de la Faculté de Médecine et de Pharmacie de Casablanca",
+  "acheteur": "FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et pièces de rechange pour matériel technique et informatique",
+  "mise_en_ligne": "26/12/2026 12:54",
+  "date_limite": "28/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437278",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Toner",
+    "specs": "Tonner LEXMARK Original noir pour imprimant laser LEXMARK MS/MX 317 - Réf Tonner : 51B500 - Capacité d’impression : 2500 pages",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#2",
+    "designation": "Toner originale pour Imprimante Xerox Prime Link C9065",
+    "specs": "3 Black (006R01734) - 3 Yellow (006R01735) - 3 Magenta (006R01736) - 3 Cyan (006R01737)",
+    "Unité de mesure": "U",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#3",
+    "designation": "Jeu de toner d’origine pour imprimante LEXMARK CS 317dw couleur",
+    "specs": "Jeu de toner d’origine pour imprimante LEXMARK CS 317dw couleur Réf: Noir : 71B20K0 / Cyan : 71B20C0 / Jaune: 71B20Y0 / Magenta: 71B20M0",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#4",
+    "designation": "Bac à déchet original",
+    "specs": "Bac à déchet original pour photocopieur Xerox PRIMELINK B9100 Réf : 008R12990",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#5",
+    "designation": "Tambour photorécepteur (Drum)",
+    "specs": "Drum Original Cartridge pour photocopieur Xerox PRIMELINK B9100 Réf (013R00684)",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#6",
+    "designation": "Module photorécepteur noir (Black Drum)",
+    "specs": "Drum Original Cartridge pour photocopieur Xerox PRIMELINK C9065 Réf (013R00663)",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#7",
+    "designation": "Module photorécepteur noir (Color Drum)",
+    "specs": "Module photorécepteur noir (Color Drum) Drum Original Cartridge pour photocopieur Xerox PRIMELINK C9065 Réf (013R00664)",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   },
+   {
+    "num": "#8",
+    "designation": "Bac à déchet original",
+    "specs": "Bac à déchet original pour photocopieur Xerox PRIMELINK C9065 Réf : 008R12990",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Néant"
+   }
+  ],
+  "conditions": [
+   "Objet dela prestation:Achat de consommables et de pieces derechangepour imprimantes et photocopieurs auprofitde laFacultedeMedecineet dePharmaciede Casablanca Consistance de la prestation:",
+   "No Designation Caracteristiques et specifications Unite de Quantite Garanties compte exigees TonnerLEXMARKOriginal noir pour imprimant laser 1 Toner LEXMARKMS/MX317-RefTonner:51B500- U 20 Neant",
+   "Jeu de toner d’origine pour Jeu de toner d’origine pour imprimanteLEXMARK CS 317dwcouleur 3 imprimanteLEXMARKCS Ref:Noir:71B20K0/Cyan:71B20C0/Jaune:71B20Y0 U 3 Neant 317dwcouleur",
+   "Date et heure limites de reception des devis des concurrents :/ A2) 2Q 6a AYRo0 Delai d'execution:O3joursapres lareception du bonde commande Les plis desconcurrentssont deposesparvoie electronique dansle portail desmarches publics accessible a l'adresse www.marchespublics.goy.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat 190-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437278/58250319"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures et pièces de rechange pour matériel technique et informatique/2026-12-28_190-2026_437278.md",
+  "ajoute_le": "26/12/2026 14:16"
  }
 }

@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 14:00 | 06RFM/2026 | [Entretien et maintenance des équipements informatiques pour l’agence ANAPEC Fès](2026-12-26_06RFM-2026_436176.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
-| 26/12/2026 14:10 | 37/12/FNC/2026 | [Entretien et maintenance des équipements informatique IRF SIC](2026-12-26_37-12-FNC-2026_436306.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 173/2026/FSO | [Entretien et réparation de matériel informatique pour la Faculté des Sciences d’Oujda.](2026-12-28_173-2026-FSO_436365.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 10:00 | 24/2026 | [ENTRETIEN ET REPARATION COURANT DE MATERIEL INFORMATIQUE](2026-12-28_24-2026_436241.md) | Arrondissement ANFA | CASABLANCA |
 | 28/12/2026 10:05 | 42/I/2026 | [Fourniture et pose de matériels informatique au profit de la direction provinciale d'Ain chock](2026-12-28_42-I-2026_437110.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
@@ -19,10 +17,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-156-PR-2026 | [Diagnostic, remise en état et mise à niveau de la plateforme Cloud privé basé sur Dell VxRail.](2026-12-29_BC-156-PR-2026_437211.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 16/2026/DRANEFBMK | [Entretien et réparation du matériel informatique relevant de la Direction régionale de l’Agence nationale des eaux et fo](2026-12-29_16-2026-DRANEFBMK_436732.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA |
 
-## Clôturés (86)
+## Clôturés (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 14:10 | 37/12/FNC/2026 | [Entretien et maintenance des équipements informatique IRF SIC](2026-12-26_37-12-FNC-2026_436306.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 26/12/2026 14:00 | 06RFM/2026 | [Entretien et maintenance des équipements informatiques pour l’agence ANAPEC Fès](2026-12-26_06RFM-2026_436176.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
 | 25/12/2026 18:00 | 24/2026 | [Entretien et installation des matériels informatiques](2026-12-25_24-2026_435939.md) | Commune rurale de DAR CHAFFAI | SETTAT |
 | 25/12/2026 12:00 | 124/2026/DRANEF-MS | [Entretien et réparation du matériel informatique et mise à jour des logiciels au profit de la Direction Régionale de l’A](2026-12-25_124-2026-DRANEF-MS_435053.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | MARRAKECH |
 | 25/12/2026 11:00 | BCN54/SDLRSTP/2026 | [Entretien, Réparation et Maintenance du matériel informatique et mise à jour des progiciels informatique.](2026-12-25_BCN54-SDLRSTP-2026_434845.md) | SOCIETE DE DEVELOPPEMENT LOCAL RABAT SALE TEMARA PRESTATIONS | SALE |
