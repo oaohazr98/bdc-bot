@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (45)
+## ⏳ En cours (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -46,6 +46,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 18:30 | 070/2026 | [impression des supports de communication pour différentes formation et séminaires au profit Master spécialisé de la FLSH](2026-12-28_070-2026_437395.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 28/12/2026 18:30 | 10/2026 | [IMPRESSION ET FAÇONNAGE DE CHEMISES CARTONNÉES NÉCESSAIRES AU FONCTIONNEMENT DE L’AGENCE URBAINE DE LAAYOUNE SAKIA EL HA](2026-12-28_10-2026_437365.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
 | 29/12/2026 09:00 | 074/2026 | [Prestation d’impression de livre pour le compte du Master spécialisé au sein de la faculté des lettres et des sciences h](2026-12-29_074-2026_437413.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 077/2026 | [Prestation d’impression de livre pour le compte du laboratoire Etudes en Langue et Linguistique de la FLSHAC](2026-12-29_077-2026_437417.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 076/2026 | [Prestation d’impression de livre pour le compte du Laboratoire de recherche sur les Différenciations Socio-anthropologiq](2026-12-29_076-2026_437416.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 075/2026 | [Prestation d’impression de livre pour le compte du laboratoire d'études spatiales, culturelles et historiques de la FLSH](2026-12-29_075-2026_437415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 09:30 | 119/2026 | [Conception graphique et impression de Roll-up destinés à un service relevant de la Direction Régionale de l’ONSSA de Tan](2026-12-29_119-2026_436992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, LARACHE |
 | 29/12/2026 10:00 | 133/2026 | [Prestation de conception, impression et fourniture de tableaux informatifs et de sensibilisation pour les services médic](2026-12-29_133-2026_436761.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |

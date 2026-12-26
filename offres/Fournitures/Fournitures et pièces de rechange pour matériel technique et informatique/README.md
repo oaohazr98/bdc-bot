@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 20:00 | Consultation168-2026ENSAM | [Achat des disques durs internes au profit de l'ENSAM de Meknès](2026-12-26_Consultation168-2026ENSAM_436588.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 26/12/2026 22:00 | 178FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Matériaux Avancés et Thermiques (LPMAT-FSAC)](2026-12-26_178FCT-FSAC-2026_436600.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 27/12/2026 11:00 | 2-2026 | [Achat de fourniture informatique au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières](2026-12-27_2-2026_435259.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 27/12/2026 12:00 | 186FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_186FCT-FSAC-2026_436795.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -44,10 +43,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 105/FSR/2026 | [Achat de fournitures informatiques dans le cadre du programme Al Khawarizmi-5- pour les besoins de la Faculté des Scienc](2026-12-29_105-FSR-2026_437398.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | OFP/DOSI/540/2026 | [Acquisition des bandes de sauvegarde](2026-12-30_OFP-DOSI-540-2026_437101.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 
-## Clôturés (359)
+## Clôturés (360)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 20:00 | Consultation168-2026ENSAM | [Achat des disques durs internes au profit de l'ENSAM de Meknès](2026-12-26_Consultation168-2026ENSAM_436588.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 26/12/2026 17:00 | BC-125/2026 | [Achat de fournitures informatiques pour l'Université Sultan Moulay Slimane Béni Mellal](2026-12-26_BC-125-2026_436506.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 26/12/2026 16:00 | 175FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Inform](2026-12-26_175FCT-FSAC-2026_436425.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 16:00 | 026/2026 | [Achat de switch réseau au profit de la Faculté des sciences Appliquées de Safi.](2026-12-26_026-2026_436399.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -147,4 +147,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 49/2026 | [Achat de fournitures informatiques au profit de l’École Nationale Supérieure d’Arts et Métiers de Casablanca](2026-12-21_49-2026_433592.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 056/2026 | [Achat de fournitures informatiques au profit Master spécialisé de la faculté des lettres et des sciences humaines Ain Ch](2026-12-21_056-2026_433751.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 21/12/2026 12:00 | 20/FSJPKS/2026 | [ACHAT DE FOURNITURES INFORMATIQUES](2026-12-21_20-FSJPKS-2026_433742.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 21/12/2026 11:30 | 30/2026 | [Fournitures pour matériel technique et informatique](2026-12-21_30-2026_432903.md) | Commune rurale de BRACHOUA | KHEMISSET |
