@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 065/2026 | [Achat de papeterie au profit de la formation et accompagnement des jeunes dans la création du contenu de la FLSH AC](2026-12-26_065-2026_436170.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 14:45 | 23/FSJPKS/2026 | [Achat de ramettes au profit de la FSJPKS](2026-12-26_23-FSJPKS-2026_435980.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 26/12/2026 16:00 | 88-2026-BF | [Prestation d’achat de papeterie pour le corps pédagogique.](2026-12-26_88-2026-BF_436442.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 26/12/2026 17:25 | 48/2025/cmcgon | [Edition et impression des ressources formatives destinées à la médiathèque du CMC Guelmim](2026-12-26_48-2025-cmcgon_436539.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM |
@@ -21,16 +20,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 11:00 | 20/2026/MEFPP/AC/FB | [Achat de papeterie spécifique pour le compte de l’Administration Centrale du Ministère de l’Économie, des Finances et de](2026-12-28_20-2026-MEFPP-AC-FB_436035.md) | MINISTERE DE L'ECONOMIE, ET DES FINANCES | RABAT |
 | 28/12/2026 12:00 | 113/2026 | [Achat des imprimés de bureau pour la polyclinique CNSS KENITRA](2026-12-28_113-2026_436857.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 28/12/2026 12:00 | 231/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-28_231-2026_437300.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 15:00 | 84/FMPM/2026 | [Achat de papeterie au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-28_84-FMPM-2026_436107.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 15:00 | 83/2026 | [ACQUISITION DE FOURNITURE D’ENSEIGNEMENT ET D’IMPRESSION POUR L’IMPRESSION DES CONTROLES CONTINUS DES ETABLISSEMENTS PIO](2026-12-28_83-2026_435940.md) | Direction Provinciale du MEN FES | FES |
+| 28/12/2026 15:00 | 15/2026 | [Impression de documents et banderoles pour le compte de la direction provinciale de l’éducation nationale, du préscolair](2026-12-28_15-2026_436384.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 30/12/2026 09:00 | BC61/2026/91100 | [Edition en couleur des imprimés pour les agences rattachées à la Direction Régionale CNSS Rabat Salé.](2026-12-30_BC61-2026-91100_437164.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (98)
+## Clôturés (99)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 065/2026 | [Achat de papeterie au profit de la formation et accompagnement des jeunes dans la création du contenu de la FLSH AC](2026-12-26_065-2026_436170.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 25/12/2026 15:00 | 20/2026 | [Achat des fournitures de bureau, produits d'impression, papetrie et imprimés.](2026-12-25_20-2026_435556.md) | Commune DAR JAMAA | AL HAOUZ |
 | 25/12/2026 14:00 | 024-2026-ct | [achat de papeterie et imprimés](2026-12-25_024-2026-ct_435465.md) | Collectivité Territoriale de TAZROUTE | LARACHE |
 | 25/12/2026 13:00 | 97/2026 | [Achat des imprimés pour la Polyclinique ADDAMAN Oujda](2026-12-25_97-2026_435170.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |

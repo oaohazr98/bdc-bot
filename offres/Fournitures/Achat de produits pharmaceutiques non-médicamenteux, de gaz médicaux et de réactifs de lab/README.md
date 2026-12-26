@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 130/2026 | [l'achat des produits pharmaceutique au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_130-2026_436784.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 12:00 | 127/2026/CHM6M | [Acquisition d’une bouteille de gaz DLCO de 10 litres destinés aux mesures, à la calibration et à la vérification, adapté](2026-12-28_127-2026-CHM6M_435013.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | HMAS/13-2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-28_HMAS-13-2026_436866.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 28/12/2026 12:00 | 19/2026 | [ACHAT DE RTEACTIS POUR LA DIVISION HOSPITALIER RELEVANT DU DISTICT SANITAIRE DE SETTAT](2026-12-28_19-2026_435116.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 29/12/2026 12:00 | 81/2026/SAPP/GSTTTA | [achat des tubes de prélèvement sanguin EDTA pour les services hospitaliers](2026-12-29_81-2026-SAPP-GSTTTA_437207.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
 ## Clôturés (92)

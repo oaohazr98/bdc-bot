@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 25/2026/CRRAAGD | [Assistance comptable et fiscale (la tenue de la comptabilité générale, l’analytique et des déclarations fiscales (TVA, I](2026-12-28_25-2026-CRRAAGD_437150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 11:00 | 22/2026 | [Assistance pour la réalisation de l’opération de l’inventaire physique des stocks.](2026-12-28_22-2026_437263.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 12:00 | 53/2026/BC/AMSSNuR | [La réalisation de l'inventaire physique des immobilisations, des stocks et des valeurs disponibles en caisses au titre d](2026-12-28_53-2026-BC-AMSSNuR_433596.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
+| 28/12/2026 16:00 | 06/12/BC/2026 | [Prestation d'assistance et d'accompagnement à l'amélioration de l'organisation et de la gestion administrative des activ](2026-12-28_06-12-BC-2026_437304.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
 | 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
 | 29/12/2026 12:00 | 210/IS/2026 | [MISSION D'ASSISTANCE À L'ARRÊTÉ DES COMPTES COMPTABLES DE L’EXERCICE 2026.](2026-12-29_210-IS-2026_436778.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |

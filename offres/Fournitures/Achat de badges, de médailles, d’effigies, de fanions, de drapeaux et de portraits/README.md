@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 15A/2026 | [Achat de petite matérielle fongible de décoration et de pavoisement](2026-12-26_15A-2026_436059.md) | Commune rurale de IFERNI | DRIOUCH |
-| 26/12/2026 12:30 | 066/2026 | [achat de trophées personnalisés au profit de la formation et accompagnement des jeunes dans la création du contenu de la](2026-12-26_066-2026_436185.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 19:00 | 83/2026/EST/DST | [Achat de badges pour le personnel des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-26_83-2026-EST-DST_436576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 09:00 | consultation09/2026 | [Achat de portraits de SA MAJESTE au profit des facultés d'Errachidia](2026-12-28_consultation09-2026_436102.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 09:05 | 52/2026 | [Achat des badges avec collier pour les fonctionnaires de la santé](2026-12-28_52-2026_436622.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
@@ -21,10 +19,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 
-## Clôturés (116)
+## Clôturés (118)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:30 | 066/2026 | [achat de trophées personnalisés au profit de la formation et accompagnement des jeunes dans la création du contenu de la](2026-12-26_066-2026_436185.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 26/12/2026 12:00 | 15A/2026 | [Achat de petite matérielle fongible de décoration et de pavoisement](2026-12-26_15A-2026_436059.md) | Commune rurale de IFERNI | DRIOUCH |
 | 25/12/2026 18:30 | 46/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-25_46-2026_435503.md) | Commune rurale de LAQSIR | EL-HAJEB |
 | 25/12/2026 17:05 | BC-122/2026 | [Achat de trophée pour la présidence de l'université sultan moulay Slimane Béni Mellal](2026-12-25_BC-122-2026_435882.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 25/12/2026 16:30 | 47/2026 | [Achat de drapeaux](2026-12-25_47-2026_435811.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
@@ -123,5 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 15:00 | 045/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_045-2026_427164.md) | Commune MESKALA | ESSAOUIRA |
 | 12/12/2026 15:00 | 118/ITPM/2026 | [Achat de drapeaux Nationaux pour l’ITPM Larache](2026-12-12_118-ITPM-2026_426782.md) | Institut de Technologie des Pêches Maritimes de Larache | LARACHE |
 | 12/12/2026 14:45 | 32/2026 | [ACHAT DE PETITS MATERIELS FONGIBLES DE PAVOISEMENT](2026-12-12_32-2026_427325.md) | Commune de LAQSABI TAGOUST | GUELMIM |
-| 12/12/2026 14:00 | 45/2026 | ❌ [Achat de cadeaux, trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_45-2026_427116.md) | Commune MESKALA | ESSAOUIRA |
-| 12/12/2026 12:00 | 24/2026 | [ACHAT DE PETIT MATÉRIEL POUR PAVOISEMENT](2026-12-12_24-2026_426729.md) | Commune OULAD CHERKI | EL KELAA DES SRAGHNA |

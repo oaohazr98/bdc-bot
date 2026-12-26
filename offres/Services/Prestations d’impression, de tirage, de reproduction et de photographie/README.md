@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 063/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-26_063-2026_436150.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | MOHAMMADIA |
-| 26/12/2026 12:00 | 36/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-26_36-12-FNC-2026_436120.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 26/12/2026 12:00 | 97/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-26_97-FLSHM-MOH-2026_436068.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 26/12/2026 12:00 | 27/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-26_27-2026_436040.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 26/12/2026 13:00 | 27/2026 | [Frais d’impression dans le cadre de l’organisation de la journée d’études organisée par le laboratoire LARGESS de la Fac](2026-12-26_27-2026_436149.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 13:05 | 28/2026 | [Frais d’impression dans le cadre de l’organisation des Doctoriales organisées par le laboratoire LARGESS de la Faculté d](2026-12-26_28-2026_436163.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 26/12/2026 14:30 | 41/ESTE/2026 | [Prestation d'impression](2026-12-26_41-ESTE-2026_436325.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
@@ -40,6 +36,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:30 | 56/BC/2026 | [PRESTATIONS D’IMPRESSION DES SUJETS DES CONTROLES CONTINUS AU PROFIT DES ECOLES PRIMAIRES PIONNIERES RELEVANT DE LA DIRE](2026-12-28_56-BC-2026_437059.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
 | 28/12/2026 12:00 | 95/2026 | [Impression d'un ouvrage au profit de l'ENSM dans le cadre de la recherche scientifique :](2026-12-28_95-2026_436337.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 28/12/2026 12:00 | 23/2026 | [Frais de conception, édition, impression et diffusion au profit de la Direction Régionale de l'ONSSA MA-SA.](2026-12-28_23-2026_437268.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
+| 28/12/2026 12:00 | 14/2026/TDL/CHB | [Conception, Edition et Impression pour la communication sur le projet FAO-INRA](2026-12-28_14-2026-TDL-CHB_437314.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 12:00 | 97/12/FNC/2026 | [Conception et Impression des livres](2026-12-28_97-12-FNC-2026_437292.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 28/12/2026 13:00 | 026/FLLAS/2026 | [Achat de fournitures de bureau, produits d'impression, papeterie et imprimés au profit de la Faculté des Langues, Lettre](2026-12-28_026-FLLAS-2026_437323.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 28/12/2026 14:00 | 76/CF/2026 | [Conception, saisie, mise en page et impression de deux livres pour le compte de la Faculté des Sciences de l'Éducation –](2026-12-28_76-CF-2026_436044.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 28/12/2026 14:00 | 2026/DP/14 | [PRESTATIONS D’IMPRESSIONS](2026-12-28_2026-DP-14_436672.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 28/12/2026 14:30 | 88/ONSSA/DRFM/2026 | [Prestations de conception, Edition et impression pour le compte de la direction régionale de l’ONSSA de Fès-Meknès](2026-12-28_88-ONSSA-DRFM-2026_437062.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
@@ -57,10 +56,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (300)
+## Clôturés (304)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 063/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-26_063-2026_436150.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | MOHAMMADIA |
+| 26/12/2026 12:00 | 36/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-26_36-12-FNC-2026_436120.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 26/12/2026 12:00 | 97/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-26_97-FLSHM-MOH-2026_436068.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
+| 26/12/2026 12:00 | 27/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-26_27-2026_436040.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 26/12/2026 08:00 | 22/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-26_22-FSJPKS-2026_435935.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 25/12/2026 17:15 | 36/FLAM/2026 | [Prestation d'impression au profit de la Faculté de Langue Arabe Marrakech ( Edition d'ouvrage ) Merci de lire attentivem](2026-12-25_36-FLAM-2026_435919.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 25/12/2026 17:00 | Consultation166-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-25_Consultation166-2026ENSAM_435663.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
@@ -157,7 +160,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 14:00 | BC-144-PR-2026 | [Prestations d’impressions à l’occasion de : Conférence presse décembre 2026](2026-12-21_BC-144-PR-2026_433589.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 21/12/2026 13:00 | 20/2026 | [L’organisation d’une compagne de sensibilisation du programme TAHFIZ-NISWA sur l’ensemble de la préfecture et des provin](2026-12-21_20-2026_433588.md) | REGION de ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 21/12/2026 12:00 | 95/IMP/2026 | [Prestations d’impression et de personnalisation de divers supports au profit de la Faculté des Sciences Juridiques, Écon](2026-12-21_95-IMP-2026_430270.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 21/12/2026 12:00 | 64/2026 | [CONCEPTION, MISE EN PAGE ET IMPRESSION DU BILAN DES ACTIVITÉS DU CONSEIL COMMUNAL D'AIT BAHA.](2026-12-21_64-2026_432495.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
-| 21/12/2026 12:00 | 11/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026](2026-12-21_11-2026_433211.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
-| 21/12/2026 12:00 | 23/BC/2026 | [Conception, impression et fourniture de supports de communication et d’imprimés nécessaires à l’organisation du 1er Cong](2026-12-21_23-BC-2026_432900.md) | Province de AL HOCEIMA | AL HOCEIMA |
-| 21/12/2026 12:00 | 19/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-21_19-FSJPKS-2026_433741.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |

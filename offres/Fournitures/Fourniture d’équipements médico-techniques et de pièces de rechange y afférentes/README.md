@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 09:00 | 78/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-26_78-2026_435891.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 26/12/2026 15:00 | 45/2026 | [Achat de matériel d’orthopédie traumatologie pour le district sanitaire Ain Chock](2026-12-26_45-2026_436364.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 26/12/2026 18:40 | 140/CHPZ/2026 | [ACHAT DE PAPIER THERMIQUE POUR ÉLECTROCARDIOGRAPHE (ECG) POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_140-CHPZ-2026_436570.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 27/12/2026 10:00 | 53/2026 | [Achat Manodétendeur pour bouteille d'oxygène adaptable au respirateur de réanimation 1er choix.](2026-12-27_53-2026_436619.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
@@ -23,10 +22,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (94)
+## Clôturés (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 09:00 | 78/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-26_78-2026_435891.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 25/12/2026 20:00 | 33/2026 | [Fourniture, installation et mise en service d’un reprographe médical à 3 tiroirs pour le scanner afférent au service de ](2026-12-25_33-2026_435983.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 25/12/2026 15:15 | 07/12/FNC/2026 | [Achat de matériel médical au profit de l’ENSIASD de Taroudant](2026-12-25_07-12-FNC-2026_435761.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 25/12/2026 12:00 | 257/2026 | [ACHAT DE MATERIEL MEDICO TECHNIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_257-2026_435381.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |

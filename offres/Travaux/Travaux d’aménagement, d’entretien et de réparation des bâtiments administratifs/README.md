@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (105)
+## ⏳ En cours (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 10:00 | 25/2026 | [Travaux d'entretien courant de bâtiments administratifs (Électricité, Peinture, Plomberie sanitaire et Menuiserie)](2026-12-26_25-2026_436011.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
-| 26/12/2026 11:00 | 27/2026 | [TRAVAUX D'ENTRETIEN COURANT DE BATIMENTS ADMINISTRATIFS.](2026-12-26_27-2026_436015.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
-| 26/12/2026 12:00 | 136/2026 | [Travaux d’entretien du bâtiment administratif « Maison de la Diète Méditerranéenne » – Tranche II](2026-12-26_136-2026_436113.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
-| 26/12/2026 12:02 | OFPT/DRFM/CFPALADARISSA/N09/2026 | [Travaux de peinture intérieure et extérieure des locaux du Centre Mixte de Formation Professionnelle Al Adarissa, rattac](2026-12-26_OFPT-DRFM-CFPALADARISSA-N09-2026_436180.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AL ADARISSA FES | FES |
 | 26/12/2026 14:00 | 81/CUT/2026 | [Entretien Et Réparation Circuit D’athlétisme De La Cité Universitaire De Tétouan.](2026-12-26_81-CUT-2026_436299.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 26/12/2026 14:00 | 24/2026/CRRAAGD | [Travaux d’aménagement des bâtiments relevant du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-26_24-2026-CRRAAGD_436298.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA |
 | 26/12/2026 14:00 | 05RFM/2026 | [Travaux d’aménagement de réparation et d’entretien des agences ANAPEC : Fès](2026-12-26_05RFM-2026_436169.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
@@ -77,6 +73,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:30 | 24/2026 | [Entretien des bâtiments administratifs des services relevant de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-28_24-2026_437283.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, REHAMNA, SAFI, YOUSSOUFIA |
 | 28/12/2026 14:00 | 02RCS/2026 | [Travaux de Remise en état de l’agence ANAPEC HAY HASSANI](2026-12-28_02RCS-2026_436556.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION CASABLANCA SETTAT | CASABLANCA |
 | 28/12/2026 14:00 | 77/CF/2026 | [Travaux d'entretien et de réfection des sanitaires, de la Faculté des Sciences de l'Éducation – Rabat ;](2026-12-28_77-CF-2026_436051.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
+| 28/12/2026 14:00 | 21/2026 | [Travaux d’aménagement d’un bâtiment administratif relevant de la Direction provinciale de l’AREF Souss-Massa à Tiznit.](2026-12-28_21-2026_437315.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
 | 28/12/2026 14:30 | 19/DR-BENIMELLAL/2026 | [TRAVAUX DE PEINTURE DU CENTRE D’ÉDUCATION ET DE FORMATION BENI MELLAL 2 RELEVANT DE LA DIRECTION REGIONALE DE L'ENTRAIDE](2026-12-28_19-DR-BENIMELLAL-2026_436938.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 28/12/2026 14:30 | 44/2026/DGH | [Travaux d’entretien et de réparation administratifs de la Direction Générale de l'Hydraulique à Rabat.](2026-12-28_44-2026-DGH_436930.md) | DIRECTION GENERALE DE L'HYDRAULIQUE | RABAT |
 | 28/12/2026 15:00 | 84/2026 | [Fourniture, installation et mise en service d’équipements de contrôle d’accès au profit de la direction provinciale de l](2026-12-28_84-2026_436101.md) | Direction Provinciale du MEN FES | FES |
@@ -103,6 +100,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 18/IMANOR/2026 | [TRAVAUX DE PEINTURE EXTERIEURE DE LA FACADE DU BATIMENT DE L'IMANOR](2026-12-29_18-IMANOR-2026_430566.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |
 | 29/12/2026 12:00 | 15/INV/2026 | [Travaux de démolition de trois bâtiments administratifs et d’une clôture – Direction provinciale de Tanger Assilah](2026-12-29_15-INV-2026_437169.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 29/12/2026 12:00 | 59/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-29_59-2026_436714.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
+| 29/12/2026 12:00 | AVISN56/2026 | [Fourniture et pose d’isolation pour data center pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du](2026-12-29_AVISN56-2026_437319.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 29/12/2026 13:00 | 131/2026/CHM6M | [Travaux de rénovation de la canalisation extérieur d’alimentation en eau potable, à l’arrière du bâtiment de la maternit](2026-12-29_131-2026-CHM6M_436690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
@@ -112,10 +110,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 09:00 | 110/2026 | [Aménagement du nouveau local de réanimation de la polyclinique cnss el jadida](2026-12-30_110-2026_436530.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 
-## Clôturés (713)
+## Clôturés (717)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:02 | OFPT/DRFM/CFPALADARISSA/N09/2026 | [Travaux de peinture intérieure et extérieure des locaux du Centre Mixte de Formation Professionnelle Al Adarissa, rattac](2026-12-26_OFPT-DRFM-CFPALADARISSA-N09-2026_436180.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AL ADARISSA FES | FES |
+| 26/12/2026 12:00 | 136/2026 | [Travaux d’entretien du bâtiment administratif « Maison de la Diète Méditerranéenne » – Tranche II](2026-12-26_136-2026_436113.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
+| 26/12/2026 11:00 | 27/2026 | [TRAVAUX D'ENTRETIEN COURANT DE BATIMENTS ADMINISTRATIFS.](2026-12-26_27-2026_436015.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 26/12/2026 10:00 | 25/2026 | [Travaux d'entretien courant de bâtiments administratifs (Électricité, Peinture, Plomberie sanitaire et Menuiserie)](2026-12-26_25-2026_436011.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 25/12/2026 22:00 | AAPBCN-19/2026-Portail/comm. | [Aménagement de l’entrée principale et réfection de la clôture du siège de la Commune de Tlite.](2026-12-25_AAPBCN-19-2026-Portail-comm_435843.md) | Commune territorial TLITE | TATA |
 | 25/12/2026 18:45 | 23/DSHH/2026/GST-CS | [Travaux d'entretien et de réparation destiné aux différentes services du CHP EL HASSANI et aux centres de santé relevant](2026-12-25_23-DSHH-2026-GST-CS_435955.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 25/12/2026 17:15 | 50/BC2026 | [Travaux d’aménagement du Siège de la Direction provinciale de l’AREF Fès Meknès à EL HAJEB.](2026-12-25_50-BC2026_435916.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
@@ -212,7 +214,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 80/2026 | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION A L'ÉCOLE DE FORMATION DES GARDIENS DE PAIX DE MARRAKECH](2026-12-24_80-2026_434710.md) | PREFECTURE DE POLICE DE MARRAKECH | MARRAKECH |
 | 24/12/2026 12:00 | 136/2026 | [Les travaux de la réfection du mur de clôture du 11ème Arrondissement de police relevant du district kenitra chef-lieu.](2026-12-24_136-2026_434676.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | KENITRA |
 | 24/12/2026 12:00 | 79/2026 | [Entretien des douches des détenus de la prison locale Tan-Tan.](2026-12-24_79-2026_434644.md) | DIRECTEUR DE LA PRISON LOCALE DE TANTAN | TAN-TAN |
-| 24/12/2026 12:00 | 60/2026 | [Fourniture et installation des toilettes métalliques avec fosse septique et des abris en charpente et tuiles métalliques](2026-12-24_60-2026_434617.md) | Commune rurale de EL GANZRA | KHEMISSET |
-| 24/12/2026 12:00 | 38/I/2026 | [Travaux de mise à niveau d’un tronçon du mur de cloture de l’école Ibn Khaldoune](2026-12-24_38-I-2026_434683.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
-| 24/12/2026 12:00 | 45-2026 | [réparation et remise en état des installations sanitaires des structures de santé (hôpital et centres de santé) relevant](2026-12-24_45-2026_434708.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
-| 24/12/2026 10:00 | 30/2026 | [Travaux d’aménagement et d’entretien du bâtiment administratif du siège de l’annexe de Chefchaouen](2026-12-24_30-2026_432997.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE TANGER TETOUAN AL HOUCEIMA | CHEFCHAOUEN |

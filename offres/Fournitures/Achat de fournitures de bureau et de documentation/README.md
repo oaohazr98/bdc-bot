@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (78)
+## ⏳ En cours (82)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 11:00 | 02/PR/2026 | [Achat de fourniture de bureau.](2026-12-26_02-PR-2026_435760.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
-| 26/12/2026 12:00 | 30/2026 | [ACHAT DE FOURNITURES DE BUREAU (LA COMMUNE SIDIBOULAALAM)](2026-12-26_30-2026_435414.md) | Commune SIDI BOULAALAM | ESSAOUIRA |
 | 26/12/2026 14:00 | 145/2026/FPL | [Acquisition de fournitures de bureau destiné aux besoins administratifs et pédagogiques de la Faculté Polydisciplinaire ](2026-12-26_145-2026-FPL_436292.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 26/12/2026 14:00 | 28/2026 | [Achat de fournitures de bureau au profit de la Présidence de l’Université Abdelmalek Essaâdi– Tétouan.](2026-12-26_28-2026_436250.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
 | 26/12/2026 14:00 | 68/FNC/ESTSB/26 | [Achat de fournitures de bureau et consommables administratifs au profit de l’École Supérieure de Technologie de Sidi Ben](2026-12-26_68-FNC-ESTSB-26_436156.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
@@ -66,7 +64,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 21/FLSHM/2026 | [Achat de fournitures de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-28_21-FLSHM-2026_437081.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 28/12/2026 12:00 | 122/2026/81000 | [achat des accessoires de bureau](2026-12-28_122-2026-81000_437054.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 12:00 | 70/2026 | [Achat de Fourniture de Bureau](2026-12-28_70-2026_437163.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 12:00 | 235/2026 | [Achat de fourniture de bureau au profit de l'ENSA Safi (IND)](2026-12-28_235-2026_437311.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 12:00 | 234/2026 | [Achat de fourniture de bureau au profit de l'ENSA Safi](2026-12-28_234-2026_437309.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 12:00 | 187/2026 | [Achat de fournitures de bureau pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_187-2026_437273.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 13:00 | 19/2026 | [Fournitures de bureau au profit de la commune de Souk l’Qolla](2026-12-28_19-2026_436144.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
+| 28/12/2026 13:00 | 17/2026 | [Achat de fournitures de bureau pour le compte de la direction provinciale de l’éducation nationale, du préscolaire et du](2026-12-28_17-2026_436428.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 13:30 | 72/2026 | [Achat de boîtes à suggestions et à réclamations destinées aux différents centres de santé relevant de la délégation prov](2026-12-28_72-2026_436492.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 28/12/2026 14:00 | 08/AMDIE/2026 | [Achat de fournitures de bureau pour le compte de l'AMDIE.](2026-12-28_08-AMDIE-2026_436921.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DES INVESTISSEMENTS ET DES EXPORTATIONS | RABAT |
 | 28/12/2026 14:00 | 26/2026/ABHSM | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DE L'ABHSM.](2026-12-28_26-2026-ABHSM_436684.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
@@ -76,8 +78,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 88/2026/TDL | [Achat de fournitures de bureau.](2026-12-28_88-2026-TDL_437243.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 16:00 | 47/12/PUCD/2026 | [Achat de Fourniture de bureau au profit du Pôle des Etudes Doctorales de l’Université Chouaib Doukkali d’El Jadida](2026-12-28_47-12-PUCD-2026_437230.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 16:20 | BC78/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-28_BC78-2026-81300_437109.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 28/12/2026 17:00 | 22/2026 | [ACHAT DES RAMES DE PAPIER A4](2026-12-28_22-2026_437316.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 29/12/2026 10:00 | 38/2026 | [Fournitures de bureau, Produits d'impressions](2026-12-29_38-2026_436852.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | BC-152-PR-2026 | [Achat de fournitures de bureau, de papeterie et de fournitures pour les examens, dossier inscription des étudiants au pr](2026-12-29_BC-152-PR-2026_437222.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 29/12/2026 10:00 | 176/2026/FSO | [Achat de fourniture de bureau pour la Faculté des Sciences d’Oujda](2026-12-29_176-2026-FSO_437083.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 29/12/2026 10:15 | 90/2026 | [Achat des agendas et étuis en cuir véritable de chèvre et porte-documents à l’occasion de la nouvelle année 2027](2026-12-29_90-2026_437160.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 29/12/2026 10:30 | 04RCS/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Région Casablanca Settat.](2026-12-29_04RCS-2026_436972.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION CASABLANCA SETTAT | CASABLANCA |
 | 29/12/2026 12:00 | 27/2026/FDAS | [Achat de fournitures de bureau pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-29_27-2026-FDAS_436853.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
@@ -85,10 +89,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (616)
+## Clôturés (618)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 30/2026 | [ACHAT DE FOURNITURES DE BUREAU (LA COMMUNE SIDIBOULAALAM)](2026-12-26_30-2026_435414.md) | Commune SIDI BOULAALAM | ESSAOUIRA |
+| 26/12/2026 11:00 | 02/PR/2026 | [Achat de fourniture de bureau.](2026-12-26_02-PR-2026_435760.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
 | 25/12/2026 19:00 | 03/2026 | [Achat de fournitures de bureau pour ANAPEC Région Rabat-Salé-Kénitra](2026-12-25_03-2026_435950.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE RABAT SALE KENITRA | RABAT |
 | 25/12/2026 17:40 | 53/EXP-FBS/2026 | [Achat de fournitures de bureau pour le siège de la direction provinciale et formation continue relevant de la direction ](2026-12-25_53-EXP-FBS-2026_435938.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 25/12/2026 17:30 | 19/2026/DRCA-RSK | [Achat de fourniture de bureau](2026-12-25_19-2026-DRCA-RSK_435923.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KENITRA |
@@ -187,5 +193,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 13/2026 | [Achat de fourniture de bureau et produit d’impression](2026-12-23_13-2026_434084.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 23/12/2026 12:00 | HUIS/7/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_HUIS-7-2026_434042.md) | GSTRSK - HÔPITAL UNIVERSITAIRE IBN SINA - RABAT | MAROC, RABAT |
 | 23/12/2026 12:00 | 11/12/FNC/2026 | [Fourniture de bureau](2026-12-23_11-12-FNC-2026_434022.md) | FACULTE POLYDISCIPLINAIRE SIDI BENNOUR | EL JADIDA |
-| 23/12/2026 12:00 | 112-BC-FSJP-2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_112-BC-FSJP-2026_434015.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SETTAT | SETTAT |
-| 23/12/2026 12:00 | 64/2026 | [Achat de la documentation générale pour la cité universitaire Taza.](2026-12-23_64-2026_433990.md) | CITE UNIVERSITAIRE TAZA | TAZA |

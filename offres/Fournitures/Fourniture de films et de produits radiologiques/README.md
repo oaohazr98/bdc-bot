@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 09:20 | 55/2026 | [Achat des films de mammographie](2026-12-28_55-2026_436630.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
+| 28/12/2026 16:00 | DSS/3/2026 | [Achat de films de radiologie destinés au CDTMR et au centre de référence relevant District sanitaire Salé](2026-12-28_DSS-3-2026_436353.md) | DISTRICT SANITAIRE SALE | SALE |
+
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 26/12/2026 12:00 | 25/2026 | [Achat de films numériques pour développement](2026-12-26_25-2026_436037.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 28/12/2026 09:20 | 55/2026 | [Achat des films de mammographie](2026-12-28_55-2026_436630.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
-| 28/12/2026 16:00 | DSS/3/2026 | [Achat de films de radiologie destinés au CDTMR et au centre de référence relevant District sanitaire Salé](2026-12-28_DSS-3-2026_436353.md) | DISTRICT SANITAIRE SALE | SALE |
-
-## Clôturés (15)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 16:00 | 137/CHPZ/2026 | [ACHAT DE FOURNITURE POUR LE MATÉRIEL MÉDICO-TECHNIQUE DU SERVICE DE RADIOLOGIE AU SEIN DU CENTRE HOSPITALIER PROVINCIAL ](2026-12-24_137-CHPZ-2026_434764.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 24/12/2026 12:00 | 23/2026 | [Achat de films numériques pour développement](2026-12-24_23-2026_434738.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 21/12/2026 10:00 | DSSK/18/2026 | [ACHAT DE FILMS DE RADIOLOGIE POUR CDTMR DU DISTRICT SANITAIRE DE SIDI KACEM.](2026-12-21_DSSK-18-2026_432082.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |

@@ -6,16 +6,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 378FSTM/2026 | [Travaux de plomberie et électricité à la FSTM](2026-12-26_378FSTM-2026_435969.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 09:00 | 69/2026/CM | [Travaux d’extension du réseau d’alimentation en eau potable par l’ajout de bornes fontaines dans 6 douars de la commune ](2026-12-28_69-2026-CM_437267.md) | COMMUNE MSILA | TAZA |
 | 28/12/2026 10:00 | 70/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-28_70-2026_436186.md) | Commune AGHBAL | BERKANE |
 | 28/12/2026 11:05 | 61-2026 | [TRAVAUX DE BRANCHEMENT AU RESEAU D'ELECTRICITE DE 11 ETABLISSEMENT SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE TAR](2026-12-28_61-2026_437184.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
+| 28/12/2026 12:00 | 16/2026 | [Travaux d’extension du réseau d’éclairage public au centre de la commune de RiaH Pièces exigées : -Déclaration sur l’hon](2026-12-28_16-2026_437298.md) | Commune rurale de RIAH | BERRECHID |
 | 29/12/2026 14:00 | 15/2026 | [Equipement du réservoir d’eau du Douar Rbabaa par des panneaux d’énergie solaires.](2026-12-29_15-2026_437017.md) | Commune LAGDADRA | ESSAOUIRA |
 
-## Clôturés (68)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 378FSTM/2026 | [Travaux de plomberie et électricité à la FSTM](2026-12-26_378FSTM-2026_435969.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 18:00 | 53/BC2026 | [Travaux de séparation et branchement des compteurs d’eau et d’Electricité du Siège de la Direction provinciale de l’AREF](2026-12-25_53-BC2026_435946.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 25/12/2026 17:45 | 52/BC2026 | [Travaux d’électrification et branchement aux réseaux public d’électricité du centre de formation du préscolaire relevant](2026-12-25_52-BC2026_435937.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 | 25/12/2026 17:30 | 51/BC2026 | [TRAVAUX DE BRANCHEMENT AU RESEAUX PUBLIC DE L’EAUX POTABLE DU CENTRE DE FORMATION DU PRESCOLAIRE RELEVANT DE LA DIRECTIO](2026-12-25_51-BC2026_435933.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |

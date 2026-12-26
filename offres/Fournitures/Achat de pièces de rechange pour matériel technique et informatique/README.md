@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | BF07-2026 | [Acquisition de la matière d’œuvre et petit outillage informatique pour Le secteur Digitale et intelligence Artificielle ](2026-12-26_BF07-2026_436033.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEKNES | MEKNES |
 | 26/12/2026 15:00 | 143/2026 | [Achat de matériel informatique.](2026-12-26_143-2026_436317.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 26/12/2026 17:40 | 166/ESTS/2026 | [achat de pièces de rechange pour matériel technique et informatique](2026-12-26_166-ESTS-2026_436529.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 27/12/2026 12:00 | 223/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-27_223-2026_436766.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -21,16 +20,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 72/26 | [Achat de fournitures informatiques](2026-12-28_72-26_437146.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | 12/12/FNC/2026 | [Achat de Toner pour le compte de la Faculté de Médecine et de Pharmacie de Laayoune.](2026-12-28_12-12-FNC-2026_436362.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 28/12/2026 12:00 | 86/2026/SAD/GSTTTA | [L’Achat de ‘Fours Xerox’ pour le service de Radiologie](2026-12-28_86-2026-SAD-GSTTTA_435988.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 12:00 | 236/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-28_236-2026_437313.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 14:00 | 103-BC-ENSA-2026 | [achat de pièces de rechange pour matériel technique](2026-12-28_103-BC-ENSA-2026_436909.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 15:00 | 105-BC-ENSA-2026 | [achat de la fourniture scientifique au profit de l’ENSA de Berrechid](2026-12-28_105-BC-ENSA-2026_437082.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 16:00 | BC-58.26/I/DR5 | [Achat des pièces de rechange pour matériel informatique au profit du personnel de la direction régionale de l’ONSSA de D](2026-12-28_BC-58-26-I-DR5_437197.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | BC-153-PR-2026 | [Achat des cartouches d’imprimantes et de photocopieurs au profit de de l’INNIA de Settat.](2026-12-29_BC-153-PR-2026_437217.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 89/2026/SAD/GSTTTA | [L’Achat des Fournitures d’Informatique pour les besoins de l’Hôpital Universitaire Général Mohammed VI de Tanger.](2026-12-29_89-2026-SAD-GSTTTA_437215.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (120)
+## Clôturés (121)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | BF07-2026 | [Acquisition de la matière d’œuvre et petit outillage informatique pour Le secteur Digitale et intelligence Artificielle ](2026-12-26_BF07-2026_436033.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEKNES | MEKNES |
 | 25/12/2026 17:30 | 60/2026/DR4/ONSSA | [Achat de pièces de rechange pour matériel technique et informatique](2026-12-25_60-2026-DR4-ONSSA_435226.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 16:00 | FSJESM/BF35/2026 | [Achat de fournitures d'informatique au profit des services de la Faculté des Sciences Juridiques, Économiques et Sociale](2026-12-25_FSJESM-BF35-2026_435644.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 15:50 | 260/2026 | [ACHAT DES TONERS POUR IMPRIMANTES POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-25_260-2026_435800.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
@@ -130,4 +131,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 08:50 | 66/2026 | [Achat de pièces de rechange de matériel technique et informatique pour l'entretien et mise en service d’un Réseau inform](2026-12-14_66-2026_421933.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 | 13/12/2026 16:30 | 16/DRFPO/2026 | [Achat de fournitures pour matériels informatiques destinées à la Délégation Régionale de la Formation Professionnelle de](2026-12-13_16-DRFPO-2026_428829.md) | DELEGATION REGIONALE DE LA FORMATION PROFESSIONNELLE DE L'ORIENTAL OUJDA | OUJDA-ANGAD |
 | 13/12/2026 13:15 | 92/DMSPSG/2026 | [ACHAT DE FOURNITURE INFORMATIQUE POUR LA DELEGATION DE LA SANTE ET DE LA PROTECTION SOCIALE DE GUELMIM.](2026-12-13_92-DMSPSG-2026_428373.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
-| 13/12/2026 12:00 | 51/2026 | [Fourniture pour matérielle technique et informatique](2026-12-13_51-2026_427095.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION TANGER | TANGER-ASSILAH |

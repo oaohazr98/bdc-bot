@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 2/IFMD/2026 | [Acquisition de matériel d’enseignement destiné aux travaux pratiques au profit de la faculté de médecine dentaire de Cas](2026-12-28_2-IFMD-2026_436246.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 28/12/2026 12:00 | 24/2026 | [Achat de la Matière d'œuvre (Blouse des stagiaires) pour Prison Locale Khouribga.](2026-12-28_24-2026_436948.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 28/12/2026 12:00 | 28EXP/KH/2026 | [Achat de fournitures scolaires au profit les centres de l’éducation non formelle à la DP de Khouribga](2026-12-28_28EXP-KH-2026_437019.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHOURIBGA | KHOURIBGA |
+| 28/12/2026 12:00 | 230/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-28_230-2026_437297.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 14:00 | 13/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-28_13-2026_436354.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 28/12/2026 22:00 | 189FCT-FSAC/2026 | [Achat de Matériel d'enseignement pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_189FCT-FSAC-2026_437282.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 29/12/2026 09:00 | 46/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-29_46-DP-2026_436896.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
 | 29/12/2026 09:00 | 51/26 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-29_51-26_437053.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
 | 29/12/2026 10:00 | AV-59-ESTS-2026 | [Achat de matériel d’enseignement](2026-12-29_AV-59-ESTS-2026_436867.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |

@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 31/2026 | [Réalisation d’un levé topographique et établissement d’un plan parcellaire d’un terrain, au niveau de la commune de Tama](2026-12-26_31-2026_436055.md) | Commune territorial TAMANARTE | TATA |
-| 26/12/2026 12:00 | 30/2026 | [Réalisation d’une étude technique relative à l’aménagement d’une voie communale et des infrastructures avoisinantes. Ges](2026-12-26_30-2026_436052.md) | Commune territorial TAMANARTE | TATA |
 | 26/12/2026 14:00 | 23/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-26_23-2026-CRRAAGD_436297.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 16:30 | 41/2026 | [L’ÉTUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE À LA COMMUNE DE RAS LAKSAR - PROVINCE DE GUERCIF](2026-12-26_41-2026_436467.md) | Commune rurale de RAS LAKSAR | GUERCIF |
 | 27/12/2026 10:00 | 39/2026 | [Etude technique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux) .](2026-12-27_39-2026_436310.md) | Commune rurale de OULAD AISSA | EL JADIDA |
@@ -44,10 +42,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (357)
+## Clôturés (359)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 31/2026 | [Réalisation d’un levé topographique et établissement d’un plan parcellaire d’un terrain, au niveau de la commune de Tama](2026-12-26_31-2026_436055.md) | Commune territorial TAMANARTE | TATA |
+| 26/12/2026 12:00 | 30/2026 | [Réalisation d’une étude technique relative à l’aménagement d’une voie communale et des infrastructures avoisinantes. Ges](2026-12-26_30-2026_436052.md) | Commune territorial TAMANARTE | TATA |
 | 25/12/2026 16:30 | 17/2026/DRCA-RSK | [Prestation d’assistance technique pour l’accompagnement technique des agriculteurs bénéficiaires du projet d’adoption de](2026-12-25_17-2026-DRCA-RSK_435868.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KHEMISSET, SIDI KACEM |
 | 25/12/2026 15:30 | 55/2026 | [Suivi des TRAVAUX D’AEP AU PROFIT DE LA POPULATION DE LA REGION AIT DAOUD IGHIR MOUSSE DE LA CT AIT ISSAFEN, PROVINCE DE](2026-12-25_55-2026_435791.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
 | 25/12/2026 15:00 | 29/2026 | [Etudes techniques et suivi des travaux d'aménagement du Siége et Annexe Administratif de la Direction Provinciale de l'E](2026-12-25_29-2026_435714.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | TAROUDANNT |
@@ -146,5 +146,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 19/2026 | [Réalisation d'une étude technique complète pour la construction d'un terrain de proximité en gazon synthétique.](2026-12-22_19-2026_432722.md) | Commune DAR JAMAA | AL HAOUZ |
 | 22/12/2026 12:00 | 24/2026 | [ETUDES TECHNIQUES POUR LES LOTS SUIVANTES :  Etude technique des travaux d’aménagement des pistes relevant de la commun](2026-12-22_24-2026_433559.md) | Commune rurale de S. MOHAMMED BEN RAHAL | SETTAT |
 | 22/12/2026 12:00 | 57/2026 | [Organisation d’un Team Building au profit de la Chambre de Commerce d’Industrie et de Services Souss Massa](2026-12-22_57-2026_433303.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
-| 22/12/2026 12:00 | 67/2026 | [ETUDE TECHNIQUE D'ÉQUIPEMENT DES PLACES DE STATIONNEMENT DES TRANSPORTS PUBLICS A LA COMMUNE D’AIT BAHA](2026-12-22_67-2026_433758.md) | Commune urbaine de AIT BAHA | CHTOUKA-AIT BAHA |
-| 22/12/2026 11:00 | 87/2026 | [Etude technique relative à la Préparation des documents pour les arrêtés de l'alignement des voies du quartier OUED EDDA](2026-12-22_87-2026_433183.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |

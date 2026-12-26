@@ -2,20 +2,20 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:30 | 45/2026 | [Aménagement de l’espace vert de la cité universitaire KENITRA 2.](2026-12-26_45-2026_436182.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 28/12/2026 14:30 | 12/2026 | [TRAVAUX D’AMÉNAGEMENT DE L’ESPACE VERT DE LA MAISON COMMUNALE DE LA COMMUNE D’OULED HCINE – PROVINCE D’EL JADIDA.](2026-12-28_12-2026_437234.md) | Commune rurale de OULED HCINE | EL JADIDA |
 | 28/12/2026 15:00 | 26/2026/CRRAAGD | [Travaux d’aménagement et d’entretien des espaces verts du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-28_26-2026-CRRAAGD_437240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 29/12/2026 12:00 | 36/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_36-ENSSUP-2026_437258.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (75)
+## Clôturés (76)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:30 | 45/2026 | [Aménagement de l’espace vert de la cité universitaire KENITRA 2.](2026-12-26_45-2026_436182.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 25/12/2026 20:20 | 25/2026 | [Achat et aménagement](2026-12-25_25-2026_435952.md) | Commune rurale de DAR CHAFFAI | SETTAT |
 | 25/12/2026 18:15 | 39/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-25_39-2026-DRANEF-CS_435942.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR |
 | 25/12/2026 14:15 | 42/2026/DRANEF-DT | [Fourniture et aménagement d’un point d’eau au niveau de la pépinière relevant de la Direction Provinciale de l’Agence Na](2026-12-25_42-2026-DRANEF-DT_435541.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA |

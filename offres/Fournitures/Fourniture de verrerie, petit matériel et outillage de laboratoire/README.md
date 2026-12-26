@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 112/FSTM/2026 | [Achat de petit outillage et petit équipement pour la FSTM (L3G)](2026-12-26_112-FSTM-2026_436110.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 26/12/2026 12:00 | 381FSTM/2026 | [Achat de petit outillage](2026-12-26_381FSTM-2026_436074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 26/12/2026 12:00 | 71/2026/FSTBM | [Achat de composants électroniques et mécaniques pour les travaux pratiques du département de génie mécanique de la Facul](2026-12-26_71-2026-FSTBM_435720.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 26/12/2026 13:00 | 19/FNC/2026 | [Achat de petit outillage pour département ST](2026-12-26_19-FNC-2026_436231.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 26/12/2026 15:30 | 1/12/12/FNC/2026 | [Achat de fil de suture soie serti au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-26_1-12-12-FNC-2026_436132.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 26/12/2026 18:00 | 027/2026 | [Fourniture de verrerie et outillage de laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-26_027-2026_436527.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -39,13 +36,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 38/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire LTI de l’École Nationale des Sciences Appliquées d’El Jadida dans le c](2026-12-28_38-12-PUCD-2026_436838.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 12:00 | 43/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-28_43-FMPE-2026_435740.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 12:00 | 124/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-28_124-FSTE-2026_436807.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 12:00 | 228/2026 | [Achat de petit matériel et outillage au profit de l'ENSA Safi](2026-12-28_228-2026_437030.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 12:00 | 77/2026 | [Achat de petit matériel et outillage (les fiches techniques des articles sont obligatoires 24 heurs après confirmation.)](2026-12-28_77-2026_436357.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 28/12/2026 13:00 | 93-2026-BF | [Achat de verrerie, petit matériel et outillage pour les travaux pratiques des laboratoires.](2026-12-28_93-2026-BF_437322.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 29/12/2026 12:00 | 114/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_114-FSR-2026_437121.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 12:00 | 101/FSR/2026 | [Achat d'outillages dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, R](2026-12-29_101-FSR-2026_437074.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 14:45 | 90/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_90-FMPM-2026_436811.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 26JZN0076 | [achat de fourniture de laboratoire, paramédical et de verrerie.](2026-12-29_26JZN0076_436695.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
 
-## Clôturés (137)
+## Clôturés (140)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 112/FSTM/2026 | [Achat de petit outillage et petit équipement pour la FSTM (L3G)](2026-12-26_112-FSTM-2026_436110.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
+| 26/12/2026 12:00 | 381FSTM/2026 | [Achat de petit outillage](2026-12-26_381FSTM-2026_436074.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 26/12/2026 12:00 | 71/2026/FSTBM | [Achat de composants électroniques et mécaniques pour les travaux pratiques du département de génie mécanique de la Facul](2026-12-26_71-2026-FSTBM_435720.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 25/12/2026 17:05 | 63/2026/DR4/ONSSA | [Fourniture technique pour laboratoire](2026-12-25_63-2026-DR4-ONSSA_435910.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 16:30 | 142/2026/FPL | [Achat de petit outillage:](2026-12-25_142-2026-FPL_435865.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 25/12/2026 15:30 | 163/ESTS/2026 | [FOURNITURE DE PETIT MATERIEL DE LABORATOIRE fiche technique obligatoire](2026-12-25_163-ESTS-2026_435780.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -143,6 +148,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 42/2026CMC | [Achat de petit matériel et outillage de laboratoire destinée à la formation au sein du pôle Agriculture et Agro-industri](2026-12-17_42-2026CMC_428192.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 16/12/2026 17:35 | 47/2026 | [Achat de matériel scientifique au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_47-2026_430723.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 16/12/2026 16:20 | 45/2026 | [Achat de petit outillage et autre matériel au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_45-2026_430583.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 16/12/2026 16:00 | 130/2026 | [FOURNITURE D'OUTILLAGE AU PROFIT DES EQUIPES D'ENTRETIEN ROUTIER DE LA DPETL DE SIDI KACEM](2026-12-16_130-2026_425235.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM | SIDI KACEM |
-| 16/12/2026 15:00 | 70/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_70-FMPM-2026_430312.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 16/12/2026 14:00 | 86/2026 | [Achat de petits outillages et petit matériel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-16_86-2026_430251.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |

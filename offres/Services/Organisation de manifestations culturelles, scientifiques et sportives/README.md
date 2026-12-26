@@ -2,20 +2,20 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 12:00 | 379FSTM/2026 | [articles personnalisés destine au service communication](2026-12-26_379FSTM-2026_435973.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 27/12/2026 09:00 | 159/2026 | [Organisation de manifestations culturelles et sportives](2026-12-27_159-2026_436508.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 27/12/2026 12:25 | 38/12/FNC/2026 | [Location d'une Salle de conférence équipée dans un hôtel 4 étoiles à Agadir avec Pousse-cafés (30 Décembre 2026) LAGAGE](2026-12-27_38-12-FNC-2026_436860.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:30 | 21/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-28_21-2026_437260.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 14:00 | 175/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-28_175-2026-FSO_436805.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 
-## Clôturés (64)
+## Clôturés (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 379FSTM/2026 | [articles personnalisés destine au service communication](2026-12-26_379FSTM-2026_435973.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 17:00 | 73/2026 | [Pause café à l’occasion d'une visite de la commission provincial au prison locale de Rommani](2026-12-25_73-2026_435911.md) | DIRECTION DE LA PRISON LOCALE DE ROMMANI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 25/12/2026 16:30 | 49/2026/FLSHO | [Frais d'organisation d’une Journée d'étude](2026-12-25_49-2026-FLSHO_435873.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:30 | 04RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-25_04RFM-2026_435814.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |

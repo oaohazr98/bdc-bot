@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 10:00 | 06/2026 | [PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SP](2026-12-26_06-2026_435290.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
-| 26/12/2026 10:00 | 05/2026 | [PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES ](2026-12-26_05-2026_435287.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
-| 26/12/2026 12:00 | 35/2026/BKH | [Entretien courant des espaces verts, des jardins et des forêts au profit de la Commune Beni Kloug.](2026-12-26_35-2026-BKH_436104.md) | Commune rurale de BNI KHLOUG | SETTAT |
 | 26/12/2026 13:00 | 34/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale de Commerce et de Gestion - DAKHLA Du 02/0](2026-12-26_34-FNC-2026_435521.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 13:00 | 01-01-FNC-2027 | [a prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 0](2026-12-26_01-01-FNC-2027_435509.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 13:00 | 02-01-FNC-2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-26_02-01-FNC-2027_435504.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
@@ -45,10 +42,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (125)
+## Clôturés (128)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 12:00 | 35/2026/BKH | [Entretien courant des espaces verts, des jardins et des forêts au profit de la Commune Beni Kloug.](2026-12-26_35-2026-BKH_436104.md) | Commune rurale de BNI KHLOUG | SETTAT |
+| 26/12/2026 10:00 | 06/2026 | [PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SP](2026-12-26_06-2026_435290.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
+| 26/12/2026 10:00 | 05/2026 | [PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES ](2026-12-26_05-2026_435287.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
 | 25/12/2026 16:00 | 85/2026 | [Gardiennage et sécurité et nettoyage relative à l’organisation de la foire provinciale d’artisanat à Taroudant Du 23 au ](2026-12-25_85-2026_434640.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
 | 25/12/2026 16:00 | 2/1/FNC/2027 | [Prestation de service de jardinage et d’entretien des espaces verts de l’ESEF Ait Melloul (2 Agents) Du 01/01/2027 Au 31](2026-12-25_2-1-FNC-2027_435781.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 16:00 | 1/1/FNC/2027 | [Prestations de nettoyage des locaux de l'ESEF Aït Melloul (5 agents) pour une durée de12 mois (du 1er janvier 2027 au 31](2026-12-25_1-1-FNC-2027_435752.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -146,6 +146,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:00 | 17/FNC/2026/FSAO | [Prestation du jardinage et entretien des espaces verts de la Faculté.](2026-12-14_17-FNC-2026-FSAO_426838.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 15:00 | 16/FNC/2026/FSAO | [Prestation du nettoyage et propreté des locaux administratif et pédagogique de la Faculté.](2026-12-14_16-FNC-2026-FSAO_426830.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 14/12/2026 13:00 | 72/2026 | [Entretien courant des jardins de la commune de Médiouna.](2026-12-14_72-2026_425799.md) | Commune urbaine de MEDIOUNA | MEDIOUNA |
-| 14/12/2026 12:00 | 02/FNC/2026/FLLAO | [Prestation de gardiennage et surveillance des locaux administratif et pédagogique de la Faculté.](2026-12-14_02-FNC-2026-FLLAO_426850.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - OUARZAZATE | OUARZAZATE |
-| 14/12/2026 12:00 | 44/CRIMS/2026 | [Prestation de gardiennage, de surveillance, de contrôle des accès et d'accueil au niveau du siège du Centre Régional d'I](2026-12-14_44-CRIMS-2026_426025.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH, SAFI |
-| 14/12/2026 12:00 | 109/2026 | [Prestation de service de surveillance, gardiennage et jardinage de la polyclinique CNSS Sidi Bernoussi de la période all](2026-12-14_109-2026_428169.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
