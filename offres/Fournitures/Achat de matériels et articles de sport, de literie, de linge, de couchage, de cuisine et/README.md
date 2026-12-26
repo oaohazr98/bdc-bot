@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 17:00 | 12/2026 | [Achat de petit outillage et d’articles de cuisine, de service en restauration, de management hôtelier appliqué et de lin](2026-12-26_12-2026_436038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 27/12/2026 12:00 | 56/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-27_56-2026_436019.md) | Commune BNI OUAL | SIDI KACEM |
 | 27/12/2026 21:40 | 36/FNC/2026 | [Achat d'articles de sport pour le compte de l'ENCG DAKHLA](2026-12-27_36-FNC-2026_437264.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 27/12/2026 22:00 | 33/2026 | [Achat de machine à laver professionnel](2026-12-27_33-2026_437261.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
@@ -48,10 +47,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:30 | 87/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_87-2026-SAD-GSTTTA_436000.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 15:00 | 88/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_88-2026-SAD-GSTTTA_436627.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (228)
+## Clôturés (229)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 17:00 | 12/2026 | [Achat de petit outillage et d’articles de cuisine, de service en restauration, de management hôtelier appliqué et de lin](2026-12-26_12-2026_436038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 26/12/2026 15:50 | 54/12/FNC/2026 | [Achat des articles de sport](2026-12-26_54-12-FNC-2026_436387.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 26/12/2026 15:00 | 16/12/FNC/2026 | [Achat d’articles de sport au profit de l’École Supérieure de Technologie de Guelmim.](2026-12-26_16-12-FNC-2026_435007.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
 | 26/12/2026 13:00 | 36CUAR2026 | [Achat de matériel de sport pour la Cité Universitaire Agdal](2026-12-26_36CUAR2026_436204.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
@@ -151,4 +151,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 100/2026 | [Achat d'articles de sport pour les activités sportives de l'École Supérieure de Technologie de Meknès ( Dépôt obligatoir](2026-12-17_100-2026_429912.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 17/12/2026 09:00 | 71/CUT/2026 | [Achat de matériel de buanderie de La Cité Universitaire de Tétouan.](2026-12-17_71-CUT-2026_430401.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 16/12/2026 23:35 | 69/2026 | [ACHAT DE MATÉRIEL DE LITERIE ET DE COUCHAGE](2026-12-16_69-2026_430836.md) | INSTITUT DES TECHNICIENS SPECIALISES EN AGRICULTURE DE SIDI HAMMADI | MAROC, FQUIH BEN SALAH |
-| 16/12/2026 20:20 | 46/jeunesse/2026 | [Achat de matériels de laiterie et de couchage pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA](2026-12-16_46-jeunesse-2026_430795.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |

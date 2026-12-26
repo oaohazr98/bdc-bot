@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 17:00 | 73/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-28_73-FNC-ESTSB-26_437371.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 22:00 | 192FCT-FSAC/2026 | [Achat de matériel scientifique pour Laboratoire de Chimie Organique, Matériaux, Electrochimie et Environnement (LCOM2E-F](2026-12-28_192FCT-FSAC-2026_437290.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 29/12/2026 10:00 | 111/2026 | [Acquisition de microscope](2026-12-29_111-2026_436406.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 29/12/2026 10:00 | 13/12/INV/2026 | [Achat de matériel scientifique](2026-12-29_13-12-INV-2026_437412.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 10:00 | 12/12/INV/2026 | [Achat de matériel scientifique](2026-12-29_12-12-INV-2026_437408.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 10:00 | 11/12/INV/2026 | [Achat de matériel scientifique](2026-12-29_11-12-INV-2026_437406.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 10:00 | 10/12/INV/2026 | [Achat de matériel scientifique](2026-12-29_10-12-INV-2026_437404.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 12:00 | 99/FSR/2026 | [Achat de matériel scientifique dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn](2026-12-29_99-FSR-2026_437038.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 14:00 | 88/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_88-FMPM-2026_436676.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 

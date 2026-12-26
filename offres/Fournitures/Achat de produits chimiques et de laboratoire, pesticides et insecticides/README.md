@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 17:00 | 025/2026 | [Achat de produits chimiques, matières premières pour la Faculté des Sciences Appliquées de Safi](2026-12-26_025-2026_436024.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 12:00 | 179FCT-FSAC/2026 | [Achat de produits chimiques pour laboratoire de Génie des Matériaux, des Procédés et de l'Environnement (GeMaPE-FSAC)](2026-12-27_179FCT-FSAC-2026_436604.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 27/12/2026 13:00 | 11/BI/2026/STT | [Achat de produits chimiques au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-27_11-BI-2026-STT_402988.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 27/12/2026 15:00 | 188FCT-FSAC/2026 | [Achat de produits chimiques pour laboratoire Santé, Environnement et Biotechnologie (LSEB: Pr.AKARID - FSAC)](2026-12-27_188FCT-FSAC-2026_436956.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -25,10 +24,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 26/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-28_26-FNC-2026-FSAO_437321.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 29/12/2026 10:00 | 89/ONSSA/DRFM/2026 | [Achat de produits biologiques et chimiques pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-29_89-ONSSA-DRFM-2026_437111.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 
-## Clôturés (121)
+## Clôturés (122)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 17:00 | 025/2026 | [Achat de produits chimiques, matières premières pour la Faculté des Sciences Appliquées de Safi](2026-12-26_025-2026_436024.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 25/12/2026 16:00 | BC070-FSTS-2026 | [Achat de réactifs, de solvants, de milieux de culture et de consommables pour le laboratoire AS de la Faculté des Scienc](2026-12-25_BC070-FSTS-2026_435055.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 16:00 | BC071-FSTS-2026 | [Achat de produits chimiques, de réactifs, de solvants et de colorants pour le laboratoire CAE de la Faculté des Sciences](2026-12-25_BC071-FSTS-2026_435060.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
 | 25/12/2026 15:00 | Consultation164-2026ENSAM | [Achat des composants électroniques pour département math .informatique au profit de L'ENSAM de Meknès](2026-12-25_Consultation164-2026ENSAM_435471.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
@@ -128,4 +128,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 155/2026 | [Achat de réactifs pour les travaux pratiques de la filière pharmacie de la Faculté de Médecine et de Pharmacie de Casabl](2026-12-14_155-2026_424075.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 14/12/2026 10:00 | 61/2026 | [ACHAT DE PRODUITS PESTICIDE INSECTICIDE (DESINFECTANT/DESINSECTANT).](2026-12-14_61-2026_423212.md) | Commune urbaine de DCHEIRA ELJIHADIA | INEZGANE-AIT MELLOUL |
 | 14/12/2026 10:00 | 144/2026 | ❌ [Achat de Produit chimiques et de traitement, pour le personnels de l’Institut des Techniciens Spécialisés en Mécanique A](2026-12-14_144-2026_428791.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |
-| 14/12/2026 10:00 | 145/2026 | [Achat de Produit chimiques et de traitement, pour l’Institut des Techniciens Spécialisés en Mécanique Agricole et Equipe](2026-12-14_145-2026_429153.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE MECANIQUE AGRICOLE DE BOUKNADEL | SALE |

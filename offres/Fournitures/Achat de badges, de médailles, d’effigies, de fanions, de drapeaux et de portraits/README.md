@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 19:00 | 83/2026/EST/DST | [Achat de badges pour le personnel des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-26_83-2026-EST-DST_436576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 09:00 | consultation09/2026 | [Achat de portraits de SA MAJESTE au profit des facultés d'Errachidia](2026-12-28_consultation09-2026_436102.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 09:05 | 52/2026 | [Achat des badges avec collier pour les fonctionnaires de la santé](2026-12-28_52-2026_436622.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 10:00 | 80/ONSSA/DRFM/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI et de drapeaux nationaux au profit de la Direction Régiona](2026-12-28_80-ONSSA-DRFM-2026_436210.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
@@ -14,15 +13,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 15/2026 | [Achat de portraits de sa majesté, et de drapeaux pour la Faculté des Sciences Juridiques et Politiques d’El Jadida au ti](2026-12-28_15-2026_436776.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 12:00 | consultation10/2026 | [Achat de drapeaux au profit des facultés d'Errachidia](2026-12-28_consultation10-2026_436262.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 15:30 | BC-05.26/E/DR5 | ❌ [Achat de portraits de SA MAJESTE et de drapeaux du Royaume du Maroc](2026-12-28_BC-05-26-E-DR5_437177.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
+| 28/12/2026 18:30 | 071/2026 | [Achat de trophées pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-28_071-2026_437397.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 10:00 | 30/2026 | [ACHAT D’OBJET D’ART OU CADEAU REMIS EN PRIX.](2026-12-29_30-2026_436781.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 29/12/2026 11:00 | FD01/2026 | [Achat de la fourniture divers 2026](2026-12-29_FD01-2026_437096.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 
-## Clôturés (118)
+## Clôturés (119)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 19:00 | 83/2026/EST/DST | [Achat de badges pour le personnel des établissements sanitaires relevant du District Sanitaire de Tétouan.](2026-12-26_83-2026-EST-DST_436576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 26/12/2026 12:30 | 066/2026 | [achat de trophées personnalisés au profit de la formation et accompagnement des jeunes dans la création du contenu de la](2026-12-26_066-2026_436185.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 26/12/2026 12:00 | 15A/2026 | [Achat de petite matérielle fongible de décoration et de pavoisement](2026-12-26_15A-2026_436059.md) | Commune rurale de IFERNI | DRIOUCH |
 | 25/12/2026 18:30 | 46/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-25_46-2026_435503.md) | Commune rurale de LAQSIR | EL-HAJEB |
@@ -122,4 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 17:00 | 146FCT-FSAC/2026 | [Achat de trophées pour Cérémonie de retraités (Administration-FSAC)](2026-12-12_146FCT-FSAC-2026_427635.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 12/12/2026 15:00 | 045/2026 | [Achat de cadeaux,trophées remis en prix à l’occasion des festivités année scolaire 2025/2026.](2026-12-12_045-2026_427164.md) | Commune MESKALA | ESSAOUIRA |
 | 12/12/2026 15:00 | 118/ITPM/2026 | [Achat de drapeaux Nationaux pour l’ITPM Larache](2026-12-12_118-ITPM-2026_426782.md) | Institut de Technologie des Pêches Maritimes de Larache | LARACHE |
-| 12/12/2026 14:45 | 32/2026 | [ACHAT DE PETITS MATERIELS FONGIBLES DE PAVOISEMENT](2026-12-12_32-2026_427325.md) | Commune de LAQSABI TAGOUST | GUELMIM |

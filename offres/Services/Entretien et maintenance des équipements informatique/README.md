@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 33/2026/DRANEFRSK | [Entretien et réparation de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et F](2026-12-28_33-2026-DRANEFRSK_436740.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 63/2026 | [Maintenance et réparation des photocopieurs, imprimantes et vidéoprojecteurs de CF Social.](2026-12-28_63-2026_436733.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 28/12/2026 15:30 | 71/2026 | [Le présent avis a pour objet la révision et la réparation de matériel informatique (deux imprimantes multifonctions et u](2026-12-28_71-2026_437326.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 18:30 | 81/BC/2026 | [PRESTATION DE MAINTENANCE (RÉPARATION ET REMPLACEMENT DE LA LAMPE) DES VIDÉOPROJECTEURS DES ÉTABLISSEMENTS SCOLAIRES REL](2026-12-28_81-BC-2026_437392.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 28/12/2026 21:00 | 229/2026 | [Entretien et maintenance des équipements informatiques au profit de l'ENSA Safi](2026-12-28_229-2026_437107.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 09:00 | 36/2026 | [Entretien et réparation de matériel informatique](2026-12-29_36-2026_436736.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | BC-156-PR-2026 | [Diagnostic, remise en état et mise à niveau de la plateforme Cloud privé basé sur Dell VxRail.](2026-12-29_BC-156-PR-2026_437211.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |

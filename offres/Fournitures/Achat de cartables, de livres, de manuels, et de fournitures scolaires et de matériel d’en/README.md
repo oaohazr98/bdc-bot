@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 17:15 | 61/2026 | [1.Acquisition de deux imprimantes pour le compte des établissements scolaires relevant de la direction provinciale de Be](2026-12-26_61-2026_436523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 23:00 | 12/2026/PLSAFI | [Achat de la matière d'œuvre et petit outillage et didactique "Fournitures Scolaires et matériel d'enseignement" pour la ](2026-12-26_12-2026-PLSAFI_436212.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 27/12/2026 14:00 | 224/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-27_224-2026_436905.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 08:00 | 14/FEGN/2026 | [Achat de matériel d’enseignement pour la Faculté d’économie et de gestion de Nador](2026-12-28_14-FEGN-2026_434156.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
@@ -35,11 +34,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | AV-59-ESTS-2026 | [Achat de matériel d’enseignement](2026-12-29_AV-59-ESTS-2026_436867.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 29/12/2026 12:00 | 4/IFMD/2026 | [Achat de matériel pédagogiques pour la faculté de médecine dentaire de Casablanca](2026-12-29_4-IFMD-2026_436256.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 29/12/2026 12:00 | 3/IFMD/2026 | [Achat de Matériel d’enseignement pour la Faculté de Médecine Dentaire de Casablanca](2026-12-29_3-IFMD-2026_436249.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 29/12/2026 12:00 | 5.CPGELMIF2026 | [Achat de fournitures d'enseignement (consommables pour imprimantes 3D et machine CNC)](2026-12-29_5-CPGELMIF2026_437394.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 29/12/2026 12:00 | 96/FSR/2026 | [Achat de matériel d'enseignement pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_96-FSR-2026_437378.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (155)
+## Clôturés (156)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 17:15 | 61/2026 | [1.Acquisition de deux imprimantes pour le compte des établissements scolaires relevant de la direction provinciale de Be](2026-12-26_61-2026_436523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 14:00 | 31/ENSSUP/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_31-ENSSUP-2026_435997.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 25/12/2026 16:00 | 61/26 | [Achat de matériels d'enseignements](2026-12-25_61-26_434769.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 25/12/2026 16:00 | 13-2026 | [Achat de la matière d’œuvre et petit outillage et didactique pour la filière du Programme d'Innovation Entrepreneuriale ](2026-12-25_13-2026_435178.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE ET CONFECTION A MARRAKECH | MARRAKECH |
@@ -139,4 +141,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
 | 16/12/2026 17:00 | 105/2026 | [Fourniture et installation de tableaux magnétiques](2026-12-16_105-2026_430124.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 16/12/2026 16:05 | 42/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_42-2026_430465.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 16/12/2026 16:00 | 37/FMD/2026 | [Achat de matériel d'enseignement au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-16_37-FMD-2026_430469.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |

@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 16:30 | 41/2026 | [L’ÉTUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE À LA COMMUNE DE RAS LAKSAR - PROVINCE DE GUERCIF](2026-12-26_41-2026_436467.md) | Commune rurale de RAS LAKSAR | GUERCIF |
 | 27/12/2026 10:00 | 39/2026 | [Etude technique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux) .](2026-12-27_39-2026_436310.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 11:00 | 4-2026 | [Prestation d'une étude technique pour des travaux d'embellissement et d'aménagement du local administratif du FFPIEM sis](2026-12-27_4-2026_435266.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 27/12/2026 11:30 | 44/2026 | [etude technique pour aménagement d'une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_44-2026_436597.md) | Commune rurale de OULAD AISSA | EL JADIDA |
@@ -32,6 +31,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 30/2026/AREPO | [Elaboration des études et suivi des travaux d’installation et la mise en service du matériel d’audio-visuel, affichage e](2026-12-28_30-2026-AREPO_435731.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE L'ORIENTAL | NADOR |
 | 28/12/2026 12:30 | 170/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat.](2026-12-28_170-2026-IAV_437091.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 28/12/2026 14:00 | 18/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Kasba Tadla Béni ](2026-12-28_18-DR-BENIMELLAL-2026_436848.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
+| 28/12/2026 17:15 | 145/2026/ENSAO | [L’organisation d’une formation en maîtrise des technologies de l’électronique embarquée en faveur des étudiants ingénieu](2026-12-28_145-2026-ENSAO_437388.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 29/12/2026 10:00 | 121/FSSM/2026 | [Études techniques des travaux d’aménagement des toilettes de la Faculté des Sciences Semlalia de Marrakech (24 toilettes](2026-12-29_121-FSSM-2026_436260.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 10:00 | 19/2026 | [Etudes techniques et suivi des travaux relatifs à la réfection de l’étanchéité de l’annexe de Kenitra du Centre Régional](2026-12-29_19-2026_436667.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | KENITRA |
 | 29/12/2026 10:00 | 48/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-29_48-12-FNC-2026_436666.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -41,10 +41,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (360)
+## Clôturés (361)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:30 | 41/2026 | [L’ÉTUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE À LA COMMUNE DE RAS LAKSAR - PROVINCE DE GUERCIF](2026-12-26_41-2026_436467.md) | Commune rurale de RAS LAKSAR | GUERCIF |
 | 26/12/2026 14:00 | 23/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-26_23-2026-CRRAAGD_436297.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 12:00 | 31/2026 | [Réalisation d’un levé topographique et établissement d’un plan parcellaire d’un terrain, au niveau de la commune de Tama](2026-12-26_31-2026_436055.md) | Commune territorial TAMANARTE | TATA |
 | 26/12/2026 12:00 | 30/2026 | [Réalisation d’une étude technique relative à l’aménagement d’une voie communale et des infrastructures avoisinantes. Ges](2026-12-26_30-2026_436052.md) | Commune territorial TAMANARTE | TATA |
@@ -144,4 +145,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:00 | 10/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Foum Zaouia Béni ](2026-12-22_10-DR-BENIMELLAL-2026_433635.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
 | 22/12/2026 12:00 | 19/2026 | [Levé topographique de la parcelle du terrain collectif située à kaouane haut de la commune bouhlou province de TAZA.](2026-12-22_19-2026_432811.md) | Commune rurale de BOUHLOU | TAZA |
 | 22/12/2026 12:00 | 19/2026 | [Réalisation d'une étude technique complète pour la construction d'un terrain de proximité en gazon synthétique.](2026-12-22_19-2026_432722.md) | Commune DAR JAMAA | AL HAOUZ |
-| 22/12/2026 12:00 | 24/2026 | [ETUDES TECHNIQUES POUR LES LOTS SUIVANTES :  Etude technique des travaux d’aménagement des pistes relevant de la commun](2026-12-22_24-2026_433559.md) | Commune rurale de S. MOHAMMED BEN RAHAL | SETTAT |

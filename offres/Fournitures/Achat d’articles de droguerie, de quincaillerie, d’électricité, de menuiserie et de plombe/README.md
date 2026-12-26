@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (55)
+## ⏳ En cours (56)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -56,6 +56,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | CRE10-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages pour la filière Menuiserie Aluminium Destinés la f](2026-12-28_CRE10-2026_437276.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 28/12/2026 15:00 | 017/2026CFPMLYRACHID | [Achat du petit outillages destinés à la formation pour le CFP Moulay Rachid](2026-12-28_017-2026CFPMLYRACHID_437355.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MOULAY RACHID | MAROC, CASABLANCA |
 | 28/12/2026 16:00 | 25/2026 | [Achat de la matière d’œuvre et petit outillage d’électricité destinés à la formation au CFP-AP.](2026-12-28_25-2026_437285.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
+| 29/12/2026 10:00 | FGTCMC01/2026 | [Achat de la matière d’œuvre « Froid et génie thermique » destinée à la formation pour la Cité des Métiers et des Compéte](2026-12-29_FGTCMC01-2026_435827.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 29/12/2026 12:00 | AVISN55/2026 | [Achat de fournitures de menuiserie pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digital Berk](2026-12-29_AVISN55-2026_437312.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 29/12/2026 12:00 | 137/ENSEM/2026 | [Achat de peintures et consommables pour réfection des locaux de l'ENSEM](2026-12-29_137-ENSEM-2026_437295.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 29/12/2026 12:00 | 50/2026/FLDM | [Achat de fournitures électriques au profit de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de Fès.](2026-12-29_50-2026-FLDM_437360.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |

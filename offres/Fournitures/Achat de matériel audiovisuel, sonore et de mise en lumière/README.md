@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 27/12/2026 14:40 | 70-ESEFB-2026 | [Acquisition, installation et mise en service d’équipements audiovisuels et de conférence au profit de l’école supérieure](2026-12-27_70-ESEFB-2026_436939.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 27/12/2026 16:00 | 146/2026/FPL | [Acquisition et installation de supports d’affichage numérique pour les besoins de la Faculté Polydisciplinaire de Larach](2026-12-27_146-2026-FPL_436967.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 27/12/2026 16:30 | 140/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-27_140-2026-ENSAO_437088.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
@@ -34,11 +33,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 111/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger.](2026-12-29_111-2026-ESTg-GSTTTA_437156.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 29/12/2026 15:00 | 26/2026 | [Acquisition de téléviseurs connectés (Smart TV) destinés à être offerts en guise de présents lors de la cérémonie d’homm](2026-12-29_26-2026_437289.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 29/12/2026 16:00 | BC45/2026/ABHS | [Fourniture de matériel de visioconférence pour besoins en communication de l’Agence du Bassin Hydraulique du Sebou sise ](2026-12-29_BC45-2026-ABHS_436731.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 29/12/2026 17:30 | 94/FMPM/2026 | [Achat de matériel audiovisuel au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_94-FMPM-2026_437386.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (211)
+## Clôturés (212)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 26/12/2026 16:00 | 64/ENCG-UMI-2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-26_64-ENCG-UMI-2026_436307.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 26/12/2026 13:00 | 30/ENSSUP/2026 | [Achat de matériel audiovisuel, sonore et de mise en lumière au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_30-ENSSUP-2026_435989.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 26/12/2026 12:00 | 08/2026/INV/BM | [ACHAT DE MATERIELS AUDIOVISUEL AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-26_08-2026-INV-BM_436022.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
@@ -138,4 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:00 | 105/FSSM/2026 | [Achat de matériel audiovisuel au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-17_105-FSSM-2026_430020.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 17/12/2026 09:45 | 27/12/FNC/2026 | [Acquisition de Matériel Audiovisuel pour le Département de Biologie de la Faculté des Sciences D’El Jadida.](2026-12-17_27-12-FNC-2026_430565.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 16/12/2026 21:10 | 47/jeunesse/2026 | [Achat de matériels audio visuel pour les COLONIES DES VACANCES RAS LMA , BENSMIM ET OUSMAHA RELEVANT DE LA DIRECTION PRO](2026-12-16_47-jeunesse-2026_430810.md) | DIRECTEUR PROVINCIAL DE LA JEUNESSE ET SPORTS D'IFRANE | IFRANE |
-| 16/12/2026 21:05 | 56/2026 | [Achat de matériel audiovisuel pour établissement de la jeunesse relevant de la direction provinciale de Ben Msik et moul](2026-12-16_56-2026_430808.md) | DIRECETEUR PROVINCIAL DE LA JEUNESSE ET DES SPORTS -PREFECTURE - BEN M'SICK | CASABLANCA |

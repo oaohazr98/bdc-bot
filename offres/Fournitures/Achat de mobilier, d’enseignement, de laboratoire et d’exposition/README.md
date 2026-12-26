@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 18:00 | 82/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-26_82-2026_436214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 27/12/2026 13:00 | 25/DSHH/GST-CS | [Acquisition de mobilier médico-hospitalier pour les établissements relevant du district sanitaire Hay Hassani](2026-12-27_25-DSHH-GST-CS_436559.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 27/12/2026 15:00 | 226/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-27_226-2026_436994.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 09:00 | 03-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées l’ISI Ma](2026-12-28_03-26-BI-MB_436130.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -20,10 +19,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | C107-2026 | [Ensemble de mobilier pour salon d’attente et espace d’accueil+meuble de rangement en L](2026-12-29_C107-2026_435416.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 
-## Clôturés (44)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 18:00 | 82/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-26_82-2026_436214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 26/12/2026 16:20 | 32/FNC/2026 | [Achat de matériel scientifique](2026-12-26_32-FNC-2026_436461.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 26/12/2026 12:00 | 16/INV/2026/AZ | [Acquisition du Mobilier de Bureau au profit du siège de la Direction Provinciale et des Etablissements scolaires relevan](2026-12-26_16-INV-2026-AZ_436018.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'AZILAL | AZILAL |
 | 25/12/2026 12:00 | 01-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées aux Etab](2026-12-25_01-26-BI-MB_435417.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |

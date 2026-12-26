@@ -6,9 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 17:00 | 138/2026/ENSAO | [Impression pour la cérémonie de remise des diplômes](2026-12-26_138-2026-ENSAO_436486.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 26/12/2026 18:00 | 83/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit des laboratoires de la Faculté des lettres et d](2026-12-26_83-flb-2026_436480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 26/12/2026 18:35 | BC-124/2026 | [Impression d’attestations au profit de la Présidence de l'Université sultan moulay Slimane de Béni Mellal](2026-12-26_BC-124-2026_436499.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 27/12/2026 13:30 | 126/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-27_126-2026_433114.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 27/12/2026 14:00 | 20/2026 | [Conception, Fourniture et Impression des agendas et d’autres produits et accessoires pour le compte de l’Agence Urbaine ](2026-12-27_20-2026_436533.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
 | 27/12/2026 14:00 | 57/12/FNC/2026 | [Prestations d’impression.](2026-12-27_57-12-FNC-2026_436904.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -46,16 +43,22 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 48/12/PUCD/2026 | [Impression d’actes de conférence au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida, dans le cadre ](2026-12-28_48-12-PUCD-2026_437239.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 16:30 | 87/2026 | [Conception, réalisation, mise en page et impression d’un magazine de 60 à 80 pages, format A4 fermé](2026-12-28_87-2026_435929.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 17:50 | BC26/2026/ABHM | [Frais d’édition et d’impression](2026-12-28_BC26-2026-ABHM_437189.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
+| 28/12/2026 18:30 | 070/2026 | [impression des supports de communication pour différentes formation et séminaires au profit Master spécialisé de la FLSH](2026-12-28_070-2026_437395.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 28/12/2026 18:30 | 10/2026 | [IMPRESSION ET FAÇONNAGE DE CHEMISES CARTONNÉES NÉCESSAIRES AU FONCTIONNEMENT DE L’AGENCE URBAINE DE LAAYOUNE SAKIA EL HA](2026-12-28_10-2026_437365.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
+| 29/12/2026 09:00 | 074/2026 | [Prestation d’impression de livre pour le compte du Master spécialisé au sein de la faculté des lettres et des sciences h](2026-12-29_074-2026_437413.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 09:30 | 119/2026 | [Conception graphique et impression de Roll-up destinés à un service relevant de la Direction Régionale de l’ONSSA de Tan](2026-12-29_119-2026_436992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, LARACHE |
 | 29/12/2026 10:00 | 133/2026 | [Prestation de conception, impression et fourniture de tableaux informatifs et de sensibilisation pour les services médic](2026-12-29_133-2026_436761.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (309)
+## Clôturés (312)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 18:35 | BC-124/2026 | [Impression d’attestations au profit de la Présidence de l'Université sultan moulay Slimane de Béni Mellal](2026-12-26_BC-124-2026_436499.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 26/12/2026 18:00 | 83/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit des laboratoires de la Faculté des lettres et d](2026-12-26_83-flb-2026_436480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 26/12/2026 17:00 | 138/2026/ENSAO | [Impression pour la cérémonie de remise des diplômes](2026-12-26_138-2026-ENSAO_436486.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 26/12/2026 16:00 | 112/26 | [Impression de livre intitulé"المقاربات البيداغوجية الأسس والاجراءات au profit de l'ENS de Meknès](2026-12-26_112-26_435601.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 26/12/2026 15:30 | 69-ESEFB-2026 | [Prestation d’Impression des Documents au profit de l’école supérieure de l’éducation et de la formation de Berrechid.](2026-12-26_69-ESEFB-2026_436342.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 26/12/2026 14:30 | 41/ESTE/2026 | [Prestation d'impression](2026-12-26_41-ESTE-2026_436325.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
@@ -153,6 +156,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 14:30 | 38/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-22_38-BC-2026_433897.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 22/12/2026 12:00 | 39/ESTE/2026 | [Prestation d’impression](2026-12-22_39-ESTE-2026_433881.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 12:00 | 34/ESTE/2026 | [Prestation d'impression](2026-12-22_34-ESTE-2026_433871.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 22/12/2026 12:00 | 25/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-22_25-2026_433870.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
-| 22/12/2026 10:00 | 12/12/PUCD/2026 | [Prestation d’impression d’un ouvrage au profit de la Présidence de l’UCD dans le cadre du Projet Covid-19 (PE n°5/2023).](2026-12-22_12-12-PUCD-2026_433652.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 22/12/2026 10:00 | BC-145-PR-2026 | [Prestations d’impressions des agenda et cartes de vœux pour l’université.](2026-12-22_BC-145-PR-2026_433610.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |

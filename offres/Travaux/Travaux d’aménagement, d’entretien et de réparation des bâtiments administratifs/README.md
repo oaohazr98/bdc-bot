@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (97)
+## ⏳ En cours (98)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 17:00 | 261/2026 | [TRAVAUX DE PEINTURE DES LOCAUX DES ETABLISSEMENTS DE L'HOPITAL MOHAMED V SOINS DE SANTE PRIMAIRE ET LOGEMENTS DE FONCTIO](2026-12-26_261-2026_436513.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 26/12/2026 17:00 | 12/12/FNC/2026 | [Travaux d'isolation phonique et d'éclairage solaire au profit de la FEGG.](2026-12-26_12-12-FNC-2026_436502.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 27/12/2026 12:00 | 02/SM/2026 | [TRAVAUX D'AMENAGEMENT ET DE REMISE EN ETAT DES AGENCES DE LA REGION SOUS-MASSA: AGENCE REGIONALE SM- LOCALE AGADIR- AGEN](2026-12-27_02-SM-2026_432565.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 27/12/2026 14:00 | 12/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-27_12-2026_436887.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 27/12/2026 17:15 | 71/2026 | [Fourniture et pose d’une chambre froide pour le compte de la prison locale Ain sebaa 1](2026-12-27_71-2026_436957.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
@@ -78,6 +76,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 46/12/PUCD/2026 | [Travaux d’aménagement des locaux du Pôle des études doctorales, situé à la Faculté des sciences relevant de l’Université](2026-12-28_46-12-PUCD-2026_437229.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 16:20 | 82/CUT/2026 | [Entretien Et Réparation Circuit D’athlétisme De La Cité Universitaire De Tétouan.](2026-12-28_82-CUT-2026_437377.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 16:30 | 105/2026/SIM | [FOURNITURE INSTALLATION ET MISE EN SERVICE DE DEUX CLIMATISEURS SPLIT - SYSTEME MURAL TYPE INVERTER MARQUE CARRIER OU EQ](2026-12-28_105-2026-SIM_436216.md) | PREFET DE LA POLICE RABAT-SALE | RABAT |
+| 29/12/2026 08:00 | 58/2026 | [AMENAGEMENT DE BUREAU DE DIRECTEUR ET KITCHENNET ET LOCALE DES DENREES ALIMENTAIRES DE LE PRISON LOCALE DE ZAGORA](2026-12-29_58-2026_437396.md) | DIRECTEUR DE LA PRISON LOCALE DE ZAGORA | ZAGORA |
 | 29/12/2026 09:00 | BC98/ESTBM/26 | [Travaux d’aménagement des espaces verts et de jardinage pour le compte d'ESTBM](2026-12-29_BC98-ESTBM-26_436615.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 09:00 | 161/2026 | [Travaux d’entretien et de réparation de l’hôtel pédagogique de l’ISMTRL à Taourirt. NB : Une caution de 1 000,00 DHS doi](2026-12-29_161-2026_437014.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | TAOURIRT |
 | 29/12/2026 09:45 | 120/2026 | [Travaux d’aménagement de bâtiment administratif du SVP Chefchaouen relevant de la Direction Régionale de l’ONSSA, région](2026-12-29_120-2026_437159.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, CHEFCHAOUEN |
@@ -88,6 +87,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 47-2026 | [TRAVAUX DE SIGNALISATION DIRECTIONNELLE PAR PEINTURE AU SOL, DEPUIS LE PORTAIL PRINCIPAL VERS LES DIFFERENTS SERVICES DE](2026-12-29_47-2026_437095.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 | 29/12/2026 10:00 | 70/2026 | [: Vérification, entretien et recharge des extincteurs au profit de la prison locale TOULAL 2.](2026-12-29_70-2026_437020.md) | DIRECTEUR DE LA PRISON LOCALE DE TOULAL 2 | MEKNES |
 | 29/12/2026 10:00 | 16/DR-Tanger/2026 | [Travaux d’aménagement des façades extérieures et de remise à niveau des installations électriques du siège de la Directi](2026-12-29_16-DR-Tanger-2026_437218.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH |
+| 29/12/2026 10:00 | 16/2026 | [TRAVAUX D’AMÉNAGEMENT ET DE MISE À NIVEAU DU SIÈGE DE LA COMMUNE D’AÏT OUASSIF, PROVINCE DE TINGHIR.](2026-12-29_16-2026_437401.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
+| 29/12/2026 11:00 | 36/2026 | [Travaux D'aménagement du Centres de Formation par Apprentissage agadir relevant à la Direction Régionale de l'Entraide N](2026-12-29_36-2026_437390.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
 | 29/12/2026 12:00 | 22/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga.](2026-12-29_22-2026_436519.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 29/12/2026 12:00 | 18/IMANOR/2026 | [TRAVAUX DE PEINTURE EXTERIEURE DE LA FACADE DU BATIMENT DE L'IMANOR](2026-12-29_18-IMANOR-2026_430566.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |
 | 29/12/2026 12:00 | 15/INV/2026 | [Travaux de démolition de trois bâtiments administratifs et d’une clôture – Direction provinciale de Tanger Assilah](2026-12-29_15-INV-2026_437169.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
@@ -104,10 +105,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (727)
+## Clôturés (729)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 17:00 | 261/2026 | [TRAVAUX DE PEINTURE DES LOCAUX DES ETABLISSEMENTS DE L'HOPITAL MOHAMED V SOINS DE SANTE PRIMAIRE ET LOGEMENTS DE FONCTIO](2026-12-26_261-2026_436513.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 26/12/2026 17:00 | 12/12/FNC/2026 | [Travaux d'isolation phonique et d'éclairage solaire au profit de la FEGG.](2026-12-26_12-12-FNC-2026_436502.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 26/12/2026 16:20 | 65/CHN/2026 | [Entretien courant de bâtiments administratifs.](2026-12-26_65-CHN-2026_436397.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
 | 26/12/2026 15:35 | 02COP/2026 | [Travaux d’aménagement dédiés aux COP de L’ISTA TIZNIT relevant du Complexe de Formation Professionnelle Tiznit-Tafraout ](2026-12-26_02COP-2026_435875.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 26/12/2026 15:30 | 21/DR-OUJDA/2026 | [Travaux d’aménagement du complexe social 6 Novembre relevant de la Direction Régionale de l’Entraide Nationale de la rég](2026-12-26_21-DR-OUJDA-2026_436328.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD |
@@ -206,5 +209,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 24/2026/INV/DRCA-CS | [Travaux d'aménagement et d'entretien de l’annexe du siège de la Direction Régionale du Conseil Agricole de Casablanca-Se](2026-12-24_24-2026-INV-DRCA-CS_434983.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | CASABLANCA |
 | 24/12/2026 14:00 | 31/2026 | [Réparation et remise en état des installations sanitaires de différents services de l'hôpital Ben M'Sick, relevant du Di](2026-12-24_31-2026_434962.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 24/12/2026 14:00 | 30/2026 | [Entretien et réparation des portes et fenêtres de différents services de l'hôpital Ben M'Sick, relevant du District sani](2026-12-24_30-2026_434953.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-| 24/12/2026 14:00 | 52/2026 | [Prestations de démolition, maçonnerie, revêtements et menuiserie, Fourniture, installation, raccordement et mise en serv](2026-12-24_52-2026_434928.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
-| 24/12/2026 13:00 | 46/2026/annulation | ❌ [Annulation de l’avis d’achat relatif aux travaux d’aménagement de la salle de réunion.](2026-12-24_46-2026-annulation_434900.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
