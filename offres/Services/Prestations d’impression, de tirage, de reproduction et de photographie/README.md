@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 26/12/2026 08:00 | 22/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-26_22-FSJPKS-2026_435935.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 26/12/2026 12:00 | 063/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-26_063-2026_436150.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | MOHAMMADIA |
 | 26/12/2026 12:00 | 36/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-26_36-12-FNC-2026_436120.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 12:00 | 97/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-26_97-FLSHM-MOH-2026_436068.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -40,6 +39,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:15 | 43/12/FNC/2026 | [Conception et impression au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_43-12-FNC-2026_436674.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 10:30 | 56/BC/2026 | [PRESTATIONS D’IMPRESSION DES SUJETS DES CONTROLES CONTINUS AU PROFIT DES ECOLES PRIMAIRES PIONNIERES RELEVANT DE LA DIRE](2026-12-28_56-BC-2026_437059.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
 | 28/12/2026 12:00 | 95/2026 | [Impression d'un ouvrage au profit de l'ENSM dans le cadre de la recherche scientifique :](2026-12-28_95-2026_436337.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
+| 28/12/2026 12:00 | 23/2026 | [Frais de conception, édition, impression et diffusion au profit de la Direction Régionale de l'ONSSA MA-SA.](2026-12-28_23-2026_437268.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
 | 28/12/2026 14:00 | 76/CF/2026 | [Conception, saisie, mise en page et impression de deux livres pour le compte de la Faculté des Sciences de l'Éducation –](2026-12-28_76-CF-2026_436044.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 28/12/2026 14:00 | 2026/DP/14 | [PRESTATIONS D’IMPRESSIONS](2026-12-28_2026-DP-14_436672.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 28/12/2026 14:30 | 88/ONSSA/DRFM/2026 | [Prestations de conception, Edition et impression pour le compte de la direction régionale de l’ONSSA de Fès-Meknès](2026-12-28_88-ONSSA-DRFM-2026_437062.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
@@ -49,6 +49,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 61Bis/2026 | [Publications et impressions pour le compte de l’Ecole Normale Supérieure de Fès.](2026-12-28_61Bis-2026_436812.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 28/12/2026 16:00 | 46-ABHOER-2026 | [Edition et impression de documents.](2026-12-28_46-ABHOER-2026_437112.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 28/12/2026 16:00 | 59/2026/BC/AMSSNuR | [Conception et impression des supports de communication de l'AMSSNuR](2026-12-28_59-2026-BC-AMSSNuR_436582.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
+| 28/12/2026 16:00 | 48/12/PUCD/2026 | [Impression d’actes de conférence au profit de la Présidence de l’Université Chouaib Doukkali d’El Jadida, dans le cadre ](2026-12-28_48-12-PUCD-2026_437239.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 16:30 | 87/2026 | [Conception, réalisation, mise en page et impression d’un magazine de 60 à 80 pages, format A4 fermé](2026-12-28_87-2026_435929.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 17:50 | BC26/2026/ABHM | [Frais d’édition et d’impression](2026-12-28_BC26-2026-ABHM_437189.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 29/12/2026 09:30 | 119/2026 | [Conception graphique et impression de Roll-up destinés à un service relevant de la Direction Régionale de l’ONSSA de Tan](2026-12-29_119-2026_436992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, LARACHE |
@@ -56,10 +57,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (299)
+## Clôturés (300)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 26/12/2026 08:00 | 22/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-26_22-FSJPKS-2026_435935.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 25/12/2026 17:15 | 36/FLAM/2026 | [Prestation d'impression au profit de la Faculté de Langue Arabe Marrakech ( Edition d'ouvrage ) Merci de lire attentivem](2026-12-25_36-FLAM-2026_435919.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 25/12/2026 17:00 | Consultation166-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-25_Consultation166-2026ENSAM_435663.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 25/12/2026 16:30 | 48/CRIMS/2026 | [Prestation d'impression pour le Conseil d'Administration du CRI MS](2026-12-25_48-CRIMS-2026_435769.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH |
@@ -159,4 +161,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 11/2026 | [IMPRESSION DE REVUE ET RAPPORTS DE GROUPES DE RECHERCHES RELEVANT DU CRMEF FES MEKNES AU TITRE DE L’ANNEE 2026](2026-12-21_11-2026_433211.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION FES MEKNES | FES |
 | 21/12/2026 12:00 | 23/BC/2026 | [Conception, impression et fourniture de supports de communication et d’imprimés nécessaires à l’organisation du 1er Cong](2026-12-21_23-BC-2026_432900.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 12:00 | 19/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-21_19-FSJPKS-2026_433741.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 21/12/2026 12:00 | 67/2026 | [IMPRESSION DES DOCUMENTATION AU PROFIT DES SERVICES DE LA DIRECTION PROVINCIALE DE LAAYOUNE](2026-12-21_67-2026_431570.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |

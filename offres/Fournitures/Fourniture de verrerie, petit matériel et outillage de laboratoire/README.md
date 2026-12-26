@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:00 | 385FSTM/2026 | [Achat de petit outillage](2026-12-28_385FSTM-2026_436984.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 09:00 | 503/ENA/2026 | [Achat de petit outillage de laboratoire pour l’ENA de Meknès](2026-12-28_503-ENA-2026_436770.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 09:00 | 387FSTM/2026 | [Achat de petits outillages](2026-12-28_387FSTM-2026_437141.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 09:00 | 388FSTM/2026 | [Achat de petits outillages](2026-12-28_388FSTM-2026_437271.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 09:30 | 24/12/fnc/2026 | [Achat de fourniture de verrerie, petit matériel et outillage de laboratoire](2026-12-28_24-12-fnc-2026_436048.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 174/2026/FSO | [Achat de petit outillage et petit équipement pour la Faculté des Sciences d’Oujda](2026-12-28_174-2026-FSO_436413.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 10:00 | 63/2026 | [Achat de petit outillage et de petit équipement dans le cadre de projet SH2PEC PE N° 2/RS/2026.](2026-12-28_63-2026_436088.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |

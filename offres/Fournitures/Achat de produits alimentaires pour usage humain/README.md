@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -20,6 +20,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 26/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-28_26-2026_437098.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 28/12/2026 12:00 | 25/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Pain](2026-12-28_25-2026_437087.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
+| 28/12/2026 14:00 | QF05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-28_QF05-2026_437272.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 28/12/2026 17:00 | 03/PG/2026 | [Achat de produits alimentaires pour usage humain au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_03-PG-2026_437256.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 

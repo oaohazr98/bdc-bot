@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 27/2026 | [Travaux d’aménagement de la piste au douar Zhahfa – Commune de Sidi El Hattab – Province d’El Kelaâ des Sraghna.](2026-12-28_27-2026_437094.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
 | 28/12/2026 11:00 | 36/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-28_36-2026_436969.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | 26/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-28_26-2026_436147.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
+| 28/12/2026 12:00 | 18/2026 | [Entretien des regards d'assainissement liquide au sein du territoire communal](2026-12-28_18-2026_437280.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
 | 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 29/12/2026 13:00 | 132/2026/CHM6M | [TRAVAUX DE DÉVIATION DU RÉSEAU D’ASSAINISSEMENT AU SEIN DE L’HÔPITAL ARRAZI, RELEVANT DU CENTRE HOSPITALO UNIVERSITAIRE ](2026-12-29_132-2026-CHM6M_437086.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |

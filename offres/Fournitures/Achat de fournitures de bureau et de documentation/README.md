@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (75)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 16:00 | 01/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-27_01-2026_434632.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 16:00 | 34/FNC/2026 | [Achat de fournitures de bureau au profit de l’Ecole Supérieure de Technologie Ouarzazate.](2026-12-27_34-FNC-2026_437037.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 27/12/2026 20:00 | 02/20 | [https://www.marchespublics.gov.ma/bdc/agent/consultation/show/434632](2026-12-27_02-20_436689.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
+| 27/12/2026 23:00 | 09/2026 | [Achat de divers fournitures de bureau au profit de l'Agence Urbaine de Laâyoune Sakia El Hamra](2026-12-27_09-2026_437212.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 28/12/2026 08:00 | 131/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_131-2026_436780.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 09:00 | 499/ENA/2026 | [Achat de fourniture de bureau pour l'ENA de Meknès( projet OPTIMUS)](2026-12-28_499-ENA-2026_435540.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 09:00 | 75/2026 | [ACHAT DES FOURNITURES DE REPROGRAPHIES ET D'INFORMATIQUES 2 AU PROFIT DES ETABLISSEMENTS SCOLAIRES ET DES SERVICES ADMIN](2026-12-28_75-2026_436708.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
@@ -72,6 +73,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:15 | 87/ONSSA/DRFM/2026 | [Achat de fournitures du Bureau destinées à la Direction régionale de l’ONSSA de Fès-Meknès](2026-12-28_87-ONSSA-DRFM-2026_437045.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 28/12/2026 14:30 | 104-BC-ENSA-2026 | [achat des papiers au profit de l’ENSA de Berrechid](2026-12-28_104-BC-ENSA-2026_437069.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 15:00 | 31/exp/2026 | [Achat de fournitures de bureau au profit du siege Administratif de la relevant de la direction provinciale de Taourirt –](2026-12-28_31-exp-2026_437129.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
+| 28/12/2026 16:00 | 88/2026/TDL | [Achat de fournitures de bureau.](2026-12-28_88-2026-TDL_437243.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 16:00 | 47/12/PUCD/2026 | [Achat de Fourniture de bureau au profit du Pôle des Etudes Doctorales de l’Université Chouaib Doukkali d’El Jadida](2026-12-28_47-12-PUCD-2026_437230.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 16:20 | BC78/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-28_BC78-2026-81300_437109.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 10:00 | 38/2026 | [Fournitures de bureau, Produits d'impressions](2026-12-29_38-2026_436852.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | BC-152-PR-2026 | [Achat de fournitures de bureau, de papeterie et de fournitures pour les examens, dossier inscription des étudiants au pr](2026-12-29_BC-152-PR-2026_437222.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |

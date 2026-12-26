@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 123/2026/81000 | [Achat de linge](2026-12-28_123-2026-81000_437076.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 13:00 | BC27/2026/ABHM | [Achat d’habillement](2026-12-28_BC27-2026-ABHM_437248.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 28/12/2026 16:00 | 01/ASE/2026 | [Achat d’habillement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_01-ASE-2026_437257.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 | 29/12/2026 12:00 | 57/2026/81700 | [ACHAT d’HABILLEMENT DE TRAVAL AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_57-2026-81700_437181.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 

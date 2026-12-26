@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 09:30 | 34/2026 | [Réalisation des prestations d’assistance et de conseil juridique et comptable de l’Agence Urbaine de Taza-Taounate au ti](2026-12-28_34-2026_435998.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 10:00 | 15/2026/ANDA | [Assistance comptable et fiscale de l’ANDA pour l'arrêté des comptes annuels au titre de l’exercice 2026](2026-12-28_15-2026-ANDA_435154.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
 | 28/12/2026 10:00 | 25/2026/CRRAAGD | [Assistance comptable et fiscale (la tenue de la comptabilité générale, l’analytique et des déclarations fiscales (TVA, I](2026-12-28_25-2026-CRRAAGD_437150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 28/12/2026 11:00 | 22/2026 | [Assistance pour la réalisation de l’opération de l’inventaire physique des stocks.](2026-12-28_22-2026_437263.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 12:00 | 53/2026/BC/AMSSNuR | [La réalisation de l'inventaire physique des immobilisations, des stocks et des valeurs disponibles en caisses au titre d](2026-12-28_53-2026-BC-AMSSNuR_433596.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |

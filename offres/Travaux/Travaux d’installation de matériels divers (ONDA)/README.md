@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 09:00 | 44/DP/AHU/2026 | [Travaux de réhabilitation des installations hydrauliques : remplacement d’une pompe verticale et d’une pompe submersible](2026-12-28_44-DP-AHU-2026_436951.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
+| 28/12/2026 13:30 | 0052/DP/EUN/2026 | [Fourniture, Installation et Mise en service des Climatiseurs](2026-12-28_0052-DP-EUN-2026_437265.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
 
 ## Clôturés (3)
 

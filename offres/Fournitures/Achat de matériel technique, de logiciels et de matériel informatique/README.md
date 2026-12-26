@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (181)
+## ⏳ En cours (187)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -172,15 +172,21 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 08/12/FNC/2026 | [Achat de matériels informatiques au profit de l’ENSIASD Taroudant](2026-12-28_08-12-FNC-2026_436610.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 16:00 | 70/FNC/ESTSB/26 | [Acquisition de matériel informatique (tablette tactile) au profit de l’École Supérieure de Technologie de Sidi Bennour](2026-12-28_70-FNC-ESTSB-26_436925.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 16:00 | 102/2026/DRANEF-FM | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Fès Meknè](2026-12-28_102-2026-DRANEF-FM_437226.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
+| 28/12/2026 16:00 | 22/2026/DRANEF-TTA | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Tanger-Té](2026-12-28_22-2026-DRANEF-TTA_437287.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | TETOUAN |
+| 28/12/2026 16:00 | 21/2026/DRANEF-TTA | ❌ [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Tanger-Té](2026-12-28_21-2026-DRANEF-TTA_437269.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | TETOUAN |
+| 28/12/2026 16:00 | 49/12/PUCD/2026 | [Achat de matériels informatiques au profit de l’École Nationale des Sciences Appliquées d’El Jadida dans le cadre du pro](2026-12-28_49-12-PUCD-2026_437249.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 29/12/2026 09:00 | 51/2026 | [ACHAT DES IMPRIMANTS](2026-12-29_51-2026_436661.md) | Commune de AIT AMIRA | CHTOUKA-AIT BAHA |
 | 29/12/2026 09:30 | 37/2026 | [Fournitures pour matériel informatique](2026-12-29_37-2026_436774.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | 050/2026 | [Acquisition de matériel informatique au profit de AMEE](2026-12-29_050-2026_436418.md) | AGENCE MAROCAINE POUR L’EFFICACITE ENERGETIQUE | RABAT |
 | 29/12/2026 10:00 | 25/2026 | [Acquisition de matériel informatique au profit du Centre Régional des Métiers de l'Education et de la Formation de la Ré](2026-12-29_25-2026_437154.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 29/12/2026 11:00 | 13/2026 | [Achat de matériels informatique au profit de l’Académie Régionale de l’Education et de Formation de la Région Tanger Tét](2026-12-29_13-2026_436849.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 29/12/2026 12:00 | 66/BC/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE ET RÉSEAU AU PROFIT DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA RELEVANT DE L’AREF SO](2026-12-29_66-BC-2026_436725.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
+| 29/12/2026 12:00 | 34/2026/DRANEFRSK | [Achat et installation de matériels informatiques, pour le compte de la Direction Régionale de l’Agence Nationale des Eau](2026-12-29_34-2026-DRANEFRSK_437262.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | KENITRA |
+| 29/12/2026 12:00 | 72/2026 | [Acquisition de matériel de photographie et de vidéographie destiné à la production de contenus visuels institutionnels e](2026-12-29_72-2026_437259.md) | MAISON DE L’ARTISAN | RABAT |
 | 29/12/2026 12:30 | 23/2026 | [Acquisition des ordinateurs de bureau pour le CRCF du CFP Khouribga.](2026-12-29_23-2026_436522.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 29/12/2026 12:30 | 17/2026/AUESS | [Achat des climatiseurs y compris l'installation](2026-12-29_17-2026-AUESS_436656.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 16:00 | 54/2026 | [Achat de Mat info souris](2026-12-29_54-2026_437044.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
+| 29/12/2026 16:00 | 103/2026/DRANEF-FM | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Fès Meknè](2026-12-29_103-2026-DRANEF-FM_437279.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 30/12/2026 10:00 | 06/2026 | [ACHAT D'IMPRIMANTE A BADGE POUR LE COMPTE DU CONSEIL SUPERIEUR DU POUVOIR JUDICIAIRE.](2026-12-30_06-2026_436827.md) | Conseil Supérieur du Pouvoir Judiciaire | MAROC, RABAT |
 | 30/12/2026 12:00 | 26/2026 | ❌ [achat de fourniture pour matériel informatique au profit du Conseil Provincial de Berkane -Province de Berkane-](2026-12-30_26-2026_416635.md) | Province de BERKANE | BERKANE |
 | 30/12/2026 12:00 | 06/BI/2026 | [Acquisition d'ordinateurs de bureau complets (unité centrale, écran, clavier, souris et licences) pour les services de l](2026-12-30_06-BI-2026_436898.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 121/FSSM/2026 | [Études techniques des travaux d’aménagement des toilettes de la Faculté des Sciences Semlalia de Marrakech (24 toilettes](2026-12-29_121-FSSM-2026_436260.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 10:00 | 19/2026 | [Etudes techniques et suivi des travaux relatifs à la réfection de l’étanchéité de l’annexe de Kenitra du Centre Régional](2026-12-29_19-2026_436667.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | KENITRA |
 | 29/12/2026 10:00 | 48/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-29_48-12-FNC-2026_436666.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 10:00 | 35/2026 | [Étude technique et mise à jour de l'État parcellaire, Plan parcellaire et plan de redressement du douar Toumi à La Commu](2026-12-29_35-2026_437174.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 | 29/12/2026 11:00 | 13/EHTP/2026 | [La réalisation de la formation sur le développement personnel au profit des étudiants de l'Ecole Hassania des Travaux Pu](2026-12-29_13-EHTP-2026_435155.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 29/12/2026 16:00 | BC44/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de l’Agence d](2026-12-29_BC44-2026-ABHS_436196.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |

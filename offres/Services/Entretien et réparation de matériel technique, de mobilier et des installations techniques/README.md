@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 96/2026/DPTAOU | [MAINTENANCE ET ENTRETIEN DE MATERIEL INFORMATIQUE ET ELECTRONIQUE DE FRIGERATEURS AUX PROFIT DES SERVICES ADMINISTRATIFS](2026-12-28_96-2026-DPTAOU_436601.md) | AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE | TAOUNATE |
 | 28/12/2026 14:00 | 27/2026/ABHSM | [Entretien et réparation du mobilier de bureau en faveur de l'ABHSM.](2026-12-28_27-2026-ABHSM_436692.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 28/12/2026 15:00 | OFPPT/DRBK/CFPGA/13/2026 | [Entretien et réparation du matériel et outillage au profit de l’ISTA OUAOUIZERTH relevant du complexe de formation profe](2026-12-28_OFPPT-DRBK-CFPGA-13-2026_436710.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
+| 28/12/2026 15:00 | 87/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-28_87-2026-TDL_437236.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 16:00 | FSJESM/BF36/2026 | [Travaux de réhabilitation et de remise en état des fauteuils de la salle de conférences de la Faculté des Sciences Jurid](2026-12-28_FSJESM-BF36-2026_436616.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 16:00 | 45-ABHOER-2026 | [Entretien et réparation des climatiseurs de l’Agence du Bassin Hydraulique de l’Oum Er-Rabia.](2026-12-28_45-ABHOER-2026_437105.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 29/12/2026 12:00 | HER/47/2026 | [REPARATION DES RESPIRATEURS DE REANIMATION](2026-12-29_HER-47-2026_435678.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |

@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 | 26/12/2026 10:00 | 14/2026 | [Prestation de restauration relatives aux préparatifs pour la compagne du pèlerinage 1448H pour le compte de la division ](2026-12-26_14-2026_435784.md) | DIVISION DU PELERINAGE ET DES AFFAIRES SOCIALES | CASABLANCA |
 | 26/12/2026 12:00 | AVISN53/2026 | [Frais d’organisation de la journée d’échange et d’accompagnement pédagogique des élevés ingénieurs pour le compte de l’E](2026-12-26_AVISN53-2026_435537.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 26/12/2026 13:10 | 29/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LARGESS de la Faculté d’Économie et de ](2026-12-26_29-2026_436171.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
@@ -56,10 +55,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (498)
+## Clôturés (499)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 | 25/12/2026 17:30 | 31/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-25_31-2026_435878.md) | Commune OULAD IMLOUL | REHAMNA |
 | 25/12/2026 16:30 | 18/2026/DRCA-RSK | [Prestation de restauration des participants aux journées de formation organisées dans le cadre de l’assistance technique](2026-12-25_18-2026-DRCA-RSK_435872.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KHEMISSET, SIDI KACEM |
 | 25/12/2026 16:30 | 136/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-25_136-2026-ENSAO_435869.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
@@ -159,4 +159,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 11/2026 | [Frais d'hébergement, de restauration et de réception.](2026-12-23_11-2026_433914.md) | Commune rurale de TALSINT | FIGUIG |
 | 23/12/2026 12:00 | 18/2026/CRRAAGD | [Prestation d'hébergement au profit du personnel du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-23_18-2026-CRRAAGD_434096.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | RABAT, AGADIR IDA OU TANANE, GUELMIM |
 | 23/12/2026 11:00 | 25/2026 | [Hébergement et restauration au profit des participants aux activités organisées par l’AREF MS.](2026-12-23_25-2026_433422.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
-| 23/12/2026 10:00 | 57/CNESTEN/2026 | [La restauration du personnel du CNESTEN pour une durée de 3 mois (hors le mois sacré de Ramadan)](2026-12-23_57-CNESTEN-2026_432368.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |

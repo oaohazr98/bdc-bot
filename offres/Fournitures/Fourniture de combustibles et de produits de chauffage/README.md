@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 25/12/2026 23:00 | 08/2026/CFPSafi | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_08-2026-CFPSafi_435551.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
-| 25/12/2026 23:00 | 09/2026/CFPSAFI | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_09-2026-CFPSAFI_435936.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 16:00 | 79/2026 | [l’Achat de Combustible (Gasoil) pour les groupes électrogènes au profit des établissements sanitaires relevant du Distri](2026-12-26_79-2026_436284.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 26/12/2026 20:00 | 79/2026 | [Achat de carburant pour les hôpitaux relevant du Centre hospitalier régional Errachidia](2026-12-26_79-2026_436598.md) | CENTRE HOSPITALIER REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 27/12/2026 16:00 | BC24/2026/ABHM | [Fourniture de produits énergétiques pour le chauffage au profit des barrages et stations relevant de l'Agence du Bassin ](2026-12-27_BC24-2026-ABHM_437063.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, BOULEMANE, MIDELT |
@@ -16,10 +14,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | CMC-FM59/2026 | [Achat de Gaz de Butane destinés à la formation pour la CMC Fès-Meknès](2026-12-28_CMC-FM59-2026_437116.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 29/12/2026 10:00 | 41/2026/SRERRACHIDIA/SAR/SI | [L'ACHAT DE CHARBON ANTHRACITE DE CALIBRE 10/20 POUR LA CHAUDIERE INSTALLEE AU SIEGE DU DISTRICT PROVINCIAL DE MIDELT REL](2026-12-29_41-2026-SRERRACHIDIA-SAR-SI_437246.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | MIDELT |
 
-## Clôturés (43)
+## Clôturés (45)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 25/12/2026 23:00 | 08/2026/CFPSafi | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_08-2026-CFPSafi_435551.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
+| 25/12/2026 23:00 | 09/2026/CFPSAFI | [Achat de la matière d'œuvre, Fourniture de combustibles et de produits de chauffage destinés à la formation au profit de](2026-12-25_09-2026-CFPSAFI_435936.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 25/12/2026 12:00 | 22/2026 | [FRAIS DE CHAUFFAGE ET PRODUIT DE CHAUFFAGE](2026-12-25_22-2026_434976.md) | Commune de AIT BEN YACOUB | MIDELT |
 | 25/12/2026 11:00 | CFPKhenifra-35/2026 | [Recharge de bouteilles de gaz propane de 34 kg pour l’internat de l’ISTA 2 KHENIFRA du Complexe de Formation Professionn](2026-12-25_CFPKhenifra-35-2026_433923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHENIFRA | KHENIFRA |
 | 24/12/2026 15:00 | 53/2026 | [ACHAT DE COMBUSTIBLES « CHARGE DE GAZ BUTAN & PROPANE» AU PROFIT DE L'INTERNAT L'ISMTRL TAOURIRT](2026-12-24_53-2026_435089.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |

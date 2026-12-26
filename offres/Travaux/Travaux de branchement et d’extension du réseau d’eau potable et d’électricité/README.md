@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 26/12/2026 12:00 | 378FSTM/2026 | [Travaux de plomberie et électricité à la FSTM](2026-12-26_378FSTM-2026_435969.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 09:00 | 69/2026/CM | [Travaux d’extension du réseau d’alimentation en eau potable par l’ajout de bornes fontaines dans 6 douars de la commune ](2026-12-28_69-2026-CM_437267.md) | COMMUNE MSILA | TAZA |
 | 28/12/2026 10:00 | 70/2026 | [TRAVAUX D’ELECTRIFICATION 1 er CATEGORIE AU DOUAR HMAMOUCHEN À LA COMMUNE D’AGHBAL](2026-12-28_70-2026_436186.md) | Commune AGHBAL | BERKANE |
 | 28/12/2026 11:05 | 61-2026 | [TRAVAUX DE BRANCHEMENT AU RESEAU D'ELECTRICITE DE 11 ETABLISSEMENT SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE TAR](2026-12-28_61-2026_437184.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 29/12/2026 14:00 | 15/2026 | [Equipement du réservoir d’eau du Douar Rbabaa par des panneaux d’énergie solaires.](2026-12-29_15-2026_437017.md) | Commune LAGDADRA | ESSAOUIRA |
