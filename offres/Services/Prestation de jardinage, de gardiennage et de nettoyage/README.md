@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:30 | HLAT/17/2026 | [PRESTATIONS DE GARDIENNAGE ET SURVEILLANCE DES BATIMENTS AU NIVEAU DES ANNEXES DE L'HOPITAL LALLA AICHA DE TEMARA RELEVA](2026-12-29_HLAT-17-2026_436870.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 29/12/2026 11:00 | HLAT/16/2026 | [EXTERNALISATION DES PRESTATIONS DE NETTOYAGE ET ENTRETIEN DES BÂTIMENTS AU NIVEAU DES ANNEXES DE L’HÔPITAL LALLA AICHA D](2026-12-29_HLAT-16-2026_436847.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 29/12/2026 12:00 | 12/CRICS/26 | [Prestation de jardinage et entretien des espaces verts du CRI Casablanca Settat y compris fourniture de plantes](2026-12-29_12-CRICS-26_435683.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
+| 29/12/2026 13:00 | 17-12-2026-FNC | [Prestations de nettoyage des bâtiments administratifs et pédagogiques de la FSJP Ait Melloul du 02/01/2027 AU 30/06/2027](2026-12-29_17-12-2026-FNC_437469.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 29/12/2026 16:00 | 47/2026/OFPPT/DRBK | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-29_47-2026-OFPPT-DRBK_436516.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |

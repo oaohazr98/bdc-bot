@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -33,6 +33,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
 | 29/12/2026 10:00 | 22/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du Centre Régional ](2026-12-29_22-2026_437119.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 29/12/2026 12:00 | 119/2026/81000 | [Acquisition de plans d’évacuation, de la signalisation de sécurité incendie et des affiches hospitalières au profit de l](2026-12-29_119-2026-81000_436914.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 29/12/2026 14:00 | 33/2026/FSTBM | [FOURNITURE ET INSTALATION DE DIVERS CLIMATISEURS POUR de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_33-2026-FSTBM_380248.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 29/12/2026 15:00 | 030/2026 | [Achat et installation de Climatiseur](2026-12-29_030-2026_437488.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |

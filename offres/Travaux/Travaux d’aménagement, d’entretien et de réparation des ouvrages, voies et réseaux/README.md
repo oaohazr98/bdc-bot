@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 13:00 | 25/2026 | [Entretien des réseaux relevant des bâtiments administratifs des services relevant de la Direction Régionale de l’ONSSA M](2026-12-28_25-2026_437293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, REHAMNA, YOUSSOUFIA |
 | 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 29/12/2026 13:00 | 132/2026/CHM6M | [TRAVAUX DE DÉVIATION DU RÉSEAU D’ASSAINISSEMENT AU SEIN DE L’HÔPITAL ARRAZI, RELEVANT DU CENTRE HOSPITALO UNIVERSITAIRE ](2026-12-29_132-2026-CHM6M_437086.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
+| 29/12/2026 14:00 | 112/FSR/2026 | [Aménagement des espaces extérieurs à l'ANNEXE 2 de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_112-FSR-2026_437487.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 16:00 | 28/2026/DRANEF-SM/SAF | [Travaux d’aménagement des logements administratifs relevant de la Direction Régionale de l’Agence Nationale des Eaux et ](2026-12-29_28-2026-DRANEF-SM-SAF_437410.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |

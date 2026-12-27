@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (92)
+## ⏳ En cours (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 14:00 | 57/2026/CRRAM | [Achat de matériel et de mobilier de bureau](2026-12-27_57-2026-CRRAM_436333.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
-| 27/12/2026 14:00 | 225/2026 | [Achat de mobilier de bureau pour l'ENSA Safi](2026-12-27_225-2026_436918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 16:20 | 71-ESEFB-2026 | [Acquisition et pose de mobilier de bureau au profit de l’école supérieure de l’éducation et de la formation de Berrechid](2026-12-27_71-ESEFB-2026_437072.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 27/12/2026 16:45 | 46/2026 | [Fourniture et pose de boîtes à suggestions et à réclamations destinées au district sanitaire Ain chock](2026-12-27_46-2026_437134.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 28/12/2026 08:00 | 018/2026 | [Imprimante laser couleur professionnelle](2026-12-28_018-2026_436862.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
@@ -89,7 +87,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 100/2026 | [Achat de matériel et de mobilier de bureau pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_100-2026_436885.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 29/12/2026 12:00 | 99/MOB/2026 | [Acquisition d’un fauteuil président et de fauteuils visiteurs au profit de la Faculté des Sciences Juridiques, Économiqu](2026-12-29_99-MOB-2026_435666.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 29/12/2026 12:00 | 29/DSHH/2026/GST-CS | [Fourniture et pose de stores enrouleurs et de caches à l’Hôpital Al Hassani et au Centre Médical de Proximité (CMP) de L](2026-12-29_29-DSHH-2026-GST-CS_437340.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 29/12/2026 13:00 | 079/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-29_079-2026_437479.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 14:00 | 33/FEGKS/2026 | [Achat de chaises de bureau au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna (Relance).](2026-12-29_33-FEGKS-2026_437426.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 29/12/2026 14:00 | 172/ESTS/2026 | [ACHAT DE MATERIEL DE BUREAU](2026-12-29_172-ESTS-2026_437486.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 14:00 | 111/FSR/2026 | [Achat de mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_111-FSR-2026_437467.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 15:00 | 89/FMPM/2026 | [Achat de mobilier de bureau au profit de la Faculté de Médecine et de Pharmacie de Marrakech. ( voir le Modèle çi joint)](2026-12-29_89-FMPM-2026_436808.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 52/2026 | [Achat de Mobilier de Bureau.](2026-12-29_52-2026_437047.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES | RABAT, SALE, BENSLIMANE |
 | 29/12/2026 16:00 | consultation120/2026 | [ACHAT DE PHOTOCOPIEURS](2026-12-29_consultation120-2026_436651.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
@@ -99,10 +100,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:20 | 68/BC/2026 | [ACHAT DE MATÉRIEL DE BUREAUX (IMPRIMANTES LASER) AU PROFIT DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA RELEVANT DE L](2026-12-29_68-BC-2026_437161.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (705)
+## Clôturés (707)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 14:00 | 57/2026/CRRAM | [Achat de matériel et de mobilier de bureau](2026-12-27_57-2026-CRRAM_436333.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
+| 27/12/2026 14:00 | 225/2026 | [Achat de mobilier de bureau pour l'ENSA Safi](2026-12-27_225-2026_436918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 12:00 | 216/2026 | [Achat de mobilier de bureau au profit de l'ENSA Safi (IND)](2026-12-27_216-2026_434656.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 12:00 | 025/FLLAS/2026 | [Achat de matériel et mobilier de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-27_025-FLLAS-2026_436698.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 26/12/2026 17:00 | 177FCT-FSAC/2026 | [Achat de mobilier de bureau pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatique,](2026-12-26_177FCT-FSAC-2026_436503.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -201,5 +204,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | Consultation155-2026ENSAM | [Achat de matériel de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation155-2026ENSAM_434692.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 13:00 | Consultation154-2026ENSAM | [Achat de mobilier de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation154-2026ENSAM_434691.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 13:00 | 30/2026 | [Achat de boîtes à suggestions et à réclamations destinées à l’hôpital régional Moulay Youssef et aux centres de santé re](2026-12-24_30-2026_434856.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 24/12/2026 13:00 | 68/2026 | [Achat de matériel et de mobilier de bureau.](2026-12-24_68-2026_434846.md) | Commune rurale de MANSOURA | CHEFCHAOUEN |
-| 24/12/2026 12:00 | 23/2026 | [Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide N](2026-12-24_23-2026_433047.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |

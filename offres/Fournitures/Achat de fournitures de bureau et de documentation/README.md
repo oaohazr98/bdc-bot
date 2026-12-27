@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (72)
+## ⏳ En cours (70)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 12:30 | 39/ENSAH/2026 | [Achat de fournitures de bureau au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-27_39-ENSAH-2026_436842.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
-| 27/12/2026 13:00 | 50FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-27_50FCN2026_436845.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 16:00 | 01/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-27_01-2026_434632.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 16:00 | 34/FNC/2026 | [Achat de fournitures de bureau au profit de l’Ecole Supérieure de Technologie Ouarzazate.](2026-12-27_34-FNC-2026_437037.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
@@ -79,10 +77,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (634)
+## Clôturés (636)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 13:00 | 50FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-27_50FCN2026_436845.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
+| 27/12/2026 12:30 | 39/ENSAH/2026 | [Achat de fournitures de bureau au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-27_39-ENSAH-2026_436842.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 27/12/2026 12:00 | 185FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_185FCT-FSAC-2026_436775.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 27/12/2026 12:00 | 184FCT-FSAC/2026 | [Achat de fournitures de bureau pour Département de mathématiques et informatique (DM - FSAC)](2026-12-27_184FCT-FSAC-2026_436719.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 27/12/2026 12:00 | 18/2026 | [Achat de fournitures de bureau pour le compte de l’Agence Urbaine d’Ouarzazate-Zagora-Tinghir](2026-12-27_18-2026_436548.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
@@ -181,5 +181,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 46/2026 | [Achat de fournitures de bureau au profit de l’éducation non formelle relevant de la direction provinciale du MENPFPQ de ](2026-12-23_46-2026_434157.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
 | 23/12/2026 15:00 | 27/EXP/2026 | [Achat de fournitures de bureau au profit formation continue (école+collège pionnier) relevant de la direction provincial](2026-12-23_27-EXP-2026_433953.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:00 | 25/EXP/2026 | [Achat de Fournitures de Bureau au profit des établissements scolaires relevant de la Direction Provinciale de TAOURIRT– ](2026-12-23_25-EXP-2026_433950.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 15:00 | 11/12/FNC/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_11-12-FNC-2026_434374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 15:00 | BDC32/2026/CAM | [ACHAT DE CACHETS](2026-12-23_BDC32-2026-CAM_434311.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 14:00 | 224/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-27_224-2026_436905.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 08:00 | 14/FEGN/2026 | [Achat de matériel d’enseignement pour la Faculté d’économie et de gestion de Nador](2026-12-28_14-FEGN-2026_434156.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 28/12/2026 09:00 | 03-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-28_03-26-BI-PRD_436368.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 28/12/2026 09:00 | 11/2026 | [Achat de la matière d’œuvre et du petit outillage (FOURNITURES SCOLAIRES, DE BUREAU ET ACTIVITES CREATIVES )destinés à l](2026-12-28_11-2026_435641.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
@@ -38,10 +37,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 96/FSR/2026 | [Achat de matériel d'enseignement pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_96-FSR-2026_437378.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 10:00 | 078/2026 | [Achat de livres pour le compte de la FLSHAC](2026-12-30_078-2026_437428.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 
-## Clôturés (157)
+## Clôturés (158)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 14:00 | 224/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-27_224-2026_436905.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 26/12/2026 23:00 | 12/2026/PLSAFI | [Achat de la matière d'œuvre et petit outillage et didactique "Fournitures Scolaires et matériel d'enseignement" pour la ](2026-12-26_12-2026-PLSAFI_436212.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 17:15 | 61/2026 | [1.Acquisition de deux imprimantes pour le compte des établissements scolaires relevant de la direction provinciale de Be](2026-12-26_61-2026_436523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 14:00 | 31/ENSSUP/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure Tétouan](2026-12-26_31-ENSSUP-2026_435997.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
@@ -141,4 +141,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
 | 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
-| 16/12/2026 17:00 | 105/2026 | [Fourniture et installation de tableaux magnétiques](2026-12-16_105-2026_430124.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |

@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 13:00 | 85/2026/EDST | [Suivi des travaux d’aménagement des structures sanitaires, ruraux et urbains, relevant du district sanitaire de Tétouan.](2026-12-27_85-2026-EDST_436591.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 09:00 | 05/CS-DSC/2026 | ❌ [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019.](2026-12-28_05-CS-DSC-2026_436003.md) | Commune urbaine de SALE | SALE |
 | 28/12/2026 10:00 | 20/2026 | [ASSISTANCE TECHNIQUES DES PROJETS RELEVANT DE LA COMMUNE TIMLILT : 1/- TRAVAUX DE CONSTRUCTION D'UN MUR DE CLOTURE CIMET](2026-12-28_20-2026_436505.md) | Commune TIMLILT | CHICHAOUA |
 | 28/12/2026 10:00 | 75/2026 | [ETUDES TECHNIQUES ET SUIVI DES TRAVAUX D’AMENAGEMENT DU MUR DE CLOTURE DE L'ECOLE ALQODS RELEVANT DE LA DIRECTION PROVIN](2026-12-28_75-2026_436429.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
@@ -17,10 +16,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 12:00 | 13/2026 | [EXPERTISE TECHNIQUE, DIAGNOSTIC ET AUSCULTATION DU BÂTI DU SIÈGE EXISTANT DE LA COMMUNE OULED HCINE (CONSTRUCTION ANCIEN](2026-12-29_13-2026_437375.md) | Commune rurale de OULED HCINE | EL JADIDA |
 
-## Clôturés (53)
+## Clôturés (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 13:00 | 85/2026/EDST | [Suivi des travaux d’aménagement des structures sanitaires, ruraux et urbains, relevant du district sanitaire de Tétouan.](2026-12-27_85-2026-EDST_436591.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 25/12/2026 15:49 | 39/2026 | [Suivi et contrôle des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudia,](2026-12-25_39-2026_435794.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 15:15 | 79/ONSSA/DRFM/2026 | [Suivi et réception des Travaux d’aménagement du mur de clôture de siège de service du contrôle et de la protection des v](2026-12-25_79-ONSSA-DRFM-2026_435768.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TAZA |
 | 25/12/2026 13:00 | 55/2026 | [Contrôle et optimisation des études techniques et suivi des travaux de construction d’un centre du jour pour personnes â](2026-12-25_55-2026_434462.md) | ENTRAIDE NATIONALE | LARACHE |

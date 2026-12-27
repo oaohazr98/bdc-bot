@@ -1250792,5 +1250792,1379 @@
   "pieces": [],
   "fiche": "offres/Fournitures/Achat de mobilier, d’enseignement, de laboratoire et d’exposition/2026-12-29_55-FSTBM-2026_409832.md",
   "ajoute_le": "27/12/2026 12:25"
+ },
+ "437490": {
+  "id": 437490,
+  "ref": "35/ENCGM/2026",
+  "objet": "Achat de matériel artistique au profit des clubs de l'ENCG Marrakech",
+  "acheteur": "ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH",
+  "lieu": "MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "27/12/2026 14:14",
+  "date_limite": "29/12/2026 14:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437490",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Yamaha Guitare Électro-Acoustique FX370C Black",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Yamaha MODX M7 – synthétiseur 76 touches AWM2, FM-X et AN-X",
+    "specs": "fourni avec : - Proel EL250 – support clavier - Yamaha BENCHC7 – banquette",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Pack basse Squier Debut Precision Bass Noir",
+    "specs": "- La basse : La Squier Debut Precision Bass : le son de la P Bass, la basse la plus enregistrée de l'histoire, dans une version pensée pour les débuts. Finition Noir. - L'ampli : Le Fender Rumble 40 : 40 watts, un haut-parleur de 10 pouces et assez de volume pour jouer avec un batteur. - accessoires: Un jeu de cordes de basse Fender, le câble Fender, la sangle Fender Monogram et la manivelle.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Fender Champion II 100 Ampli Guitare 100 W 2x12",
+    "specs": "",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Pack batterie Yamaha Rydeen Sky Blue avec hardware, siège et cymbales",
+    "specs": "Contenu du pack : Batterie Yamaha Rydeen Sky Blue RDP2F5SB (5 fûts, grosse caisse de 22 pouces), pack hardware Yamaha HWRD (pied de cymbale droit, pied perche, pied de caisse claire, pied de charleston et pédale simple chaîne), kit de cymbales Tamburo T5, siège Yamaha DS550U et baguettes Promark Rebound 5B.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Numark Mixtrack Platinum FX – Contrôleur DJ 4 Decks avec Écrans et Effets",
+    "specs": "Contrôleur DJ 4 decks Jog wheels 6″ avec affichage LCD 6 effets avec leviers FX (paddle) 16 pads de performance rétroéclairés Sortie RCA, sortie casque, entrée micro Compatible Serato DJ Lite (inclus) et Serato DJ Pro Compatible Mac et PC Alimentation via USB (plug & play)",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-29_35-ENCGM-2026_437490.md",
+  "ajoute_le": "27/12/2026 14:38"
+ },
+ "437489": {
+  "id": 437489,
+  "ref": "031/2026",
+  "objet": "Achat de Réfrigérateur pour laboratoire",
+  "acheteur": "FACULTE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "27/12/2026 14:10",
+  "date_limite": "29/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437489",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Réfrigérateur",
+    "specs": "Réfrigérateur combiné d'une capacité de 320 à 350 litres, à deux compartiments indépendants (réfrigération et congélation), équipé d'un système de refroidissement No Frost, d'un compresseur à technologie Inverter, d'une commande électronique avec affichage digital et d'un éclairage intérieur LED. Alimentation électrique :220-240 V, 50 Hz. Consommation énergétique optimisée. Garantie constructeur 1 an.",
+    "Unité de mesure": "unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "fiche technique obligatoire + 1 an de garantie"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-29_031-2026_437489.md",
+  "ajoute_le": "27/12/2026 14:38"
+ },
+ "437488": {
+  "id": 437488,
+  "ref": "030/2026",
+  "objet": "Achat et installation de Climatiseur",
+  "acheteur": "FACULTE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Travaux",
+  "nature": "Travaux d’installation de matériels divers",
+  "mise_en_ligne": "27/12/2026 13:56",
+  "date_limite": "29/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437488",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Climatiseur",
+    "specs": "Climatiseur Split System mural réversible (Froid / Chaud) Full DC Inverter (haute performance énergétique, fonctionnement continu) 18000 BTU/h (environ 5,2 KW) Le prix comprend l’ensemble des fournitures, équipements, accessoires, raccordements, travaux de pose, essais et prestations nécessaires à la livraison d’une installation complète, sécurisée et parfaitement opérationnelle. Garantie constructeur 1 an.",
+    "Unité de mesure": "unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "fiche technique obligatoire + 1 an de garantie"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’installation de matériels divers/2026-12-29_030-2026_437488.md",
+  "ajoute_le": "27/12/2026 14:38"
+ },
+ "437487": {
+  "id": 437487,
+  "ref": "112/FSR/2026",
+  "objet": "Aménagement des espaces extérieurs à l'ANNEXE 2 de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.",
+  "acheteur": "FACULTE DES SCIENCES- RABAT",
+  "lieu": "RABAT",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux",
+  "mise_en_ligne": "27/12/2026 13:53",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437487",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "TRAVAUX PREPARATOIRES",
+    "specs": "TRAVAUX PREPARATOIRES L’entrepreneur devra se rendre personnellement sur place pour apprécier à son point de vue et sous sa responsabilité, la nature, l’importance et la difficulté des travaux. L’entrepreneur sera tenu responsable de toutes les dégradations qu’ils pourraient occasionner aux constructions avoisinantes. Dans le cas où il estimerait que certaines précautions particulières devraient être prises, il devra en aviser le Maître de l’ouvrage avant exécution. Toutes dégradations ou tous manquements aux sujétions ci-dessous seront reprises aux frais de l’entrepreneur après établissement d’un procès-verbal définissant les malfaçons constatées et les conséquences prévisibles. Les prix remis par l’entrepreneur devront tenir compte de toutes les sujétions d’exécution, main d’œuvre, transports et déchargements des gravois et matériaux non récupérables aux décharges publiques. Tous les matériaux à réutiliser devront être déposés avec le plus grand soin et mis à la disposition du Maitre d’ouvrage. Ce prix comprend : 1. Mise à niveau du dallage existant ou démolition et reprise suivant les indications du MO; 2. Les travaux comprennent le débroussaillage et le nettoyage de la zone, avec enlèvement des herbes, broussailles, végétaux spontanés, racines et déchets présents. La terre végétale impropre ou excédentaire sera décapée sur l’épaisseur indiquée par le MO, puis chargée, transportée et évacuée vers une décharge autorisée. Le terrain sera ensuite nivelé et laissé propre . 3. dépose et repose si c’est nécessaire, fourniture et mise en œuvre de buse, regards, canalisation, pièces de raccordement et de jonction et divers suivant indication du maitre d’ouvrage en vue d’assurer une parfaite remise en état pour le bon fonctionnent des installations y compris toutes sujétions de démolition des ouvrages existants et évacuation à la décharge public... , reprise des empreintes de démolition ou revêtement à l'état initiale et toutes sujétions de mise en œuvre, un plan de recollement de déviation doit être établi par l'entreprise.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "REVETEMENTS DES VOIREES",
+    "specs": "REVETEMENTS DES VOIREES Généralité : L'entrepreneur est tenu de présenter un échantillon de tous les articles prévus à l’approbation du Maître d’Ouvrage avant toute exécution. Les prix remis par l'entrepreneur comprennent toutes fournitures, pose, scellement, collage, ponçage et d'une façon générale toutes sujétions concernant les travaux décrits ci-après et conformément aux règles de l'art. Les prix comprennent : - Le nettoyage et la préparation du support - La forme de mortier pour les revêtements des sols - Le revêtement et les joints suivant le descriptif - La finition des enduits au-dessus des plinthes et toutes finitions nécessaires. Revêtement des voies en marbre Volubilis Fourniture et pose d’un revêtement de sol, marche et contre marche en plaques de marbre Volubilis antidérapant, ou non, ou strié selon le choix de MO , d’une épaisseur de 2 cm. Un échantillon sera présenté à l’approbation du Maitre d’ouvrage avant exécution. Les dimensions, la finition et le calepinage seront soumis à l’approbation du MO. Le prix comprend la préparation et le nettoyage des supports, la pose au mortier-colle adapté à la pierre naturelle, le réglage des niveaux, l’alignement et le traitement des joints, ainsi que toutes les coupes, découpes et finitions nécessaires. Il comprend également le ponçage et le traitement de surface permettant d’obtenir la finition retenue par le maitre d’ouvrage, le nettoyage au fur et à mesure de la pose et la protection du revêtement jusqu’à la réception des travaux. Les plinthes éventuelles seront réalisées dans le même matériau. Toutes sujétions de fourniture et de pose, y compris chutes, ajustements, angles, joints de finition et raccordements, sont comprises, sans plus-value pour les petites surfaces ou les découpes particulières.",
+    "Unité de mesure": "M²",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "PEINTURE et réfection des supports",
+    "specs": "PEINTURE et réfection des supports Généralité Si des anomalies provenant d’un mauvais état de support et survenant postérieurement à l’application des systèmes de peintures la responsabilité de l’entreprise seront entièrement engagées. Par conséquent, le peintre est tenu à réceptionner l’état des supports avant de définir la nature, la composition des systèmes de peinture et celle des traitements à réaliser. Avant le commencement des travaux de la peinture l'entreprise doit procéder au grattage de la peinture existant, le nettoyage et la préparation du support en parfait état. L’entrepreneur doit soumettre au MO pour avis et approbation éventuelle les fiches techniques des produits à utiliser, la composition des systèmes, les préparations de surface, le mode d'exécution et ce, en tenant compte de l’état des supports, de leur nature, de la destination des produits et de l’aspect recherché. Le nombre de couches fixé ci-après est donné à titre de minimum à réaliser. Si après le passage des deux couches, Le Maître d’Ouvrage juge que le recouvrement n’est pas satisfaisant ou que l’état de la surface présente des ondulations, des rugosités ou des imperfections notoires, l’entrepreneur doit, soit reprendre toutes les opérations dans leur intégralité ou rajouter une ou deux autres couches jusqu’à l’obtention d’une surface en parfait état. Les couleurs et teintes, une fois choisies par le MO doivent être respectées et conformes aux échantillons témoins conservés. Tous les produits de peinture seront de 1er choix. Peinture glycérophtalique sur menuiserie métallique du mur de clôture y compris portes d’accès et réfection ou remplacement des parties dégradées Ce prix rémunère la remise en parfait état de la menuiserie métallique existantes y compris : - Le remplacement des parties endommagées pour assurer la bonne ouverture et fermeture des portes d’entrée du mur de clôture - Le remplacement des parties endommagés du mur de clôture pour assurer la sécurité de ce dernier - Grattage et ponçage - Traitement antirouille - Changement de la quincaillerie y compris poigné et serrure....etc et toute sujétions nécessaires pour le bon fonctionnement - Et changement tous les éléments dégradés. Réception de la réparation avant application de peintures ; L’ensemble conforme aux règles de l'art La réfection concerne des deux faces du mur de clôture pour la totalité de la hauteur Sur menuiserie métallique et ferronnerie, application de la Teinte à soumettre pour approbation au maître d'œuvre, suivant tableau d'échantillonnage. Brossage à la brosse métallique et ponçage à la toile émeri, le métal devra être parfaitement décalaminé, dérouillé et dégraissé. Application d’une couche d’impression phosphatant et chromisant, appliquée suivant les indications du fabricant. Après 24 heures, application d’une couche de minimum de plomb à liant glycérophtalique, prêt à l'emploi. Après 48 heures, application d’une couche d’émail glycérophtalique de 1er choix. Sans plus-value pour petites parties ou rechampissage y compris grattage, toutes fournitures et toutes sujétions d’exécution. La peinture sera appliquée des deux faces pour la hauteur de la ferronnerie du mur de clôture.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Peinture en GR",
+    "specs": "Peinture en GR (GLYCÉROPHTALIQUE RÉSINEUSE) du muret de la clôture de l’établissement donnant sur l’avenue Allal el Fassi Le muret sera traité par application d’une peinture de type GR (Glycérophtalique Résineuse), destinée à la protection du muret contre : • L'humidité, • Les efflorescences salines (salpêtre), • Les agressions climatiques. Le support devra être sain, propre, dépoussiéré et débarrassé de toute trace de sels ou d’éléments non adhérents. En cas de nécessité, un fixateur adapté sera appliqué en primaire. La peinture GR sera appliquée en deux couches uniformes au rouleau ou au pinceau, avec un rendement moyen de 8 à 12 m²/L par couche. Le produit utilisé devra présenter : • Une bonne résistance aux UV, • Une microporosité suffisante pour laisser respirer le support, • Une excellente adhérence sur enduit, béton, pierre ou brique. Le séchage entre les couches sera respecté conformément aux prescriptions du fabricant. La teinte sera conforme aux indications du MO. Toutes les prestations seront exécutées dans les règles de l’art, avec des produits certifiés et conformément aux DTU en vigueur.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Banc extérieur avec abri",
+    "specs": "Banc extérieur avec abri Fourniture, transport et installation d’un banc public à trois places, avec abri intégré, destiné à l’aménagement des espaces extérieurs. L’ensemble sera constitué d’une structure porteuse en acier galvanisé à chaud, protégée par une peinture thermolaquée pour usage extérieur, et d’une assise avec dossier en lames de bois traité et résistant aux changements climatiques. Ainsi que d’un abri supérieur assurant la protection des usagers de même type de bois d’assise et de dossier. Le support de l’abri sera réalisé en acier galvanisé avec couverture en bois adaptée à l’usage extérieur tel que le banc. L’ensemble devra présenter une bonne stabilité et une finition soignée. Le banc sera solidement fixé au sol par platines et boulons d’ancrage sur un plot en béton. Le modèle, les dimensions et la teinte seront soumis à l’approbation du MO avant exécution. La prestation comprend : • La fourniture de l'ensemble banc et abri fini ; • La peinture thermolaquée de finition ; • Le traitement de protection des éléments en bois ; • La fixation et l'ancrage au sol sur support approprié ; Toutes sujétions de transport, de montage, de pose et de mise en œuvre.",
+    "Unité de mesure": "u",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Poubelle extérieure à tri sélectif",
+    "specs": "Poubelle extérieure à tri sélectif Ce prix rémunère à la fourniture et pose des Poubelles tri sélectifs type1 Adaptée aux collectivités, la poubelle de tri sélectif est conçue afin de trier divers déchets : plastique, papier, verre, différencié par des couleurs, elle permet la centralisation du tri des déchets à un seul et même endroit et facilite le recyclage. Le corps de cette poubelle de tri sélectif est en tôle d’acier d’une épaisseur de 0.6 à 0.8 mm et est revêtu d’une peinture poudre. Elle est dotée d’un dessus incliné empêchant l’accumulation des déchets sur le conteneur. Ce conteneur de déchets est adapté aux sacs d’une capacité de 80 à 100 litres ou un container en acier galvanisé de dimensions suivant choix de MO. Son couvercle à fermeture automatique, empêche les odeurs et ferme la poubelle d’une manière esthétique. Le châssis extensible pour les sacs fonctionne sur des roulements à billes extraction totale en facilitant ainsi l’accès. Ce prix comprend également le scellement, la fourniture, pose et toutes sujétions de fourniture et de mise en œuvre Bordure de trottoir type P1 Fourniture et pose de bordures de trottoir préfabriquées en béton vibré, type P1, de longueur courante, conformes aux normes marocaines en vigueur. Les éléments seront réguliers, sans fissure ni épaufrure, et présenteront une résistance mécanique adaptée à leur usage. La bordure P1 est destinée notamment à la délimitation des voies circulées, des espaces piétonniers et des espaces verts. La pose sera réalisée sur un lit de béton , avec réglage de l’alignement et du niveau. Les joints seront exécutés au mortier de ciment. Les coupes, raccords, éléments de courbe, fouilles, évacuation des déblais et toutes sujétions de mise en œuvre sont compris dans le prix.",
+    "Unité de mesure": "u",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Bordure de trottoir type P1",
+    "specs": "Bordure de trottoir type P1 Fourniture et pose de bordures de trottoir préfabriquées en béton vibré, type P1, de longueur courante, conformes aux normes marocaines en vigueur. Les éléments seront réguliers, sans fissure ni épaufrure, et présenteront une résistance mécanique adaptée à leur usage. La bordure P1 est destinée notamment à la délimitation des voies circulées, des espaces piétonniers et des espaces verts. La pose sera réalisée sur un lit de béton , avec réglage de l’alignement et du niveau. Les joints seront exécutés au mortier de ciment. Les coupes, raccords, éléments de courbe, fouilles, évacuation des déblais et toutes sujétions de mise en œuvre sont compris dans le prix.",
+    "Unité de mesure": "ML",
+    "Quantité": "122",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Plantation des zones sauvages ou vierges en gazon",
+    "specs": "Plantation des zones sauvages ou vierges en gazon Ce prix rémunère la fourniture et la plantation du gazon dans les zones vierges ou sauvages selon les recommandations du MO en raison de 40 à 50 boutures par mètre carré, y compris fumier traité bio fermenté saine de toute source de contamination, les travaux de préparation du sol, dessouchage d'arbres et arbustes et toutes sujétions.",
+    "Unité de mesure": "M²",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Fourniture et plantation de Lavandula Dentata en sachet 17",
+    "specs": "Fourniture et plantation de Lavandula Dentata en sachet 17 Ce prix rémunère la fourniture et la plantation de Lavandula Dentata en sachet 17 de fleurs variées touffe élevée dans la tourbe en godet de 13cm, y compris l'apport du fumier traité avant la plantation, préparation du lit de plantation et toutes sujétions de plantation.",
+    "Unité de mesure": "u",
+    "Quantité": "180",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Fourniture et plantation Osteospermum en pot 13",
+    "specs": "Fourniture et plantation Osteospermum en pot 13 Ce prix rémunère la fourniture et la plantation d'Osteospermum de fleurs variées touffe élevée dans la tourbe en godet de 13cm, y compris l'apport du fumier traité avant la plantation, préparation du lit de plantation et toutes sujétions de plantation.",
+    "Unité de mesure": "u",
+    "Quantité": "220",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Fourniture et plantation Gazania en pot 13",
+    "specs": "Fourniture et plantation Gazania en pot 13 Ce prix rémunère la fourniture et la plantation de Gazania de fleurs variées touffe élevée dans la tourbe en godet de 13cm, y compris l'apport du fumier traité avant la plantation, préparation du lit de plantation et toutes sujétions de plantation.",
+    "Unité de mesure": "u",
+    "Quantité": "220",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Jardin minéral",
+    "specs": "Jardin minéral Ce prix rémunère au mètre carré la fourniture, et plantation des jardins minéraux avec des plantes grasses au choix de maitre d'ouvrage avec les galets et les pierres décoratives nécessaires et toutes accessoires artisanales décoratifs selon recommandations et besoin de MO.",
+    "Unité de mesure": "M²",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "Caution provisoire de 8000,00 dhs concernant la totalité des articles (voir les conditions de participation sur l'avis d'achat en pièce jointe)"
+   }
+  ],
+  "conditions": [
+   "Toutes sets de trnspor,demontage,deposeet demiseen euve.",
+   "Conditionsdela soumission:",
+   "Toutconcurrentestlenudedeposer，contreaccusedereception,ForiginaldurecepissedecautionnementprovisoiredunmontantdeHuitMlledirhams（8oooooDH)etceavantle pieces suvantes Nafdi 99 dicenbe326 Cettecautionserarembourseelareceptiondestravaux: a-yhoo.",
+   "Lecautionnementprovisoiredoitmentionner obligatoirement:",
+   "Date e heure limtes dereception des devis des concurrents:"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "112FSR2026_Avis d'achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437487/58260210"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des ouvrages, voies et réseaux/2026-12-29_112-FSR-2026_437487.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437486": {
+  "id": 437486,
+  "ref": "172/ESTS/2026",
+  "objet": "ACHAT DE MATERIEL DE BUREAU",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "27/12/2026 13:43",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437486",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Destructeur de papier antibourrage et silencieux.",
+    "specs": "Destructeur de papier antibourrage et silencieux. Caractéristiques et spécifications : total et silencieux. Sécurité : norme DIN P-4, coupe croisée en particules de 4 × 38 mm, adaptée à la destruction de documents confidentiels et sensibles. Capacité : jusqu'à 18 feuilles par passage. Bac de récupération : corbeille extractible de 34 litres avec indicateur de remplissage. Autonomie : jusqu'à 30 minutes de fonctionnement continu. Matériaux acceptés : papier avec agrafes et trombones, cartes de crédit et CD/DVD. Système anti-bourrage : technologie conçue pour prévenir les bourrages et faciliter une destruction fluide des documents. GARANTIE : 1an",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-29_172-ESTS-2026_437486.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437484": {
+  "id": 437484,
+  "ref": "17/12/FNC/2026",
+  "objet": "Achat de matériel d'enseignement pour le compte de l’Ecole Supérieure de Technologie d’Agadir",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "27/12/2026 13:33",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437484",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Vidéoprojecteurs professionnels Laser sans fil avec supports",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "* Les Caractéristiques techniques exigées dans le fichier Zip joigné..** l'entrepreneur est obligé de déposer une caution de bonne exécution de 7000,00Dhs après sa confirmation dans un délais de 48 h à compter de la date de sa confirmation"
+   }
+  ],
+  "conditions": [
+   "NB : Quelques marques et configurations mentionnées dans le descriptif technique peuvent être données à titre indicatif. Le soumissionnaire peut proposer des configurations similaires ou équivalentes en termes de performance.",
+   "Les Caractéristiques techniques exigées 2 Vidéoprojecteurs professionnels Laser sans fil avec supports :",
+   "au marché marocain ou compatibles avec les conditions d'utilisation au Maroc.",
+   "Aucune marque, référence commerciale ou technologie propriétaire n'est imposée. Toute solution technique permettant d'atteindre ou de dépasser les performances minimales demandées est recevable.",
+   "Le soumissionnaire indiquera dans son offre :",
+   "l'origine du matériel ;",
+   "la fiche technique officielle du constructeur ;",
+   "les conditions de garantie.",
+   "Exigence minimale Technologie de projection",
+   "Toute technologie permettant d'atteindre les performances exigées dans le présent CPS Résolution native 1920 × 1080 pixels minimum (Full HD)",
+   "Zoom permettant l'adaptation de l'image à différentes distances d'installation Rapport de projection",
+   "ou plage équivalente permettant une installation adaptée aux salles de cours Taille de projection Permettant une projection d'au moins 30 pouces et pouvant atteindre environ 300 pouces ou davantage 3",
+   "fonctionnement permettant de limiter les opérations de maintenance.",
+   "une réduction des opérations de maintenance liées au remplacement régulier de la source lumineuse.",
+   "les conditions de fonctionnement retenues pour ces valeurs.",
+   "Le vidéoprojecteur devra permettre son adaptation aux conditions d'installation de la salle.",
+   "fonctions d'adaptation de l'image permettant de faciliter l'installation et l'utilisation quotidienne.",
+   "une interface de commande et/ou de maintenance lorsque celle-ci est prévue pour le modèle proposé.",
+   "Le soumissionnaire devra préciser les conditions de mesure communiquées par le constructeur.",
+   "annoncée dans l'offre, ils devront être fournis sans coût supplémentaire.",
+   "les informations relatives à l'installation ;",
+   "les informations relatives à la maintenance ;",
+   "les conditions de garantie ;",
+   "Le matériel devra bénéficier d'une garantie constructeur et/ou fournisseur d'une durée de 1 an La garantie devra couvrir au minimum les défauts de fabrication et les pannes résultant d'une utilisation normale du matériel.",
+   "la durée exacte de la garantie ;"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat sur bons de commande n° 17-12-FNC-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437484/58259840"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-29_17-12-FNC-2026_437484.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437481": {
+  "id": 437481,
+  "ref": "78/2026",
+  "objet": "Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,nettoyage en profondeur des canalisations principales et secondaire qu’elles soient obstruées ou non, Nettoyage des postes de regard , élimination des résidus organiques et des graisses déposées dans les canalisations, Vidange des regards septique et détartrage de canalisations pour les bâtiments des résidents de la Cité Universitaire de Beni Mellal et ses annexe 1 et 2. , . *La visite des lieux est obligatoire le mardi 29 décembre 2026 de 11h00 à 12 h00 du matin.",
+  "acheteur": "CITE UNIVERSITAIRE BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Travaux",
+  "nature": "Travaux de raccordement au réseau d’assainissement et de curage",
+  "mise_en_ligne": "27/12/2026 13:19",
+  "date_limite": "29/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437481",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Travaux de curage des réseaux d’assainissement , débouchage hydraulique (camion hydrocureur) , dégorgement des canalisations ,nettoyage en profondeur des canalisations principales et secondaire qu’elles soient obstruées ou non, , élimination des résidus organiques et des graisses déposées dans les canalisations, détartrage de canalisations pour les bâtiments des résidents, les travaux consistent : •Curage, pompage des réseaux d’eaux usées. et nettoyage des canalisations, caniveaux et égouts. • Elimination des résidus organiques et des graisses déposées dans les canalisations et vidange des bacs à graisses. • Détartrage de canalisations pour les bâtiments . •Débouchage et dégorgement de canalisations. •Curage des arrivées et évacuations.",
+    "specs": "Travaux de curage des réseaux d’assainissement , débouchage hydraulique (camion hydrocureur) , dégorgement des canalisations ,nettoyage en profondeur des canalisations principales et secondaire qu’elles soient obstruées ou non, , élimination des résidus organiques et des graisses déposées dans les canalisations, détartrage de canalisations pour les bâtiments des résidents, les travaux consistent : •Curage, pompage des réseaux d’eaux usées. et nettoyage des canalisations, caniveaux et égouts. • Elimination des résidus organiques et des graisses déposées dans les canalisations et vidange des bacs à graisses. • Détartrage de canalisations pour les bâtiments . •Débouchage et dégorgement de canalisations. •Curage des arrivées et évacuations.",
+    "Unité de mesure": "ML",
+    "Quantité": "600",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Travaux de vidange et curage des regards et caniveaux en toute nature d’assainissement ,(camion hydrocureur), extraction de la boue ,nettoyage en profondeur des lieux.",
+    "specs": "Travaux de vidange et curage des regards et caniveaux en toute nature d’assainissement ,(camion hydrocureur), extraction de la boue ,nettoyage en profondeur des lieux.",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "travaux de vidange et de nettoyage par pompage d'un regard à graisse du restaurant universitaire . • Elimination des résidus organiques et des graisses déposées dans les regards et les canalisations du restaurant .",
+    "specs": "travaux de vidange et de nettoyage par pompage d'un regard à graisse du restaurant universitaire . • Elimination des résidus organiques et des graisses déposées dans les regards et les canalisations du restaurant .",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux de raccordement au réseau d’assainissement et de curage/2026-12-29_78-2026_437481.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437480": {
+  "id": 437480,
+  "ref": "080/2026",
+  "objet": "impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du contenu de la FLSH AC",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA",
+  "lieu": "CASABLANCA",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "27/12/2026 13:02",
+  "date_limite": "29/12/2026 13:10",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437480",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Conception et impression Banderole format 5m*1m",
+    "specs": "Conception et impression d'une banderole format 4m*1m (5modèles) Finition : Avec support d’accrochage et pose, démontage et montagne",
+    "Unité de mesure": "U",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Conception et impression Roll up avec support",
+    "specs": "\"Conception et impression des roll up format 0,85*2 m avec support (5modèles)\"",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Conception et impression Affiche A3",
+    "specs": "Conception et impression des affiches format A3 sur papier couché mat 180g recto",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-29_080-2026_437480.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437479": {
+  "id": 437479,
+  "ref": "079/2026",
+  "objet": "Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.",
+  "acheteur": "FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "27/12/2026 12:50",
+  "date_limite": "29/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437479",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Rayonnage métallique",
+    "specs": "DIMENSIONS DU TRAVÉE : Hauteur :198 cm / Largeur : 95 cm/ Profondeur : 33 cm La travée est munie de 5 tablettes réglables : une tablette supérieure, une tablette inférieure et 4 tablettes intermédiaires. La tablette est en tôle d’acier / La profondeur de la tablette : 46 mm Les deux parois latérales du travée sont constituées de tôle pleine d’épaisseur minimum 7/10mm. Un croisillon en fer plat au niveau de la face arrière pour la stabilisation du travée. PEINTURE : L’ossature métallique du travée traitée anticorrosion et revêtue de deux couches de peinture cuite au four de couleur choix. / Les tablettes en acier sont traitées anticorrosion et revêtues de deux couches de peinture cuite au four de couleur au choix .",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-29_079-2026_437479.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437478": {
+  "id": 437478,
+  "ref": "171/ESTS/2026",
+  "objet": "ACHAT DE VERRERIE POUR LABORATOIRE",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "27/12/2026 12:49",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437478",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Pipette graduée en Polypropylène (PP) réutilisable – 10 ml",
+    "specs": "Type : Pipette graduée de laboratoire. Matériau : Verre de qualité laboratoire. Capacité : 10 ml. Graduation : 0,1 ml (1/10e de ml). Graduations : Indélébiles et facilement lisibles. Résistance chimique : Bonne résistance aux acides et aux bases, selon leur concentration. Transparence : Permet une lecture facile du volume. Réutilisation : Lavable et réutilisable. Utilisation : Prélèvement, dosage et transfert de liquides.",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Fiole jaugée de laboratoire.",
+    "specs": "Fiole jaugée de laboratoire. Matériau : Verre de laboratoire, éventuellement borosilicaté. Capacité : 5 ml. Type de bouchon : Bouchon rodé en verre. Norme du rodage : NS 10/19. Fermeture : Étanche par ajustement du bouchon rodé. Graduation : Trait de jauge unique. Fonction : Préparation et dilution de solutions avec précision. Réutilisation : après nettoyage Classe de précision : A",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Fiole jaugée de laboratoire.",
+    "specs": "Fiole jaugée de laboratoire. Matériau : Verre borosilicaté. Capacité : 10 ml. Bouchon : Bouchon rodé en verre. Type de rodage : NS 10/19. Fermeture : Bouchon ajusté assurant une bonne étanchéité. Graduation : Trait de jauge unique.",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Fiole jaugée de laboratoire",
+    "specs": "Fiole jaugée de laboratoire. Matériau : Verre borosilicaté. Capacité : 20 ml. Bouchon : Bouchon rodé en verre. Type de rodage : NS 10/19. Fermeture : Bouchon ajusté assurant une bonne étanchéité. Graduation : Trait de jauge unique. Précision : Classe A Réutilisation : après nettoyage approprié. Utilisation : Préparation et dilution de solutions avec précision.",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Portoir vertical pour pipettes.",
+    "specs": "Type : Portoir vertical pour pipettes. Matériau : Polypropylène (PP). Capacité : 28 pipettes. Structure : Support vertical démontable. Base : Lourde et antidérapante. Plateaux : Perforés, fixes ou réglables selon le modèle. Rotation : Disponible sur certains modèles. Résistance : Bonne résistance aux produits chimiques. Nettoyage : Facile et rapide. Utilisation : Rangement et maintien vertical des pipettes.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-29_171-ESTS-2026_437478.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437477": {
+  "id": 437477,
+  "ref": "51/EXP/2026",
+  "objet": "TRANSPORT DE MATERIEL D’ENSEIGNEMENT, DE BUREAU et DENREES POUR les lycées QUALIFIANTS RELEVANT DE LA DP SIDI IFNI AREF GON",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI",
+  "lieu": "SIDI IFNI",
+  "categorie": "Services",
+  "nature": "Transport, acconage, magasinage et transit",
+  "mise_en_ligne": "27/12/2026 12:39",
+  "date_limite": "29/12/2026 13:20",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437477",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Transport de matériel d’enseignement, de bureau et denrées par un camion à plateau de grand volume d'une capacité utile, y compris le chargement, la protection, le déchargement et la mise en place du mobilier à la destination finale, selon la répartition suivante : 1. AU DÉPART LA DP SIDI IFNI VER VERS les lycées QUALIFIANTS DE LA PROVINCE DES VA ET VIENT SELON LA CAPACITE DE CHARAGEMENT DU VEHICULE Le titulaire est responsable de la préservation du matériel et denrées pendant les opérations de chargement, de transport et de déchargement. Toute perte ou détérioration imputable au titulaire est à sa charge.",
+    "specs": "Transport du matériel et denrées pendant les opérations de chargement par un camion à plateau de grand volume d'une capacité utile, y compris le chargement, la protection, le déchargement et la mise en place du mobilier à la destination finale. Le titulaire est responsable de la préservation du matériel et denrées pendant les opérations de chargement, de transport et de déchargement. Toute perte ou détérioration imputable au titulaire est à sa charge",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : au siège de la Direction Provinciale de SIDI IFNI AREF GON sise : Avenue LALLA ABLLA SIDI IFNI Délai d’exécution : 2 jours.",
+   "Date et heure limites de réception des devis des concurrents : 29/12/2026 à 13H20 Les plis des concurrents sont déposés par voie électronique au niveau du portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma SIID IFNI, le 26/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 51-2026 TRANSPORT MATERIEL Q.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437477/58259264"
+   }
+  ],
+  "fiche": "offres/Services/Transport, acconage, magasinage et transit/2026-12-29_51-EXP-2026_437477.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437476": {
+  "id": 437476,
+  "ref": "125/FSSM/2026",
+  "objet": "Travaux d’aménagement d’entretien et de réparation d’une salle relevant du Département de Physique, au profit de la Faculté des Sciences Semlalia de Marrakech",
+  "acheteur": "FACULTE DES SCIENCES SEMLALIA",
+  "lieu": "MARRAKECH",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "27/12/2026 13:12",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437476",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Gros œuvre : Dépose des tables",
+    "specs": "Gros œuvre : Dépose des tables",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Séparation mixte en aluminium, profil confort : Séparation mixte en aluminium, profil confort, partie basse pleine et partie haute vitrée. Fourniture et pose d’une cloison de séparation en profilés d’aluminium, y compris remplissage, fixations, joints, quincaillerie et réglages. Remplissage mixte : panneau plein en partie basse et vitrage en partie haute.",
+    "specs": "Séparation mixte en aluminium, profil confort : Séparation mixte en aluminium, profil confort, partie basse pleine et partie haute vitrée. Fourniture et pose d’une cloison de séparation en profilés d’aluminium, y compris remplissage, fixations, joints, quincaillerie et réglages. Remplissage mixte : panneau plein en partie basse et vitrage en partie haute.",
+    "Unité de mesure": "m²",
+    "Quantité": "22",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Fourniture et pose de verre, y compris dépose de l’ancien",
+    "specs": "Fourniture et pose de verre, y compris dépose de l’ancien",
+    "Unité de mesure": "m²",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Électricité et lustrerie : Réfection de l’électricité existante, y compris dépose de la goulotte",
+    "specs": "Électricité et lustrerie : Réfection de l’électricité existante, y compris dépose de la goulotte",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Électricité et lustrerie : Fourniture et pose de prises de courant 2 × 16 A + T",
+    "specs": "Électricité et lustrerie : Fourniture et pose de prises de courant 2 × 16 A + T",
+    "Unité de mesure": "U",
+    "Quantité": "13",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Électricité et lustrerie : Fourniture et pose de plafonniers, y compris toutes sujétions",
+    "specs": "Électricité et lustrerie : Fourniture et pose de plafonniers, y compris toutes sujétions",
+    "Unité de mesure": "U",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Électricité et lustrerie : Fourniture et pose de l’armoire électrique, y compris disjoncteurs et fusibles",
+    "specs": "Électricité et lustrerie : Fourniture et pose de l’armoire électrique, y compris disjoncteurs et fusibles",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Plomberie sanitaire : Canalisations intérieures en PPR ou Rétube, y compris accessoires, pour alimentation",
+    "specs": "Plomberie sanitaire : Canalisations intérieures en PPR ou Rétube, y compris accessoires, pour alimentation",
+    "Unité de mesure": "ml",
+    "Quantité": "18",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Plomberie sanitaire : Canalisations intérieures en PVC, y compris accessoires, pour évacuation",
+    "specs": "Plomberie sanitaire : Canalisations intérieures en PVC, y compris accessoires, pour évacuation",
+    "Unité de mesure": "ml",
+    "Quantité": "18",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Plomberie sanitaire : Fourniture et pose de l’évier de laboratoire résistant aux acides, aux bases et aux solvants, y compris support en aluminium",
+    "specs": "Plomberie sanitaire : Fourniture et pose de l’évier de laboratoire résistant aux acides, aux bases et aux solvants, y compris support en aluminium",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Revêtement et peinture : Fourniture et pose de la résine de sol, y compris préparation du support. Résine de sol. Préparation du support, fourniture et application de la résine jusqu’à une finition uniforme. La préparation comprend le ponçage, le dépoussiérage, le rebouchage des fissures et la couche primaire. Le revêtement est continu, antidérapant, lavable et résistant aux produits chimiques courants de laboratoire.",
+    "specs": "Revêtement et peinture : Fourniture et pose de la résine de sol, y compris préparation du support. Résine de sol. Préparation du support, fourniture et application de la résine jusqu’à une finition uniforme. La préparation comprend le ponçage, le dépoussiérage, le rebouchage des fissures et la couche primaire. Le revêtement est continu, antidérapant, lavable et résistant aux produits chimiques courants de laboratoire.",
+    "Unité de mesure": "m²",
+    "Quantité": "80.5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Revêtement et peinture : Peinture glycérophtalique laquée sur murs et plafonds intérieurs. Grattage, rebouchage, enduit, ponçage, impression et deux couches de finition.",
+    "specs": "Revêtement et peinture : Peinture glycérophtalique laquée sur murs et plafonds intérieurs. Grattage, rebouchage, enduit, ponçage, impression et deux couches de finition.",
+    "Unité de mesure": "m²",
+    "Quantité": "102",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "1 Gros œuvre : Dépose des tables Gros œuvre : Dépose des tables Ensemble 1",
+   "3 Fourniture et pose de verre, y compris dépose de l’ancien Fourniture et pose de verre, y compris dépose de l’ancien m² 1",
+   "compris dépose de la goulotte Électricité et lustrerie : Réfection de l’électricité existante, y compris dépose de la goulotte Ensemble",
+   "➢ Délai d'exécution ou date de livraison de la prestation: 30 Jours ➢ Date et heure limite de réception des devis des concurrents: 29/12/2026 à 14h00.",
+   "➢ Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma NB: Les teintes et les échantillons sont validés par la Faculté avant la pose ➢ Lieu execution: Faculté des Sciences Semlalia",
+   "Une visite des lieux est prévue le 28/12/2026 à 13h00 au siège de la Faculté des Sciences Semlalia ."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "consultation N°125 FSSM 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437476/58259239"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-29_125-FSSM-2026_437476.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437475": {
+  "id": 437475,
+  "ref": "50/EXP/2026",
+  "objet": "TRANSPORT DE MATERIEL D’ENSEIGNEMENT, DE BUREAU et DENREES POUR les lycées collégiaux ET ECOLES PRIMAIRES RELEVANT DE LA DP SIDI IFNI AREF GON",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI",
+  "lieu": "SIDI IFNI",
+  "categorie": "Services",
+  "nature": "Transport, acconage, magasinage et transit",
+  "mise_en_ligne": "27/12/2026 12:37",
+  "date_limite": "29/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437475",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Transport de matériel d’enseignement, de bureau et denrées par un camion à plateau de grand volume d'une capacité utile, y compris le chargement, la protection, le déchargement et la mise en place du mobilier à la destination finale, selon la répartition suivante : 1. AU DÉPART LA DP SIDI IFNI VER VERS les lycées collégiaux ET ECOLES PRIMAIRES DE LA PROVINCE DES VA ET VIENT SELON LA CAPACITE DE CHARAGEMENT DU VEHICULE Le titulaire est responsable de la préservation du matériel et denrées pendant les opérations de chargement, de transport et de déchargement. Toute perte ou détérioration imputable au titulaire est à sa charge.",
+    "specs": "Transport du matériel et denrées pendant les opérations de chargement par un camion à plateau de grand volume d'une capacité utile, y compris le chargement, la protection, le déchargement et la mise en place du mobilier à la destination finale. Le titulaire est responsable de la préservation du matériel et denrées pendant les opérations de chargement, de transport et de déchargement. Toute perte ou détérioration imputable au titulaire est à sa charge.",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : au siège de la Direction Provinciale de SIDI IFNI AREF GON sise : Avenue LALLA ABLLA SIDI IFNI Délai d’exécution : 2 jours.",
+   "Date et heure limites de réception des devis des concurrents : 29/12/2026 à 13H00 Les plis des concurrents sont déposés par voie électronique au niveau du portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma SIID IFNI, le 26/12/2026"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 50-2026 TRANSPORT MATERIEL P-C.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437475/58259221"
+   }
+  ],
+  "fiche": "offres/Services/Transport, acconage, magasinage et transit/2026-12-29_50-EXP-2026_437475.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437474": {
+  "id": 437474,
+  "ref": "30/2026/DRANEF-SM/SAF",
+  "objet": "Travaux d’entretien et aménagement de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa.",
+  "acheteur": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA",
+  "lieu": "AGADIR IDA OU TANANE",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "27/12/2026 12:30",
+  "date_limite": "29/12/2026 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437474",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et pose d’un couloir d’accès sécurisé à vantaux battants motorisés avec système de contrôle biométrique (voir annexe)",
+    "specs": "Fourniture et pose d’un couloir d’accès sécurisé à vantaux battants motorisés avec système de contrôle biométrique (voir annexe) • Couloir de contrôle d’accès piétonnier rapide à vantaux battants motorisés (caissons compacts en acier inoxydable, vantaux en verre de sécurité transparent) ; • Voie de passage de 915 mm de largeur minimale (accessible aux PMR) ; • Capteurs électroniques de détection (présence, passage, talonnage, intrusion), signalisation LED et alarme sonore ; • Système d’identification multifonction : reconnaissance faciale biométrique, empreinte digitale et badge sans contact ; • Fourniture et programmation de 100 badges électroniques sans contact compatibles ; • Système informatique complet de gestion et de pilotage (matériel, logiciel, licences, interface temps réel, raccordement alarme incendie et mode évacuation d’urgence) ; • Comprend : transport, pose, raccordements, configuration, essais, mise en service et formation du personnel. • Désignation Caractéristiques exigées  Type Couloir de contrôle d’accès à vantaux battants motorisés  Caissons Acier inoxydable  Vantaux Verre de sécurité transparent  Hauteur des caissons Environ 1 035 mm  Hauteur des vantaux Environ 940 mm  Longueur des caissons Environ 1 776 mm  Largeur de passage 915 mm minimum  Débit de passage 20 à 30 personnes/minute  Détection Capteurs électroniques de présence, passage et talonnage  Signalisation Indicateurs lumineux LED et alarme sonore  Identification Reconnaissance faciale, empreinte digitale et badge électronique  Badges Fourniture de 100 badges électroniques sans contact  Gestion Logiciel complet de programmation et de pilotage des accès  Alimentation électrique 110 à 240 V AC, 50/60 Hz",
+    "Unité de mesure": "Ens",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Travaux exécutés conformément aux règles de l'art"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et pose d'une séparation décorative en bois massif de hêtre de 2.5m x 1 m avec une épaisseur de 10 cm",
+    "specs": "Fourniture et pose d'une séparation décorative en bois massif de hêtre de 2.5m x 1 m avec une épaisseur de 10 cm Fourniture et pose d'une séparation décorative en bois massif de hêtre de première qualité, de dimensions 2,50 m de hauteur × 1,00 m de largeur et 10 cm d'épaisseur. La séparation devra présenter une finition soignée, avec un motif décoratif personnalisé intégrant le logo officiel de l'Administration, réalisé par gravure, découpe ou fraisage selon un procédé adapté garantissant un rendu esthétique et durable. Le bois devra être parfaitement poncé, traité et protégé contre l'humidité et les agressions extérieures, avec application d'un vernis de finition de qualité supérieure mettant en valeur son aspect naturel. La prestation comprend la fabrication sur mesure, les supports, les éléments de fixation et d'ancrage nécessaires, la pose, le réglage et toutes les sujétions nécessaires à une installation stable, solide et parfaitement finie. Disposition particulière : Le motif décoratif et le logo de l'Administration devront être soumis à l'approbation préalable du maître d'ouvrage avant leur réalisation. Les travaux devront être exécutés conformément aux règles de l'art et aux prescriptions du présent descriptif technique.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Travaux exécutés conformément aux règles de l'art"
+   }
+  ],
+  "conditions": [
+   "et formation du personnel.",
+   "Caractéristiques exigées  Type Couloir de contrôle d’accès à vantaux battants motorisés  Caissons Acier inoxydable",
+   "à une installation stable, solide et parfaitement finie.",
+   "Lieu de livraison et d’installation : Agadir (DRANEF-SM).",
+   "Date limite de réception des devis : 30/12/2026 à 15h00.",
+   "Délai d’exécution : 1 mois."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 30-2026 DRANEF SM SAF.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437474/58259158"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-29_30-2026-DRANEF-SM-SAF_437474.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437473": {
+  "id": 437473,
+  "ref": "FSJESM/BF38/2026",
+  "objet": "Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement de la Faculté des Sciences Juridiques, Économiques et Sociales de Mohammedia.",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA",
+  "lieu": "MOHAMMADIA",
+  "categorie": "Fournitures",
+  "nature": "Achat de mobilier, d’enseignement, de laboratoire et d’exposition",
+  "mise_en_ligne": "27/12/2026 12:25",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437473",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Article n° 1 : Table individuelle d’enseignement",
+    "specs": "Table individuelle d’enseignement à structure métallique avec casier de rangement Caractéristiques et spécifications techniques : Plateau de dimensions 70 × 50 cm, en panneau de particules mélaminé d’une épaisseur de 18 mm. Bordure périphérique en polyuréthane moulé par injection, avec porte-crayons intégré. Piètement métallique constitué de profilés tubulaires ovales de section 32 × 50 mm et d’une épaisseur de 1,5 mm. Support du plateau en tôle métallique de 2 mm d’épaisseur, découpée au laser. Casier de rangement sous le plateau, de dimensions 41,5 × 28,5 × 9 cm, réalisé par soudage par points et fixé par vissage. Traverse de renforcement sous le casier en profilé métallique ovale de section 32 × 50 mm et d’une épaisseur de 1,5 mm. Embases du piètement en tôle métallique de 2 mm d’épaisseur, découpée au laser. Deux crochets porte-cartables en fil d’acier de diamètre 5 mm, soudés au piètement. Assemblage des éléments métalliques par soudage à l’arc sous protection gazeuse, avec soudures continues, sans laitier ni porosité. Traitement chimique préalable des surfaces métalliques assurant une protection anticorrosion et une meilleure adhérence de la peinture. Revêtement des parties métalliques par peinture électrostatique à base de résine époxy-polyester, cuite au four à 200 °C, d’une épaisseur minimale de 30 microns. Dimensions : Longueur : 70 cm. Largeur : 50 cm. Hauteur : 76 cm.",
+    "Unité de mesure": "unite",
+    "Quantité": "42",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Fiche Technique de Produit obligatoire & -Le dépôt de la documentation technique est obligatoire dans un délai de 24h -Garantie minimale : 2 ans."
+   },
+   {
+    "num": "#2",
+    "designation": "Article n° 2 : Chaise d’enseignement",
+    "specs": "Chaise d’enseignement ergonomique à coque monobloc en polypropylène et structure métallique Caractéristiques et spécifications techniques : Assise et dossier constitués d’une coque monobloc en polypropylène à 100 %, de haute qualité. Coque fabriquée par procédé de moulage par soufflage. Assise de conception antidérapante. Dossier ergonomique épousant les courbures naturelles du dos. Jonction entre l’assise et le dossier offrant une résistance élevée aux sollicitations mécaniques. Piètement métallique constitué de tubes de diamètre 25 mm et d’une épaisseur de 2 mm. Nettoyage et traitement préalable des surfaces métalliques avant application de la peinture. Revêtement de la structure métallique par peinture électrostatique cuite au four à 200 °C. Pieds équipés d’embouts de protection en plastique. Dimensions : Largeur de la coque : 44 cm. Profondeur de la coque : 45 cm. Hauteur d’assise : 46 cm. Garantie minimale : 2 ans.",
+    "Unité de mesure": "unite",
+    "Quantité": "47",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Fiche Technique de Produit obligatoire & -Le dépôt de la documentation technique est obligatoire dans un délai de 24h -Garantie minimale : 2 ans."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de mobilier, d’enseignement, de laboratoire et d’exposition/2026-12-29_FSJESM-BF38-2026_437473.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437471": {
+  "id": 437471,
+  "ref": "240/2026",
+  "objet": "Achat d'article de sport au profit de l'ENSA Safi",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et",
+  "mise_en_ligne": "27/12/2026 13:58",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437471",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Tapis de Pilates en mousse antidérapante, confortable et résistant, de dimensions approximatives 180 × 60 cm et d'épaisseur comprise entre 10 et 15 mm, adapté aux exercices au sol.",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Filet destiné aux buts de football de dimensions réglementaires 7,32 × 2,44 m, en polyéthylène ou polypropylène résistant, avec mailles carrées d'environ 10 × 10 cm, fil d'une épaisseur minimale de 3 mm, traité contre les UV",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Filet en nylon ou polyester résistant, adapté aux cerceaux réglementaires de basketball, comportant 12 points de fixation, avec cordage renforcé",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Filet destiné aux buts de handball de dimensions réglementaires 3 × 2 m, en polyéthylène ou polypropylène résistant, avec mailles carrées d'environ 10 × 10 cm, fil d'une épaisseur minimale de 3 mm, traité contre les UV",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Filet de volleyball de dimensions réglementaires d'environ 9,50 × 1 m, en polyéthylène ou polypropylène résistant, avec mailles carrées de 10 × 10 cm environ, bande de renfort supérieure, renforts latéraux et système de tension et de fixation adapté aux poteaux.",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Ballon de football taille 5, en matière synthétique résistante, adapté à une utilisation collective régulière sur terrain naturel ou synthétique.",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Ballon de basketball en caoutchouc ou matière composite résistante, avec surface antidérapante, adapté à une utilisation régulière en intérieur et en extérieur.",
+    "specs": "Tailles 6",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Ballon de basketball en caoutchouc ou matière composite résistante, avec surface antidérapante, adapté à une utilisation régulière en intérieur et en extérieur.",
+    "specs": "Tailles 7",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Ballon de handball en matière synthétique résistante, avec surface offrant une bonne adhérence et une bonne prise en main, adapté à une utilisation collective régulière.",
+    "specs": "Tailles 2",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Ballon de handball en matière synthétique résistante, avec surface offrant une bonne adhérence et une bonne prise en main, adapté à une utilisation collective régulière.",
+    "specs": "Taille 3",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Ballon de volleyball taille 5, en matière synthétique résistante, avec surface souple et bonne prise en main, adapté à l'entraînement et à une utilisation collective régulière.",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2026-12-29_240-2026_437471.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437469": {
+  "id": 437469,
+  "ref": "17-12-2026-FNC",
+  "objet": "Prestations de nettoyage des bâtiments administratifs et pédagogiques de la FSJP Ait Melloul du 02/01/2027 AU 30/06/2027;",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL",
+  "lieu": "INEZGANE-AIT MELLOUL",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "27/12/2026 12:37",
+  "date_limite": "29/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437469",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Prestations de nettoyage et d’entretien des bâtiments administratifs et pédagogiques de la FSJP AIT MELLOUL pour la période allant du 02/01/2027 au 30/06/2027",
+    "specs": "La prestation de nettoyage, objet du présent bon de commande, est caractérisée comme suit : - Nombre d’agentes de nettoyage : quatre (04) agentes par jour ; - Durée de travail : huit (08) heures par jour et par agente ; - Période d’exécution de la prestation : du 02 janvier 2027 au 30 juin 2027 inclus ; - Durée de la prestation : six (06) mois, correspondant à la période contractuelle précitée ; - Volume global de la prestation : l’équivalent de vingt-quatre (24) mois-agentes, correspondant à quatre (04) agentes par jour pendant six (06) mois (6 × 4 = 24 mois-agentes). Le titulaire est tenu d’assurer la présence effective des quatre (04) agentes de nettoyage pendant toute la durée de la prestation, conformément aux horaires de travail arrêtés par l’administration, et de veiller au respect des consignes d’hygiène, de propreté et de sécurité, ainsi que de l’ensemble des obligations définies dans le présent bon de commande. La prestation comprend notamment le nettoyage, l’entretien et le maintien en état de propreté des locaux administratifs, des salles de cours, des amphithéâtres, des sanitaires, des couloirs et des autres espaces relevant de l’établissement, conformément aux spécifications figurant dans la pièce jointe.",
+    "Unité de mesure": "Mois/Agente",
+    "Quantité": "24",
+    "TVA (%)": "20",
+    "Garanties exigées": "L'offre financière ne doit en aucun cas être inférieure à 5044,57 (HT) par agent, montant correspondant au salaire réglementaire, aux charges sociales obligatoires, ainsi qu’à une marge bénéficiaire minimale. *D’autres garanties à respecter en pj."
+   }
+  ],
+  "conditions": [
+   "aux horaires fixés par l’administration et à la réglementation du travail en vigueur.",
+   "le montant de l’offre financière du titulaire.",
+   "réglementation Le titulaire est tenu d’exécuter les prestations objet du présent bon de commande conformément à la législation et à la réglementation du travail en vigueur. À ce titre, il s’engage notamment à faire bénéficier les agentes affectées à l’exécution des prestations de l’ensemble des droits et",
+   "Le paiement des salaires conformément au SMIG en vigueur ;",
+   "Le versement régulier des salaires dans les délais prévus par la législation du travail en vigueur ;",
+   "La déclaration de l’ensemble du personnel affecté à la prestation auprès de la CNSS ;",
+   "semaine et par agente, conformément à la réglementation en vigueur ;",
+   "Le bénéfice du congé annuel payé conformément à la réglementation en vigueur ;",
+   "Le respect de l’ensemble des dispositions légales et réglementaires applicables aux agentes affectées aux prestations de nettoyage.",
+   "5. Conditions de paiement et règlement des sommes dues Le règlement des prestations sera effectué à terme échu, après constatation du service fait et réception des factures correspondantes, établies en trois (03) exemplaires et dûment signées par le titulaire.",
+   "Le titulaire est tenu de fournir à l’administration, préalablement au règlement des prestations, les pièces justificatives permettant de vérifier le respect de ses obligations légales, sociales, salariales et assurantielles, notamment :",
+   "Les pièces justifiant le paiement régulier des salaires des agentes affectées à la prestation, conformément au SMIG en vigueur ;",
+   "Les justificatifs relatifs au paiement des charges sociales et aux autres obligations légales applicables ;",
+   "Les bordereaux de déclaration des salaires auprès de la CNSS concernant les agentes de nettoyage affectées à l’exécution du présent bon de commande ;",
+   "L’attestation ou toute pièce délivrée par la CNSS justifiant la déclaration effective, sous forme de liste nominative, de l’ensemble des agentes employées dans le cadre du présent bon de commande ;",
+   "Les attestations d’assurance contre les accidents du travail et les maladies professionnelles, couvrant l’ensemble du personnel affecté à l’exécution des prestations de nettoyage ;",
+   "Toute autre pièce justificative exigée par la réglementation en vigueur ou demandée par l’administration pour vérifier le respect des obligations du titulaire."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Termes de référence 01 FSJPAM 27.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437469/58259222"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2026-12-29_17-12-2026-FNC_437469.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437467": {
+  "id": 437467,
+  "ref": "111/FSR/2026",
+  "objet": "Achat de mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.",
+  "acheteur": "FACULTE DES SCIENCES- RABAT",
+  "lieu": "RABAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "27/12/2026 13:28",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437467",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Article 1",
+    "specs": "BANQUETTE DE RECEPTION : La banquette sera de style Chesterfield constitué d’une structure porteuse en bois massif L’assise sera composée d’un support renforcé avec suspension sangles, complété par une mousse de rembourrage haute densité. Le dossier et les accoudoirs formeront un ensemble continu de même hauteur, caractéristique du modèle Chesterfield, avec une hauteur totale de 800 mm mesurée depuis le sol jusqu’à la partie supérieure du dossier et des accoudoirs. L’ensemble sera généreusement rembourré et revêtu d’un tissu type textile d’ameublement de qualité professionnelle. Les faces intérieure et extérieure des accoudoirs ainsi que le dossier seront réalisés avec un capitonnage profond à boutons, disposé régulièrement suivant une trame en losanges. Les accoudoirs présenteront une forme épaisse, légèrement arrondie et enveloppante, assurant la continuité esthétique avec le dossier. La hauteur de l’assise finie sera de 450 mm par rapport au niveau du sol , profondeur 700 mm. La banquette reposera sur un piètement bas métallique, légèrement en retrait par rapport à la structure, avec pieds d’extrémité apparents.",
+    "Unité de mesure": "ML",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Article 2",
+    "specs": "TABLE DE REUNION : Le plateau principal sera réalisé en panneaux MDF haute densité et recevra une finition décor bois noir / ébène foncé, à veinage discret et contemporain. Le plateau présentera une forme rectangulaire avec angles largement arrondis . Le chant périphérique du plateau sera particulièrement travaillé avec une double finition décorative composée d’un chant principal noir assorti au plateau et d’un fin liseré aspect aluminium, courant sur tout le périmètre du plateau. Cette finition créera un effet visuel de plateau flottant et renforcera le caractère haut de gamme du mobilier. Le piètement sera constitué d’un panneau plein vertical de forte section, de forme rectangulaire, positionné transversalement sous le plateau. Il sera réalisé en panneau renforcé finition bois noir assortie au plateau. Le piètement constituera l’élément décoratif principal de la table. Il sera réalisé sous forme d’un bloc trapézoïdal architectural, légèrement évasé et habillé en finition bois noir texturé. Sa façade intégrera un décor central composé d’un panneau gris graphite mat, de forme trapézoïdale à angles inférieurs arrondis. Ce panneau central sera encadré par une structure graphique noire formant un motif géométrique de type «X » , avec traverses diagonales en relief. Les découpes des éléments géométriques devront être exécutées avec précision, avec des raccords parfaitement ajustés, des joints réguliers et une symétrie visuelle. Le plateau devra intégrer au minimum un boîtier passe-câbles encastrable, positionné dans l’axe de la table. Les piètements seront équipés de vérins de réglage discrets, permettant une parfaite mise à niveau de la table et évitant le contact direct des panneaux avec le sol. Dimensions hors tout : L 2400 × P 1200 × H 750 mm. Plateau : L 2400 × P 1200 × épaisseur 56 mm.",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Article 3",
+    "specs": "FAUTEUIL VISITEUR POUR TABLE DE REUNION Le fauteuil devra être constitué d’une structure interne renforcée en acier et matériau composite haute résistance. Le dossier haut devra présenter une forme ergonomique légèrement incurvée.. Le dossier devra être relié à l’assise par une continuité fluide des lignes offrant une esthétique monocoque moderne et raffinée. L’assise devra être large, confortable et généreusement rembourrée avec mousse haute densité injectée , adaptée à un usage prolongé. Les contours de l’assise devront présenter des arêtes légèrement inclinées et adoucies afin d’améliorer le confort ergonomique et réduire les points de pression. Le revêtement devra être réalisé en similicuir premium, présentant une finition lisse mate , résistante à l’usure, aux rayures et facile d’entretien. Les coutures devront être discrètes, régulières et parfaitement alignées afin de préserver l’esthétique haut de gamme du fauteuil. Les accoudoirs devront présenter une conception architecturale ouverte de forme polygonale inclinée, avec structure extérieure rigide noire et inserts décoratifs finition effet bois foncé intégrés sur les faces internes. Les lignes des accoudoirs devront être continues et angulaires, contribuant au caractère exécutif. Le mécanisme devra permettre la rotation à 360°, le réglage de la hauteur par vérin pneumatique ainsi qu’un système basculant pour le confort de l’utilisateur. Les commandes de réglage devront être discrètement intégrées sous l’assise. Le piètement devra être de type étoile à cinq branches en aluminium poli , offrant une excellente stabilité structurelle. Les branches devront présenter une finition brillante premium avec profil effilé. Le fauteuil devra être équipé de cinq roulettes doubles multidirectionnelles silencieuses adaptées aux sols souples et durs, garantissant une mobilité fluide et stable. Dimensions minimales indicatives : Hauteur dossier : 57 mm Largeur dossier : 47 mm Hauteur assise : 50 mm Largeur assise : 54 mm",
+    "Unité de mesure": "u",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Article 4",
+    "specs": "FAUTEUIL PRESIDENT POUR TABLE DE REUNION Le fauteuil devra être constitué d’une structure interne renforcée en acier et matériau composite haute résistance. Le dossier haut devra présenter une forme ergonomique légèrement incurvée. La partie supérieure devra adopter un pose tête en forme rectangulaire adoucie avec angles arrondis et finition capitonnée discrète. Le dossier devra être relié à l’assise par une continuité fluide des lignes offrant une esthétique monocoque moderne et raffinée. L’assise devra être large, confortable et généreusement rembourrée avec mousse haute densité injectée , adaptée à un usage prolongé. Les contours de l’assise devront présenter des arêtes légèrement inclinées et adoucies afin d’améliorer le confort ergonomique et réduire les points de pression. Le revêtement devra être réalisé en similicuir premium, présentant une finition lisse mate , résistante à l’usure, aux rayures et facile d’entretien. Les coutures devront être discrètes, régulières et parfaitement alignées afin de préserver l’esthétique haut de gamme du fauteuil. Les accoudoirs devront présenter une conception architecturale ouverte de forme polygonale inclinée, avec structure extérieure rigide noire et inserts décoratifs finition effet bois foncé intégrés sur les faces internes. Les lignes des accoudoirs devront être continues et angulaires, contribuant au caractère exécutif. Le mécanisme devra permettre la rotation à 360°, le réglage de la hauteur par vérin pneumatique ainsi qu’un système basculant pour le confort de l’utilisateur. Les commandes de réglage devront être discrètement intégrées sous l’assise. Le piètement devra être de type étoile à cinq branches en aluminium poli , offrant une excellente stabilité structurelle. Les branches devront présenter une finition brillante premium avec profil effilé. Le fauteuil devra être équipé de cinq roulettes doubles multidirectionnelles silencieuses adaptées aux sols souples et durs, garantissant une mobilité fluide et stable. Dimensions minimales indicatives : Hauteur dossier : 77 mm Largeur dossier : 47 mm Hauteur assise : 50 mm Largeur assise : 54 mm",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Article 5",
+    "specs": "BUREAU ADMINISTRATIF TYPE 1: Bureau de travail individuel de style contemporain,. Le plateau supérieur sera de forme rectangulaire avec chants droits légèrement adoucis et finition stratifiée. Le plateau sera réalisé en panneau mélaminé MDF stratifié d’épaisseur minimale 30 mm, offrant une excellente résistance aux rayures. Les parties latérales associent habillage bois et structure métallique, séparés par un joint creux régulier, assurant la désolidarisation des deux matériaux et un assemblage précis. Les dimensions approximatives du bureau seront de 1400 mm de longueur, 800 mm de profondeur et 740 mm de hauteur. Le bureau reposera sur une structure métallique à piétement arche biseauté réalisée en acier carré 50x50 mm de une épaisseur 2mm . Les pieds latéraux présenteront une forme rectiligne inclinée avec angles adoucis et lignes sobres. Structure porteuse réalisée en acier, renforcée sous le plateau par des traverses longitudinales en tube carré 40 × 40 mm, assurant la rigidité, la stabilité et la limitation du fléchissement du plan de travail. La structure métallique recevra une finition par peinture époxy thermolaquée avec traitement anticorrosion. Le bureau sera équipé d’un voile de fond frontal pleine hauteur fixé sous le plateau, réalisé en panneau mélaminé assorti au plateau, Le voile de fond est fixé sur des supports métalliques de 20 mm, son alignement et son positionnement en retrait. Le plateau intégrera un obturateur passe-câbles encastré de forme circulaire destiné à l’intégration des connexions électriques et réseaux. Le bureau devra recevoir un retoure avec caisson en bois dimension 1000x500 mm , Le caisson sera équipé d’une serrure centralisée.",
+    "Unité de mesure": "u",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Article 6",
+    "specs": "FAUTEUIL DE BUREAU Fauteuil de bureau ergonomique à dossier haut, avec assise rembourrée d’environ 500 × 500 mm. Dossier en maille respirante d’environ 600 × 460 mm, composé d’une double structure : un cadre périphérique rigide assurant la tension de la maille, et une structure arrière porteuse en polymère renforcé de forme Oméga (Ω) Le fauteuil intégrera un mécanisme d’inclinaison graduée du dossier, offrant un basculement progressif avec plusieurs positions . La structure arrière articulée fonctionnera conjointement avec ce mécanisme pour suivre le mouvement du dos et assurer un retour progressif en position initiale. Accoudoirs intégrés en polymère renforcé, de forme courbe et descendante, avec partie supérieure d’appui d’environ 330 mm et partie descendante d’environ 300 mm, raccordés à la structure porteuse du siège. Piètement 5 branches, roulettes doubles pivotantes à 360°, . Le réglage en hauteur se fait par vérin à gaz, commandé par une manette latérale facile d’accès .",
+    "Unité de mesure": "u",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Article 7",
+    "specs": "Bureau administratif Type 2 Équiper d’un plateau rectangulaire de dimensions 1800 × 800 mm et d’une épaisseur finie de 50 mm. Le plateau présentera une finition décor bois foncé type ébène/wengé, à veinage linéaire apparent et régulier. Le sens du veinage sera principalement longitudinal. Le plateau sera caractérisé par une forme rectangulaire massive à lignes droites et angles légèrement adoucis, avec chants épais parfaitement finis. Son pourtour comportera une finition décorative à plusieurs niveaux, créant un effet de plateau flottant/surélevé par rapport à la structure porteuse inférieure. Un filet décoratif horizontal contrastant sera intégré sous le chant du plateau afin de souligner horizontalement le volume supérieur. Le bureau reposera sur élément porteurs latérale pleins, Les pieds seront conçus sous forme de joues structurelles verticales pleine . La façade visiteur constituera un élément architectural majeur du bureau. Elle sera composée d’un voile de fond frontal en retrait, associé à un panneau décoratif avec un contour d’éclairage LED il sera traité comme un volume de forte épaisseur et recevra un placage décor bois foncé à veinage directionnel, avec disposition du fil du bois permettant de créer un effet graphique réalisé avec un jeu de veinages diagonaux créant un contraste visuel avec les surfaces à veinage horizontal du bureau Le reste du voile frontal recevra une finition gris anthracite à texture fine. La composition de façade reposera ainsi sur deux niveaux de finition : bois foncé veiné + surface centrale texturée anthracite. Le bureau sera complété par un retour latéral de dimensions 1600 × 400 × 600 mm, disposé perpendiculairement au bureau principal afin de former une configuration générale en « L ». Le retour sera implanté en continuité visuelle du plateau principal. Sa hauteur de 600 mm, inférieure à celle du bureau principal, permettra de conserver une lecture distincte des deux volumes tout en créant un ensemble homogène. Il sera constitué d’un plateau supérieur rectangulaire, de panneaux latéraux et d’un corps de rangement. Le retour intégrera Une porte battante avec étager, Deux niches pour rangement documents ou petits équipements, Deux tiroirs avec fermeture a combinaison. Dimensions principales à respecter : Bureau complet 2000 × 1650 × 750 mm ; plateau principal 1600 × 800 × 50 mm ; retour latéral avec rangement. Table basse meme finision de bureau dimension : 600x600 mm",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Article 8",
+    "specs": "FAUTEUIL PRÉSIDENT ERGONOMIQUE Fauteuil de direction à haut dossier ergonomique, constitué d’une ossature interne renforcée en acier et contreplaqué multiplis haute résistance, rembourrée de mousse polyuréthane haute densité. - Dossier : haut, galbé et segmenté en plusieurs zones rembourrées, assurant un maintien ergonomique du dos, des épaules et de la nuque. - Appui-tête : de forme rectangulaire galbée à angles arrondis, avec revêtement texturé microperforé à effet quadrillé. - Soutien lombaire : coussin intégré avec revêtement matelassé à motifs hexagonaux type nid d’abeille, surpiqûres régulières et microperforations d’aération. - Face arrière : coque monobloc galbée, avec panneau central lisse encastré et insert décoratif métallique chromé en partie inférieure. - Accoudoirs : fixes, de forme cintrée, avec manchettes rembourrées et revêtues. - Assise : large et ergonomique, à bord avant arrondi, réalisée en mousse injectée haute résilience. - Piétement : étoile à cinq branches en aluminium poli haute résistance, équipée de roulettes. - Mécanisme : réglage en hauteur par vérin à gaz, mécanisme basculant ou synchrone multipositions avec réglage de tension, blocage du dossier et rotation à 360°.",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Article 9",
+    "specs": "FAUTEUIL VISITEUR DE DIRECTION Fauteuil visiteur de direction à dossier mi-haut, constitué d’une ossature interne en acier renforcé et contreplaqué multiplis haute résistance, rembourrée de mousse polyuréthane haute densité. - Dossier : de forme rectangulaire légèrement galbée, à angles arrondis, avec rembourrage généreux assurant un soutien ergonomique du dos. - Soutien lombaire : panneau matelassé à motifs géométriques hexagonaux type nid d’abeille, réalisé par surpiqûres en relief, avec microperforations d’aération. - Revêtement : similicuir haut de gamme, souple, lisse et résistant à l’abrasion, avec coutures périphériques soignées. - Face arrière : coque monobloc avec panneau central lisse légèrement encastré, contours rembourrés et insert décoratif inférieur chromé. - Accoudoirs : fixes, de forme cintrée, intégrés latéralement au fauteuil, avec manchettes rembourrées et revêtues. - Assise : large et ergonomique, à bord avant arrondi, avec rembourrage haute résilience résistant à l’affaissement. - Piétement : étoile à cinq branches en aluminium poli, équipée de roulettes. - Mécanisme : réglage en hauteur par vérin à gaz, mécanisme basculant ou à contact permanent, réglage de tension et rotation à 360°.",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Article 10",
+    "specs": "Fourniture d’un tapis marocain artisanal rectangulaire de 2 × 3 mètres (6 m²), en laine naturelle, tissé ou noué à la main, à motifs traditionnels marocains, avec bordures soigneusement finies. Modèle et coloris au choix, assortis au mobilier, sur présentation d’un échantillon ou d’une photographie pour validation.",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Caution provisoire de 8000,00 DHS concernant la totalité des articles ( voir les conditions de participation sur l'avis d'achat en pièce jointe)"
+   }
+  ],
+  "conditions": [
+   "Largeur dossier:47mm Hauteurassise:S0mm Largeurassise:54mm BUREAUADMINISTRATIFTYPE1:",
+   "Dossierenmaillerespiranted'environ600x460mm,composedunedoublestructure:uncadre peripheriquerigideassurantlatensiondelamaille,etunestructurearriereporteuseenpolymere renforcedeformeOmega(Q)Lefauteuilintegreraunmecanismed'inclinaisongradueedudossier, 6 offrantunbasculementprogressifavecplusieurspositions.Lastructurearrierearticuleefonctionnera U",
+   "Dossier:haut,galbeetsegmenteenplusieurszonesrembourrees,assurantunmaintienergonomique dudos,desepaulesetdelanuque.",
+   "avecreglagedetension,blocagedu dossieretrotationa360°.",
+   "Dossier:deformerectangulairelegerementgalbee,aanglesarrondis,avecrembourragegenereux assurantunsoutienergonomiquedudos.",
+   "Conditionsdeparticipation:",
+   "montantdeHuitMilledirhams(8ooo,ooDH)aupresduChefdeServiceduPatrimoineetdelaLogistiquedelaFacultedes Sciences sis avenue Ibn Batouta Agdal Rabat et ce avant le Nod 89 d&cemmb(e 2o26 d-l ttO0 - Lecautionnementprovisoiredoitmentionnerobligatoirement:",
+   "Delai d'execution:20(vingt)jours apres I'attribution du bon de commande.",
+   "Dateetheure limitesdereception des devisdesconcurrents: 2 9 DEC. 2026 a-14Hoo Lesplisdesconcurrentssontdeposesparvoleelectroniquedansleportaildesmarchespublics accessiblea'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "111FSR2026_Avis d'achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437467/58259824"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-29_111-FSR-2026_437467.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437466": {
+  "id": 437466,
+  "ref": "239/2026",
+  "objet": "Prestation d'impression au profit de l'ENSA Safi",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "27/12/2026 14:28",
+  "date_limite": "29/12/2026 14:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437466",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impression par gravure de plaques signalétiques personnalisées en plexiglas, destinées à l'identification des différents locaux de l'Ecole, aux dimensions de 40 × 20 cm et d'une épaisseur minimale de 3 mm. La prestation comprend la gravure des textes, désignations et numérotations communiqués par l'administration directement sur les supports en plexiglas, ainsi que la pose des plaques aux emplacements indiqués par l'administration.",
+    "specs": "Échantillon obligatoire pour validation par l'administration avant le lancement de la livraison totale.",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "19",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Impression par gravure de plaques signalétiques personnalisées en plexiglas, destinées à l'identification des différents locaux de l'Ecole, aux dimensions de 80 × 100 cm et d'une épaisseur minimale de 3 mm. La prestation comprend la gravure des textes, désignations et numérotations communiqués par l'administration directement sur les supports en plexiglas, ainsi que la pose des plaques aux emplacements indiqués par l'administration.",
+    "specs": "Échantillon obligatoire pour validation par l'administration avant le lancement de la livraison totale.",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Impression par gravure de plaques signalétiques personnalisées en plexiglas, destinées à l'identification des différents locaux de l'Ecole, aux dimensions de 30 × 20 cm et d'une épaisseur minimale de 3 mm. La prestation comprend la gravure des textes, désignations et numérotations communiqués par l'administration directement sur les supports en plexiglas, ainsi que la pose des plaques aux emplacements indiqués par l'administration.",
+    "specs": "Échantillon obligatoire pour validation par l'administration avant le lancement de la livraison totale.",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-29_239-2026_437466.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "437385": {
+  "id": 437385,
+  "ref": "30/DSHH/2026/GST-CS",
+  "objet": "Achat, livraison , installation et mise en service de 77 téléviseurs avec supports muraux, destinés aux services hospitaliers relevant du district sanitaire hay hassani.",
+  "acheteur": "DISTRICT SANITAIRE HAY HASSANI",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "27/12/2026 14:34",
+  "date_limite": "29/12/2026 17:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437385",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Téléviseur Smart TV grand format : 60 pouces ou plus",
+    "specs": "Taille d'écran : diagonale de 60 pouces (152 cm) ou plus Technologie d'affichage : dalle LCD à rétroéclairage LED, ou technologie supérieure Résolution : Ultra HD 4K (3840 × 2160 pixels) Format d'image : 16:9 Fréquence de la dalle : 50 Hz ou plus Angle de vision : au moins 170° (horizontal et vertical) Son : haut-parleurs intégrés d'une puissance totale d'au moins 20 W Fonctions Smart TV : système d'exploitation intégré, accès à Internet et aux applications, lecture de fichiers vidéo et images par USB Connectivité : au moins 2 ports HDMI, 1 port USB, 1 port Ethernet (RJ45) et Wi-Fi intégré Réception : tuner numérique terrestre et satellite intégré (TNT et DVB-S2) Langues des menus : arabe et français Alimentation : 220-240 V, 50 Hz, avec câble d'alimentation Accessoires : télécommande avec piles et notice en français ou en arabe Support mural : métallique, inclinable, adapté à la taille et au poids de l'écran, avec toute la visserie Garantie : 12 mois minimum, pièces et main-d'œuvre",
+    "Unité de mesure": "U",
+    "Quantité": "11",
+    "TVA (%)": "20",
+    "Garanties exigées": "12 mois , pièces et main-d'œuvre"
+   },
+   {
+    "num": "#2",
+    "designation": "Téléviseur Smart TV petit format : de 32 à 40 pouces",
+    "specs": "Taille d'écran : diagonale comprise entre 32 pouces (81 cm) et 40 pouces (102 cm) Technologie d'affichage : dalle LCD à rétroéclairage LED, ou technologie supérieure Résolution : HD (1366 × 768 pixels) au minimum Format d'image : 16:9 Fréquence de la dalle : 50 Hz ou plus Angle de vision : au moins 170° (horizontal et vertical) Son : haut-parleurs intégrés d'une puissance totale d'au moins 10 W Fonctions Smart TV : système d'exploitation intégré, accès à Internet et aux applications, lecture de fichiers vidéo et images par USB Connectivité : au moins 2 ports HDMI, 1 port USB, 1 port Ethernet (RJ45) et Wi-Fi intégré Réception : tuner numérique terrestre et satellite intégré (TNT et DVB-S2) Langues des menus : arabe et français Alimentation : 220-240 V, 50 Hz, avec câble d'alimentation Accessoires : télécommande avec piles et notice en français ou en arabe Support mural : métallique, inclinable, adapté à la taille et au poids de l'écran, avec toute la visserie Garantie : 12 mois minimum, pièces et main-d'œuvre",
+    "Unité de mesure": "U",
+    "Quantité": "66",
+    "TVA (%)": "20",
+    "Garanties exigées": "12 mois , pièces et main-d'œuvre"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-29_30-DSHH-2026-GST-CS_437385.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "399515": {
+  "id": 399515,
+  "ref": "44/2026/FSTBM",
+  "objet": "Achat de matériel de sonorisation pour les manifestations culturelles et scientifiques de la FSTBM",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "27/12/2026 12:28",
+  "date_limite": "29/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/399515",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Table de mixage Yamaha MG16XU ou équivalent.",
+    "specs": "Console de mixage analogique 16 canaux avec processeur d’effets SPX intégré. Jusqu’à 10 entrées microphone et 16 entrées ligne (8 mono + 4 stéréo), 4 bus GROUP et 1 bus stéréo. 4 départs AUX, dont un dédié aux effets. Préamplificateurs de haute qualité assurant une restitution sonore claire et précise. Idéale pour les applications de sonorisation, conférences et événements professionnels, ou équivalent. Garantie : 2 ans installation et mise en marche inclus.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 2 ans. Installation et mise en marche incluses. Documentation technique exigée le jour d'ouverture des plis maximum."
+   },
+   {
+    "num": "#02",
+    "designation": "Enceintes amplifiées JBL EON610 – 10'' / 1000 W ou équivalent.",
+    "specs": "Enceintes actives 2 voies équipées d’un haut-parleur de 10 pouces. Amplification numérique classe D de 1000 W en puissance crête (500 W RMS). Réponse en fréquence : 52 Hz – 20 kHz. Niveau de pression acoustique maximal : 124 dB SPL. Directivité : 100° horizontal × 60° vertical. Contrôle et réglages audio via application mobile compatible iOS et Android. Égaliseur paramétrique 5 bandes avec sauvegarde et rappel des préréglages. Connectique : 2 entrées combo XLR/jack et 1 sortie XLR. Construction robuste en polypropylène renforcé. Adaptées aux prestations de sonorisation, conférences et animations, ou équivalent. Installation et mise en marche inclus.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 2 ans. Installation et mise en marche incluses. Documentation technique exigée le jour d'ouverture des plis maximum."
+   },
+   {
+    "num": "#03",
+    "designation": "Micros filaires à condensateur.",
+    "specs": "Microphones à condensateur à large membrane. Réponse en fréquence : 20 Hz – 20 kHz. Restitution sonore claire, détaillée et fidèle. Conviennent à la prise de voix et d’instruments. Alimentation fantôme 48 V compatible avec la console de mixage. Bonne isolation des bruits ambiants et excellente intelligibilité de la parole. Conception robuste pour une utilisation professionnelle, ou équivalent.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 2 ans. Installation et mise en marche incluses. Documentation technique exigée le jour d'ouverture des plis maximum."
+   },
+   {
+    "num": "#04",
+    "designation": "Accessoires (câbles, pieds et supports)",
+    "specs": "Câbles XLR mâle/femelle pour le raccordement des microphones à la console de mixage. Câbles Jack 6,35 mm TRS pour la connexion d’instruments (guitare, clavier, etc.). Câbles audio adaptés au raccordement de la console de mixage aux enceintes amplifiées. Longueur des câbles : environ 4 mètres minimum. Blindage renforcé contre les interférences et parasites. Pieds de microphone droits réglables en hauteur avec base stable. Bras articulés permettant un positionnement précis du microphone. Pieds de microphone articulés sur trépied avec girafe télescopique réglable en longueur et en inclinaison. Support de console de mixage robuste avec plateau antidérapant et réglage ergonomique. Ensemble conçu pour garantir une installation fiable, stable et sécurisée, ou équivalent.",
+    "Unité de mesure": "Ens",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 2 ans. Installation et mise en marche incluses. Documentation technique exigée."
+   },
+   {
+    "num": "#05",
+    "designation": "Microphones baladeurs sans fil (microphones à main sans fil) avec récepteur(s) correspondant(s)",
+    "specs": "Microphones portables à main, sans fil. Transmission audio sans fil. Bonne qualité sonore et réduction des interférences. Récepteur(s) sans fil fourni(s), compatible(s) avec les microphones et permettant leur utilisation simultanée. Batterie rechargeable ou alimentation adaptée. Sortie audio du récepteur compatible avec les entrées de la console de mixage. Portée de transmission adaptée à une utilisation en salle de réunion et de conférence. Accessoires et câbles de connexion nécessaires fournis.",
+    "Unité de mesure": "Ens",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 2 ans. Installation et mise en marche incluses. Documentation technique exigée le jour d'ouverture des plis maximum."
+   },
+   {
+    "num": "#06",
+    "designation": "Pied de micro avec Girafe",
+    "specs": "Pied de micro avec Girafe Trépied Beta est le Choix idéal pour les instruments, les podcasts, les enregistrements personnels et les vlogs . Doté d’une potence polyvalente réglable en longueur, rotation et inclinaison.",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie : 2 ans. Installation et mise en marche incluses. Documentation technique exigée le jour d'ouverture des plis maximum."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-29_44-2026-FSTBM_399515.md",
+  "ajoute_le": "27/12/2026 14:39"
+ },
+ "380248": {
+  "id": 380248,
+  "ref": "33/2026/FSTBM",
+  "objet": "FOURNITURE ET INSTALATION DE DIVERS CLIMATISEURS POUR de la Faculté des Sciences et Techniques Béni Mellal",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Travaux",
+  "nature": "Travaux d’installation de matériels divers",
+  "mise_en_ligne": "27/12/2026 12:45",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/380248",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Fourniture et installation et mise en service de Climatiseur 18000BTU Inverter",
+    "specs": "Acquisition, installation et mise en service d'un climatiseur mural réversible de 18 000 BTU/h, y compris toutes les fournitures, accessoires et sujétions nécessaires à sa parfaite installation et à son bon fonctionnement, notamment le perçage du mur, le raccordement des conduites en cuivre, l'évacuation des condensats, la fourniture et la pose des supports de l'unité extérieure, ainsi que la remise en état et le nettoyage des lieux après travaux Technologie : Inverter ; - Classe climatique : T3 ; - Classe énergétique minimale : A++ en mode refroidissement et A+ en mode chauffage, ou équivalent ; - Modes de fonctionnement : refroidissement, chauffage, déshumidification et ventilation ; - Fonctionnement silencieux, adapté aux locaux administratifs et espaces de travail ; - Affichage numérique LCD permettant l'affichage des paramètres de fonctionnement et, le cas échéant, des codes d'erreur ; - Unité extérieure fixée sur supports métalliques galvanisés, munis de plots antivibratoires ; - Fourniture et pose des conduites frigorifiques en cuivre, calorifugées, avec raccordement et accessoires nécessaires ; - Réalisation du tirage au vide du circuit; - Mise en place d'un système d'évacuation des condensats assurant leur écoulement correct ; - Essais de fonctionnement, vérification des modes de fonctionnement et mise en service de l'équipement ; Garantie minimale 2 ans (compresseur 5 ans). pièces accessoires et main d'œuvre incluse pour l'installation",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#02",
+    "designation": "Fourniture, installation et mise en service de Climatiseur Inverter 12000BTU",
+    "specs": "Acquisition, installation et mise en service d'un climatiseur mural réversible de 12 000 BTU/h, y compris toutes les fournitures, accessoires et sujétions nécessaires à sa parfaite installation et à son bon fonctionnement, notamment le perçage du mur, le raccordement des conduites en cuivre, l'évacuation des condensats, la fourniture et la pose des supports de l'unité extérieure, ainsi que la remise en état et le nettoyage des lieux après travaux Climatiseur split mural 12000 BTU Climatiseur neuf de type split mural (unité intérieure + unité extérieure), puissance 12 000 BTU, technologie Inverter, mode réversible chaud / froid, gaz réfrigérant écologique R32 ou R410A, classe énergétique A++ ou supérieure, télécommande infrarouge avec affichage digital, minuterie, mode sommeil, filtres lavables, fonctionnement silencieux, alimentation 220 V / 50 Hz. Fourniture avec kit d'installation (liaisons frigorifiques, support de l'unité extérieure), installation et mise en service comprises. Garantie minimale 2 ans (compresseur 5 ans).",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#03",
+    "designation": "Fourniture et installation et mise en service de Climatiseur SPLIT MURAL 9000BTU",
+    "specs": "Climatiseur split mural 9000 BTU Climatiseur neuf de type split mural (unité intérieure + unité extérieure), puissance 9000 BTU, mode réversible chaud / froid, gaz réfrigérant écologique R32 ou R410A, classe énergétique A++ ou supérieure, télécommande infrarouge avec affichage digital, minuterie, mode sommeil, filtres lavables, fonctionnement silencieux, alimentation 220 V / 50 Hz. Fourniture avec kit d'installation (liaisons frigorifiques, support de l'unité extérieure), installation et mise en service comprises. Garantie minimale 2 ans",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’installation de matériels divers/2026-12-29_33-2026-FSTBM_380248.md",
+  "ajoute_le": "27/12/2026 14:39"
  }
 }

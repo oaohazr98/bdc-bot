@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (165)
+## ⏳ En cours (167)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -161,10 +161,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:30 | 17/2026/AUESS | [Achat des climatiseurs y compris l'installation](2026-12-29_17-2026-AUESS_436656.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 13:00 | 47/2026/DRANEF-DT | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Tafi](2026-12-29_47-2026-DRANEF-DT_437462.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
 | 29/12/2026 14:00 | 40/2026/DRANEF-CS | [Achat de matériel informatique pour le compte de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Casa](2026-12-29_40-2026-DRANEF-CS_437389.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA |
+| 29/12/2026 14:00 | 17/12/FNC/2026 | [Achat de matériel d'enseignement pour le compte de l’Ecole Supérieure de Technologie d’Agadir](2026-12-29_17-12-FNC-2026_437484.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 29/12/2026 15:00 | 27/2026/DRANEF-SM/SAF | [Achat de matériels informatiques et de logiciels pour le compte de la Direction Régionale de l’Agence Nationale des Eaux](2026-12-29_27-2026-DRANEF-SM-SAF_437337.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 29/12/2026 16:00 | 54/2026 | [Achat de Mat info souris](2026-12-29_54-2026_437044.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 29/12/2026 16:00 | 103/2026/DRANEF-FM | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Fès Meknè](2026-12-29_103-2026-DRANEF-FM_437279.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 29/12/2026 16:00 | 92/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE](2026-12-29_92-2026_437402.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
+| 29/12/2026 17:30 | 30/DSHH/2026/GST-CS | [Achat, livraison , installation et mise en service de 77 téléviseurs avec supports muraux, destinés aux services hospita](2026-12-29_30-DSHH-2026-GST-CS_437385.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 30/12/2026 10:00 | 06/2026 | [ACHAT D'IMPRIMANTE A BADGE POUR LE COMPTE DU CONSEIL SUPERIEUR DU POUVOIR JUDICIAIRE.](2026-12-30_06-2026_436827.md) | Conseil Supérieur du Pouvoir Judiciaire | MAROC, RABAT |
 | 30/12/2026 12:00 | 26/2026 | ❌ [achat de fourniture pour matériel informatique au profit du Conseil Provincial de Berkane -Province de Berkane-](2026-12-30_26-2026_416635.md) | Province de BERKANE | BERKANE |
 | 30/12/2026 12:00 | 06/BI/2026 | [Acquisition d'ordinateurs de bureau complets (unité centrale, écran, clavier, souris et licences) pour les services de l](2026-12-30_06-BI-2026_436898.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -32,6 +32,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 101/2026 | [Achat de matériel audio-visuel pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_101-2026_436917.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 29/12/2026 12:00 | 15/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-29_15-2026_436871.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
 | 29/12/2026 12:00 | 111/2026/ESTg/GSTTTA | [Fourniture et pose des caméras de surveillance et ses accessoires au niveau du District sanitaire de Tanger.](2026-12-29_111-2026-ESTg-GSTTTA_437156.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 29/12/2026 13:00 | 44/2026/FSTBM | [Achat de matériel de sonorisation pour les manifestations culturelles et scientifiques de la FSTBM](2026-12-29_44-2026-FSTBM_399515.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 29/12/2026 14:30 | 35/ENCGM/2026 | [Achat de matériel artistique au profit des clubs de l'ENCG Marrakech](2026-12-29_35-ENCGM-2026_437490.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 26/2026 | [Acquisition de téléviseurs connectés (Smart TV) destinés à être offerts en guise de présents lors de la cérémonie d’homm](2026-12-29_26-2026_437289.md) | Collectivité territoriale de IDA OU GOUGMAR | TIZNIT |
 | 29/12/2026 16:00 | BC45/2026/ABHS | [Fourniture de matériel de visioconférence pour besoins en communication de l’Agence du Bassin Hydraulique du Sebou sise ](2026-12-29_BC45-2026-ABHS_436731.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 17:30 | 94/FMPM/2026 | [Achat de matériel audiovisuel au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_94-FMPM-2026_437386.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |

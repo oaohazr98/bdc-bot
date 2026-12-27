@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 13:00 | 84/2026/EST/DST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-27_84-2026-EST-DST_436587.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 27/12/2026 13:00 | 19/2026 | [Entretien et réparations des installations techniques, électriques, électroniques, sanitaires et divers dans le siège de](2026-12-27_19-2026_436528.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE, TINGHIR, ZAGORA |
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/02/2026 | [Entretien et réparation du matériel et outillage des établissements du complexe de la formation professionnelle Souk Seb](2026-12-27_OFPPT-DRBK-CFPSSFBS-02-2026_436253.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
 | 28/12/2026 08:30 | 34/EXP/Z/2026 | [Entretien et réparation du matériel du bureau pour le compte de la Direction Provinciale de l’AREF-F.M à TAZA](2026-12-28_34-EXP-Z-2026_436444.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 28/12/2026 09:00 | 40/2026 | [Entretien et réparation d'un autoclave de paillasse installé à l'unité bucco-dentaire de le centre de santé CITE DJEMAA ](2026-12-28_40-2026_436381.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
@@ -58,10 +56,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (234)
+## Clôturés (236)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 13:00 | 84/2026/EST/DST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-27_84-2026-EST-DST_436587.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 27/12/2026 13:00 | 19/2026 | [Entretien et réparations des installations techniques, électriques, électroniques, sanitaires et divers dans le siège de](2026-12-27_19-2026_436528.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE, TINGHIR, ZAGORA |
 | 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
@@ -160,5 +160,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 10/2026/CFPT1 | [Prestation de réparation des équipements didactiques au profit des établissements de l’OFPPT / DRTTA / CFP Tanger 1](2026-12-21_10-2026-CFPT1_431374.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TANGER 1 | MAROC, TANGER-ASSILAH |
 | 21/12/2026 10:00 | 01/2026/HIB | [Recharge, entretien et vérification des extincteurs de l’Hôpital Ibn Baja, Province de TAZA](2026-12-21_01-2026-HIB_432553.md) | DISTRICT SANITAIRE TAZA | TAZA |
 | 21/12/2026 10:00 | 30/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-21_30-2026-BC-AUAH_432485.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 21/12/2026 10:00 | 111/FSSM/2026 | [Entretien et réparation du Matériel scientifique pour la faculté des sciences Semlalia Marrakech](2026-12-21_111-FSSM-2026_432935.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 21/12/2026 10:00 | 79/2026 | [RÉPARATION DES GROUPES ÉLECTROGÈNES DE L’HÔPITAL AZZAMOURI DE KENITRA](2026-12-21_79-2026_433597.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |

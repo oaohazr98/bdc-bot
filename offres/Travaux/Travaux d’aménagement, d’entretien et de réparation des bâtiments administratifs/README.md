@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (99)
+## ⏳ En cours (100)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 14:00 | 12/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-27_12-2026_436887.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 27/12/2026 17:15 | 71/2026 | [Fourniture et pose d’une chambre froide pour le compte de la prison locale Ain sebaa 1](2026-12-27_71-2026_436957.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
 | 28/12/2026 09:00 | 94/I2S/2026 | [Fourniture, pose et mise en service de deux rideaux pare ballons motorisés sur les murs de fond de la salle de sport de ](2026-12-28_94-I2S-2026_436489.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 28/12/2026 09:00 | 93/I2S/2026 | [: Fabrication, livraison, pose et mise en service de deux enseignes lumineuses sur la façade de la salle couverte et de ](2026-12-28_93-I2S-2026_436485.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
@@ -99,17 +98,20 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 14:00 | 62/SAM/2026 | [FOURNITURE ET INSTALLATION DE RAYONNAGE METALIQUE POUR LA SALLE D’ARCHIVE DU MINISTERE DELEGUE AUPRES DU MINISTRE DE L'A](2026-12-29_62-SAM-2026_436707.md) | DOMAINE DES PECHES MARITIMES | RABAT |
+| 29/12/2026 14:00 | 125/FSSM/2026 | [Travaux d’aménagement d’entretien et de réparation d’une salle relevant du Département de Physique, au profit de la Facu](2026-12-29_125-FSSM-2026_437476.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 14:45 | BC82/2026/81300 | [Construction d'un local technique pour le générateur d’oxygène médical au profit de la polyclinique CNSS Ziraoui](2026-12-29_BC82-2026-81300_436981.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 15:00 | 109/2026/CRRAR | [Travaux d’agencement, d’aménagement et de rénovation des locaux administratifs et des installations du Centre Régional d](2026-12-29_109-2026-CRRAR_436979.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 29/12/2026 16:00 | 59/2026/81700 | [Réparation et mise à niveau des locaux et services de la polyclinique CNSS SETTAT](2026-12-29_59-2026-81700_437364.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 29/12/2026 16:00 | 30/2026/DRANEF-SM/SAF | [Travaux d’entretien et aménagement de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Souss-Massa.](2026-12-29_30-2026-DRANEF-SM-SAF_437474.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 30/12/2026 09:00 | 110/2026 | [Aménagement du nouveau local de réanimation de la polyclinique cnss el jadida](2026-12-30_110-2026_436530.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (730)
+## Clôturés (731)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 14:00 | 12/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-27_12-2026_436887.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 27/12/2026 12:00 | 02/SM/2026 | [TRAVAUX D'AMENAGEMENT ET DE REMISE EN ETAT DES AGENCES DE LA REGION SOUS-MASSA: AGENCE REGIONALE SM- LOCALE AGADIR- AGEN](2026-12-27_02-SM-2026_432565.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 26/12/2026 17:00 | 261/2026 | [TRAVAUX DE PEINTURE DES LOCAUX DES ETABLISSEMENTS DE L'HOPITAL MOHAMED V SOINS DE SANTE PRIMAIRE ET LOGEMENTS DE FONCTIO](2026-12-26_261-2026_436513.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 26/12/2026 17:00 | 12/12/FNC/2026 | [Travaux d'isolation phonique et d'éclairage solaire au profit de la FEGG.](2026-12-26_12-12-FNC-2026_436502.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
@@ -209,4 +211,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | OFP/DRSM/CFPSA/BC11/2026 | [Travaux d’aménagement de la salle dédiée au Centre d’Orientation Professionnelle (COP) à ISTA ASSAKA relevant du Complex](2026-12-24_OFP-DRSM-CFPSA-BC11-2026_434639.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL AGADIR | AGADIR IDA OU TANANE |
 | 24/12/2026 14:00 | 32/2026 | [Travaux de peinture du L'hopital Ben m'sick relevant du district sanitaire Ben m’sick .](2026-12-24_32-2026_435009.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 24/12/2026 14:00 | 24/2026/INV/DRCA-CS | [Travaux d'aménagement et d'entretien de l’annexe du siège de la Direction Régionale du Conseil Agricole de Casablanca-Se](2026-12-24_24-2026-INV-DRCA-CS_434983.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | CASABLANCA |
-| 24/12/2026 14:00 | 31/2026 | [Réparation et remise en état des installations sanitaires de différents services de l'hôpital Ben M'Sick, relevant du Di](2026-12-24_31-2026_434962.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |

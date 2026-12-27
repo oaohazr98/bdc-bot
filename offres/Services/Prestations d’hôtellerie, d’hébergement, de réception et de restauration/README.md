@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (44)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 13:00 | 13/12/FNC/2026 | [Frais d’hébergement des invités pour le compte de la Faculté de Médecine et de pharmacie de Laayoune](2026-12-27_13-12-FNC-2026_436828.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 27/12/2026 13:00 | 62/2026/CRRAE | [Hébergement au profit du personnel de Centre Régional de la Recherche Agronomique d’Errachidia.](2026-12-27_62-2026-CRRAE_436757.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | MEKNES, RABAT, KENITRA, CASABLANCA, MARRAKECH, ZAGORA |
-| 27/12/2026 13:00 | 26-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2026-12-27_26-12-2026_436728.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 27/12/2026 16:20 | 27-12/2026 | [Achat de billets de train et de TGV](2026-12-27_27-12-2026_437077.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 27/12/2026 20:00 | 82/2026 | [Organisation D'une Cérémonie En L'honneur Des Retraités Relevant du District Sanitaire M'diq Fnideq](2026-12-27_82-2026_437241.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 28/12/2026 09:00 | 36/2026/BC/CARTTH | [Réception Hébergement et Restauration pour foire Chefchaouen2027](2026-12-28_36-2026-BC-CARTTH_436352.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | CHEFCHAOUEN |
@@ -51,10 +48,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (510)
+## Clôturés (513)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 13:00 | 13/12/FNC/2026 | [Frais d’hébergement des invités pour le compte de la Faculté de Médecine et de pharmacie de Laayoune](2026-12-27_13-12-FNC-2026_436828.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 27/12/2026 13:00 | 62/2026/CRRAE | [Hébergement au profit du personnel de Centre Régional de la Recherche Agronomique d’Errachidia.](2026-12-27_62-2026-CRRAE_436757.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | MEKNES, RABAT, KENITRA, CASABLANCA, MARRAKECH, ZAGORA |
+| 27/12/2026 13:00 | 26-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2026-12-27_26-12-2026_436728.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 27/12/2026 12:00 | 67/2026 | [Frais de réception dans le cadre de la Journée d’accueil des doctorants – 2ème édition à l'ENCG CASABLANCA](2026-12-27_67-2026_436534.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 27/12/2026 12:00 | 42/12/FOC/2026 | [OFFRE DE RECEPTION AU PROFIT DE LA FLASH](2026-12-27_42-12-FOC-2026_436686.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 26/12/2026 18:35 | BC-123/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-26_BC-123-2026_436494.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
@@ -152,6 +152,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 34/2026/BC/CTN | [restauration à l’occasion des fêtes nationales et réception des invités de la commune, année 2026 .](2026-12-23_34-2026-BC-CTN_434031.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 23/12/2026 14:00 | 70FC/2026 | [Prestation de restauration](2026-12-23_70FC-2026_434307.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 23/12/2026 14:00 | 69FC/2026 | [Prestation de restauration](2026-12-23_69FC-2026_434288.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 23/12/2026 14:00 | 08/BC/GCTBHSS/2026 | [Restauration et réception au profit du groupement des collectivités territorial Bni Hseen pour l’environnement de Sidi S](2026-12-23_08-BC-GCTBHSS-2026_434268.md) | Groupement de collectivités territoriales bni hessen pour l'environnement de sidi slimane | SIDI SLIMANE |
-| 23/12/2026 14:00 | 54/12/FNC/2026 | [Frais de réception (Pause-café) dans le cadre de l'organisation du colloque intitulé «الدراسات اللغوية والأدبية في المغر](2026-12-23_54-12-FNC-2026_434245.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 14:00 | 53/12/FNC/2026 | [Frais de restauration au profit des invités participants au colloque « الدراسات اللغوية والأدبية في المغرب تجارب مقارنة ](2026-12-23_53-12-FNC-2026_434238.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

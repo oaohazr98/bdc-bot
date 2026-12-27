@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 14:00 | 46/2026 | [Achat d’oxygène médical pour centre hospitalier provincial RHAMNA](2026-12-27_46-2026_436881.md) | Centre Hospitalier Provincial Rehamna | REHAMNA |
 | 28/12/2026 09:00 | 494/ENA/2026 | [Achat de Réactifs de Laboratoire pour l'ENA de Meknès (Projet OPTIMUS)](2026-12-28_494-ENA-2026_435006.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 28/12/2026 09:00 | 133/2026 | [Achat des produits pharmaceutiques](2026-12-28_133-2026_434760.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 28/12/2026 10:00 | 46-2026 | [achat de réactifs pour le dépistage du cancer du col de I 'utérus destines aux différents centres de santé relevant du D](2026-12-28_46-2026_436783.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
@@ -18,10 +17,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE RTEACTIS POUR LA DIVISION HOSPITALIER RELEVANT DU DISTICT SANITAIRE DE SETTAT](2026-12-28_19-2026_435116.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 29/12/2026 12:00 | 81/2026/SAPP/GSTTTA | [achat des tubes de prélèvement sanguin EDTA pour les services hospitaliers](2026-12-29_81-2026-SAPP-GSTTTA_437207.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (95)
+## Clôturés (96)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 14:00 | 46/2026 | [Achat d’oxygène médical pour centre hospitalier provincial RHAMNA](2026-12-27_46-2026_436881.md) | Centre Hospitalier Provincial Rehamna | REHAMNA |
 | 26/12/2026 19:00 | BC-274-ISSS-2026 | [Achat de réactifs de laboratoire dans le cadre du projet simulation en santé de l’Institut Supérieur des Sciences de la ](2026-12-26_BC-274-ISSS-2026_436427.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 26/12/2026 18:30 | 139/CHPZ/2026 | [ACHAT DE KITS DE CATHÉTERS D’HÉMODIALYSE À DOUBLE LUMIÈRE POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_139-CHPZ-2026_436558.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 16:00 | 53/2026 | [Achat de produits pharmaceutique au profit du centre de santé de la cité universitaire de Settat](2026-12-26_53-2026_436453.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |

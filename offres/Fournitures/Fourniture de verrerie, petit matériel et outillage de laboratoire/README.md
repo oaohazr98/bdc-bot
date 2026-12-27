@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -38,8 +38,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 114/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_114-FSR-2026_437121.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 101/FSR/2026 | [Achat d'outillages dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, R](2026-12-29_101-FSR-2026_437074.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 103/FSR/2026 | [Achat d'outillages dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_103-FSR-2026_437381.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 14:00 | 171/ESTS/2026 | [ACHAT DE VERRERIE POUR LABORATOIRE](2026-12-29_171-ESTS-2026_437478.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 14:45 | 90/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_90-FMPM-2026_436811.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 26JZN0076 | [achat de fourniture de laboratoire, paramédical et de verrerie.](2026-12-29_26JZN0076_436695.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 29/12/2026 15:00 | 031/2026 | [Achat de Réfrigérateur pour laboratoire](2026-12-29_031-2026_437489.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 
 ## Clôturés (147)
 

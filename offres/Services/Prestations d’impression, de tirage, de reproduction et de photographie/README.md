@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 13:30 | 126/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-27_126-2026_433114.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 27/12/2026 14:00 | 20/2026 | [Conception, Fourniture et Impression des agendas et d’autres produits et accessoires pour le compte de l’Agence Urbaine ](2026-12-27_20-2026_436533.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
-| 27/12/2026 14:00 | 57/12/FNC/2026 | [Prestations d’impression.](2026-12-27_57-12-FNC-2026_436904.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 16:00 | 85/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit de la Faculté des lettres et des sciences humai](2026-12-27_85-flb-2026_437051.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 27/12/2026 16:00 | consultation12/2026 | [Frais d'organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 28 /29 Décem](2026-12-27_consultation12-2026_436691.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 27/12/2026 16:10 | consultation13/2026 | [Frais d’organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 30 /31 Décem](2026-12-27_consultation13-2026_436720.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
@@ -55,13 +52,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 133/2026 | [Prestation de conception, impression et fourniture de tableaux informatifs et de sensibilisation pour les services médic](2026-12-29_133-2026_436761.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 12:00 | 238/2026 | [Prestation d'impression à l'occasion de manifestations culturelle et sportive de l'ENSA Safi](2026-12-29_238-2026_437463.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 29/12/2026 13:10 | 080/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-29_080-2026_437480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 29/12/2026 14:30 | 239/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-29_239-2026_437466.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (312)
+## Clôturés (315)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 14:00 | 20/2026 | [Conception, Fourniture et Impression des agendas et d’autres produits et accessoires pour le compte de l’Agence Urbaine ](2026-12-27_20-2026_436533.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
+| 27/12/2026 14:00 | 57/12/FNC/2026 | [Prestations d’impression.](2026-12-27_57-12-FNC-2026_436904.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 27/12/2026 13:30 | 126/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-27_126-2026_433114.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 18:35 | BC-124/2026 | [Impression d’attestations au profit de la Présidence de l'Université sultan moulay Slimane de Béni Mellal](2026-12-26_BC-124-2026_436499.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 26/12/2026 18:00 | 83/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit des laboratoires de la Faculté des lettres et d](2026-12-26_83-flb-2026_436480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 26/12/2026 17:00 | 138/2026/ENSAO | [Impression pour la cérémonie de remise des diplômes](2026-12-26_138-2026-ENSAO_436486.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
@@ -159,6 +161,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 22/12/2026 18:00 | 016/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté Sciences Humaines et Sociales de Safi.](2026-12-22_016-2026_433911.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
-| 22/12/2026 14:30 | 38/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-22_38-BC-2026_433897.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
-| 22/12/2026 12:00 | 39/ESTE/2026 | [Prestation d’impression](2026-12-22_39-ESTE-2026_433881.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 22/12/2026 12:00 | 34/ESTE/2026 | [Prestation d'impression](2026-12-22_34-ESTE-2026_433871.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |

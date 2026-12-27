@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 09:00 | BC60/2026/91100 | [Achat de petit matériel de cuisine pour la Direction Régionale CNSS Rabat-Salé.](2026-12-29_BC60-2026-91100_437075.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 29/12/2026 10:00 | 38CUAR2026 | [Achat de matériel de sport pour la Cité Universitaire Agdal](2026-12-29_38CUAR2026_437366.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 29/12/2026 12:00 | 56/2026/81700 | [ACHAT DE LINGE HOSPITALIER AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT](2026-12-29_56-2026-81700_437167.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 29/12/2026 14:00 | 240/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-29_240-2026_437471.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 14:30 | 87/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_87-2026-SAD-GSTTTA_436000.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 15:00 | 88/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-29_88-2026-SAD-GSTTTA_436627.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
