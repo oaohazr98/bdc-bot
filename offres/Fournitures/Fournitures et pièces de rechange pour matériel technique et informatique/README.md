@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 11:00 | 2-2026 | [Achat de fourniture informatique au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières](2026-12-27_2-2026_435259.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
-| 27/12/2026 12:00 | 186FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_186FCT-FSAC-2026_436795.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 27/12/2026 12:00 | 183FCT-FSAC/2026 | [Achat de fournitures informatiques pour Département de mathématiques et informatique (DM - FSAC)](2026-12-27_183FCT-FSAC-2026_436704.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 27/12/2026 15:00 | 91/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-27_91-2026-DRF_436977.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 27/12/2026 17:00 | 92/2026/2026 | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-27_92-2026-2026_437115.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 27/12/2026 17:30 | 40/ENSAH/2026 | [Achats de Toner pour imprimante au profit de L’Ecole Nationale des Sciences Appliquées d’Al Hoceima.](2026-12-27_40-ENSAH-2026_437172.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
@@ -43,10 +40,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 108/FSR/2026 | [Achat de fournitures informatiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_108-FSR-2026_437430.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | OFP/DOSI/540/2026 | [Acquisition des bandes de sauvegarde](2026-12-30_OFP-DOSI-540-2026_437101.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 
-## Clôturés (361)
+## Clôturés (364)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 186FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_186FCT-FSAC-2026_436795.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 27/12/2026 12:00 | 183FCT-FSAC/2026 | [Achat de fournitures informatiques pour Département de mathématiques et informatique (DM - FSAC)](2026-12-27_183FCT-FSAC-2026_436704.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 27/12/2026 11:00 | 2-2026 | [Achat de fourniture informatique au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières](2026-12-27_2-2026_435259.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 26/12/2026 22:00 | 178FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Matériaux Avancés et Thermiques (LPMAT-FSAC)](2026-12-26_178FCT-FSAC-2026_436600.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 20:00 | Consultation168-2026ENSAM | [Achat des disques durs internes au profit de l'ENSAM de Meknès](2026-12-26_Consultation168-2026ENSAM_436588.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 26/12/2026 17:00 | BC-125/2026 | [Achat de fournitures informatiques pour l'Université Sultan Moulay Slimane Béni Mellal](2026-12-26_BC-125-2026_436506.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
@@ -144,6 +144,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:00 | 18/BC/2026 | [Achat de fournitures pour le matériel informatique du Conseil Provincial d'Al-Hoceima](2026-12-21_18-BC-2026_432887.md) | Province de AL HOCEIMA | AL HOCEIMA |
 | 21/12/2026 12:00 | Consultation145-2026ENSAM | [Achat de fourniture informatique pour Laboratoires de Recherche au profit de L'ENSAM de Meknès](2026-12-21_Consultation145-2026ENSAM_432768.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 21/12/2026 12:00 | 45/2026 | [Achat de fournitures et pièces de rechanges pour matériel informatique](2026-12-21_45-2026_432999.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 21/12/2026 12:00 | HPPS/7/2026 | [ACHAT DE TONERS POUR IMPRIMANTES](2026-12-21_HPPS-7-2026_431938.md) | GST - HOPITAL DE PNEUMO PHTISIO SALE | MAROC, SALE |
-| 21/12/2026 12:00 | 49/2026 | [Achat de fournitures informatiques au profit de l’École Nationale Supérieure d’Arts et Métiers de Casablanca](2026-12-21_49-2026_433592.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
-| 21/12/2026 12:00 | 056/2026 | [Achat de fournitures informatiques au profit Master spécialisé de la faculté des lettres et des sciences humaines Ain Ch](2026-12-21_056-2026_433751.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |

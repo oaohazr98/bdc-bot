@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 10:00 | 17/2026 | [Achat de produits d’alimentation humaine destinés à la Fondation des Œuvres Sociales des Fonctionnaires de la Direction ](2026-12-27_17-2026_436062.md) | FONDATION DES OEUVRES SOCIALES DES FONCTIONNAIRES DE LA DIRECTION GENERALE DE LA PROTECTION CIVILE | RABAT |
 | 28/12/2026 10:00 | 04/PR/2026 | [Frais de réception.](2026-12-28_04-PR-2026_436408.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
 | 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 28/12/2026 10:00 | 22/2026/OFPPT/CMC-BMK | [Acquisition des matières d’œuvres (Poissons et fruits de mer) pour la formation des filières du secteur tourisme, hôtell](2026-12-28_22-2026-OFPPT-CMC-BMK_435896.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
@@ -27,10 +26,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 
-## Clôturés (108)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 10:00 | 17/2026 | [Achat de produits d’alimentation humaine destinés à la Fondation des Œuvres Sociales des Fonctionnaires de la Direction ](2026-12-27_17-2026_436062.md) | FONDATION DES OEUVRES SOCIALES DES FONCTIONNAIRES DE LA DIRECTION GENERALE DE LA PROTECTION CIVILE | RABAT |
 | 25/12/2026 17:00 | 94/ENSATE/2026 | [Achat de produits alimentaire au compte de l’ENSA de Tétouan.](2026-12-25_94-ENSATE-2026_435677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 25/12/2026 15:30 | 05-26-BF-MO-POISSON | [Achat de matières d’œuvre (produits alimentaires – poisson et fruits de mer) destinés à la CDC TOURISME relevant de la D](2026-12-25_05-26-BF-MO-POISSON_435379.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 25/12/2026 15:00 | Consultation165-2026ENSAM | [Achat de café, sucre et Eau minérale pour le compte de l’ENSAM -MEKNES](2026-12-25_Consultation165-2026ENSAM_435481.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
@@ -130,4 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | BC24/2026 | ❌ [Achat des produits d'alimentation pour le personnel du service eau de la DPETL de Figuig (Province de Figuig).](2026-12-11_BC24-2026_425972.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
 | 11/12/2026 15:00 | 128/FSJESO/2026 | [Achat de produits alimentaires au profit de la FSJESO.](2026-12-11_128-FSJESO-2026_425677.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 11/12/2026 14:30 | BC23/2026 | [Achat des produits d'alimentation pour le personnel de l'entretien et déneigement du réseau routier relevant de la DPETL](2026-12-11_BC23-2026_425870.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
-| 11/12/2026 12:40 | 6/2026 | [ACHAT DE PRODUIT ALIMENTAIRE AU PROFIT DE LA DIRECTION DU LIVRE DES BIBLIOTHEQUES ET DES ARCHIVES](2026-12-11_6-2026_425917.md) | DIRECTEUR DU LIVRE , DES BIBLIOTHEQUES ET DES ARCHIVES | MAROC, RABAT |

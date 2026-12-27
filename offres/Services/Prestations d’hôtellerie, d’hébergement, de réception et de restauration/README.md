@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (46)
+## ⏳ En cours (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 12:00 | 67/2026 | [Frais de réception dans le cadre de la Journée d’accueil des doctorants – 2ème édition à l'ENCG CASABLANCA](2026-12-27_67-2026_436534.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
-| 27/12/2026 12:00 | 42/12/FOC/2026 | [OFFRE DE RECEPTION AU PROFIT DE LA FLASH](2026-12-27_42-12-FOC-2026_436686.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 27/12/2026 13:00 | 13/12/FNC/2026 | [Frais d’hébergement des invités pour le compte de la Faculté de Médecine et de pharmacie de Laayoune](2026-12-27_13-12-FNC-2026_436828.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 27/12/2026 13:00 | 62/2026/CRRAE | [Hébergement au profit du personnel de Centre Régional de la Recherche Agronomique d’Errachidia.](2026-12-27_62-2026-CRRAE_436757.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | MEKNES, RABAT, KENITRA, CASABLANCA, MARRAKECH, ZAGORA |
 | 27/12/2026 13:00 | 26-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2026-12-27_26-12-2026_436728.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
@@ -53,10 +51,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (508)
+## Clôturés (510)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 67/2026 | [Frais de réception dans le cadre de la Journée d’accueil des doctorants – 2ème édition à l'ENCG CASABLANCA](2026-12-27_67-2026_436534.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
+| 27/12/2026 12:00 | 42/12/FOC/2026 | [OFFRE DE RECEPTION AU PROFIT DE LA FLASH](2026-12-27_42-12-FOC-2026_436686.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 26/12/2026 18:35 | BC-123/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-26_BC-123-2026_436494.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 26/12/2026 18:00 | 18/12/FNC/2026 | [Hébergement du personnel de l'ENCG Agadir à Rabat (réunion réseau des ENCGs)](2026-12-26_18-12-FNC-2026_436532.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 16:55 | BC64-2026 | [Pause café et service a l'occasion d'une visite de la commission provinciale a l'établissement](2026-12-26_BC64-2026_436509.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
@@ -155,5 +155,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 08/BC/GCTBHSS/2026 | [Restauration et réception au profit du groupement des collectivités territorial Bni Hseen pour l’environnement de Sidi S](2026-12-23_08-BC-GCTBHSS-2026_434268.md) | Groupement de collectivités territoriales bni hessen pour l'environnement de sidi slimane | SIDI SLIMANE |
 | 23/12/2026 14:00 | 54/12/FNC/2026 | [Frais de réception (Pause-café) dans le cadre de l'organisation du colloque intitulé «الدراسات اللغوية والأدبية في المغر](2026-12-23_54-12-FNC-2026_434245.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 14:00 | 53/12/FNC/2026 | [Frais de restauration au profit des invités participants au colloque « الدراسات اللغوية والأدبية في المغرب تجارب مقارنة ](2026-12-23_53-12-FNC-2026_434238.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 14:00 | 134/FSJESO/2026 | [Prestation de restauration (déjeuner) à l’occasion de la rencontre scientifique nationale intitulée « Dynamiques de l’ac](2026-12-23_134-FSJESO-2026_434227.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
-| 23/12/2026 13:15 | 061/2026 | [Prestations d’hôtellerie et d’hébergement au profit des des invités des colloque et séminaire scientifique des laboratoi](2026-12-23_061-2026_434239.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |

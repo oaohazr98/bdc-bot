@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (94)
+## ⏳ En cours (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 12:00 | 216/2026 | [Achat de mobilier de bureau au profit de l'ENSA Safi (IND)](2026-12-27_216-2026_434656.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 27/12/2026 12:00 | 025/FLLAS/2026 | [Achat de matériel et mobilier de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-27_025-FLLAS-2026_436698.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 27/12/2026 14:00 | 57/2026/CRRAM | [Achat de matériel et de mobilier de bureau](2026-12-27_57-2026-CRRAM_436333.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 | 27/12/2026 14:00 | 225/2026 | [Achat de mobilier de bureau pour l'ENSA Safi](2026-12-27_225-2026_436918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 16:20 | 71-ESEFB-2026 | [Acquisition et pose de mobilier de bureau au profit de l’école supérieure de l’éducation et de la formation de Berrechid](2026-12-27_71-ESEFB-2026_437072.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
@@ -101,10 +99,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:20 | 68/BC/2026 | [ACHAT DE MATÉRIEL DE BUREAUX (IMPRIMANTES LASER) AU PROFIT DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA RELEVANT DE L](2026-12-29_68-BC-2026_437161.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (703)
+## Clôturés (705)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 216/2026 | [Achat de mobilier de bureau au profit de l'ENSA Safi (IND)](2026-12-27_216-2026_434656.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 27/12/2026 12:00 | 025/FLLAS/2026 | [Achat de matériel et mobilier de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-27_025-FLLAS-2026_436698.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 26/12/2026 17:00 | 177FCT-FSAC/2026 | [Achat de mobilier de bureau pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatique,](2026-12-26_177FCT-FSAC-2026_436503.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 17:00 | 16/FLSHM/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-26_16-FLSHM-2026_436471.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 26/12/2026 16:30 | 78/BC/2026 | [ACHAT DE MATÉRIEL DE BUREAU AU PROFIT DU SIÈGE DE LA DIRECTION PROVINCIALE D’AGADIR IDAOUTANANE RELEVANT DE L’ACADÉMIE R](2026-12-26_78-BC-2026_436450.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
@@ -203,5 +203,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | 30/2026 | [Achat de boîtes à suggestions et à réclamations destinées à l’hôpital régional Moulay Youssef et aux centres de santé re](2026-12-24_30-2026_434856.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 24/12/2026 13:00 | 68/2026 | [Achat de matériel et de mobilier de bureau.](2026-12-24_68-2026_434846.md) | Commune rurale de MANSOURA | CHEFCHAOUEN |
 | 24/12/2026 12:00 | 23/2026 | [Acquisition de matériel de bureau pour la Direction Régionale Souss-Massa et les directions provinciales de l’Entraide N](2026-12-24_23-2026_433047.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | AGADIR IDA OU TANANE |
-| 24/12/2026 12:00 | 49/2026/OR/OZ/BC | [Achat de matériel et mobilier de bureau.](2026-12-24_49-2026-OR-OZ-BC_432980.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
-| 24/12/2026 12:00 | 43/2026 | [Achat de matériel de bureau au profit du centre de la formation continue de l’Académie Régionale d’Education et de Forma](2026-12-24_43-2026_434513.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |

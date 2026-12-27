@@ -6,7 +6,6 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 12:00 | 02/SM/2026 | [TRAVAUX D'AMENAGEMENT ET DE REMISE EN ETAT DES AGENCES DE LA REGION SOUS-MASSA: AGENCE REGIONALE SM- LOCALE AGADIR- AGEN](2026-12-27_02-SM-2026_432565.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 27/12/2026 14:00 | 12/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-27_12-2026_436887.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 27/12/2026 17:15 | 71/2026 | [Fourniture et pose d’une chambre froide pour le compte de la prison locale Ain sebaa 1](2026-12-27_71-2026_436957.md) | DIRECTEUR DU COMPLEXE PENITENCIER CASABLANCA (AIN SBAA) | CASABLANCA |
 | 28/12/2026 09:00 | 94/I2S/2026 | [Fourniture, pose et mise en service de deux rideaux pare ballons motorisés sur les murs de fond de la salle de sport de ](2026-12-28_94-I2S-2026_436489.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
@@ -95,6 +94,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 59/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-29_59-2026_436714.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 | 29/12/2026 12:00 | AVISN56/2026 | [Fourniture et pose d’isolation pour data center pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du](2026-12-29_AVISN56-2026_437319.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 29/12/2026 12:00 | 193FCT-FSAC/2026 | [Travaux d’aménagement des salles de Master à la FSAC-ADMINISTRATION-](2026-12-29_193FCT-FSAC-2026_437422.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 29/12/2026 12:30 | 23/DR-ERACHIDIA/2026 | [TRAVAUX D’AMENAGEMENT DU CEF TISSAGDELT RELEVANT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DRAA TAFILALET](2026-12-29_23-DR-ERACHIDIA-2026_437470.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 29/12/2026 13:00 | 131/2026/CHM6M | [Travaux de rénovation de la canalisation extérieur d’alimentation en eau potable, à l’arrière du bâtiment de la maternit](2026-12-29_131-2026-CHM6M_436690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
@@ -106,10 +106,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (729)
+## Clôturés (730)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 02/SM/2026 | [TRAVAUX D'AMENAGEMENT ET DE REMISE EN ETAT DES AGENCES DE LA REGION SOUS-MASSA: AGENCE REGIONALE SM- LOCALE AGADIR- AGEN](2026-12-27_02-SM-2026_432565.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 26/12/2026 17:00 | 261/2026 | [TRAVAUX DE PEINTURE DES LOCAUX DES ETABLISSEMENTS DE L'HOPITAL MOHAMED V SOINS DE SANTE PRIMAIRE ET LOGEMENTS DE FONCTIO](2026-12-26_261-2026_436513.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 26/12/2026 17:00 | 12/12/FNC/2026 | [Travaux d'isolation phonique et d'éclairage solaire au profit de la FEGG.](2026-12-26_12-12-FNC-2026_436502.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 26/12/2026 16:20 | 65/CHN/2026 | [Entretien courant de bâtiments administratifs.](2026-12-26_65-CHN-2026_436397.md) | Commune rurale de HJAR ENHAL | TANGER-ASSILAH |
@@ -209,4 +210,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 24/12/2026 14:00 | 32/2026 | [Travaux de peinture du L'hopital Ben m'sick relevant du district sanitaire Ben m’sick .](2026-12-24_32-2026_435009.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 24/12/2026 14:00 | 24/2026/INV/DRCA-CS | [Travaux d'aménagement et d'entretien de l’annexe du siège de la Direction Régionale du Conseil Agricole de Casablanca-Se](2026-12-24_24-2026-INV-DRCA-CS_434983.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | CASABLANCA |
 | 24/12/2026 14:00 | 31/2026 | [Réparation et remise en état des installations sanitaires de différents services de l'hôpital Ben M'Sick, relevant du Di](2026-12-24_31-2026_434962.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-| 24/12/2026 14:00 | 30/2026 | [Entretien et réparation des portes et fenêtres de différents services de l'hôpital Ben M'Sick, relevant du District sani](2026-12-24_30-2026_434953.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -54,6 +54,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 09:30 | 119/2026 | [Conception graphique et impression de Roll-up destinés à un service relevant de la Direction Régionale de l’ONSSA de Tan](2026-12-29_119-2026_436992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, LARACHE |
 | 29/12/2026 10:00 | 133/2026 | [Prestation de conception, impression et fourniture de tableaux informatifs et de sensibilisation pour les services médic](2026-12-29_133-2026_436761.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 29/12/2026 12:00 | 238/2026 | [Prestation d'impression à l'occasion de manifestations culturelle et sportive de l'ENSA Safi](2026-12-29_238-2026_437463.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 

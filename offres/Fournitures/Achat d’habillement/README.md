@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 12:00 | 160/2026 | [Acquisition d'habillement pour les enseignants de laboratoires](2026-12-27_160-2026_436773.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 28/12/2026 09:00 | 51/2026 | [Achat d'articles d'habillement, de linge et de tissus pour les différents services et formations sanitaires relevant de ](2026-12-28_51-2026_436620.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 28/12/2026 09:00 | consultation63/2026 | [ACHAT D'HABILLEMENT AU PROFIT DE LA PRESIDENCE.](2026-12-28_consultation63-2026_436745.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 28/12/2026 09:00 | consultation60/2026 | [Achat d'habillement de chantier au profit de l'Université Moulay Ismail.](2026-12-28_consultation60-2026_435721.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
@@ -22,10 +21,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 | 29/12/2026 12:00 | 57/2026/81700 | [ACHAT d’HABILLEMENT DE TRAVAL AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_57-2026-81700_437181.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 
-## Clôturés (131)
+## Clôturés (132)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 160/2026 | [Acquisition d'habillement pour les enseignants de laboratoires](2026-12-27_160-2026_436773.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 10:30 | 26/2026 | [ACHAT D’HABILLEMENT.](2026-12-26_26-2026_436014.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 25/12/2026 15:00 | 10/2026 | [Vêtements de travail au profit du Personnel de l’Agence Urbaine d’Errachidia-Midelt](2026-12-25_10-2026_435376.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
@@ -125,4 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:20 | 71/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_71-2026_428191.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 13/12/2026 12:00 | 62/BG/PSS/2026 | [Achat de gilets, de brassards et de casquettes d’identification destinés aux auxiliaires d’autorité de la Province de Si](2026-12-13_62-BG-PSS-2026_426986.md) | Province Sidi Slimane | SIDI SLIMANE |
 | 13/12/2026 12:00 | 85/ITSAIH/2026 | [Achat d’habillements pour les élèves de l’ITSA d’Izemmouren – Al Hoceima.](2026-12-13_85-ITSAIH-2026_427878.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |
-| 12/12/2026 17:15 | 48/ITSAOA/2026 | [ACHAT D'HABILLEMENT](2026-12-12_48-ITSAOA-2026_427629.md) | CHARGE DE GEST DES AFF ITA OUED AMLIL TAZA | TAZA |

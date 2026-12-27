@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 10:00 | 53/2026 | [Achat Manodétendeur pour bouteille d'oxygène adaptable au respirateur de réanimation 1er choix.](2026-12-27_53-2026_436619.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
-| 27/12/2026 12:00 | 27/DSHH/2026/GST-CS | [ACQUISITION DE MATERIEL MEDICOTECHNIQUE POUR LES ESSP RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-27_27-DSHH-2026-GST-CS_436564.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 28/12/2026 09:00 | BCDSR/24/2026 | [Achat d'équipement médico technique pour le CRRAO.](2026-12-28_BCDSR-24-2026_436735.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 28/12/2026 09:00 | BCDSR/29/2026 | [Achat d'équipement médico technique](2026-12-28_BCDSR-29-2026_437118.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
@@ -21,10 +19,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 15:00 | 60/2026/81700 | [Acquisition d’un réfrigérateur vitré pour pharmacie et laboratoire d’analyse médicale pour la polyclinique CNSS SETTAT.](2026-12-29_60-2026-81700_437374.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (97)
+## Clôturés (99)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 27/DSHH/2026/GST-CS | [ACQUISITION DE MATERIEL MEDICOTECHNIQUE POUR LES ESSP RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-27_27-DSHH-2026-GST-CS_436564.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 27/12/2026 10:00 | 53/2026 | [Achat Manodétendeur pour bouteille d'oxygène adaptable au respirateur de réanimation 1er choix.](2026-12-27_53-2026_436619.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 26/12/2026 18:40 | 140/CHPZ/2026 | [ACHAT DE PAPIER THERMIQUE POUR ÉLECTROCARDIOGRAPHE (ECG) POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_140-CHPZ-2026_436570.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 15:00 | 45/2026 | [Achat de matériel d’orthopédie traumatologie pour le district sanitaire Ain Chock](2026-12-26_45-2026_436364.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 26/12/2026 09:00 | 78/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-26_78-2026_435891.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |

@@ -1249907,5 +1249907,890 @@
   "pieces": [],
   "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-29_22-2026_437291.md",
   "ajoute_le": "27/12/2026 08:27"
+ },
+ "437472": {
+  "id": 437472,
+  "ref": "FSJESM/BF37/2026",
+  "objet": "Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement à temps aménagé de la Faculté des Sciences Juridiques, Économiques et Sociales de Mohammedia.",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA",
+  "lieu": "MOHAMMADIA",
+  "categorie": "Fournitures",
+  "nature": "Achat de mobilier, d’enseignement, de laboratoire et d’exposition",
+  "mise_en_ligne": "27/12/2026 12:20",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437472",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Article n° 1 : Table individuelle d’enseignement",
+    "specs": "Table individuelle d’enseignement à structure métallique avec casier de rangement Caractéristiques et spécifications techniques : Plateau de dimensions 70 × 50 cm, en panneau de particules mélaminé d’une épaisseur de 18 mm. Bordure périphérique en polyuréthane moulé par injection, avec porte-crayons intégré. Piètement métallique constitué de profilés tubulaires ovales de section 32 × 50 mm et d’une épaisseur de 1,5 mm. Support du plateau en tôle métallique de 2 mm d’épaisseur, découpée au laser. Casier de rangement sous le plateau, de dimensions 41,5 × 28,5 × 9 cm, réalisé par soudage par points et fixé par vissage. Traverse de renforcement sous le casier en profilé métallique ovale de section 32 × 50 mm et d’une épaisseur de 1,5 mm. Embases du piètement en tôle métallique de 2 mm d’épaisseur, découpée au laser. Deux crochets porte-cartables en fil d’acier de diamètre 5 mm, soudés au piètement. Assemblage des éléments métalliques par soudage à l’arc sous protection gazeuse, avec soudures continues, sans laitier ni porosité. Traitement chimique préalable des surfaces métalliques assurant une protection anticorrosion et une meilleure adhérence de la peinture. Revêtement des parties métalliques par peinture électrostatique à base de résine époxy-polyester, cuite au four à 200 °C, d’une épaisseur minimale de 30 microns. Dimensions : Longueur : 70 cm. Largeur : 50 cm. Hauteur : 76 cm.",
+    "Unité de mesure": "unite",
+    "Quantité": "54",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Fiche Technique de Produit obligatoire & -Le dépôt de la documentation technique est obligatoire dans un délai de 24h - Garantie minimale : 2 ans."
+   },
+   {
+    "num": "#2",
+    "designation": "Article n° 2 : Chaise d’enseignement",
+    "specs": "Chaise d’enseignement ergonomique à coque monobloc en polypropylène et structure métallique Caractéristiques et spécifications techniques : Assise et dossier constitués d’une coque monobloc en polypropylène à 100 %, de haute qualité. Coque fabriquée par procédé de moulage par soufflage. Assise de conception antidérapante. Dossier ergonomique épousant les courbures naturelles du dos. Jonction entre l’assise et le dossier offrant une résistance élevée aux sollicitations mécaniques. Piètement métallique constitué de tubes de diamètre 25 mm et d’une épaisseur de 2 mm. Nettoyage et traitement préalable des surfaces métalliques avant application de la peinture. Revêtement de la structure métallique par peinture électrostatique cuite au four à 200 °C. Pieds équipés d’embouts de protection en plastique. Dimensions : Largeur de la coque : 44 cm. Profondeur de la coque : 45 cm. Hauteur d’assise : 46 cm.",
+    "Unité de mesure": "unite",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Fiche Technique de Produit obligatoire & -Le dépôt de la documentation technique est obligatoire dans un délai de 24h -Garantie minimale : 2 ans."
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de mobilier, d’enseignement, de laboratoire et d’exposition/2026-12-29_FSJESM-BF37-2026_437472.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437470": {
+  "id": 437470,
+  "ref": "23/DR-ERACHIDIA/2026",
+  "objet": "TRAVAUX D’AMENAGEMENT DU CEF TISSAGDELT RELEVANT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DRAA TAFILALET",
+  "acheteur": "DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL",
+  "lieu": "ERRACHIDIA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "27/12/2026 12:15",
+  "date_limite": "29/12/2026 12:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437470",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "PEINTURE MAT ESSENCE SUR MURS INTERIEURS Y COMPRIS MOTIF DECORATIF (ASTRAL OU EQUIVALENT)",
+    "specs": "Le prix comprend grattage de la peinture existante et le traitement approprie des murs par enduit et application de deux couches de peinture suivant la couleur fournie par le maitre d'ouvrage y compris toutes sujétions nécessaires.",
+    "Unité de mesure": "M2",
+    "Quantité": "115",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "ENSEIGNE EN ALLUCOBAND Forme rectangulaire de dimension (2,00 à 2.45) x (1,00 a1.25) m",
+    "specs": "Fourniture et pose d'enseigne qui comporte : Caisson sur façade : Enseigne pliée sur les côtés constitués de 2 tôles de parement aluminium et d'un noyau plastique épaisseur 4 mm (Aluminium composite) couleur grise argentée satinée. Structure de fixation invisible - Découpe laser du logo sur vinyle longue durée, ler choix (texte et pictogrammes) Ecriture en lettres capitales format et polices selon dessin de maitre d'ouvrage y compris toutes sujétions nécessaires",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "F+P DE PLAQUE SIGNALETIQUE EN PLEXIGLAS (36 X 22 CM )",
+    "specs": "Plaque signalétique de dimension (0.36m x 0.22m), en PLEXIGLAS de 5mm, impression numérique, suivant détail et indications du maitre d'ouvrage, fixation sur mur via vice et cache vice inoxydable ou colle appropriée y compris toutes sujétions nécessaires.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "F+P DE VITRAGE DE 4 MM POUR FENETRES",
+    "specs": "Remplacement du vitrage existant par un vitrage neuf de 4 mm, fourniture et pose suivant modèle existant et indications du maître d'ouvrage y compris toutes sujétions nécessaires",
+    "Unité de mesure": "M2",
+    "Quantité": "1.57",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "F+P ET RACCORDEMENT D'HUBLOT ETANCHE",
+    "specs": "F+P et raccordement d'hublot étanche a monture en acier avec verrine, verre fort, presse etoupe, lampe économique lumière blanche ingelec de 75 w ou equivalent",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "F+P DE PORTE DE NICHE DE COMPTEUR D'EAU",
+    "specs": "Remplacement de la porte existante par une porte neuve en tôle galvanisée pour niche de compteur d'eau, fourniture et pose suivant modèle existant et indications du maître d'ouvrage y compris cadre, serrure et toutes sujétions nécessaires.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'Execution:Tissagdelt,communeELKHENG（Errachidia) Delai d'Execution:30Jours.",
+   "Dateet heurelimites dereceptiondes devisdesconcurrents:leMardi29 decembre2026a12h30.",
+   "Les plisdes concurrents sont deposesparvoieelectronique dansleportail desmarches publics accessiblea ladresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis BC 23.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437470/58259031"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-29_23-DR-ERACHIDIA-2026_437470.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437468": {
+  "id": 437468,
+  "ref": "31/FONC/DRCAFM/2025",
+  "objet": "Prestation d’entretien et de réparation du matériel de bureau « Climatiseurs » pour le compte de la Direction Régionale du Conseil Agricole de Fès Meknès",
+  "acheteur": "OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES",
+  "lieu": "FES, MEKNES, IFRANE, SEFROU, BOULEMANE, TAZA",
+  "categorie": "Services",
+  "nature": "Entretien et réparation de matériel technique, de mobilier et des installations techniques",
+  "mise_en_ligne": "27/12/2026 12:10",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437468",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "« Entretien et Réparation » complet (Unité intérieure et extérieure) du Climatiseur : • Nettoyage et désinfection des filtres et de l'évaporateur • Nettoyage du condenseur et vérification de l'écoulement des condensats • Contrôle des connexions électriques et des pressions du circuit frigorifique. • Recherche et réparation de fuite frigorifique : Mise sous pression d'azote, Recharge gaz, détection de fuite. • Main-d'œuvre et déplacement (technicien qualifié)",
+    "specs": "« Entretien et Réparation » complet (Unité intérieure et extérieure) du Climatiseur : • Nettoyage et désinfection des filtres et de l'évaporateur • Nettoyage du condenseur et vérification de l'écoulement des condensats • Contrôle des connexions électriques et des pressions du circuit frigorifique. • Recherche et réparation de fuite frigorifique : Mise sous pression d'azote, Recharge gaz, détection de fuite. • Main-d'œuvre et déplacement (technicien qualifié)",
+    "Unité de mesure": "Unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le prestataire doit fournir une attestation de garantie d’au minimum 3 mois pour les réparations effectuées à partir de la date de réception."
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 « Entretien et Réparation » complet (Unité intérieure et extérieure) du Climatiseur :",
+   "fournir une attestation de garantie d’au",
+   "date de réception.",
+   "Lieu d’exécution : REGION FES MEKNES (Province Meknès-Province IFRANE- Province FES- Province SEFROU- Province TAZA- Province BOULEMANE) • Garantie exigée :",
+   "Le prestataire doit fournir une attestation de garantie d’au minimum 3 mois pour les réparations effectuées à partir de la date de réception.",
+   "Agricole de Fès Meknès conformément aux lois et règlements en vigueur ;",
+   "caractéristiques exigées sont à titre impératives.",
+   "Délai d’exécution de la prestation : 45 jours à compter de la date prévue par l’ordre de service prescrivant le commencement de l’exécution de la prestation.",
+   "Date et heure limites de réception des devis des concurrents : 29/12/2026 à 14h.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse : www.marchespublics.gov.ma ."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat N°31-FONC-2026 Réparation Matériel de bureau.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437468/58258955"
+   }
+  ],
+  "fiche": "offres/Services/Entretien et réparation de matériel technique, de mobilier et des installations techniques/2026-12-29_31-FONC-DRCAFM-2025_437468.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437465": {
+  "id": 437465,
+  "ref": "30/FONC/DRCAFM/2025",
+  "objet": "Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agricole de Fès Meknès",
+  "acheteur": "OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES",
+  "lieu": "MEKNES",
+  "categorie": "Services",
+  "nature": "Entretien et maintenance des équipements informatique",
+  "mise_en_ligne": "27/12/2026 12:09",
+  "date_limite": "29/12/2026 14:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437465",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Prestation d’entretien et de réparation des ordinateurs de bureau de la Direction Régionale du Conseil Agricole de Fès Meknès : Remplacement des disques durs existants par des disques durs de type SSD de taille 480 Go minimum y compris réinstallation du système d’exploitation et de Microsoft Office professionnel",
+    "specs": "Prestation d’entretien et de réparation des ordinateurs de bureau de la Direction Régionale du Conseil Agricole de Fès Meknès : Remplacement des disques durs existants par des disques durs de type SSD de taille 480 Go minimum y compris réinstallation du système d’exploitation et de Microsoft Office professionnel",
+    "Unité de mesure": "Unité",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le prestataire doit fournir une attestation de garantie d’au minimum 3 mois pour les réparations effectuées à partir de la date de réception."
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 Prestation d’entretien et de réparation des ordinateurs de bureau de la Direction",
+   "fournir une attestation de garantie d’au",
+   "date de réception.",
+   "Lieu d’exécution : Meknès.",
+   "Garantie exigée :",
+   "Le prestataire doit fournir une attestation de garantie d’au minimum 3 mois pour les réparations effectuées à partir de la date de réception.",
+   "Meknès conformément aux lois et règlements en vigueur;",
+   "caractéristiques exigées sont à titre impératives.",
+   "installation et réinstallation des logiciels de Ordinateur",
+   "Après le remplacement des disques durs non fonctionnels et l’installation des disques durs SSD exigés sur les ordinateurs désignés ci-dessus, le prestataire procédera à l’installation et la configuration du système d’exploitation Windows et Microsoft Office professionnel sur l’ensemble des ordinateurs.",
+   "Délai d’exécution de la prestation : 30 jours à compter de la date prévue par l’ordre de service prescrivant le commencement de l’exécution de la prestation.",
+   "Date et heure limites de réception des devis des concurrents : 29/12/2026 à 14h.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse : www.marchespublics.gov.ma ."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat N°30-FONC-2026 Réparation matériel informatique 2.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437465/58258803"
+   }
+  ],
+  "fiche": "offres/Services/Entretien et maintenance des équipements informatique/2026-12-29_30-FONC-DRCAFM-2025_437465.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437464": {
+  "id": 437464,
+  "ref": "170/ESTS/2026",
+  "objet": "ACHAT DE MATIERES PREMIERES",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matières premières pour laboratoire et enseignement",
+  "mise_en_ligne": "27/12/2026 11:53",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437464",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "CAPTEUR DE DISTANCE ULTRASON HCSRO4",
+    "specs": "CAPTEUR DE DISTANCE ULTRASON HCSRO4 Technologie : Ultrasons. Fonction : Mesure de distance et détection d'obstacles sans contact. Alimentation : 5 V DC. Plage de mesure : Environ 2 cm à 400 cm. Précision : Jusqu'à environ 3 mm dans des conditions favorables. Fréquence ultrasonore : 40 kHz. Sortie : Signal numérique avec deux broches de commande : TRIG et ECHO. Interface : 4 broches (VCC, TRIG, ECHO, GND). Compatibilité : systèmes électroniques.",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "AFFICHEUR LCD 16*2 ALPHANUMERIQUE",
+    "specs": "AFFICHEUR LCD 16*2 ALPHANUMERIQUE Technologie : LCD (Liquid Crystal Display). Type : Afficheur alphanumérique. Format : 16 colonnes × 2 lignes. Nombre de caractères : 32 caractères. Alimentation : Généralement 5 V DC. Affichage : Lettres, chiffres et symboles. Rétroéclairage : LED (selon le modèle). Interface : Parallèle 4 bits ou 8 bits. Compatibilité : microcontrôleurs",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "CAPTEUR D'OBSTACLE INFRA ROUGE IR",
+    "specs": "CAPTEUR D'OBSTACLE INFRA ROUGE IR Technologie : Infrarouge (IR). Fonction : Détection d'obstacles sans contact. Alimentation : 3,3 V à 5 V DC Sortie : Signal numérique (HIGH/LOW). Distance de détection : Variable Réglage : Sensibilité et distance de détection réglables grâce à un potentiomètre",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Capteur numérique de température et d'humidité.",
+    "specs": "Capteur numérique de température et d'humidité. Fonction : Mesure de la température et de l'humidité relative. Alimentation : 3,3 V à 5 V DC. Plage de température : -40 °C à +80 °C. Précision de température : ±0,5 °C environ. Plage d'humidité : 0 à 100 % HR. Précision d'humidité : ±2 à 5 % HR Type de sortie : Signal numérique. Fréquence de mesure : une mesure toutes les 2 secondes. Compatibilité : microcontrôleurs",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matières premières pour laboratoire et enseignement/2026-12-29_170-ESTS-2026_437464.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437463": {
+  "id": 437463,
+  "ref": "238/2026",
+  "objet": "Prestation d'impression à l'occasion de manifestations culturelle et sportive de l'ENSA Safi",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "27/12/2026 11:42",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437463",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impression en couleur de roll-up au format 85 × 200 cm.",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Impression numérique sur bâche PVC, en quadrichromie, dimensions : 4 m × 1 m, avec finition par œillets métalliques de fixation sur le pourtour.",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "9",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Impression en couleur de badges personnalisés sur carton rigide, au format 10 × 7 cm",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-29_238-2026_437463.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437462": {
+  "id": 437462,
+  "ref": "47/2026/DRANEF-DT",
+  "objet": "Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Tafilalet.",
+  "acheteur": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET",
+  "lieu": "ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "27/12/2026 11:14",
+  "date_limite": "29/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437462",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "ORDINATEUR PORTABLE HP PROBOOK i7 / 13ème génération",
+    "specs": "01 – ORDINATEUR PORTABLE HP PROBOOK i7 / 13ème génération : - Écran : 14 pouces Full HD (1920 × 1080), antireflet, UWVA, 250 nits min., 45 % NTSC, non tactile, ouverture 177° ± 3°. - Processeur : Intel Core i7-1355U, 13ème génération, 10 cœurs (2 P + 8 E), 12 threads, Turbo jusqu’à 5,0 GHz, cache 12 Mo (QuickSpecs p. 4). - Mémoire vive : 16 Go DDR4-3200 MHz, obligatoirement en 2 × 8 Go Dual Channel, extensible à 32 Go max. Configuration 1 × 16 Go REFUSÉE (car Iris Xe retombe en UHD en Single Channel). - Stockage : 512 Go SSD PCIe NVMe M.2 2280. Disque SATA / HDD REFUSÉ. - Carte graphique : Intel Iris Xe Graphics intégrée (avec Dual Channel). Carte Intel UHD seule REFUSÉE. Carte discrète RTX 2050 non exigée. - Système : Windows 11 Professionnel 64 bits, licence OEM authentique, clé BIOS. - Sécurité : HP Wolf Security for Business, HP BIOSphere Gen6, HP Sure Start Gen7, HP Sure Sense, TPM 2.0, lecteur d’empreintes digitales obligatoire (option à configurer à la commande – réf. p. 11), Nano Kensington. - Châssis : MIL-STD 810H, poids à partir de 1,42 kg avec batterie 51 Wh, épaisseur 19,9 mm. - Connectivité : Wi-Fi 6E, Bluetooth 5.3, Ethernet Gigabit RJ-45. - Ports : 2 × USB Type-C 10 Gbit/s (DisplayPort 1.4 + Power Delivery), 2 × USB Type-A 5 Gbit/s, 1 × HDMI 2.1, 1 × RJ-45, 1 × prise combinée casque/micro. - Clavier : HP Premium AZERTY, résistant aux éclaboussures, rétroéclairage obligatoire (option à configurer à la commande – réf. p. 9). - Batterie : HP Long Life 3 cellules 51 Wh, charge rapide 50 % en 30 min, chargeur HP d’origine 65 W obligatoire (version 45 W REFUSÉE). - Webcam : HD 720p avec double micro intégré et obturateur physique de confidentialité obligatoire. - Accessoires : Chargeur d’origine 65 W + sacoche d’origine fournie (accessoire à commander séparément). - Garantie : 24 mois garantie constructeur avec HP Care Pack inclus, vérifiable par numéro de série + justificatif Care Pack séparé.",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "échantillon et caution"
+   },
+   {
+    "num": "#02",
+    "designation": "ORDINATEUR PORTABLE HP PROBOOK i5 / 11ème génération",
+    "specs": "– ORDINATEUR PORTABLE HP PROBOOK i5 / 11ème génération : - Écran : 14 pouces Full HD (1920 × 1080), antireflet, luminosité minimale de 250 nits, couverture colorimétrique 45 % NTSC. - Processeur : Intel Core i5 de 11ème génération, modèle i5-1135G7 ou i5-1145G7 vPro, 4 cœurs et 8 threads, fréquence Turbo jusqu’à 4,2 GHz (i5-1135G7) et 4,4 GHz (i5-1145G7), cache 8 Mo. - Mémoire vive (RAM) : 16 Go DDR4-3200 MHz, obligatoirement en configuration 2 × 8 Go Dual Channel, extensible jusqu’à 64 Go. Configuration 1 × 16 Go refusée. - Stockage : SSD 512 Go NVMe PCIe M.2. Disque SATA ou HDD refusé. - Carte graphique : Intel Iris Xe Graphics avec mémoire fonctionnant en Dual Channel. Carte Intel UHD seule refusée. - Système d’exploitation : Windows 11 Professionnel 64 bits, licence authentique, avec justificatif de licence et de droit de downgrade si applicable. - Sécurité : TPM 2.0, HP BIOSphere Gen5, HP Sure Start Gen6, HP Sure Sense, HP Client Security Manager, lecteur de carte à puce Smart Card obligatoire et lecteur d’empreintes digitales obligatoire, selon configuration constructeur. - Châssis : Conception professionnelle ayant passé 19 tests de résistance MIL-STD 810H. Poids à partir de 1,37 kg selon configuration, épaisseur maximale d’environ 19,9 mm. - Connectivité : Wi-Fi 6 (802.11ax), Bluetooth, Ethernet Gigabit RJ-45. - Ports : 1 × USB Type-C SuperSpeed 10 Gbit/s avec DisplayPort et Power Delivery (ou Thunderbolt 4 40 Gbit/s selon configuration), 3 × USB Type-A SuperSpeed 5 Gbit/s selon configuration, 1 × HDMI 1.4b, 1 × RJ-45 Gigabit Ethernet et 1 × prise combinée casque/microphone. - Clavier : Clavier HP AZERTY rétroéclairé, résistant aux éclaboussures, selon configuration constructeur. - Batterie : Batterie HP Long Life 45 Wh, charge rapide HP jusqu’à 50 % en 30 minutes, avec chargeur HP d’origine 65 W. - Webcam : Caméra HD 720p avec double microphone intégré et obturateur physique de confidentialité, selon configuration. - Accessoires : Chargeur HP d’origine 65 W et sacoche professionnelle fournis. - Garantie : 24 mois minimum de garantie constructeur avec HP Care Pack inclus, vérifiable par numéro de série et justificatif constructeur.",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution"
+   },
+   {
+    "num": "#03",
+    "designation": "STATION DE TRAVAIL HP Z2 TOWER G5 + ÉCRAN 23,8 POUCES :",
+    "specs": "03 – STATION DE TRAVAIL HP Z2 TOWER G5 + ÉCRAN 23,8 POUCES : - Marque et modèle : HP Z2 Tower G5 Workstation professionnel de gamme Workstation, station de travail en tour. - Processeur : Intel Xeon W-1250, W-1250P, W-1270, W-1270P, W-1290 ou W-1290P, compatibles avec la plateforme HP Z2 Tower G5. Processeur Intel Core de 10ème génération refusé pour cette configuration. - Mémoire vive (RAM) : 16 Go DDR4 ECC UDIMM, configuration 2 × 8 Go, fréquence des modules 3200 MHz, vitesse de fonctionnement selon processeur (jusqu’à 2933 MT/s). 4 emplacements DIMM, extensible jusqu’à 128 Go. Mémoire ECC obligatoire avec processeur Xeon. Mémoires ECC et non-ECC ne doivent pas être mélangées. - Stockage 1 : Disque dur HDD 1 To SATA 3,5 pouces, 7200 tr/min, interface 6 Gbit/s. - Stockage 2 : SSD 256 Go NVMe PCIe M.2 2280, de type HP Z Turbo Drive compatible. Disque système principal, avec Windows préinstallé sur SSD et non sur HDD. - Carte graphique : Carte graphique professionnelle dédiée, certifiée et compatible HP Z2 Tower G5, avec mémoire vidéo dédiée de 4 Go GDDR6 minimum. Modèle exact à préciser dans l’offre technique et à justifier par la documentation constructeur. NVIDIA Quadro / NVIDIA RTX professionnel. - Lecteur optique : Graveur DVD intégré. - Système d’exploitation : Windows 11 Professionnel pour Workstations 64 bits, licence authentique et activée, compatible avec la station de travail, avec pilotes constructeur disponibles. - Sécurité et gestion : TPM 2.0 intégré, BIOS sécurisé HP, outils de diagnostic et de gestion HP Workstation, HP Performance Advisor installé ou fourni. - Châssis : Boîtier professionnel HP Z2 Tower G5, accès intérieur sans outil pour les composants (sauf alimentation nécessitant un outil). Format tour, refroidissement actif. - Alimentation : Alimentation HP d’origine de 500 W (rendement 90 % min.) ou 700 W (rendement 92 % min.) selon la carte graphique installée. Deux connecteurs d’alimentation graphique PCIe 6+2 broches obligatoires. Certificat d’efficacité énergétique à fournir. - Connectivité : Ethernet Gigabit Intel I219LM, Wi-Fi 6 en option avec carte Intel AX201, Bluetooth selon carte réseau installée. - Ports et connectique : 2 × DisplayPort 1.4 en standard, 1 × HDMI 2.0b via module Flex I/O obligatoire, ports USB Type-A en façade et à l’arrière, 1 × USB-C 10 Gbit/s en façade selon option constructeur, port RJ-45 Gigabit, connectique audio et port série via option constructeur. - Écran inclus : Moniteur professionnel HP 23,8 pouces Full HD (1920 × 1080), dalle IPS, fréquence 60 Hz min., couverture colorimétrique 99 % sRGB min., connectiques HDMI et DisplayPort, câbles inclus, pied réglable en hauteur, inclinaison et pivot. - Clavier et souris : Clavier et souris filaires d’origine constructeur, clavier AZERTY français. - Garantie : 36 mois minimum de garantie constructeur, vérifiable par numéro de série et justificatif constructeur.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution et échantillon"
+   },
+   {
+    "num": "#4",
+    "designation": "– IMPRIMANTE MULTIFONCTION HP COLOR LASERJET PRO MFP 4303dw (5HH65A) :",
+    "specs": "04 – IMPRIMANTE MULTIFONCTION HP COLOR LASERJET PRO MFP 4303dw (5HH65A) : - Technologie : Imprimante multifonction laser couleur, assurant les fonctions d’impression, de copie et de numérisation. - Vitesse d’impression : Jusqu’à 33 pages par minute en noir et blanc et 33 pages par minute en couleur au format A4. - Résolution d’impression : Jusqu’à 600 × 600 dpi en noir et en couleur, avec technologie HP ImageREt 2400 et résolution optimisée jusqu’à 38 400 × 600 dpi en noir. - Impression recto verso : Automatique, intégrée. - Gestion du papier : Capacité standard totale de 300 feuilles (bac multifonction de 50 feuilles + bac d’alimentation de 250 feuilles). Bac de sortie de 150 feuilles. - Chargeur auto (ADF) : Capacité de 50 feuilles, numérisation simple face automatique. Numérisation recto verso automatique par ADF non disponible sur ce modèle. - Numérisation : Scanner à plat et chargeur automatique ADF, résolution optique jusqu’à 1200 × 1200 dpi, formats de sortie PDF, JPG et TIFF. - Copie : Copie monochrome et couleur, vitesse jusqu’à 33 copies par minute en A4, réduction et agrandissement de 25 % à 400 %. - Connectivité : Ethernet Gigabit 10/100/1000, Wi-Fi 802.11ac double bande, Wi-Fi Direct, USB 2.0 et connexion USB directe. - Impression mobile : Compatible HP Smart App, Apple AirPrint, Mopria et impression sans fil depuis les appareils mobiles compatibles. - Sécurité : HP Wolf Security, démarrage sécurisé et fonctions de protection et de gestion de sécurité HP intégrées. - Écran de commande : Écran tactile couleur de 4,3 pouces. - Consommables : Toners HP LaserJet authentiques série 230A ou 230X. - Accessoires : Câble d’alimentation d’origine, câble USB et quatre cartouches de toner de démarrage préinstallées d’origine HP. - Garantie : 24 mois minimum, avec HP Care Pack inclus ou extension de garantie constructeur équivalente, vérifiable par numéro de série et justificatif constructeur.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution"
+   },
+   {
+    "num": "#5",
+    "designation": "ONDULEUR SALICRU SPS 1500 ONE – 1500 VA / 900 W (Code 662AF000005 ou 662AG000013) :",
+    "specs": "05 – ONDULEUR SALICRU SPS 1500 ONE – 1500 VA / 900 W (Code 662AF000005 ou 662AG000013) : - Technologie : Line-interactive, format Tour. - Puissance nominale : 1 500 VA / 900 W. - Tension d’entrée/sortie : 220 / 230 / 240 V AC. - Plage tension d’entrée : 162 à 290 V AC. - Stabilisation automatique : AVR Buck / Boost. - Fréquence : 50 / 60 Hz avec détection automatique. - Précision (mode batterie) : ± 10 %. - Forme d’onde (batterie) : Pseudo-sinusoïdale. - Temps de transfert : 2 à 6 ms. - Prises de sortie : 4 prises Schuko (DIN 49440-1). - Batteries : Plomb-calcium, étanches et sans entretien, durée de vie 3 à 5 ans, remplaçables par l’utilisateur. Alarme de remplacement batterie obligatoire. - Autonomie : Jusqu’à 20 minutes, selon la charge connectée. - Temps de recharge : 4 à 6 heures pour atteindre 90 % de capacité. - Communication : Port USB HID et logiciel de supervision gratuit téléchargeable, compatible Windows, Linux, Unix et Mac. - Signalisation : Voyants LED et alarmes sonores pour fonctionnement sur batterie, batterie faible, surcharge et défaut. - Fonctions : Démarrage à froid sur batterie (Cold Start) et redémarrage automatique au retour de l’alimentation. - Niveau sonore : Inférieur à 40 dB à 1 mètre. - Dimensions et poids : 320 × 130 × 182 mm ; poids : environ 10,4 kg. - Environnement : Température : 0 à +40 °C ; humidité relative jusqu’à 90 % sans condensation ; altitude max. 2 400 m. - Conformité : EN IEC 62040-1, EN IEC 62040-2 et EN IEC 62040-3. Certifications ISO 9001, 14001 et 45001. - Protection : Thermique à réarmement ou fusible, contre les surcharges, courts-circuits et transitoires. - Garantie : 24 mois garantie constructeur, batterie incluse, justificatif Salicru à fournir.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution"
+   }
+  ],
+  "conditions": [
+   "Mémoire vive : 16 Go DDR4-3200 MHz, obligatoirement en 2 × 8 Go Dual Channel, extensible à 32 Go max. Configuration 1 × 16 Go REFUSÉE (car Iris Xe retombe en UHD en Single Channel).",
+   "UHD seule REFUSÉE. Carte discrète RTX 2050 non exigée.",
+   "Gen7, HP Sure Sense, TPM 2.0, lecteur d’empreintes digitales obligatoire (option à configurer à la commande – réf. p. 11), Nano Kensington.",
+   "obligatoire (option à configurer à la commande – réf. p. 9).",
+   "HP d’origine 65 W obligatoire (version 45 W REFUSÉE).",
+   "confidentialité obligatoire.",
+   "Accessoires : Chargeur d’origine 65 W + sacoche d’origine fournie (accessoire à commander séparément).",
+   "Garantie : 24 mois garantie constructeur avec HP Care Pack inclus, vérifiable par numéro de série + justificatif Care Pack séparé.",
+   "Mémoire vive (RAM) : 16 Go DDR4-3200 MHz, obligatoirement en configuration 2 × 8 Go Dual Channel, extensible jusqu’à 64 Go. Configuration 1 × 16 Go refusée.",
+   "Client Security Manager, lecteur de carte à puce Smart Card obligatoire et lecteur d’empreintes digitales obligatoire, selon configuration constructeur.",
+   "minutes, avec chargeur HP d’origine 65 W.",
+   "Accessoires : Chargeur HP d’origine 65 W et sacoche professionnelle fournis.",
+   "Garantie : 24 mois minimum de garantie constructeur avec HP Care Pack inclus, vérifiable par numéro de série et justificatif constructeur.",
+   "Marque et modèle : HP Z2 Tower G5 Workstation professionnel de gamme Workstation, station de travail en tour.",
+   "ECC obligatoire avec processeur Xeon. Mémoires ECC et non-ECC ne doivent pas être mélangées.",
+   "minimum. Modèle exact à préciser dans l’offre technique et à justifier par la documentation constructeur. NVIDIA Quadro / NVIDIA RTX professionnel.",
+   "Alimentation : Alimentation HP d’origine de 500 W (rendement 90 % min.) ou 700 W (rendement 92 % min.) selon la carte graphique installée. Deux connecteurs d’alimentation graphique PCIe 6+2 broches obligatoires. Certificat d’efficacité énergétique à fournir.",
+   "module Flex I/O obligatoire, ports USB Type-A en façade et à l’arrière, 1 × USB-C 10 Gbit/s en façade selon option constructeur, port RJ-45 Gigabit, connectique audio et port série via option constructeur.",
+   "Clavier et souris : Clavier et souris filaires d’origine constructeur, clavier AZERTY français.",
+   "Garantie : 36 mois minimum de garantie constructeur, vérifiable par numéro de série et justificatif constructeur.",
+   "Accessoires : Câble d’alimentation d’origine, câble USB et quatre cartouches de toner de démarrage préinstallées d’origine HP.",
+   "Garantie : 24 mois minimum, avec HP Care Pack inclus ou extension de garantie constructeur équivalente, vérifiable par numéro de série et justificatif constructeur.",
+   "remplaçables par l’utilisateur. Alarme de remplacement batterie obligatoire.",
+   "Conformité : EN IEC 62040-1, EN IEC 62040-2 et EN IEC 62040-3. Certifications ISO 9001, 14001 et 45001.",
+   "Garantie : 24 mois garantie constructeur, batterie incluse, justificatif Salicru à fournir."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "achat_de_materiel_informatique.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437462/58258401"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-29_47-2026-DRANEF-DT_437462.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437460": {
+  "id": 437460,
+  "ref": "237/2026",
+  "objet": "Organisation de manifestation culturelle et sportive au profit des clubs étudiants de l'ENSA Safi",
+  "acheteur": "ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Services",
+  "nature": "Organisation de manifestations culturelles, scientifiques et sportives",
+  "mise_en_ligne": "27/12/2026 11:19",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437460",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Conception et réalisation de mascottes personnalisées sous forme de figurines tridimensionnelles représentant les logos ou personnages propres aux différents clubs sportifs et culturels de l’Ecole. La prestation comprend la conception graphique et la modélisation 3D des figurines selon les caractéristiques communiquées par l'administration, leur fabrication sur mesure, les travaux de finition et de personnalisation.",
+    "specs": "Dimensions : 130 × 100 × 30 cm (largeur × hauteur × profondeur), avec une tolérance de ± 10 cm sur chaque dimension.",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Organisation de manifestations culturelles, scientifiques et sportives/2026-12-29_237-2026_437460.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437458": {
+  "id": 437458,
+  "ref": "50/2026/CUK1",
+  "objet": "Études techniques, suivi et réception provisoire et définitive des travaux d’aménagement à la Cité Universitaire Kénitra 1.",
+  "acheteur": "CITE UNIVERSITAIRE KENITRA",
+  "lieu": "MAROC, KENITRA",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "27/12/2026 10:25",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437458",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Etat des lieux technique",
+    "specs": "Réalisation d’un diagnostic complet détaillé présentant l’état de l’existant et identifiant les non-conformités et les malfaçons en termes de : • Le réseau d’assainissement • La conformité de l’étanchéité existante. • L’état de la structure • Le réseau d’eau potable et de protection incendie • L'installation électrique (courant fort et éclairage) • Le système d’éclairage intérieur • L’état des revêtements de sol/murales et des peintures. • L’état de la menuiserie bois et métallique • Les normes de sécurité, accessibilité …etc NB : Le rapport diagnostique doit comprendre un rapport photo détaillé des malfaçons constatés. L’élaboration d’un relevé de l’existant détaillé (sous forme de plans détaillés de chaque bâtiment comprenant les principes des installation plomberie, assainissement et électricité…) NB : Le dossier de la mission N°1 doivent être remis au maître d’ouvrage sous formats papier et numérique (DWG et PDF)",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir avis d'Achat"
+   },
+   {
+    "num": "#2",
+    "designation": "Etude technique d’aménagement",
+    "specs": "Élaboration d’une étude et d’un dossier technique détaillés sous forme de plans et détails ( AEP, Evacuation EU/EV/EP, CFA/CFO… ) et notes de calcul, pour : • Le renouvellement des réseaux d’assainissement, d’eau potable et d’électricité • Révision du branchement de chaque bâtiment aux réseaux divers • Etanchéité des terrasses et étanchéité légère • La mise à niveau du réseau d’alimentation en eau chaude • La mise à niveau de l’éclairage (y compris le passage en LED si applicable) • La réhabilitation ou le remplacement des revêtements de sol • La réfection ou remplacement des peintures intérieures et extérieures • La détection et la protection incendie • Menuiserie bois, aluminium et métallique • Établissement des descriptions de tous travaux d’aménagement à réaliser • Établissement des avants métrés et des quantitatifs • Etablissement d’un planning détaillé de l’exécution des travaux pour chaque corps d’état • Etablissement d’un dossier d’appel d’offres, incluant les normes et règles de référence, les clauses des descriptifs techniques, ainsi que le bordereau détail estimatif et le délai nécessaire pour exécuter les travaux. NB : Le dossier de la mission N°2 doivent être remis au maître d’ouvrage sous formats papier et numérique (DWG et PDF).",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir avis d'Achat"
+   },
+   {
+    "num": "#3",
+    "designation": "Assistance et suivi des travaux",
+    "specs": "• Suivi et vérification des travaux d’aménagement • Etablissement /validation des plans d’exécution selon la nécessité • Validation technique des matériaux et équipements • Contrôle de la conformité des travaux aux prescriptions du CPS et des plans d’exécution des ouvrages • Rédaction des rapports de suivi périodiques et de réception",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir avis d'Achat"
+   },
+   {
+    "num": "#4",
+    "designation": "Réception provisoire des travaux",
+    "specs": "• Assistance à la réception provisoire avec remise des rapports correspondants",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir avis d'Achat"
+   },
+   {
+    "num": "#5",
+    "designation": "Réception définitive des travaux",
+    "specs": "• Assistance à la réception définitive avec remise des rapports correspondants",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir avis d'Achat"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Études techniques, suivi et réception provisoire et définitive des travaux d’aménagement à la Cité Universitaire Kénitra 1.",
+   "L'installation électrique (courant fort et éclairage) • Le système d’éclairage intérieur",
+   "Les normes de sécurité, accessibilité …etc NB : Le rapport diagnostique doit comprendre un rapport photo détaillé des malfaçons constatés.",
+   "comprenant les principes des installation plomberie, assainissement et électricité…) NB : Le dossier de la mission N°1 doivent être remis au maître d’ouvrage sous formats papier et",
+   "Élaboration d’une étude et d’un dossier technique détaillés sous forme de plans et détails ( AEP, Evacuation EU/EV/EP, CFA/CFO… ) et notes de calcul, pour :",
+   "Etablissement d’un dossier d’appel d’offres, incluant les normes et règles de référence, les clauses des descriptifs techniques, ainsi que le bordereau détail estimatif et le délai",
+   "NB : Le dossier de la mission N°2 doivent être remis au maître d’ouvrage sous formats papier et numérique (DWG et PDF).",
+   "et de réception F 1 Voir",
+   "Assistance à la réception provisoire avec remise des rapports correspondants F 1",
+   "Assistance à la réception définitive avec remise des rapports correspondants F 1",
+   "Montant Total HT Montant de TVA ( Taux : 20%) Montant Total TTC Lieu de livraison : La Cité Universitaire Kénitra 1, Saknia, Kénitra .",
+   "Délai d’exécution de la prestation : Mission 1-2 : 20 jours après notification du bon de commande.",
+   "Mission 3-4-5 : délai d’exécution du projet.",
+   "Date et heure limites de réception des devis des concurrents : 29/12/2026 à 12H00.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des Marchés Publics accessible à l’adresse : www.marchespublics.gov.ma Termes de références :",
+   "Le BET devra présenter un dossier technique composé de :",
+   "Certificat d’agrément (en cours de validité) en domaines : D14, D15, D16, D17 et D21",
+   "Dans le cas où il ne dispose pas de l’agrément D21, il est tenu de joindre à son offre une convention de partenariat signée avec un BET titulaire de l’agrément D21 (la convention sera dédiée au présent projet) avec présentation de l’agrément D21 (la convention sera dédiée au présent projet).",
+   "Chaque membre de la liste devra être présent en bordereau de CNSS au moins 06mois avec historique de CNSS.",
+   "Chaque concurrent doit présenter, avant la date limite du dépôt des offres, un dossier technique (sous pli fermé) au bureau d’ordre de la Cité Universitaire Kénitra 1, sis Avenue Al Massira Al Khadra, Saknia – Kénitra, avant le 29/12/2026 à 12h00 composé de :",
+   "Copie légalisée du certificat d’agrément des domaines (D14, D15, D16 et D17) • Convention signée cacheté avec un bureau spécialisé en lutte contre incendie agréée en D21 et copie de son agrément D21",
+   "Les bordereaux de CNSS de 6mois des membres demandés ;",
+   "Chaque concurrent n’ayant pas présenté son dossier technique avant la date limite de réception des devis des concurrents sera automatiquement écarté.",
+   "Le dossier technique ne remplissant pas toutes les conditions sera écarté.",
+   "Le paiement sera calculé Proportionnellement à l'avancement des travaux, sur la base des décomptes provisoires ajusté au prorata du montant marché."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis_d'achat 50.2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437458/58258053"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2026-12-29_50-2026-CUK1_437458.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437457": {
+  "id": 437457,
+  "ref": "34/ENCGM/2026",
+  "objet": "Location d'un véhicule de type autocar, climatisé, en bon état, avec chauffeur professionnel, pour une durée d'une journée, destiné à assurer le déplacement aller-retour de 46 personnes de Marrakech à Mohammedia dans le cadre d'une visite pédagogique.",
+  "acheteur": "ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH",
+  "lieu": "MOHAMMADIA, MARRAKECH",
+  "categorie": "Services",
+  "nature": "Location de moyens de transport des personnes (voitures et autocars)",
+  "mise_en_ligne": "27/12/2026 10:21",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437457",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Location d'un véhicule de type autocar, climatisé, en bon état, avec chauffeur professionnel",
+    "specs": "- Date de location : vendredi 8 janvier 2027 ; - Capacité : 46 places assises pour les passagers au minimum ; - Aller : départ à 07h00 précises de l'ENCG Marrakech vers l'entrepôt national de Decathlon à Mohammedia ; - Arrivée prévue à Mohammedia avant 10h00 ; - Retour : départ de Mohammedia vers Marrakech à partir de 14h00 ; - Autocar climatisé et en bon état de fonctionnement ; - Chauffeur professionnel ; - Carburant et frais de péage inclus ; - Assurance des passagers ; - Disponibilité de l'autocar pendant toute la durée de la visite; - Respect du planning indiqué.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Location de moyens de transport des personnes (voitures et autocars)/2026-12-29_34-ENCGM-2026_437457.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437455": {
+  "id": 437455,
+  "ref": "35/2026/BC/CTN",
+  "objet": "Étude technique de construction de la piste Amgane à la commune de Tamda Noumercid sur une longueur de cinq (05)km.",
+  "acheteur": "Commune rurale de TAMDA NOUMERCID",
+  "lieu": "AZILAL",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "27/12/2026 09:29",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437455",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Étude technique de construction de la piste Amgane à la commune de Tamda Noumercid sur une longueur de 05 km",
+    "specs": "consistance de l’étude - Levé topographiques. - Études géotechnique. - Rapport de présentation. - Traces en plan - Profils en long - Profils en travers types - Profils en travers - Calage des ouvrages. - Plans types. - Estimations des travaux. - Détails techniques. - Avants métrés. - Dossier de consultation ( cps, bordereau des prix ….) Nombre d’exemplaires Le Dossier pour approbation : 02 exemplaires cachetés et signés - Dossier définitive : 6 exemplaires avec Fichiers numériques frais d’étude géotechnique et topographique : les frais des études géotechnique et topographiques sont à la charge du BET et doivent être confiées à un laboratoire et un IGT agrées .",
+    "Unité de mesure": "ENS",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Une copie légalisé du certificat d’agrément ( D4 ) doit être déposé via e-mail: communetamdanoumercid@gmail.com avant la date limite de réception des devis des concurrent"
+   }
+  ],
+  "conditions": [
+   "conditions exig6es: le concurrent doit disposer d'un agr6ment domaine quatre( D4 ) :Routes , autoroutes, tfanSpOrt i (l'agrdment doit etre dAposd auant la date limite de r€ception des deuis des conqtnent uia e-mail :",
+   "Lieu d'ex6cution : sidge de la commune de Tamda Noumercid",
+   "Date et heure limites de r6ception des devis des concurrents:'.'.'.....'....",
+   "les plis des concurrents sont d6pos6s par voie 6lectronique dans le portail des march6s publics accessible i /1/o d6signation .t_",
+   "garanties exigdes 1 titude technique de construction de la",
+   "Estimations des travaux.",
+   "Dossier de consultation ( cPs, bordereau des prix ....) Nombre d'exemplaires Le Dossier pour approbation : 02",
+   "Dossier definitive : 6 exemPlaires avec Fichiers num6riques frais d'6tude q6otechnioue et topographique :",
+   "certificat d'agrdment doit etre ddposd uia e-mail:"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AA n° 35-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437455/58257836"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2026-12-29_35-2026-BC-CTN_437455.md",
+  "ajoute_le": "27/12/2026 12:24"
+ },
+ "437443": {
+  "id": 437443,
+  "ref": "46/2026/DRANEF-DT",
+  "objet": "Achat de matériel informatiques au proﬁt de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Drâa-Taﬁlalet",
+  "acheteur": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET",
+  "lieu": "ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "27/12/2026 08:34",
+  "date_limite": "29/12/2026 12:00",
+  "annule": true,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437443",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "01 – ORDINATEUR PORTABLE HP PROBOOK i7 / 13ème : - Écran : 14 pouces Full HD (1920 x 1080), anti- reﬂet, UWVA, 250 nits min, 45% NTSC, non tactile, ouverture 177° +/- 3°. - Processeur : Intel Core i7-1355U, 13ème génération, 10 coeurs (2 P + 8 E), 12 threads, Turbo jusqu'à 5.0 GHz, cache 12 Mo. (QuickSpecs p.4) - Mémoire vive : 16 Go DDR4-3200 MHz, obligatoirement en 2 x 8 Go Dual Channel, extensible à 32 Go max. Conﬁguration 1 x 16 Go REFUSÉE (car Iris Xe retombe en UHD en Single Channel). - Stockage : 512 Go SSD PCIe NVMe M.2 2280. Disque SATA / HDD REFUSÉ. - Carte graphique : Intel Iris Xe Graphics intégrée (avec Dual Channel). Carte Intel UHD seule REFUSÉE. Carte discrète RTX 2050 non exigée. - Système : Windows 11 Professionnel 64 bits, licence OEM authentique, clé BIOS. - Sécurité : HP Wolf Security for Business, HP BIOSphere Gen6, HP Sure Start Gen7, HP Sure Sense, TPM 2.0, lecteur d'empreintes digitales obligatoire (option à conﬁgurer à la commande - réf. p.11), Nano Kensington. - Châssis : MIL-STD 810H, poids à partir de 1,42 Kg avec batterie 51 Wh, épaisseur 19,9 mm. - Connectivité : Wi-Fi 6E, Bluetooth 5.3, Ethernet Gigabit RJ-45. - Ports : 2 x USB Type-C 10 Gbps (DisplayPort 1.4 + Power Delivery), 2 x USB Type-A 5 Gbps, 1 x U 10 HDMI 2.1, 1 x RJ-45, 1 x combo casque/micro. - Clavier : HP Premium AZERTY, résistant aux éclaboussures, rétroéclairage obligatoire (option à conﬁgurer à la commande - réf. p.9). - Batterie : HP Long Life 3 cellules 51 Wh, charge rapide 50% en 30 min, chargeur HP d'origine 65W obligatoire (version 45W REFUSÉE). - Webcam : HD 720p avec double micro intégré et obturateur physique de conﬁdentialité obligatoire. - Accessoires : Chargeur d'origine 65W + sacoche d'origine fournie (accessoire à commander séparément). - Garantie : 24 MOIS garantie constructeur avec HP Care Pack inclus, vériﬁable par n° de série + justiﬁcatif Care Pack séparé.",
+    "specs": "01 – ORDINATEUR PORTABLE HP PROBOOK i7 / 13ème : - Écran : 14 pouces Full HD (1920 x 1080), anti- reﬂet, UWVA, 250 nits min, 45% NTSC, non tactile, ouverture 177° +/- 3°. - Processeur : Intel Core i7-1355U, 13ème génération, 10 coeurs (2 P + 8 E), 12 threads, Turbo jusqu'à 5.0 GHz, cache 12 Mo. (QuickSpecs p.4) - Mémoire vive : 16 Go DDR4-3200 MHz, obligatoirement en 2 x 8 Go Dual Channel, extensible à 32 Go max. Conﬁguration 1 x 16 Go REFUSÉE (car Iris Xe retombe en UHD en Single Channel). - Stockage : 512 Go SSD PCIe NVMe M.2 2280. Disque SATA / HDD REFUSÉ. - Carte graphique : Intel Iris Xe Graphics intégrée (avec Dual Channel). Carte Intel UHD seule REFUSÉE. Carte discrète RTX 2050 non exigée. - Système : Windows 11 Professionnel 64 bits, licence OEM authentique, clé BIOS. - Sécurité : HP Wolf Security for Business, HP BIOSphere Gen6, HP Sure Start Gen7, HP Sure Sense, TPM 2.0, lecteur d'empreintes digitales obligatoire (option à conﬁgurer à la commande - réf. p.11), Nano Kensington. - Châssis : MIL-STD 810H, poids à partir de 1,42 Kg avec batterie 51 Wh, épaisseur 19,9 mm. - Connectivité : Wi-Fi 6E, Bluetooth 5.3, Ethernet Gigabit RJ-45. - Ports : 2 x USB Type-C 10 Gbps (DisplayPort 1.4 + Power Delivery), 2 x USB Type-A 5 Gbps, 1 x U 10 HDMI 2.1, 1 x RJ-45, 1 x combo casque/micro. - Clavier : HP Premium AZERTY, résistant aux éclaboussures, rétroéclairage obligatoire (option à conﬁgurer à la commande - réf. p.9). - Batterie : HP Long Life 3 cellules 51 Wh, charge rapide 50% en 30 min, chargeur HP d'origine 65W obligatoire (version 45W REFUSÉE). - Webcam : HD 720p avec double micro intégré et obturateur physique de conﬁdentialité obligatoire. - Accessoires : Chargeur d'origine 65W + sacoche d'origine fournie (accessoire à commander séparément). - Garantie : 24 MOIS garantie constructeur avec HP Care Pack inclus, vériﬁable par n° de série + justiﬁcatif Care Pack séparé.",
+    "Unité de mesure": "u",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution de 8000 dh et échantillon"
+   },
+   {
+    "num": "#2",
+    "designation": "02 – ORDINATEUR PORTABLE HP PROBOOK i5 / 11ème : - Écran : 14 pouces Full HD (1920 × 1080), antireﬂet, luminosité minimale de 250 nits, couverture colorimétrique 45 % NTSC. - Processeur : Intel Core i5 de 11ème génération, modèle i5-1135G7 ou i5-1145G7 vPro, 4 cœurs et 8 threads, fréquence Turbo jusqu'à 4,2 GHz pour le i5-1135G7 et 4,4 GHz pour le i5-1145G7, cache 8 Mo. - Mémoire vive (RAM) : 16 Go DDR4-3200 MHz, obligatoirement en conﬁguration 2 × 8 Go Dual Channel, extensible jusqu'à 64 Go. Conﬁguration 1 × 16 Go refusée. - Stockage : SSD 512 Go NVMe PCIe M.2. Disque SATA ou HDD refusé. - Carte graphique : Intel Iris Xe Graphics avec mémoire fonctionnant en Dual Channel. Carte Intel UHD seule refusée. - Système d'exploitation : Windows 11 Professionnel 64 bits, licence authentique, avec justiﬁcatif de licence et de droit de downgrade si applicable. - Sécurité : TPM 2.0, HP BIOSphere Gen5, HP Sure Start Gen6, HP Sure Sense, HP Client Security Manager, lecteur de carte à puce Smart Card obligatoire et lecteur d'empreintes digitales obligatoire, selon conﬁguration constructeur. - Châssis : Conception professionnelle ayant passé 19 tests de résistance MIL-STD 810H. Poids à partir de 1,37 kg selon conﬁguration, épaisseur maximale d'environ 19,9 mm. U 15 - Connectivité : Wi-Fi 6 (802.11ax) et Bluetooth, Ethernet Gigabit RJ-45. - Ports : 1 × USB Type-C SuperSpeed 10 Gbit/s avec DisplayPort et Power Delivery, ou Thunderbolt 4 40 Gbit/s selon conﬁguration, 3 × USB Type-A SuperSpeed 5 Gbit/s selon conﬁguration, 1 × HDMI 1.4b, 1 × RJ-45 Gigabit Ethernet et 1 × prise combinée casque/microphone. - Clavier : Clavier HP AZERTY rétroéclairé, résistant aux éclaboussures, selon conﬁguration constructeur. - Batterie : Batterie HP Long Life 45 Wh, charge rapide HP jusqu'à 50 % en 30 minutes, avec chargeur HP d'origine 65 W. - Webcam : Caméra HD 720p avec double microphone intégré et obturateur physique de conﬁdentialité, selon conﬁguration. - Accessoires : Chargeur HP d'origine 65 W et sacoche professionnelle fournis. - Garantie : 24 mois minimum de garantie constructeur avec HP Care Pack inclus, vériﬁable par numéro de série et justiﬁcatif constructeur.",
+    "specs": "02 – ORDINATEUR PORTABLE HP PROBOOK i5 / 11ème : - Écran : 14 pouces Full HD (1920 × 1080), antireﬂet, luminosité minimale de 250 nits, couverture colorimétrique 45 % NTSC. - Processeur : Intel Core i5 de 11ème génération, modèle i5-1135G7 ou i5-1145G7 vPro, 4 cœurs et 8 threads, fréquence Turbo jusqu'à 4,2 GHz pour le i5-1135G7 et 4,4 GHz pour le i5-1145G7, cache 8 Mo. - Mémoire vive (RAM) : 16 Go DDR4-3200 MHz, obligatoirement en conﬁguration 2 × 8 Go Dual Channel, extensible jusqu'à 64 Go. Conﬁguration 1 × 16 Go refusée. - Stockage : SSD 512 Go NVMe PCIe M.2. Disque SATA ou HDD refusé. - Carte graphique : Intel Iris Xe Graphics avec mémoire fonctionnant en Dual Channel. Carte Intel UHD seule refusée. - Système d'exploitation : Windows 11 Professionnel 64 bits, licence authentique, avec justiﬁcatif de licence et de droit de downgrade si applicable. - Sécurité : TPM 2.0, HP BIOSphere Gen5, HP Sure Start Gen6, HP Sure Sense, HP Client Security Manager, lecteur de carte à puce Smart Card obligatoire et lecteur d'empreintes digitales obligatoire, selon conﬁguration constructeur. - Châssis : Conception professionnelle ayant passé 19 tests de résistance MIL-STD 810H. Poids à partir de 1,37 kg selon conﬁguration, épaisseur maximale d'environ 19,9 mm. U 15 - Connectivité : Wi-Fi 6 (802.11ax) et Bluetooth, Ethernet Gigabit RJ-45. - Ports : 1 × USB Type-C SuperSpeed 10 Gbit/s avec DisplayPort et Power Delivery, ou Thunderbolt 4 40 Gbit/s selon conﬁguration, 3 × USB Type-A SuperSpeed 5 Gbit/s selon conﬁguration, 1 × HDMI 1.4b, 1 × RJ-45 Gigabit Ethernet et 1 × prise combinée casque/microphone. - Clavier : Clavier HP AZERTY rétroéclairé, résistant aux éclaboussures, selon conﬁguration constructeur. - Batterie : Batterie HP Long Life 45 Wh, charge rapide HP jusqu'à 50 % en 30 minutes, avec chargeur HP d'origine 65 W. - Webcam : Caméra HD 720p avec double microphone intégré et obturateur physique de conﬁdentialité, selon conﬁguration. - Accessoires : Chargeur HP d'origine 65 W et sacoche professionnelle fournis. - Garantie : 24 mois minimum de garantie constructeur avec HP Care Pack inclus, vériﬁable par numéro de série et justiﬁcatif constructeur.",
+    "Unité de mesure": "u",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution de 8000 dh"
+   },
+   {
+    "num": "#3",
+    "designation": "03 – STATION DE TRAVAIL HP Z2 TOWER G5 + ÉCRAN 23,8 POUCES : - Marque et modèle : HP Z2 Tower G5 Workstation professionnel de gamme Workstation, station de travail en tour. - Processeur : Intel Xeon W-1250, W-1250P, W- 1270, W-1270P, W-1290 ou W-1290P, compatibles avec la plateforme HP Z2 Tower G5. Processeur Intel Core de 10ème génération refusé pour cette conﬁguration. - Mémoire vive (RAM) : 16 Go DDR4 ECC UDIMM, conﬁguration 2 × 8 Go, fréquence des modules 3200 MHz, vitesse de fonctionnement selon processeur (jusqu'à 2933 MT/s). 4 emplacements DIMM, extensible jusqu'à 128 Go. Mémoire ECC obligatoire avec processeur Xeon. Mémoire ECC et non-ECC ne doivent pas être mélangées. - Stockage 1 : Disque dur HDD 1 To SATA 3,5 pouces, 7200 tr/min, interface 6 Gb/s. - Stockage 2 : SSD 256 Go NVMe PCIe M.2 2280, de type HP Z Turbo Drive compatible. Disque système principal, avec Windows préinstallé sur SSD et non sur HDD. U 01 - Carte graphique : Carte graphique professionnelle dédiée, certiﬁée et compatible HP Z2 Tower G5, avec mémoire vidéo dédiée de 4 Go GDDR6 minimum. Modèle exact à préciser dans l'oﬀre technique et à justiﬁer par la documentation constructeur. NVIDIA Quadro / NVIDIA RTX professionnel. - Graveur DVD intégré. - Système d'exploitation : Windows 11 Professionnel pour Workstations 64 bits, licence authentique et activée, compatible avec la station de travail, avec pilotes constructeur disponibles. - Sécurité et gestion : TPM 2.0 intégré, BIOS sécurisé HP, outils de diagnostic et de gestion HP Workstation, HP Performance Advisor installé ou fourni. - Châssis : Boîtier professionnel HP Z2 Tower G5, accès intérieur sans outil pour les composants, sauf alimentation nécessitant un outil. Format tour, refroidissement actif. - Alimentation : Alimentation HP d'origine de 500 W avec rendement de 90 % minimum ou 700 W avec rendement de 92 % minimum, selon la carte graphique installée. Deux connecteurs d'alimentation graphique PCIe 6+2 pins obligatoires. Certiﬁcat d'eﬃcacité énergétique à fournir. - Connectivité : Ethernet Gigabit Intel I219LM, Wi-Fi 6 en option avec carte Intel AX201, Bluetooth selon carte réseau installée. - Ports et connectique : 2 × DisplayPort 1.4 en standard, 1 × HDMI 2.0b via module Flex I/O obligatoire, ports USB Type-A en façade et à l'arrière, 1 × USB-C 10 Gbit/s en façade selon option constructeur, port RJ-45 Gigabit, connectique audio et port série via option constructeur. - Écran inclus : Moniteur professionnel HP 23,8 pouces Full HD (1920 × 1080), dalle IPS, fréquence 60 Hz minimum, couverture colorimétrique 99 % sRGB minimum, connectiques HDMI et DisplayPort, câbles inclus, pied réglable en hauteur, inclinaison et pivot. - Clavier et souris : Clavier et souris ﬁlaires d'origine constructeur, clavier AZERTY français. - Garantie : 36 mois minimum de garantie constructeur, vériﬁable par numéro de série et justiﬁcatif constructeur.",
+    "specs": "03 – STATION DE TRAVAIL HP Z2 TOWER G5 + ÉCRAN 23,8 POUCES : - Marque et modèle : HP Z2 Tower G5 Workstation professionnel de gamme Workstation, station de travail en tour. - Processeur : Intel Xeon W-1250, W-1250P, W- 1270, W-1270P, W-1290 ou W-1290P, compatibles avec la plateforme HP Z2 Tower G5. Processeur Intel Core de 10ème génération refusé pour cette conﬁguration. - Mémoire vive (RAM) : 16 Go DDR4 ECC UDIMM, conﬁguration 2 × 8 Go, fréquence des modules 3200 MHz, vitesse de fonctionnement selon processeur (jusqu'à 2933 MT/s). 4 emplacements DIMM, extensible jusqu'à 128 Go. Mémoire ECC obligatoire avec processeur Xeon. Mémoire ECC et non-ECC ne doivent pas être mélangées. - Stockage 1 : Disque dur HDD 1 To SATA 3,5 pouces, 7200 tr/min, interface 6 Gb/s. - Stockage 2 : SSD 256 Go NVMe PCIe M.2 2280, de type HP Z Turbo Drive compatible. Disque système principal, avec Windows préinstallé sur SSD et non sur HDD. U 01 - Carte graphique : Carte graphique professionnelle dédiée, certiﬁée et compatible HP Z2 Tower G5, avec mémoire vidéo dédiée de 4 Go GDDR6 minimum. Modèle exact à préciser dans l'oﬀre technique et à justiﬁer par la documentation constructeur. NVIDIA Quadro / NVIDIA RTX professionnel. - Graveur DVD intégré. - Système d'exploitation : Windows 11 Professionnel pour Workstations 64 bits, licence authentique et activée, compatible avec la station de travail, avec pilotes constructeur disponibles. - Sécurité et gestion : TPM 2.0 intégré, BIOS sécurisé HP, outils de diagnostic et de gestion HP Workstation, HP Performance Advisor installé ou fourni. - Châssis : Boîtier professionnel HP Z2 Tower G5, accès intérieur sans outil pour les composants, sauf alimentation nécessitant un outil. Format tour, refroidissement actif. - Alimentation : Alimentation HP d'origine de 500 W avec rendement de 90 % minimum ou 700 W avec rendement de 92 % minimum, selon la carte graphique installée. Deux connecteurs d'alimentation graphique PCIe 6+2 pins obligatoires. Certiﬁcat d'eﬃcacité énergétique à fournir. - Connectivité : Ethernet Gigabit Intel I219LM, Wi-Fi 6 en option avec carte Intel AX201, Bluetooth selon carte réseau installée. - Ports et connectique : 2 × DisplayPort 1.4 en standard, 1 × HDMI 2.0b via module Flex I/O obligatoire, ports USB Type-A en façade et à l'arrière, 1 × USB-C 10 Gbit/s en façade selon option constructeur, port RJ-45 Gigabit, connectique audio et port série via option constructeur. - Écran inclus : Moniteur professionnel HP 23,8 pouces Full HD (1920 × 1080), dalle IPS, fréquence 60 Hz minimum, couverture colorimétrique 99 % sRGB minimum, connectiques HDMI et DisplayPort, câbles inclus, pied réglable en hauteur, inclinaison et pivot. - Clavier et souris : Clavier et souris ﬁlaires d'origine constructeur, clavier AZERTY français. - Garantie : 36 mois minimum de garantie constructeur, vériﬁable par numéro de série et justiﬁcatif constructeur.",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution de 8000 dh et échantillon"
+   },
+   {
+    "num": "#4",
+    "designation": "04 04 – IMPRIMANTE MULTIFONCTION HP COLOR LASERJET PRO MFP 4303dw (5HH65A) : - Technologie : Imprimante multifonction laser couleur, assurant les fonctions d'impression, de copie et de numérisation. - Vitesse d'impression : Jusqu'à 33 pages par minute en noir et blanc et 33 pages par minute en couleur au format A4. - Résolution d'impression : Jusqu'à 600 × 600 dpi en noir et en couleur, avec technologie HP ImageREt 2400 et résolution optimisée jusqu'à 38 400 × 600 dpi en noir. - Impression recto verso : Automatique, intégrée. - Gestion du papier : Capacité standard totale de 300 feuilles, comprenant un bac multifonction de 50 feuilles et un bac d'alimentation de 250 feuilles. Bac de sortie de 150 feuilles. - Chargeur automatique de documents (ADF) : Capacité de 50 feuilles, numérisation simple face automatique. Numérisation recto verso automatique par ADF non disponible sur ce modèle. - Numérisation : Scanner à plat et chargeur automatique ADF, résolution optique jusqu'à 1200 × 1200 dpi, formats de sortie PDF, JPG et TIFF. - Copie : Copie monochrome et couleur, vitesse jusqu'à 33 copies par minute en A4, réduction et agrandissement de 25 % à 400 %. - Connectivité : Ethernet Gigabit 10/100/1000, Wi-Fi 802.11ac double bande, Wi-Fi Direct, USB 2.0 et connexion USB directe. - Impression mobile : Compatible HP Smart App, Apple AirPrint, Mopria et impression sans ﬁl depuis les appareils mobiles compatibles. - Sécurité : HP Wolf Security, démarrage sécurisé et fonctions de protection et de gestion de sécurité HP intégrées. - Écran de commande : Écran tactile couleur de 4,3 pouces. - Consommables : Toners HP LaserJet authentiques série 230A ou 230X : U 02 - Accessoires : Câble d'alimentation d'origine, câble USB et quatre cartouches de toner de démarrage préinstallées d'origine HP. - Garantie : 24 mois minimum, avec HP Care Pack inclus ou extension de garantie constructeur équivalente, vériﬁable par numéro de série et justiﬁcatif constructeur.",
+    "specs": "04 04 – IMPRIMANTE MULTIFONCTION HP COLOR LASERJET PRO MFP 4303dw (5HH65A) : - Technologie : Imprimante multifonction laser couleur, assurant les fonctions d'impression, de copie et de numérisation. - Vitesse d'impression : Jusqu'à 33 pages par minute en noir et blanc et 33 pages par minute en couleur au format A4. - Résolution d'impression : Jusqu'à 600 × 600 dpi en noir et en couleur, avec technologie HP ImageREt 2400 et résolution optimisée jusqu'à 38 400 × 600 dpi en noir. - Impression recto verso : Automatique, intégrée. - Gestion du papier : Capacité standard totale de 300 feuilles, comprenant un bac multifonction de 50 feuilles et un bac d'alimentation de 250 feuilles. Bac de sortie de 150 feuilles. - Chargeur automatique de documents (ADF) : Capacité de 50 feuilles, numérisation simple face automatique. Numérisation recto verso automatique par ADF non disponible sur ce modèle. - Numérisation : Scanner à plat et chargeur automatique ADF, résolution optique jusqu'à 1200 × 1200 dpi, formats de sortie PDF, JPG et TIFF. - Copie : Copie monochrome et couleur, vitesse jusqu'à 33 copies par minute en A4, réduction et agrandissement de 25 % à 400 %. - Connectivité : Ethernet Gigabit 10/100/1000, Wi-Fi 802.11ac double bande, Wi-Fi Direct, USB 2.0 et connexion USB directe. - Impression mobile : Compatible HP Smart App, Apple AirPrint, Mopria et impression sans ﬁl depuis les appareils mobiles compatibles. - Sécurité : HP Wolf Security, démarrage sécurisé et fonctions de protection et de gestion de sécurité HP intégrées. - Écran de commande : Écran tactile couleur de 4,3 pouces. - Consommables : Toners HP LaserJet authentiques série 230A ou 230X : U 02 - Accessoires : Câble d'alimentation d'origine, câble USB et quatre cartouches de toner de démarrage préinstallées d'origine HP. - Garantie : 24 mois minimum, avec HP Care Pack inclus ou extension de garantie constructeur équivalente, vériﬁable par numéro de série et justiﬁcatif constructeur.",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution de 8000 dh"
+   },
+   {
+    "num": "#5",
+    "designation": "ONDULEUR SALICRU SPS 1500 ONE – 1500 VA / 900 W (Code 662AF000005 ou 662AG000013) - - Technologie : Line-interactive, format Tour. - Puissance nominale : 1 500 VA / 900 W. - Tension d'entrée et de sortie : 220 / 230 / 240 V AC. - Plage de tension d'entrée : 162 à 290 V AC. - Stabilisation automatique : AVR Buck / Boost. - Fréquence : 50 / 60 Hz avec détection automatique. - Précision tension en mode batterie : ±10%. - Forme d'onde en mode batterie : Pseudo- sinusoïdale. - Temps de transfert : 2 à 6 ms. - Nombre et type de prises de sortie : 4 prises Schuko (DIN 49440-1). - Batteries : Plomb-calcium, étanches et sans entretien, durée de vie 3-5 ans, remplaçables par l'utilisateur. Alarme de remplacement batterie obligatoire. - Autonomie : Jusqu'à 20 minutes, selon la charge connectée. - Temps de recharge : 4 à 6 heures pour atteindre 90% de capacité. - Communication : Port USB HID et logiciel de supervision gratuit téléchargeable, compatible Windows, Linux, Unix et Mac. - Signalisation : Voyants LED et alarmes sonores pour fonctionnement sur batterie, batterie faible, surcharge et défaut. - Fonctions : Démarrage à froid sur batterie (Cold Start) et redémarrage automatique au retour de l'alimentation. - Niveau sonore : Inférieur à 40 dB à 1 mètre. - Dimensions : 320 x 130 x 182 mm. Poids : environ 10,4 Kg. - Température de fonctionnement : 0 à +40°C. Humidité relative jusqu'à 90% sans condensation. Altitude max 2.400 m. - Conformité : EN IEC 62040-1, EN IEC 62040-2 et EN IEC 62040-3. Certiﬁcations ISO 9001,14001, 45001. - Protection : Thermique à réarmement ou fusible, contre surcharges, courts-circuits et transitoires. - Garantie : 24 MOIS garantie constructeur, batterie incluse, justiﬁcatif Salicru à fournir.",
+    "specs": "ONDULEUR SALICRU SPS 1500 ONE – 1500 VA / 900 W (Code 662AF000005 ou 662AG000013) - - Technologie : Line-interactive, format Tour. - Puissance nominale : 1 500 VA / 900 W. - Tension d'entrée et de sortie : 220 / 230 / 240 V AC. - Plage de tension d'entrée : 162 à 290 V AC. - Stabilisation automatique : AVR Buck / Boost. - Fréquence : 50 / 60 Hz avec détection automatique. - Précision tension en mode batterie : ±10%. - Forme d'onde en mode batterie : Pseudo- sinusoïdale. - Temps de transfert : 2 à 6 ms. - Nombre et type de prises de sortie : 4 prises Schuko (DIN 49440-1). - Batteries : Plomb-calcium, étanches et sans entretien, durée de vie 3-5 ans, remplaçables par l'utilisateur. Alarme de remplacement batterie obligatoire. - Autonomie : Jusqu'à 20 minutes, selon la charge connectée. - Temps de recharge : 4 à 6 heures pour atteindre 90% de capacité. - Communication : Port USB HID et logiciel de supervision gratuit téléchargeable, compatible Windows, Linux, Unix et Mac. - Signalisation : Voyants LED et alarmes sonores pour fonctionnement sur batterie, batterie faible, surcharge et défaut. - Fonctions : Démarrage à froid sur batterie (Cold Start) et redémarrage automatique au retour de l'alimentation. - Niveau sonore : Inférieur à 40 dB à 1 mètre. - Dimensions : 320 x 130 x 182 mm. Poids : environ 10,4 Kg. - Température de fonctionnement : 0 à +40°C. Humidité relative jusqu'à 90% sans condensation. Altitude max 2.400 m. - Conformité : EN IEC 62040-1, EN IEC 62040-2 et EN IEC 62040-3. Certiﬁcations ISO 9001,14001, 45001. - Protection : Thermique à réarmement ou fusible, contre surcharges, courts-circuits et transitoires. - Garantie : 24 MOIS garantie constructeur, batterie incluse, justiﬁcatif Salicru à fournir.",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution de 8000 dh"
+   }
+  ],
+  "conditions": [
+   "d'ouverture des plis du portail des marches publics avec celle consignée dans l'avis d'achat.",
+   "Mémoire vive : 16 Go DDR4-3200 MHz, obligatoirement en 2 × 8 Go Dual Channel, extensible à 32 Go max. Configuration 1 × 16 Go REFUSÉE (car Iris Xe retombe en UHD en Single Channel).",
+   "UHD seule REFUSÉE. Carte discrète RTX 2050 non exigée.",
+   "Gen7, HP Sure Sense, TPM 2.0, lecteur d’empreintes digitales obligatoire (option à configurer à la commande – réf. p. 11), Nano Kensington.",
+   "obligatoire (option à configurer à la commande – réf. p. 9).",
+   "HP d’origine 65 W obligatoire (version 45 W REFUSÉE).",
+   "confidentialité obligatoire.",
+   "Accessoires : Chargeur d’origine 65 W + sacoche d’origine fournie (accessoire à commander séparément).",
+   "Garantie : 24 mois garantie constructeur avec HP Care Pack inclus, vérifiable par numéro de série + justificatif Care Pack séparé.",
+   "Mémoire vive (RAM) : 16 Go DDR4-3200 MHz, obligatoirement en configuration 2 × 8 Go Dual Channel, extensible jusqu’à 64 Go. Configuration 1 × 16 Go refusée.",
+   "Client Security Manager, lecteur de carte à puce Smart Card obligatoire et lecteur d’empreintes digitales obligatoire, selon configuration constructeur.",
+   "minutes, avec chargeur HP d’origine 65 W.",
+   "Accessoires : Chargeur HP d’origine 65 W et sacoche professionnelle fournis.",
+   "Garantie : 24 mois minimum de garantie constructeur avec HP Care Pack inclus, vérifiable par numéro de série et justificatif constructeur.",
+   "Marque et modèle : HP Z2 Tower G5 Workstation professionnel de gamme Workstation, station de travail en tour.",
+   "ECC obligatoire avec processeur Xeon. Mémoires ECC et non-ECC ne doivent pas être mélangées.",
+   "minimum. Modèle exact à préciser dans l’offre technique et à justifier par la documentation constructeur. NVIDIA Quadro / NVIDIA RTX professionnel.",
+   "Alimentation : Alimentation HP d’origine de 500 W (rendement 90 % min.) ou 700 W (rendement 92 % min.) selon la carte graphique installée. Deux connecteurs d’alimentation graphique PCIe 6+2 broches obligatoires. Certificat d’efficacité énergétique à fournir.",
+   "module Flex I/O obligatoire, ports USB Type-A en façade et à l’arrière, 1 × USB-C 10 Gbit/s en façade selon option constructeur, port RJ-45 Gigabit, connectique audio et port série via option constructeur.",
+   "Clavier et souris : Clavier et souris filaires d’origine constructeur, clavier AZERTY français.",
+   "Garantie : 36 mois minimum de garantie constructeur, vérifiable par numéro de série et justificatif constructeur.",
+   "Accessoires : Câble d’alimentation d’origine, câble USB et quatre cartouches de toner de démarrage préinstallées d’origine HP.",
+   "Garantie : 24 mois minimum, avec HP Care Pack inclus ou extension de garantie constructeur équivalente, vérifiable par numéro de série et justificatif constructeur.",
+   "remplaçables par l’utilisateur. Alarme de remplacement batterie obligatoire.",
+   "Conformité : EN IEC 62040-1, EN IEC 62040-2 et EN IEC 62040-3. Certifications ISO 9001, 14001 et 45001."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Télécharger",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/annulation/437443/58258199"
+   },
+   {
+    "nom": "achat_de_materiel_informatique BC 46-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437443/58256757"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-29_46-2026-DRANEF-DT_437443.md",
+  "ajoute_le": "27/12/2026 12:25"
+ },
+ "424400": {
+  "id": 424400,
+  "ref": "63/2026/FSTBM",
+  "objet": "Achat de fournitures électriques pour la Faculté des Sciences et Technique Béni Mellal",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "27/12/2026 08:54",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/424400",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Pile AA",
+    "specs": "premier choix Pile Alcaline AA / LR6 Gamme : LongLife Power 1,5 V,",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "échantillon exigé"
+   },
+   {
+    "num": "#2",
+    "designation": "Pile AAA",
+    "specs": "premier choix Pile Alcaline AAA / LR03 Gamme : LongLife Power 1,5 V,",
+    "Unité de mesure": "Unité",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "échantillon exigé"
+   },
+   {
+    "num": "#3",
+    "designation": "Rallonge électrique Multi-Prises - 5 Ports 3m",
+    "specs": "Rallonge multiprise 5 Prises 2P+Terre – 16A – avec Interrupteur Câble de 3m Marque reconnue",
+    "Unité de mesure": "Unité",
+    "Quantité": "80",
+    "TVA (%)": "20",
+    "Garanties exigées": "échantillon exigé"
+   },
+   {
+    "num": "#4",
+    "designation": "Rallonge électrique Multi-Prises - 4 Ports 1.5m",
+    "specs": "Rallonge multiprises 4 Prises 2P+Terre – 16A – avec Interrupteur Câble de 1.5m Marque reconnue",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "échantillon exigé"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2026-12-29_63-2026-FSTBM_424400.md",
+  "ajoute_le": "27/12/2026 12:25"
+ },
+ "409834": {
+  "id": 409834,
+  "ref": "56/FSTBM/2026",
+  "objet": "Achat de matériel informatique pour les structures de recherche de la Faculté des Sciences et Techniques Béni Mellal",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "27/12/2026 10:50",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/409834",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Écran professionnel incurvé 34 pouces",
+    "specs": "Écran professionnel incurvé 34 pouces, résolution UWQHD (3440 × 1440 pixels), connectivité Thunderbolt 4, ports USB, alimentation par USB-C, pied ergonomique réglable et technologie de réduction de la fatigue visuelle.",
+    "Unité de mesure": "Unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#2",
+    "designation": "Écran professionnel 27 pouces 4K",
+    "specs": "Écran professionnel 27 pouces, dalle IPS, résolution UHD 4K (3840 × 2160 pixels), fréquence de rafraîchissement de 144 Hz, connectivités HDMI et DisplayPort, pied réglable et technologie de protection oculaire.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#3",
+    "designation": "Tablette tactile Android – 128 Go avec connectivité mobile",
+    "specs": "Tablette tactile Android – gamme standard avec connectivité mobile : écran de 10,9 à 11 pouces, résolution Full HD ou supérieure, mémoire interne de 128 Go minimum, mémoire vive de 8 Go, connectivité Wi-Fi et 5G, système Android, appareil photo avant et arrière et lecteur de carte microSD.",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#4",
+    "designation": "Tablette tactile Android – haut de gamme 256 Go",
+    "specs": "Tablette tactile Android – haut de gamme : écran AMOLED de 11 à 14,6 pouces, résolution élevée, Stockage : 256 Go (extensible via microSD jusqu'à 2 To), mémoire vive de 12 Go minimum, connectivité Wi-Fi et 5G, système Android et stylet numérique compatible.",
+    "Unité de mesure": "Unité",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-29_56-FSTBM-2026_409834.md",
+  "ajoute_le": "27/12/2026 12:25"
+ },
+ "409832": {
+  "id": 409832,
+  "ref": "55/FSTBM/2026",
+  "objet": "Achats de mobilier pour les structures de recherches de la FSTBM",
+  "acheteur": "FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de mobilier, d’enseignement, de laboratoire et d’exposition",
+  "mise_en_ligne": "27/12/2026 10:30",
+  "date_limite": "29/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/409832",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fauteuil de bureau en similicuir",
+    "specs": "Fauteuil de bureau Revêtement en similicuir, assise et dossier rembourrés, piètement stable, réglage en hauteur et roulettes multidirectionnelles.",
+    "Unité de mesure": "Unité",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#2",
+    "designation": "Armoire de rangement en bois",
+    "specs": "Structure en panneaux de bois mélaminé, finition résistante, portes battantes avec poignées et fermeture avec serrure à clé, étagères intérieures pour le rangement et le classement des dossiers. Dimensions : 180 × 80 × 40 cm.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   },
+   {
+    "num": "#3",
+    "designation": "Vestiaire métallique à 5 compartiments",
+    "specs": "Structure en tôle métallique résistante, 5 casiers individuels avec portes indépendantes, système de fermeture, aérations et finition peinture époxy. Dimensions : 180 × 30 × 50 cm.",
+    "Unité de mesure": "Unité",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation Technique exigée à Fournir avant confirmation de l'offre et ce dans un délai de 24 H Maximum après ouverture des plis pour étude de conformité"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de mobilier, d’enseignement, de laboratoire et d’exposition/2026-12-29_55-FSTBM-2026_409832.md",
+  "ajoute_le": "27/12/2026 12:25"
  }
 }

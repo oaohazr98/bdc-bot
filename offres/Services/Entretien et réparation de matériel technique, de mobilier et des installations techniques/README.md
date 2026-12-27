@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (52)
+## ⏳ En cours (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
-| 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 27/12/2026 13:00 | 84/2026/EST/DST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-27_84-2026-EST-DST_436587.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 27/12/2026 13:00 | 19/2026 | [Entretien et réparations des installations techniques, électriques, électroniques, sanitaires et divers dans le siège de](2026-12-27_19-2026_436528.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE, TINGHIR, ZAGORA |
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/02/2026 | [Entretien et réparation du matériel et outillage des établissements du complexe de la formation professionnelle Souk Seb](2026-12-27_OFPPT-DRBK-CFPSSFBS-02-2026_436253.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
@@ -54,15 +52,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 38/ENSSUP/2026 | [Entretien et réparation de mobilier au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_38-ENSSUP-2026_437400.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 12:00 | 39/ENSSUP/2026 | [Entretien et réparation des installations techniques au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_39-ENSSUP-2026_437411.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 12:00 | 33/2026/Menara | [Entretien et réparation de matériel technique, de mobilier et des installations techniques.](2026-12-29_33-2026-Menara_437435.md) | Arrondissement MENARA | MARRAKECH |
+| 29/12/2026 14:00 | 31/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel de bureau « Climatiseurs » pour le compte de la Direction Régionale ](2026-12-29_31-FONC-DRCAFM-2025_437468.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | FES, MEKNES, IFRANE, SEFROU, BOULEMANE, TAZA |
 | 29/12/2026 16:00 | 61/2026/81700 | [remise en état de fauteuils convertibles en une seule place avec habillage en simili cuir](2026-12-29_61-2026-81700_437372.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (232)
+## Clôturés (234)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
+| 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 26/12/2026 16:00 | 68/26 | [Entretient et réparation du matériels et mobilier](2026-12-26_68-26_436361.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 26/12/2026 13:00 | 76/PLT/2026 | [Travaux de maintenance et de réparation d'une borne automatique de distribution de tickets d'attente](2026-12-26_76-PLT-2026_436083.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
@@ -161,5 +162,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 30/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-21_30-2026-BC-AUAH_432485.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 21/12/2026 10:00 | 111/FSSM/2026 | [Entretien et réparation du Matériel scientifique pour la faculté des sciences Semlalia Marrakech](2026-12-21_111-FSSM-2026_432935.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 21/12/2026 10:00 | 79/2026 | [RÉPARATION DES GROUPES ÉLECTROGÈNES DE L’HÔPITAL AZZAMOURI DE KENITRA](2026-12-21_79-2026_433597.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
-| 21/12/2026 10:00 | 73/2026/EDST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-21_73-2026-EDST_433388.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 21/12/2026 09:00 | 39/2026 | [TRAVAUX D'ENTRETIEN ET DE REPARATION DE LA CHAMBRE FROIDE DE L'ISMTRL TAOURIRT (Une visite des lieux sera organisée à l'](2026-12-21_39-2026_431412.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |

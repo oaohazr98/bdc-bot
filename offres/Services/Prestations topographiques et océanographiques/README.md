@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 10:00 | 38/2026 | [Etude topographique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux)](2026-12-27_38-2026_436301.md) | Commune rurale de OULAD AISSA | EL JADIDA |
-| 27/12/2026 10:00 | 43/2026 | [etude topographique pour aménagement d'une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_43-2026_436595.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 28/12/2026 11:00 | 35/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-28_35-2026_436103.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 28/12/2026 11:00 | SODEP/S/37/2026 | [Prestations topographiques pour les travaux de construction de deux (02) pistes relevant de la Commune de Meknassa Achar](2026-12-28_SODEP-S-37-2026_436902.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 28/12/2026 11:00 | 60-2026 | [LES ÉTUDES TOPOGRAPHIQUES DES TRAVAUX DE CRÉATION DES LYCÉES QUALIFIANTS : IBN ZOHR C.T AIT IAZZA ET IBN MANDOUR C.T SEB](2026-12-28_60-2026_437166.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
@@ -16,10 +14,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | SODEP/S/36/2026 | [Contrôle topographique des travaux de construction de deux (02) pistes dans la commune de Rbaa El Fouki, province de Taz](2026-12-28_SODEP-S-36-2026_436892.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 
-## Clôturés (79)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 10:00 | 38/2026 | [Etude topographique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux)](2026-12-27_38-2026_436301.md) | Commune rurale de OULAD AISSA | EL JADIDA |
+| 27/12/2026 10:00 | 43/2026 | [etude topographique pour aménagement d'une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_43-2026_436595.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 26/12/2026 16:15 | 60/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du École Primaire Lekhlaif - Satellite Ou](2026-12-26_60-2026_436475.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 16:15 | 59/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du Satellite Boufekran et Satellite Echra](2026-12-26_59-2026_436464.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 26/12/2026 16:00 | 58/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du lycée Collégial Ouled Zidane et École ](2026-12-26_58-2026_436447.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |

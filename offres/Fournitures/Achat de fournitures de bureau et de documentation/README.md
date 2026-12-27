@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (78)
+## ⏳ En cours (72)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 11:00 | 17/2026 | [Achat de fourniture pour matériel technique et informatique pour le compte de l’AUOZT](2026-12-27_17-2026_436510.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
-| 27/12/2026 11:00 | 1/13/12/FNC/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-27_1-13-12-FNC-2026_436285.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
-| 27/12/2026 11:00 | 1-2026 | [Achat de fourniture de bureau au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières (FFPIEM)](2026-12-27_1-2026_435247.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
-| 27/12/2026 12:00 | 185FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_185FCT-FSAC-2026_436775.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 27/12/2026 12:00 | 184FCT-FSAC/2026 | [Achat de fournitures de bureau pour Département de mathématiques et informatique (DM - FSAC)](2026-12-27_184FCT-FSAC-2026_436719.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 27/12/2026 12:00 | 18/2026 | [Achat de fournitures de bureau pour le compte de l’Agence Urbaine d’Ouarzazate-Zagora-Tinghir](2026-12-27_18-2026_436548.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
 | 27/12/2026 12:30 | 39/ENSAH/2026 | [Achat de fournitures de bureau au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-27_39-ENSAH-2026_436842.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 27/12/2026 13:00 | 50FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-27_50FCN2026_436845.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -85,10 +79,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (628)
+## Clôturés (634)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 185FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_185FCT-FSAC-2026_436775.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 27/12/2026 12:00 | 184FCT-FSAC/2026 | [Achat de fournitures de bureau pour Département de mathématiques et informatique (DM - FSAC)](2026-12-27_184FCT-FSAC-2026_436719.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 27/12/2026 12:00 | 18/2026 | [Achat de fournitures de bureau pour le compte de l’Agence Urbaine d’Ouarzazate-Zagora-Tinghir](2026-12-27_18-2026_436548.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
+| 27/12/2026 11:00 | 17/2026 | [Achat de fourniture pour matériel technique et informatique pour le compte de l’AUOZT](2026-12-27_17-2026_436510.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
+| 27/12/2026 11:00 | 1/13/12/FNC/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-27_1-13-12-FNC-2026_436285.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
+| 27/12/2026 11:00 | 1-2026 | [Achat de fourniture de bureau au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières (FFPIEM)](2026-12-27_1-2026_435247.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 26/12/2026 16:30 | 176FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatiq](2026-12-26_176FCT-FSAC-2026_436497.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 16:30 | 138/CHPZ/2026 | [ACHAT DE SUPPORTS DE SIGNALÉTIQUE ET DE COMMUNICATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_138-CHPZ-2026_436459.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 16:30 | 45/2026 | [ACHAT DE FOURNITURES DE BUREAU, DE REPROGRAPHIE, ET INFORMATIQUES POUR LES LYCEES COLLEGIAL RELEVANT DE LA DIRECTION PRO](2026-12-26_45-2026_436405.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
@@ -183,9 +183,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 25/EXP/2026 | [Achat de Fournitures de Bureau au profit des établissements scolaires relevant de la Direction Provinciale de TAOURIRT– ](2026-12-23_25-EXP-2026_433950.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:00 | 11/12/FNC/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_11-12-FNC-2026_434374.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 15:00 | BDC32/2026/CAM | [ACHAT DE CACHETS](2026-12-23_BDC32-2026-CAM_434311.md) | Arrondissement de MGHOGHA | TANGER-ASSILAH |
-| 23/12/2026 15:00 | 38/2026 | [Achat des agendas et des enveloppes pour le compte de la commune de Berkane.](2026-12-23_38-2026_434208.md) | Commune urbaine de BERKANE | BERKANE |
-| 23/12/2026 15:00 | 03/2026-ANAPEC-TTA | [Achat de fournitures de bureau.](2026-12-23_03-2026-ANAPEC-TTA_434016.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
-| 23/12/2026 15:00 | 10/12/FNC/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_10-12-FNC-2026_434353.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 14:30 | 98-BC-ENSA-2026 | [achat de papier pour l'ENSA de Berrechid](2026-12-23_98-BC-ENSA-2026_434182.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
-| 23/12/2026 14:00 | 46/2026 | [Achat de fourniture de bureau.](2026-12-23_46-2026_429067.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
-| 23/12/2026 13:30 | consultation119/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-23_consultation119-2026_434241.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |

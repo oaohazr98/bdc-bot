@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 12:00 | 223/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-27_223-2026_436766.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 15:00 | 56/12/FNC/2026 | [Achat de fournitures informatique](2026-12-27_56-12-FNC-2026_436895.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 17:30 | 35/FNC/2026 | [Achat de fourniture informatique](2026-12-27_35-FNC-2026_437171.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 28/12/2026 08:00 | 168/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Techniques obligatoire avant l'ouverture de l'avis d'achat mail : fina](2026-12-28_168-ESTS-2026_437050.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -25,10 +24,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-153-PR-2026 | [Achat des cartouches d’imprimantes et de photocopieurs au profit de de l’INNIA de Settat.](2026-12-29_BC-153-PR-2026_437217.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 89/2026/SAD/GSTTTA | [L’Achat des Fournitures d’Informatique pour les besoins de l’Hôpital Universitaire Général Mohammed VI de Tanger.](2026-12-29_89-2026-SAD-GSTTTA_437215.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 
-## Clôturés (123)
+## Clôturés (124)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 223/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-27_223-2026_436766.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 26/12/2026 17:40 | 166/ESTS/2026 | [achat de pièces de rechange pour matériel technique et informatique](2026-12-26_166-ESTS-2026_436529.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 26/12/2026 15:00 | 143/2026 | [Achat de matériel informatique.](2026-12-26_143-2026_436317.md) | ECOLE NATIONALE DE COMMERCE Et DE GESTION OUJDA | OUJDA-ANGAD |
 | 26/12/2026 12:00 | BF07-2026 | [Acquisition de la matière d’œuvre et petit outillage informatique pour Le secteur Digitale et intelligence Artificielle ](2026-12-26_BF07-2026_436033.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MEKNES | MEKNES |
@@ -128,4 +128,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 31/2026/CZ | [Achat de toners pour imprimantes et photocopieurs de la Commune de Zegzel.](2026-12-14_31-2026-CZ_427942.md) | COMMUNE DE ZEGZEL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 14/12/2026 09:00 | 238/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_238-2026_426845.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 14/12/2026 09:00 | 240/2026 | [ACHAT DES TONERS POUR IMPRIMANTES POUR DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-14_240-2026_428188.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 14/12/2026 08:50 | 66/2026 | [Achat de pièces de rechange de matériel technique et informatique pour l'entretien et mise en service d’un Réseau inform](2026-12-14_66-2026_421933.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |

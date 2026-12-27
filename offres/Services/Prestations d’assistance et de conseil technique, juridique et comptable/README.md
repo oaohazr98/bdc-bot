@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 11:00 | 3-2026 | [Prestation de conseil et d'assistance à la tenue de la comptabilité générale, des déclarations fiscales et l'arrêtés des](2026-12-27_3-2026_435261.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
-| 27/12/2026 12:00 | 76/2026 | [Assistance technique (Maçon professionnel de carrelage pour pose de carrelage au sol, mural et toi d'une bâche à eau à l](2026-12-27_76-2026_436288.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 09:30 | 34/2026 | [Réalisation des prestations d’assistance et de conseil juridique et comptable de l’Agence Urbaine de Taza-Taounate au ti](2026-12-28_34-2026_435998.md) | AGENCE URBAINE DE TAZA | TAZA |
 | 28/12/2026 10:00 | 15/2026/ANDA | [Assistance comptable et fiscale de l’ANDA pour l'arrêté des comptes annuels au titre de l’exercice 2026](2026-12-28_15-2026-ANDA_435154.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
 | 28/12/2026 10:00 | 25/2026/CRRAAGD | [Assistance comptable et fiscale (la tenue de la comptabilité générale, l’analytique et des déclarations fiscales (TVA, I](2026-12-28_25-2026-CRRAAGD_437150.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -21,10 +19,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 18/2026 | [Réalisation de la prestation du passage du FSEC au plan comptable des assurances (PCA)](2026-12-29_18-2026_437205.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
 
-## Clôturés (67)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 12:00 | 76/2026 | [Assistance technique (Maçon professionnel de carrelage pour pose de carrelage au sol, mural et toi d'une bâche à eau à l](2026-12-27_76-2026_436288.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 27/12/2026 11:00 | 3-2026 | [Prestation de conseil et d'assistance à la tenue de la comptabilité générale, des déclarations fiscales et l'arrêtés des](2026-12-27_3-2026_435261.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 26/12/2026 16:00 | 68/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-26_68-2026_436211.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 25/12/2026 15:00 | 11/2026 | [Assistance Comptable et Fiscale au titre de l’exercice 2027 au profit de l’Agence Urbaine d’Errachidia-Midelt ;](2026-12-25_11-2026_435393.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 14:00 | 20/2026/CRRAAGD | [Inventaire physique, le rapprochement physico-comptable et la mise à jour du fichier des immobilisations du Centre Régio](2026-12-25_20-2026-CRRAAGD_434965.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, LAAYOUNE |

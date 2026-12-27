@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 09:00 | 36/2026 | [Entretien et réparation de matériel informatique](2026-12-29_36-2026_436736.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | BC-156-PR-2026 | [Diagnostic, remise en état et mise à niveau de la plateforme Cloud privé basé sur Dell VxRail.](2026-12-29_BC-156-PR-2026_437211.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 16/2026/DRANEFBMK | [Entretien et réparation du matériel informatique relevant de la Direction régionale de l’Agence nationale des eaux et fo](2026-12-29_16-2026-DRANEFBMK_436732.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA |
+| 29/12/2026 14:00 | 30/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-29_30-FONC-DRCAFM-2025_437465.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
 | 29/12/2026 16:00 | 29/2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-29_29-2026-DRANEF-SM-SAF_437437.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 
 ## Clôturés (88)
