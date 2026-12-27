@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 20:00 | 18/12/HB/2026 | [Achat de matières premières - Projet de l'Académie Hassan II](2026-12-27_18-12-HB-2026_436076.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 09:00 | 382FSTM/2026 | [Achat de matières premières](2026-12-28_382FSTM-2026_436093.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 10:00 | 180/2026 | [Achat Tests urinaires multiples (10 paramètres) pour le Laboratoire des Recherches Scientifiques et Cliniques en Patholo](2026-12-28_180-2026_436491.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 10:10 | 91-2026-BF | [Achat de matières premières pour laboratoire de recherche.](2026-12-28_91-2026-BF_437000.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
@@ -25,10 +24,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 13:30 | 87/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_87-FMPM-2026_436671.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:45 | 91/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_91-FMPM-2026_436815.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (88)
+## Clôturés (89)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 20:00 | 18/12/HB/2026 | [Achat de matières premières - Projet de l'Académie Hassan II](2026-12-27_18-12-HB-2026_436076.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 27/12/2026 16:00 | 03/2026 | [Achat de matières premières](2026-12-27_03-2026_436730.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 26/12/2026 12:40 | 18/FNC/2026 | [Achat de matières premières pour département ST](2026-12-26_18-FNC-2026_436209.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 25/12/2026 17:00 | 143/2026/FPL | [Achat de matières premières](2026-12-25_143-2026-FPL_435892.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |

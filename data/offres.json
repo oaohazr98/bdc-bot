@@ -1260345,5 +1260345,65 @@
   ],
   "fiche": "offres/Travaux/Travaux d’installation de matériels divers/2026-12-29_2026-DP-26_435974.md",
   "ajoute_le": "27/12/2026 19:50"
+ },
+ "437521": {
+  "id": 437521,
+  "ref": "180/ESTS/2026",
+  "objet": "MATERIEL AUDIO VISUEL",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "27/12/2026 20:14",
+  "date_limite": "29/12/2026 20:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437521",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Enceinte acoustique amplifiée professionnelle avec Deux micros sans fil",
+    "specs": "Enceinte acoustique amplifiée professionnelle avec Deux micros sans fil et rechargeable pour chacune professionnelle avec Poignée de transport et SACOCHE Caractéristiques et spécifications : Enceinte acoustique amplifiée professionnelle : Marque : reconnue mondialement JBL Professional ou équivalent ; Type : enceinte acoustique amplifiée professionnelle à deux voies ; Puissance : 1000 W RMS minimum ; Batterie rechargeable Oui Autonomie 6 h minimum Haut-parleur grave : 10 pouces minimum ; Moteur de compression pour les hautes fréquences ; Réponse en fréquence : 50 Hz à 20 kHz ou meilleure ; Niveau de pression acoustique maximal : 127 dB SPL minimum Amplification intégrée ; Processeur numérique DSP intégré ; Égaliseur et système de suppression du Larsen ; Connectivité Bluetooth ; Deux entrées combinées XLR/Jack minimum ; Une sortie XLR minimum ; Mixeur intégré ; Coffret robuste avec grille métallique. micro sans fil rechargeable.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-29_180-ESTS-2026_437521.md",
+  "ajoute_le": "27/12/2026 20:24"
+ },
+ "437520": {
+  "id": 437520,
+  "ref": "179/ESTS/2026",
+  "objet": "ACHAT DE MATERIEL D'ENSEIGNEMENT DOCUMENTATION OBLIGATOIRE",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en",
+  "mise_en_ligne": "27/12/2026 20:04",
+  "date_limite": "29/12/2026 20:10",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437520",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Maquettes pédagogique de transmission et de modulation",
+    "specs": "Maquettes pédagogique de transmission et de modulation Ensemble composé des deux platines de modulation et de démodulation (types 4280 et 4281). Maquette de transmission type 4280 et 4281, Modulation board Caractéristiques : Maquette de transmission type 4280 Génération et modulation de signaux : AM, FM, PM SSB, PAM, PCM, PFM, PPM, DM Modulations numériques : ASK, FSK, PSK Générateur interne : Sinusoïdal : 0,5 / 1 / 2 / 20 kHz Carré : 0,25 / 0,5 / 1 / 2 / 20 kHz Trigger TTL : 250 Hz Horloge interne : base quartz avec diviseurs de fréquence Amplitude et fréquence réglables Sorties modulées prêtes pour transmission Maquette de type 4281- démodulation Démodulation des signaux analogiques et numériques transmis par la carte 4280 : AM, FM, PM, SSB ASK, FSK, PSK, et autres Filtres intégrés : Passe-bas, intégrateurs, discriminators, Schmitt triggers PLL pour démodulations synchrones Amplification audio intégrée avec haut-parleur Caractéristiques communes Alimentation intégrée : ±15 V et +5 V Borniers 4 mm pour connexions pédagogiques faciles Compatibilité avec autres modules HPS : transmission optique, fibre, coaxial Fonctionnement autonome ou intégré dans un banc didactique complet",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en/2026-12-29_179-ESTS-2026_437520.md",
+  "ajoute_le": "27/12/2026 20:24"
  }
 }

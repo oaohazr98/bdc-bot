@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (69)
+## ⏳ En cours (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 20:00 | 02/20 | [https://www.marchespublics.gov.ma/bdc/agent/consultation/show/434632](2026-12-27_02-20_436689.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 23:00 | 09/2026 | [Achat de divers fournitures de bureau au profit de l'Agence Urbaine de Laâyoune Sakia El Hamra](2026-12-27_09-2026_437212.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 28/12/2026 08:00 | 131/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_131-2026_436780.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
 | 28/12/2026 09:00 | 499/ENA/2026 | [Achat de fourniture de bureau pour l'ENA de Meknès( projet OPTIMUS)](2026-12-28_499-ENA-2026_435540.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -76,10 +75,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (639)
+## Clôturés (640)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 20:00 | 02/20 | [https://www.marchespublics.gov.ma/bdc/agent/consultation/show/434632](2026-12-27_02-20_436689.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 16:00 | 01/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-27_01-2026_434632.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 16:00 | 34/FNC/2026 | [Achat de fournitures de bureau au profit de l’Ecole Supérieure de Technologie Ouarzazate.](2026-12-27_34-FNC-2026_437037.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -179,4 +179,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 60/26 | [Achat de fourniture de bureaux](2026-12-23_60-26_434451.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 23/12/2026 16:00 | 27/BI/2026/STT | [Achat de fourniture de bureau au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_27-BI-2026-STT_434427.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 23/12/2026 16:00 | 03/SM/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Régionale Souss Massa](2026-12-23_03-SM-2026_434066.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE |
-| 23/12/2026 16:00 | 57/2026 | [Achat de fourniture de bureau pour l'Agence Urbaine de Tétouan](2026-12-23_57-2026_433787.md) | AGENCE URBAINE DE TETOUAN | TETOUAN |
