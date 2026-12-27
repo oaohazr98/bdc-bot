@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:30 | 108/12/FNC/2026 | [Achat de matériel audio-visuel](2026-12-28_108-12-FNC-2026_436543.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 14:00 | 26/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-28_26-2026_437294.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 15:00 | 23/DR-BENIMELLAL/2026 | [Acquisition du matériel de sonorisation destiné au siège de la Direction régionale de l'Entraide Nationale à la région d](2026-12-28_23-DR-BENIMELLAL-2026_437235.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
+| 28/12/2026 23:00 | 31/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-28_31-ENCGM-2026_437449.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 29/12/2026 10:00 | 42/2026 | [ACQUISITION DES DETECTEURS DE SMARTPHONE ETEINT OU ALLUME AU PROFIT DE L’ECOLE SUPERIEURE DE TECHNOLOGIE KHENIFRA](2026-12-29_42-2026_437318.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 29/12/2026 10:30 | 91/2026 | [Fourniture, pose, installation et mise en service d'un écran tactile interactif 55 pouces UHD 4K et téléviseur LED 4K de](2026-12-29_91-2026_437187.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 29/12/2026 12:00 | CONS65/2026 | [Acquisition d’un équipement photographique et audiovisuel destiné à la couverture des événements, réunions, conseils et ](2026-12-29_CONS65-2026_435169.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -37,6 +37,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 77/2026 | [Achat de petit matériel et outillage (les fiches techniques des articles sont obligatoires 24 heurs après confirmation.)](2026-12-28_77-2026_436357.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 28/12/2026 13:00 | 93-2026-BF | [Achat de verrerie, petit matériel et outillage pour les travaux pratiques des laboratoires.](2026-12-28_93-2026-BF_437322.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 16:00 | 25/FNC/2026/FSAO | [ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE](2026-12-28_25-FNC-2026-FSAO_437320.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
+| 28/12/2026 22:00 | 42/ESTE/2026 | [Achat de petit équipements et outillage](2026-12-28_42-ESTE-2026_437436.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
+| 28/12/2026 22:30 | 43/ESTE/2026 | [Achat de fournitures et de produits pour les travaux de terrain et de laboratoire](2026-12-28_43-ESTE-2026_437447.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 12:00 | 114/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_114-FSR-2026_437121.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 101/FSR/2026 | [Achat d'outillages dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, R](2026-12-29_101-FSR-2026_437074.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 103/FSR/2026 | [Achat d'outillages dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_103-FSR-2026_437381.md) | FACULTE DES SCIENCES- RABAT | RABAT |

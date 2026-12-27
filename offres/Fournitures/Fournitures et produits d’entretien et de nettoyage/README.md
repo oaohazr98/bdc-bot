@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 2026/DP/28 | [Achat de produits de nettoyage](2026-12-28_2026-DP-28_435976.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 29/12/2026 12:00 | 58/2026/81700 | [ACHAT DES PRODUIT D’ENTRETIEN AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_58-2026-81700_437206.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 29/12/2026 12:00 | 109/FSR/2026 | [Achat de produits de nettoyage pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_109-FSR-2026_437438.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
 ## Clôturés (265)

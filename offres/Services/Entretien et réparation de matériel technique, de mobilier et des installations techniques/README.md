@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (51)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | HLAT/18/2026 | [ENTRETIEN ET REPARATION DES PHOTOCOPIEURS](2026-12-29_HLAT-18-2026_437361.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 29/12/2026 12:00 | 38/ENSSUP/2026 | [Entretien et réparation de mobilier au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_38-ENSSUP-2026_437400.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 12:00 | 39/ENSSUP/2026 | [Entretien et réparation des installations techniques au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_39-ENSSUP-2026_437411.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 29/12/2026 12:00 | 33/2026/Menara | [Entretien et réparation de matériel technique, de mobilier et des installations techniques.](2026-12-29_33-2026-Menara_437435.md) | Arrondissement MENARA | MARRAKECH |
 | 29/12/2026 16:00 | 61/2026/81700 | [remise en état de fauteuils convertibles en une seule place avec habillage en simili cuir](2026-12-29_61-2026-81700_437372.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (98)
+## ⏳ En cours (99)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -94,6 +94,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 15/INV/2026 | [Travaux de démolition de trois bâtiments administratifs et d’une clôture – Direction provinciale de Tanger Assilah](2026-12-29_15-INV-2026_437169.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 29/12/2026 12:00 | 59/2026 | [Entretien et réparation des bâtiments administratifs](2026-12-29_59-2026_436714.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 | 29/12/2026 12:00 | AVISN56/2026 | [Fourniture et pose d’isolation pour data center pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du](2026-12-29_AVISN56-2026_437319.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
+| 29/12/2026 12:00 | 193FCT-FSAC/2026 | [Travaux d’aménagement des salles de Master à la FSAC-ADMINISTRATION-](2026-12-29_193FCT-FSAC-2026_437422.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 29/12/2026 13:00 | 131/2026/CHM6M | [Travaux de rénovation de la canalisation extérieur d’alimentation en eau potable, à l’arrière du bâtiment de la maternit](2026-12-29_131-2026-CHM6M_436690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |

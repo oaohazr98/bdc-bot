@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (57)
+## ⏳ En cours (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -60,7 +60,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | AVISN55/2026 | [Achat de fournitures de menuiserie pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digital Berk](2026-12-29_AVISN55-2026_437312.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 29/12/2026 12:00 | 137/ENSEM/2026 | [Achat de peintures et consommables pour réfection des locaux de l'ENSEM](2026-12-29_137-ENSEM-2026_437295.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 29/12/2026 12:00 | 50/2026/FLDM | [Achat de fournitures électriques au profit de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de Fès.](2026-12-29_50-2026-FLDM_437360.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
+| 29/12/2026 12:00 | 110/FSR/2026 | [Achat de fournitures électriques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_110-FSR-2026_437439.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:30 | 31/12/2026 | ❌ [Achat de fournitures électriques au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna (Relance).](2026-12-29_31-12-2026_437419.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
+| 29/12/2026 12:30 | 32/FEGKS/2026 | [Achat de fournitures électriques au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna (Relance).](2026-12-29_32-FEGKS-2026_437424.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 29/12/2026 15:00 | 93/FMPM/2026 | [Achat d’articles de plomberie sanitaire au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_93-FMPM-2026_436820.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 09/2026 | [Achat de matière d’œuvre et de petit outillage manuel destinés aux travaux pratiques de mécanique et d’électricité autom](2026-12-29_09-2026_436804.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | 83/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-28_83-FMPM-2026_436029.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 14:00 | 151/2026/FPL | [Achat de matériel scientifique Dans le cadre du projet Medacornet.](2026-12-28_151-2026-FPL_437333.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 17:00 | 73/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-28_73-FNC-ESTSB-26_437371.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 28/12/2026 21:15 | 194FCT-FSAC/2026 | [Achat de matériel scientifique pour Laboratoire de Mécanique et Physique des Hautes Énergies (LMPHE-FSAC)](2026-12-28_194FCT-FSAC-2026_437429.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 22:00 | 192FCT-FSAC/2026 | [Achat de matériel scientifique pour Laboratoire de Chimie Organique, Matériaux, Electrochimie et Environnement (LCOM2E-F](2026-12-28_192FCT-FSAC-2026_437290.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 29/12/2026 10:00 | 111/2026 | [Acquisition de microscope](2026-12-29_111-2026_436406.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 29/12/2026 10:00 | 13/12/INV/2026 | [Achat de matériel scientifique](2026-12-29_13-12-INV-2026_437412.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |

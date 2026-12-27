@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -41,6 +41,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:00 | 19MO/2026 | [Achat de Matière d'œuvre ,petit outillage et didactique pour la formation :Fourniture de linge plat et éponge pour l'hot](2026-12-28_19MO-2026_436507.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 | 28/12/2026 14:00 | 149/2026/FPL | [Achat d’articles de sport au profit de la Faculté Polydisciplinaire de Larache.](2026-12-28_149-2026-FPL_437327.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 15:00 | 82/2026 | [Acquisition du matériel et des équipements de cuisine au profit des services administratifs relevant de la direction pro](2026-12-28_82-2026_435927.md) | Direction Provinciale du MEN FES | FES |
+| 28/12/2026 23:00 | 32/ENCGM/2026 | [Acquisition de matériel de cuisine au profit de l'École Nationale de Commerce et de Gestion de Marrakech.](2026-12-28_32-ENCGM-2026_437450.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
+| 28/12/2026 23:30 | 33/ENCGM/2026 | [Achat de matériel de sport pour les clubs de l'ENCG Marrakech](2026-12-28_33-ENCGM-2026_437452.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 29/12/2026 09:00 | BC60/2026/91100 | [Achat de petit matériel de cuisine pour la Direction Régionale CNSS Rabat-Salé.](2026-12-29_BC60-2026-91100_437075.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
 | 29/12/2026 10:00 | 38CUAR2026 | [Achat de matériel de sport pour la Cité Universitaire Agdal](2026-12-29_38CUAR2026_437366.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 29/12/2026 12:00 | 56/2026/81700 | [ACHAT DE LINGE HOSPITALIER AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT](2026-12-29_56-2026-81700_437167.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |

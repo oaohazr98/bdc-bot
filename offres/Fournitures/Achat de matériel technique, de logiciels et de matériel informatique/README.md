@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (165)
+## ⏳ En cours (168)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -145,7 +145,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 20:30 | 3/FNC/2026 | [Achat de matériel informatique](2026-12-28_3-FNC-2026_437421.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
 | 28/12/2026 20:30 | 20/FNC/2026 | [Achat de matériel Informatique](2026-12-28_20-FNC-2026_437420.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 28/12/2026 20:30 | 10/FNC/2026 | [Achat de matériel informatique](2026-12-28_10-FNC-2026_437418.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
+| 28/12/2026 23:20 | 169/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE FICHE TECHNIQUE CACHETEE ET SIGNEE OBLIGATOIRE AVANT L'OUVERTURE](2026-12-28_169-ESTS-2026_437445.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 09:00 | 51/2026 | [ACHAT DES IMPRIMANTS](2026-12-29_51-2026_436661.md) | Commune de AIT AMIRA | CHTOUKA-AIT BAHA |
+| 29/12/2026 09:00 | 030/FLLAS/2026 | [Achat de matériel informatique et logiciels au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-29_030-FLLAS-2026_437368.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 29/12/2026 09:00 | 029/FLLAS/2026 | [Achat de matériel informatique pour le Laboratoire Analyse du discours et systèmes de connaissances de la Faculté des La](2026-12-29_029-FLLAS-2026_437353.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 29/12/2026 09:30 | 37/2026 | [Fournitures pour matériel informatique](2026-12-29_37-2026_436774.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | 050/2026 | [Acquisition de matériel informatique au profit de AMEE](2026-12-29_050-2026_436418.md) | AGENCE MAROCAINE POUR L’EFFICACITE ENERGETIQUE | RABAT |
 | 29/12/2026 10:00 | 25/2026 | [Acquisition de matériel informatique au profit du Centre Régional des Métiers de l'Education et de la Formation de la Ré](2026-12-29_25-2026_437154.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |

@@ -2,12 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 14:30 | 12/2026 | [TRAVAUX D’AMÉNAGEMENT DE L’ESPACE VERT DE LA MAISON COMMUNALE DE LA COMMUNE D’OULED HCINE – PROVINCE D’EL JADIDA.](2026-12-28_12-2026_437234.md) | Commune rurale de OULED HCINE | EL JADIDA |
 | 28/12/2026 15:00 | 26/2026/CRRAAGD | [Travaux d’aménagement et d’entretien des espaces verts du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-28_26-2026-CRRAAGD_437240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
+| 28/12/2026 22:00 | 74/2026 | [Travaux de clôture en grillage métallique d’un terrain agricole au Douar Anmes Commune ARBAA AIT AHMAD.](2026-12-28_74-2026_437427.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 29/12/2026 12:00 | 36/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_36-ENSSUP-2026_437258.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 

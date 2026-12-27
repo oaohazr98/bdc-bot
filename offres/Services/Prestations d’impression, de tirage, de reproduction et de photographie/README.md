@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -45,6 +45,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 17:50 | BC26/2026/ABHM | [Frais d’édition et d’impression](2026-12-28_BC26-2026-ABHM_437189.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 28/12/2026 18:30 | 070/2026 | [impression des supports de communication pour différentes formation et séminaires au profit Master spécialisé de la FLSH](2026-12-28_070-2026_437395.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 28/12/2026 18:30 | 10/2026 | [IMPRESSION ET FAÇONNAGE DE CHEMISES CARTONNÉES NÉCESSAIRES AU FONCTIONNEMENT DE L’AGENCE URBAINE DE LAAYOUNE SAKIA EL HA](2026-12-28_10-2026_437365.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
+| 28/12/2026 22:30 | 195FCT-FSAC/2026 | [Impressions pour la Journée Scientifique en collaboration avec l'ESITH le 2 Février (Equipe PGMB: laboratoire Santé, Env](2026-12-28_195FCT-FSAC-2026_437440.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 28/12/2026 23:30 | 99/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-28_99-FLSHM-MOH-2026_437453.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 09:00 | 074/2026 | [Prestation d’impression de livre pour le compte du Master spécialisé au sein de la faculté des lettres et des sciences h](2026-12-29_074-2026_437413.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 09:00 | 077/2026 | [Prestation d’impression de livre pour le compte du laboratoire Etudes en Langue et Linguistique de la FLSHAC](2026-12-29_077-2026_437417.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 09:00 | 076/2026 | [Prestation d’impression de livre pour le compte du Laboratoire de recherche sur les Différenciations Socio-anthropologiq](2026-12-29_076-2026_437416.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (91)
+## ⏳ En cours (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -77,7 +77,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 69/FNC/ESTSB/26 | [Acquisition et installation de banquettes modulaires, de tables d’appoint et d’un espace végétalisé dans le hall d’entré](2026-12-28_69-FNC-ESTSB-26_436493.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 28/12/2026 16:30 | 90/2026/TDL | [Achat de matériel et de mobilier de bureau](2026-12-28_90-2026-TDL_437310.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL, FQUIH BEN SALAH |
 | 28/12/2026 17:00 | 144/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-28_144-2026-ENSAO_437387.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 28/12/2026 21:15 | 08INV-FSAC/2026 | [Achat de matériel de bureau pour Administration-Centre copie (ADM-FSAC)](2026-12-28_08INV-FSAC-2026_437432.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 22:00 | 191FCT-FSAC/2026 | [Achat de mobilier de bureau pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_191FCT-FSAC-2026_437286.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | AVBC86/ENSC/2026 | [Achat de mobilier](2026-12-29_AVBC86-ENSC-2026_437433.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 29/12/2026 10:00 | 60/2026/EACCE | [Fourniture, installation et mise en service d’un climatiseur y compris toutes sujétions.](2026-12-29_60-2026-EACCE_436277.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | FES |
 | 29/12/2026 10:00 | 24/2026/AREP-MS | [Achat d'un climatiseur et d’une alarme de température au profit de l’Agence Régionale d'Exécution des Projets - Marrakec](2026-12-29_24-2026-AREP-MS_436793.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION MARRAKECH SAFI | MARRAKECH |
 | 29/12/2026 10:00 | BCHPAS/43/2026 | [Achat de matériel de bureau](2026-12-29_BCHPAS-43-2026_436945.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -89,6 +91,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 100/2026 | [Achat de matériel et de mobilier de bureau pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_100-2026_436885.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 29/12/2026 12:00 | 99/MOB/2026 | [Acquisition d’un fauteuil président et de fauteuils visiteurs au profit de la Faculté des Sciences Juridiques, Économiqu](2026-12-29_99-MOB-2026_435666.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 29/12/2026 12:00 | 29/DSHH/2026/GST-CS | [Fourniture et pose de stores enrouleurs et de caches à l’Hôpital Al Hassani et au Centre Médical de Proximité (CMP) de L](2026-12-29_29-DSHH-2026-GST-CS_437340.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 29/12/2026 14:00 | 33/FEGKS/2026 | [Achat de chaises de bureau au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna (Relance).](2026-12-29_33-FEGKS-2026_437426.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 29/12/2026 15:00 | 89/FMPM/2026 | [Achat de mobilier de bureau au profit de la Faculté de Médecine et de Pharmacie de Marrakech. ( voir le Modèle çi joint)](2026-12-29_89-FMPM-2026_436808.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 52/2026 | [Achat de Mobilier de Bureau.](2026-12-29_52-2026_437047.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES | RABAT, SALE, BENSLIMANE |
 | 29/12/2026 16:00 | consultation120/2026 | [ACHAT DE PHOTOCOPIEURS](2026-12-29_consultation120-2026_436651.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |

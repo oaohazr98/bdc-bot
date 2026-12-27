@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | 07/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-28_07-2026-4C_437358.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 28/12/2026 15:15 | 48/2026 | [Prestation de nettoyage professionnel approfondi après achèvement des travaux de construction De l’établissement de soin](2026-12-28_48-2026_437341.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 28/12/2026 19:30 | 29/2026 | [LA PRESTATION DE SURVEILLANCE ET DE GARDIENNAGE DES : BATIMENTS ADMINISTRATIFS /PARC/POINTS D’INTERVENTION ABRITANT DU G](2026-12-28_29-2026_436617.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
+| 28/12/2026 20:40 | 02/FNC/2027 | [La prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du ](2026-12-28_02-FNC-2027_437425.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
+| 28/12/2026 20:40 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-28_01-FNC-2027_437423.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 29/12/2026 10:00 | 15/ADS-CRDT/2026 | [Réalisation des prestations de nettoyage et d’entretien et d’embellissement des espaces verts dans le local de la coordi](2026-12-29_15-ADS-CRDT-2026_436768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DRAA - TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | 14/ADS-CRDT/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-29_14-ADS-CRDT-2026_436760.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DRAA - TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | 35/2026 | [Dégagement du sable et de déchets accumulés et de nettoyage du cimetière LAKHOIY à la ville El Marsa](2026-12-29_35-2026_437036.md) | Commune urbaine de EL MARSA | LAAYOUNE |

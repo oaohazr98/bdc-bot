@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (77)
+## ⏳ En cours (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:30 | 031/FLLAS/2026 | [Achat de fourniture de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-28_031-FLLAS-2026_437373.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 28/12/2026 17:00 | 22/2026 | [ACHAT DES RAMES DE PAPIER A4](2026-12-28_22-2026_437316.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 18:30 | 072/2026 | [Achat de valisettes pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-28_072-2026_437399.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 22/2026 | [Achat de Fourniture de Bureau](2026-12-29_22-2026_437291.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
 | 29/12/2026 09:30 | 112/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-29_112-12-FNC-2026_437382.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 10:00 | 38/2026 | [Fournitures de bureau, Produits d'impressions](2026-12-29_38-2026_436852.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
 | 29/12/2026 10:00 | BC-152-PR-2026 | [Achat de fournitures de bureau, de papeterie et de fournitures pour les examens, dossier inscription des étudiants au pr](2026-12-29_BC-152-PR-2026_437222.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
