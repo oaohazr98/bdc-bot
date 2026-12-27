@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 16:20 | 27-12/2026 | [Achat de billets de train et de TGV](2026-12-27_27-12-2026_437077.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 27/12/2026 20:00 | 82/2026 | [Organisation D'une Cérémonie En L'honneur Des Retraités Relevant du District Sanitaire M'diq Fnideq](2026-12-27_82-2026_437241.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 28/12/2026 09:00 | 36/2026/BC/CARTTH | [Réception Hébergement et Restauration pour foire Chefchaouen2027](2026-12-28_36-2026-BC-CARTTH_436352.md) | CHAMBRE DE L'ARTISANAT DE LA REGION TANGER TETOUAN AL HOCEIMA | CHEFCHAOUEN |
 | 28/12/2026 09:00 | 22J/EXP/2026 | [Prestations de restauration et de réception au profit des formateurs, organisateurs et cadres pédagogiques et administra](2026-12-28_22J-EXP-2026_436922.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'EL JADIDA | EL JADIDA |
@@ -48,10 +47,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 
-## Clôturés (513)
+## Clôturés (514)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 16:20 | 27-12/2026 | [Achat de billets de train et de TGV](2026-12-27_27-12-2026_437077.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 27/12/2026 13:00 | 13/12/FNC/2026 | [Frais d’hébergement des invités pour le compte de la Faculté de Médecine et de pharmacie de Laayoune](2026-12-27_13-12-FNC-2026_436828.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 27/12/2026 13:00 | 62/2026/CRRAE | [Hébergement au profit du personnel de Centre Régional de la Recherche Agronomique d’Errachidia.](2026-12-27_62-2026-CRRAE_436757.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | MEKNES, RABAT, KENITRA, CASABLANCA, MARRAKECH, ZAGORA |
 | 27/12/2026 13:00 | 26-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2026-12-27_26-12-2026_436728.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
@@ -151,4 +151,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:00 | 13/BC/2026 | [Frais d’hébergement, restauration et de réception, Commune de Tancherfi, Caïdat Mestegmeur, Cercle El Aioun, Province de](2026-12-23_13-BC-2026_434154.md) | Commune rurale de TANCHERFI | TAOURIRT |
 | 23/12/2026 14:00 | 34/2026/BC/CTN | [restauration à l’occasion des fêtes nationales et réception des invités de la commune, année 2026 .](2026-12-23_34-2026-BC-CTN_434031.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 23/12/2026 14:00 | 70FC/2026 | [Prestation de restauration](2026-12-23_70FC-2026_434307.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 23/12/2026 14:00 | 69FC/2026 | [Prestation de restauration](2026-12-23_69FC-2026_434288.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |

@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (70)
+## ⏳ En cours (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 27/12/2026 16:00 | 01/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-27_01-2026_434632.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
-| 27/12/2026 16:00 | 34/FNC/2026 | [Achat de fournitures de bureau au profit de l’Ecole Supérieure de Technologie Ouarzazate.](2026-12-27_34-FNC-2026_437037.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 27/12/2026 20:00 | 02/20 | [https://www.marchespublics.gov.ma/bdc/agent/consultation/show/434632](2026-12-27_02-20_436689.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 23:00 | 09/2026 | [Achat de divers fournitures de bureau au profit de l'Agence Urbaine de Laâyoune Sakia El Hamra](2026-12-27_09-2026_437212.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 28/12/2026 08:00 | 131/2026 | [l’achat des fournitures de bureau au profit de la polyclinique CNSS Sidi Bernoussi](2026-12-28_131-2026_436780.md) | POLYCLINIQUE CNSS – SIDI BERNOUSSI | CASABLANCA |
@@ -74,13 +71,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 10:30 | 04RCS/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Région Casablanca Settat.](2026-12-29_04RCS-2026_436972.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION CASABLANCA SETTAT | CASABLANCA |
 | 29/12/2026 12:00 | 27/2026/FDAS | [Achat de fournitures de bureau pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-29_27-2026-FDAS_436853.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 29/12/2026 12:00 | 101/FB/2026 | [Achat de fournitures de bureau](2026-12-29_101-FB-2026_436673.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
+| 29/12/2026 15:30 | 43/BC/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_43-BC-2026_437494.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (636)
+## Clôturés (639)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 16:00 | 01/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-27_01-2026_434632.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
+| 27/12/2026 16:00 | 34/FNC/2026 | [Achat de fournitures de bureau au profit de l’Ecole Supérieure de Technologie Ouarzazate.](2026-12-27_34-FNC-2026_437037.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 13:00 | 50FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-27_50FCN2026_436845.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 27/12/2026 12:30 | 39/ENSAH/2026 | [Achat de fournitures de bureau au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-27_39-ENSAH-2026_436842.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 27/12/2026 12:00 | 185FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_185FCT-FSAC-2026_436775.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -178,6 +179,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 27/BI/2026/STT | [Achat de fourniture de bureau au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-23_27-BI-2026-STT_434427.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 23/12/2026 16:00 | 03/SM/2026 | [Achat de fournitures de bureau au profit de l’ANAPEC Régionale Souss Massa](2026-12-23_03-SM-2026_434066.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION SOUSS MASSA | AGADIR IDA OU TANANE |
 | 23/12/2026 16:00 | 57/2026 | [Achat de fourniture de bureau pour l'Agence Urbaine de Tétouan](2026-12-23_57-2026_433787.md) | AGENCE URBAINE DE TETOUAN | TETOUAN |
-| 23/12/2026 15:00 | 46/2026 | [Achat de fournitures de bureau au profit de l’éducation non formelle relevant de la direction provinciale du MENPFPQ de ](2026-12-23_46-2026_434157.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
-| 23/12/2026 15:00 | 27/EXP/2026 | [Achat de fournitures de bureau au profit formation continue (école+collège pionnier) relevant de la direction provincial](2026-12-23_27-EXP-2026_433953.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 15:00 | 25/EXP/2026 | [Achat de Fournitures de Bureau au profit des établissements scolaires relevant de la Direction Provinciale de TAOURIRT– ](2026-12-23_25-EXP-2026_433950.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |

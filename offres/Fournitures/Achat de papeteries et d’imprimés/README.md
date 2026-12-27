@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 15:00 | 51/2026/DRPS | [Edition, Fourniture et pose de la signalisation et signalétique des Établissements de Formation Professionnelle relevant](2026-12-27_51-2026-DRPS_436982.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
-| 27/12/2026 15:20 | BC-127/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Juridiques et Politiques Béni Mellal](2026-12-27_BC-127-2026_437001.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 27/12/2026 15:20 | BC-126/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Appliquées Béni Mellal](2026-12-27_BC-126-2026_436991.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 28/12/2026 09:00 | 95/12/FNC/2026 | [Fourniture et Impression des papiers à en-tête et d’enveloppes personnalisées](2026-12-28_95-12-FNC-2026_437035.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
@@ -24,10 +21,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 09:00 | BC61/2026/91100 | [Edition en couleur des imprimés pour les agences rattachées à la Direction Régionale CNSS Rabat Salé.](2026-12-30_BC61-2026-91100_437164.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (103)
+## Clôturés (106)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 15:20 | BC-127/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Juridiques et Politiques Béni Mellal](2026-12-27_BC-127-2026_437001.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 27/12/2026 15:20 | BC-126/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Appliquées Béni Mellal](2026-12-27_BC-126-2026_436991.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 27/12/2026 15:00 | 51/2026/DRPS | [Edition, Fourniture et pose de la signalisation et signalétique des Établissements de Formation Professionnelle relevant](2026-12-27_51-2026-DRPS_436982.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
 | 27/12/2026 14:15 | 50/2026/DRPS | [: Impression des livrets de formation alternée et des livrets et contrats d'apprentissage du programme TADAROJ 2026-2027](2026-12-27_50-2026-DRPS_436942.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 26/12/2026 17:25 | 48/2025/cmcgon | [Edition et impression des ressources formatives destinées à la médiathèque du CMC Guelmim](2026-12-26_48-2025-cmcgon_436539.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM |
 | 26/12/2026 16:00 | 88-2026-BF | [Prestation d’achat de papeterie pour le corps pédagogique.](2026-12-26_88-2026-BF_436442.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
@@ -125,6 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 16:00 | 87/2026 | [Achat de Rame de papier A4 - 80 g au profit de la Prison Locale de Tétouan](2026-12-11_87-2026_426333.md) | DIRECTEUR DE LA PRISON CIVILE DE TETOUAN | TETOUAN |
 | 11/12/2026 16:00 | 144/2026 | [ACHAT DES AGENDAS ET COFFRETS POUR LES FONCTIONNAIRES ET AGENTS RELEVANT DE LA PROVINCE DE BENSLIMANE.](2026-12-11_144-2026_426421.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 11/12/2026 15:30 | 22/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-11_22-2026_426286.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |
-| 11/12/2026 15:00 | 09/2026/DPAC | [Achat de papeterie au profit de l’agence d’artisanat de l'économie solidaire d’Ouazzane relevant de la direction provinc](2026-12-11_09-2026-DPAC_426069.md) | DELEGUE PROVINCIAL DE L'ARTISANAT CHEFCHAOUEN | OUEZZANE |
-| 11/12/2026 15:00 | 11/2026 | [ACHAT DES PAPIERS EN FAVEUR DE LA COMMUNE DE TAMOROT](2026-12-11_11-2026_426020.md) | Commune rurale de TAMOROT | CHEFCHAOUEN |
-| 11/12/2026 15:00 | 116/ITPM/2026 | [Achat de rames de papier pour l’ITPM Larache](2026-12-11_116-ITPM-2026_425500.md) | Institut de Technologie des Pêches Maritimes de Larache | LARACHE |

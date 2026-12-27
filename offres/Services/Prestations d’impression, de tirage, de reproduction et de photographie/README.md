@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (50)
+## ⏳ En cours (48)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 16:00 | 85/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit de la Faculté des lettres et des sciences humai](2026-12-27_85-flb-2026_437051.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 27/12/2026 16:00 | consultation12/2026 | [Frais d'organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 28 /29 Décem](2026-12-27_consultation12-2026_436691.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
-| 27/12/2026 16:10 | consultation13/2026 | [Frais d’organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 30 /31 Décem](2026-12-27_consultation13-2026_436720.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 08:30 | 23/2026/ABHM | [Frais d’édition et d’impression](2026-12-28_23-2026-ABHM_436537.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 28/12/2026 09:00 | 33/ENSSUP/2026 | [Prestations d’impression, de tirage, de reproduction et de photographie au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_33-ENSSUP-2026_436575.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 09:00 | 493/ENA/2026 | [Prestation d'impression de supports de communication pour l'ENA de Meknès ( projet ASTER)](2026-12-28_493-ENA-2026_434934.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -56,11 +53,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 29/12/2026 14:30 | 239/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-29_239-2026_437466.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 29/12/2026 15:30 | 42/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_42-BC-2026_437491.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 
-## Clôturés (315)
+## Clôturés (318)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 16:10 | consultation13/2026 | [Frais d’organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 30 /31 Décem](2026-12-27_consultation13-2026_436720.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 27/12/2026 16:00 | 85/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit de la Faculté des lettres et des sciences humai](2026-12-27_85-flb-2026_437051.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 27/12/2026 16:00 | consultation12/2026 | [Frais d'organisation de colloques et de séminaires à l’occasion du séminaire international qui aura lieu le 28 /29 Décem](2026-12-27_consultation12-2026_436691.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 27/12/2026 14:00 | 20/2026 | [Conception, Fourniture et Impression des agendas et d’autres produits et accessoires pour le compte de l’Agence Urbaine ](2026-12-27_20-2026_436533.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
 | 27/12/2026 14:00 | 57/12/FNC/2026 | [Prestations d’impression.](2026-12-27_57-12-FNC-2026_436904.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 13:30 | 126/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-27_126-2026_433114.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -158,6 +159,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 30/2026 | [Impressions pour la Commune Sidi Kacem](2026-12-23_30-2026_433809.md) | Commune urbaine de SIDI KACEM | SIDI KACEM |
 | 23/12/2026 10:00 | 57/2026 | [Impression de diplômes sécurisés pour le compte de l'Ecole Normale Supérieure de Fès.](2026-12-23_57-2026_433851.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 23/12/2026 09:00 | 020/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté des sciences appliquées de Safi.](2026-12-23_020-2026_433933.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
-| 22/12/2026 18:00 | 016/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté Sciences Humaines et Sociales de Safi.](2026-12-22_016-2026_433911.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
-| 22/12/2026 16:00 | BC34/2026/ABHS | [Impression et édition des documents pour le compte de l’Agence du bassin hydraulique du Sebou sise dans la wilaya de Fès](2026-12-22_BC34-2026-ABHS_429198.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
-| 22/12/2026 16:00 | 63/2026 | [Prestations d’impression pour le compte de l’Agence de l’Oriental.](2026-12-22_63-2026_433146.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |

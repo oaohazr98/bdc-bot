@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 15:30 | 227/2026 | [Achat de matériel de mesure pour l'ENSA Safi](2026-12-27_227-2026_437013.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 17:30 | 47/2026 | [Fourniture, pose et mise en marche des détecteurs enregistreurs de la température](2026-12-27_47-2026_437165.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 27/12/2026 18:00 | 83/2026 | [Acquisition d'outillage et matériel de recherche pour le laboratoire LIPIM (ressources issues des primes de publications](2026-12-27_83-2026_436697.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 28/12/2026 08:00 | 19/12/FNC/2026 | [Achat de matériel Scientifique; Département Physique](2026-12-28_19-12-FNC-2026_437041.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
@@ -37,10 +36,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 99/FSR/2026 | [Achat de matériel scientifique dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn](2026-12-29_99-FSR-2026_437038.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 14:00 | 88/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_88-FMPM-2026_436676.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 
-## Clôturés (93)
+## Clôturés (94)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 15:30 | 227/2026 | [Achat de matériel de mesure pour l'ENSA Safi](2026-12-27_227-2026_437013.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 12:00 | 181FCT-FSAC/2026 | [Achat de Matériel scientifique pour laboratoire de Génie des Matériaux, des Procédés et de l'Environnement (GeMaPE-FSAC)](2026-12-27_181FCT-FSAC-2026_436612.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 26/12/2026 12:00 | 113/FSTM/2026 | [Achat de matériel scientifique pour laboratoire L3G à la FSTM](2026-12-26_113-FSTM-2026_436111.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
 | 26/12/2026 12:00 | 151/2026 | [Acquisition de matériel scientifique](2026-12-26_151-2026_436109.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -35,6 +35,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 3/IFMD/2026 | [Achat de Matériel d’enseignement pour la Faculté de Médecine Dentaire de Casablanca](2026-12-29_3-IFMD-2026_436249.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
 | 29/12/2026 12:00 | 5.CPGELMIF2026 | [Achat de fournitures d'enseignement (consommables pour imprimantes 3D et machine CNC)](2026-12-29_5-CPGELMIF2026_437394.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
 | 29/12/2026 12:00 | 96/FSR/2026 | [Achat de matériel d'enseignement pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_96-FSR-2026_437378.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 15:40 | 173/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-29_173-ESTS-2026_437497.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 16:30 | 056/2026 | [Acquisition de livres pour la bibliothèque universitaire Mohammed Sekkat](2026-12-29_056-2026_437493.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
 | 30/12/2026 10:00 | 078/2026 | [Achat de livres pour le compte de la FLSHAC](2026-12-30_078-2026_437428.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 
 ## Clôturés (158)

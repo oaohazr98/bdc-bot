@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 15:00 | 33/FNC/2026 | [Achat de matériel Informatique](2026-12-27_33-FNC-2026_436999.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
-| 27/12/2026 15:00 | 58/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE](2026-12-27_58-2026_435437.md) | Commune rurale de SIDI AHMED CHERIF | OUEZZANE |
 | 27/12/2026 17:00 | 19/12/HB/2026 | [Achat de matériel informatique pour MED-AGRIPLAST](2026-12-27_19-12-HB-2026_436835.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 27/12/2026 18:00 | 142/2026/ENSAO | [Achat de matériel informatiques](2026-12-27_142-2026-ENSAO_437179.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 18:00 | 80/2026 | [Achat de matériel informatique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-27_80-2026_437176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
@@ -166,18 +164,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | 54/2026 | [Achat de Mat info souris](2026-12-29_54-2026_437044.md) | CITE UNIVERSITAIRE SAISS III FES | FES |
 | 29/12/2026 16:00 | 103/2026/DRANEF-FM | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Fès Meknè](2026-12-29_103-2026-DRANEF-FM_437279.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
 | 29/12/2026 16:00 | 92/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE](2026-12-29_92-2026_437402.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
+| 29/12/2026 16:30 | 176/ESTS/2026 | [MATERIEL INFORMATIQUE](2026-12-29_176-ESTS-2026_437501.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 17:30 | 30/DSHH/2026/GST-CS | [Achat, livraison , installation et mise en service de 77 téléviseurs avec supports muraux, destinés aux services hospita](2026-12-29_30-DSHH-2026-GST-CS_437385.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 30/12/2026 10:00 | 06/2026 | [ACHAT D'IMPRIMANTE A BADGE POUR LE COMPTE DU CONSEIL SUPERIEUR DU POUVOIR JUDICIAIRE.](2026-12-30_06-2026_436827.md) | Conseil Supérieur du Pouvoir Judiciaire | MAROC, RABAT |
 | 30/12/2026 12:00 | 26/2026 | ❌ [achat de fourniture pour matériel informatique au profit du Conseil Provincial de Berkane -Province de Berkane-](2026-12-30_26-2026_416635.md) | Province de BERKANE | BERKANE |
 | 30/12/2026 12:00 | 06/BI/2026 | [Acquisition d'ordinateurs de bureau complets (unité centrale, écran, clavier, souris et licences) pour les services de l](2026-12-30_06-BI-2026_436898.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
+| 30/12/2026 12:00 | 10/2026/CARMS | [Acquisition, installation et mise en exploitation de matériel informatique](2026-12-30_10-2026-CARMS_437498.md) | CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI | MARRAKECH |
 | 30/12/2026 14:00 | ASI26-00063 | [Demande de devis pour fourniture et installation murale d'une solution d'affichage professionnel, de suivi opérationnel ](2026-12-30_ASI26-00063_435783.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 30/12/2026 14:00 | 36/26 | [Acquisition de matériels informatiques pour le compte de l’Agence Urbaine de Fès. Caution provisoire : • Une caution ban](2026-12-30_36-26_437099.md) | AGENCE URBAINE DE FES | FES |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
-## Clôturés (1346)
+## Clôturés (1348)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 15:00 | 33/FNC/2026 | [Achat de matériel Informatique](2026-12-27_33-FNC-2026_436999.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 27/12/2026 15:00 | 58/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE](2026-12-27_58-2026_435437.md) | Commune rurale de SIDI AHMED CHERIF | OUEZZANE |
 | 27/12/2026 12:00 | 30/ENCGM/2026 | [Acquisition d’un ordinateur portable au profit de l’École Nationale de Commerce et de Gestion (ENCG) de Marrakech.](2026-12-27_30-ENCGM-2026_436339.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 27/12/2026 12:00 | 29/ENCGM/2026 | [Acquisition de tablettes numériques au profit de l'École Nationale de Commerce et de Gestion (ENCG) de Marrakech.](2026-12-27_29-ENCGM-2026_435566.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 27/12/2026 12:00 | 182FCT-FSAC/2026 | [Achat de Matériel informatique pour Laboratoire de Physique des Hautes Énergies et Matière Condensée(LPHEMaC-FSAC)](2026-12-27_182FCT-FSAC-2026_436618.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -276,5 +278,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 14:00 | 55/2026/CRRAM | [Achat de matériel technique et scientifique et de laboratoire.](2026-12-25_55-2026-CRRAM_421752.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 | 25/12/2026 13:00 | 16/HB/2026/MRK | [Achat de matériel technique pour laboratoire d’amélioration des plants du CRRA de Marrakech](2026-12-25_16-HB-2026-MRK_435531.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 13:00 | 17/DR-OUJDA/2026 | [L'Achat du matériel informatique pour les centres sociaux relevant de la Direction Régionale de l’Entraide Nationale de ](2026-12-25_17-DR-OUJDA-2026_435388.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD |
-| 25/12/2026 13:00 | 120/FSTE-2026 | [Achat de matériel informatique destiné au Département de Géosciences de la FST Errachidia](2026-12-25_120-FSTE-2026_435600.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 25/12/2026 13:00 | 02/27/ELARJAT1 | [Achat d’onduleur On-Line à double conversion de 30 kVA/27 kW destiné à la protection du système de vidéosurveillance](2026-12-25_02-27-ELARJAT1_435581.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 1 | SALE |
