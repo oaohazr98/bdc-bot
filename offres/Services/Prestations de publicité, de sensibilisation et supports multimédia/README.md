@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 17:40 | BC25/2026/ABHM | [Frais de production et de diffusion de support de communication / Réunion du Conseil du Bassin Hydraulique de la Moulouy](2026-12-28_BC25-2026-ABHM_437180.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | BERKANE |
 | 29/12/2026 12:00 | 71/2026 | [Publicité et référencement de l’Application Mobile ARTISWAY dédiée aux points d’intérêt en lien avec l’artisanat.](2026-12-29_71-2026_436726.md) | MAISON DE L’ARTISAN | RABAT |
+| 29/12/2026 18:00 | 11/2026 | [Impression et façonnage de cinquante (50) exemplaires de l’ouvrage « Restructuration des quartiers de la ville d’Es-Sema](2026-12-29_11-2026_437506.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
 
 ## Clôturés (11)
 

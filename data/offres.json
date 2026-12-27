@@ -1259351,5 +1259351,999 @@
   ],
   "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-30_23-2026_435018.md",
   "ajoute_le": "27/12/2026 16:25"
+ },
+ "437517": {
+  "id": 437517,
+  "ref": "36/FEGKS/2026",
+  "objet": "Travaux d’aménagement de la salle de cours 3 de la Faculté d’Économie et de Gestion El Kelâa des Sraghna : fourniture et pose de stores.Relance",
+  "acheteur": "FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA",
+  "lieu": "EL KELAA DES SRAGHNA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "27/12/2026 19:09",
+  "date_limite": "30/12/2026 10:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437517",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Travaux d’aménagement : fourniture et pose de stores Dimensions de chaque fenêtre (L × H) : 5 m × 1,56 m",
+    "specs": "▪ Stores d’intérieur pour fenêtres et baies vitrées de la salle de cours 3 ▪ Type : à lamelles verticales ▪ Un store par fenêtre, la couvrant entièrement, en un ou plusieurs panneaux ▪ Matériau résistant aux UV et facile d’entretien ▪ Tous accessoires de fixation et de fonctionnement compris (supports, mécanisme de manœuvre, fixations, etc.) ▪ Fourniture, pose et réglage par le prestataire.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Un an minimum, pièces et main-d’œuvre, contre tout défaut de fabrication, de pose ou de fonctionnement, à compter de la réception."
+   }
+  ],
+  "conditions": [
+   "pièces et main- d’œuvre, contre tout défaut de fabrication, de pose ou de",
+   "Lieu d’exécution : La Faculté d’Économie et de Gestion El Kelâa des Sraghna (Salle de cours 3).",
+   "Délai d’exécution ou date de livraison de la prestation : 3 jours après l’approbation du bon de commande.",
+   "Date et heure limites de réception des devis des concurrents : 30/12/2026 à 10h30min Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse http://www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_achat_36_FEGKS_2026_relance....zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437517/58264646"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-30_36-FEGKS-2026_437517.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437516": {
+  "id": 437516,
+  "ref": "178/ESTS/2026",
+  "objet": "ACHAT DE MATERIEL DE DIAGNOSTIC DE RECHERCHE DE DETECTION DE SIGNALISATION DE DEFAUT DE MATERIEL DE MESURE",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et",
+  "mise_en_ligne": "27/12/2026 19:05",
+  "date_limite": "29/12/2026 19:15",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437516",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "console pédagogique de base pour l'étude de l'électronique analogique et numérique",
+    "specs": "console pédagogique de base pour l'étude de l'électronique analogique et numérique. Structure : boîtier métallique robuste, compact et adapté à une utilisation intensive en laboratoire. Alimentation : alimentation électrique intégrée avec tensions continues régulées et protégées. Électronique analogique : circuits de base permettant l'étude des composants et fonctions électroniques analogiques. Électronique numérique : circuits logiques combinatoires et séquentiels. Simulation de défauts : système intégré permettant l'introduction de pannes et de défauts dans les circuits étudiés. Commande des défauts : commutateurs de simulation protégés et accessibles à l'enseignant. Nombre de commutateurs : environ 32 commutateurs de modification des circuits et de simulation de défauts. Protection électrique : protection contre les courts-circuits, les surintensités et les inversions de polarité. Connexion : connecteurs adaptés au raccordement de cartes pédagogiques interchangeables. Signalisation : voyants lumineux indiquant l'état de fonctionnement et la mise sous tension. Accessoires : cordons de connexion, câbles d'alimentation et adaptateurs nécessaires. avec cartes pédagogiques complémentaires Documentation : manuel technique, guide pédagogique et fiches de travaux pratiques. Utilisation : laboratoires l'électronique, électrotechnique et maintenance électronique",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et/2026-12-29_178-ESTS-2026_437516.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437515": {
+  "id": 437515,
+  "ref": "12/2026/CARMS",
+  "objet": "Achat de fourniture de bureau",
+  "acheteur": "CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI",
+  "lieu": "MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "27/12/2026 18:42",
+  "date_limite": "30/12/2026 13:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437515",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Ram de papier A4",
+    "specs": "Ram de papier A4 90 g 1er choix",
+    "Unité de mesure": "Ram",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Stylo a bille bleu",
+    "specs": "Stylo a bille bleu",
+    "Unité de mesure": "Boite",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Ruban effaceur blanco",
+    "specs": "Ruban effaceur blanco 1er choix",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Boites à archive",
+    "specs": "Boites à archive en carton petit format",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Boites à archive",
+    "specs": "Boites à archive en carton grand format",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "Toner Canon 728BK original Noir",
+    "specs": "Toner Canon 728BK original Noir Pour imprimante Canon i-Sensys MF4870 dn",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d’exécution : Siège de la chambre d’agriculture de la région de Marrakech Safi à Marrakech.",
+   "Délai d’exécution : 2 Jours à compter du lendemain de la notification du bon de Commande.",
+   "Date et heure limites de réception des devis des concurrents : 30/12/2026 à 13h30.",
+   "Les plis de concurrents sont déposés par voie électronique dans le portail des marchés publics: www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat (1).zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437515/58264204"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2026-12-30_12-2026-CARMS_437515.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437514": {
+  "id": 437514,
+  "ref": "12/2026/INV/BM",
+  "objet": "ACQUISITION DE MATERIEL DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL",
+  "lieu": "BENI MELLAL",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel et de mobilier de bureau",
+  "mise_en_ligne": "27/12/2026 18:14",
+  "date_limite": "30/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437514",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Copieur multifonction couleur",
+    "specs": "Copieur-imprimante numérique 25 pages par minute en couleur et en noir & blanc Interface utilisateur : Écran tactile couleur orientable de 7 pouces avec technologie multi-touche et disposition simplifiée. Formats papier : A6-A3 Unité recto-verso incluse 2 Magasins de 500 feuilles By-pass 100 feuilles Mémoire standard 6 Go de Ram Ports / connexions : USB, Ethernet Disque dur SSD 250 Go inclus Interfaces Ethernet 10/100/1000 Base T et USB 2.0 Interface USB pour scan/impression/enregistrement depuis une clé USB Chargeur-retourneur de documents Meuble support Deux jeux de toner",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 AN"
+   },
+   {
+    "num": "#2",
+    "designation": "Relieuse électrique pour reliures métallique",
+    "specs": "Relieuse électrique pour reliures métallique (Configuration minimale) : Type de reliure : Anneaux métalliques Anneaux métalliques : 23 et 34 boucles Format à relier : A4 / A5 / A3 (sur la largeur) Capacité de perforation maxi : 25 feuilles 80 g/m² Type de perforation : Electrique Pas de perforation : Pas 2:1, Pas 3:1 Capacité de reliure maxi : 250 feuilles 80 g/m Fonctions perforation et reliure ét Perforation électrique Sélecteur de diamètre de reliure Tiroir de récupération des confettis Trappe d'ouverture sur tiroir des confettis Tiroir de stockage des anneaux Tiroir de stockage des plats de couverture Capot de protection Rangement facile : relieuse pliable Sélecteur d'épaisseur de fermeture Indicateur lumineux position \"ON\" Pince de maintien du peigne. Fourni avec des anneaux métalliques (peignes métalliques / double-boucle) : 200 anneaux 8 mm + 200 anneaux 10mm + 200 anneaux mm + 200 anneaux 14 mm",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "1 AN"
+   },
+   {
+    "num": "#3",
+    "designation": "Machine à relier- Encolleuse",
+    "specs": "Machine à relier- Encolleuse (Configuration minimale) Type : Automatique Longueur maximale du livre relié : 380 mm (A 4) Afficheur intelligent pour afficher les différents réglages et états de format. L’épaisseur maximale du livre de reliure : 50 mm Taille de couverture réglable Vitesse de reliure : 200 livres/h Type de glissement : en ligne droite Système de fraisage pour assurer la fixation de la colle sur toute la surface du dos du livre Temps de fusion de la colle : environ 25 minutes. Fourni avec 5Kg de Colle thermofusible",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Massicot Électrique",
+    "specs": "Capacité de coupe : jusqu’à 800 feuilles (60 mm) Largeur de coupe : 490 mm Précision : ± 0,3 mm Type : électrique / automatique Puissance : 1.3 KW Dimensions : 90 × 93 × 95 cm Poids : 180 kg",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "des procédures, des documents et des pièces relatifs aux marchés publics.",
+   "▪ Lieu d’exécution : SIEGE DIRECTION PROVINCIAL BENI MELLAL.",
+   "▪ Délai d’exécution : 03 jours (à partir de la date d’attribution du BC).",
+   "▪ Date et heure limite de réception des devis des concurrents : Le 30/12/2026 à 10h00."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "12 inv 2026 materiel.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437514/58263781"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel et de mobilier de bureau/2026-12-30_12-2026-INV-BM_437514.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437513": {
+  "id": 437513,
+  "ref": "11/2026/CARMS",
+  "objet": "Fourniture et installation d'une pompe de relevage pour fosse",
+  "acheteur": "CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI",
+  "lieu": "MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de",
+  "mise_en_ligne": "27/12/2026 18:14",
+  "date_limite": "30/12/2026 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437513",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "pompe de relevage pour fosse",
+    "specs": "• Pompe de relevage submersible pour eaux chargées, puissance 1,5 CV, alimentation monophasée 220 V. • Raccordement d'un clapet anti-retour, de tuyauterie PVC pression Ø 63 mm (PN 16 bars) et des accessoires de raccordement nécessaires (coudes, manchons, colliers, etc.). • Raccordement électrique complet (avec protection et commande adaptées), essais de fonctionnement et mise en service. • Main-d'œuvre d'installation comprise.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Fourniture et installation d'une pompe de relevage pour fosse.",
+   "Main-d'œuvre d'installation comprise.",
+   "Lieu d’exécution : Siège de la chambre d’agriculture de la région de Marrakech Safi à Marrakech Délai d’exécution : 20 jours Date et heure limites de réception des devis des concurrents : 30/12/2026 à 13H00.",
+   "Les plis de concurrents sont déposés par voie électronique dans le portail des marchés publics: www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437513/58263774"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de/2026-12-30_11-2026-CARMS_437513.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437512": {
+  "id": 437512,
+  "ref": "90/2026/SAD/GSTTTA",
+  "objet": "L’achat des tablettes tactiles professionnelles pour les besoins de l’Hôpital Universitaire Général Mohammed VI -Tanger.",
+  "acheteur": "GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "27/12/2026 18:08",
+  "date_limite": "30/12/2026 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437512",
+  "articles": [
+   {
+    "num": "#UNIQUE",
+    "designation": "TABLETTE TACTILE PROFESSIONNELLE",
+    "specs": "Système d’exploitation Android 14 ou version ultérieure ; processeur Octa-Core ou performances équivalentes ; mémoire vive 8 Go minimum ; stockage interne 128 Go minimum, extension par carte mémoire externe souhaitable ; écran tactile multipoint de 10,5 à 11,5 pouces, technologie LCD ou équivalente, résolution Full HD minimum ; Wi-Fi 6 ou supérieur, Bluetooth 5.2 minimum, interface USB Type-C, compatible avec les réseaux sans fil locaux de l’établissement ; batterie rechargeable intégrée, autonomie adaptée à une utilisation professionnelle quotidienne, recharge USB Type-C ; caméra arrière 8 MP minimum, caméra frontale 5 MP minimum ; conception compacte et ergonomique adaptée à la manipulation à la main ; accessoires fournis : chargeur secteur, câble USB Type-C, stylet tactile compatible et housse de protection adaptée au modèle propose.",
+    "Unité de mesure": "UNITE",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Documentation technique des références demandées, au plus tard le 30/12/2026 à 14h30. Toute documentation déposée après ce délai ne sera pas prise en considération."
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution: Tangerf Delai d'execution : 7 Jours Les concurrents sont tenus de deposer, auService Achats Divers de laDirection Genale du Groupement Sanitaire Territorial Tanger-Tetouan-Al Hoceima (Route de Rabat Km 17 - Guezenaya - Tanger), une documentation",
+   "technique desreferences demandees,auplus tard le30/12/2026a 14h30.Toute documentation deposee apres ce delai ne sera pas prise en consideration.",
+   "Les plisdesconcurrentsdoiventetredeposespar voieélectroniqueauportaildesmarchéspublics:"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHATS 90-2026-SAD-GSTTTA.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437512/58263679"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2026-12-30_90-2026-SAD-GSTTTA_437512.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437511": {
+  "id": 437511,
+  "ref": "35/FEGKS/2026",
+  "objet": "Achat de matériel audio-visuel pour la Faculté d’Économie et de Gestion El Kelâa des Sraghna.",
+  "acheteur": "FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA",
+  "lieu": "EL KELAA DES SRAGHNA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel audiovisuel, sonore et de mise en lumière",
+  "mise_en_ligne": "27/12/2026 17:52",
+  "date_limite": "30/12/2026 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437511",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Téléviseur LED 4K UHD connecté (Smart TV) 50 pouces minimum",
+    "specs": "▪ Écran LED, 50 pouces (≈ 125 cm) minimum ▪ 4K UHD (3 840 × 2 160 pixels) minimum ▪ Rafraîchissement : 50 Hz minimum ▪ Image : compatible HDR10 ou équivalent ▪ Son intégré : 2 canaux, 20 W (RMS) minimum ▪ Fonctions connectées : système intégré avec accès aux applications. ▪ Tuner numérique intégré : terrestre (DVB-T2) et satellite (DVB-S2), ou équivalent ▪ Connectique : 3 ports HDMI minimum, dont 1 avec retour audio (ARC ou eARC) ; 1 port USB minimum ; 1 port Ethernet (RJ45) ▪ Sans fil : Wi-Fi 5 minimum et Bluetooth ▪ Fixation murale VESA ; secteur 220-240 V ▪ Livré avec pieds, télécommande et piles et cordon d’alimentation.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie de 1 an minimum, pièces et main-d’œuvre, à compter de la réception, contre tout défaut de fabrication ou de fonctionnement. Certificat de garantie mentionnant le numéro de série, remis à la livraison"
+   }
+  ],
+  "conditions": [
+   "Garantie de 1 an minimum, pièces et main-d’œuvre, à compter de la",
+   "réception, contre tout défaut de fabrication ou de fonctionnement.",
+   "Certificat de garantie mentionnant le numéro de série,",
+   "remis à la livraison.",
+   "Lieu d’exécution : La Faculté d’Économie et de Gestion El Kelâa des Sraghna.",
+   "Délai d’exécution ou date de livraison de la prestation : 3 jours après l’approbation du bon de commande.",
+   "Date et heure limites de réception des devis des concurrents : 30/12/2026 à 10h00min Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse http://www.marchespublics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_achat_35_FEGKS_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437511/58263497"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-30_35-FEGKS-2026_437511.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437510": {
+  "id": 437510,
+  "ref": "177/ESTS/2026",
+  "objet": "ACHAT DE MOBILER D'ENSEIGNEMENT ET DE LABORATOIRES",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Fournitures",
+  "nature": "Achat de mobilier, d’enseignement, de laboratoire et d’exposition",
+  "mise_en_ligne": "27/12/2026 18:39",
+  "date_limite": "29/12/2026 18:45",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437510",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Armoire pour verrerie pour laboratoire de chimie",
+    "specs": "Armoire pour verrerie Portes 2 portes vitrées Vitrage Verre trempé Étagères 5 étagères réglables Fermeture Serrure à clé Compartiments 5 niveaux de rangement Finition Peinture époxy anticorrosion pour structure métallique Couleur Blanc Installation Au sol Utilisation Laboratoires de chimie,",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "chariot pédagogique mobile à étagères",
+    "specs": "chariot pédagogique mobile à étagères Structure : métallique robuste en acier, avec finition peinture époxy anticorrosion. Couleur : blanc Dimensions indicatives : 900 × 500 × 950 mm (L × P × H). Nombre d'étagères : 3 niveaux de rangement. Plateaux : métalliques ou en panneaux mélaminés résistants, avec rebords de sécurité. Mobilité : 4 roulettes pivotantes à 360°, dont 2 avec freins. Poignée : ergonomique pour faciliter le déplacement. Capacité de charge : minimum 30 kg par étagère. Assemblage : structure rigide, stable et facile à nettoyer. Utilisation : transport de matériel pédagogique, fournitures scolaires, instruments et accessoires de laboratoire",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "armoire professionnelle pour atelier mécanique",
+    "specs": "Structure : construction en tôle d'acier renforcée. Finition : peinture époxy anticorrosion, résistante aux rayures et à l'usure. Couleur : bleu industriel. Dimensions indicatives : Largeur : 1 500 mm. Profondeur : 600 mm. Hauteur totale : 1 650 mm. Meuble inférieur : hauteur de 850 mm. Panneau porte-outils : panneau perforé métallique de 1 500 × 800 mm. Tiroirs : 5 tiroirs métalliques Glissières : coulissement sur glissières métalliques renforcées. Fermeture : système de verrouillage centralisé à clé. Panneau perforé : perforations régulières permettant la fixation et l'organisation des outils. Accessoires : livré avec crochets, supports et accessoires de fixation nécessaires. Stabilité : structure renforcée avec pieds réglables ou socle métallique. Utilisation : rangement des outils à main, instruments de mesure, accessoires mécaniques et matériel pédagogique.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "armoire pédagogique destinée au rangement, à la protection et à la conservation des instruments de mesure utilisés dans les ateliers pédagogiques d'électronique, et de maintenance industrielle.",
+    "specs": "armoire pédagogique destinée au rangement, à la protection et à la conservation des instruments de mesure utilisés dans les ateliers pédagogiques d'électronique, et de maintenance industrielle. Structure : construction en tôle d'acier renforcée. Finition : peinture époxy anticorrosion, résistante aux rayures et à l'usure. Couleur : blanc Dimensions indicatives : 1 000 × 500 × 1 800 mm (L × P × H). Portes : 2 portes battantes vitrées Vitrage : verre trempé de sécurité Étagères : 5 étagères réglables en hauteur. Capacité de charge : minimum 30 kg par étagère. Fermeture : serrure de sécurité à clé. Aménagement intérieur : compartiments adaptés au rangement des multimètres, oscilloscopes, générateurs de fonctions, alimentations stabilisées et autres appareils de mesure. Protection intérieure : étagères avec revêtement antidérapant ou tapis de protection adaptés aux instruments. Stabilité : socle métallique renforcé avec pieds réglables. Installation : au sol. Utilisation : ateliers pédagogiques d'électronique, d'électricité et laboratoires techniques.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de mobilier, d’enseignement, de laboratoire et d’exposition/2026-12-29_177-ESTS-2026_437510.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437507": {
+  "id": 437507,
+  "ref": "175/ESTS/2026",
+  "objet": "IMPRESSION FEUILLES EXAMEN",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI",
+  "lieu": "SAFI",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "27/12/2026 16:43",
+  "date_limite": "29/12/2026 17:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437507",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Impression format A3 (297 × 420 mm) recto-verso",
+    "specs": "Impression A3 (297 × 420 mm) imprimé recto-verso puis plié en deux, ce qui donne un livret de format A4 Caractéristiques et spécifications : impression format A3 (297 × 420 mm) imprimé recto-verso puis plié en deux, ce qui donne un livret de format A4 80 G 4 VOLETS FORMAT A3 500 FEUILLES PAR RAME AVEC LOGO DE L'ESTS",
+    "Unité de mesure": "U (RAMES DE 500 FEUILLES)",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2026-12-29_175-ESTS-2026_437507.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437506": {
+  "id": 437506,
+  "ref": "11/2026",
+  "objet": "Impression et façonnage de cinquante (50) exemplaires de l’ouvrage « Restructuration des quartiers de la ville d’Es-Semara », destiné à la diffusion auprès des services extérieurs et à la valorisation des études réalisées par l’Agence Urbaine de Laâyoune Sakia El Hamra.",
+  "acheteur": "AGENCE URBAINE DE LAAYOUNE",
+  "lieu": "LAAYOUNE",
+  "categorie": "Services",
+  "nature": "Prestations de publicité, de sensibilisation et supports multimédia",
+  "mise_en_ligne": "27/12/2026 17:16",
+  "date_limite": "29/12/2026 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437506",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "IMPRESSION ET FAÇONNAGE D’UN OUVRAGE DE 80 PAGES CARACTÉRISTIQUES TECHNIQUES DE LA PRESTATION 1. Caractéristiques générales - Nature de la prestation : Impression et façonnage d’un ouvrage. - Nombre d’exemplaires : 50. - Format fini : A5 paysage (21 × 14,8 cm). - Nombre total de pages intérieures : 80 pages, hors couverture, dont : - 55 pages ordinaires ; - 25 pages comportant des cartes. - Impression en quadrichromie pour l’ensemble de l’ouvrage. 2. Caractéristiques des pages intérieures A. Pages ordinaires (55 pages) - Papier couché mat de 150 g/m². - Impression en quadrichromie (4/4 couleurs), recto verso. - Format fini : A5 paysage. B. Pages comportant des cartes (25 pages) - Papier couché mat de 135 g/m², adapté au pliage et aux manipulations répétées. - Impression en quadrichromie (4/0 couleurs), recto uniquement, sur feuilles de format A4. - Pliage au format permettant leur intégration dans l’ouvrage au format A5 paysage. - Le pliage de chaque carte devra être adapté à son orientation (portrait ou paysage), afin de permettre son dépliage complet et son repliage aisé, sans risque de déchirure ni de détérioration lors des manipulations répétées. - Les cartes devront être intégrées à l’ouvrage en respectant strictement leur emplacement respectif ainsi que l’ordre de pagination prévus dans le fichier PDF définitif fourni par le maître d’ouvrage. Chaque carte devra rester associée à la page qui lui est réservée, sans modification de l’ordre ni de la disposition des pages. 3. Couverture - Papier couché de 300 g/m². - Impression en quadrichromie (4/4 couleurs), recto verso. - Pelliculage mat. - Format fini : A5 paysage. 4. Reliure et façonnage - Reliure dos carré collé, avec un système d’intégration adapté aux cartes pliées. - Façonnage soigné garantissant la bonne tenue de l’ouvrage. - Les cartes devront pouvoir être consultées, dépliées et repliées aisément, sans altérer leur fixation ni la reliure. 5. Validation avant impression définitive - Le prestataire devra soumettre au maître d’ouvrage une maquette numérique complète au format PDF, comprenant la couverture et l’ensemble des pages intérieures, pour vérification de la conformité du contenu, de l’ordre et de la pagination. - Le prestataire devra également réaliser et soumettre un exemplaire prototype physique complet, permettant notamment de vérifier la qualité d’impression, le rendu des couleurs, le papier, la couverture, la reliure ainsi que le pliage et l’intégration des cartes. - L’impression définitive des 50 exemplaires ne pourra être lancée qu’après approbation du maître d’ouvrage. 6. Livraison - Impression, façonnage et livraison de 50 exemplaires conformes aux caractéristiques techniques précitées.",
+    "specs": "IMPRESSION ET FAÇONNAGE D’UN OUVRAGE DE 80 PAGES CARACTÉRISTIQUES TECHNIQUES DE LA PRESTATION 1. Caractéristiques générales - Nature de la prestation : Impression et façonnage d’un ouvrage. - Nombre d’exemplaires : 50. - Format fini : A5 paysage (21 × 14,8 cm). - Nombre total de pages intérieures : 80 pages, hors couverture, dont : - 55 pages ordinaires ; - 25 pages comportant des cartes. - Impression en quadrichromie pour l’ensemble de l’ouvrage. 2. Caractéristiques des pages intérieures A. Pages ordinaires (55 pages) - Papier couché mat de 150 g/m². - Impression en quadrichromie (4/4 couleurs), recto verso. - Format fini : A5 paysage. B. Pages comportant des cartes (25 pages) - Papier couché mat de 135 g/m², adapté au pliage et aux manipulations répétées. - Impression en quadrichromie (4/0 couleurs), recto uniquement, sur feuilles de format A4. - Pliage au format permettant leur intégration dans l’ouvrage au format A5 paysage. - Le pliage de chaque carte devra être adapté à son orientation (portrait ou paysage), afin de permettre son dépliage complet et son repliage aisé, sans risque de déchirure ni de détérioration lors des manipulations répétées. - Les cartes devront être intégrées à l’ouvrage en respectant strictement leur emplacement respectif ainsi que l’ordre de pagination prévus dans le fichier PDF définitif fourni par le maître d’ouvrage. Chaque carte devra rester associée à la page qui lui est réservée, sans modification de l’ordre ni de la disposition des pages. 3. Couverture - Papier couché de 300 g/m². - Impression en quadrichromie (4/4 couleurs), recto verso. - Pelliculage mat. - Format fini : A5 paysage. 4. Reliure et façonnage - Reliure dos carré collé, avec un système d’intégration adapté aux cartes pliées. - Façonnage soigné garantissant la bonne tenue de l’ouvrage. - Les cartes devront pouvoir être consultées, dépliées et repliées aisément, sans altérer leur fixation ni la reliure. 5. Validation avant impression définitive - Le prestataire devra soumettre au maître d’ouvrage une maquette numérique complète au format PDF, comprenant la couverture et l’ensemble des pages intérieures, pour vérification de la conformité du contenu, de l’ordre et de la pagination. - Le prestataire devra également réaliser et soumettre un exemplaire prototype physique complet, permettant notamment de vérifier la qualité d’impression, le rendu des couleurs, le papier, la couverture, la reliure ainsi que le pliage et l’intégration des cartes. - L’impression définitive des 50 exemplaires ne pourra être lancée qu’après approbation du maître d’ouvrage. 6. Livraison - Impression, façonnage et livraison de 50 exemplaires conformes aux caractéristiques techniques précitées.",
+    "Unité de mesure": "Exemplaire",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "- Le prestataire devra soumettre au maître d’ouvrage une maquette numérique complète au format PDF, comprenant la couverture et l’ensemble des pages intérieures, pour vérification de la conformité du contenu, de l’ordre et de la pagination. - Le prestatai"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Prestations de publicité, de sensibilisation et supports multimédia/2026-12-29_11-2026_437506.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437485": {
+  "id": 437485,
+  "ref": "127/FSSM/2026",
+  "objet": "Achat de petits outillages pour la faculté des sciences Semlalia Marrakech",
+  "acheteur": "FACULTE DES SCIENCES SEMLALIA",
+  "lieu": "MARRAKECH",
+  "categorie": "Fournitures",
+  "nature": "Fourniture de verrerie, petit matériel et outillage de laboratoire",
+  "mise_en_ligne": "27/12/2026 16:53",
+  "date_limite": "29/12/2026 17:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437485",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Lampe frontale LED rechargeable de forte puissance, type Fenix HM71R. Lampe frontale professionnelle pour la prospection nocturne et le travail de terrain, mains libres. Puissance maximale 2 700 lumens et portée 230 m. deux faisceaux séparés. Le faisceau long offre 4 niveaux (50, 200, 800 et 2 700 lumens) et le faisceau large 4 niveaux (5, 50, 200 et 500 lumens). Alimentation par batterie Li-ion 21700 amovible de 5 000 mAh, rechargeable par USB-C, avec indicateur de charge. Autonomie de 3 h à 2 700 lumens. Corps en alliage d'aluminium et acier inoxydable, étanche. Livrée complète avec batterie, bandeau, câble de recharge USB-C",
+    "specs": "Lampe frontale LED rechargeable de forte puissance, type Fenix HM71R. Lampe frontale professionnelle pour la prospection nocturne et le travail de terrain, mains libres. Puissance maximale 2 700 lumens et portée 230 m. deux faisceaux séparés. Le faisceau long offre 4 niveaux (50, 200, 800 et 2 700 lumens) et le faisceau large 4 niveaux (5, 50, 200 et 500 lumens). Alimentation par batterie Li-ion 21700 amovible de 5 000 mAh, rechargeable par USB-C, avec indicateur de charge. Autonomie de 3 h à 2 700 lumens. Corps en alliage d'aluminium et acier inoxydable, étanche. Livrée complète avec batterie, bandeau, câble de recharge USB-C",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Lampe torche LED rechargeable à main Type Fenix LR35R Pro, puissance maximale ≥ 10 000 lumens, portée ≥ 500 m, faisceau long et faisceau large, réglage progressif de l'intensité, lumière rouge, étanchéité IP68, recharge USB-C. Livrée avec 2 batteries 21700, câble et dragonne.",
+    "specs": "Lampe torche LED rechargeable à main Type Fenix LR35R Pro, puissance maximale ≥ 10 000 lumens, portée ≥ 500 m, faisceau long et faisceau large, réglage progressif de l'intensité, lumière rouge, étanchéité IP68, recharge USB-C. Livrée avec 2 batteries 21700, câble et dragonne.",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Waders de poitrine avec bottes intégrées Partie haute imperméable et respirante 3 couches, partie basse en PVC renforcé aux genoux, bretelles et ceinture réglables, bottes et semelles PVC. Tailles : 1 en 42/43 L et 1 en 44/45 XL. Type Caperlan 500 ou équivalent.",
+    "specs": "Waders de poitrine avec bottes intégrées Partie haute imperméable et respirante 3 couches, partie basse en PVC renforcé aux genoux, bretelles et ceinture réglables, bottes et semelles PVC. Tailles : 1 en 42/43 L et 1 en 44/45 XL. Type Caperlan 500 ou équivalent.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Balance de poche électronique 60 g / 0,01 g Portée 60 g, lecture 0,01 g, plateau 70 × 80 mm, fonction tare, écran LCD, couvercle rigide de protection, alimentation 2 piles AAA. Type KERN CM 60-2N ou équivalent.",
+    "specs": "Balance de poche électronique 60 g / 0,01 g Portée 60 g, lecture 0,01 g, plateau 70 × 80 mm, fonction tare, écran LCD, couvercle rigide de protection, alimentation 2 piles AAA. Type KERN CM 60-2N ou équivalent.",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Enregistreur autonome de température et d'humidité (format iButton) Mesure de −20 à +85 °C et de 0 à 100 % HR, précision ±0,5 °C, mémoire jusqu'à 8 192 mesures, intervalle programmable, boîtier inox. Compatible avec le lecteur ci-dessous. Type DS1923-F5# ou équivalent.",
+    "specs": "Enregistreur autonome de température et d'humidité (format iButton) Mesure de −20 à +85 °C et de 0 à 100 % HR, précision ±0,5 °C, mémoire jusqu'à 8 192 mesures, intervalle programmable, boîtier inox. Compatible avec le lecteur ci-dessous. Type DS1923-F5# ou équivalent.",
+    "Unité de mesure": "U",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Câble lecteur pour iButton, 2 récepteurs Lecteur « Blue Dot » à deux récepteurs, connecteur RJ11, longueur 2,4 m. Type DS1402D-DR8+ ou équivalent.",
+    "specs": "Câble lecteur pour iButton, 2 récepteurs Lecteur « Blue Dot » à deux récepteurs, connecteur RJ11, longueur 2,4 m. Type DS1402D-DR8+ ou équivalent.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Adaptateur USB vers 1-Wire Prise USB côté ordinateur, connecteur RJ11 côté lecteur, compatible avec tous les iButtons. Type DS9490R# ou équivalent.",
+    "specs": "Adaptateur USB vers 1-Wire Prise USB côté ordinateur, connecteur RJ11 côté lecteur, compatible avec tous les iButtons. Type DS9490R# ou équivalent.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Microtubes à bouchon à vis 1,5 ml, paquet de 100 Polypropylène transparent, bouchon à vis avec joint torique étanche, fond conique, gradués, autoclavables.",
+    "specs": "Microtubes à bouchon à vis 1,5 ml, paquet de 100 Polypropylène transparent, bouchon à vis avec joint torique étanche, fond conique, gradués, autoclavables.",
+    "Unité de mesure": "Paquet de 100",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Microtubes à bouchon à vis 2 ml, lot de 200 Polypropylène transparent, bouchon à vis avec joint torique étanche, gradués, autoclavables.",
+    "specs": "Microtubes à bouchon à vis 2 ml, lot de 200 Polypropylène transparent, bouchon à vis avec joint torique étanche, gradués, autoclavables.",
+    "Unité de mesure": "LOT DE 200",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Boîte de rangement pour 100 microtubes Polypropylène, 100 places (10 × 10) pour tubes de 1,5 à 2 ml, couvercle à charnière, grille de repérage alphanumérique, résistante à −80 °C.",
+    "specs": "Boîte de rangement pour 100 microtubes Polypropylène, 100 places (10 × 10) pour tubes de 1,5 à 2 ml, couvercle à charnière, grille de repérage alphanumérique, résistante à −80 °C.",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Lames porte-objet, boîte de 50 Verre, 76 × 26 mm, épaisseur 1 mm, bords rodés, avec bande mate pour l'écriture, prêtes à l'emploi.",
+    "specs": "Lames porte-objet, boîte de 50 Verre, 76 × 26 mm, épaisseur 1 mm, bords rodés, avec bande mate pour l'écriture, prêtes à l'emploi.",
+    "Unité de mesure": "Boîte de 50",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Lamelles couvre-objet, boîte de 100 Verre, 22 × 22 mm, épaisseur n° 1 (0,13 à 0,16 mm), prêtes à l'emploi.",
+    "specs": "Lamelles couvre-objet, boîte de 100 Verre, 22 × 22 mm, épaisseur n° 1 (0,13 à 0,16 mm), prêtes à l'emploi.",
+    "Unité de mesure": "Boîte de 100",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Seringues 1 ml avec aiguille 25G, boîte de 100 Usage unique, stériles, emballage individuel, graduées, aiguille 25G × 25 mm (1 pouce).",
+    "specs": "Seringues 1 ml avec aiguille 25G, boîte de 100 Usage unique, stériles, emballage individuel, graduées, aiguille 25G × 25 mm (1 pouce).",
+    "Unité de mesure": "Boîte de 100",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Étiquettes autocollantes mates, planche A4 Papier blanc mat, adhésif permanent, imprimables laser et jet d'encre, inscriptibles à la main. Format d'étiquette ronde.",
+    "specs": "Étiquettes autocollantes mates, planche A4 Papier blanc mat, adhésif permanent, imprimables laser et jet d'encre, inscriptibles à la main. Format d'étiquette ronde.",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Marqueur permanent de laboratoire, pointe fine Encre noire résistante à l'eau et à l'alcool, écriture sur plastique et verre, pointe de 0,5 à 1 mm.",
+    "specs": "Marqueur permanent de laboratoire, pointe fine Encre noire résistante à l'eau et à l'alcool, écriture sur plastique et verre, pointe de 0,5 à 1 mm.",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Piles alcalines AA / LR6 1,5 V, lot de 10 Piles alcalines longue durée, date de péremption supérieure à 3 ans à la livraison. Type Duracell MN1500 ou équivalent.",
+    "specs": "Piles alcalines AA / LR6 1,5 V, lot de 10 Piles alcalines longue durée, date de péremption supérieure à 3 ans à la livraison. Type Duracell MN1500 ou équivalent.",
+    "Unité de mesure": "LOT DE 10",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "long offre 4 niveaux (50, 200, 800 et 2 700 lumens) et le faisceau large 4 niveaux (5, 50, 200 et 500 lumens). Alimentation par batterie Li-ion 21700 amovible de 5 000 mAh, rechargeable par USB-C, avec indicateur de charge. Autonomie de 3 h à 2 700",
+   "séparés. Le faisceau long offre 4 niveaux (50, 200, 800 et 2 700 lumens) et le faisceau large 4 niveaux (5, 50, 200 et 500 lumens). Alimentation par batterie Li- ion 21700 amovible de 5 000 mAh, rechargeable par USB-C, avec indicateur de charge. Autonomie de 3 h à 2 700 lumens. Corps en alliage d'aluminium et acier",
+   "Marqueur permanent de laboratoire, pointe fine Encre noire résistante à l'eau et à l'alcool, écriture sur plastique et verre, pointe de 0,5 à 1 mm.",
+   "durée, date de péremption supérieure à 3 ans à la livraison. Type Duracell MN1500 ou équivalent.",
+   "péremption supérieure à 3 ans à la livraison. Type Duracell MN1500 ou équivalent.",
+   "➢ Délai d'exécution ou date de livraison de la prestation: 30 Jours ➢ Date et heure limite de réception des devis des concurrents: 29/12/2026 à 14h00.",
+   "➢ Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma ➢ Lieu execution: Faculté des Sciences Semlalia"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "consultation N°127 FSSM 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437485/58262713"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fourniture de verrerie, petit matériel et outillage de laboratoire/2026-12-29_127-FSSM-2026_437485.md",
+  "ajoute_le": "27/12/2026 19:49"
+ },
+ "437482": {
+  "id": 437482,
+  "ref": "126/FSSM/2026",
+  "objet": "Entretien et réparation des ascenseurs de la Faculté des Sciences Semlalia de Marrakech (5 ascenseurs).",
+  "acheteur": "FACULTE DES SCIENCES SEMLALIA",
+  "lieu": "MARRAKECH",
+  "categorie": "Services",
+  "nature": "Entretien et réparation de matériel technique, de mobilier et des installations techniques",
+  "mise_en_ligne": "27/12/2026 16:59",
+  "date_limite": "29/12/2026 17:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437482",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "RÉPARATION ET REMISE EN SERVICE – ASCENSEUR DU BLOC JABER (à l’arrêt, dessert quatre étages)",
+    "specs": "RÉPARATION ET REMISE EN SERVICE – ASCENSEUR DU BLOC JABER (à l’arrêt, dessert quatre étages) Remplacement des portes palières - Dépose et évacuation de toutes les portes palières hors service. - Fourniture et pose de portes palières neuves à tous les niveaux desservis : vantaux, cadres, seuils, suspensions, serrures de sécurité et contacts électriques. - Raccords de maçonnerie et finitions autour des portes. - Nombre de portes 4 - Dépose des portes de cabine et de leur mécanisme. - Fourniture et pose de portes neuves avec opérateur, compatibles avec les portes palières et l’armoire de commande conservée. - Dispositif de réouverture en cas d’obstacle (barrière de cellules ou équivalent). - Fourniture et pose de tous les boutons : étages, ouverture et fermeture des portes, alarme. - Boutons lumineux, avec marquage en relief ou en braille. - Raccordement et essais. - Réparation du moteur. Le prix est forfaitaire et couvre les deux cas, sans supplément. - Contrôle et réglage de l’armoire de commande et vérification de la cabine, toutes deux conservées. - Vérification des câbles, du frein, du limiteur de vitesse, du parachute, des fins de course, de l’alarme et de l’éclairage. - Nettoyage de la gaine, de la cuvette et du local machine. - Prestations d’entretien normal",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "RÉPARATION – ASCENSEUR (en bon état général de fonctionnement)",
+    "specs": "RÉPARATION – ASCENSEUR (en bon état général de fonctionnement) Remplacement de la porte palière du sous-sol - Dépose et évacuation de la porte endommagée. - Fourniture et pose d’une porte palière neuve, compatible avec l’installation existante, avec serrure de sécurité et contacts. - Réglages et essais de fonctionnement à tous les niveaux. Prestations d’entretien normal",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Entretien normal de 3 autres ascenseurs",
+    "specs": "Entretien normal de 3 autres ascenseurs - Emplacements : bloc Géologie, bloc Physique et bloc Biologie - Prestations d’entretien normal décrites ci-dessous.",
+    "Unité de mesure": "Ensemble",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "RÉPARATION ET REMISE EN SERVICE – ASCENSEUR DU BLOC JABER (à l’arrêt, dessert quatre étages) Remplacement des portes palières",
+   "Dépose et évacuation de toutes les portes palières hors service.",
+   "Dépose des portes de cabine et de leur mécanisme.",
+   "Dépose et évacuation de la porte endommagée.",
+   "Fourniture et pose d’une porte palière neuve, compatible avec l’installation existante, avec serrure de sécurité et contacts.",
+   "– Lieu d’exécution : Faculté des Sciences Semlalia de Marrakech.",
+   "– Délai d’exécution des réparations : 30 jours.",
+   "– Date et heure limites de réception des devis des concurrents : 29/ 12 / 2026 à 10h00 – Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics, accessible à l’adresse www.marchespublics.gov.ma"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "consultation N°126 FSSM 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437482/58262744"
+   }
+  ],
+  "fiche": "offres/Services/Entretien et réparation de matériel technique, de mobilier et des installations techniques/2026-12-29_126-FSSM-2026_437482.md",
+  "ajoute_le": "27/12/2026 19:50"
+ },
+ "437434": {
+  "id": 437434,
+  "ref": "91/2026/TDL",
+  "objet": "Travaux d’aménagement des bâtiments techniques et administratifs relevant du centre régional de la recherche agronomique de Tadla - Beni Mellal",
+  "acheteur": "INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA",
+  "lieu": "BENI MELLAL",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "27/12/2026 16:58",
+  "date_limite": "30/12/2026 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/437434",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Fourniture et pose de Porte métallique pliable 4 m × 4 m",
+    "specs": "- Porte métallique pliable 6 vantaux, dimensions 4 × 4 m. - Cadre en cornière 45 × 45 mm et renforts en cornière 50 × 50 mm, ép. 5 mm. - Structure des vantaux en tubes 70 × 40 mm, ép. 2 mm. - Habillage en tôle ondulée, ép. 20/10. - Fermeture par cadenas avec platine et anneaux anti arrachement. - Fixation par gonds renforcés, charnières industrielles, butées et arrêts de porte. - Traitement antirouille + finition de peinture : couleur à l’agrément du maître d’ouvrage.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "La visite des lieux se tiendra le 28/12/2026 à 11h. Le dépôt d'une caution provisoire d'un montant de 4 000,00 DH (quatre mille dirhams) est obligatoire avant l'ouverture des offres financières. . (voir les termes de référence joints)"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et pose de Fenêtre métallique",
+    "specs": "- Dimension : 4m*1,2m avec quatre vantaux en plexiglass de 4 mm et grille de protection métallique - La grille de protection doit être en fer rond de 12 mm - Le cadre de la fenêtre en cornière de 4*4 cm et de 3 mm d’épaisseur",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "La visite des lieux se tiendra le 28/12/2026 à 11h. Le dépôt d'une caution provisoire d'un montant de 4 000,00 DH (quatre mille dirhams) est obligatoire avant l'ouverture des offres financières. . (voir les termes de référence joints)"
+   },
+   {
+    "num": "#3",
+    "designation": "Fourniture et exécution d’une peinture vinylique sur murs extérieurs et intérieurs",
+    "specs": "Peinture vinylique de 1er choix exécuté comme suit : * Travaux préparatoires : - Décapage de la peinture existante par grattage au couteau, brossage et nettoyage - Repiquage et rebouchage éventuel à l’enduit de ciment - Ponçage soigné - Epoussetage * Travaux de peinture : - Une couche de vinyle 1er choix dilué à 5% d’eau. - Une première couche de vinyle teinté 1er choix livrer prêt à l’emploi, pure non dilué appliquée à 12 heures d’intervalle - Une deuxième couche de vinyle teinté 1er choix livrer prêt à l’emploi, pure non dilué appliquée à 12 heures d’intervalle après la première - Teinte à l’agrément du maître d’ouvrage (généralement le rouge Mamounia) L’ensemble exécuté conformément aux règles de l’art, y compris le décapage de la peinture existante et toutes sujétions de fourniture, préparation, échafaudage et finition. Sans plus-value pour petites parties, y compris toutes fournitures et toutes sujétions d’exécution.",
+    "Unité de mesure": "M2",
+    "Quantité": "3550",
+    "TVA (%)": "20",
+    "Garanties exigées": "La visite des lieux se tiendra le 28/12/2026 à 11h. Le dépôt d'une caution provisoire d'un montant de 4 000,00 DH (quatre mille dirhams) est obligatoire avant l'ouverture des offres financières. . (voir les termes de référence joints)"
+   },
+   {
+    "num": "#4",
+    "designation": "Fourniture et exécution d’une peinture glycérophtalique laquée sur menuiserie bois, ferronnerie",
+    "specs": "Peinture glycérophtalique laquée de 1er choix sur menuiserie bois, ferronnerie, teintes au choix de la maitrise d'œuvre, qui sera exécutée comme suit : - Ponçage, déshuilage et dégraissage du métal. - Une couche d’impression. - Une deuxième couche prête à l'emploi après au moins 12 heures de la couche d'impression. - Une troisième couche CELLUC SUPER BROSSE ou similaire, espacées de 24 heures. Couleur à faire accorder par le maître d'œuvre y compris toutes sujétions.",
+    "Unité de mesure": "M2",
+    "Quantité": "360",
+    "TVA (%)": "20",
+    "Garanties exigées": "La visite des lieux se tiendra le 28/12/2026 à 11h. Le dépôt d'une caution provisoire d'un montant de 4 000,00 DH (quatre mille dirhams) est obligatoire avant l'ouverture des offres financières. . (voir les termes de référence joints)"
+   },
+   {
+    "num": "#5",
+    "designation": "Dallage en béton armé",
+    "specs": "Le travail consiste en : - Nettoyage, Décapage, nivellement et compactage du terrain. - Blocage en pierres : 15 à 20 cm. - Dalle en béton : 12 à 15 cm. - Treillis soudé de 6 mm de diamètre. - Prévoir une pente de 1 à 1,5 % pour l'évacuation des eaux. - Les joints de fractionnement tous les 4 mètres.",
+    "Unité de mesure": "M2",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "La visite des lieux se tiendra le 28/12/2026 à 11h. Le dépôt d'une caution provisoire d'un montant de 4 000,00 DH (quatre mille dirhams) est obligatoire avant l'ouverture des offres financières. . (voir les termes de référence joints)"
+   },
+   {
+    "num": "#6",
+    "designation": "Construction d’un mur de 4 m × 4 m en briques 50 × 20 cm, avec enduit sur les deux faces et couronnement armé.",
+    "specs": "- Briques de dimensions 50 × 20 cm. - Mortier de montage dosé selon les normes - Armatures métalliques pour couronnement 20 x 15 cm (6 barres de fer Ø 10 mm). Étriers Ø 6 mm espacés de 20 à 25 cm. - Béton de couronnement dosé à 350 kg/m³. - Enduit ciment pour les deux faces du mur.",
+    "Unité de mesure": "M2",
+    "Quantité": "16",
+    "TVA (%)": "20",
+    "Garanties exigées": "La visite des lieux se tiendra le 28/12/2026 à 11h. Le dépôt d'une caution provisoire d'un montant de 4 000,00 DH (quatre mille dirhams) est obligatoire avant l'ouverture des offres financières. . (voir les termes de référence joints)."
+   }
+  ],
+  "conditions": [
+   "MONTANT TTC : ………DH Exercice 2026/2027 Termes de référence pour travaux d’aménagement des bâtiments techniques et administratifs relevant du centre régional de la recherche agronomique de Tadla - Beni Mellal",
+   "Affilié à la CNSS sous le n°………… Inscrit au registre du commerce de ……………Sous n°………… Patente n°………….",
+   "Le présent Bon de Commande n°……………du………, d’un montant de………. Dirhams/TTC) a pour objet de fixer les modalités d'exécution et de rémunération des différentes missions relatifs aux travaux d’aménagement des bâtiments techniques et administratifs relevant du centre régional de la recherche agronomique de Tadla - Beni Mellal, jusqu’à la réception définitive tel qu’ils sont décrits",
+   "dans le Bon de commande résultant de l’avis d’achat n°91/2026/TDL (d’un montant en Dirhams TTC).",
+   "ARTICLE 2 : CAUTIONNEMENT PROVISOIRE ET DEFINITIF Le cautionnement provisoire est fixé à la somme de Quatre mille dirhams (4 000,00 DH). Son dépôt est obligatoire au plus tard à la date et à l'heure limites de dépôt des offres.",
+   "Le cautionnement provisoire est restitué au titulaire du bon de commande selon les dispositions de l’article 19, paragraphe 1 du CCAG-T.",
+   "Le cautionnement provisoire sera remplacé par un cautionnement définitif de 3% du montant du bon de commande arrondi au dirham supérieur après approbation et attribution du bon de commande dans un délai de 7 jours.",
+   "Le cautionnement définitif reste affecté à la garantie des engagements contractuels de l’entrepreneur jusqu’à la réception définitive.",
+   "ARTICLE 3 : RECEPTION PROVISOIRE ET DEFINITIVE Un procès-verbal de réception provisoire sera établi dès l’achèvement de toutes les installations, conformément aux travaux jugés conformes par le Maître d’ouvrage. L’Entrepreneur est tenu d’aviser le Maître d’Ouvrage par lettre recommandée de l’achèvement des installations.",
+   "Conformément aux stipulations de l’article 76 du CCAG-Travaux la réception définitive des installations aura lieu un (01) an, après la réception provisoire.",
+   "La réception définitive sera prononcée une fois tous les ouvrages jugés en bon état.",
+   "En cas de défaillance dans l’un des ouvrages, le délai de garantie sera prolongé jusqu’à la levée des réserves.",
+   "L’entrepreneur est tenu d’élire domicile au Maroc qu’il doit indiquer dans le Devis et par écrit ou le faire connaitre dans le délai de 15 jours à partir de la notification qui lui est faite de son Bon de Commande.",
+   "accusé de réception dans les quinze (15) jours suivant la date d'intervention de ce changement.",
+   "attestations des polices d’assurance, délivrées par un ou plusieurs établissements agréés, qu’il doit souscrire et qui doivent couvrir les risques inhérents à l’exécution du bon de commande et ce, conformément aux stipulations de l’article 25 du CCAG-T, à savoir ceux se rapportent :",
+   "commande conformément à la législation et à la réglementation en vigueur.",
+   "réglementation en vigueur.",
+   "ARTICLE 8 : PIECES MISES A LA DISPOSITION DE L’ENTREPRENEUR Aussitôt après la notification de l’approbation du Bon de Commande, le maitre d’ouvrage remet au titulaire un exemplaire du Termes de référence, du Bon de Commande, et de tous les documents nécessaires pour la réalisation des travaux d’aménagement en question.",
+   "sera faite à partir de la date de jugement des offres des concurrents.",
+   "commission chargée du suivi du projet depuis le commencement des travaux jusqu'à la réception définitive.",
+   "ARTICLE 13 : DELAI D’EXECUTION - Le délai global d’exécution des travaux du Bon de Commande est fixé à Quatre (4) mois. Ce délai court à compter de la date prévue par l’ordre de service prescrivant le commencement de",
+   "l’exécution des travaux. Ce délai s’applique à l’achèvement de tous les travaux incombant au titulaire y compris le repliement des installations de chantier et la remise en état des terrains et lieux.",
+   "Les délais de préparation et d’installation du chantier ainsi que ceux de repliement des installations de chantier et de la remise en état des lieux sont compris dans le délai d’exécution.",
+   "d’ouvrage en ce qui concerne les délais.",
+   "ARTICLE 14 : PENALITES POUR RETARD ❖ Il sera fait application des dispositions de l’article 65 du CCAG-T."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "T.R Travaux d’aménagement des bâtiments techniques et administratifs.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/437434/58262830"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2026-12-30_91-2026-TDL_437434.md",
+  "ajoute_le": "27/12/2026 19:50"
+ },
+ "435974": {
+  "id": 435974,
+  "ref": "2026/DP/26",
+  "objet": "Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV), extérieure (y compris le Mur de Clôture Périmétrique), et intérieure (nouveau bâtiment) de l'Institut Universitaire des Études Africaines, Euro-Méditerranéennes et Ibéro-Américaines (Site Cité Universitaire Souissi)",
+  "acheteur": "INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES",
+  "lieu": "RABAT",
+  "categorie": "Travaux",
+  "nature": "Travaux d’installation de matériels divers",
+  "mise_en_ligne": "27/12/2026 16:39",
+  "date_limite": "29/12/2026 17:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/435974",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Caméra IP Bullet extérieure 4 MP, IR 40 m, IP67, IK10, PoE + boîte de jonction étanche : Fourniture, pose et raccordement sur mur de clôture en visée intérieure (8 U) et façades bloc d'entrée gauche / poste de garde en visée extérieure (5 U), optique fixe 2.8/4 mm, WDR 120 dB, H.265+, conforme IEC 62676 / ONVIF.",
+    "specs": "Caméra IP Bullet extérieure 4 MP, IR 40 m, IP67, IK10, PoE + boîte de jonction étanche : Fourniture, pose et raccordement sur mur de clôture en visée intérieure (8 U) et façades bloc d'entrée gauche / poste de garde en visée extérieure (5 U), optique fixe 2.8/4 mm, WDR 120 dB, H.265+, conforme IEC 62676 / ONVIF.",
+    "Unité de mesure": "U",
+    "Quantité": "23",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#2",
+    "designation": "Caméra IP Dôme intérieure 4 MP, WDR 120 dB, IR 30 m, IK10, PoE (pose en faux-plafond) : Fourniture, pose encastrée ou en applique sous faux-plafond modulaire 60×60 / bois sculpté et raccordement au RDC (9 U : 4 accès WDR + 5 circulations), 1er Étage (6 U) et 2ème Étage (6 U).",
+    "specs": "Caméra IP Dôme intérieure 4 MP, WDR 120 dB, IR 30 m, IK10, PoE (pose en faux-plafond) : Fourniture, pose encastrée ou en applique sous faux-plafond modulaire 60×60 / bois sculpté et raccordement au RDC (9 U : 4 accès WDR + 5 circulations), 1er Étage (6 U) et 2ème Étage (6 U).",
+    "Unité de mesure": "U",
+    "Quantité": "21",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#3",
+    "designation": "Caméra IP intérieure murale 4 MP, WDR 120 dB, IR 30 m, IK10, PoE + support mural : Fourniture, pose sur support mural dédié avec passe-câble protégé et raccordement dans les cages d'escaliers sud au 1er Étage (1 U) et au 2ème Étage (1 U).",
+    "specs": "Caméra IP intérieure murale 4 MP, WDR 120 dB, IR 30 m, IK10, PoE + support mural : Fourniture, pose sur support mural dédié avec passe-câble protégé et raccordement dans les cages d'escaliers sud au 1er Étage (1 U) et au 2ème Étage (1 U).",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#4",
+    "designation": "Enregistreur Vidéo Réseau (NVR) 64 canaux IP 4K, multibaies SATA : Fourniture, installation en baie et paramétrage au LT RDC, bande passante entrante ≥ 384 Mbps, H.265+, support RAID, sorties HDMI 4K / VGA.",
+    "specs": "Enregistreur Vidéo Réseau (NVR) 64 canaux IP 4K, multibaies SATA : Fourniture, installation en baie et paramétrage au LT RDC, bande passante entrante ≥ 384 Mbps, H.265+, support RAID, sorties HDMI 4K / VGA.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#5",
+    "designation": "Disque dur spécial vidéosurveillance 8 To (capacité totale 16 To — rétention ≥ 30 jours) : Fourniture, montage et configuration fonctionnement continu 24h/24 et 7j/7 dans le NVR du LT RDC.",
+    "specs": "Disque dur spécial vidéosurveillance 8 To (capacité totale 16 To — rétention ≥ 30 jours) : Fourniture, montage et configuration fonctionnement continu 24h/24 et 7j/7 dans le NVR du LT RDC.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#6",
+    "designation": "Switch PoE+ administrable 24 ports Gigabit + 2 ports SFP (budget PoE ≥ 370 W) : Fourniture, installation en baie principale et configuration au LT RDC pour l'alimentation des caméras RDC/extérieures (22 caméras) et liaison colonne montante.",
+    "specs": "Switch PoE+ administrable 24 ports Gigabit + 2 ports SFP (budget PoE ≥ 370 W) : Fourniture, installation en baie principale et configuration au LT RDC pour l'alimentation des caméras RDC/extérieures (22 caméras) et liaison colonne montante.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#7",
+    "designation": "Switch PoE+ 16 ports Gigabit + Coffret mural 19\" 6U (relais d'étage pour 7 caméras/niveau) : Fourniture, fixation murale, brassage et raccordement aux locaux techniques relais du 1er Étage (1 Ens) et du 2ème Étage (1 Ens).",
+    "specs": "Switch PoE+ 16 ports Gigabit + Coffret mural 19\" 6U (relais d'étage pour 7 caméras/niveau) : Fourniture, fixation murale, brassage et raccordement aux locaux techniques relais du 1er Étage (1 Ens) et du 2ème Étage (1 Ens).",
+    "Unité de mesure": "Ens",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#8",
+    "designation": "Baie de brassage murale 19\" 18U équipée (panneau de brassage 24 ports Cat 6, multiprise PDU, bloc de ventilation, parafoudres PoE) : Fourniture, pose et câblage au LT RDC.",
+    "specs": "Baie de brassage murale 19\" 18U équipée (panneau de brassage 24 ports Cat 6, multiprise PDU, bloc de ventilation, parafoudres PoE) : Fourniture, pose et câblage au LT RDC.",
+    "Unité de mesure": "Ens",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#9",
+    "designation": "Onduleur (UPS) On-Line 1 500 VA / 1 350 W : Fourniture, raccordement et mise en service au LT RDC pour l'autonomie électrique du NVR, des switchs PoE+ et des caméras.",
+    "specs": "Onduleur (UPS) On-Line 1 500 VA / 1 350 W : Fourniture, raccordement et mise en service au LT RDC pour l'autonomie électrique du NVR, des switchs PoE+ et des caméras.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#10",
+    "designation": "Écran moniteur professionnel LED 24\" Full HD (visualisation locale) : Fourniture, fixation/pose et raccordement au NVR au niveau du LT RDC / Poste de garde.",
+    "specs": "Écran moniteur professionnel LED 24\" Full HD (visualisation locale) : Fourniture, fixation/pose et raccordement au NVR au niveau du LT RDC / Poste de garde.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#11",
+    "designation": "Câble réseau U/UTP Cat 6 LSZH sous gaine ICTA Ø20 mm : Tirage optimisé en faisceaux en plénum faux-plafond sur les 3 niveaux, y compris rocade verticale colonne montante (2 × Cat 6A blindés entre LT RDC et coffrets relais 1E/2E) et marge de pose +20%.",
+    "specs": "Câble réseau U/UTP Cat 6 LSZH sous gaine ICTA Ø20 mm : Tirage optimisé en faisceaux en plénum faux-plafond sur les 3 niveaux, y compris rocade verticale colonne montante (2 × Cat 6A blindés entre LT RDC et coffrets relais 1E/2E) et marge de pose +20%.",
+    "Unité de mesure": "ML",
+    "Quantité": "900",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#12",
+    "designation": "Câble réseau Cat 6 extérieur (gaine PE anti-UV) : Fourniture, tirage et raccordement en apparent sous tube IRL rigide sur mur de clôture et sous fourreau TPC Ø63 dans la tranchée unique vers le LT RDC (y compris marge de pose +20%).",
+    "specs": "Câble réseau Cat 6 extérieur (gaine PE anti-UV) : Fourniture, tirage et raccordement en apparent sous tube IRL rigide sur mur de clôture et sous fourreau TPC Ø63 dans la tranchée unique vers le LT RDC (y compris marge de pose +20%).",
+    "Unité de mesure": "ML",
+    "Quantité": "1150",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#13",
+    "designation": "Fourniture et pose de tube IRL rigide anti-UV (330 ml sur mur de clôture) et goulotte PVC 40×25 mm / 60×40 mm (60 ml en intérieurs apparents : LT et cages d'escaliers) avec accessoires (angles, tés, embouts, colliers).",
+    "specs": "Fourniture et pose de tube IRL rigide anti-UV (330 ml sur mur de clôture) et goulotte PVC 40×25 mm / 60×40 mm (60 ml en intérieurs apparents : LT et cages d'escaliers) avec accessoires (angles, tés, embouts, colliers).",
+    "Unité de mesure": "ML",
+    "Quantité": "490",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#14",
+    "designation": "Travaux de génie civil — Tranchée unique optimisée en terrain meuble ou revêtu (0,40 m × 0,60 m) : Y compris découpe, lit de sable, pose fourreau TPC Ø63, grillage avertisseur bleu, remblaiement compacté et réfection des revêtements.",
+    "specs": "Travaux de génie civil — Tranchée unique optimisée en terrain meuble ou revêtu (0,40 m × 0,60 m) : Y compris découpe, lit de sable, pose fourreau TPC Ø63, grillage avertisseur bleu, remblaiement compacté et réfection des revêtements.",
+    "Unité de mesure": "ML",
+    "Quantité": "35",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   },
+   {
+    "num": "#15",
+    "designation": "Travaux de génie civil — Regard de tirage en béton 40×40 cm : Avec cadre et tampon en fonte ductile / béton armé aux extrémités de la tranchée unique (pied LT RDC et jonction mur de clôture).",
+    "specs": "Travaux de génie civil — Regard de tirage en béton 40×40 cm : Avec cadre et tampon en fonte ductile / béton armé aux extrémités de la tranchée unique (pied LT RDC et jonction mur de clôture).",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "voir avis"
+   }
+  ],
+  "conditions": [
+   "Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y compris le Mur de Clôture Périmétrique), et intérieure (nouveau bâtiment) de l'Institut Universitaire des Études Africaines, Euro-Méditerranéennes et Ibéro-Américaines (Site Cité",
+   "sous peine d’écartement de la concurrence.",
+   "(IUEAEMIA) lance cette consultation pour des prestations Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y compris le Mur de Clôture Périmétrique), et intérieure (nouveau bâtiment) de l'Institut Universitaire des Études Africaines, Euro-Méditerranéennes et Ibéro-Américaines (Site Cité Universitaire Souissi).",
+   "Le présent avis en définit les prescriptions techniques, les normes de référence, les règles d'exécution, les modalités d'essais et de réception ainsi que les obligations de garantie annuelle (1 an) au profit de l'INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES.",
+   "Lieu d’exécution : Institut Universitaire d’Études Africaines, Euro-Méditerranéennes et Ibéro- Américaines (site Cité Universitaire Souissi), sis à Avenue Allal El Fassi Madinat Al Irfane Agdal Rabat, Date et heure limites de réception des devis des concurrents : 29/12/2026 à 17h.",
+   "Les devis signés sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma Établi par le Bureau d'Études Techniques Danova Études et Ingénierie dans le cadre de la mission référencée BDC N° 2026/DP/12, le présent document constitue la pièce contractuelle de référence",
+   "Article 2 : Suivi, contrôle technique et réception des prestations L’exécution des prestations objet du présent achat est placée sous le suivi et le contrôle technique du Bureau d'Études DANOVA ÉTUDES ET INGÉNIERIE, agissant en qualité de maître d'œuvre / assistant technique pour le compte du maître d'ouvrage « Institut Universitaire des Études",
+   "Faciliter l’accès aux lieux d’exécution et fournir tous les échantillons, fiches techniques ou justifications demandés par le BET ;",
+   "La validation des attachements, ainsi que le prononcé de la réception (provisoire et/ou définitive) ouvrant droit au paiement, sont subordonnés au visa préalable et sans réserve du bureau d'études DANOVA ÉTUDES ET INGÉNIERIE. Le dépôt d'une offre de prix vaut acceptation pleine et entière des présentes conditions.",
+   "Article 3 : Pièces constitutives et ordre de priorité des documents Les travaux et fournitures sont régis par les documents techniques et contractuels suivants, classés par ordre de priorité décroissant en cas de contradiction :",
+   "Le Dossier Technique et Cartographique d'Implantation (Réf. DAN-01-CCTV : plan de masse et plans RDC, 1er et 2ème étages) ainsi que le Schéma Synoptique et Carnet de Détails Types (Réf. SYN-DT-01).",
+   "Article 4 : Délai d’exécution Le délai global d'exécution des travaux — comprenant la fourniture et la validation des fiches techniques, le génie civil extérieur, le tirage du câblage, la pose et le raccordement des caméras et du cœur réseau, le paramétrage système, les essais de certification et la remise du Dossier des Ouvrages Exécutés (DOE) — est",
+   "Planning prévisionnel d'exécution : Dans un délai maximal de cinq (5) jours ouvrables suivant la notification, l'Entrepreneur soumet au Maître d'Ouvrage et au BET « Danova Études et Ingénierie » le dossier de fiches techniques ainsi qu'un planning détaillé d'intervention ;",
+   "Prolongation éventuelle : Toute demande de prolongation de délai due à un cas de force majeure dûment justifié ou à une contrainte imputable au Maître d'Ouvrage doit être formulée par écrit au moins cinq (5) jours avant l'expiration du délai contractuel et faire l'objet d'un ordre de prolongation.",
+   "leur boîte de jonction étanche IP67 avec boucle de goutte d'eau obligatoire. Toutes les liaisons extérieures arrivant dans la baie 19\" 18U seront impérativement protégées par des parafoudres PoE raccordés à la terre.",
+   "Les deux regards béton 40×40 cm assureront un tirage aisé et la maintenance aux extrémités.",
+   "Article 6 : Retard et pénalités À défaut par l'Entrepreneur d'avoir achevé l'ensemble des travaux et prestations dans le délai contractuel fixé à l'Article précédent, et sans qu'il soit besoin de mise en demeure préalable, il lui sera appliqué une pénalité journalière pour chaque jour calendaire de retard égale à :",
+   "Taux de la pénalité : Un pour mille (1‰) du montant initial TTC du Bon de Commande par jour calendaire de retard constaté ;",
+   "Plafonnement : Le montant cumulé des pénalités de retard est plafonné à huit pour cent (8%) du montant initial TTC du bon de commande. Au-delà de ce plafond, le Maître d'Ouvrage se réserve le droit de résilier la commande aux torts exclusifs de l'Entrepreneur conformément à la réglementation en vigueur ;",
+   "Recouvrement : Les pénalités de retard sont déduites d'office, sans autre formalité, des sommes dues à l'Entrepreneur lors du règlement du décompte ou de la facture définitive.",
+   "En cas de retard constaté dans les délais prescrits, le titulaire du bon de commande sera passible d’une pénalité de retard calculé au taux d’un pour mille (1/1000) par jour de retard du montant du bon de commande. Le montant des pénalités est déduit d’office et sans mises en demeure préalable des factures des sommes dues au titulaire.",
+   "Article 7 : Contrôle de conformité, Essais, Dossier des Ouvrages Exécutés (DOE) et Réception des travaux Les travaux sont soumis au contrôle de conformité assuré par le Bureau d'Études Techniques Danova Études et Ingénierie. À l'achèvement des travaux, le titulaire procédera, en présence du",
+   "plus-value financière, aux opérations de contrôle et de réception suivantes :",
+   "2. Test et certification au certificateur réseau étalonné (norme ISO/IEC 11801 Classe E) de l'ensemble des 46 liaisons cuivre Cat 6 et des liaisons de rocade verticale (continuité, schéma T568B, absence de défaut, longueur permanente inférieure à 90 m et édition des fiches individuelles de mesure) ;",
+   "6. Formation pratique du personnel d'exploitation de l'Institut (manipulation du NVR, recherche/exportation de séquences, surveillance de l'état système) sanctionnée par une attestation signée ;"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Videosurveillance Site Cite U 2026-DP-26.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/435974/58262561"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’installation de matériels divers/2026-12-29_2026-DP-26_435974.md",
+  "ajoute_le": "27/12/2026 19:50"
  }
 }

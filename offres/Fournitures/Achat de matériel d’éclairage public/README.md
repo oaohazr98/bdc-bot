@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 16:30 | 19//2026 | [Achat de matériel d’éclairage public](2026-12-27_19-2026_437106.md) | Commune Rurale de M'Talssa | DRIOUCH |
 | 28/12/2026 10:30 | 39/2026/AKKA | [ACQUISITION DES MOTIFS DCORATIF POUR LES CANDELABRES DES ECLAIRAGE PUBLICS.](2026-12-28_39-2026-AKKA_436846.md) | Commune urbaine de AKKA | TATA |
 | 28/12/2026 12:00 | 31/2026 | [Achat de matériels d’entretien d’éclairage public](2026-12-28_31-2026_437305.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 28/12/2026 13:30 | 54/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-28_54-2026_437251.md) | Commune MESKALA | ESSAOUIRA |
 | 29/12/2026 15:00 | 13/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-29_13-2026_436594.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 31/12/2026 12:00 | 08/2026/O.G | ❌ [Décision d'annulation bc N° 03/2026/O.G](2026-12-31_08-2026-O-G_423650.md) | commune OULAD GOUAOUCH | KHOURIBGA |
 
-## Clôturés (122)
+## Clôturés (123)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 16:30 | 19//2026 | [Achat de matériel d’éclairage public](2026-12-27_19-2026_437106.md) | Commune Rurale de M'Talssa | DRIOUCH |
 | 26/12/2026 12:00 | 16A/2026 | [Achat de matériel d’entretien.](2026-12-26_16A-2026_436061.md) | Commune rurale de IFERNI | DRIOUCH |
 | 25/12/2026 13:35 | 26/2026 | [Achat de matériels d'entretien d'éclairage public.](2026-12-25_26-2026_435634.md) | Commune rurale de BNI LEIT | MAROC, TETOUAN |
 | 25/12/2026 13:00 | 39/CAN/2026 | [Achat de matériel pour la maintenance et l’entretien de l’éclairage public de la Commune d’Ait Naamane, Province d’El-Ha](2026-12-25_39-CAN-2026_435603.md) | Commune rurale de AIT NAAMANE | EL-HAJEB |
@@ -116,4 +116,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:30 | 61/2026/CM | [Achat de matériels d’entretien d’éclairage public à la Commune de Missour](2026-12-14_61-2026-CM_426134.md) | Commune urbaine de MISSOUR | BOULEMANE |
 | 14/12/2026 10:15 | 24/2026 | [Fourniture et pose de poteaux d'éclairage public relevant des ksour de la commune d'aoufous.](2026-12-14_24-2026_426347.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
 | 14/12/2026 10:00 | 23/2026 | [fourniture et pose de kits solaire pour éclairage public relevant des ksour de la commune d'aoufous.](2026-12-14_23-2026_426326.md) | Commune rurale de AOUFOUS | ERRACHIDIA |
-| 14/12/2026 10:00 | 18/2026 | [Achat de Fournitures électriques pour entretien courant d'ouvrages d'électricité publique.](2026-12-14_18-2026_427188.md) | Commune territorial ALLOUGOUM | TATA |

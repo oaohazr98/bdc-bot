@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:00 | 33/2026/FSTBM | [FOURNITURE ET INSTALATION DE DIVERS CLIMATISEURS POUR de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_33-2026-FSTBM_380248.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 29/12/2026 15:00 | 030/2026 | [Achat et installation de Climatiseur](2026-12-29_030-2026_437488.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 16:00 | 2026/DP/27 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-29_2026-DP-27_435975.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 29/12/2026 17:00 | 2026/DP/26 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV), extérieure (y compris le Mur de Clôtu](2026-12-29_2026-DP-26_435974.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |

@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 16:45 | 46/2026 | [Fourniture et pose de boîtes à suggestions et à réclamations destinées au district sanitaire Ain chock](2026-12-27_46-2026_437134.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 28/12/2026 08:00 | 018/2026 | [Imprimante laser couleur professionnelle](2026-12-28_018-2026_436862.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 28/12/2026 08:30 | 107/2026/CRRATNG | [Acquisition de mobilier de bureau pour le CRRA de Tanger](2026-12-28_107-2026-CRRATNG_436021.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 52/2026 | [Acquisition de mobilier de bureau. au profit de la chambre d’artisanat région guelmim oued-noun](2026-12-28_52-2026_436099.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |
@@ -98,12 +97,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | 93/2026 | [achat, Fourniture, livraison et montage de mobilier de bureau](2026-12-29_93-2026_437403.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 29/12/2026 16:20 | 68/BC/2026 | [ACHAT DE MATÉRIEL DE BUREAUX (IMPRIMANTES LASER) AU PROFIT DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA RELEVANT DE L](2026-12-29_68-BC-2026_437161.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 30/12/2026 08:00 | 23/2026 | [Achat de mobilier de bureau (tables de réunion et fauteuils) au profit de l'École Supérieure de Technologie de Tétouan (](2026-12-30_23-2026_435018.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 30/12/2026 10:00 | 12/2026/INV/BM | [ACQUISITION DE MATERIEL DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-30_12-2026-INV-BM_437514.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | BENI MELLAL |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (708)
+## Clôturés (709)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 16:45 | 46/2026 | [Fourniture et pose de boîtes à suggestions et à réclamations destinées au district sanitaire Ain chock](2026-12-27_46-2026_437134.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 27/12/2026 16:20 | 71-ESEFB-2026 | [Acquisition et pose de mobilier de bureau au profit de l’école supérieure de l’éducation et de la formation de Berrechid](2026-12-27_71-ESEFB-2026_437072.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 27/12/2026 14:00 | 57/2026/CRRAM | [Achat de matériel et de mobilier de bureau](2026-12-27_57-2026-CRRAM_436333.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
 | 27/12/2026 14:00 | 225/2026 | [Achat de mobilier de bureau pour l'ENSA Safi](2026-12-27_225-2026_436918.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -203,4 +204,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:30 | 136/2026 | [Acquisition des armoires](2026-12-24_136-2026_434912.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 13:30 | 135/2026 | [Acquisition d'un copieur-imprimante](2026-12-24_135-2026_434877.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 13:00 | Consultation155-2026ENSAM | [Achat de matériel de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation155-2026ENSAM_434692.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 24/12/2026 13:00 | Consultation154-2026ENSAM | [Achat de mobilier de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation154-2026ENSAM_434691.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

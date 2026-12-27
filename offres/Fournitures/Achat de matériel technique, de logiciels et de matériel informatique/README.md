@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (167)
+## ⏳ En cours (164)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 17:00 | 19/12/HB/2026 | [Achat de matériel informatique pour MED-AGRIPLAST](2026-12-27_19-12-HB-2026_436835.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 27/12/2026 18:00 | 142/2026/ENSAO | [Achat de matériel informatiques](2026-12-27_142-2026-ENSAO_437179.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 27/12/2026 18:00 | 80/2026 | [Achat de matériel informatique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-27_80-2026_437176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
-| 27/12/2026 18:00 | 141/2026/ENSAO | [Achat de matériels techniques et scientifiques](2026-12-27_141-2026-ENSAO_437168.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 28/12/2026 08:00 | 01/FEGN/2026BI.. | [Achat de matériel informatique pour laboratoire de recherche](2026-12-28_01-FEGN-2026BI_436829.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 28/12/2026 08:00 | 167/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Techniques obligatoire avant l'ouverture de l'avis d'achat mail : fina](2026-12-28_167-ESTS-2026_436935.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 28/12/2026 08:30 | 30/RABAT/2026 | [Acquisition de matériel de confection pour les centres relevant de la direction Régionale de l'Entraide Nationale de la ](2026-12-28_30-RABAT-2026_436202.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
@@ -172,12 +168,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | 10/2026/CARMS | [Acquisition, installation et mise en exploitation de matériel informatique](2026-12-30_10-2026-CARMS_437498.md) | CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI | MARRAKECH |
 | 30/12/2026 14:00 | ASI26-00063 | [Demande de devis pour fourniture et installation murale d'une solution d'affichage professionnel, de suivi opérationnel ](2026-12-30_ASI26-00063_435783.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 | 30/12/2026 14:00 | 36/26 | [Acquisition de matériels informatiques pour le compte de l’Agence Urbaine de Fès. Caution provisoire : • Une caution ban](2026-12-30_36-26_437099.md) | AGENCE URBAINE DE FES | FES |
+| 30/12/2026 15:00 | 90/2026/SAD/GSTTTA | [L’achat des tablettes tactiles professionnelles pour les besoins de l’Hôpital Universitaire Général Mohammed VI -Tanger.](2026-12-30_90-2026-SAD-GSTTTA_437512.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
-## Clôturés (1348)
+## Clôturés (1352)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 18:00 | 142/2026/ENSAO | [Achat de matériel informatiques](2026-12-27_142-2026-ENSAO_437179.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 27/12/2026 18:00 | 80/2026 | [Achat de matériel informatique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-27_80-2026_437176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 27/12/2026 18:00 | 141/2026/ENSAO | [Achat de matériels techniques et scientifiques](2026-12-27_141-2026-ENSAO_437168.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 27/12/2026 17:00 | 19/12/HB/2026 | [Achat de matériel informatique pour MED-AGRIPLAST](2026-12-27_19-12-HB-2026_436835.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 27/12/2026 15:00 | 33/FNC/2026 | [Achat de matériel Informatique](2026-12-27_33-FNC-2026_436999.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 27/12/2026 15:00 | 58/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE](2026-12-27_58-2026_435437.md) | Commune rurale de SIDI AHMED CHERIF | OUEZZANE |
 | 27/12/2026 12:00 | 30/ENCGM/2026 | [Acquisition d’un ordinateur portable au profit de l’École Nationale de Commerce et de Gestion (ENCG) de Marrakech.](2026-12-27_30-ENCGM-2026_436339.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
@@ -274,7 +275,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 14:00 | 79/FMPM/2026 | [Achat de Matériel informatique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-25_79-FMPM-2026_435656.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 25/12/2026 14:00 | 146/2026 | [Acquisition d'un disque dur](2026-12-25_146-2026_435636.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 14:00 | 61/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’Agadir.](2026-12-25_61-12-FNC-2026_435010.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 14:00 | 06/BF/2026/MRK | [Achat de du matériel informatique pour le Centre Régional de la Recherche Agronomique (CRRA) de Marrakech](2026-12-25_06-BF-2026-MRK_434908.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
-| 25/12/2026 14:00 | 55/2026/CRRAM | [Achat de matériel technique et scientifique et de laboratoire.](2026-12-25_55-2026-CRRAM_421752.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
-| 25/12/2026 13:00 | 16/HB/2026/MRK | [Achat de matériel technique pour laboratoire d’amélioration des plants du CRRA de Marrakech](2026-12-25_16-HB-2026-MRK_435531.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
-| 25/12/2026 13:00 | 17/DR-OUJDA/2026 | [L'Achat du matériel informatique pour les centres sociaux relevant de la Direction Régionale de l’Entraide Nationale de ](2026-12-25_17-DR-OUJDA-2026_435388.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - L'ORIENTAL | OUJDA-ANGAD |

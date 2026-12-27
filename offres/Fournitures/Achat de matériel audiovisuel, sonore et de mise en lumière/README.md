@@ -6,7 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 16:30 | 140/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-27_140-2026-ENSAO_437088.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 28/12/2026 09:00 | 49/2026 | [Acquisition de kits de visioconférence pour le compte du Ministère de l’Intelligence Artificielle, de la Transformation ](2026-12-28_49-2026_436876.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
 | 28/12/2026 10:00 | 81/2026/TDL | [Achat de Matériel audiovisuel.](2026-12-28_81-2026-TDL_435403.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 28/12/2026 10:00 | 171/2026/FSJES/UMI | [ACHAT DES Vidéoprojecteurs](2026-12-28_171-2026-FSJES-UMI_436263.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
@@ -36,11 +35,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | BC45/2026/ABHS | [Fourniture de matériel de visioconférence pour besoins en communication de l’Agence du Bassin Hydraulique du Sebou sise ](2026-12-29_BC45-2026-ABHS_436731.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 16:05 | 174/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-29_174-ESTS-2026_437499.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 17:30 | 94/FMPM/2026 | [Achat de matériel audiovisuel au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_94-FMPM-2026_437386.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 30/12/2026 10:00 | 35/FEGKS/2026 | [Achat de matériel audio-visuel pour la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-30_35-FEGKS-2026_437511.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 
-## Clôturés (214)
+## Clôturés (215)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 16:30 | 140/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-27_140-2026-ENSAO_437088.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 16:00 | 146/2026/FPL | [Acquisition et installation de supports d’affichage numérique pour les besoins de la Faculté Polydisciplinaire de Larach](2026-12-27_146-2026-FPL_436967.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 27/12/2026 14:40 | 70-ESEFB-2026 | [Acquisition, installation et mise en service d’équipements audiovisuels et de conférence au profit de l’école supérieure](2026-12-27_70-ESEFB-2026_436939.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 26/12/2026 16:30 | 136/FSJESO/2026 | [Fourniture et fixation de téléviseurs QLED 4K 55 pouces au profit de la salle des conférences de la FSJESO.](2026-12-26_136-FSJESO-2026_436374.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
@@ -140,4 +141,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | 55F/2026 | [Achat de matériel audiovisuel](2026-12-17_55F-2026_430942.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 17/12/2026 12:00 | 79/2026 | [Achat du matériel audio-visuel-sonore et mise en lumière pour les maisons de jeunes relevant de la direction régionale d](2026-12-17_79-2026_430837.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION BENIMELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 17/12/2026 10:00 | 75/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-17_75-I2S-2026_430301.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 17/12/2026 10:00 | 105/FSSM/2026 | [Achat de matériel audiovisuel au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-17_105-FSSM-2026_430020.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |

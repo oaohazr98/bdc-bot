@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 19:30 | 81/2026 | [Réparation d'une fuite d'eau potable au niveau du réseau de l’eau potable sur une conduite de diamètre nominal Ø160 mm a](2026-12-27_81-2026_437228.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
 | 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
 | 28/12/2026 09:00 | 01/2027 | [AMENAGEMENT DES PISTES A LA CT SEBT SAISS](2026-12-28_01-2027_435324.md) | Commune rurale de SEBT SAISS | EL JADIDA |
@@ -32,10 +31,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | 28/2026/DRANEF-SM/SAF | [Travaux d’aménagement des logements administratifs relevant de la Direction Régionale de l’Agence Nationale des Eaux et ](2026-12-29_28-2026-DRANEF-SM-SAF_437410.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 
-## Clôturés (214)
+## Clôturés (215)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 19:30 | 81/2026 | [Réparation d'une fuite d'eau potable au niveau du réseau de l’eau potable sur une conduite de diamètre nominal Ø160 mm a](2026-12-27_81-2026_437228.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 27/12/2026 16:00 | 52/2026/DRPS | [Travaux de construction d'un terrain de sport et élévation de mur de clôture de l'ISTA ASSA.](2026-12-27_52-2026-DRPS_437016.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | ASSA-ZAG |
 | 27/12/2026 12:00 | 49/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE.](2026-12-27_49-2026-DRPS_436699.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 26/12/2026 15:00 | 237/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de la bibliothèque N](2026-12-26_237-2026_436218.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
@@ -135,4 +135,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
 | 18/12/2026 09:00 | 27/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar ait ali , à la commune de Mezguiuta province de z](2026-12-18_27-MEZ-2026_431504.md) | Commune rurale de MEZGUITA | ZAGORA |
 | 18/12/2026 09:00 | 26/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar zaouit essouk , à la commune de Mezguiuta provinc](2026-12-18_26-MEZ-2026_431500.md) | Commune rurale de MEZGUITA | ZAGORA |
-| 17/12/2026 22:00 | AAPBC-N.17/2026.Equi-sol/ta3f- | [TRAVAUX D AMENAGEMENT ET D EQUIPEMENT EN POMPAGE SOLAIRE POUR ALIMENTATION EN EAU POTABLE DE PUITS DE DOUAR TAAFROUKT .](2026-12-17_AAPBC-N-17-2026-Equi-sol-ta3f_430199.md) | Commune territorial TLITE | TATA |

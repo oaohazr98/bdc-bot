@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (49)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -54,6 +54,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:30 | 239/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-29_239-2026_437466.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:30 | 42/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_42-BC-2026_437491.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 29/12/2026 17:00 | 175/ESTS/2026 | [IMPRESSION FEUILLES EXAMEN](2026-12-29_175-ESTS-2026_437507.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
 ## Clôturés (318)
 
