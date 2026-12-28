@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 09:00 | 495/ENA/2026 | [Prestation de séquençage du génome complet d’échantillons bactériens au profit de l’ENA de Meknès (Projet OPTIMUS).](2026-12-28_495-ENA-2026_435028.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-
-## Clôturés (24)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 12:00 | 484/ENA/2026 | [Prestation d'analyses physico-chimiques du sol pour l'ENA de Meknès -Projet ASTER](2026-12-24_484-ENA-2026_434354.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 23/12/2026 12:00 | 12/BP/2026 | [ESSAIS ET CONTROLE DE QUALITE DES TRAVAUX DE PROTECTION D’UN CIMETIERE CONTRE LES INONDATIONS AU DOUAR AKHSMOU A LA COMM](2026-12-23_12-BP-2026_434141.md) | PREFECTURE de AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 22/12/2026 12:00 | 98/2026/CRRAR | [Réalisation de la prestation de séquençage du génome entier d’échantillons d’ADN de bovins, d’ovins et de poulets pour l](2026-12-22_98-2026-CRRAR_433240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |

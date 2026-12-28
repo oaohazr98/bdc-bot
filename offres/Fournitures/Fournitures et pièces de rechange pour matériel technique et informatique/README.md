@@ -2,27 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | BCDSR/26/2026 | [Achats de fongibles informatiques.](2026-12-28_BCDSR-26-2026_436742.md) | DISTRICT SANITAIRE RABAT | RABAT |
-| 28/12/2026 09:00 | 96/12/FNC/2026 | [Achat de fournitures informatiques](2026-12-28_96-12-FNC-2026_437043.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
-| 28/12/2026 09:00 | 386FSTM/2026 | [Achat de fournitures informatiques](2026-12-28_386FSTM-2026_437011.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 28/12/2026 10:00 | 202/HB/FSK/2026 | [Achat de fournitures informatiques dans le cadre du projet PRIMA/ SUPREM-MILK (08PR/2024)](2026-12-28_202-HB-FSK-2026_436280.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 28/12/2026 10:00 | 109/2026 | [ACHAT DE FOURNITURE INFORMATIQUE - Envoi obligatoire des fiches techniques relatives aux fournitures demandées, à l’adre](2026-12-28_109-2026_436419.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 28/12/2026 10:00 | 57/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-28_57-2026_435821.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 28/12/2026 10:00 | 89-2026-BF | [Prestation d'achat de fournitures informatiques pour équipe de recherche.](2026-12-28_89-2026-BF_436888.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
-| 28/12/2026 10:00 | 73/2026/AUTTT | [Fournitures pour matériel technique et informatique.](2026-12-28_73-2026-AUTTT_437049.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
-| 28/12/2026 10:30 | 05/ADS-CRMS/2026 | [Achat de toners pour la coordination régionale de Marrakech et son annexe de Safi.](2026-12-28_05-ADS-CRMS-2026_436716.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH |
-| 28/12/2026 11:00 | 30/LYBT/2026 | [Achat de fournitures pour matériel informatique](2026-12-28_30-LYBT-2026_436557.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
-| 28/12/2026 11:00 | 27/12/PUCD/2026 | [Achat de fourniture informatique au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-28_27-12-PUCD-2026_435943.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 11:00 | 13/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-28_13-2026_435805.md) | Province de Youssoufia | YOUSSOUFIA |
-| 28/12/2026 11:00 | HMAS/10/2026 | [Achat fongibles informatiques](2026-12-28_HMAS-10-2026_435689.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 28/12/2026 12:00 | 17/12/HB/2026 | [Fournitures informatiques – Projet SMART VISION SYSTEM FOR EARLY GASTRO](2026-12-28_17-12-HB-2026_436193.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 28/12/2026 12:00 | 125/FSTE-2026 | [Achat de fourniture informatique au profit du Département de Géosciences de la FST Errachidia](2026-12-28_125-FSTE-2026_436834.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 28/12/2026 12:00 | 21/2026 | [fourniture pour matériel technique et informatique](2026-12-28_21-2026_436819.md) | Commune DAR JAMAA | AL HAOUZ |
-| 28/12/2026 12:00 | 18/2026/CBS | [Achat de toners pour imprimantes pour la Commune de Bni Smih](2026-12-28_18-2026-CBS_436631.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 28/12/2026 14:00 | 190/2026 | [Achat de consommables et de pièces de rechange pour imprimantes et photocopieurs au profit de la Faculté de Médecine et ](2026-12-28_190-2026_437278.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 15:45 | 96-2026-BF | [Achat de fournitures informatiques dans le cadre de renforcement des effectifs des étudiants inscrits dans les domaines ](2026-12-28_96-2026-BF_437369.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 22:00 | 190FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_190FCT-FSAC-2026_437284.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -33,11 +16,30 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 105/FSR/2026 | [Achat de fournitures informatiques dans le cadre du programme Al Khawarizmi-5- pour les besoins de la Faculté des Scienc](2026-12-29_105-FSR-2026_437398.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 108/FSR/2026 | [Achat de fournitures informatiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_108-FSR-2026_437430.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | OFP/DOSI/540/2026 | [Acquisition des bandes de sauvegarde](2026-12-30_OFP-DOSI-540-2026_437101.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
+| 30/12/2026 12:00 | 40/FLAM/2026 | [Achat de fournitures informatiques au profit de la Cité des Langues et de Culture](2026-12-30_40-FLAM-2026_437659.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 30/12/2026 13:00 | 390FSTM/2026 | [Achat de fournitures informatiques](2026-12-30_390FSTM-2026_437688.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 
-## Clôturés (370)
+## Clôturés (387)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 17/12/HB/2026 | [Fournitures informatiques – Projet SMART VISION SYSTEM FOR EARLY GASTRO](2026-12-28_17-12-HB-2026_436193.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 12:00 | 125/FSTE-2026 | [Achat de fourniture informatique au profit du Département de Géosciences de la FST Errachidia](2026-12-28_125-FSTE-2026_436834.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 12:00 | 21/2026 | [fourniture pour matériel technique et informatique](2026-12-28_21-2026_436819.md) | Commune DAR JAMAA | AL HAOUZ |
+| 28/12/2026 12:00 | 18/2026/CBS | [Achat de toners pour imprimantes pour la Commune de Bni Smih](2026-12-28_18-2026-CBS_436631.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
+| 28/12/2026 11:00 | 30/LYBT/2026 | [Achat de fournitures pour matériel informatique](2026-12-28_30-LYBT-2026_436557.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT |
+| 28/12/2026 11:00 | 27/12/PUCD/2026 | [Achat de fourniture informatique au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida.](2026-12-28_27-12-PUCD-2026_435943.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 11:00 | 13/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-28_13-2026_435805.md) | Province de Youssoufia | YOUSSOUFIA |
+| 28/12/2026 11:00 | HMAS/10/2026 | [Achat fongibles informatiques](2026-12-28_HMAS-10-2026_435689.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 28/12/2026 10:30 | 05/ADS-CRMS/2026 | [Achat de toners pour la coordination régionale de Marrakech et son annexe de Safi.](2026-12-28_05-ADS-CRMS-2026_436716.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION MARRAKECH - SAFI | MARRAKECH |
+| 28/12/2026 10:00 | 202/HB/FSK/2026 | [Achat de fournitures informatiques dans le cadre du projet PRIMA/ SUPREM-MILK (08PR/2024)](2026-12-28_202-HB-FSK-2026_436280.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 28/12/2026 10:00 | 109/2026 | [ACHAT DE FOURNITURE INFORMATIQUE - Envoi obligatoire des fiches techniques relatives aux fournitures demandées, à l’adre](2026-12-28_109-2026_436419.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 28/12/2026 10:00 | 57/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-28_57-2026_435821.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 28/12/2026 10:00 | 89-2026-BF | [Prestation d'achat de fournitures informatiques pour équipe de recherche.](2026-12-28_89-2026-BF_436888.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 28/12/2026 10:00 | 73/2026/AUTTT | [Fournitures pour matériel technique et informatique.](2026-12-28_73-2026-AUTTT_437049.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
+| 28/12/2026 09:00 | BCDSR/26/2026 | [Achats de fongibles informatiques.](2026-12-28_BCDSR-26-2026_436742.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 28/12/2026 09:00 | 96/12/FNC/2026 | [Achat de fournitures informatiques](2026-12-28_96-12-FNC-2026_437043.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
+| 28/12/2026 09:00 | 386FSTM/2026 | [Achat de fournitures informatiques](2026-12-28_386FSTM-2026_437011.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 08:00 | 28/2026 | [Fourniture pour matériels technique et informatique](2026-12-28_28-2026_436824.md) | Commune OULED DLIM | MARRAKECH |
 | 27/12/2026 22:00 | 2/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-27_2-2026_433942.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES ASSA ZAG | ASSA-ZAG |
 | 27/12/2026 20:30 | 08/2026 | [ACHAT DE DIVERS FOURNITURE POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE AU PROFIT DE l'Agence Urbaine de Laâyoune Sakia El Ha](2026-12-27_08-2026_436526.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
@@ -121,20 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 14-12/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-23_14-12-2026_429147.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 23/12/2026 12:00 | FSBM_BC_141/26 | [Achat de fournitures informatiques pour le laboratoire LIAS de la FSBM](2026-12-23_FSBM_BC_141-26_434068.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 23/12/2026 12:00 | FSBM_BC_140/26 | [Achat de fournitures informatiques pour le département de géologie de la FSBM](2026-12-23_FSBM_BC_140-26_434053.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 23/12/2026 12:00 | 112/FSTE-2026 | [Achat de Fournitures Informatiques dans le cadre du Master TA SIDI](2026-12-23_112-FSTE-2026_433898.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 23/12/2026 12:00 | 83/ENSATE/2026 | [Achat de fournitures informatiques pour l'administration de l'ENSA de Tétouan](2026-12-23_83-ENSATE-2026_432626.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 23/12/2026 12:00 | 134/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique .](2026-12-23_134-2026_434125.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
-| 23/12/2026 10:00 | 61/CNESTEN/2026 | [Acquisition et livraison de toners et de cartouches pour les imprimantes du CNESTEN](2026-12-23_61-CNESTEN-2026_433337.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 22/12/2026 15:00 | EQUIP-UMF01/26 | [Acquisition de matériel informatique pour l’Unité mobile de formation N°10 relevant de la DRDT-OFPPT](2026-12-22_EQUIP-UMF01-26_430158.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | OUARZAZATE |
-| 22/12/2026 14:00 | 71/CF/2026 | [Acquisition de fournitures informatiques pour la Faculté des Sciences de l'Éducation – Rabat ;](2026-12-22_71-CF-2026_432969.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
-| 22/12/2026 12:00 | 07/12/FNC/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-22_07-12-FNC-2026_433180.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 22/12/2026 12:00 | 22/2026/DRCALSH | [Achat de fourniture pour matériel informatique au profit de la Direction Régionale du Conseil Agricole de Laayoune Sakia](2026-12-22_22-2026-DRCALSH_433262.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE DE LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 22/12/2026 12:00 | 10/2026 | [ACHAT DE FOURNITURE POUR MATÉRIEL INFORMATIQUE](2026-12-22_10-2026_433722.md) | Arrondissement de AL-FIDA | CASABLANCA |
-| 22/12/2026 11:30 | 06/12/FNC/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-22_06-12-FNC-2026_433137.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 22/12/2026 11:00 | HMAS/7/2026 | [Achat de fongibles informatiques](2026-12-22_HMAS-7-2026_433184.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 22/12/2026 11:00 | 36/2026 | [Fourniture des accessoires informatique au profit de l'ORMVA du Tadla.](2026-12-22_36-2026_433057.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
-| 22/12/2026 10:00 | 15/2026 | [Achat de Fourniture pour matériels informatiques](2026-12-22_15-2026_432675.md) | Commune urbaine de OUISLANE | MAROC, MEKNES |
-| 22/12/2026 10:00 | 33/ESTE/2026 | [Achat de fourniture informatique](2026-12-22_33-ESTE-2026_433805.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 22/12/2026 10:00 | 38/ESTE/2026 | [Achat de fournitures informatique](2026-12-22_38-ESTE-2026_433879.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 22/12/2026 09:00 | 69/2026 | [Achat de fournitures informatiques au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_69-2026_433274.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 22/12/2026 09:00 | 71/2026 | [Achat de fournitures informatiques au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_71-2026_433369.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |

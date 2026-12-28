@@ -6,15 +6,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:00 | 34/2026 | [Fournitures et pose d'une pompe immergé](2026-12-28_34-2026_436803.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
 | 28/12/2026 15:00 | 45/12/PUCD/2026 | [Achat de matériel scientifique au profit du laboratoire LEE-4 de la Faculté des sciences d’El Jadida dans le cadre proje](2026-12-28_45-12-PUCD-2026_437227.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 18:00 | CFAZ25/2026 | [Fourniture, pose et mise en service d'une pompe submersible avec broyeur intégré, destinée au relevage des eaux usées no](2026-12-28_CFAZ25-2026_437005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 30/12/2026 13:00 | 11/2026/CARMS | [Fourniture et installation d'une pompe de relevage pour fosse](2026-12-30_11-2026-CARMS_437513.md) | CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI | MARRAKECH |
+| 30/12/2026 16:30 | 03/DAR/2026 | [Achat de matériel pour l’élevage de poulets fermiers](2026-12-30_03-DAR-2026_437642.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 
-## Clôturés (72)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 10:00 | 34/2026 | [Fournitures et pose d'une pompe immergé](2026-12-28_34-2026_436803.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |
 | 27/12/2026 17:00 | 148/2026/FPL | [Acquisition de tondeuses pour l’entretien des espaces verts de la Faculté Polydisciplinaire de Larache](2026-12-27_148-2026-FPL_437025.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 27/12/2026 12:30 | 08/2026. | [Achat et livraison de fournitures matériels électriques](2026-12-27_08-2026_436840.md) | Commune rurale de AMALOU | TAROUDANNT |
 | 26/12/2026 17:00 | 28/2026 | [ACHAT DE PETIT MATERIEL ELECTRIQUE.](2026-12-26_28-2026_436511.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |

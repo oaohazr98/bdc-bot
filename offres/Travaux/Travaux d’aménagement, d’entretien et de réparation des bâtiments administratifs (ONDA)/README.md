@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 09:00 | 024/26 | [Travaux d'aménagement et d'entretien des bâtiments de l'Aéroport d'Ifrane](2026-12-29_024-26_435956.md) | ONDA - AEROPORT IFRANE | IFRANE |
+| 30/12/2026 11:30 | 0056/DP/EUN/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DES PORTES D’AEROGARE AU PROFIT DE L’AEROPORT LAAYOUNE HASSAN 1ER](2026-12-30_0056-DP-EUN-2026_437522.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
 
 ## Clôturés (3)
 

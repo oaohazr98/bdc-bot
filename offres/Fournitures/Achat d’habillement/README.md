@@ -2,29 +2,29 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 51/2026 | [Achat d'articles d'habillement, de linge et de tissus pour les différents services et formations sanitaires relevant de ](2026-12-28_51-2026_436620.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
-| 28/12/2026 09:00 | consultation63/2026 | [ACHAT D'HABILLEMENT AU PROFIT DE LA PRESIDENCE.](2026-12-28_consultation63-2026_436745.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
-| 28/12/2026 09:00 | consultation60/2026 | [Achat d'habillement de chantier au profit de l'Université Moulay Ismail.](2026-12-28_consultation60-2026_435721.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
-| 28/12/2026 09:00 | 500/ENA/2026 | [Achat d'habillement pour l'ENA de Meknès](2026-12-28_500-ENA-2026_435685.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 28/12/2026 09:30 | 13/2026 | [Achat des Habillements pour district sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_13-2026_436500.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
-| 28/12/2026 10:00 | 43/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-28_43-2026-INRH-CRDAKHLA_436117.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
-| 28/12/2026 10:00 | BCDSK/9/2026 | [ACHAT D'HABILLEMENT POUR LE PERSONNEL SOIGNANT](2026-12-28_BCDSK-9-2026_436800.md) | DISTRICT SANITAIRE DE KENITRA | KENITRA |
-| 28/12/2026 12:00 | 119/2026 | [Achat d’habillement pour le compte de la Direction régionale de l’ONSSA de Casablanca Settat](2026-12-28_119-2026_436028.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-| 28/12/2026 12:00 | 123/2026/81000 | [Achat de linge](2026-12-28_123-2026-81000_437076.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 28/12/2026 13:00 | BC27/2026/ABHM | [Achat d’habillement](2026-12-28_BC27-2026-ABHM_437248.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 28/12/2026 16:00 | 01/ASE/2026 | [Achat d’habillement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_01-ASE-2026_437257.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 | 29/12/2026 12:00 | 57/2026/81700 | [ACHAT d’HABILLEMENT DE TRAVAL AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_57-2026-81700_437181.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 
-## Clôturés (132)
+## Clôturés (142)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 13:00 | BC27/2026/ABHM | [Achat d’habillement](2026-12-28_BC27-2026-ABHM_437248.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
+| 28/12/2026 12:00 | 119/2026 | [Achat d’habillement pour le compte de la Direction régionale de l’ONSSA de Casablanca Settat](2026-12-28_119-2026_436028.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 28/12/2026 12:00 | 123/2026/81000 | [Achat de linge](2026-12-28_123-2026-81000_437076.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 10:00 | 43/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-28_43-2026-INRH-CRDAKHLA_436117.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
+| 28/12/2026 10:00 | BCDSK/9/2026 | [ACHAT D'HABILLEMENT POUR LE PERSONNEL SOIGNANT](2026-12-28_BCDSK-9-2026_436800.md) | DISTRICT SANITAIRE DE KENITRA | KENITRA |
+| 28/12/2026 09:30 | 13/2026 | [Achat des Habillements pour district sanitaire Ain Sebaa Hay Mohammadi](2026-12-28_13-2026_436500.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 28/12/2026 09:00 | 51/2026 | [Achat d'articles d'habillement, de linge et de tissus pour les différents services et formations sanitaires relevant de ](2026-12-28_51-2026_436620.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
+| 28/12/2026 09:00 | consultation63/2026 | [ACHAT D'HABILLEMENT AU PROFIT DE LA PRESIDENCE.](2026-12-28_consultation63-2026_436745.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 28/12/2026 09:00 | consultation60/2026 | [Achat d'habillement de chantier au profit de l'Université Moulay Ismail.](2026-12-28_consultation60-2026_435721.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 28/12/2026 09:00 | 500/ENA/2026 | [Achat d'habillement pour l'ENA de Meknès](2026-12-28_500-ENA-2026_435685.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 27/12/2026 12:00 | 160/2026 | [Acquisition d'habillement pour les enseignants de laboratoires](2026-12-27_160-2026_436773.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 10:30 | 26/2026 | [ACHAT D’HABILLEMENT.](2026-12-26_26-2026_436014.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 25/12/2026 18:00 | 67/FNC/ESTSB/26 | [Fourniture de tenues de remise de diplôme personnalisées avec logo au profit de l’École Supérieure de Technologie de Sid](2026-12-25_67-FNC-ESTSB-26_435859.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
@@ -115,13 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 03/2026/SEGMA | [Achat de vêtement de travail pour le personnel du du Service de Gestion des Chantiers](2026-12-14_03-2026-SEGMA_428915.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |
 | 14/12/2026 09:45 | 58/2026 | [Achat de l’habillement pour les agents de la Direction Provinciale de l’Equipement du Transport et de la Logistique de M](2026-12-14_58-2026_426896.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
 | 14/12/2026 09:35 | 15/2026 | [Habillement Des Agents Y Ayant Droit](2026-12-14_15-2026_427765.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
-| 14/12/2026 09:30 | 05/2026 | [ACHAT DE VETEMENTS DE TRAVAIL POUR LES PERSONNELS DU SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-14_05-2026_416527.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA |
-| 14/12/2026 09:00 | 339FSTM/2026 | [Fourniture de vêtements et d’équipements professionnels destinés au personnel de la FSTM](2026-12-14_339FSTM-2026_425986.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 14/12/2026 09:00 | BC/TE/38/2026 | [Achat des habillements pour les agents du DPM 2026 relevant de la Direction Provinciale de l’Equipement du Transport et ](2026-12-14_BC-TE-38-2026_428839.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
-| 13/12/2026 18:35 | 87/2026 | [Achat d’articles d’habillement au profit de la délégation de santé et de protection sociale Marrakech.](2026-12-13_87-2026_429034.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
-| 13/12/2026 14:00 | 50/BCE/2026 | [ACHAT DE BLOUSES ET TOQUES POUR LES ATELIERS EDUCATIFS ET PROFESSIONNELLES DES CFA RELEVANT DE LA REGION MARRAKECH SAFI.](2026-12-13_50-BCE-2026_428394.md) | DERECTEUR REGIONAL DE LA JEUNESSE ET DES SPORTS MARRAKECH -SAFI | MARRAKECH |
-| 13/12/2026 13:00 | 61-2026 | [achat d’habillement](2026-12-13_61-2026_428317.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE CHICHAOUA | CHICHAOUA |
-| 13/12/2026 12:25 | 72/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_72-2026_428217.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 13/12/2026 12:20 | 71/2026 | [Achat d'habillement pour le compte de la DPEE de Meknès](2026-12-13_71-2026_428191.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 13/12/2026 12:00 | 62/BG/PSS/2026 | [Achat de gilets, de brassards et de casquettes d’identification destinés aux auxiliaires d’autorité de la Province de Si](2026-12-13_62-BG-PSS-2026_426986.md) | Province Sidi Slimane | SIDI SLIMANE |
-| 13/12/2026 12:00 | 85/ITSAIH/2026 | [Achat d’habillements pour les élèves de l’ITSA d’Izemmouren – Al Hoceima.](2026-12-13_85-ITSAIH-2026_427878.md) | INSTITUT TECHNIQUE AGRICOLE D'IZEMOUREN AL - HOCEIMA | AL HOCEIMA |

@@ -6,14 +6,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:30 | 16/2026 | [Acquisition des équipements de protection individuelle (EPI), destinés à la formation au Complexe de Formation Professio](2026-12-28_16-2026_435776.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
-| 28/12/2026 11:00 | 17/2026 | [Acquisition des équipements de protection collective (EPC), destinés à la formation au Complexe de Formation Professionn](2026-12-28_17-2026_435789.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
 | 28/12/2026 15:00 | C108-2026 | [Fourniture de chaussures de sécurité & Sabots de laboratoire](2026-12-28_C108-2026_435884.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
+| 30/12/2026 12:00 | 55/2026 | [Achat de petit matériel](2026-12-30_55-2026_437600.md) | Commune MESKALA | ESSAOUIRA |
+| 30/12/2026 14:00 | 19/2026 | [Acquisition des équipements de protection individuelle (EPI), destinés à la formation au Complexe de Formation Professio](2026-12-30_19-2026_437682.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
 
-## Clôturés (25)
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 11:00 | 17/2026 | [Acquisition des équipements de protection collective (EPC), destinés à la formation au Complexe de Formation Professionn](2026-12-28_17-2026_435789.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
+| 28/12/2026 10:30 | 16/2026 | [Acquisition des équipements de protection individuelle (EPI), destinés à la formation au Complexe de Formation Professio](2026-12-28_16-2026_435776.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
 | 24/12/2026 15:00 | 18-2026 | [Recharge et Réparation des extincteurs installés dans les établissements de la formation professionnelle relevant du com](2026-12-24_18-2026_435042.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MDIQ FNIDEQ | MDIQ-FNIDEQ |
 | 24/12/2026 12:00 | 04/ZK/26 | [BARRIERES METALLIQUES - CADRE METALLIQUE GALVANISE TUBE DE 33mm²/ELEMENT VERTICAUX AUX BARRES MONTANTES . CONCUS CADRE G](2026-12-24_04-ZK-26_434630.md) | Commune rurale de ZAOUIAT LAKOUACEM | EL JADIDA |
 | 24/12/2026 10:30 | 35/2026 | [Acquisition du matériel et des équipements nécessaires à la lutte contre les inondations et à la prévention des catastro](2026-12-24_35-2026_434468.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |

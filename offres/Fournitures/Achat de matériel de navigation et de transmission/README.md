@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 12:00 | 50/12/PUCD/2026 | [Achat de matériel scientifique au profit du laboratoire REDD de la Faculté des Lettres et des Sciences Humaines dans le ](2026-12-30_50-12-PUCD-2026_437308.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 
 ## Clôturés (6)
 

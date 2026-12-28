@@ -2,21 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 383FSTM/2026 | [Location de matériel de transport](2026-12-28_383FSTM-2026_436797.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 28/12/2026 11:00 | 01/2027 | [Location d’une voiture légère sans chauffeur pour les raisons de service de la commune territoriale de Sidi M’Hamed Ou M](2026-12-28_01-2027_437252.md) | Commune rurale de S. M'HAMED OU MARZOUQ | ESSAOUIRA |
-| 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
-| 28/12/2026 12:00 | 16/2026 | [Relatif à la location d’une voiture](2026-12-28_16-2026_436456.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 28/12/2026 14:00 | 79/CF/2026 | [location de matériel de transport pour le compte de la Faculté des Sciences de l'Éducation.](2026-12-28_79-CF-2026_436235.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 29/12/2026 12:00 | 34/ENCGM/2026 | [Location d'un véhicule de type autocar, climatisé, en bon état, avec chauffeur professionnel, pour une durée d'une journ](2026-12-29_34-ENCGM-2026_437457.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MOHAMMADIA, MARRAKECH |
 
-## Clôturés (32)
+## Clôturés (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 03FNC2027 | [Location de véhicule pour l'EST Dakhla pour l’année 2027.](2026-12-28_03FNC2027_434333.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
+| 28/12/2026 12:00 | 16/2026 | [Relatif à la location d’une voiture](2026-12-28_16-2026_436456.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
+| 28/12/2026 11:00 | 01/2027 | [Location d’une voiture légère sans chauffeur pour les raisons de service de la commune territoriale de Sidi M’Hamed Ou M](2026-12-28_01-2027_437252.md) | Commune rurale de S. M'HAMED OU MARZOUQ | ESSAOUIRA |
+| 28/12/2026 09:00 | 383FSTM/2026 | [Location de matériel de transport](2026-12-28_383FSTM-2026_436797.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 17:00 | 18/2026 | [Location sans chauffeur d'un SUV hybride de cinq places, avec carte carburant, pour les déplacements professionnels de l](2026-12-25_18-2026_435306.md) | SOCIETE DE DEVELOPPEMENT LOCAL MARRAKECH MOUSSAFIR | MARRAKECH |
 | 25/12/2026 14:00 | 19/2026 | [Location de 05 véhicules automobile Dacia Logan ou équivalent, pour les besoins de déplacements professionnels du person](2026-12-25_19-2026_435621.md) | AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES | CASABLANCA |
 | 24/12/2026 18:00 | 64/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-24_64-2026_435237.md) | Commune JAIDATE | REHAMNA |

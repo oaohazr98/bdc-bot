@@ -2,26 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 497/ENA/2026 | [Achat de produit d'impression pour l'ENA de Meknès - PROJET OPTIMUS](2026-12-28_497-ENA-2026_435099.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 15:30 | 42/DR-Marrakech/2026 | [Prestation d’impression des Roll up au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech –](2026-12-28_42-DR-Marrakech-2026_436975.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
+| 29/12/2026 12:00 | 36/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique.](2026-12-29_36-2026-BC-AUAH_436989.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
+| 30/12/2026 12:30 | 76/2026 | [ACHAT DES FOURNITURES D'IMPRESSION , AU PROFIT DES ETABLISSEMENTS SCOLAIRES ET DES SERVICES ADMINISTRATIFS RELEVANT DE L](2026-12-30_76-2026_437663.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
+
+## Clôturés (90)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:30 | 16/2026 | [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-28_16-2026_436402.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 28/12/2026 12:00 | 01-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d'œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-MO-IMPRESSION-CMC_436696.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 28/12/2026 10:45 | 47/12/FNC/2026 | [Acquisition de produit d’Impression au profit de la Faculté des Sciences d’El Jadida.](2026-12-28_47-12-FNC-2026_436682.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 10:30 | 83/ONSSA/DRFM/2026 | [Achat de produits d'impression pour le compte de la Direction Régional de l’ONSSA Fès – Meknès](2026-12-28_83-ONSSA-DRFM-2026_436275.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
 | 28/12/2026 10:00 | 09-FC-2026 | [Achat de produits d’impression pour l’IPSM de Mohammedia](2026-12-28_09-FC-2026_436378.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 28/12/2026 10:00 | 99/2026 | [Acquisition de consommables pour imprimantes de cartes HITI CS-200E et ZEBRA ZC300 au profit de la Faculté des Sciences ](2026-12-28_99-2026_436261.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 28/12/2026 10:00 | 74-EXP-2026 | [ACHAT DE FOURNITURES DE REPROGRAPHIE DESTINEES AUX SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE NADOR](2026-12-28_74-EXP-2026_435448.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE NADOR | NADOR |
 | 28/12/2026 10:00 | 29/2026/CRRAK | [Achat des produits d’impression](2026-12-28_29-2026-CRRAK_436988.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
-| 28/12/2026 10:30 | 83/ONSSA/DRFM/2026 | [Achat de produits d'impression pour le compte de la Direction Régional de l’ONSSA Fès – Meknès](2026-12-28_83-ONSSA-DRFM-2026_436275.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU, BOULEMANE, TAOUNATE, TAZA |
-| 28/12/2026 10:45 | 47/12/FNC/2026 | [Acquisition de produit d’Impression au profit de la Faculté des Sciences d’El Jadida.](2026-12-28_47-12-FNC-2026_436682.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 12:00 | 01-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d'œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-MO-IMPRESSION-CMC_436696.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 12:30 | 16/2026 | [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-28_16-2026_436402.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 28/12/2026 15:30 | 42/DR-Marrakech/2026 | [Prestation d’impression des Roll up au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech –](2026-12-28_42-DR-Marrakech-2026_436975.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
-| 29/12/2026 12:00 | 36/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique.](2026-12-29_36-2026-BC-AUAH_436989.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-
-## Clôturés (81)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 28/12/2026 09:00 | 497/ENA/2026 | [Achat de produit d'impression pour l'ENA de Meknès - PROJET OPTIMUS](2026-12-28_497-ENA-2026_435099.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 27/12/2026 21:00 | 3/2026 | [achat de produits d'impression de reproduction et de photographie](2026-12-27_3-2026_433946.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES ASSA ZAG | ASSA-ZAG |
 | 26/12/2026 12:00 | 144/2026/FPL | [Acquisition de toners et de consommables informatiques destinées aux besoins de fonctionnement de la Faculté Polydiscipl](2026-12-26_144-2026-FPL_436072.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 25/12/2026 16:00 | 65/2026 | [Achat de toners destinés au centre provincial d’examens, aux services administratifs à la formation continue, aux écoles](2026-12-25_65-2026_435574.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY RACHID | CASABLANCA |

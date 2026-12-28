@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | 26/2026/CRRAAGD | [Travaux d’aménagement et d’entretien des espaces verts du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-28_26-2026-CRRAAGD_437240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
 | 28/12/2026 22:00 | 74/2026 | [Travaux de clôture en grillage métallique d’un terrain agricole au Douar Anmes Commune ARBAA AIT AHMAD.](2026-12-28_74-2026_437427.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 29/12/2026 12:00 | 36/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_36-ENSSUP-2026_437258.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 30/12/2026 12:00 | BC-150-PR-2026 | [Travaux d’aménagement paysager des espaces verts et de création d’un écran végétal au Centre d’Accueil et des Conférence](2026-12-30_BC-150-PR-2026_437554.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
 ## Clôturés (76)

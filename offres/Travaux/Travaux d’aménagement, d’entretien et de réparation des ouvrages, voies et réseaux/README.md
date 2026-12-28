@@ -2,39 +2,43 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
-| 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
-| 28/12/2026 09:00 | 01/2027 | [AMENAGEMENT DES PISTES A LA CT SEBT SAISS](2026-12-28_01-2027_435324.md) | Commune rurale de SEBT SAISS | EL JADIDA |
-| 28/12/2026 09:00 | 029/2026 | [Travaux de réhabilitation, de maintenance et de mise à niveau du réseau de fibre optique et du système de vidéosurveilla](2026-12-28_029-2026_436906.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
+| 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 29/12/2026 13:00 | 132/2026/CHM6M | [TRAVAUX DE DÉVIATION DU RÉSEAU D’ASSAINISSEMENT AU SEIN DE L’HÔPITAL ARRAZI, RELEVANT DU CENTRE HOSPITALO UNIVERSITAIRE ](2026-12-29_132-2026-CHM6M_437086.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
+| 29/12/2026 14:00 | 112/FSR/2026 | [Aménagement des espaces extérieurs à l'ANNEXE 2 de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_112-FSR-2026_437487.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 29/12/2026 16:00 | 28/2026/DRANEF-SM/SAF | [Travaux d’aménagement des logements administratifs relevant de la Direction Régionale de l’Agence Nationale des Eaux et ](2026-12-29_28-2026-DRANEF-SM-SAF_437410.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
+| 30/12/2026 12:00 | 27/2026 | [: Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_27-2026_437637.md) | Commune BOURROUS | REHAMNA |
+| 30/12/2026 12:00 | 58/2026 | [Travaux d'Aménagement de carrelage, Peinture de trottoirs et réfection des regards à la cité universitaire de Tanger](2026-12-30_58-2026_437572.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 30/12/2026 12:00 | 032/2026 | [Travaux de réhabilitation, de maintenance et de mise à niveau du réseau de fibre optique et du système de vidéosurveilla](2026-12-30_032-2026_437568.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
+| 30/12/2026 14:30 | 55/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-30_55-2026-BC-ORTAF_437582.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
+| 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
+
+## Clôturés (233)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 13:00 | 25/2026 | [Entretien des réseaux relevant des bâtiments administratifs des services relevant de la Direction Régionale de l’ONSSA M](2026-12-28_25-2026_437293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, REHAMNA, YOUSSOUFIA |
+| 28/12/2026 12:00 | 26/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-28_26-2026_436147.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
+| 28/12/2026 12:00 | 18/2026 | [Entretien des regards d'assainissement liquide au sein du territoire communal](2026-12-28_18-2026_437280.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
+| 28/12/2026 11:00 | 22/2026/BCSB | [Entretien courant des voies : exécution des ralentisseurs de vitesse dans la ville de Sidi Bennour.](2026-12-28_22-2026-BCSB_436283.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
+| 28/12/2026 11:00 | 30/2026 | [TRAVAUX D’AMÉNAGEMENT D’UN TERRAIN DE PROXIMITÉ À LA COMMUNE DE LAHRAOUIYINE.](2026-12-28_30-2026_436596.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
+| 28/12/2026 11:00 | 39/2026 | [Travaux d’installation de barrière en acier au boulevard ibn khaldounde près de jardin public lalla khadija ala commune ](2026-12-28_39-2026_434732.md) | Commune urbaine de AIN TAOUJDATE | MAROC, EL-HAJEB |
+| 28/12/2026 11:00 | 27/2026 | [Travaux d’aménagement de la piste au douar Zhahfa – Commune de Sidi El Hattab – Province d’El Kelaâ des Sraghna.](2026-12-28_27-2026_437094.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
+| 28/12/2026 11:00 | 36/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-28_36-2026_436969.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 28/12/2026 10:00 | 241/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de 5 salles à l’extension F. N.B : l](2026-12-28_241-2026_436367.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 240/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau des deux salles de GREN LAB N.B : la](2026-12-28_240-2026_436346.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 239/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de 3 salles de BLOC G . N.B : la vis](2026-12-28_239-2026_436232.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 238/2026 | [Travaux d’aménagement et d’installation du câblage du réseau informatique au niveau de deux bureaux de l'administration.](2026-12-28_238-2026_436225.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:00 | 18/2026 | [ENTRETIEN D'ECLAIRAGE PUBLIC( FOURNITURE DE MATERIELS D'ECLAIRAGE PUBLIC)](2026-12-28_18-2026_436054.md) | Commune rurale de AIT OUALLAL | MEKNES |
 | 28/12/2026 10:00 | 28/2026/CRAL | [CHEMINS VICINAUX ET PISTES DE LA COMMUNE ABBOU LAKHAL.](2026-12-28_28-2026-CRAL_435965.md) | Commune rurale de ABBOU LAKHAL | FIGUIG |
-| 28/12/2026 11:00 | 22/2026/BCSB | [Entretien courant des voies : exécution des ralentisseurs de vitesse dans la ville de Sidi Bennour.](2026-12-28_22-2026-BCSB_436283.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
-| 28/12/2026 11:00 | 30/2026 | [TRAVAUX D’AMÉNAGEMENT D’UN TERRAIN DE PROXIMITÉ À LA COMMUNE DE LAHRAOUIYINE.](2026-12-28_30-2026_436596.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
-| 28/12/2026 11:00 | 39/2026 | [Travaux d’installation de barrière en acier au boulevard ibn khaldounde près de jardin public lalla khadija ala commune ](2026-12-28_39-2026_434732.md) | Commune urbaine de AIN TAOUJDATE | MAROC, EL-HAJEB |
-| 28/12/2026 11:00 | 27/2026 | [Travaux d’aménagement de la piste au douar Zhahfa – Commune de Sidi El Hattab – Province d’El Kelaâ des Sraghna.](2026-12-28_27-2026_437094.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
-| 28/12/2026 11:00 | 36/2026 | [AMENAGEMENT D’UN PUIT AU DOUAR AIT BADDOU A LA COMMUNE SOUIHLA](2026-12-28_36-2026_436969.md) | Commune SOUIHLA | MAROC, MARRAKECH |
-| 28/12/2026 12:00 | 26/2026 | [Travaux d'ménagement des voies au douar BOUCEDRA et LAAMAMRA](2026-12-28_26-2026_436147.md) | Commune rurale de OULAD RAHMOUNE | EL JADIDA |
-| 28/12/2026 12:00 | 18/2026 | [Entretien des regards d'assainissement liquide au sein du territoire communal](2026-12-28_18-2026_437280.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
-| 28/12/2026 13:00 | 25/2026 | [Entretien des réseaux relevant des bâtiments administratifs des services relevant de la Direction Régionale de l’ONSSA M](2026-12-28_25-2026_437293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH, REHAMNA, YOUSSOUFIA |
-| 29/12/2026 10:00 | 51/2026/FLSHO | [Travaux d'entretien, de nettoyage et de mise en place de dispositifs de drainage et de gestion des eaux pluviales (caniv](2026-12-29_51-2026-FLSHO_436551.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
-| 29/12/2026 13:00 | 132/2026/CHM6M | [TRAVAUX DE DÉVIATION DU RÉSEAU D’ASSAINISSEMENT AU SEIN DE L’HÔPITAL ARRAZI, RELEVANT DU CENTRE HOSPITALO UNIVERSITAIRE ](2026-12-29_132-2026-CHM6M_437086.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
-| 29/12/2026 14:00 | 112/FSR/2026 | [Aménagement des espaces extérieurs à l'ANNEXE 2 de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_112-FSR-2026_437487.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 29/12/2026 16:00 | 28/2026/DRANEF-SM/SAF | [Travaux d’aménagement des logements administratifs relevant de la Direction Régionale de l’Agence Nationale des Eaux et ](2026-12-29_28-2026-DRANEF-SM-SAF_437410.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
-
-## Clôturés (215)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 28/12/2026 09:00 | 34/2026 | [ENTRETIEN ET RÉPARATION COURANTS DE RÉSEAUX ET INSTALLATION D'ÉLECTRICITÉ PUBLIC A LA COMMUNE OULED M'SABBEL (FOURNITURE](2026-12-28_34-2026_436585.md) | Commune rurale de OULAD MSABBE | EL KELAA DES SRAGHNA |
+| 28/12/2026 09:00 | 28/2026 | [Fourniture Et Pose Des Conduites De Distribution Pour Extension Du Réseau D'eau Potable Au Douar AIT HMIDA CT AQUERMOUD](2026-12-28_28-2026_436010.md) | Commune AQUERMOUD | ESSAOUIRA |
+| 28/12/2026 09:00 | 01/2027 | [AMENAGEMENT DES PISTES A LA CT SEBT SAISS](2026-12-28_01-2027_435324.md) | Commune rurale de SEBT SAISS | EL JADIDA |
+| 28/12/2026 09:00 | 029/2026 | [Travaux de réhabilitation, de maintenance et de mise à niveau du réseau de fibre optique et du système de vidéosurveilla](2026-12-28_029-2026_436906.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 27/12/2026 19:30 | 81/2026 | [Réparation d'une fuite d'eau potable au niveau du réseau de l’eau potable sur une conduite de diamètre nominal Ø160 mm a](2026-12-27_81-2026_437228.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 27/12/2026 16:00 | 52/2026/DRPS | [Travaux de construction d'un terrain de sport et élévation de mur de clôture de l'ISTA ASSA.](2026-12-27_52-2026-DRPS_437016.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | ASSA-ZAG |
 | 27/12/2026 12:00 | 49/2026/DRPS | [TRAVAUX D’ENTRETIEN ET REPARATION DE LA CITE DES METIERS ET DES COMPETENCES LAAYOUNE.](2026-12-27_49-2026-DRPS_436699.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
@@ -117,21 +121,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 18:00 | 25/2026 | [ENTRETIEN COURANT DES VOIES](2026-12-18_25-2026_432007.md) | Commune urbaine de HARHOURA | SKHIRATE-TEMARA |
 | 18/12/2026 17:30 | 36/CTB/2026 | [Achat de fourniture pour matériel informatique et technique](2026-12-18_36-CTB-2026_432234.md) | Commune de EL BORJ | KHENIFRA |
 | 18/12/2026 17:00 | 55/2026 | [Aménagement d’un terrain de sport à la commune d’Arfoud](2026-12-18_55-2026_432214.md) | Commune urbaine de ERFOUD | ERRACHIDIA |
-| 18/12/2026 16:35 | 32/2026 | [Travaux de construction d’un caniveau en béton armé en U pour l’accotement de piste.](2026-12-18_32-2026_432205.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
-| 18/12/2026 16:30 | 20/2026 | [ENTRETIEN ET REPARATION COURANTS D'ECLAIRAGE PUBLIC DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-18_20-2026_432033.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 18/12/2026 16:30 | 31/2026 | [FOURNITURE ET POSE DE MATERIEL ELECTRIQUE POUR ECLAIRAGE PUBLIC](2026-12-18_31-2026_432199.md) | Commune rurale de DAR CHAOUI | TANGER-ASSILAH |
-| 18/12/2026 15:00 | 34/ctb/2026 | [aménagement des ouvrages d’arts sur piste el houmani et tizi tazougaght pour la commune elborj Province de Khénifra](2026-12-18_34-ctb-2026_431686.md) | Commune de EL BORJ | KHENIFRA |
-| 18/12/2026 15:00 | 09/2026/DPA/48/SAHA | [Réalisation des travaux d’aménagement de l’unité de transformation et de séchage du safran et des plantes aromatiques et](2026-12-18_09-2026-DPA-48-SAHA_430660.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
-| 18/12/2026 13:55 | 12/2026 | [Travaux et Entretien des points d'eau à la commune](2026-12-18_12-2026_431959.md) | Commune rurale de CHBIKA | TAN-TAN |
-| 18/12/2026 13:30 | 27/2026 | [RENOUVELLEMENT DU RESEAU DE L'EAU POTABLE (protection de la conduite de distribution en traversant chaaba) au niveau de ](2026-12-18_27-2026_431908.md) | Commune territorial TIGZMERTE | TATA |
-| 18/12/2026 13:00 | 16/2026 | [Travaux d'amenagement de reseau d’assainissement a la commune territoriale bradia province fquih ben salah](2026-12-18_16-2026_431801.md) | Commune de Bradia | FQUIH BEN SALAH |
-| 18/12/2026 13:00 | 28/2026 | [Travaux de Déviation des poteaux BT qui empiètent sur l'emprise de la piste située au douars Chtaiba, OULAD HASSOUNE, ZA](2026-12-18_28-2026_431629.md) | Commune CHTAIBA | MAROC, EL KELAA DES SRAGHNA |
-| 18/12/2026 12:00 | 069-2026 | [Aménagement des voies urbaines](2026-12-18_069-2026_431677.md) | Commune rurale de SIDI LYAMANI | TANGER-ASSILAH |
-| 18/12/2026 12:00 | 15/2026 | [TRAVAUX D'ENTRETIENS ET DE RECONSTRUCTION D'UN MUR DE CLOTURE DU CIMITIERE AU DOUAR TABIA A LA COMMUNE FOUM ZGUID PROVIN](2026-12-18_15-2026_431637.md) | Commune urbaine de FOUM-ZGUID | TATA |
-| 18/12/2026 11:30 | 32/2026 | [RENFORCEMENT ET MAINTENANCE DES VOIES URBAINES DE LA COMMUNE TAMALLALT.](2026-12-18_32-2026_431259.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
-| 18/12/2026 11:00 | 22/BC/CT/ERR/2026 | [AMENAGEMENT DU RESERVOIR D’EAU POTABLE DU DOUAR DE ZAOUIT EL HANA CT ERROUHA](2026-12-18_22-BC-CT-ERR-2026_430955.md) | Commune rurale de ERROUHA | ZAGORA |
-| 18/12/2026 11:00 | 40/2026/CA | [FOURNITURE ET INSTALLATION DE POTEAUX D’ECLAIRAGE PUBLIC A LA COMMUNE ADREJ](2026-12-18_40-2026-CA_431082.md) | COMMUNE ADREJ | SEFROU |
-| 18/12/2026 10:00 | 20/2026/CR | [Travaux d’aménagement de Pistes Au Douars Bab Ouender , Remla ,Dhar et Hajjiènne Commune Rghioua Province de Taounate](2026-12-18_20-2026-CR_431047.md) | Commune rurale de RGHIOUA | TAOUNATE |
-| 18/12/2026 10:00 | 21/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-18_21-2026_431354.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
-| 18/12/2026 09:00 | 27/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar ait ali , à la commune de Mezguiuta province de z](2026-12-18_27-MEZ-2026_431504.md) | Commune rurale de MEZGUITA | ZAGORA |
-| 18/12/2026 09:00 | 26/MEZ/2026 | [Travaux d’installation d’une clôture en grillage au cimetière de douar zaouit essouk , à la commune de Mezguiuta provinc](2026-12-18_26-MEZ-2026_431500.md) | Commune rurale de MEZGUITA | ZAGORA |

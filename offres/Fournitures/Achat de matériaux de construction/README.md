@@ -2,22 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:00 | 10MO/2026 | [Achat de Matière d’Œuvre et Petit Outillage « Matériaux de construction » nécessaires pour la formation des établissemen](2026-12-28_10MO-2026_436644.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 28/12/2026 11:00 | 31/2026 | [Achat de produit brut des carrières (fourniture de tout-venant roulé)](2026-12-28_31-2026_435853.md) | Commune rurale de BRACHOUA | KHEMISSET |
-| 28/12/2026 12:00 | 49/2026 | [Achat de produits de peinture , outillage d’application. La peinture est destinée aux travaux d’entretien ,de maintenanc](2026-12-28_49-2026_436373.md) | Arrondissement de BETTANA | SALE |
-| 28/12/2026 12:00 | 62/2026 | [Achat de la matière d’œuvre pour la filière « Bâtiment ».](2026-12-28_62-2026_436724.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
-| 28/12/2026 13:00 | 53/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_53-2026_437250.md) | Commune MESKALA | ESSAOUIRA |
-| 28/12/2026 13:00 | 52/2026 | ❌ [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_52-2026_437245.md) | Commune MESKALA | ESSAOUIRA |
 | 29/12/2026 15:00 | C106-2026 | [FOURNITURE ET INSTALLATION D’UNE PORTE COUPE-FEU](2026-12-29_C106-2026_434754.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 
-## Clôturés (183)
+## Clôturés (189)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 13:00 | 53/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_53-2026_437250.md) | Commune MESKALA | ESSAOUIRA |
+| 28/12/2026 13:00 | 52/2026 | ❌ [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_52-2026_437245.md) | Commune MESKALA | ESSAOUIRA |
+| 28/12/2026 12:00 | 49/2026 | [Achat de produits de peinture , outillage d’application. La peinture est destinée aux travaux d’entretien ,de maintenanc](2026-12-28_49-2026_436373.md) | Arrondissement de BETTANA | SALE |
+| 28/12/2026 12:00 | 62/2026 | [Achat de la matière d’œuvre pour la filière « Bâtiment ».](2026-12-28_62-2026_436724.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
+| 28/12/2026 11:00 | 31/2026 | [Achat de produit brut des carrières (fourniture de tout-venant roulé)](2026-12-28_31-2026_435853.md) | Commune rurale de BRACHOUA | KHEMISSET |
+| 28/12/2026 10:00 | 10MO/2026 | [Achat de Matière d’Œuvre et Petit Outillage « Matériaux de construction » nécessaires pour la formation des établissemen](2026-12-28_10MO-2026_436644.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 26/12/2026 14:00 | 33/DATUTE/STE/2026 | [ACHAT DE CIMENT AU PROFIT DE LA COMMUNE DE TAZA PROVINCE DE TAZA,](2026-12-26_33-DATUTE-STE-2026_436126.md) | Commune urbaine de TAZA | TAZA |
 | 25/12/2026 18:00 | 56/2026 | [achat d’articles de peinture et accessoires pour la prison locale d’Essaouira 2](2026-12-25_56-2026_435924.md) | DIRECTEUR DE LA PRISON D'ESSAOUIRA | MAROC, ESSAOUIRA |
 | 25/12/2026 15:30 | 42/2026 | [ACHAT DE CHAUX](2026-12-25_42-2026_435438.md) | Commune rurale de LAQSIR | EL-HAJEB |
@@ -112,9 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
 | 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
 | 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 15/12/2026 15:00 | 07/2026/DPA/48/SMOPFPA | [Fourniture et livraison de vibreurs électrique à batterie destinés à la récolte des olives au profit des organisations p](2026-12-15_07-2026-DPA-48-SMOPFPA_429713.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
-| 15/12/2026 14:00 | 25/CI/2026 | [Achat de ciment.](2026-12-15_25-CI-2026_428407.md) | Commune rurale de IRHAZRANE | SEFROU |
-| 15/12/2026 13:00 | 752/CAL/2026 | [achat de ciment, trottoirs et carreaux](2026-12-15_752-CAL-2026_428685.md) | CT AIN LOUH | IFRANE |
-| 15/12/2026 13:00 | 24/CI/2026 | [Achat des buses et produits de ferronnerie](2026-12-15_24-CI-2026_428403.md) | Commune rurale de IRHAZRANE | SEFROU |
-| 15/12/2026 12:00 | 23/CI/2026 | [Achat des buses](2026-12-15_23-CI-2026_428388.md) | Commune rurale de IRHAZRANE | SEFROU |
-| 15/12/2026 12:00 | 36/2026 | [achat de produit de construction](2026-12-15_36-2026_429507.md) | Collectivité territoriale de OUIJJANE | TIZNIT |

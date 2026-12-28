@@ -2,17 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:30 | 17/2026 | [ENTRETIEN ET REPARATION DE VEHICULES ET ENGINS](2026-12-28_17-2026_437003.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
+| 30/12/2026 12:30 | 49/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-30_49-2026_437577.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
+
+## Clôturés (35)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
 | 28/12/2026 10:00 | 164/2026 | [Entretien du véhicule de service N° Immatriculation : (M 147750) RENAULT KANGOO.](2026-12-28_164-2026_437133.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
-
-## Clôturés (33)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 28/12/2026 09:30 | 17/2026 | [ENTRETIEN ET REPARATION DE VEHICULES ET ENGINS](2026-12-28_17-2026_437003.md) | Commune rurale de TOUIZGUI | MAROC, ASSA-ZAG |
 | 25/12/2026 16:30 | 48/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-25_48-2026_435822.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 25/12/2026 15:00 | 54/2026/DRDOE | [Entretien des véhicules de la Direction Régionale CNSS Dakhla Oued Eddahab et agences rattachées.](2026-12-25_54-2026-DRDOE_435673.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | DAKHLA |
 | 25/12/2026 12:00 | 42/2026 | [Entretien Et Réparation Du Parc automobile De La Direction Régionale CNSS Souss Massa et entités rattachées. Consistance](2026-12-25_42-2026_435430.md) | CNSS DIRECTION REGIONALE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |

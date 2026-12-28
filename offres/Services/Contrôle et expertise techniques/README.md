@@ -2,24 +2,24 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 05/CS-DSC/2026 | ❌ [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019.](2026-12-28_05-CS-DSC-2026_436003.md) | Commune urbaine de SALE | SALE |
+| 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 12:00 | 13/2026 | [EXPERTISE TECHNIQUE, DIAGNOSTIC ET AUSCULTATION DU BÂTI DU SIÈGE EXISTANT DE LA COMMUNE OULED HCINE (CONSTRUCTION ANCIEN](2026-12-29_13-2026_437375.md) | Commune rurale de OULED HCINE | EL JADIDA |
+
+## Clôturés (61)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 11:30 | 04/CS-DSC/2026 | [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019](2026-12-28_04-CS-DSC-2026_436039.md) | Commune urbaine de SALE | SALE |
+| 28/12/2026 11:00 | 25/2026 | [Réalisation d’une expertise technique de la chaussée de la RN19 au niveau de la traversée de la ville de Nador, (section](2026-12-28_25-2026_436360.md) | Commune urbaine de NADOR | NADOR |
 | 28/12/2026 10:00 | 20/2026 | [ASSISTANCE TECHNIQUES DES PROJETS RELEVANT DE LA COMMUNE TIMLILT : 1/- TRAVAUX DE CONSTRUCTION D'UN MUR DE CLOTURE CIMET](2026-12-28_20-2026_436505.md) | Commune TIMLILT | CHICHAOUA |
 | 28/12/2026 10:00 | 75/2026 | [ETUDES TECHNIQUES ET SUIVI DES TRAVAUX D’AMENAGEMENT DU MUR DE CLOTURE DE L'ECOLE ALQODS RELEVANT DE LA DIRECTION PROVIN](2026-12-28_75-2026_436429.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
 | 28/12/2026 10:00 | BC-CS-39-2026 | [Mission d'expertise technique de la construction abritant le siège administratif de la commune de Selfat](2026-12-28_BC-CS-39-2026_436603.md) | COMMUNE SELFAT | SIDI KACEM |
 | 28/12/2026 10:00 | 21/2026 | [Expertise technique générale du bâti des bâtiments des Pavillons A et C de l'internat du Centre Régional des Métiers de ](2026-12-28_21-2026_436680.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-| 28/12/2026 11:00 | 25/2026 | [Réalisation d’une expertise technique de la chaussée de la RN19 au niveau de la traversée de la ville de Nador, (section](2026-12-28_25-2026_436360.md) | Commune urbaine de NADOR | NADOR |
-| 28/12/2026 11:30 | 04/CS-DSC/2026 | [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019](2026-12-28_04-CS-DSC-2026_436039.md) | Commune urbaine de SALE | SALE |
-| 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 29/12/2026 12:00 | 13/2026 | [EXPERTISE TECHNIQUE, DIAGNOSTIC ET AUSCULTATION DU BÂTI DU SIÈGE EXISTANT DE LA COMMUNE OULED HCINE (CONSTRUCTION ANCIEN](2026-12-29_13-2026_437375.md) | Commune rurale de OULED HCINE | EL JADIDA |
-
-## Clôturés (54)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 28/12/2026 09:00 | 05/CS-DSC/2026 | ❌ [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019.](2026-12-28_05-CS-DSC-2026_436003.md) | Commune urbaine de SALE | SALE |
 | 27/12/2026 13:00 | 85/2026/EDST | [Suivi des travaux d’aménagement des structures sanitaires, ruraux et urbains, relevant du district sanitaire de Tétouan.](2026-12-27_85-2026-EDST_436591.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 25/12/2026 15:49 | 39/2026 | [Suivi et contrôle des travaux de construction et d’aménagement des pistes aux douars Lekrima, Ouled Ahmed Sahal, Koudia,](2026-12-25_39-2026_435794.md) | Commune rurale de AIN TIZGHA | BENSLIMANE |
 | 25/12/2026 15:15 | 79/ONSSA/DRFM/2026 | [Suivi et réception des Travaux d’aménagement du mur de clôture de siège de service du contrôle et de la protection des v](2026-12-25_79-ONSSA-DRFM-2026_435768.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TAZA |

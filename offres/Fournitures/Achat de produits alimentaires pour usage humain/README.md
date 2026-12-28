@@ -2,23 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:00 | 04/PR/2026 | [Frais de réception.](2026-12-28_04-PR-2026_436408.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
-| 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
-| 28/12/2026 10:00 | 22/2026/OFPPT/CMC-BMK | [Acquisition des matières d’œuvres (Poissons et fruits de mer) pour la formation des filières du secteur tourisme, hôtell](2026-12-28_22-2026-OFPPT-CMC-BMK_435896.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 28/12/2026 10:00 | 106/2026 | [Achat de Capsules de café et d'Eau minérale - Envoi de la fiche produit des capsules et de l'eau obligatoire à l'adresse](2026-12-28_106-2026_436057.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 28/12/2026 10:00 | 185/2026 | [Achat de produits alimentaires pour la Faculté de Médecine et de Pharmacie de Casablanca.](2026-12-28_185-2026_437199.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 28/12/2026 10:30 | BC58/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-28_BC58-2026-91100_435898.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
-| 28/12/2026 11:00 | 106/2026 | [Achat de coffrets produits de terroir comme cadeaux remis aux délégations étrangères.](2026-12-28_106-2026_436894.md) | Commune urbaine de KENITRA | KENITRA |
-| 28/12/2026 12:00 | 69/26 | [Achat de produit alimentaires](2026-12-28_69-26_436706.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 28/12/2026 12:00 | 11MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-28_11MOPLLOUDAYA-BF-2026_436883.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
-| 28/12/2026 12:00 | 42CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-28_42CFP-2026_437102.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
-| 28/12/2026 12:00 | 26/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-28_26-2026_437098.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
-| 28/12/2026 12:00 | 25/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Pain](2026-12-28_25-2026_437087.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
-| 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 28/12/2026 14:00 | QF05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-28_QF05-2026_437272.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 28/12/2026 14:00 | 110/2026 | [Achat d'eau minérale, Thé en grains, Café en poudre et sucre en morceaux](2026-12-28_110-2026_437302.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 28/12/2026 15:30 | 44/EXP/2026 | [Approvisionnement de matières et fournitures d'alimentation pour travaux pratiques au profit du Lycée Qualifiant ZOLIKHA](2026-12-28_44-EXP-2026_437362.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
@@ -27,10 +14,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 30/12/2026 10:00 | 23/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB](2026-12-30_23-2026_437529.md) | Province de EL HAJEB | EL-HAJEB |
 
-## Clôturés (109)
+## Clôturés (122)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
+| 28/12/2026 12:00 | 69/26 | [Achat de produit alimentaires](2026-12-28_69-26_436706.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 28/12/2026 12:00 | 11MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-28_11MOPLLOUDAYA-BF-2026_436883.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 28/12/2026 12:00 | 42CFP/2026 | [Acquisition de la matière d’œuvre et du petit outillage « POISSON FRAIS » pour les filières du Secteur « TOURISME HOTELL](2026-12-28_42CFP-2026_437102.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SETTAT | MAROC, SETTAT |
+| 28/12/2026 12:00 | 26/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-28_26-2026_437098.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 28/12/2026 12:00 | 25/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Pain](2026-12-28_25-2026_437087.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
+| 28/12/2026 11:00 | 106/2026 | [Achat de coffrets produits de terroir comme cadeaux remis aux délégations étrangères.](2026-12-28_106-2026_436894.md) | Commune urbaine de KENITRA | KENITRA |
+| 28/12/2026 10:30 | BC58/2026/91100 | [Achat des grains de café et des capsules originales de café pour les machines LAVAZZA destinées à la Direction Régionale](2026-12-28_BC58-2026-91100_435898.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT |
+| 28/12/2026 10:00 | 04/PR/2026 | [Frais de réception.](2026-12-28_04-PR-2026_436408.md) | PRESIDENT DE L'UNIVERSITE AL QUARAOUIYINE | FES |
+| 28/12/2026 10:00 | 65/2026 | [Achat de fournitures d’alimentation pour les services administratifs relevant de la direction provinciale de L'AREF Fès ](2026-12-28_65-2026_436077.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
+| 28/12/2026 10:00 | 22/2026/OFPPT/CMC-BMK | [Acquisition des matières d’œuvres (Poissons et fruits de mer) pour la formation des filières du secteur tourisme, hôtell](2026-12-28_22-2026-OFPPT-CMC-BMK_435896.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 28/12/2026 10:00 | 106/2026 | [Achat de Capsules de café et d'Eau minérale - Envoi de la fiche produit des capsules et de l'eau obligatoire à l'adresse](2026-12-28_106-2026_436057.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 28/12/2026 10:00 | 185/2026 | [Achat de produits alimentaires pour la Faculté de Médecine et de Pharmacie de Casablanca.](2026-12-28_185-2026_437199.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 27/12/2026 10:00 | 17/2026 | [Achat de produits d’alimentation humaine destinés à la Fondation des Œuvres Sociales des Fonctionnaires de la Direction ](2026-12-27_17-2026_436062.md) | FONDATION DES OEUVRES SOCIALES DES FONCTIONNAIRES DE LA DIRECTION GENERALE DE LA PROTECTION CIVILE | RABAT |
 | 25/12/2026 17:00 | 94/ENSATE/2026 | [Achat de produits alimentaire au compte de l’ENSA de Tétouan.](2026-12-25_94-ENSATE-2026_435677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 25/12/2026 15:30 | 05-26-BF-MO-POISSON | [Achat de matières d’œuvre (produits alimentaires – poisson et fruits de mer) destinés à la CDC TOURISME relevant de la D](2026-12-25_05-26-BF-MO-POISSON_435379.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -118,16 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 162/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR USAGE HUMAIN](2026-12-14_162-2026-BG_428165.md) | GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA | FAHS-ANJRA |
 | 14/12/2026 09:00 | 70/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-14_70-PLT-2026_429207.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
 | 13/12/2026 17:10 | BC/TA42/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1.](2026-12-13_BC-TA42-2026_428908.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 13/12/2026 14:20 | 75/2026 | [Achat de produits d'alimentation pour le compte de la DPEE de Meknès](2026-12-13_75-2026_428488.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 12/12/2026 22:00 | BC169/2026ISADAC | [Alimentation humaine pour l’Institut Supérieur d’Art Dramatique et d’Animation Culturelle – Rabat](2026-12-12_BC169-2026ISADAC_427830.md) | DIRECTEUR DE L'INSTITUT SUPERIEUR D'ART DRAMATIQUE ET D'ANIMATION CULTURELLE-RABAT | RABAT |
-| 12/12/2026 20:50 | PMP-TG-64/2026 | [Fourniture d'alimentation pour les agents de l'entretien routier de la DPETLE de Tanger-PC 2026-](2026-12-12_PMP-TG-64-2026_427816.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TANGER | TANGER-ASSILAH |
-| 12/12/2026 20:00 | 115-2026-BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES INVITÉS DE LA PROVINCE DE CHEFCHAOUEN](2026-12-12_115-2026-BG_427711.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 12/12/2026 14:00 | 123/BG/2026 | [Achat de produits alimentaires pour usage humain au profit de la province Settat.](2026-12-12_123-BG-2026_427252.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 09:00 | 31/TA/BC/2026 | [Fourniture des produits d'alimentation pour le personnel de l'entretien et déneigement du réseau routier relevant de la ](2026-12-12_31-TA-BC-2026_426690.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
-| 11/12/2026 19:30 | 69/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-11_69-PLT-2026_426636.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
-| 11/12/2026 17:00 | 38/DRFM/2026 | [EAU, CAFE, THE, ET SUCRE DESTINES AUX RECEPTIONS DE LA DIRECTION REGIONALE DE FES MEKNES](2026-12-11_38-DRFM-2026_426499.md) | DIRECTEUR REGIONAL DES DOUANES DE FES MEKNES | FES |
-| 11/12/2026 16:30 | 35/2026 | [Achat des produits d’alimentation pour le personnel du SETL de Rhamna 2ème tranche au titre de l’année 2026](2026-12-11_35-2026_426476.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
-| 11/12/2026 16:00 | 42/2026 | [Achat de produits alimentaires et de boissons au profit de l’Institut National de l’Action Sociale de Tanger](2026-12-11_42-2026_425232.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |
-| 11/12/2026 15:00 | BC24/2026 | ❌ [Achat des produits d'alimentation pour le personnel du service eau de la DPETL de Figuig (Province de Figuig).](2026-12-11_BC24-2026_425972.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |
-| 11/12/2026 15:00 | 128/FSJESO/2026 | [Achat de produits alimentaires au profit de la FSJESO.](2026-12-11_128-FSJESO-2026_425677.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
-| 11/12/2026 14:30 | BC23/2026 | [Achat des produits d'alimentation pour le personnel de l'entretien et déneigement du réseau routier relevant de la DPETL](2026-12-11_BC23-2026_425870.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A FIGUIG | FIGUIG |

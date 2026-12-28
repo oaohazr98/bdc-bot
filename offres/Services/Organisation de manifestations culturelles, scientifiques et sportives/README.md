@@ -2,20 +2,22 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:30 | 21/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-28_21-2026_437260.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 14:00 | 175/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-28_175-2026-FSO_436805.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 22:30 | 196FCT-FSAC/2026 | [Restauraion pour la Journée Scientifique en collaboration avec l'ESITH le 2 Février (Equipe PGMB: laboratoire Santé, Env](2026-12-28_196FCT-FSAC-2026_437444.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 29/12/2026 10:00 | 37CUAR2026 | [frais d’organisation de manifestations culturelles et sportives à la Cité Universitaire Agdal Rabat](2026-12-29_37CUAR2026_437359.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 29/12/2026 12:00 | 237/2026 | [Organisation de manifestation culturelle et sportive au profit des clubs étudiants de l'ENSA Safi](2026-12-29_237-2026_437460.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 30/12/2026 12:00 | 45/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-30_45-2026_437570.md) | COMMUNE MAJJATE | MEKNES |
+| 30/12/2026 12:30 | 07RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-30_07RFM-2026_437607.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
 
-## Clôturés (67)
+## Clôturés (68)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 10:30 | 21/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-28_21-2026_437260.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 27/12/2026 12:25 | 38/12/FNC/2026 | [Location d'une Salle de conférence équipée dans un hôtel 4 étoiles à Agadir avec Pousse-cafés (30 Décembre 2026) LAGAGE](2026-12-27_38-12-FNC-2026_436860.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 27/12/2026 09:00 | 159/2026 | [Organisation de manifestations culturelles et sportives](2026-12-27_159-2026_436508.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 12:00 | 379FSTM/2026 | [articles personnalisés destine au service communication](2026-12-26_379FSTM-2026_435973.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |

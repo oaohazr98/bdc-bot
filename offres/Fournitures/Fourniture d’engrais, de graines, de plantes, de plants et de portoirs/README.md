@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 13/2026 | [Achat de la matière d’œuvre et du petit outillage (PRODUITS ET CONSOMMABLES D'HORTICULTURE ET MARAICHAGE)destinés à les ](2026-12-28_13-2026_435675.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
-| 28/12/2026 10:00 | 15/2026 | [Achat de petits outillages et matière d’œuvre pour la filière Espace Vert, destinés à la formation au Complexe de Format](2026-12-28_15-2026_435753.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
-| 28/12/2026 12:30 | 53/2026CMC | [Achat de la matière d'œuvre pour la ferme pédagogique destinée à la formation au sein du pôle Agriculture et Agro-indust](2026-12-28_53-2026CMC_436944.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 29/12/2026 12:00 | 37/ENSSUP/2026 | [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_37-ENSSUP-2026_437266.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 
-## Clôturés (66)
+## Clôturés (69)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:30 | 53/2026CMC | [Achat de la matière d'œuvre pour la ferme pédagogique destinée à la formation au sein du pôle Agriculture et Agro-indust](2026-12-28_53-2026CMC_436944.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
+| 28/12/2026 10:00 | 15/2026 | [Achat de petits outillages et matière d’œuvre pour la filière Espace Vert, destinés à la formation au Complexe de Format](2026-12-28_15-2026_435753.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
+| 28/12/2026 09:00 | 13/2026 | [Achat de la matière d’œuvre et du petit outillage (PRODUITS ET CONSOMMABLES D'HORTICULTURE ET MARAICHAGE)destinés à les ](2026-12-28_13-2026_435675.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 25/12/2026 18:15 | 60/2026/CRRAE | [Achat des Engrais pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-25_60-2026-CRRAE_435945.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA, ZAGORA |
 | 25/12/2026 14:00 | 105/2026/CRRAR | [Fourniture de plantes pour le Domaine Expérimental Jardin d'Essais Botaniques relevant du Centre Régional de la Recherch](2026-12-25_105-2026-CRRAR_435606.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 25/12/2026 12:00 | 18/2026 | [ACHAT DIVERS PLANTES ET ARBRES Y COMPRIS TRANSPORT AU CHEF LIEU DE LA COMMUNE OULAD CHRIF](2026-12-25_18-2026_435282.md) | COMMUNE OULAD CHRIF | TAZA |

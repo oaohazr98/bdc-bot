@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | BCDSR/24/2026 | [Achat d'équipement médico technique pour le CRRAO.](2026-12-28_BCDSR-24-2026_436735.md) | DISTRICT SANITAIRE RABAT | RABAT |
-| 28/12/2026 09:00 | BCDSR/29/2026 | [Achat d'équipement médico technique](2026-12-28_BCDSR-29-2026_437118.md) | DISTRICT SANITAIRE RABAT | RABAT |
-| 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
-| 28/12/2026 12:00 | 88/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-28_88-2026-EDST_437242.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 28/12/2026 12:00 | 60/2026 | [Achat de matériel médicaux destinés aux ambulances du CHPO](2026-12-28_60-2026_437238.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
 | 28/12/2026 15:00 | 102/2026 | [Acquisition d’un autoclave vertical de laboratoire au profit de la Polyclinique CNSS Oujda](2026-12-28_102-2026_436481.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 28/12/2026 15:00 | 213/AE/2026 | [Acquisition et installation d’un groupe frigorifique complet pour la chambre froide positive de Tanger](2026-12-28_213-AE-2026_437108.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 28/12/2026 15:00 | 212/AE/2026 | [Acquisition et installation de projecteurs avec armoires de protection et de commande (Site Casa et Tanger ).](2026-12-28_212-AE-2026_437104.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
@@ -19,10 +14,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 15:00 | 60/2026/81700 | [Acquisition d’un réfrigérateur vitré pour pharmacie et laboratoire d’analyse médicale pour la polyclinique CNSS SETTAT.](2026-12-29_60-2026-81700_437374.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
-## Clôturés (99)
+## Clôturés (104)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
+| 28/12/2026 12:00 | 88/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-28_88-2026-EDST_437242.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 28/12/2026 12:00 | 60/2026 | [Achat de matériel médicaux destinés aux ambulances du CHPO](2026-12-28_60-2026_437238.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
+| 28/12/2026 09:00 | BCDSR/24/2026 | [Achat d'équipement médico technique pour le CRRAO.](2026-12-28_BCDSR-24-2026_436735.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 28/12/2026 09:00 | BCDSR/29/2026 | [Achat d'équipement médico technique](2026-12-28_BCDSR-29-2026_437118.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 27/12/2026 12:00 | 27/DSHH/2026/GST-CS | [ACQUISITION DE MATERIEL MEDICOTECHNIQUE POUR LES ESSP RELEVANT DU DISTRICT SANITAIRE HAY HASSANI](2026-12-27_27-DSHH-2026-GST-CS_436564.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 27/12/2026 10:00 | 53/2026 | [Achat Manodétendeur pour bouteille d'oxygène adaptable au respirateur de réanimation 1er choix.](2026-12-27_53-2026_436619.md) | CENTRE HOSPITALIER REGIONAL DE OUED EDDAHAB | OUED ED DAHAB |
 | 26/12/2026 18:40 | 140/CHPZ/2026 | [ACHAT DE PAPIER THERMIQUE POUR ÉLECTROCARDIOGRAPHE (ECG) POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_140-CHPZ-2026_436570.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
@@ -118,7 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 14:20 | 123/CHPZ/2026 | [ACHAT D’UNE ARMOIRE FRIGORIFIQUE DESTINEE AU STOCKAGE DES PRODUITS CHIMIQUES DE LABORATOIRE AU SEIN DU CENTRE HOSPITALIE](2026-12-11_123-CHPZ-2026_426169.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 11/12/2026 14:00 | 22/2026 | [Acquisition de matériel technique de santé.](2026-12-11_22-2026_425399.md) | C.T. de LAKHNAFIF | TAROUDANNT |
 | 11/12/2026 13:45 | 92/2026/DMSPST/ANNULATION | [Achat et pose du matériel médico technique pour ESSP relevant de la délégation du ministère de la santé et de la protect](2026-12-11_92-2026-DMSPST-ANNULATION_426100.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 11/12/2026 13:30 | 53/2026/DMSPSPOA | [Achat de chariots brancards destinés à la Délégation du ministère de la santé et de la protection sociale à la Préfectur](2026-12-11_53-2026-DMSPSPOA_425990.md) | DELEGATION DU MINISTERE DE LA SANTE A LA PREFECTURE OUJDA ANGAD | OUJDA-ANGAD |
-| 11/12/2026 12:30 | 14/PT/INDH/2026 | [Acquisition du matériel d'ergothérapie au profit du centre al obour à la ville de Tan-Tan](2026-12-11_14-PT-INDH-2026_425597.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
-| 11/12/2026 10:30 | 59/2026 | [Achat d’équipement médicaux technique : Cystoscope rigide complet pour le centre hospitalier provincial de SAFI](2026-12-11_59-2026_425346.md) | CENTRE HOSPITALIER PROVINCIAL DE SAFI | SAFI |
-| 10/12/2026 19:00 | 14/2026 | [ACHAT DE MATERIEL ET D'ACCESSOIRES MEDICO-TECHNIQUE AU PROFIT DE L’UNITE DE LA SANTE ENVIRONNEMENT](2026-12-10_14-2026_425363.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |

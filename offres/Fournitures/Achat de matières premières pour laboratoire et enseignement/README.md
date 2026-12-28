@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 382FSTM/2026 | [Achat de matières premières](2026-12-28_382FSTM-2026_436093.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 28/12/2026 10:00 | 180/2026 | [Achat Tests urinaires multiples (10 paramètres) pour le Laboratoire des Recherches Scientifiques et Cliniques en Patholo](2026-12-28_180-2026_436491.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 28/12/2026 10:10 | 91-2026-BF | [Achat de matières premières pour laboratoire de recherche.](2026-12-28_91-2026-BF_437000.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
-| 28/12/2026 11:00 | 39/12/PUCD/2026 | [Achat de matière première pour LC-MSMS au profit de la Plateforme Technologique de l’Université Chouaib Doukkali d’El Ja](2026-12-28_39-12-PUCD-2026_436865.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 12:00 | 123/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-28_123-FSTE-2026_436329.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 28/12/2026 12:00 | 29/12/fnc/2026 | [Achat de matière première et consommable pour le compte de L'ENSAA 2026.](2026-12-28_29-12-fnc-2026_436919.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 28/12/2026 12:00 | 55/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE ET CONSOMMABLE SCIENTIFIQUE - (VERRERIE)](2026-12-28_55-ESEFO-2026_435858.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
-| 28/12/2026 12:00 | 44/12/PUCD/2026 | [Achat de matière première pour ICP-AES au profit de la Plat-forme Technologique de l’Université Chouaib Doukkali d’El Ja](2026-12-28_44-12-PUCD-2026_437223.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 13:00 | 150/2026/FPL | [Achat de la matière première projet ARISER (marché de service recherche et développement)](2026-12-28_150-2026-FPL_437330.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 13:45 | 94-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-28_94-2026-BF_437342.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 15:00 | 85/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-28_85-FMPM-2026_436112.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 11:00 | 32/LYBT/2026 | [Achat de matières premières](2026-12-29_32-LYBT-2026_436573.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
@@ -23,11 +14,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 13:00 | 182/2026 | [Achat de la matière première pour le laboratoire de chimie,biochimie environnement,nutrition et santé de la Faculté de M](2026-12-29_182-2026_436521.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 29/12/2026 13:30 | 87/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_87-FMPM-2026_436671.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:45 | 91/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_91-FMPM-2026_436815.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 30/12/2026 12:00 | 197FCT-FSAC/2026 | [Achat de matières premières pour département de biologie (DB -FSAC)](2026-12-30_197FCT-FSAC-2026_437646.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 12:00 | AV-60-ESTS-2026 | [Achat de matières premières](2026-12-30_AV-60-ESTS-2026_437587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 30/12/2026 12:00 | 8/12/FNC/2026 | [Achat de matières premières DEPARTEMENT GEOLOGIE](2026-12-30_8-12-FNC-2026_421983.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (89)
+## Clôturés (98)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 13:00 | 150/2026/FPL | [Achat de la matière première projet ARISER (marché de service recherche et développement)](2026-12-28_150-2026-FPL_437330.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 28/12/2026 12:00 | 123/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-28_123-FSTE-2026_436329.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
+| 28/12/2026 12:00 | 29/12/fnc/2026 | [Achat de matière première et consommable pour le compte de L'ENSAA 2026.](2026-12-28_29-12-fnc-2026_436919.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 12:00 | 55/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE ET CONSOMMABLE SCIENTIFIQUE - (VERRERIE)](2026-12-28_55-ESEFO-2026_435858.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
+| 28/12/2026 12:00 | 44/12/PUCD/2026 | [Achat de matière première pour ICP-AES au profit de la Plat-forme Technologique de l’Université Chouaib Doukkali d’El Ja](2026-12-28_44-12-PUCD-2026_437223.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 11:00 | 39/12/PUCD/2026 | [Achat de matière première pour LC-MSMS au profit de la Plateforme Technologique de l’Université Chouaib Doukkali d’El Ja](2026-12-28_39-12-PUCD-2026_436865.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:10 | 91-2026-BF | [Achat de matières premières pour laboratoire de recherche.](2026-12-28_91-2026-BF_437000.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 28/12/2026 10:00 | 180/2026 | [Achat Tests urinaires multiples (10 paramètres) pour le Laboratoire des Recherches Scientifiques et Cliniques en Patholo](2026-12-28_180-2026_436491.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 28/12/2026 09:00 | 382FSTM/2026 | [Achat de matières premières](2026-12-28_382FSTM-2026_436093.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 27/12/2026 20:00 | 18/12/HB/2026 | [Achat de matières premières - Projet de l'Académie Hassan II](2026-12-27_18-12-HB-2026_436076.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 27/12/2026 16:00 | 03/2026 | [Achat de matières premières](2026-12-27_03-2026_436730.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 26/12/2026 12:40 | 18/FNC/2026 | [Achat de matières premières pour département ST](2026-12-26_18-FNC-2026_436209.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |

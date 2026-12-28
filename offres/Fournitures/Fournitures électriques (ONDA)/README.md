@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 12:00 | DP_075/RBA/2026 | [Fourniture, installation et mise en service de boîtes au sol à l’Aéroport Rabat-Salé.](2026-12-28_DP_075-RBA-2026_436005.md) | ONDA - AEROPORT RABAT SALE | SALE |
-
-## Clôturés (4)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 23/12/2026 17:00 | BC_BSM_007/26Relance | [ACHAT DES PIECES DE RECHANGE ET FOURNITURES ELECTRIQUES POUR L’ECLAIRAGE DES GRANDES SURFACES ET AEROGARE DE L'AEROPORT ](2026-12-23_BC_BSM_007-26Relance_433965.md) | ONDA - AEROPORT BENSLIMANE | BENSLIMANE |
 | 17/12/2026 12:00 | BC_BSM_007/26 | [ACHAT DES PIECES DE RECHANGE ET FOURNITURES ELECTRIQUES POUR L’ECLAIRAGE DES GRANDES SURFACES ET AEROGARE DE L'AEROPORT ](2026-12-17_BC_BSM_007-26_430579.md) | ONDA - AEROPORT BENSLIMANE | BENSLIMANE |
 | 16/12/2026 23:59 | DP_072/RBA/2026 | [Fourniture, installation et mise en service de boîtes au sol à l’Aéroport Rabat-Salé.](2026-12-16_DP_072-RBA-2026_428758.md) | ONDA - AEROPORT RABAT SALE | SALE |

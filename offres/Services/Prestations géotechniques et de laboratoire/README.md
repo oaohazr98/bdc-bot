@@ -2,22 +2,22 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:00 | BC-151-PR-2026 | [Expertise technique et diagnostic structurel du bâtiment de la Cité de Recherche et d’Innovation de l’Université Hassan ](2026-12-28_BC-151-PR-2026_435966.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
-| 28/12/2026 10:00 | 10/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION DES PISTES ÉTUDE TECHNIQUE DES 13 FORAGES DE PUITS AU NIVEAU DE LA COMMUNE DE TOUABET ET](2026-12-28_10-2026_437079.md) | Commune ATOUABET | SAFI |
-| 28/12/2026 10:30 | 76/2026 | [Expertise technique du mur de cloture de l'école ALQODS à Laayoune](2026-12-28_76-2026_436436.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 28/12/2026 11:15 | 15/DR-Tanger/2026 | [Expertise géotechnique et structurelle du mur de soutènement de Complexe ASSADAKA, Quartier Ben Dibane à Tanger.](2026-12-28_15-DR-Tanger-2026_437148.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH |
-| 28/12/2026 12:00 | 21/2026 | [Etudes topographiques du terrain ( environ 35HA) qui abritera le CHU relevant du District sanitaire de Settat SETTAT](2026-12-28_21-2026_435156.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (34)
+## Clôturés (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 21/2026 | [Etudes topographiques du terrain ( environ 35HA) qui abritera le CHU relevant du District sanitaire de Settat SETTAT](2026-12-28_21-2026_435156.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
+| 28/12/2026 11:15 | 15/DR-Tanger/2026 | [Expertise géotechnique et structurelle du mur de soutènement de Complexe ASSADAKA, Quartier Ben Dibane à Tanger.](2026-12-28_15-DR-Tanger-2026_437148.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 10:30 | 76/2026 | [Expertise technique du mur de cloture de l'école ALQODS à Laayoune](2026-12-28_76-2026_436436.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
+| 28/12/2026 10:00 | BC-151-PR-2026 | [Expertise technique et diagnostic structurel du bâtiment de la Cité de Recherche et d’Innovation de l’Université Hassan ](2026-12-28_BC-151-PR-2026_435966.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 28/12/2026 10:00 | 10/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION DES PISTES ÉTUDE TECHNIQUE DES 13 FORAGES DE PUITS AU NIVEAU DE LA COMMUNE DE TOUABET ET](2026-12-28_10-2026_437079.md) | Commune ATOUABET | SAFI |
 | 27/12/2026 11:00 | 42/2026 | [Etude géotechnique pour aménagement d’une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_42-2026_436589.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 10:00 | 40/2026 | [Etude géotechnique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux) .](2026-12-27_40-2026_436326.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 25/12/2026 16:30 | 18/CPA/2026 | [Etudes géotechniques du projet relatif à la démolition et la reconstruction du siège de l’annexe de la province d’Aousse](2026-12-25_18-CPA-2026_435860.md) | Province de AOUSSERD | AOUSSERD |

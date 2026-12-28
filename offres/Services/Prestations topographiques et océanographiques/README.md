@@ -2,22 +2,23 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 15:00 | SODEP/S/36/2026 | [Contrôle topographique des travaux de construction de deux (02) pistes dans la commune de Rbaa El Fouki, province de Taz](2026-12-28_SODEP-S-36-2026_436892.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
+| 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 30/12/2026 12:00 | 32/2026/BC | [L’étude topographique.](2026-12-30_32-2026-BC_437586.md) | Commune urbaine de SIDI IFNI | MAROC, SIDI IFNI |
+
+## Clôturés (86)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 12:00 | 42/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-28_42-2026-AUBM_436267.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHOURIBGA |
+| 28/12/2026 12:00 | 41/2026 | [LEVÉ TOPOGRAPHIQUE POUR L’ÉTABLISSEMENT DE L’ARRÊTÉ D’ALIGNEMENT DES VOIES D’AMÉNAGEMENTS URBAINES](2026-12-28_41-2026_437052.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
 | 28/12/2026 11:00 | 35/2026 | [Levé topographique et établissement des plans parcellaires](2026-12-28_35-2026_436103.md) | Commune SOUIHLA | MAROC, MARRAKECH |
 | 28/12/2026 11:00 | SODEP/S/37/2026 | [Prestations topographiques pour les travaux de construction de deux (02) pistes relevant de la Commune de Meknassa Achar](2026-12-28_SODEP-S-37-2026_436902.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 28/12/2026 11:00 | 60-2026 | [LES ÉTUDES TOPOGRAPHIQUES DES TRAVAUX DE CRÉATION DES LYCÉES QUALIFIANTS : IBN ZOHR C.T AIT IAZZA ET IBN MANDOUR C.T SEB](2026-12-28_60-2026_437166.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
-| 28/12/2026 12:00 | 42/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-28_42-2026-AUBM_436267.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHOURIBGA |
-| 28/12/2026 12:00 | 41/2026 | [LEVÉ TOPOGRAPHIQUE POUR L’ÉTABLISSEMENT DE L’ARRÊTÉ D’ALIGNEMENT DES VOIES D’AMÉNAGEMENTS URBAINES](2026-12-28_41-2026_437052.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |
-| 28/12/2026 15:00 | SODEP/S/36/2026 | [Contrôle topographique des travaux de construction de deux (02) pistes dans la commune de Rbaa El Fouki, province de Taz](2026-12-28_SODEP-S-36-2026_436892.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
-| 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-
-## Clôturés (81)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 27/12/2026 10:00 | 38/2026 | [Etude topographique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux)](2026-12-27_38-2026_436301.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 10:00 | 43/2026 | [etude topographique pour aménagement d'une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_43-2026_436595.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 26/12/2026 16:15 | 60/2026 | [Etudes topographiques relatives au terrais reservés au travaux de construction du École Primaire Lekhlaif - Satellite Ou](2026-12-26_60-2026_436475.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |

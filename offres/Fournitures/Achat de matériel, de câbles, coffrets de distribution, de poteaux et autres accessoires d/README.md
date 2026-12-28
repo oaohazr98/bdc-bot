@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 12:20 | 90/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-30_90-2026-EDST_437645.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 
 ## Clôturés (11)
 

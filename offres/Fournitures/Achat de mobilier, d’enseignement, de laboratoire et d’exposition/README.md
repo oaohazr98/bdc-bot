@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 03-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées l’ISI Ma](2026-12-28_03-26-BI-MB_436130.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 09:00 | 02-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées au CDC T](2026-12-28_02-26-BI-MB_436118.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 10:00 | AV-56-ESTS-2026 | [Achat de mobilier d’enseignement : bureaux et fauteuils enseignant](2026-12-28_AV-56-ESTS-2026_435498.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
-| 28/12/2026 11:00 | 58/BC/2026 | [ACQUISITION DE MOBILIER D’ENSEIGNEMENT AU PROFIT DU CENTRE DU 2ème CHANCE AU COLLEGE BANI RELEVANT DE LA DIRECTION PROVI](2026-12-28_58-BC-2026_437216.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
-| 28/12/2026 12:00 | 117/2026/81000 | [Achat de mobilier pour la salle de formation](2026-12-28_117-2026-81000_436877.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 28/12/2026 12:00 | 120/2026/81000 | [Achat de divers matériel pour la salle de formation](2026-12-28_120-2026-81000_436869.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 28/12/2026 12:00 | 232/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-28_232-2026_437301.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 16:00 | BC41/2026/ABHS | [Acquisition des matériels de communication et d’exposition pour le compte de l’Agence du bassin hydraulique du Sebou sis](2026-12-28_BC41-2026-ABHS_435837.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES, KENITRA |
 | 29/12/2026 12:00 | C107-2026 | [Ensemble de mobilier pour salon d’attente et espace d’accueil+meuble de rangement en L](2026-12-29_C107-2026_435416.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 29/12/2026 12:00 | 55/FSTBM/2026 | [Achats de mobilier pour les structures de recherches de la FSTBM](2026-12-29_55-FSTBM-2026_409832.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -20,12 +13,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:00 | FSJESM/BF38/2026 | [Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement de la Faculté des S](2026-12-29_FSJESM-BF38-2026_437473.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 18:45 | 177/ESTS/2026 | [ACHAT DE MOBILER D'ENSEIGNEMENT ET DE LABORATOIRES](2026-12-29_177-ESTS-2026_437510.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 23:00 | 72/FSTBM/2026 | [Achat des tableaux magnétiques pour salles d'enseignement de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_72-FSTBM-2026_437535.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 30/12/2026 14:00 | 40/DTZ/INV/2026 | [Achat de mobilier de bureau destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_40-DTZ-INV-2026_437651.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 
-## Clôturés (47)
+## Clôturés (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 117/2026/81000 | [Achat de mobilier pour la salle de formation](2026-12-28_117-2026-81000_436877.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 12:00 | 120/2026/81000 | [Achat de divers matériel pour la salle de formation](2026-12-28_120-2026-81000_436869.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 12:00 | 232/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-28_232-2026_437301.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 11:00 | 58/BC/2026 | [ACQUISITION DE MOBILIER D’ENSEIGNEMENT AU PROFIT DU CENTRE DU 2ème CHANCE AU COLLEGE BANI RELEVANT DE LA DIRECTION PROVI](2026-12-28_58-BC-2026_437216.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
+| 28/12/2026 10:00 | AV-56-ESTS-2026 | [Achat de mobilier d’enseignement : bureaux et fauteuils enseignant](2026-12-28_AV-56-ESTS-2026_435498.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 28/12/2026 09:00 | 03-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées l’ISI Ma](2026-12-28_03-26-BI-MB_436130.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 28/12/2026 09:00 | 02-26-BI-MB | [Achat de mobilier, d’enseignement, de laboratoire et d’exposition : Achat de chaises semi-métalliques destinées au CDC T](2026-12-28_02-26-BI-MB_436118.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 27/12/2026 15:00 | 226/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-27_226-2026_436994.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 27/12/2026 13:00 | 25/DSHH/GST-CS | [Acquisition de mobilier médico-hospitalier pour les établissements relevant du district sanitaire Hay Hassani](2026-12-27_25-DSHH-GST-CS_436559.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 26/12/2026 18:00 | 82/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-26_82-2026_436214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |

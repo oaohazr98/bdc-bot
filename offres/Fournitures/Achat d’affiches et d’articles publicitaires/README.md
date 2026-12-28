@@ -2,20 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 141/CHPZ/2026 | [ACHAT D’AFFICHES SIGNALÉTIQUES ADHÉSIVES, DE BADGES ET DE BOÎTES DE RÉCLAMATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE](2026-12-28_141-CHPZ-2026_436987.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 28/12/2026 12:00 | 40/2026/ABHT | [Conception, impression, personnalisation et fourniture de supports de communication et de sensibilisation au profit de l](2026-12-28_40-2026-ABHT_436106.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
-| 28/12/2026 12:00 | 118/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani](2026-12-28_118-2026-81000_436798.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 28/12/2026 13:00 | 16/CPMAC/2026 | [Acquisition de coffrets agendas et accessoires institutionnels personnalisés, année 2027](2026-12-28_16-CPMAC-2026_437093.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 10:00 | BC62/2026/91100 | [Conception et impression en couleur des flyers recto-verso des points de proximité pour les agences rattachées à la Dire](2026-12-30_BC62-2026-91100_437178.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 
-## Clôturés (22)
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 13:00 | 16/CPMAC/2026 | [Acquisition de coffrets agendas et accessoires institutionnels personnalisés, année 2027](2026-12-28_16-CPMAC-2026_437093.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 28/12/2026 12:00 | 40/2026/ABHT | [Conception, impression, personnalisation et fourniture de supports de communication et de sensibilisation au profit de l](2026-12-28_40-2026-ABHT_436106.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
+| 28/12/2026 12:00 | 118/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani](2026-12-28_118-2026-81000_436798.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 28/12/2026 09:00 | 141/CHPZ/2026 | [ACHAT D’AFFICHES SIGNALÉTIQUES ADHÉSIVES, DE BADGES ET DE BOÎTES DE RÉCLAMATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE](2026-12-28_141-CHPZ-2026_436987.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 25/12/2026 13:00 | 35/2026 | [Achat et pose de supports de signalétique au profit du District Sanitaire Casa-Anfa (Hôpital régional Moulay Youssef et ](2026-12-25_35-2026_435565.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 25/12/2026 12:00 | 72/2026/CCISFM | [Fourniture d’objets de communication personnalisés avec logo de la CCISFM](2026-12-25_72-2026-CCISFM_433902.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE FES - MEKNES | FES |
 | 25/12/2026 12:00 | BDC86/GISCAE/2026 | [Articles publicitaires.](2026-12-25_BDC86-GISCAE-2026_416128.md) | INSTITUT SUPERIEUR DE COMMERCE ET D'ADMINISTRATION DES ENTREPRISES | CASABLANCA |

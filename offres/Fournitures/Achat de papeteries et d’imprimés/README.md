@@ -2,31 +2,33 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 95/12/FNC/2026 | [Fourniture et Impression des papiers à en-tête et d’enveloppes personnalisées](2026-12-28_95-12-FNC-2026_437035.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
-| 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
-| 28/12/2026 10:00 | 186/2026 | [Achat de Ramette de papier A4 pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_186-2026_437220.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 11:00 | 20/2026/MEFPP/AC/FB | [Achat de papeterie spécifique pour le compte de l’Administration Centrale du Ministère de l’Économie, des Finances et de](2026-12-28_20-2026-MEFPP-AC-FB_436035.md) | MINISTERE DE L'ECONOMIE, ET DES FINANCES | RABAT |
-| 28/12/2026 12:00 | 113/2026 | [Achat des imprimés de bureau pour la polyclinique CNSS KENITRA](2026-12-28_113-2026_436857.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
-| 28/12/2026 12:00 | 231/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-28_231-2026_437300.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 15:00 | 84/FMPM/2026 | [Achat de papeterie au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-28_84-FMPM-2026_436107.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 15:00 | 83/2026 | [ACQUISITION DE FOURNITURE D’ENSEIGNEMENT ET D’IMPRESSION POUR L’IMPRESSION DES CONTROLES CONTINUS DES ETABLISSEMENTS PIO](2026-12-28_83-2026_435940.md) | Direction Provinciale du MEN FES | FES |
 | 28/12/2026 15:00 | 15/2026 | [Impression de documents et banderoles pour le compte de la direction provinciale de l’éducation nationale, du préscolair](2026-12-28_15-2026_436384.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 30/12/2026 09:00 | BC61/2026/91100 | [Edition en couleur des imprimés pour les agences rattachées à la Direction Régionale CNSS Rabat Salé.](2026-12-30_BC61-2026-91100_437164.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
+| 30/12/2026 10:00 | 69/2026 | [Achat de papier sécurisé pour l’édition des diplômes dans le cadre de la formation continue pour l’ENCG Casablanca.](2026-12-30_69-2026_437454.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | 13/12/FNC/2026 | [ACHAT D’IMPRIMÉS](2026-12-30_13-12-FNC-2026_437543.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 12/12/FNC/2026 | [ACHAT DE PAPETERIE](2026-12-30_12-12-FNC-2026_437509.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 30/12/2026 12:00 | 14/CRICS/26 | [Achat des imprimés pour le CRI Casablanca Settat](2026-12-30_14-CRICS-26_437611.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (106)
+## Clôturés (114)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 113/2026 | [Achat des imprimés de bureau pour la polyclinique CNSS KENITRA](2026-12-28_113-2026_436857.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 28/12/2026 12:00 | 231/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-28_231-2026_437300.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 11:00 | 20/2026/MEFPP/AC/FB | [Achat de papeterie spécifique pour le compte de l’Administration Centrale du Ministère de l’Économie, des Finances et de](2026-12-28_20-2026-MEFPP-AC-FB_436035.md) | MINISTERE DE L'ECONOMIE, ET DES FINANCES | RABAT |
+| 28/12/2026 10:30 | 44/12/FNC/2026 | [Achat de Papeteries au profit de la Faculté des Sciences D’El Jadida.](2026-12-28_44-12-FNC-2026_436677.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 10:00 | 24-2026 | [ACHAT DE RAMETTE PAPIER POUR L’HOPITAL LE PRINCE MOULAY ELHASSAN, LE CENTRE MEDICAL DE PROXIMITE RAHMA ET L'HOPITAL DE P](2026-12-28_24-2026_436087.md) | DISTRICT SANITAIRE DE NOUACEUR | NOUACEUR |
+| 28/12/2026 10:00 | 186/2026 | [Achat de Ramette de papier A4 pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_186-2026_437220.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 28/12/2026 09:30 | 25/12/fnc/2026 | [Papeterie et imprimé](2026-12-28_25-12-fnc-2026_436304.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 09:00 | 95/12/FNC/2026 | [Fourniture et Impression des papiers à en-tête et d’enveloppes personnalisées](2026-12-28_95-12-FNC-2026_437035.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 27/12/2026 15:20 | BC-127/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Juridiques et Politiques Béni Mellal](2026-12-27_BC-127-2026_437001.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 27/12/2026 15:20 | BC-126/2026 | [Achat des rames de papier et des feuilles des examens pour la faculté des Sciences Appliquées Béni Mellal](2026-12-27_BC-126-2026_436991.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 27/12/2026 15:00 | 51/2026/DRPS | [Edition, Fourniture et pose de la signalisation et signalétique des Établissements de Formation Professionnelle relevant](2026-12-27_51-2026-DRPS_436982.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
@@ -119,11 +121,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:30 | 131/CHPZ/2026 | [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_131-CHPZ-2026_427630.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 12/12/2026 16:30 | 130/CHPZ/2026 | ❌ [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_130-CHPZ-2026_427615.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 12/12/2026 16:15 | 129/CHPZ/2026 | ❌ [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_129-CHPZ-2026_427422.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 12/12/2026 14:30 | 34/BG-F/2026 | [Achat de papeteries destinées au multiservice de la Préfecture M'diq-Fnideq.](2026-12-12_34-BG-F-2026_427299.md) | GOUVERNEUR DE LA PREFECTUREDE M'DIQ-FNIDEQ | MAROC, MDIQ-FNIDEQ |
-| 12/12/2026 14:00 | 32/2026 | [Achat des imprimés pour la commune OULED EL GARNE](2026-12-12_32-2026_427218.md) | Commune rurale de OULAD EL GAR | EL KELAA DES SRAGHNA |
-| 12/12/2026 12:00 | 58/WRLSH/PT/CPT/BC/2026 | [fourniture des imprimés pour les fêtes nationales au profit du conseil provincial de Tarfaya.](2026-12-12_58-WRLSH-PT-CPT-BC-2026_426937.md) | PROVINCE DE TARFAYA | TARFAYA |
-| 12/12/2026 12:00 | 18/2026/DPJCSB | [Achat de fournitures de bureau papeterie et imprimés pour le fonctionnement administratif relevant de la Direction Provi](2026-12-12_18-2026-DPJCSB_426884.md) | DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE DE BOULMANE | BOULEMANE |
-| 11/12/2026 16:25 | 73/2026 | [Achat des imprimés pour le compte de circonscription judiciaire de Casablanca.](2026-12-11_73-2026_426493.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA |
-| 11/12/2026 16:00 | 87/2026 | [Achat de Rame de papier A4 - 80 g au profit de la Prison Locale de Tétouan](2026-12-11_87-2026_426333.md) | DIRECTEUR DE LA PRISON CIVILE DE TETOUAN | TETOUAN |
-| 11/12/2026 16:00 | 144/2026 | [ACHAT DES AGENDAS ET COFFRETS POUR LES FONCTIONNAIRES ET AGENTS RELEVANT DE LA PROVINCE DE BENSLIMANE.](2026-12-11_144-2026_426421.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
-| 11/12/2026 15:30 | 22/2026 | [Achat des fournitures de papeterie pour la direction de Sefrou.](2026-12-11_22-2026_426286.md) | DELEGUE PROVINCIAL DE LA JEUNESSE ET SPORTS DE SEFROU | SEFROU |

@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 10:00 | 131/2026/PSSINARA | [prestation de transport de sang au profit de la Polyclinique CNSS INARA,](2026-12-28_131-2026-PSSINARA_436837.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
-
-## Clôturés (9)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 25/12/2026 16:15 | 30/2026/menara | [frais d’hospitalisation en faveur des indigents, interventions chirurgicales : HERNIE - VESICULE – GOITRE-Cholédoque-APP](2026-12-25_30-2026-menara_435863.md) | Arrondissement MENARA | MARRAKECH |
 | 25/12/2026 16:15 | 29/206/MENARA | [frais des opérations de circoncision en faveur des enfants dans une clinique à Marrakech](2026-12-25_29-206-MENARA_435847.md) | Arrondissement MENARA | MARRAKECH |
 | 24/12/2026 12:00 | 116/2026 | [Titrage des anticorps antirabiques pour le personnel du Laboratoire Régional d’Analyses et de Recherches de Casablanca r](2026-12-24_116-2026_434130.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |

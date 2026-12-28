@@ -2,24 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | AVBC84/ENSC/2026 | [Achat de Caméra thermique infrarouge radiométrique et logiciel d’analyse](2026-12-28_AVBC84-ENSC-2026_436162.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
-| 28/12/2026 09:00 | 496/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès (Project OPTIMUS)](2026-12-28_496-ENA-2026_435078.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 28/12/2026 09:00 | AVBC85/ENSC/2026 | [ACHAT DE MATERIELS SCIENTIFIQUES POUR L'ENSC](2026-12-28_AVBC85-ENSC-2026_436753.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
-| 28/12/2026 10:00 | 69/2026 | [Achat de matériels scientifiques dans le cadre du projet PV-AgroCyc1e , PE N° 3/RS/2026](2026-12-28_69-2026_436347.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
-| 28/12/2026 10:00 | 26/12/HB/2026 | [Achat de matériel scientifique](2026-12-28_26-12-HB-2026_436334.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 10:00 | 0168/HB/FSK/2026 | [Achat de matériel de mesure pour la Faculté des Sciences de Kénitra (FC : 58FC/2024)](2026-12-28_0168-HB-FSK-2026_436324.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 28/12/2026 10:00 | 65/2026 | [Achat de matériel scientifique dans le cadre du projet SH2PEC PE N° 2/RS/2026.](2026-12-28_65-2026_436092.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
-| 28/12/2026 10:00 | 30/12/PUCD/2026 | [Achat de Matériel scientifique au profit du laboratoire labSIPE-2 de l’École Nationale des Sciences Appliquées d’El Jadi](2026-12-28_30-12-PUCD-2026_435961.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 10:00 | 29/12/PUCD/2026 | [Achat de Matériel scientifique au profit du laboratoire labSIPE-1 de l’École Nationale des Sciences Appliquées d’El Jadi](2026-12-28_29-12-PUCD-2026_435959.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 10:00 | 34/12/PUCD/2026 | [Achat de matériel scientifique au profit de la Faculté des Sciences d’El Jadida dans le cadre du projet TWISTT_PRIMA (PE](2026-12-28_34-12-PUCD-2026_436549.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 10:00 | 51/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Géologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-28_51-12-FNC-2026_436687.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 10:00 | 178/2026 | [Achat d’une balance de précision et thermomètre rectal pour le Laboratoire des Recherches Scientifiques et Cliniques en ](2026-12-28_178-2026_436484.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 28/12/2026 12:00 | 84/2026/TDL | [Achat de matériel scientifique.](2026-12-28_84-2026-TDL_435992.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 28/12/2026 12:15 | 57/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-28_57-12-FNC-2026_437198.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 14:00 | 83/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-28_83-FMPM-2026_436029.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 14:00 | 151/2026/FPL | [Achat de matériel scientifique Dans le cadre du projet Medacornet.](2026-12-28_151-2026-FPL_437333.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 17:00 | 73/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-28_73-FNC-ESTSB-26_437371.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
@@ -33,11 +19,28 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 99/FSR/2026 | [Achat de matériel scientifique dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn](2026-12-29_99-FSR-2026_437038.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 14:00 | 88/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_88-FMPM-2026_436676.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 19:15 | 178/ESTS/2026 | [ACHAT DE MATERIEL DE DIAGNOSTIC DE RECHERCHE DE DETECTION DE SIGNALISATION DE DEFAUT DE MATERIEL DE MESURE](2026-12-29_178-ESTS-2026_437516.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 12:00 | 25/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech.](2026-12-30_25-FLSHM-2026_437619.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 12:00 | 24/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_24-FLSHM-2026_437616.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 12:00 | 25/HB/2026/FSTBM | [Achat de Matériel de Laboratoire, pour le Laboratoire de recherche LGB de la Faculté des Sciences et Techniques Béni Mel](2026-12-30_25-HB-2026-FSTBM_437555.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (97)
+## Clôturés (111)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:15 | 57/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Biologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-28_57-12-FNC-2026_437198.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 12:00 | 84/2026/TDL | [Achat de matériel scientifique.](2026-12-28_84-2026-TDL_435992.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 10:00 | 69/2026 | [Achat de matériels scientifiques dans le cadre du projet PV-AgroCyc1e , PE N° 3/RS/2026](2026-12-28_69-2026_436347.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 28/12/2026 10:00 | 26/12/HB/2026 | [Achat de matériel scientifique](2026-12-28_26-12-HB-2026_436334.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 10:00 | 0168/HB/FSK/2026 | [Achat de matériel de mesure pour la Faculté des Sciences de Kénitra (FC : 58FC/2024)](2026-12-28_0168-HB-FSK-2026_436324.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
+| 28/12/2026 10:00 | 65/2026 | [Achat de matériel scientifique dans le cadre du projet SH2PEC PE N° 2/RS/2026.](2026-12-28_65-2026_436092.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 28/12/2026 10:00 | 30/12/PUCD/2026 | [Achat de Matériel scientifique au profit du laboratoire labSIPE-2 de l’École Nationale des Sciences Appliquées d’El Jadi](2026-12-28_30-12-PUCD-2026_435961.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:00 | 29/12/PUCD/2026 | [Achat de Matériel scientifique au profit du laboratoire labSIPE-1 de l’École Nationale des Sciences Appliquées d’El Jadi](2026-12-28_29-12-PUCD-2026_435959.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:00 | 34/12/PUCD/2026 | [Achat de matériel scientifique au profit de la Faculté des Sciences d’El Jadida dans le cadre du projet TWISTT_PRIMA (PE](2026-12-28_34-12-PUCD-2026_436549.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:00 | 51/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Géologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-28_51-12-FNC-2026_436687.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 10:00 | 178/2026 | [Achat d’une balance de précision et thermomètre rectal pour le Laboratoire des Recherches Scientifiques et Cliniques en ](2026-12-28_178-2026_436484.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
+| 28/12/2026 09:00 | AVBC84/ENSC/2026 | [Achat de Caméra thermique infrarouge radiométrique et logiciel d’analyse](2026-12-28_AVBC84-ENSC-2026_436162.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 28/12/2026 09:00 | 496/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès (Project OPTIMUS)](2026-12-28_496-ENA-2026_435078.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 09:00 | AVBC85/ENSC/2026 | [ACHAT DE MATERIELS SCIENTIFIQUES POUR L'ENSC](2026-12-28_AVBC85-ENSC-2026_436753.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 28/12/2026 08:00 | 19/12/FNC/2026 | [Achat de matériel Scientifique; Département Physique](2026-12-28_19-12-FNC-2026_437041.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 27/12/2026 18:00 | 83/2026 | [Acquisition d'outillage et matériel de recherche pour le laboratoire LIPIM (ressources issues des primes de publications](2026-12-27_83-2026_436697.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 27/12/2026 17:30 | 47/2026 | [Fourniture, pose et mise en marche des détecteurs enregistreurs de la température](2026-12-27_47-2026_437165.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
@@ -124,14 +127,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 13:00 | 212/2026 | [ACHAT DE MATERIEL SCIENTIFIQUE](2026-12-14_212-2026_427081.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 12:00 | 40/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-14_40-2026-INRH-CRC_425809.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
 | 14/12/2026 10:00 | 161/2026 | [Achat d’un 'Échographe vétérinaire et sonde micro-convex dans le cadre du projet de recherche de la valorisation des pla](2026-12-14_161-2026_427438.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 14/12/2026 10:00 | 159/2026 | [Achat d’une balance de précision MPB destinée aux travaux pratiques de chimie thérapeutique I et II de la Faculté de Méd](2026-12-14_159-2026_427409.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 14/12/2026 10:00 | 06/12/fnc/2026 | [achat de matériel scientifique pour LISTI de l’ENSAA 2026.](2026-12-14_06-12-fnc-2026_427083.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 09:30 | 57/2026 | [Fourniture et pose de panneaux de signalisation sur le réseau routier de la DPETL de Meknès -Préfecture de Meknès-](2026-12-14_57-2026_426812.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 14/12/2026 09:00 | 100/2026 | [Acquisition de matériel scientifique](2026-12-14_100-2026_428575.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 13/12/2026 16:00 | 149FCT-FSAC/2026 | [Achat de de matériel scientifique pour (Départementt de Géologie-FSAC)](2026-12-13_149FCT-FSAC-2026_428434.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 13/12/2026 12:00 | 67/2026 | [Fourniture de panneaux et des équipements de signalisation routière pour la DPETL de Meknès -Préfecture de Meknès-](2026-12-13_67-2026_427919.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 12/12/2026 16:30 | BC-221-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-12_BC-221-ISSS-2026_426494.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 12/12/2026 16:30 | BC-218-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet « Conception d’un système embarqué intelligent pour ](2026-12-12_BC-218-ISSS-2026_425973.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 12/12/2026 12:00 | 28/2026 | [Achat de panneaux de signalisation temporaire au profit de la brigade de désensablement de la DPETL de Tarfaya.](2026-12-12_28-2026_426846.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TARFAYA | TARFAYA |
-| 12/12/2026 10:10 | 45/FPK/2026 | [Achat de matériel scientifique.](2026-12-12_45-FPK-2026_426746.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
-| 11/12/2026 23:30 | 66/2026 | [Fourniture des panneaux de signalisation verticales destinés à l’entretien du réseau routier de la DPETL de Sidi ifni à ](2026-12-11_66-2026_426717.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI IFNI | SIDI IFNI |

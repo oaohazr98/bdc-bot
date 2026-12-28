@@ -2,19 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 114/2026 | [Fourniture et pose des rideaux en tissu pour les différents services de la polyclinique CNSS Kenitra](2026-12-28_114-2026_437114.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
-| 28/12/2026 10:00 | 172/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - LPGES](2026-12-28_172-2026-FSO_436291.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 28/12/2026 15:30 | 02-26-BF-MO-TX-CMC | [Achat de la matière d’œuvre (textile) destinée à la formation des stagiaires de la Cité des Métiers et des Compétences M](2026-12-28_02-26-BF-MO-TX-CMC_436821.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 29/12/2026 12:00 | 53-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab](2026-12-29_53-CADOE-2026_437391.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
+| 30/12/2026 12:00 | 43/12/FOC/26 | [Achat d'accessoire et matériel artistiques et culturels nationaux](2026-12-30_43-12-FOC-26_437548.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (26)
+## Clôturés (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 10:00 | 172/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - LPGES](2026-12-28_172-2026-FSO_436291.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 28/12/2026 09:00 | 114/2026 | [Fourniture et pose des rideaux en tissu pour les différents services de la polyclinique CNSS Kenitra](2026-12-28_114-2026_437114.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 27/12/2026 12:00 | 41/12/FOC/26 | [Achat d'accessoire et matériel artistiques et culturels nationaux](2026-12-27_41-12-FOC-26_436679.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 25/12/2026 12:00 | 61PRD/2026 | [Achat de la Matière d’œuvre (Coupe et Couture) pour le Centre de Formation au Prison Locale Oujda.](2026-12-25_61PRD-2026_435382.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 25/12/2026 08:00 | 10/2026/BF/PL | [Achat de la matière d'œuvre et petit outillage et didactique "Produits et outillages de coupe et couture" pour la format](2026-12-25_10-2026-BF-PL_435270.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |

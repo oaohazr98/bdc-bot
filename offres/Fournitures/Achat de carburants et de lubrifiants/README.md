@@ -2,21 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 10:00 | 15/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-28_15-2026_436294.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
+| 30/12/2026 12:00 | 07/2026 | [ACHAT ET LIVRAISON DE CARBURANT (GASOIL) NÉCESSAIRE AU CHAUFFAGE DES PISCINES COUVERTES DE MARTIL ET MDIQ RELEVANT DU SE](2026-12-30_07-2026_437545.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
+| 30/12/2026 12:00 | 51FCN2026 | [Achat de carburants pour l'EST Dakhla.](2026-12-30_51FCN2026_437589.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
+
+## Clôturés (108)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 28/12/2026 13:00 | 32/2026/menara | [Achat des carburants de l’Arrondissement Ménara](2026-12-28_32-2026-menara_437324.md) | Arrondissement MENARA | MARRAKECH |
 | 28/12/2026 12:00 | 24-2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2026-12-28_24-2026_436356.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE CARBURANTS (gasoil).](2026-12-28_19-2026_436030.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 28/12/2026 12:00 | 33/2026 | [achat de carburant](2026-12-28_33-2026_437232.md) | Commune rurale de MAAZIZ | KHEMISSET |
-| 28/12/2026 13:00 | 32/2026/menara | [Achat des carburants de l’Arrondissement Ménara](2026-12-28_32-2026-menara_437324.md) | Arrondissement MENARA | MARRAKECH |
-| 30/12/2026 12:00 | 07/2026 | [ACHAT ET LIVRAISON DE CARBURANT (GASOIL) NÉCESSAIRE AU CHAUFFAGE DES PISCINES COUVERTES DE MARTIL ET MDIQ RELEVANT DU SE](2026-12-30_07-2026_437545.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
-
-## Clôturés (103)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 28/12/2026 10:00 | 15/2026 | [Achat de matières d'œuvre de carburants et lubrifiants destinés à la formation professionnelle au profit de CF TL A Keni](2026-12-28_15-2026_436294.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TRANSPORT LOGISTIQUE ET AUTOMOBILE-KENITRA | KENITRA |
 | 26/12/2026 11:00 | 18/2026 | [achat des carburants au profit des engins des groupements](2026-12-26_18-2026_435846.md) | Commune rurale de BNI FAGHLOUM | CHEFCHAOUEN |
 | 25/12/2026 15:00 | C105-2026 | [Gasoil 10 PPM](2026-12-25_C105-2026_433301.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | IFRANE |
 | 25/12/2026 15:00 | 30/2026 | [ACHAT DE CARBURANT](2026-12-25_30-2026_435710.md) | Commune OULAD IMLOUL | REHAMNA |
@@ -112,8 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 18:05 | 24BC2026 | [Achat de lubrifiants et AdBlue](2026-12-12_24BC2026_427735.md) | Commune rurale de TILOUGGUITE | AZILAL |
 | 12/12/2026 16:15 | 00035/2026 | [ACHAT DU GASOIL POUR VÉHICULES ET ENGINS .](2026-12-12_00035-2026_427579.md) | Commune rurale de TAOUNZA | AZILAL |
 | 12/12/2026 14:30 | 36/2026 | [Achat de Carburant pour la DRETL de Laâyoune Sakia EL Hamra](2026-12-12_36-2026_427302.md) | DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE ET DE L EAU LAAYOUNE | LAAYOUNE |
-| 12/12/2026 14:00 | 33/TA/BC/2026 | [ACHAT DE CARBURANT POUR LA DPETL DE TAOURIRT](2026-12-12_33-TA-BC-2026_427179.md) | Direction de l'Equipement et des Transports de Taourirt | TAOURIRT |
-| 11/12/2026 16:00 | 02/2026 | [achat de carburants.](2026-12-11_02-2026_426262.md) | Commune rurale de ANERGUI | MAROC, AZILAL |
-| 11/12/2026 16:00 | 01-26-BF-CARBURANT-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-11_01-26-BF-CARBURANT-CMC_426290.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 11/12/2026 16:00 | 160/2026/IAV | [Achat de gasoil dans le cadre du projet MCRDV 2025](2026-12-11_160-2026-IAV_425928.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 11/12/2026 15:50 | 68/ONSSA/DRFM/2026 | [Achat de carburant pour incinérateur du laboratoire régional des analyses et de recherches de Meknès](2026-12-11_68-ONSSA-DRFM-2026_426382.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |

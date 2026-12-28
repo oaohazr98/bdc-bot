@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 56/2026 | [ACHAT DE LA MATIERE D'OEUVRE "PIECES DE RECHANGE" AU PROFIT DE CF TAOURIRT](2026-12-28_56-2026_436703.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
-| 28/12/2026 10:00 | 53/2026/BC/ORTAF | [ACHAT DE PIECES DE RECHANGE ET DE PNEUMATIQUE (2ème partie).](2026-12-28_53-2026-BC-ORTAF_435906.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
-| 28/12/2026 12:00 | 48/2026 | [Acquisition d’un motocycle](2026-12-28_48-2026_436739.md) | Commune rurale de RFALA | AZILAL |
 | 30/12/2026 12:00 | 14/2026 | [Fourniture de piéces de rechange et de pneumatique pour les véhicules de la commune](2026-12-30_14-2026_437237.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 
-## Clôturés (48)
+## Clôturés (51)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 48/2026 | [Acquisition d’un motocycle](2026-12-28_48-2026_436739.md) | Commune rurale de RFALA | AZILAL |
+| 28/12/2026 10:00 | 53/2026/BC/ORTAF | [ACHAT DE PIECES DE RECHANGE ET DE PNEUMATIQUE (2ème partie).](2026-12-28_53-2026-BC-ORTAF_435906.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
+| 28/12/2026 09:00 | 56/2026 | [ACHAT DE LA MATIERE D'OEUVRE "PIECES DE RECHANGE" AU PROFIT DE CF TAOURIRT](2026-12-28_56-2026_436703.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 25/12/2026 15:00 | 31/2026 | [Achat des pneus pour véhicule de service, marque Hyundai Tucson modèle : 2022 numéro châssis TMAJB81AGNJ142421 Immatricu](2026-12-25_31-2026_435735.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 25/12/2026 12:10 | 35/2026 | [ACHAT DES PNEU POUR LE BESOIN DES VEHICULES DE LA COMMUNE TIQQI](2026-12-25_35-2026_435527.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 25/12/2026 12:00 | 14/2026 | [Entretien et réparation des engins et véhicules de la commune](2026-12-25_14-2026_435407.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |

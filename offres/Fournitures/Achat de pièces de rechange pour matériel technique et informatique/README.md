@@ -2,30 +2,33 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 03-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-28_03-26-BF-ERMO_437080.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 10:00 | 26JZN0081 | [achat des pièces de rechanges pour la station de filtration.](2026-12-28_26JZN0081_436188.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
-| 28/12/2026 10:00 | 82/2026/TDL | [Achat de fournitures informatique](2026-12-28_82-2026-TDL_435459.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 28/12/2026 10:00 | 245/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-28_245-2026_436701.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 28/12/2026 10:00 | 16-2026PMMPINVDPMY | [ACHAT DES LAMPES POUR VIDEOS PROJECTEURS AU PROFIT DE LA DIRECTION PROVINCIALE MOULAY YACOUB.](2026-12-28_16-2026PMMPINVDPMY_437064.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY YACOUB | FES |
-| 28/12/2026 10:00 | 72/26 | [Achat de fournitures informatiques](2026-12-28_72-26_437146.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 28/12/2026 12:00 | 12/12/FNC/2026 | [Achat de Toner pour le compte de la Faculté de Médecine et de Pharmacie de Laayoune.](2026-12-28_12-12-FNC-2026_436362.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 28/12/2026 12:00 | 86/2026/SAD/GSTTTA | [L’Achat de ‘Fours Xerox’ pour le service de Radiologie](2026-12-28_86-2026-SAD-GSTTTA_435988.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 28/12/2026 12:00 | 236/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-28_236-2026_437313.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 14:00 | 103-BC-ENSA-2026 | [achat de pièces de rechange pour matériel technique](2026-12-28_103-BC-ENSA-2026_436909.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 15:00 | 105-BC-ENSA-2026 | [achat de la fourniture scientifique au profit de l’ENSA de Berrechid](2026-12-28_105-BC-ENSA-2026_437082.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 16:00 | BC-58.26/I/DR5 | [Achat des pièces de rechange pour matériel informatique au profit du personnel de la direction régionale de l’ONSSA de D](2026-12-28_BC-58-26-I-DR5_437197.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | BC-153-PR-2026 | [Achat des cartouches d’imprimantes et de photocopieurs au profit de de l’INNIA de Settat.](2026-12-29_BC-153-PR-2026_437217.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 89/2026/SAD/GSTTTA | [L’Achat des Fournitures d’Informatique pour les besoins de l’Hôpital Universitaire Général Mohammed VI de Tanger.](2026-12-29_89-2026-SAD-GSTTTA_437215.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 20:40 | 181/ESTS/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-29_181-ESTS-2026_437523.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 12:00 | 184/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Technique signé et cacheté obligatoire avant l'ouverture de l'avis d'a](2026-12-30_184-ESTS-2026_437605.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 12:00 | 151/2026 | [Achat cartouche de toner authentique pour des immprimantes: MFP M477fnw et MFP M479fnw](2026-12-30_151-2026_437584.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
+| 30/12/2026 12:00 | 75/FSTBM/2026 | [Achat de disques SSD internes pour matériel informatique pour les structures de recherche et départements de la Faculté ](2026-12-30_75-FSTBM-2026_437551.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (127)
+## Clôturés (136)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 12/12/FNC/2026 | [Achat de Toner pour le compte de la Faculté de Médecine et de Pharmacie de Laayoune.](2026-12-28_12-12-FNC-2026_436362.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 28/12/2026 12:00 | 86/2026/SAD/GSTTTA | [L’Achat de ‘Fours Xerox’ pour le service de Radiologie](2026-12-28_86-2026-SAD-GSTTTA_435988.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 12:00 | 236/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-28_236-2026_437313.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 28/12/2026 10:00 | 26JZN0081 | [achat des pièces de rechanges pour la station de filtration.](2026-12-28_26JZN0081_436188.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 28/12/2026 10:00 | 82/2026/TDL | [Achat de fournitures informatique](2026-12-28_82-2026-TDL_435459.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 28/12/2026 10:00 | 245/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-28_245-2026_436701.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 28/12/2026 10:00 | 16-2026PMMPINVDPMY | [ACHAT DES LAMPES POUR VIDEOS PROJECTEURS AU PROFIT DE LA DIRECTION PROVINCIALE MOULAY YACOUB.](2026-12-28_16-2026PMMPINVDPMY_437064.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MOULAY YACOUB | FES |
+| 28/12/2026 10:00 | 72/26 | [Achat de fournitures informatiques](2026-12-28_72-26_437146.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 28/12/2026 09:00 | 03-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-28_03-26-BF-ERMO_437080.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 08:00 | 168/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Techniques obligatoire avant l'ouverture de l'avis d'achat mail : fina](2026-12-28_168-ESTS-2026_437050.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 27/12/2026 17:30 | 35/FNC/2026 | [Achat de fourniture informatique](2026-12-27_35-FNC-2026_437171.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 27/12/2026 15:00 | 56/12/FNC/2026 | [Achat de fournitures informatique](2026-12-27_56-12-FNC-2026_436895.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -117,12 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 21/2026 | [Achat de fourniture et produit pour matériel informatique au profit de la direction provinciale de la culture de Taza](2026-12-14_21-2026_428479.md) | Directeur provincial de la culture de Taza | TAZA |
 | 14/12/2026 12:00 | 48BG2026 | [Achat de fourniture pour matériel informatique pour les besoins de la préfecture d’agadir ida outanane.](2026-12-14_48BG2026_428352.md) | WALI DE LA REGION DE SOUSS-MASSA ET GOUVERNEUR DE LA PREFECTURE AGADIR IDA-OU-TANANE | AGADIR IDA OU TANANE |
 | 14/12/2026 12:00 | 33/2026 | [Acquisition des bacs à ordure POUR LA COMMUNE DE TALMEST.](2026-12-14_33-2026_427852.md) | Commune urbaine de TALMEST | ESSAOUIRA |
-| 14/12/2026 12:00 | 119/2026/BG | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ( TRANSMISSION ) AU PROFIT DE LA PROVINCE DE CHEFCHAOUEN](2026-12-14_119-2026-BG_429246.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |
-| 14/12/2026 11:15 | BC/54/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-54-KE-2026_428645.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 14/12/2026 11:00 | BC/53/KE/2026 | [Achat de fournitures informatiques au profit des services de la Direction Provinciale de l’Équipement, du Transport et d](2026-12-14_BC-53-KE-2026_428634.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE KENITRA | KENITRA |
-| 14/12/2026 10:00 | 50/CNESTEN/2026 | [Acquisition de 06 capteurs d'oxygène atmosphériques de type fermé GGO 370 pour afficheurs de type OXY 360 MP (y compris ](2026-12-14_50-CNESTEN-2026_426276.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 14/12/2026 10:00 | 35/2026 | [Achat de fourniture pour matériel informatique.](2026-12-14_35-2026_426329.md) | Commune territorial AGUINANE | TATA |
-| 14/12/2026 10:00 | BC31/2026 | [ACHAT FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_BC31-2026_427847.md) | Gouverneur de la Province de Youssoufia | YOUSSOUFIA |
-| 14/12/2026 10:00 | 63/2026/DPETLOA | [Achat de fournitures informatique pour le service du transport routier relevant de la Direction Provinciale de l'Equipem](2026-12-14_63-2026-DPETLOA_427506.md) | DIRECTION PROVINCIALE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE OUJDA ANGAD | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 14/2026 | [ACHAT DE FOURNITURES POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE POUR LES BESOINS DE LA COMMUNE D'AIT OUAFQA, PROVINCE DE TI](2026-12-14_14-2026_427458.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 27/2026 | [Achat des pièces de rechange pour matériel technique et informatique](2026-12-14_27-2026_428242.md) | Commune SAADA | MARRAKECH |

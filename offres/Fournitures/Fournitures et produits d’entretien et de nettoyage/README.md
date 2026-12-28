@@ -2,28 +2,28 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 09:00 | 05PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-28_05PN-2026_436645.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 28/12/2026 09:00 | 502/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-28_502-ENA-2026_435736.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 28/12/2026 09:00 | 504/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-28_504-ENA-2026_437022.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 28/12/2026 10:00 | HMYR/8/2026 | [Achat des antiseptiques et produits désinfectants](2026-12-28_HMYR-8-2026_436401.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
-| 28/12/2026 10:30 | 27/2026 | [achat des produits de désinfection pour Le district sanitaire Sidi Bernoussi](2026-12-28_27-2026_436678.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 28/12/2026 11:00 | 21/DR-BENIMELLAL/2026 | [Achat des produits d'entretien pour les établissements relevant de la Direction Régionale de l'Entraide Nationale de la ](2026-12-28_21-DR-BENIMELLAL-2026_437196.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
-| 28/12/2026 11:00 | 69/2026 | [Achat de produits d'entretien, d'hygiène et de matériel de nettoyage au profit des internats relevant de la direction ré](2026-12-28_69-2026_437155.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 28/12/2026 11:00 | 41/12/PUCD/2026 | [Achat de produit et équipement d’hygiène au profit de la Plate-Forme Technologique de l’Université Chouaib Doukkali d’El](2026-12-28_41-12-PUCD-2026_436874.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 12:00 | 2026/DP/28 | [Achat de produits de nettoyage](2026-12-28_2026-DP-28_435976.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 29/12/2026 12:00 | 58/2026/81700 | [ACHAT DES PRODUIT D’ENTRETIEN AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_58-2026-81700_437206.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 29/12/2026 12:00 | 109/FSR/2026 | [Achat de produits de nettoyage pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_109-FSR-2026_437438.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 
-## Clôturés (266)
+## Clôturés (275)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 12:00 | 2026/DP/28 | [Achat de produits de nettoyage](2026-12-28_2026-DP-28_435976.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 28/12/2026 11:00 | 21/DR-BENIMELLAL/2026 | [Achat des produits d'entretien pour les établissements relevant de la Direction Régionale de l'Entraide Nationale de la ](2026-12-28_21-DR-BENIMELLAL-2026_437196.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
+| 28/12/2026 11:00 | 69/2026 | [Achat de produits d'entretien, d'hygiène et de matériel de nettoyage au profit des internats relevant de la direction ré](2026-12-28_69-2026_437155.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 28/12/2026 11:00 | 41/12/PUCD/2026 | [Achat de produit et équipement d’hygiène au profit de la Plate-Forme Technologique de l’Université Chouaib Doukkali d’El](2026-12-28_41-12-PUCD-2026_436874.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
+| 28/12/2026 10:30 | 27/2026 | [achat des produits de désinfection pour Le district sanitaire Sidi Bernoussi](2026-12-28_27-2026_436678.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 28/12/2026 10:00 | HMYR/8/2026 | [Achat des antiseptiques et produits désinfectants](2026-12-28_HMYR-8-2026_436401.md) | GST - HOPITAL MOULAY YOUSSEF RABAT | MAROC, RABAT |
+| 28/12/2026 09:00 | 05PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-28_05PN-2026_436645.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
+| 28/12/2026 09:00 | 502/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-28_502-ENA-2026_435736.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 28/12/2026 09:00 | 504/ENA/2026 | [Achat de Poubelles pour l’ENA de Meknès](2026-12-28_504-ENA-2026_437022.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 27/12/2026 15:00 | 59/12/FNC/2026 | [Achat de produits de nettoyage et désinfection](2026-12-27_59-12-FNC-2026_436962.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 26/12/2026 13:30 | 31/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-26_31-FNC-2026_436177.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 25/12/2026 17:15 | 23/2026 | [Achat de produits de nettoyages au profit de la commune Dar chaffai](2026-12-25_23-2026_435921.md) | Commune rurale de DAR CHAFFAI | SETTAT |
@@ -115,12 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
 | 18/12/2026 12:00 | 67/2026/CM | [Achat de Produits Désinfectants.](2026-12-18_67-2026-CM_431684.md) | COMMUNE MSILA | TAZA |
-| 18/12/2026 12:00 | 22/2026-CRMEFDT | [Achat de Produits d’Hygiène et de désinfection](2026-12-18_22-2026-CRMEFDT_431459.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DRAA TAFILALET | ERRACHIDIA, OUARZAZATE |
-| 18/12/2026 12:00 | 55/2026/DR4/ONSSA | [Achat de produits d'hygiène et de désinfection](2026-12-18_55-2026-DR4-ONSSA_430882.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 18/12/2026 10:00 | 48/2026/OR/OZ/BC | [Achat de détergents, de produits de nettoyage et d'hygiène pour le compte de l’ORMVAO.](2026-12-18_48-2026-OR-OZ-BC_431432.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE | OUARZAZATE |
-| 18/12/2026 10:00 | 04PN/2026 | [Fourniture des produits de nettoyage pour les internats relevant du Complexe de Formation Professionnelle Tiznit-Tafraou](2026-12-18_04PN-2026_430844.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
-| 17/12/2026 16:10 | 49/2026 | [Achat de détergents et produits de nettoyage pour le service lingerie et des services administratifs de la Cité Universi](2026-12-17_49-2026_431440.md) | CITE UNIVERSITAIRE SETTAT | SETTAT |
-| 17/12/2026 15:30 | 26/2026 | [Achat de produits désinfectants](2026-12-17_26-2026_431242.md) | Commune rurale de SIDI EL HATT | EL KELAA DES SRAGHNA |
-| 17/12/2026 14:30 | 49/2026 | [Achat de produits d'hygiène et de désinfection au profit de l’Ecole Normale Supérieure de Fès.](2026-12-17_49-2026_430972.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 17/12/2026 14:30 | 477/ENA/2026 | [Achat de produits de nettoyage pour l'ENA de Meknès](2026-12-17_477-ENA-2026_431257.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 17/12/2026 14:00 | 13/12/FNC/2026 | [ACHAT DE PRODUITS D’ENTRTIEN pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-17_13-12-FNC-2026_431200.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
