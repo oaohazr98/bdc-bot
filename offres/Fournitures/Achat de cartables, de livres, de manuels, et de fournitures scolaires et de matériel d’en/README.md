@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 08:00 | 14/FEGN/2026 | [Achat de matériel d’enseignement pour la Faculté d’économie et de gestion de Nador](2026-12-28_14-FEGN-2026_434156.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 28/12/2026 09:00 | 03-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-28_03-26-BI-PRD_436368.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 28/12/2026 09:00 | 11/2026 | [Achat de la matière d’œuvre et du petit outillage (FOURNITURES SCOLAIRES, DE BUREAU ET ACTIVITES CREATIVES )destinés à l](2026-12-28_11-2026_435641.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 28/12/2026 10:00 | 40/E/2026 | [Achat Des Brosses pour tableau blanc magnétiques Destinés Aux Établissements D’enseignement Primaire, secondaire Collégi](2026-12-28_40-E-2026_436151.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
@@ -40,10 +39,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 20:10 | 179/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT DOCUMENTATION OBLIGATOIRE](2026-12-29_179-ESTS-2026_437520.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 10:00 | 078/2026 | [Achat de livres pour le compte de la FLSHAC](2026-12-30_078-2026_437428.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 
-## Clôturés (158)
+## Clôturés (159)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 08:00 | 14/FEGN/2026 | [Achat de matériel d’enseignement pour la Faculté d’économie et de gestion de Nador](2026-12-28_14-FEGN-2026_434156.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 27/12/2026 14:00 | 224/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-27_224-2026_436905.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 26/12/2026 23:00 | 12/2026/PLSAFI | [Achat de la matière d'œuvre et petit outillage et didactique "Fournitures Scolaires et matériel d'enseignement" pour la ](2026-12-26_12-2026-PLSAFI_436212.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE DE SAFI | SAFI |
 | 26/12/2026 17:15 | 61/2026 | [1.Acquisition de deux imprimantes pour le compte des établissements scolaires relevant de la direction provinciale de Be](2026-12-26_61-2026_436523.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
@@ -143,4 +143,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 08:00 | 10/FEGN/2026. | [Achat de matériel d’enseignement pour les salles de cours et des salles multimédia de la Faculté d’économie et de gestio](2026-12-17_10-FEGN-2026_430794.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
 | 16/12/2026 20:00 | 51.2026 | [ACHAT DE FOURNITURES ET PRODUITS POUR ATELIERS EDUCATIFS DES CENTRES DE COLONIES DE VACANCES DE SAFI](2026-12-16_51-2026_430785.md) | DIRECTION PROVINCIAL DE LA JEUNESSE DE SAFI | SAFI |
 | 16/12/2026 19:50 | 51-2026-ISATM | [ACHAT DE DE MANUELS ET D'OUVRAGES AU PROFIT DE L'ISAT DE MEKNÈS](2026-12-16_51-2026-ISATM_430788.md) | INSTITUT SPECIALISE DES ARTS TRADITIONNELS MEKNES | MEKNES |
-| 16/12/2026 18:00 | 46/2026 | [Achat de livre pour le compte de l'INAS](2026-12-16_46-2026_430563.md) | DIRECTEUR DE L'INSTITUT NATIONALE DES AFFAIRES SOCIALES TANGER | TANGER-ASSILAH |

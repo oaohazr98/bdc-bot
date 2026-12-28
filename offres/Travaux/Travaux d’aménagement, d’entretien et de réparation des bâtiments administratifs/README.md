@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (101)
+## ⏳ En cours (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -105,6 +105,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 09:00 | 110/2026 | [Aménagement du nouveau local de réanimation de la polyclinique cnss el jadida](2026-12-30_110-2026_436530.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 36/FEGKS/2026 | [Travaux d’aménagement de la salle de cours 3 de la Faculté d’Économie et de Gestion El Kelâa des Sraghna : fourniture et](2026-12-30_36-FEGKS-2026_437517.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 30/12/2026 12:00 | 91/2026/TDL | [Travaux d’aménagement des bâtiments techniques et administratifs relevant du centre régional de la recherche agronomique](2026-12-30_91-2026-TDL_437434.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 12:00 | 115/FSR/2026 | [Aménagement d'un bureau de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-30_115-FSR-2026_437534.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 30/12/2026 12:00 | 113/FSR/2026 | [Aménagement d'un bloc sanitaire de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-30_113-FSR-2026_437533.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 

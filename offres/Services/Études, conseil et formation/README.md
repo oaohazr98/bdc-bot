@@ -6,7 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 22:00 | 34/2026 | [Etude Technique et suivi des Travaux de construction des terrains de minifoot en gazon synthétique et de terrain de MOUL](2026-12-27_34-2026_436020.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 28/12/2026 08:30 | 47/2026 | [Mission de suivi et d’assistance technique des travaux de mise à niveau de la route principale relevant de la Commune d’](2026-12-28_47-2026_436926.md) | Commune rurale de ECHCHALLALATE | MOHAMMADIA |
 | 28/12/2026 09:00 | 18/2026 | [ETUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION DES ROUTES ET DES CHATEAUX D’EAU A LA COMMUNE SIDI CHIKER/ PROVINCE DE YOUSS](2026-12-28_18-2026_436924.md) | Commune SIDI CHIKER | YOUSSOUFIA |
 | 28/12/2026 10:00 | 14/2026 | [Réalisation des études techniques des travaux d’aménager des pistes communales. Listes des pistes : 1. Piste reliant dou](2026-12-28_14-2026_434099.md) | Commune rurale de KHEMISSET CHAOUIA | SETTAT |
@@ -39,11 +38,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | BC44/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de l’Agence d](2026-12-29_BC44-2026-ABHS_436196.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
+| 30/12/2026 13:00 | 14/EHTP/2026 | [la réalisation de la prestation de formation des étudiants de l'Ecole Hassania des Travaux Publics dans les techniques d](2026-12-30_14-EHTP-2026_437544.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 
-## Clôturés (364)
+## Clôturés (365)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 22:00 | 34/2026 | [Etude Technique et suivi des Travaux de construction des terrains de minifoot en gazon synthétique et de terrain de MOUL](2026-12-27_34-2026_436020.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 27/12/2026 11:30 | 44/2026 | [etude technique pour aménagement d'une piste au douar lahrariyine à la commune ouled aissa](2026-12-27_44-2026_436597.md) | Commune rurale de OULAD AISSA | EL JADIDA |
 | 27/12/2026 11:00 | 4-2026 | [Prestation d'une étude technique pour des travaux d'embellissement et d'aménagement du local administratif du FFPIEM sis](2026-12-27_4-2026_435266.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
 | 27/12/2026 10:00 | 39/2026 | [Etude technique pour revêtement de la piste reliant la RP 3416 et la commune zaouiat saiss (en enrobés bitumineux) .](2026-12-27_39-2026_436310.md) | Commune rurale de OULAD AISSA | EL JADIDA |
@@ -143,4 +144,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 10:00 | 21/2026 | [Etudes techniques et suivi des travaux d'aménagement du Siége et Annexe Administratif de la Direction Provinciale de l'E](2026-12-23_21-2026_432321.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - SOUSS MASSA | TAROUDANNT |
 | 22/12/2026 19:00 | 18/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE : TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PA](2026-12-22_18-2026_433677.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |
 | 22/12/2026 16:00 | 42/2026 | [ÉTUDE TECHNIQUE DES PROJETS RELEVANT DE LA COMMUNE SIDI AL KAMEL](2026-12-22_42-2026_431875.md) | Commune SIDI AL KAMEL | SIDI KACEM |
-| 22/12/2026 15:30 | 17/2026 | [ACTUALISATION DE L’ETUDE TECHNIQUE DE :TRAVAUX DE CONSTRUCTION DE LA PISTE LA PISTE RELIANT LA RN8 ET DOUAR LKHRARZA PAS](2026-12-22_17-2026_433352.md) | Commune LAMZOUDIA | MAROC, CHICHAOUA |

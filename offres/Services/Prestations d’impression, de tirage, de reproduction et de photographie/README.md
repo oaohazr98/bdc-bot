@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (49)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:30 | 42/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_42-BC-2026_437491.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 29/12/2026 17:00 | 175/ESTS/2026 | [IMPRESSION FEUILLES EXAMEN](2026-12-29_175-ESTS-2026_437507.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 12:00 | 2026/DP/16 | [Impression de l’ouvrage intitulé "شفاه الصمت" / "Labios del silencio" (langues arabe-francais-espagnol-zajal)](2026-12-30_2026-DP-16_429783.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 
 ## Clôturés (318)
 

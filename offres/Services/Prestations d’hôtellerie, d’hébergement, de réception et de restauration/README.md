@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 09:30 | 111/12/FNC/2026 | [Prestations de réception dans le cadre d’une journée de formation continue et d’une journée doctorale](2026-12-29_111-12-FNC-2026_437376.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
+| 30/12/2026 12:00 | 10/12/FNC/2026 | [RÉCEPTION DES INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTÉ CHARIAA](2026-12-30_10-12-FNC-2026_437483.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 
 ## Clôturés (515)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (37)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 15:30 | 34/FEGKS/2026 | [Prestation de gardiennage et surveillance des locaux de la Faculté d’Economie et Gestion D’EL KELAA DES SRAGHNA allant d](2026-12-29_34-FEGKS-2026_437496.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 29/12/2026 16:00 | 47/2026/OFPPT/DRBK | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-29_47-2026-OFPPT-DRBK_436516.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
+| 30/12/2026 10:00 | 01/nettoyage/2027 | [PRESTATIONS DE NETTOYAGE DES BATIMENTS ADMINISTARTIFS RELEVANT DE LA DIRECTION PROVINCIALE DE L'EDUCATION NATIONALE, DU ](2026-12-30_01-nettoyage-2027_437525.md) | DIRECTEUR PROVINCIAL DU MEN A TARFAYA | TARFAYA |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 
 ## Clôturés (134)

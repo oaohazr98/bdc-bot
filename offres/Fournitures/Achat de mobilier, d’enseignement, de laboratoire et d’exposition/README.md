@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:00 | FSJESM/BF37/2026 | [Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement à temps aménagé de ](2026-12-29_FSJESM-BF37-2026_437472.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 14:00 | FSJESM/BF38/2026 | [Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement de la Faculté des S](2026-12-29_FSJESM-BF38-2026_437473.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 18:45 | 177/ESTS/2026 | [ACHAT DE MOBILER D'ENSEIGNEMENT ET DE LABORATOIRES](2026-12-29_177-ESTS-2026_437510.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 23:00 | 72/FSTBM/2026 | [Achat des tableaux magnétiques pour salles d'enseignement de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_72-FSTBM-2026_437535.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 
 ## Clôturés (47)

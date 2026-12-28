@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 15:00 | 15/2026 | [Impression de documents et banderoles pour le compte de la direction provinciale de l’éducation nationale, du préscolair](2026-12-28_15-2026_436384.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 30/12/2026 09:00 | BC61/2026/91100 | [Edition en couleur des imprimés pour les agences rattachées à la Direction Régionale CNSS Rabat Salé.](2026-12-30_BC61-2026-91100_437164.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
+| 30/12/2026 12:00 | 13/12/FNC/2026 | [ACHAT D’IMPRIMÉS](2026-12-30_13-12-FNC-2026_437543.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 30/12/2026 12:00 | 12/12/FNC/2026 | [ACHAT DE PAPETERIE](2026-12-30_12-12-FNC-2026_437509.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
 ## Clôturés (106)

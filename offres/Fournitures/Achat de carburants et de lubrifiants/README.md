@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE CARBURANTS (gasoil).](2026-12-28_19-2026_436030.md) | Commune rurale de OUAOUMANA | KHENIFRA |
 | 28/12/2026 12:00 | 33/2026 | [achat de carburant](2026-12-28_33-2026_437232.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 28/12/2026 13:00 | 32/2026/menara | [Achat des carburants de l’Arrondissement Ménara](2026-12-28_32-2026-menara_437324.md) | Arrondissement MENARA | MARRAKECH |
+| 30/12/2026 12:00 | 07/2026 | [ACHAT ET LIVRAISON DE CARBURANT (GASOIL) NÉCESSAIRE AU CHAUFFAGE DES PISCINES COUVERTES DE MARTIL ET MDIQ RELEVANT DU SE](2026-12-30_07-2026_437545.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ |
 
 ## Clôturés (103)
 

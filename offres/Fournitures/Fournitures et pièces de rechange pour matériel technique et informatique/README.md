@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 20:30 | 08/2026 | [ACHAT DE DIVERS FOURNITURE POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE AU PROFIT DE l'Agence Urbaine de Laâyoune Sakia El Ha](2026-12-27_08-2026_436526.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
-| 27/12/2026 22:00 | 2/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-27_2-2026_433942.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES ASSA ZAG | ASSA-ZAG |
-| 28/12/2026 08:00 | 28/2026 | [Fourniture pour matériels technique et informatique](2026-12-28_28-2026_436824.md) | Commune OULED DLIM | MARRAKECH |
 | 28/12/2026 09:00 | BCDSR/26/2026 | [Achats de fongibles informatiques.](2026-12-28_BCDSR-26-2026_436742.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 28/12/2026 09:00 | 96/12/FNC/2026 | [Achat de fournitures informatiques](2026-12-28_96-12-FNC-2026_437043.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 28/12/2026 09:00 | 386FSTM/2026 | [Achat de fournitures informatiques](2026-12-28_386FSTM-2026_437011.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -37,10 +34,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 108/FSR/2026 | [Achat de fournitures informatiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_108-FSR-2026_437430.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | OFP/DOSI/540/2026 | [Acquisition des bandes de sauvegarde](2026-12-30_OFP-DOSI-540-2026_437101.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 
-## Clôturés (367)
+## Clôturés (370)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 08:00 | 28/2026 | [Fourniture pour matériels technique et informatique](2026-12-28_28-2026_436824.md) | Commune OULED DLIM | MARRAKECH |
+| 27/12/2026 22:00 | 2/2026 | [FOURNITURE POUR MATERIEL TECHNIQUE ET INFORMATIQUE](2026-12-27_2-2026_433942.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES ASSA ZAG | ASSA-ZAG |
+| 27/12/2026 20:30 | 08/2026 | [ACHAT DE DIVERS FOURNITURE POUR MATÉRIEL TECHNIQUE ET INFORMATIQUE AU PROFIT DE l'Agence Urbaine de Laâyoune Sakia El Ha](2026-12-27_08-2026_436526.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 27/12/2026 17:30 | 40/ENSAH/2026 | [Achats de Toner pour imprimante au profit de L’Ecole Nationale des Sciences Appliquées d’Al Hoceima.](2026-12-27_40-ENSAH-2026_437172.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 27/12/2026 17:00 | 92/2026/2026 | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-27_92-2026-2026_437115.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 27/12/2026 15:00 | 91/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-27_91-2026-DRF_436977.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
@@ -138,6 +138,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 38/ESTE/2026 | [Achat de fournitures informatique](2026-12-22_38-ESTE-2026_433879.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 22/12/2026 09:00 | 69/2026 | [Achat de fournitures informatiques au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_69-2026_433274.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
 | 22/12/2026 09:00 | 71/2026 | [Achat de fournitures informatiques au profit de la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_71-2026_433369.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 21/12/2026 14:00 | 55/2026 | [Achat de fournitures informatiques au profit de l’Ecole Normale Supérieure de Fès.](2026-12-21_55-2026_433779.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 21/12/2026 12:00 | 20/2026 | [Fournitures pour matériel technique et informatiques](2026-12-21_20-2026_432267.md) | Commune rurale de SMIMOU | ESSAOUIRA |
-| 21/12/2026 12:00 | OFPT/DRFM/ISTA-MISSOUR/N06/2026 | [Achat de fournitures scolaires et de matériel d’enseignement destinés à la formation sur les modules de la culture numér](2026-12-21_OFPT-DRFM-ISTA-MISSOUR-N06-2026_432572.md) | OFPPT - INSTITUT SPECIALISE DE TECHNOLOGIE APPLIQUEE MISSOUR | BOULEMANE |

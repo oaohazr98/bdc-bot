@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:05 | 61-2026 | [TRAVAUX DE BRANCHEMENT AU RESEAU D'ELECTRICITE DE 11 ETABLISSEMENT SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE TAR](2026-12-28_61-2026_437184.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 28/12/2026 12:00 | 16/2026 | [Travaux d’extension du réseau d’éclairage public au centre de la commune de RiaH Pièces exigées : -Déclaration sur l’hon](2026-12-28_16-2026_437298.md) | Commune rurale de RIAH | BERRECHID |
 | 29/12/2026 14:00 | 15/2026 | [Equipement du réservoir d’eau du Douar Rbabaa par des panneaux d’énergie solaires.](2026-12-29_15-2026_437017.md) | Commune LAGDADRA | ESSAOUIRA |
+| 30/12/2026 10:00 | 62/2026 | [ACHAT ET POSE DES EQUIPEMENTS POUR ADDUCTION EN EAU POTABLE AU DOUARS AIT OUGRAM ET AFAYANE](2026-12-30_62-2026_437527.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 
 ## Clôturés (69)
 

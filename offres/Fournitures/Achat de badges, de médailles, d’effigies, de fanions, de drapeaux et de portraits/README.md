@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 11:00 | FD01/2026 | [Achat de la fourniture divers 2026](2026-12-29_FD01-2026_437096.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 29/12/2026 12:00 | 107/FSR/2026 | [Distribution des prix pour la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_107-FSR-2026_437409.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
+| 30/12/2026 12:00 | 11/12/FNC/2026 | [Achat de drapeaux et des banderoles pour la FCHAM](2026-12-30_11-12-FNC-2026_437505.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 
 ## Clôturés (119)

@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
 | 29/12/2026 12:00 | 210/IS/2026 | [MISSION D'ASSISTANCE À L'ARRÊTÉ DES COMPTES COMPTABLES DE L’EXERCICE 2026.](2026-12-29_210-IS-2026_436778.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 29/12/2026 12:00 | 18/2026 | [Réalisation de la prestation du passage du FSEC au plan comptable des assurances (PCA)](2026-12-29_18-2026_437205.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
+| 29/12/2026 20:40 | 56/CUC/2026 | [Assistance technique pour inventorier le magasin de la CUC](2026-12-29_56-CUC-2026_437495.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
 
 ## Clôturés (69)

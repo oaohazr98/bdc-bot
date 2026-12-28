@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (93)
+## ⏳ En cours (96)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 08:00 | 018/2026 | [Imprimante laser couleur professionnelle](2026-12-28_018-2026_436862.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 28/12/2026 08:30 | 107/2026/CRRATNG | [Acquisition de mobilier de bureau pour le CRRA de Tanger](2026-12-28_107-2026-CRRATNG_436021.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 52/2026 | [Acquisition de mobilier de bureau. au profit de la chambre d’artisanat région guelmim oued-noun](2026-12-28_52-2026_436099.md) | CHAMBRE DE L'ARTISANAT DE LA REGION GUELMIM - OUED NOUN | GUELMIM |
 | 28/12/2026 09:00 | 39/2026 | [Achat de banquettes pour salles d’attente au profit de l’Hôpital Régional Moulay Youssef relevant du District Sanitaire ](2026-12-28_39-2026_436031.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
@@ -96,14 +95,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | 14/INV/2026 | ❌ [Acquisition de matériel de bureau pour la Direction provinciale de Tanger-Assilah](2026-12-29_14-INV-2026_437130.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA | MAROC, TANGER-ASSILAH |
 | 29/12/2026 16:00 | 93/2026 | [achat, Fourniture, livraison et montage de mobilier de bureau](2026-12-29_93-2026_437403.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 29/12/2026 16:20 | 68/BC/2026 | [ACHAT DE MATÉRIEL DE BUREAUX (IMPRIMANTES LASER) AU PROFIT DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA RELEVANT DE L](2026-12-29_68-BC-2026_437161.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
+| 29/12/2026 21:05 | 182/ESTS/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU](2026-12-29_182-ESTS-2026_437524.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 08:00 | 23/2026 | [Achat de mobilier de bureau (tables de réunion et fauteuils) au profit de l'École Supérieure de Technologie de Tétouan (](2026-12-30_23-2026_435018.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 30/12/2026 10:00 | 12/2026/INV/BM | [ACQUISITION DE MATERIEL DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-30_12-2026-INV-BM_437514.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | BENI MELLAL |
+| 30/12/2026 12:00 | 2026/DP/32 | [Acquisition de fauteuils de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-32_437541.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 30/12/2026 12:00 | 2026/DP/31 | [Fourniture fauteuils de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-31_437508.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 30/12/2026 12:00 | 2026/DP/30 | [Fourniture et montage du mobilier de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-30_435979.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 12:00 | 15/2026 | ❌ [Décision d'annulation de l’avis d’achat sur bon de commande N° 12/2026](2026-12-31_15-2026_426995.md) | Collectivité territoriale de HADDADA | KENITRA |
 
-## Clôturés (709)
+## Clôturés (710)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 08:00 | 018/2026 | [Imprimante laser couleur professionnelle](2026-12-28_018-2026_436862.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
 | 27/12/2026 16:45 | 46/2026 | [Fourniture et pose de boîtes à suggestions et à réclamations destinées au district sanitaire Ain chock](2026-12-27_46-2026_437134.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 27/12/2026 16:20 | 71-ESEFB-2026 | [Acquisition et pose de mobilier de bureau au profit de l’école supérieure de l’éducation et de la formation de Berrechid](2026-12-27_71-ESEFB-2026_437072.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 27/12/2026 14:00 | 57/2026/CRRAM | [Achat de matériel et de mobilier de bureau](2026-12-27_57-2026-CRRAM_436333.md) | INRA / Centre Régional de la Recherche Agronomique de Meknès | MEKNES |
@@ -203,4 +207,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:30 | 38/ENSAH/2026 | [Achat de mobilier de bureau au profit de l’École Nationale des Sciences Appliquées d’Al Hoceima.](2026-12-24_38-ENSAH-2026_434941.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
 | 24/12/2026 13:30 | 136/2026 | [Acquisition des armoires](2026-12-24_136-2026_434912.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 24/12/2026 13:30 | 135/2026 | [Acquisition d'un copieur-imprimante](2026-12-24_135-2026_434877.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 24/12/2026 13:00 | Consultation155-2026ENSAM | [Achat de matériel de bureau au profit de L'ENSAM de Meknès](2026-12-24_Consultation155-2026ENSAM_434692.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |

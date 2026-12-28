@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 08:00 | 01/FEGN/2026BI.. | [Achat de matériel informatique pour laboratoire de recherche](2026-12-28_01-FEGN-2026BI_436829.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
-| 28/12/2026 08:00 | 167/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Techniques obligatoire avant l'ouverture de l'avis d'achat mail : fina](2026-12-28_167-ESTS-2026_436935.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 28/12/2026 08:30 | 30/RABAT/2026 | [Acquisition de matériel de confection pour les centres relevant de la direction Régionale de l'Entraide Nationale de la ](2026-12-28_30-RABAT-2026_436202.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 28/12/2026 09:00 | 34/ENSAT/2026 | [Achat de matériel Informatique](2026-12-28_34-ENSAT-2026_436457.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES TANGER | TANGER-ASSILAH |
 | 28/12/2026 09:00 | 05-26-BI-MI | [Achat du matériel technico pédagogiques : Achat de matériels informatiques « vidéoprojecteurs » au profit du CQP SAFI re](2026-12-28_05-26-BI-MI_436228.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -162,7 +160,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:00 | 92/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE](2026-12-29_92-2026_437402.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 29/12/2026 16:30 | 176/ESTS/2026 | [MATERIEL INFORMATIQUE](2026-12-29_176-ESTS-2026_437501.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 17:30 | 30/DSHH/2026/GST-CS | [Achat, livraison , installation et mise en service de 77 téléviseurs avec supports muraux, destinés aux services hospita](2026-12-29_30-DSHH-2026-GST-CS_437385.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
+| 29/12/2026 22:00 | 15/2026/TDL/CHB | [Achat de matériel informatique](2026-12-29_15-2026-TDL-CHB_437528.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 10:00 | 06/2026 | [ACHAT D'IMPRIMANTE A BADGE POUR LE COMPTE DU CONSEIL SUPERIEUR DU POUVOIR JUDICIAIRE.](2026-12-30_06-2026_436827.md) | Conseil Supérieur du Pouvoir Judiciaire | MAROC, RABAT |
+| 30/12/2026 10:00 | 26/BC-E/2026 | [ACHAT D'UN ORDINATEUR PORTABLE AU PROFIT DE LA DIRECTION PROVINCIALE NOUACEUR AU TITRE DE L'ANNEE 2026](2026-12-30_26-BC-E-2026_437152.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE NOUASSER | NOUACEUR |
 | 30/12/2026 12:00 | 26/2026 | ❌ [achat de fourniture pour matériel informatique au profit du Conseil Provincial de Berkane -Province de Berkane-](2026-12-30_26-2026_416635.md) | Province de BERKANE | BERKANE |
 | 30/12/2026 12:00 | 06/BI/2026 | [Acquisition d'ordinateurs de bureau complets (unité centrale, écran, clavier, souris et licences) pour les services de l](2026-12-30_06-BI-2026_436898.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
 | 30/12/2026 12:00 | 10/2026/CARMS | [Acquisition, installation et mise en exploitation de matériel informatique](2026-12-30_10-2026-CARMS_437498.md) | CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI | MARRAKECH |
@@ -171,10 +171,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:00 | 90/2026/SAD/GSTTTA | [L’achat des tablettes tactiles professionnelles pour les besoins de l’Hôpital Universitaire Général Mohammed VI -Tanger.](2026-12-30_90-2026-SAD-GSTTTA_437512.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
-## Clôturés (1352)
+## Clôturés (1354)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 08:00 | 01/FEGN/2026BI.. | [Achat de matériel informatique pour laboratoire de recherche](2026-12-28_01-FEGN-2026BI_436829.md) | FACULTE D'ECONOMIE ET DE GESTION DE NADOR | NADOR |
+| 28/12/2026 08:00 | 167/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Techniques obligatoire avant l'ouverture de l'avis d'achat mail : fina](2026-12-28_167-ESTS-2026_436935.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 27/12/2026 18:00 | 142/2026/ENSAO | [Achat de matériel informatiques](2026-12-27_142-2026-ENSAO_437179.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 27/12/2026 18:00 | 80/2026 | [Achat de matériel informatique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-27_80-2026_437176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 27/12/2026 18:00 | 141/2026/ENSAO | [Achat de matériels techniques et scientifiques](2026-12-27_141-2026-ENSAO_437168.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
@@ -273,5 +275,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 14:00 | 36/FLSHT/2026 | [Achat de disques durs et d’ordinateurs portables.](2026-12-25_36-FLSHT-2026_435667.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE TETOUAN | MDIQ-FNIDEQ |
 | 25/12/2026 14:00 | 37/2026 | [ACHAT MATERIEL BUREAU POUR L'ADMINISTRATION DE LA COMMUNE TIQQI](2026-12-25_37-2026_435661.md) | Commune de TIQQI | AGADIR IDA OU TANANE |
 | 25/12/2026 14:00 | 79/FMPM/2026 | [Achat de Matériel informatique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-25_79-FMPM-2026_435656.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 25/12/2026 14:00 | 146/2026 | [Acquisition d'un disque dur](2026-12-25_146-2026_435636.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 25/12/2026 14:00 | 61/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’Agadir.](2026-12-25_61-12-FNC-2026_435010.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

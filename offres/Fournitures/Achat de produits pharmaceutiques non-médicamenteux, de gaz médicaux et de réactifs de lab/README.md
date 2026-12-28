@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | HMAS/13-2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-28_HMAS-13-2026_436866.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 28/12/2026 12:00 | 19/2026 | [ACHAT DE RTEACTIS POUR LA DIVISION HOSPITALIER RELEVANT DU DISTICT SANITAIRE DE SETTAT](2026-12-28_19-2026_435116.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 29/12/2026 12:00 | 81/2026/SAPP/GSTTTA | [achat des tubes de prélèvement sanguin EDTA pour les services hospitaliers](2026-12-29_81-2026-SAPP-GSTTTA_437207.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 30/12/2026 23:20 | 183/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES NON MEDICAMENTEUX](2026-12-30_183-ESTS-2026_437537.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
 ## Clôturés (96)
 

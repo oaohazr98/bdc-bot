@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 17:00 | 03/PG/2026 | [Achat de produits alimentaires pour usage humain au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_03-PG-2026_437256.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
+| 30/12/2026 10:00 | 23/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB](2026-12-30_23-2026_437529.md) | Province de EL HAJEB | EL-HAJEB |
 
 ## Clôturés (109)
 

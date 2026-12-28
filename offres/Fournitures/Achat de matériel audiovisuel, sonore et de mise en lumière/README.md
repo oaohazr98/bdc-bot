@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 16:05 | 174/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-29_174-ESTS-2026_437499.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 17:30 | 94/FMPM/2026 | [Achat de matériel audiovisuel au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_94-FMPM-2026_437386.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 20:30 | 180/ESTS/2026 | [MATERIEL AUDIO VISUEL](2026-12-29_180-ESTS-2026_437521.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 23:40 | 73/FSTBM/2026 | [Fourniture de matériel et accessoires de sonorisation des Amphis de la Faculté des Sciences et Techniques Beni Mellal](2026-12-29_73-FSTBM-2026_437539.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 10:00 | 35/FEGKS/2026 | [Achat de matériel audio-visuel pour la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-30_35-FEGKS-2026_437511.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 
 ## Clôturés (215)

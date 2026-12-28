@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (57)
+## ⏳ En cours (59)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 27/12/2026 23:00 | OFPPT/DRBKCFPSSFBSPRDFBS05/2026 | [Achat de la matière d’œuvre et petits outillage pour les filières de Peintre Vitrier au Centre de Formation Prison Agric](2026-12-27_OFPPT-DRBKCFPSSFBSPRDFBS05-2026_436236.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
 | 28/12/2026 09:00 | 27/2026 | [Achat de la matière d’œuvre et petit outillage « Plomberie Sanitaire » pour le complexe de formation professionnelle ind](2026-12-28_27-2026_436045.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL OUJDA | OUJDA-ANGAD |
 | 28/12/2026 09:00 | 10/2026 | [Achat de la matière d’œuvre et du petit outillage (GENIE THERMIQUE , CHAUFFAGE ET ENERGIE SOLAIRE )destinés à les établi](2026-12-28_10-2026_435662.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
 | 28/12/2026 09:00 | 09/2026 | [Achat de la matière d’œuvre et du petit outillage (OUTILLAGE SPECIALISE ET CONSOMMABLES POUR LA FILERE BOIS ) destinés à](2026-12-28_09-2026_435611.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE INDUSTRIEL ET BATIMENT MARRAKECH | MARRAKECH |
@@ -63,11 +62,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:30 | 32/FEGKS/2026 | [Achat de fournitures électriques au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna (Relance).](2026-12-29_32-FEGKS-2026_437424.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 29/12/2026 15:00 | 93/FMPM/2026 | [Achat d’articles de plomberie sanitaire au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_93-FMPM-2026_436820.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 15:00 | 09/2026 | [Achat de matière d’œuvre et de petit outillage manuel destinés aux travaux pratiques de mécanique et d’électricité autom](2026-12-29_09-2026_436804.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE HAY HASSANI - CASABLANCA | CASABLANCA |
+| 30/12/2026 10:00 | 16/2026/TDL/CHB | [Achat de fourniture diverse](2026-12-30_16-2026-TDL-CHB_437538.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 10:00 | 013/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages destinées à la formation Fabrication Mécanique pour les établissements ](2026-12-30_013-2026CFPBENMSIK_437502.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
+| 30/12/2026 10:00 | 012/2026CFPBENMSIK | [Achat de la matière d’œuvres et petit outillages électriques destinées à la formation Génie électrique pour les établiss](2026-12-30_012-2026CFPBENMSIK_437492.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BEN MSIK | MAROC, CASABLANCA |
 
-## Clôturés (524)
+## Clôturés (525)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 27/12/2026 23:00 | OFPPT/DRBKCFPSSFBSPRDFBS05/2026 | [Achat de la matière d’œuvre et petits outillage pour les filières de Peintre Vitrier au Centre de Formation Prison Agric](2026-12-27_OFPPT-DRBKCFPSSFBSPRDFBS05-2026_436236.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
 | 27/12/2026 20:00 | 30/2026 | [Achat de peinture](2026-12-27_30-2026_436145.md) | Collectivité territoriale de ARBAA RASMOUKA | TIZNIT |
 | 27/12/2026 12:30 | 162/2026 | [Acquisition des fournitures de menuiserie](2026-12-27_162-2026_436830.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 27/12/2026 12:30 | 161/2026 | [Acquisition des fournitures électriques](2026-12-27_161-2026_436802.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -167,4 +170,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 98/PL/2026 | [Achat de fournitures de plomberie et d’articles sanitaires au profit de la Faculté des Sciences Juridiques, Économiques ](2026-12-23_98-PL-2026_432603.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 23/12/2026 12:00 | 97/FE/2026 | [Achat de fournitures électriques et de luminaires au profit de la Faculté des Sciences Juridiques, Économiques et Social](2026-12-23_97-FE-2026_432461.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
 | 23/12/2026 12:00 | 67/BA/2026 | [Achat de petit matériel](2026-12-23_67-BA-2026_433982.md) | Collectivité Territoriale de BNI AROUSS | LARACHE |
-| 23/12/2026 12:00 | 65/2026 | [branchement BT (cpt 2F) d un foyer au Douar AIT OULKHIAT et un foyer au Douar SIDI MAKHFI pour la Commune AIT ISHAQ](2026-12-23_65-2026_433976.md) | Commune rurale de AIT ISHAQ | KHENIFRA |
