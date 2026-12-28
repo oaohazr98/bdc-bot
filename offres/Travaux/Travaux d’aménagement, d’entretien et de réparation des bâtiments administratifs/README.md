@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (65)
+## ⏳ En cours (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -66,9 +66,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:10 | 23/ORH/2026/SM/BEI | [TRAVAUX DE COUVERTURE DE LA TERRASSE DE BUVETTE DE L’ORMVAH.](2026-12-30_23-ORH-2026-SM-BEI_437692.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ | MARRAKECH |
 | 30/12/2026 16:25 | 27/2026 | [Entretien et réparation immeuble de l’établissement CRCF du CFP Khouribga](2026-12-30_27-2026_438004.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 30/12/2026 16:30 | 13/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-30_13-2026_437959.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
+| 30/12/2026 16:35 | 60/BC/2026 | [TRAVAUX DE RÉFECTION DE LA TOITURE D’UN BÂTIMENT DE LA DIRECTION, SUR UNE SUPERFICIE DE 315 M², ET DE RÉFECTION DE L’INS](2026-12-30_60-BC-2026_438020.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
+| 30/12/2026 16:50 | 190/ESTS/2026 | [TRAVAUX D'AMENAGEMENT D'ENTRETIEN ET DE REPARATION DE LA BUVETTE DE L'ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI](2026-12-30_190-ESTS-2026_438025.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 17:00 | 266/2026 | [TRAVAUX D'ENTRETIEN DES L'ANCIEN MORGUE DE FONCTION - PROVINCE DE CHEFCHAOUEN](2026-12-30_266-2026_438019.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 30/12/2026 17:00 | 63/2026/EACCE | [Travaux de rénovation au niveau du bâtiment administratif de l’EACCE à Marrakech](2026-12-30_63-2026-EACCE_438006.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MARRAKECH |
 | 31/12/2026 09:00 | 22/2026/SAP/IMM | [Travaux de réfection des parties effondrées du marbre de deux façades du bâtiment abritant les services du 3ème Arrondis](2026-12-31_22-2026-SAP-IMM_437681.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
+| 31/12/2026 09:00 | 23/2026/SAP/IMM | [Travaux de réfection des parties effondrées du marbre de deux façades du bâtiment abritant les services du 3ème Arrondis](2026-12-31_23-2026-SAP-IMM_437860.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 31/12/2026 11:00 | 16/POS/2026 | [Travaux d’entretien de dépôt de l’agence du sud à la Commune Ben Khlil, Province de Tan-Tan.](2026-12-31_16-POS-2026_437991.md) | AGENCE POUR LA PROMOTION ET LE DEVELOPPEMENT ECONOMIQUE ET SOCIALE DES PROVINCES DU SUD DU ROYAUME | TAN-TAN |
 | 31/12/2026 11:00 | 05RGON/2026 | [Travaux d'agencement, Aménagement et Installation pour l'ANAPEC- Agence Régionale Guelmim Oued Noun..  Description du l](2026-12-31_05RGON-2026_437937.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | GUELMIM |
+| 31/12/2026 11:10 | 24/2026/SAP/IMM | [Objet : La confection et l’installation des panneaux signalétiques intérieurs et extérieurs premier choix au niveau du b](2026-12-31_24-2026-SAP-IMM_437896.md) | PREFECTURE DE POLICE DE LAAYOUNE | TARFAYA |
 | 04/01/2027 12:00 | 24/2026 | [Travaux d’aménagement de deux toilettes à l’intérieur de du bâtiment de la maison communale, transformation d’un local a](2027-01-04_24-2026_431249.md) | Commune AIT KAMRA | AL HOCEIMA |
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 

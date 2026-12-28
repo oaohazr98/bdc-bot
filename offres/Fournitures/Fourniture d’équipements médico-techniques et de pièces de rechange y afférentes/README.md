@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 14:30 | 91/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-30_91-2026-EDST_437755.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 30/12/2026 15:45 | HLAT/24/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX (TONO PACHYMETRE)](2026-12-30_HLAT-24-2026_437905.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 15:50 | HLAT/23/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX](2026-12-30_HLAT-23-2026_437921.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 17:00 | 53-2026 | [Acquisition d’un résecteur monopolaire complet pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_53-2026_438040.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:15 | 55-2026 | [Acquisition de plaques neutres réutilisables pour bistouri électrique pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_55-2026_438066.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:15 | 54-2026 | [Acquisition d’un jeu de sondes pour lithotriptie pneumatique](2026-12-30_54-2026_438062.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:25 | 57-2026 | [Acquisition ECG 12 Pistes sur chariote pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_57-2026_438077.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:25 | 56-2026 | [Acquisition Doppler fœtal de poche pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_56-2026_438071.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:30 | 58-2026 | [Acquisition moniteur fœtal (cardiotocographe) avec monitorage maternel pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_58-2026_438081.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:35 | 59-2026 | [Acquisition Moniteur de surveillance multiparamétrique compact (12 pouces minimum) pour le district sanitaire Hôpital La](2026-12-30_59-2026_438086.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 
 ## Clôturés (107)

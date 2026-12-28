@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | 25/HB/2026/FSTBM | [Achat de Matériel de Laboratoire, pour le Laboratoire de recherche LGB de la Faculté des Sciences et Techniques Béni Mel](2026-12-30_25-HB-2026-FSTBM_437555.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 14:30 | 33/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-30_33-12-fnc-2026_437781.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 15:00 | 248/2026 | [Acquisition d'un ensemble complet d'analyse électrochimique](2026-12-30_248-2026_437567.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 17:00 | 93/2026/TDL | [Achat de matériel scientifique.](2026-12-30_93-2026-TDL_437966.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 17:20 | 12/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT](2026-12-30_12-12-FNC-2026_438075.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 
 ## Clôturés (114)
 

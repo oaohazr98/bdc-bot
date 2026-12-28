@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -21,6 +21,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 17/2026/TDL/CHB | [Achat de prestation d’hébergement (projet FAO-INRA)](2026-12-30_17-2026-TDL-CHB_437879.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 16:30 | 39/2026 | [Frais d’hébergement, restauration (à Cameroun).](2026-12-30_39-2026_438003.md) | Collectivité territoriale de ARBAOUA | MAROC, KENITRA |
 | 30/12/2026 16:30 | 035/FLLAS/2026 | [Prestation de restauration au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-30_035-FLLAS-2026_437967.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 30/12/2026 16:30 | 17/CPMAC/2026 | [: Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occas](2026-12-30_17-CPMAC-2026_438016.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 30/12/2026 16:50 | 18/CPMAC/2026 | [Prestation de réception et de restauration au profit des membres, du personnel et des invités pour le compte de la Chamb](2026-12-30_18-CPMAC-2026_438043.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 30/12/2026 17:42 | 116/2026/ESTg/GSTTTA | [Frais de restauration et de réception au profit du district sanitaire de Tanger](2026-12-30_116-2026-ESTg-GSTTTA_438088.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 31/12/2026 10:30 | 87/2026/INRH/SIEGE/CASABLANCA | [Prestation d’hébergement en demi-pension (DP) au sein d’un hôtel 4 Etoiles . Du 26/01/2027 au 31/01/2027](2026-12-31_87-2026-INRH-SIEGE-CASABLANCA_437899.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 
 ## Clôturés (551)

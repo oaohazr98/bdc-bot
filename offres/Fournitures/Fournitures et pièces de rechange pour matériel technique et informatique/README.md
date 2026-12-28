@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:15 | HLAT/22/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-22-2026_437875.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 15:30 | 62/12/FNC/2026 | [Achat de fournitures informatique.](2026-12-30_62-12-FNC-2026_437854.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 16:00 | 65/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-30_65-2026_437913.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 30/12/2026 16:35 | 13/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_13-2026_438014.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
+| 30/12/2026 16:50 | 94/2026/EDST | [Achat d’outillage électricité destinés au service ingénierie et maintenance du district sanitaire de Tétouan.](2026-12-30_94-2026-EDST_437998.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 30/12/2026 17:00 | 94/2026/TDL | [Achat de fournitures informatique.](2026-12-30_94-2026-TDL_438022.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 17:00 | 255/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-30_255-2026_438008.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 17:00 | 80/12/FNC2026 | [Achat de fourniture informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_80-12-FNC2026_437898.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:30 | 115/2026/ESTg/GSTTTA | [achat de fongibles informatiques pour district sanitaire de Tanger](2026-12-30_115-2026-ESTg-GSTTTA_438069.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 17:45 | 116/12/FNC/2026 | [Achat de Fournitures informatiques](2026-12-30_116-12-FNC-2026_438095.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 
 ## Clôturés (389)
 

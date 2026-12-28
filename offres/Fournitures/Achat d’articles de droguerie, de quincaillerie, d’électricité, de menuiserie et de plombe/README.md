@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (35)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -36,6 +36,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:10 | 167/2026 | [Acquisition de fournitures de plomberie](2026-12-30_167-2026_437940.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 30/12/2026 16:10 | 188/ESTS/2026 | [Achat d'article de droguerie et d'électricité.](2026-12-30_188-ESTS-2026_437782.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 16:15 | 55/2026 | [fourniture des équipements d’éclairage de la salle de réunion de l’École Supérieure Roi Fahd de Traduction – Tanger.](2026-12-30_55-2026_437985.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
+| 30/12/2026 17:00 | 29/FLSHM/2026 | [Achat de fournitures de menuiserie au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_29-FLSHM-2026_438048.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 17:00 | 87/12/FNC2026 | [Achat de fourniture d’électricité pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_87-12-FNC2026_437970.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:10 | 64/2026/EACCE | [Fourniture et livraison de socles porte-drapeaux et de chevalets en bois](2026-12-30_64-2026-EACCE_438056.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 30/12/2026 17:40 | 114/2026/ESTg/GSTTTA | [Achat d’articles et accessoires de plomberie pour district sanitaire de Tanger](2026-12-30_114-2026-ESTg-GSTTTA_438085.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 18:00 | 31/2026/CRRAK | [Achat de fournitures diverses](2026-12-30_31-2026-CRRAK_438027.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 
 ## Clôturés (571)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (102)
+## ⏳ En cours (122)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -101,12 +101,32 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:30 | 252/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-30_252-2026_437969.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 16:30 | 38/2026 | [Achat de petit matériel pour le bureau communal d'hygiène d'Ifrane.](2026-12-30_38-2026_437962.md) | Commune urbaine de IFRANE | IFRANE |
 | 30/12/2026 16:30 | 62-2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT A LA DIRECTION PROVINCIALE DE L'AREFSM A ](2026-12-30_62-2026_437947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
+| 30/12/2026 16:55 | BC51/DR-FES/2026 | [Achat de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la Région Fès Meknès (2ème](2026-12-30_BC51-DR-FES-2026_438049.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 17:00 | 26/FLSHM/2026 | [Achat de matériel informatique au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_26-FLSHM-2026_438009.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 30/12/2026 17:00 | 19/2026 | [Acquisition de quatre (04) Compteuses de billets au profit de la Commune de Tanger](2026-12-30_19-2026_436809.md) | Commune urbaine de TANGER | TANGER-ASSILAH |
+| 30/12/2026 17:00 | 038/FLLAS/2026 | [Achat de matériel informatique pour le laboratoire Langue, Communication, Société et Ingénierie de la Formation de la Fa](2026-12-30_038-FLLAS-2026_438053.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 30/12/2026 17:00 | 15/12/FNC/2026 | [Achat de matériels informatiques au profit de l’ENSIASD Taroudant](2026-12-30_15-12-FNC-2026_438051.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 30/12/2026 17:00 | 113/12/FNC/2026 | [Achat de Petit Outillage](2026-12-30_113-12-FNC-2026_437938.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 17:00 | 28/12/HB/2026 | [Achat de Matériel scientifique](2026-12-30_28-12-HB-2026_437908.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 17:00 | 79/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_79-12-FNC-2026_437893.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:00 | 78/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-30_78-12-FNC-2026_437884.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:00 | 77/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_77-12-FNC-2026_437874.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:15 | 191/ESTS/2026 | [ACHAT TABLETTE HAUTE PERFORMANCE M5 – 11 POUCES – 256 GO AVEC CLAVIER AZERTY FICHE TECHNIQUE OBLIGATOIRE AVANT DATE D'OU](2026-12-30_191-ESTS-2026_438061.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 17:30 | 29/12/HB/2026 | [Acquisition d'un smartphone Galaxy S26 au profit du coordinateur de la filière Génie civil Assainissement -formation con](2026-12-30_29-12-HB-2026_438076.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 17:30 | 23/FNC/2026 | [Achat du matériels techniques pour le département de Chimie Physique](2026-12-30_23-FNC-2026_438059.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 30/12/2026 17:30 | 3/2/INV/2026 | [Achat de matériel scientifique pour le laboratoire LAMISNE](2026-12-30_3-2-INV-2026_438055.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 30/12/2026 17:30 | 42/2026 | [Achat de PC portable et d’écran PC pour le compte de la CARSM](2026-12-30_42-2026_438050.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE SOUSS MASSA | MAROC, AGADIR IDA OU TANANE |
+| 30/12/2026 17:35 | BC54/FACS-FES/2026 | [Achat et installation du matériel et accessoires pour la salle multi sensorielle (salle bleu) au centre pour la prise en](2026-12-30_BC54-FACS-FES-2026_438082.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
+| 30/12/2026 17:45 | 13/12/FNC/2026 | [Achat des détecteurs des téléphones au profit de l’ESEFJ](2026-12-30_13-12-FNC-2026_438093.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 30/12/2026 18:30 | 319/2026 | [Acquisition d’une clé de signature électronique au profit de l’Agence Marocaine du Médicament et des Produits de Santé](2026-12-30_319-2026_438101.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
+| 30/12/2026 18:30 | BCH/01/2026 | [Achat de matériel informatique au profit du groupement des collectivités territoriales HIFD ASSIHA Toudgha - Province de](2026-12-30_BCH-01-2026_438074.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HIFD ASSIHA TOUDGHA | TINGHIR |
 | 31/12/2026 09:00 | 177/2026/FSO | [Achat d’un abonnement annuel à une plateforme de formation en ligne certifiante (Coursera Plus) au profit de la Faculté ](2026-12-31_177-2026-FSO_437644.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 09:00 | 180/2026/FSO | [Achat de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-31_180-2026-FSO_437978.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 09:00 | 179/2026/FSO | [Achat de matériel de bureau pour la Faculté des Sciences d’Oujda](2026-12-31_179-2026-FSO_437943.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 31/12/2026 11:00 | 31/BI/2026/STT | [Achat de Broyeur-mixeur à couteaux au profit du Centre Régional de la Recherche Agronomique de Settat.](2026-12-31_31-BI-2026-STT_438068.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 | 31/12/2026 12:00 | 11/2026/HKH-GST-RSK | [Achat d'une sonde endovaginale ( gynecologie et obstétrique ) et imprimante thermique pour échodoppler](2026-12-31_11-2026-HKH-GST-RSK_437817.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 16/CRISCS/2026 | [Achat et installation des onduleurs pour le Centre Régional d'Investissement de la Région de Casablanca Settat.](2026-12-31_16-CRISCS-2026_438057.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
+| 31/12/2026 12:00 | 16/CRICS/26 | ❌ [Achat et installation des onduleurs pour le Centre Régional d'Investissement de la Région de Casablanca Settat](2026-12-31_16-CRICS-26_437918.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
 ## Clôturés (1475)

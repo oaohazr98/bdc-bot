@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 129/FSSM/2026 | [Achat de matières premières pour le Département de Biologie de la Faculté des Sciences Semlalia – Marrakech.](2026-12-30_129-FSSM-2026_437536.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 30/12/2026 16:00 | 128/FSSM/2026 | [Achat de matières premières pour le Laboratoire d’Agrobiotechnologie et de Bioingénierie de la Faculté des Sciences Seml](2026-12-30_128-FSSM-2026_437532.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 30/12/2026 16:00 | 84/2026/INRA | [Achat de produits phytosanitaires](2026-12-30_84-2026-INRA_405196.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
+| 30/12/2026 18:00 | 26/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-30_26-2026_438096.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
 
 ## Clôturés (138)
 

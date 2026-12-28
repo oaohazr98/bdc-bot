@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 12:00 | 34/ENCGM/2026 | [Location d'un véhicule de type autocar, climatisé, en bon état, avec chauffeur professionnel, pour une durée d'une journ](2026-12-29_34-ENCGM-2026_437457.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MOHAMMADIA, MARRAKECH |
+| 30/12/2026 17:30 | 19/2026 | [Location d’une voiture y compris la réalisation des prestations connexes](2026-12-30_19-2026_438072.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 
 ## Clôturés (37)
 

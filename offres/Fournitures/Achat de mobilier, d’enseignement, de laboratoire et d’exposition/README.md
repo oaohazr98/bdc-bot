@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -16,6 +16,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 14:00 | 46/DTZ/INV/2026 | [Achat de mobilier de bureau destiné à la Scolarisation de rattrapage et amélioration de l'efficacité de l'éducation non ](2026-12-30_46-DTZ-INV-2026_437793.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 30/12/2026 14:00 | 41/DTZ/INV/2026 | [Achat de mobilier d'enseignement destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_41-DTZ-INV-2026_437722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 30/12/2026 16:00 | 15/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-30_15-12-FNC-2026_437882.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 30/12/2026 16:30 | 39/FNC/2026 | [Achat de matériel scientifique](2026-12-30_39-FNC-2026_438010.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 30/12/2026 17:40 | 56/2026 | [Poste marguerite avec séparation et support unité centrale et Bureau professeur](2026-12-30_56-2026_438028.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
+| 31/12/2026 10:00 | 21/2026 | [Aquisition de pupitres au profit des établissements scolaires relevant de la direction provinciale de l’AREFTTH a Tétoua](2026-12-31_21-2026_438067.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 
 ## Clôturés (55)

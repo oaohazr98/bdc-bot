@@ -2,9 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 18:35 | 78/26 | [Travaux d'aménagement des salles de cour](2026-12-30_78-26_438094.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (3)
 

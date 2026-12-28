@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:30 | 49/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-30_49-2026_437577.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
+| 30/12/2026 16:45 | 166/2026 | [Entretien du véhicule de service N° Immatriculation : (M 147750) RENAULT KANGOO.](2026-12-30_166-2026_438037.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
 
 ## Clôturés (35)
 

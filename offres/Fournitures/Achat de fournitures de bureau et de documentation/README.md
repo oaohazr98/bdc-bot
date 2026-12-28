@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (43)
+## ⏳ En cours (50)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 18:30 | 072/2026 | [Achat de valisettes pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-28_072-2026_437399.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 09:00 | 22/2026 | [Achat de Fourniture de Bureau](2026-12-29_22-2026_437291.md) | Commune rurale de IGHREM N'OUGDAL | OUARZAZATE |
 | 29/12/2026 09:30 | 112/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-29_112-12-FNC-2026_437382.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 29/12/2026 10:00 | 38/2026 | [Fournitures de bureau, Produits d'impressions](2026-12-29_38-2026_436852.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
@@ -46,14 +45,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:28 | 94/2026 | [achat de Fournitures de bureau](2026-12-30_94-2026_437958.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 30/12/2026 16:30 | JF-AA-22/2026 | [Acquisitions des ouvrages et revues.](2026-12-30_JF-AA-22-2026_436841.md) | COUR DES COMPTES | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 30/12/2026 16:30 | JF-AA-21/2026 | [Acquisitions des ouvrages et revues.](2026-12-30_JF-AA-21-2026_436769.md) | COUR DES COMPTES | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 30/12/2026 16:40 | 18/2026 | [Achat de fournitures de bureau destinées au district sanitaire Ain Sebaa Hay Mohammadi.](2026-12-30_18-2026_438012.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 30/12/2026 17:00 | 64/2026/81700 | [achat fournitures du bureau pour la polyclinique CNSS SETTAT.](2026-12-30_64-2026-81700_437963.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 30/12/2026 17:00 | 41/FLAM/2026 | [Achat de fournitures de bureau au profit de la Faculté de Langue Arabe Marrakech](2026-12-30_41-FLAM-2026_438052.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
+| 30/12/2026 17:00 | 037/FLLAS/2026 | [Achat de fourniture de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-30_037-FLLAS-2026_438042.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 30/12/2026 17:00 | 036/FLLAS/2026 | [Achat de fournitures de bureau, produits d'impression, papeterie et imprimés au profit de la Faculté des Langues, Lettre](2026-12-30_036-FLLAS-2026_438026.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 30/12/2026 17:00 | 86/12/FNC2026 | [Achat de fourniture de bureau pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_86-12-FNC2026_437957.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 18:30 | BCH/02/2026 | [Achat de fourniture de bureau au profit du groupement des collectivités territoriales HIFD ASSIHA Toudgha - Province de ](2026-12-30_BCH-02-2026_438097.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HIFD ASSIHA TOUDGHA | TINGHIR |
+| 31/12/2026 09:00 | 182/2026/FSO | [Achat de fourniture de bureau pour la Faculté des Sciences d’Oujda](2026-12-31_182-2026-FSO_438046.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 10:00 | 48/2026/CBD | [Achat de fournitures de bureau et de documentation](2026-12-31_48-2026-CBD_437579.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
+| 31/12/2026 10:00 | 122/2026 | [Achat des ouvrages pour la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaires (régi](2026-12-31_122-2026_438073.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
 
-## Clôturés (694)
+## Clôturés (695)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 18:30 | 072/2026 | [Achat de valisettes pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-28_072-2026_437399.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 28/12/2026 17:00 | 22/2026 | [ACHAT DES RAMES DE PAPIER A4](2026-12-28_22-2026_437316.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 16:30 | 031/FLLAS/2026 | [Achat de fourniture de bureau au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-28_031-FLLAS-2026_437373.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
 | 28/12/2026 16:20 | BC78/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-28_BC78-2026-81300_437109.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
@@ -153,4 +161,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 13:00 | 23/2026 | [Achat de fourniture de bureau pour le compte de la Commune d’Ain Orma](2026-12-25_23-2026_435372.md) | COMMUNE AIN ORMA | MAROC, MEKNES |
 | 25/12/2026 13:00 | 95/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-25_95-FLSHM-MOH-2026_435545.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 25/12/2026 13:00 | 108/FSTM/2026 | [Achat de fournitures de bureau (Enveloppes) au profit de la Faculté des Sciences et Techniques de Marrakech](2026-12-25_108-FSTM-2026_435322.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 25/12/2026 12:45 | 41/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA COMMUNE DE FNIDEQ](2026-12-25_41-2026_435569.md) | Commune urbaine de FNIDEQ | MDIQ-FNIDEQ |

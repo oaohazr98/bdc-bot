@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 14:00 | 28/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-30_28-2026_437763.md) | Commune BOURROUS | REHAMNA |
 | 30/12/2026 14:30 | 55/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-30_55-2026-BC-ORTAF_437582.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 | 30/12/2026 15:00 | 29/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_29-2026_437841.md) | Commune BOURROUS | REHAMNA |
+| 30/12/2026 18:00 | 49/2026 | [Travaux d'approfondissement manuel d'un puit existant (creusement supplémentaire avec cuvelage, captage et accessoires) ](2026-12-30_49-2026_438091.md) | Commune rurale de S. ABDELLAH OU SAID | TAROUDANNT |
+| 31/12/2026 10:00 | 72/2026 | [Fourniture et pose d’abris à structure métallique légère pour le stationnement des véhicules du personnel de la Directio](2026-12-31_72-2026_437988.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 
 ## Clôturés (233)

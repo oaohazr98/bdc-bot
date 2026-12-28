@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 61/2026 | [Fourniture et entretien des Plantes au Profit de l’Agence Urbaine d’El Jadida- Sidi Bennour.](2026-12-30_61-2026_437785.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:00 | 171/2026/IAV | [Achat de plants et de semence dans le cadre du projet MCRDV 2025](2026-12-30_171-2026-IAV_437702.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 30/12/2026 16:05 | 172/2026/IAV | [Achat d’intrants agricoles dans le cadre du projet MCRDV](2026-12-30_172-2026-IAV_437951.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 30/12/2026 18:00 | 63/2026/CRRAE | ❌ [Décision d'annulation de BC N°82688-2026](2026-12-30_63-2026-CRRAE_436850.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 31/12/2026 11:00 | 30/BI/2026/STT | [Achat d’engrais au profit du Centre Régional de la Recherche Agronomique de Settat](2026-12-31_30-BI-2026-STT_437968.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 
 ## Clôturés (69)
 

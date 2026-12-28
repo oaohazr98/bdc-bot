@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 15:00 | C106-2026 | [FOURNITURE ET INSTALLATION D’UNE PORTE COUPE-FEU](2026-12-29_C106-2026_434754.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
+| 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
 
 ## Clôturés (189)
 

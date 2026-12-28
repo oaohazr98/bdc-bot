@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 13:30 | 20/2026 | [Achat des produits d’hygiène, de désinfection et de dénaturation pour le compte de la Direction Régionale de l’ONSSA de ](2026-12-30_20-2026_437749.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 30/12/2026 16:15 | 69/2026 | [Achat de produis d’hygiène et de désinfection pour les services administratifs relevant de la direction provinciale de L](2026-12-30_69-2026_437960.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
+| 30/12/2026 17:00 | 40/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-30_40-FNC-2026_438041.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 31/12/2026 10:00 | 21/2026 | [ACHAT DE PRODUIT DE NETTOYAGE AU COMPTE DE LA C.T DRARGA.](2026-12-31_21-2026_425740.md) | Commune de DRARGUA | MAROC, AGADIR IDA OU TANANE |
 
 ## Clôturés (276)

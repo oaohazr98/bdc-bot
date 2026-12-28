@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (21)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,7 +26,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:00 | 64/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_64-2026_437726.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
 | 30/12/2026 15:00 | 63/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_63-2026_437723.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
 | 30/12/2026 16:25 | 04-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-30_04-26-BI-PRD_438002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
+| 30/12/2026 16:45 | 168/2026 | [Acquisition de matériel d'enseignement](2026-12-30_168-2026_438032.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 30/12/2026 17:00 | 140/FSJESO/2026 | [Acquisition de matériel d’enseignement au profit de la FSJESO](2026-12-30_140-FSJESO-2026_437964.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
+| 30/12/2026 17:00 | 89/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_89-12-FNC2026_437993.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:00 | 88/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_88-12-FNC2026_437987.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:35 | 77/26 | [achat de matériels scientifiques](2026-12-30_77-26_438078.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 30/12/2026 18:15 | 147/2026/ENSAO | [Conception, fourniture, installation et mise en service d'un prototype de panneaux solaires photovoltaïques destiné à se](2026-12-30_147-2026-ENSAO_438109.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 31/12/2026 17:30 | 19/2026 | ❌ [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_19-2026_438065.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 31/12/2026 18:00 | 20/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_20-2026_438102.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 
 ## Clôturés (178)
 

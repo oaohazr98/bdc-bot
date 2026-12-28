@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,6 +26,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:30 | 63/12/FNC/2026 | [Achat de petit outillage](2026-12-30_63-12-FNC-2026_437868.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 16:00 | 251/2026 | [ACHAT D'OUTILLAGE ET MATERIEL D'ATELIER](2026-12-30_251-2026_437886.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 16:30 | 254/2026 | [ACHAT DE PETIT OUTILLAGE](2026-12-30_254-2026_437997.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 16:45 | 203FCT-FSAC/2026 | [Achat de petit outillage pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_203FCT-FSAC-2026_438033.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 17:00 | 22/FNC/2026 | [Achat de petit outillages Chimie Physique](2026-12-30_22-FNC-2026_438031.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 30/12/2026 17:00 | 114/12/FNC/2026 | [Achat de Petit Outillage](2026-12-30_114-12-FNC-2026_437946.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 18:30 | 53/12/PUCD/2026 | [Achat de petit outillage au profit du Laboratoire de Fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadida](2026-12-30_53-12-PUCD-2026_438098.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 31/12/2026 10:00 | AV-61-ESTS-2026 | [Achat de kits et composants électroniques pour laboratoire](2026-12-31_AV-61-ESTS-2026_437595.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 10:00 | AV-62-ESTS-2026 | [Achat de fournitures et produits de laboratoire](2026-12-31_AV-62-ESTS-2026_437604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 11:00 | 86/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-31_86-2026-INRH-SIEGE-CASABLANCA_437648.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |

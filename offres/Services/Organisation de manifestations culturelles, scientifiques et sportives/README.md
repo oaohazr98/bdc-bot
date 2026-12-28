@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 237/2026 | [Organisation de manifestation culturelle et sportive au profit des clubs étudiants de l'ENSA Safi](2026-12-29_237-2026_437460.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 12:00 | 45/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-30_45-2026_437570.md) | COMMUNE MAJJATE | MEKNES |
 | 30/12/2026 12:30 | 07RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-30_07RFM-2026_437607.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
+| 31/12/2026 09:00 | 181/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-31_181-2026-FSO_438011.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 
 ## Clôturés (69)
 

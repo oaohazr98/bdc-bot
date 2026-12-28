@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 13:00 | 41/2026 | [Achat de médicaments relevant du District Sanitaire Casa-Anfa.](2026-12-30_41-2026_437629.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
 | 30/12/2026 15:00 | BCN54-2026 | [Achat des médicaments pour les soins des détenus malades dans la Prison Locale de khenifra.](2026-12-30_BCN54-2026_437836.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |
 | 30/12/2026 16:25 | 85/2026 | [Achat des médicaments pour les soins des détenus de la prison locale de Bouarfa](2026-12-30_85-2026_437925.md) | DIRECTEUR DE LA PRISON LOCALE A BOUAARFA | FIGUIG |
+| 30/12/2026 18:00 | 57/2026 | [achat des médicaments pour les détenus de la prison locale Essaouira 2](2026-12-30_57-2026_438100.md) | DIRECTEUR DE LA PRISON D'ESSAOUIRA | MAROC, ESSAOUIRA |
+| 30/12/2026 18:30 | 45/2026 | [ACHAT DES MÉDICAMENTS AU PROFIT DES DÉTENUS MALADES DE DE LA PRISON LOCALE DE BENGUERIR](2026-12-30_45-2026_438060.md) | DIRECTEUR DE LA PRISON LOCALE DE BEN GUERIR | REHAMNA |
 
 ## Clôturés (111)
 

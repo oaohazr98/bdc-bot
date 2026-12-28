@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | DP_042/DAL-DACH/2026 | [Fourniture d’un écran interactif.](2026-12-30_DP_042-DAL-DACH-2026_435472.md) | OFFICE NATIONAL DES AEROPORTS | NOUACEUR |
+| 31/12/2026 09:00 | 041/ACHAT/ONDA/DKH/2026 | [Fourniture de matériel informatique et d’accessoires bureautiques à l’aéroport de Dakhla](2026-12-31_041-ACHAT-ONDA-DKH-2026_437871.md) | ONDA - AEROPORT DAKHLA | MAROC, DAKHLA |
 
 ## Clôturés (4)
 

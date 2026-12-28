@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -35,6 +35,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 63/2026 | [Diagnostic, réparation, protection électrique et remise en service du panneau d’affichage électronique à LED de l’Agence](2026-12-30_63-2026_437798.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:15 | 136/2026 | [Entretien, Réparation et maintenance du standard téléphonique pour la polyclinique CNSS Tanger](2026-12-30_136-2026_437945.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 16:20 | 187/ESTS/2026 | [Entretien et Réparation de mobilier.](2026-12-30_187-ESTS-2026_437715.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 17:00 | 85/12/FNC/2026 | [TRAVAUX D’ENTRETIEN ET DE REPARATION DE MOBILIER DE BUREAU pour le compte de la Faculté des Lettres et des Sciences Huma](2026-12-30_85-12-FNC-2026_437953.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:00 | 81/12/FNC2026 | [entretien et réparation du matériel informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Aga](2026-12-30_81-12-FNC2026_437912.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 11:00 | 25/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima.](2026-12-31_25-2026-CFPALHOCEIMA_438038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
 | 31/12/2026 12:00 | 05/2026/GST-CS/DSM | [ENTRETIEN, REPARATION ET MISE EN MARCHE D’UN AUTOCLAVE HORIZONTAL DU CHP DE MEDIOUNA RELEVANT DU DISTRICT SANITAIRE MEDI](2026-12-31_05-2026-GST-CS-DSM_437869.md) | DISTRICT SANITAIRE MEDIOUNA | MEDIOUNA |
 | 31/12/2026 12:00 | 15/2026/HKH-GST-RSK | [Réparation et mise en état du numériseur](2026-12-31_15-2026-HKH-GST-RSK_437842.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 14/2026/HKH-GST-RSK | [Réparation et remise en état d'un autoclave horizontal](2026-12-31_14-2026-HKH-GST-RSK_437834.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
@@ -43,6 +46,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 12:00 | 10/2026/HKH-GST-RSK | [Réparation et remise en état du numériseur](2026-12-31_10-2026-HKH-GST-RSK_437771.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 09/2026 | [Réparation et remise en état de marche l'amplificateur de brillance](2026-12-31_09-2026_437757.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 08/2026 | [Demande de maintenance et de remise en état de marche de 3 climatiseurs gainables à l’hôpital de référence de KHemisset](2026-12-31_08-2026_437751.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 16:00 | 07/2026/SMG | [Entretien et réparation des photocopieurs et scanners de l’Office Régional de Mise en Valeur Agricole du Loukkos.](2026-12-31_07-2026-SMG_438036.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 
 ## Clôturés (273)
 

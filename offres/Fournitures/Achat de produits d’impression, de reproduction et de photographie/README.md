@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 14:30 | 17/2026 | [PUBLICITÉ DES ACTIVITÉS DE L'ARRONDISSEMENT AL FIDA](2026-12-30_17-2026_437758.md) | Arrondissement de AL-FIDA | CASABLANCA |
 | 30/12/2026 16:20 | consultation55/2026 | [Achat de toners originaux et certifiés pour la Présidence de l'Université Moulay Ismail.](2026-12-30_consultation55-2026_427006.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 30/12/2026 16:30 | 93/ONSSA/DRFM/2026 | [Achat de produits d'impression pour le compte de la Direction Régional de l’ONSSA Fès – Meknès](2026-12-30_93-ONSSA-DRFM-2026_437990.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 30/12/2026 16:30 | 02-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d’œuvre (Impression) destinée à la formation des stagiaires de la Cité des Métiers et des Compétence](2026-12-30_02-26-BF-MO-IMPRESSION-CMC_437977.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 31/12/2026 17:55 | 18/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_18-2026_438089.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 
 ## Clôturés (91)
 
