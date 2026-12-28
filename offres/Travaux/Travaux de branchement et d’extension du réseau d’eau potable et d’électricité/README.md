@@ -2,12 +2,14 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 14:00 | 15/2026 | [Equipement du réservoir d’eau du Douar Rbabaa par des panneaux d’énergie solaires.](2026-12-29_15-2026_437017.md) | Commune LAGDADRA | ESSAOUIRA |
 | 30/12/2026 10:00 | 62/2026 | [ACHAT ET POSE DES EQUIPEMENTS POUR ADDUCTION EN EAU POTABLE AU DOUARS AIT OUGRAM ET AFAYANE](2026-12-30_62-2026_437527.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
+| 30/12/2026 16:00 | 16/2026 | [Travaux de raccordement au réseau d'eau potable de 18 (dix-huit) écoles primaires relevant de la direction provinciale d](2026-12-30_16-2026_437902.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
+| 31/12/2026 12:00 | 36/2026 | [Electrification de 12 foyers aux différents douars : LOUIZA, LAHOUID,Milli, DAYAA LHAMRA, ISALALEN, JERAOUA, ET COMMUNE ](2026-12-31_36-2026_436318.md) | COMMUNE DE FEZOUANE | BERKANE |
 
 ## Clôturés (73)
 

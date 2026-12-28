@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (21)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 14:00 | 13/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-28_13-2026_436354.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 28/12/2026 17:30 | 23/2026 | [ACHAT DE FOURNITURE D'ENSEIGNEMENT](2026-12-28_23-2026_437336.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 22:00 | 189FCT-FSAC/2026 | [Achat de Matériel d'enseignement pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_189FCT-FSAC-2026_437282.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 29/12/2026 09:00 | 46/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-29_46-DP-2026_436896.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
 | 29/12/2026 09:00 | 51/26 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-29_51-26_437053.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
@@ -23,11 +21,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 10:00 | 078/2026 | [Achat de livres pour le compte de la FLSHAC](2026-12-30_078-2026_437428.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | 13/12/FNC/2026 | [Achat de matériel d’enseignement au profit de la FEGG.](2026-12-30_13-12-FNC-2026_437590.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 30/12/2026 12:00 | 47/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-30_47-DP-2026_437588.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
+| 30/12/2026 13:00 | 14-2026 | [Achat de la matière d’œuvre et petit outillage et didactique pour la filière du Programme d'Innovation Entrepreneuriale ](2026-12-30_14-2026_437673.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TERTIAIRE ET CONFECTION A MARRAKECH | MARRAKECH |
+| 30/12/2026 14:00 | 24/2026 | [Achat de livres au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-30_24-2026_437744.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
+| 30/12/2026 15:00 | 64/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_64-2026_437726.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
+| 30/12/2026 15:00 | 63/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_63-2026_437723.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
+| 30/12/2026 16:25 | 04-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-30_04-26-BI-PRD_438002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
+| 30/12/2026 17:00 | 140/FSJESO/2026 | [Acquisition de matériel d’enseignement au profit de la FSJESO](2026-12-30_140-FSJESO-2026_437964.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 
-## Clôturés (176)
+## Clôturés (178)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 17:30 | 23/2026 | [ACHAT DE FOURNITURE D'ENSEIGNEMENT](2026-12-28_23-2026_437336.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
+| 28/12/2026 14:00 | 13/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-28_13-2026_436354.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 12:00 | 122/FSTE-2026 | [Achat de matériel d'enseignement destiné au Département de Géosciences de la FST Errachidia](2026-12-28_122-FSTE-2026_436308.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 12:00 | 4/12/INV/2026 | [Achat de paillasses pour le compte de la Présidence de l’Université Ibn Zohr, dans le cadre du projet de l’Unité Régiona](2026-12-28_4-12-INV-2026_435624.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | 01-26-BF-FS-MO-CMC | [Achat de la matière d’œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-FS-MO-CMC_436700.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
@@ -126,5 +132,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 15:00 | Consultation-107/2026 | [Acquisition de matériel scientifique pour les travaux pratiques destinés aux laboratoires des filières en industrie 4.0 ](2026-12-18_Consultation-107-2026_431920.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
 | 18/12/2026 14:00 | 14/12/FNC/2026 | [Achat de matériel de sonorisation pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_14-12-FNC-2026_431923.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 14:00 | 36/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-18_36-2026ESTN_BI_428655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |
-| 18/12/2026 12:10 | 07/2026 | [ACHAT DE FOURNITURES SCOLAIRES](2026-12-18_07-2026_431797.md) | PREFECTURE de SKHIRATE- TEMARA | SKHIRATE-TEMARA |
-| 18/12/2026 12:00 | 203/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-18_203-2026_431593.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |

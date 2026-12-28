@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 14:00 | 97/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-28_97-2026-PSSAGADIR_436928.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 28/12/2026 14:00 | 96/2026/2PSSAGADIR | [Fourniture et installation d’une centrale d’oxygène 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-28_96-2026-2PSSAGADIR_436923.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
 | 29/12/2026 10:00 | 22/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du Centre Régional ](2026-12-29_22-2026_437119.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 29/12/2026 12:00 | 119/2026/81000 | [Acquisition de plans d’évacuation, de la signalisation de sécurité incendie et des affiches hospitalières au profit de l](2026-12-29_119-2026-81000_436914.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 29/12/2026 14:00 | 33/2026/FSTBM | [FOURNITURE ET INSTALATION DE DIVERS CLIMATISEURS POUR de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_33-2026-FSTBM_380248.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -20,13 +17,21 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 30/12/2026 12:00 | 13/2026/INV/BM | [ACHAT ET INSTALLATION DU MATERIAL DE CLIMATISATION AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-30_13-2026-INV-BM_437526.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | BENI MELLAL |
 | 30/12/2026 12:00 | 03/2026/CRMEFTTH | [« ACHAT ET INSTALLATION DU MATERILE DE CLIMATISATION AU PROFIT DU SIEGE DU CRMEFTTH A TANGER ET SON ANTENNE PROVINCIALE ](2026-12-30_03-2026-CRMEFTTH_437638.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH, TETOUAN |
+| 30/12/2026 13:15 | 19/2026 | [Acquisition et installation de matériel de climatisation pour le compte de la Direction régionale de l’ONSSA de Souss Ma](2026-12-30_19-2026_437730.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
+| 30/12/2026 15:30 | 108/2026 | [Travaux d’installation d’une porte coulissante automatique hermétique y compris la pose, les essais et la mise en servic](2026-12-30_108-2026_437783.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
+| 30/12/2026 16:00 | 61F/2026 | [Travaux d'installation de matériel divers](2026-12-30_61F-2026_437955.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
+| 30/12/2026 16:15 | BC/32/2026 | [Installation technique, raccordement et mise en service complète de deux climatiseurs Split mural Inverter pour le compt](2026-12-30_BC-32-2026_437980.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
+| 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (197)
+## Clôturés (200)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
+| 28/12/2026 14:00 | 97/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-28_97-2026-PSSAGADIR_436928.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 28/12/2026 14:00 | 96/2026/2PSSAGADIR | [Fourniture et installation d’une centrale d’oxygène 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-28_96-2026-2PSSAGADIR_436923.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 12:00 | AA022/2026/DRHMAS | [Renouvellement et mise à niveau des installations de câblage du réseau informatique et des installations électriques au ](2026-12-28_AA022-2026-DRHMAS_436473.md) | CNSS DIRECTION REGIONALE HAY MOHAMMADI AIN SEBAA | CASABLANCA |
 | 28/12/2026 12:00 | 52/2026 | [l’acquisition et installation d’un extracteur à air au siège de la sûreté provinciale d’El Jadida](2026-12-28_52-2026_436064.md) | CHEF DE LA SURETE D'EL JADIDA | EL JADIDA |
 | 28/12/2026 12:00 | 121/2026/81000 | [Acquisition et installation déshabilloir de déshabillage au profit de la Polyclinique CNSS Hay Hassani.](2026-12-28_121-2026-81000_437034.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
@@ -124,6 +129,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 76/I2S/2026 | [Fourniture, livraison, pose, installation et mise en service d’équipements techniques et sanitaires : (1) Distributeurs ](2026-12-18_76-I2S-2026_431428.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 18/12/2026 10:00 | 34/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-18_34-2026_431237.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |
-| 17/12/2026 15:00 | 28/2026 | [ACHAT ET POSE DE MATERIELS D ENRETIEN DES POINTS D'EAU](2026-12-17_28-2026_431046.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
-| 17/12/2026 14:00 | 38/2026 | [matériel électrique et électronique (aménagement de l’atelier industriel avec installation d’un système de ventilation.](2026-12-17_38-2026_431105.md) | Commune rurale de BNI SAID | TETOUAN |
-| 17/12/2026 13:00 | 22/2026 | [Travaux d’installation de grillage des sites d’enfouissement des déchets aux divers douars à la CT Ouisselsate province ](2026-12-17_22-2026_430936.md) | Commune rurale de OUISSELSATE | OUARZAZATE |

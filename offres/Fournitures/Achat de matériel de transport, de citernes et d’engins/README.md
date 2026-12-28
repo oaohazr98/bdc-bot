@@ -2,11 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 17/2026 | [ACHAT DES CHAINES NEIGE POUR VEHICULES.](2026-12-30_17-2026_437569.md) | Commune rurale de AIT ABBAS | AZILAL |
+| 30/12/2026 16:00 | 27/FOSCEF/2026 | [Achat de véhicule pour le compte de la Fondation de promotion des Œuvres Sociales et Culturelles au profit des Fonctionn](2026-12-30_27-FOSCEF-2026_437949.md) | FONDATION DE PROMOTION DES OEUVRES SOCIALES ET CULTURELLES AU PROFIT DES FONCTIONNAIRES DU DEPARTEMENT DES EAUX ET FORETS | RABAT |
+| 30/12/2026 16:00 | 43/2026 | [acquisition d’une voiture de service au profit ct moul bergui](2026-12-30_43-2026_437753.md) | Commune MOUL EL BERGUI | SAFI |
 
 ## Clôturés (80)
 

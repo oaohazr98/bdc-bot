@@ -2,25 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 15:00 | 84/FMPM/2026 | [Achat de papeterie au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-28_84-FMPM-2026_436107.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 28/12/2026 15:00 | 83/2026 | [ACQUISITION DE FOURNITURE D’ENSEIGNEMENT ET D’IMPRESSION POUR L’IMPRESSION DES CONTROLES CONTINUS DES ETABLISSEMENTS PIO](2026-12-28_83-2026_435940.md) | Direction Provinciale du MEN FES | FES |
-| 28/12/2026 15:00 | 15/2026 | [Impression de documents et banderoles pour le compte de la direction provinciale de l’éducation nationale, du préscolair](2026-12-28_15-2026_436384.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
 | 30/12/2026 09:00 | BC61/2026/91100 | [Edition en couleur des imprimés pour les agences rattachées à la Direction Régionale CNSS Rabat Salé.](2026-12-30_BC61-2026-91100_437164.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 30/12/2026 10:00 | 69/2026 | [Achat de papier sécurisé pour l’édition des diplômes dans le cadre de la formation continue pour l’ENCG Casablanca.](2026-12-30_69-2026_437454.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | 13/12/FNC/2026 | [ACHAT D’IMPRIMÉS](2026-12-30_13-12-FNC-2026_437543.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 12/12/FNC/2026 | [ACHAT DE PAPETERIE](2026-12-30_12-12-FNC-2026_437509.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 14/CRICS/26 | [Achat des imprimés pour le CRI Casablanca Settat](2026-12-30_14-CRICS-26_437611.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
+| 30/12/2026 15:00 | 139/FSJESO/2026 | [Achat de papeterie (papier A4) au profit de la FSJESO](2026-12-30_139-FSJESO-2026_437830.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 16:30 | 17/2026 | [Achat des imprimés pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-30_17-2026_437983.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 
-## Clôturés (114)
+## Clôturés (118)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 16:30 | 35/2026 | [Achat des papeteries et d’imprimés](2026-12-28_35-2026_435904.md) | COMMUNE OULED YAICH | BENI MELLAL |
+| 28/12/2026 15:00 | 84/FMPM/2026 | [Achat de papeterie au profit de la Faculté de médecine et de pharmacie de Marrakech.](2026-12-28_84-FMPM-2026_436107.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 28/12/2026 15:00 | 83/2026 | [ACQUISITION DE FOURNITURE D’ENSEIGNEMENT ET D’IMPRESSION POUR L’IMPRESSION DES CONTROLES CONTINUS DES ETABLISSEMENTS PIO](2026-12-28_83-2026_435940.md) | Direction Provinciale du MEN FES | FES |
+| 28/12/2026 15:00 | 15/2026 | [Impression de documents et banderoles pour le compte de la direction provinciale de l’éducation nationale, du préscolair](2026-12-28_15-2026_436384.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 12:00 | 113/2026 | [Achat des imprimés de bureau pour la polyclinique CNSS KENITRA](2026-12-28_113-2026_436857.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 28/12/2026 12:00 | 231/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-28_231-2026_437300.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 11:00 | 20/2026/MEFPP/AC/FB | [Achat de papeterie spécifique pour le compte de l’Administration Centrale du Ministère de l’Économie, des Finances et de](2026-12-28_20-2026-MEFPP-AC-FB_436035.md) | MINISTERE DE L'ECONOMIE, ET DES FINANCES | RABAT |
@@ -117,7 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 17:00 | 106/2026 | [Achat fourniture des papeterie](2026-12-13_106-2026_428651.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
 | 13/12/2026 14:40 | 17/2026 | [Achat de rame de papier au profit de la C.T. Bni Bouzra au titre de l'Exercice 2026](2026-12-13_17-2026_428474.md) | Commune rurale de BNI BOUZRA | CHEFCHAOUEN |
 | 12/12/2026 17:30 | 19/2026 | [Achat de fourniture de bureau, papeterie et imprimé](2026-12-12_19-2026_427696.md) | DIRECTEUR PROVINCIAL DU MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL,DE L'URBANISME ,DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A TATA | TATA |
-| 12/12/2026 17:00 | 131/BG/2026 | [Achat de papeteries au profit de la province de Settat.](2026-12-12_131-BG-2026_427682.md) | GOUVERNEUR DE LA PROVINCE DE SETTAT | SETTAT |
-| 12/12/2026 16:30 | 131/CHPZ/2026 | [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_131-CHPZ-2026_427630.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 12/12/2026 16:30 | 130/CHPZ/2026 | ❌ [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_130-CHPZ-2026_427615.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 12/12/2026 16:15 | 129/CHPZ/2026 | ❌ [ACHAT DES IMPRIMES AU PROFIT DU CENTRE HOSPITALIER PROVINCIAL DE ZAGORA](2026-12-12_129-CHPZ-2026_427422.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |

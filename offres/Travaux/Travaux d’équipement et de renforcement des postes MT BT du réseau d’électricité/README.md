@@ -2,12 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 14:15 | BC79/2026/81300 | [Travaux de raccordement électrique du groupe électrogène de secours au 4ème étage et d’installation de l’éclairage au so](2026-12-29_BC79-2026-81300_436943.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 14:20 | BC80/2026/81300 | [Travaux de remplacement partiel des tableaux électriques des chambres des patients de la Polyclinique CNSS Ziraoui](2026-12-29_BC80-2026-81300_436949.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 30/12/2026 15:00 | 23/2026 | [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-30_23-2026_437865.md) | Commune rurale de TAFTECHNA | ZAGORA |
 
 ## Clôturés (25)
 

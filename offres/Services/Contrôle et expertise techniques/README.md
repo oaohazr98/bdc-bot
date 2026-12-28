@@ -2,17 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 29/12/2026 12:00 | 13/2026 | [EXPERTISE TECHNIQUE, DIAGNOSTIC ET AUSCULTATION DU BÂTI DU SIÈGE EXISTANT DE LA COMMUNE OULED HCINE (CONSTRUCTION ANCIEN](2026-12-29_13-2026_437375.md) | Commune rurale de OULED HCINE | EL JADIDA |
+| 30/12/2026 16:00 | 64/2026 | [Réalisation d'une expertise technique du matériels, mobiliers, petit matériel, petit outillage et accessoires hors servi](2026-12-30_64-2026_437802.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 31/12/2026 10:00 | 62/2026 | [Diagnostic et étude technique au niveau des installations électriques du siège de l’Agence Urbaine d’El Jadida-Sidi Benn](2026-12-31_62-2026_437790.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 14:00 | 106/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à l’Ecole Nationale des Sciences Appliquées ENS](2026-12-28_106-12-FNC-2026_434516.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 29/12/2026 12:00 | 13/2026 | [EXPERTISE TECHNIQUE, DIAGNOSTIC ET AUSCULTATION DU BÂTI DU SIÈGE EXISTANT DE LA COMMUNE OULED HCINE (CONSTRUCTION ANCIEN](2026-12-29_13-2026_437375.md) | Commune rurale de OULED HCINE | EL JADIDA |
-
-## Clôturés (61)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 11:30 | 04/CS-DSC/2026 | [Réalisation de missions d'expertise du matériel roulant du contrat n°43/CS/2019](2026-12-28_04-CS-DSC-2026_436039.md) | Commune urbaine de SALE | SALE |
 | 28/12/2026 11:00 | 25/2026 | [Réalisation d’une expertise technique de la chaussée de la RN19 au niveau de la traversée de la ville de Nador, (section](2026-12-28_25-2026_436360.md) | Commune urbaine de NADOR | NADOR |
 | 28/12/2026 10:00 | 20/2026 | [ASSISTANCE TECHNIQUES DES PROJETS RELEVANT DE LA COMMUNE TIMLILT : 1/- TRAVAUX DE CONSTRUCTION D'UN MUR DE CLOTURE CIMET](2026-12-28_20-2026_436505.md) | Commune TIMLILT | CHICHAOUA |

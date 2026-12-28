@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 15:00 | 07/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-28_07-2026-4C_437358.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
-| 28/12/2026 15:15 | 48/2026 | [Prestation de nettoyage professionnel approfondi après achèvement des travaux de construction De l’établissement de soin](2026-12-28_48-2026_437341.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 28/12/2026 19:30 | 29/2026 | [LA PRESTATION DE SURVEILLANCE ET DE GARDIENNAGE DES : BATIMENTS ADMINISTRATIFS /PARC/POINTS D’INTERVENTION ABRITANT DU G](2026-12-28_29-2026_436617.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 28/12/2026 20:40 | 02/FNC/2027 | [La prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du ](2026-12-28_02-FNC-2027_437425.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 28/12/2026 20:40 | 01/FNC/2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-28_01-FNC-2027_437423.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
@@ -33,11 +31,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:30 | 70/12/FNC/2026 | [frais de nettoyage et d'entretien de propreté des locaux de la Faculté des Lettres et des Sciences Humaines d’Agadir Du ](2026-12-30_70-12-FNC-2026_437664.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 12:30 | 37/CRBM/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-30_37-CRBM-2026_437643.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 30/12/2026 13:00 | 38/CRBM/2026 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2026-12-30_38-CRBM-2026_437655.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION BENI MELLAL - KHENIFRA | BENI MELLAL |
+| 30/12/2026 14:00 | 001-2027-FCPM-NETTOYAGE | [Prestation nettoyage des locaux administratifs de la Fédération des chambres des pêches maritimes - Rabat.](2026-12-30_001-2027-FCPM-NETTOYAGE_437760.md) | FEDERATION DES CHAMBRES DES PECHES MARITIMES | RABAT |
+| 30/12/2026 14:00 | 27/ADS-CRLA/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-30_27-ADS-CRLA-2026_437725.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 30/12/2026 14:00 | 26/ADS-CRLA/2026 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2026-12-30_26-ADS-CRLA-2026_437719.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 30/12/2026 15:00 | 27/2026 | [Nettoyage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l’Aménagement du Te](2026-12-30_27-2026_437803.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
+| 30/12/2026 15:00 | 26/2026 | [Surveillance et Gardiennage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l](2026-12-30_26-2026_437791.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
+| 30/12/2026 15:15 | 91/ONSSA/DRFM/2026 | [Prestations de jardinage, de fourniture de végétaux et d’entretien des espaces verts de la Direction Régionale de l’ONSS](2026-12-30_91-ONSSA-DRFM-2026_437856.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU |
 
-## Clôturés (153)
+## Clôturés (155)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 15:15 | 48/2026 | [Prestation de nettoyage professionnel approfondi après achèvement des travaux de construction De l’établissement de soin](2026-12-28_48-2026_437341.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 28/12/2026 15:00 | 07/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-28_07-2026-4C_437358.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 28/12/2026 12:00 | OFP/DAL/DAD/SL/N04/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-28_OFP-DAL-DAD-SL-N04-2026_436134.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 28/12/2026 12:00 | 11/12/FNC/2026 | [Jardinage des Espaces Verts de l’ENSIASD Taroudant pour la période allant du 01/01/2027 jusqu’au 30/06/2027](2026-12-28_11-12-FNC-2026_436640.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 12:00 | 10/12/FNC/2026 | [Nettoyage des locaux au profit de l’ENSIASD Taroudant du 01/01/2027 au 30/06/2027](2026-12-28_10-12-FNC-2026_436637.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
@@ -136,5 +142,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 39/2026 | [Travaux de déracinement de 3 arbres implantés au niveau du logement du centre de santé sidi maarouf](2026-12-18_39-2026_431792.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 18/12/2026 12:00 | 92/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté de Médecine et de Pharmacie d’Agadir du 02/01/2027 Au 31/12/2027.](2026-12-18_92-FNC-2026_431750.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
 | 18/12/2026 12:00 | 91/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté de Médecine et de Pharmacie d’Agadir du 02/01/202](2026-12-18_91-FNC-2026_431737.md) | FACULTE DE MEDECINE ET DE PHARMACIE AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 11:00 | 73/2026/DAAJ | [Nettoyage des bâtiments administratifs et du parc du Ministère de l'Agriculture, de la Pêche Maritime et de la souverain](2026-12-18_73-2026-DAAJ_431519.md) | MINISTERE DE L'AGRICULTURE, DE LA PECHE MARITIME, DU DEVELOPPEMENT RURAL ET DES EAUX ET FORETS | RABAT |
-| 18/12/2026 10:00 | 26/EXP-GF/2026 | [Gardiennage et surveillance des établissements scolaires primaire relevant de la Direction provinciale de Guercif - Acad](2026-12-18_26-EXP-GF-2026_430924.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF | GUERCIF |

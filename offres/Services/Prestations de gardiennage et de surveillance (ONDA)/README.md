@@ -2,9 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (2)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 14:00 | 50/DP/AHU/2026 | [Prestations de gardiennage et de surveillance pour les différents sites et annexes de l'Aéroport Al Hoceima Chérif El Id](2026-12-30_50-DP-AHU-2026_437794.md) | ONDA - AEROPORT AL HOCEIMA CHERIF EL IDRISSI | AL HOCEIMA |
+| 30/12/2026 14:00 | 0058/DP/EUN/2026 | [Prestation de gardiennage et de Surveillance pour les différents sites et annexes de I‘Aéroport de LAAYOUNE HASSAN I pou](2026-12-30_0058-DP-EUN-2026_437788.md) | ONDA - AEROPORT LAAYOUNE HASSAN 1er | MAROC, LAAYOUNE |
 
 ## Clôturés (3)
 

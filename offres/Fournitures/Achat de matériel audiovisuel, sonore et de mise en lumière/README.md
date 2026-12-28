@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 14:00 | 26/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-28_26-2026_437294.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 15:00 | 23/DR-BENIMELLAL/2026 | [Acquisition du matériel de sonorisation destiné au siège de la Direction régionale de l'Entraide Nationale à la région d](2026-12-28_23-DR-BENIMELLAL-2026_437235.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
 | 28/12/2026 23:00 | 31/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-28_31-ENCGM-2026_437449.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 29/12/2026 10:00 | 42/2026 | [ACQUISITION DES DETECTEURS DE SMARTPHONE ETEINT OU ALLUME AU PROFIT DE L’ECOLE SUPERIEURE DE TECHNOLOGIE KHENIFRA](2026-12-29_42-2026_437318.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 29/12/2026 10:30 | 91/2026 | [Fourniture, pose, installation et mise en service d'un écran tactile interactif 55 pouces UHD 4K et téléviseur LED 4K de](2026-12-29_91-2026_437187.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
@@ -26,11 +24,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 23:40 | 73/FSTBM/2026 | [Fourniture de matériel et accessoires de sonorisation des Amphis de la Faculté des Sciences et Techniques Beni Mellal](2026-12-29_73-FSTBM-2026_437539.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 10:00 | 35/FEGKS/2026 | [Achat de matériel audio-visuel pour la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-30_35-FEGKS-2026_437511.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 30/12/2026 12:00 | 23/20216 | ❌ [Décision d’annulation concernant le bon de commande n°21/2026](2026-12-30_23-20216_436097.md) | Commune rurale de TAFERSIT | DRIOUCH |
+| 30/12/2026 14:40 | 21/FNC/2026 | [Achat de matériel audio-visuel](2026-12-30_21-FNC-2026_437840.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 30/12/2026 15:20 | 72-ESEFB-2026 | [Acquisition d’équipements audiovisuels au profit de l’École Supérieure de l’Éducation et de la Formation de Berrechid.](2026-12-30_72-ESEFB-2026_437762.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 30/12/2026 16:20 | 11-2026 | [Achat de matériel audio-visuel](2026-12-30_11-2026_437965.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 31/12/2026 10:00 | 28/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-31_28-2026_437992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 
-## Clôturés (228)
+## Clôturés (230)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 15:00 | 23/DR-BENIMELLAL/2026 | [Acquisition du matériel de sonorisation destiné au siège de la Direction régionale de l'Entraide Nationale à la région d](2026-12-28_23-DR-BENIMELLAL-2026_437235.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
+| 28/12/2026 14:00 | 26/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-28_26-2026_437294.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 12:30 | 108/12/FNC/2026 | [Achat de matériel audio-visuel](2026-12-28_108-12-FNC-2026_436543.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 28/12/2026 12:00 | 069/2026 | [Achat de matériel audiovisuel au profit de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-28_069-2026_437306.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 28/12/2026 11:00 | 22/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-28_22-2026-CFPALHOCEIMA_436226.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
@@ -129,5 +133,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 12:00 | 20/2026/CRRAK | [Achat de matériel audiovisuel](2026-12-18_20-2026-CRRAK_431288.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 18/12/2026 12:00 | 44/2026 | [Achat de matériel audiovisuel pour Studio de Production Audiovisuelle et Podcasts au profit de la Bibliothèque Nationale](2026-12-18_44-2026_430551.md) | DIRECTEUR DE LA BIBLIOTHEQUE NATIONALE DU ROYAUME DU MAROC | RABAT |
 | 18/12/2026 12:00 | 46/2026 | [Achat d’un poste télévision et accessoires](2026-12-18_46-2026_431748.md) | Commune rurale de RFALA | AZILAL |
-| 18/12/2026 12:00 | 118/FONC/2026/FLLA | [Achat de matériel audio-visuel au profit de la FLLA](2026-12-18_118-FONC-2026-FLLA_431728.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 12:00 | 115/FONC/2026/FLLA | [Achat d'un écran interactif au profit du Laboratoire de recherche Littérature, Arts et Ingénierie pédagogique.](2026-12-18_115-FONC-2026-FLLA_431664.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |

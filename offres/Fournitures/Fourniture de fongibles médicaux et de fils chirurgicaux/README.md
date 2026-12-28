@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 12:00 | 82/2026/SAPP/GSTTTA | [Achat des dispositifs médicaux pour le service de chirurgie cardiovasculaire](2026-12-29_82-2026-SAPP-GSTTTA_437208.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 30/12/2026 15:00 | 63/2026/81700 | [Achat des consommables médicaux pour la polyclinique CNSS SETTAT.](2026-12-30_63-2026-81700_437821.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
 ## Clôturés (86)

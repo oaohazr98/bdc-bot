@@ -2,12 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 173/2026/FSJES/UMI | [ACHAT DE PRODUITS PHARMACEUTIQUE POUR LE CENTRE MÉDICAL DE LA FSJES MEKNES](2026-12-30_173-2026-FSJES-UMI_437552.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 30/12/2026 13:00 | consultation14/2026 | [Achat de produits pharmaceutiques au profil de la faculté des Langues, Lettres et des Arts d'Errachidia](2026-12-30_consultation14-2026_437634.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
+| 30/12/2026 13:00 | 41/2026 | [Achat de médicaments relevant du District Sanitaire Casa-Anfa.](2026-12-30_41-2026_437629.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
+| 30/12/2026 15:00 | BCN54-2026 | [Achat des médicaments pour les soins des détenus malades dans la Prison Locale de khenifra.](2026-12-30_BCN54-2026_437836.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |
+| 30/12/2026 16:25 | 85/2026 | [Achat des médicaments pour les soins des détenus de la prison locale de Bouarfa](2026-12-30_85-2026_437925.md) | DIRECTEUR DE LA PRISON LOCALE A BOUAARFA | FIGUIG |
 
 ## Clôturés (111)
 

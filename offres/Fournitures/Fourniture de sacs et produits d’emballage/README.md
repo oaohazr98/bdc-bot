@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 14:00 | 25/2026/CM | [Achat de sacs poubelle en plastique](2026-12-30_25-2026-CM_437806.md) | Commune urbaine de MIDELT | MIDELT |
 
 ## Clôturés (13)
 

@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 14:00 | 18/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Kasba Tadla Béni ](2026-12-28_18-DR-BENIMELLAL-2026_436848.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
-| 28/12/2026 17:15 | 145/2026/ENSAO | [L’organisation d’une formation en maîtrise des technologies de l’électronique embarquée en faveur des étudiants ingénieu](2026-12-28_145-2026-ENSAO_437388.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 29/12/2026 10:00 | 121/FSSM/2026 | [Études techniques des travaux d’aménagement des toilettes de la Faculté des Sciences Semlalia de Marrakech (24 toilettes](2026-12-29_121-FSSM-2026_436260.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 10:00 | 19/2026 | [Etudes techniques et suivi des travaux relatifs à la réfection de l’étanchéité de l’annexe de Kenitra du Centre Régional](2026-12-29_19-2026_436667.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | KENITRA |
 | 29/12/2026 10:00 | 48/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-29_48-12-FNC-2026_436666.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -22,12 +20,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | 19/2026 | [ETUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION DES ROUTES ET DES CHATEAUX D’EAU A LA COMMUNE SIDI CHIKER/ PROVINCE DE YOUSS](2026-12-30_19-2026_437594.md) | Commune SIDI CHIKER | YOUSSOUFIA |
 | 30/12/2026 12:00 | BC-DSSK/22/2026 | [ÉTUDE ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DES SERVICES DES URGENCES, DE MÉDECINE, DE PHTISIOLOGIE, DE CHIRURGIE ET DE LA ](2026-12-30_BC-DSSK-22-2026_437560.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
 | 30/12/2026 13:00 | 14/EHTP/2026 | [la réalisation de la prestation de formation des étudiants de l'Ecole Hassania des Travaux Publics dans les techniques d](2026-12-30_14-EHTP-2026_437544.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
+| 30/12/2026 13:00 | 27/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-30_27-2026-CRRAAGD_437738.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 14:00 | 55/2026 | [Formations en intelligence artificielle au profit de l’Agence Urbaine de Marrakech](2026-12-30_55-2026_437735.md) | AGENCE URBAINE DE MARRAKECH | MAROC, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
+| 30/12/2026 16:00 | 17/2026/ABHL | [Organisation et animation d’une session de formation sur les principaux apports du décret n° 2-22-431 du 8 mars 2023 rel](2026-12-30_17-2026-ABHL_437883.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
+| 30/12/2026 16:00 | 13/2026 | [Etablissement par un architecte agréé par l’état du plan modificatif du SOUK TASKRA au centre de la CT SIDI AHMED ESSAYE](2026-12-30_13-2026_437786.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
+| 31/12/2026 10:00 | 58/2026 | [Organisation d'un Team Building au profit de la Chambre de Commerce d'Industrie et de Services Souss Massa](2026-12-31_58-2026_437707.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 70/2026 | [Etudes, suivi technique et réception des travaux d'aménagements aux sièges de la Présidence (Site Agdal et Al Irfane) de](2026-12-31_70-2026_437578.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 
-## Clôturés (385)
+## Clôturés (387)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 17:15 | 145/2026/ENSAO | [L’organisation d’une formation en maîtrise des technologies de l’électronique embarquée en faveur des étudiants ingénieu](2026-12-28_145-2026-ENSAO_437388.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 28/12/2026 14:00 | 18/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Kasba Tadla Béni ](2026-12-28_18-DR-BENIMELLAL-2026_436848.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 28/12/2026 12:30 | 170/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat.](2026-12-28_170-2026-IAV_437091.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 28/12/2026 12:00 | 19/2026 | [études techniques nécessaires pour travaux de : Remise à niveau d’un tronçon de la traversée principale au centre de Tam](2026-12-28_19-2026_435347.md) | Commune rurale de TAMEDIT | TAOUNATE |
 | 28/12/2026 12:00 | 26/2026/CEK/BC | [Étude technique et suivi des travaux d’aménagement d’un centre touristique durable du site de Taghbalout – Commune d’El ](2026-12-28_26-2026-CEK-BC_436281.md) | Commune Urbaine d'EL KSIBA | BENI MELLAL |
@@ -126,5 +131,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 21/2026 | [Etude](2026-12-23_21-2026_434281.md) | CENTRALE D'ACHAT ET DEVELOPPEMENT DE LA REGION MINIERE DU TAFILALET ET DE FIGUIG | FIGUIG, ERRACHIDIA |
 | 23/12/2026 14:45 | 3/12/INV/2026 | [Elaboration des études techniques et le suivi des travaux de construction des salles à l’Ecole Supérieur de Technologie ](2026-12-23_3-12-INV-2026_434282.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 | 23/12/2026 14:30 | 53/2026 | [Réalisation des essais de contrôle de la qualité des TRAVAUX D’AEP AU PROFIT DE LA POPULATION DE LA REGION AIT DAOUD IGH](2026-12-23_53-2026_434351.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
-| 23/12/2026 14:30 | 21/2026/INV/DRCA-CS | [Animation des journées de formation au profit des agriculteurs et des agricultrices de la région de Casablanca Settat da](2026-12-23_21-2026-INV-DRCA-CS_434300.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA, SIDI BENNOUR |
-| 23/12/2026 14:30 | 52/2026 | [Etude technique, assistance technique et suivi des travaux de réaménagement du jardin 20 Aout d’une superficie ≈ 8000 m²](2026-12-23_52-2026_434286.md) | Commune de KASBAT TADLA | BENI MELLAL |

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 16:00 | BC41/2026/ABHS | [Acquisition des matériels de communication et d’exposition pour le compte de l’Agence du bassin hydraulique du Sebou sis](2026-12-28_BC41-2026-ABHS_435837.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES, KENITRA |
 | 29/12/2026 12:00 | C107-2026 | [Ensemble de mobilier pour salon d’attente et espace d’accueil+meuble de rangement en L](2026-12-29_C107-2026_435416.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | RABAT |
 | 29/12/2026 12:00 | 55/FSTBM/2026 | [Achats de mobilier pour les structures de recherches de la FSTBM](2026-12-29_55-FSTBM-2026_409832.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 29/12/2026 14:00 | FSJESM/BF37/2026 | [Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement à temps aménagé de ](2026-12-29_FSJESM-BF37-2026_437472.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
@@ -14,12 +13,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 18:45 | 177/ESTS/2026 | [ACHAT DE MOBILER D'ENSEIGNEMENT ET DE LABORATOIRES](2026-12-29_177-ESTS-2026_437510.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 23:00 | 72/FSTBM/2026 | [Achat des tableaux magnétiques pour salles d'enseignement de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_72-FSTBM-2026_437535.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 14:00 | 40/DTZ/INV/2026 | [Achat de mobilier de bureau destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_40-DTZ-INV-2026_437651.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 30/12/2026 14:00 | 46/DTZ/INV/2026 | [Achat de mobilier de bureau destiné à la Scolarisation de rattrapage et amélioration de l'efficacité de l'éducation non ](2026-12-30_46-DTZ-INV-2026_437793.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 30/12/2026 14:00 | 41/DTZ/INV/2026 | [Achat de mobilier d'enseignement destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_41-DTZ-INV-2026_437722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 30/12/2026 16:00 | 15/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-30_15-12-FNC-2026_437882.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 
-## Clôturés (54)
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 16:00 | BC41/2026/ABHS | [Acquisition des matériels de communication et d’exposition pour le compte de l’Agence du bassin hydraulique du Sebou sis](2026-12-28_BC41-2026-ABHS_435837.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES, KENITRA |
 | 28/12/2026 12:00 | 117/2026/81000 | [Achat de mobilier pour la salle de formation](2026-12-28_117-2026-81000_436877.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 12:00 | 120/2026/81000 | [Achat de divers matériel pour la salle de formation](2026-12-28_120-2026-81000_436869.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 28/12/2026 12:00 | 232/2026 | [Achat de mobilier d'enseignement au profit de l'ENSA Safi](2026-12-28_232-2026_437301.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |

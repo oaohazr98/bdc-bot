@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 15:30 | BC-05.26/E/DR5 | ❌ [Achat de portraits de SA MAJESTE et de drapeaux du Royaume du Maroc](2026-12-28_BC-05-26-E-DR5_437177.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 28/12/2026 18:30 | 071/2026 | [Achat de trophées pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-28_071-2026_437397.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 29/12/2026 10:00 | 30/2026 | [ACHAT D’OBJET D’ART OU CADEAU REMIS EN PRIX.](2026-12-29_30-2026_436781.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 29/12/2026 11:00 | FD01/2026 | [Achat de la fourniture divers 2026](2026-12-29_FD01-2026_437096.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
@@ -14,12 +13,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 12:00 | 11/12/FNC/2026 | [Achat de drapeaux et des banderoles pour la FCHAM](2026-12-30_11-12-FNC-2026_437505.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 185/ESTS/2026 | [ACHAT DE DRAPEAUX](2026-12-30_185-ESTS-2026_437621.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 13:15 | consultation65/2026 | [Achat des drapeaux et d'une banderole étoile pour la Présidence de l'Université Moulay Ismail Meknès.](2026-12-30_consultation65-2026_437746.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 30/12/2026 14:00 | 52/2026 | [Achat des drapeaux pour réception et cérémonies officielles.](2026-12-30_52-2026_437767.md) | CITE UNIVERSITAIRE SAFI | SAFI |
+| 30/12/2026 14:00 | 16/2026 | [Achat de matériel de fêtes et de pavoisement](2026-12-30_16-2026_437732.md) | Arrondissement de AL-FIDA | CASABLANCA |
+| 30/12/2026 14:00 | 16/FON/DRCATTH/2026 | [Achat de portraits officiels pour le compte de la Direction Régionale du Conseil Agricole de Tanger- Tétouan- Al Hoceima](2026-12-30_16-FON-DRCATTH-2026_437687.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
+| 30/12/2026 15:30 | 68/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_68-2026_437789.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 30/12/2026 15:30 | 74/2026 | [Achat de badges pour le personnel des établissements sanitaires relevant de la délégation provinciale de la santé et de ](2026-12-30_74-2026_437647.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 
-## Clôturés (125)
+## Clôturés (126)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 15:30 | BC-05.26/E/DR5 | ❌ [Achat de portraits de SA MAJESTE et de drapeaux du Royaume du Maroc](2026-12-28_BC-05-26-E-DR5_437177.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 28/12/2026 12:00 | consultation10/2026 | [Achat de drapeaux au profit des facultés d'Errachidia](2026-12-28_consultation10-2026_436262.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 10:00 | 80/ONSSA/DRFM/2026 | [Achat de portraits officiels de Sa Majesté le Roi Mohammed VI et de drapeaux nationaux au profit de la Direction Régiona](2026-12-28_80-ONSSA-DRFM-2026_436210.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 28/12/2026 10:00 | 01/PG/2026 | [Achat de drapeaux et de portraits de Sa Majesté le Roi Mohammed VI au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_01-PG-2026_436586.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
@@ -119,4 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 66/2026/INRA | [Achat de drapeaux](2026-12-14_66-2026-INRA_405214.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 14/12/2026 09:00 | BC/TE/36/2026 | [ACHAT DE Portrait Sa Majesté le Roi Mohammed VI ET DRAPEAUX POUR LA DPETL DE TETOUAN](2026-12-14_BC-TE-36-2026_428711.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |
 | 14/12/2026 09:00 | 26-2026 | [Achat des Drapeaux et Portraits pour le compte de l’ECI « AL ASSIMA »](2026-12-14_26-2026_427427.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL ASSIMA | RABAT |
-| 13/12/2026 15:00 | 09/2026 | [Achat d'objets d'art ou cadeaux remis en prix ou cadeaux remis aux délégations étrangères](2026-12-13_09-2026_425456.md) | Commune rurale de AOUINT LAHNA | ASSA-ZAG |

@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 13:45 | 94-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-28_94-2026-BF_437342.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
-| 28/12/2026 15:00 | 85/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-28_85-FMPM-2026_436112.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 11:00 | 32/LYBT/2026 | [Achat de matières premières](2026-12-29_32-LYBT-2026_436573.md) | LYCEE QUALIFIANT YOUSSEF BEN TACHAFINE - AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 29/12/2026 12:00 | 100/FSR/2026 | [Achat de matières premières dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Ba](2026-12-29_100-FSR-2026_437057.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 170/ESTS/2026 | [ACHAT DE MATIERES PREMIERES](2026-12-29_170-ESTS-2026_437464.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -17,11 +15,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | 197FCT-FSAC/2026 | [Achat de matières premières pour département de biologie (DB -FSAC)](2026-12-30_197FCT-FSAC-2026_437646.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | AV-60-ESTS-2026 | [Achat de matières premières](2026-12-30_AV-60-ESTS-2026_437587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 30/12/2026 12:00 | 8/12/FNC/2026 | [Achat de matières premières DEPARTEMENT GEOLOGIE](2026-12-30_8-12-FNC-2026_421983.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 15:00 | 67/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_67-2026_437740.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 30/12/2026 15:50 | 100-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-30_100-2026-BF_437930.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 30/12/2026 16:30 | 201FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_201FCT-FSAC-2026_437986.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 16:30 | 52/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-30_52-2026_437956.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 
-## Clôturés (98)
+## Clôturés (100)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 15:00 | 85/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-28_85-FMPM-2026_436112.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 28/12/2026 13:45 | 94-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-28_94-2026-BF_437342.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 13:00 | 150/2026/FPL | [Achat de la matière première projet ARISER (marché de service recherche et développement)](2026-12-28_150-2026-FPL_437330.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 28/12/2026 12:00 | 123/FSTE-2026 | [Achat de Matière Première destiné au Département de Géosciences de la FST Errachidia](2026-12-28_123-FSTE-2026_436329.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 28/12/2026 12:00 | 29/12/fnc/2026 | [Achat de matière première et consommable pour le compte de L'ENSAA 2026.](2026-12-28_29-12-fnc-2026_436919.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |

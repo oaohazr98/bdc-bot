@@ -2,22 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 14:00 | QF05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-28_QF05-2026_437272.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
-| 28/12/2026 14:00 | 110/2026 | [Achat d'eau minérale, Thé en grains, Café en poudre et sucre en morceaux](2026-12-28_110-2026_437302.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 28/12/2026 15:30 | 44/EXP/2026 | [Approvisionnement de matières et fournitures d'alimentation pour travaux pratiques au profit du Lycée Qualifiant ZOLIKHA](2026-12-28_44-EXP-2026_437362.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
-| 28/12/2026 17:00 | 03/PG/2026 | [Achat de produits alimentaires pour usage humain au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_03-PG-2026_437256.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 30/12/2026 10:00 | 23/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB](2026-12-30_23-2026_437529.md) | Province de EL HAJEB | EL-HAJEB |
+| 30/12/2026 15:00 | BC39/2026/CMR | [Fourniture des produits alimentaires pour le compte de la CMR](2026-12-30_BC39-2026-CMR_437810.md) | LA CAISSE MAROCAINE DES RETRAITES | RABAT |
+| 30/12/2026 16:15 | 12MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-30_12MOPLLOUDAYA-BF-2026_437976.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
+| 31/12/2026 10:00 | 30/2026 | [Déjeuners pour l'organisation de : امتحانات الطور الثاني 2026](2026-12-31_30-2026_437994.md) | Dar El Hadith El Hassania | RABAT |
 
-## Clôturés (122)
+## Clôturés (126)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 17:00 | 03/PG/2026 | [Achat de produits alimentaires pour usage humain au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_03-PG-2026_437256.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 28/12/2026 15:30 | 44/EXP/2026 | [Approvisionnement de matières et fournitures d'alimentation pour travaux pratiques au profit du Lycée Qualifiant ZOLIKHA](2026-12-28_44-EXP-2026_437362.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERKANE | BERKANE |
+| 28/12/2026 14:00 | QF05-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages et matière d’œuvre pour la filière Pâtisserie de l](2026-12-28_QF05-2026_437272.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 28/12/2026 14:00 | 110/2026 | [Achat d'eau minérale, Thé en grains, Café en poudre et sucre en morceaux](2026-12-28_110-2026_437302.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 28/12/2026 12:30 | 101/2026 | [Achat de produits alimentaires à usage humain à l’occasion des festivités année AMAZIGH 2027](2026-12-28_101-2026_436653.md) | Commune urbaine de TIZNIT | TIZNIT |
 | 28/12/2026 12:00 | 69/26 | [Achat de produit alimentaires](2026-12-28_69-26_436706.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 28/12/2026 12:00 | 11MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Produits alimentaires pour usage humain : Epicerie) pour la formation des filières aide cui](2026-12-28_11MOPLLOUDAYA-BF-2026_436883.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
@@ -114,7 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 77/2026 | [Achat et fourniture de bouteilles d’eau minérale pour les tribunaux de la circonscription judiciaire de Casablanca.](2026-12-14_77-2026_428683.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
 | 14/12/2026 10:00 | 46/2026 | [Achat de l’eau minérale pour le personnel de la DPETL de Tan-Tan](2026-12-14_46-2026_428137.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT TRANSPORT ET LOGISTIQUE A TANTAN | TAN-TAN |
 | 14/12/2026 10:00 | 06/2026 | [FOURNITURE DES PRODUITS D’ALIMENTATION POUR LE PERSONNEL SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA](2026-12-14_06-2026_416590.md) | SERVICE DE LOGISTIQUE ET DE MATERIEL D'ERRACHIDIA | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
-| 14/12/2026 09:30 | 36/2026 | [Achat des produits d’alimentation pour le personnel du SETL de Rhamna 2ème tranche au titre de l’année 2026](2026-12-14_36-2026_428505.md) | SERVICE DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE RHAMNA | REHAMNA |
-| 14/12/2026 09:00 | 162/2026/BG | [ACHAT DE PRODUITS ALIMENTAIRES POUR USAGE HUMAIN](2026-12-14_162-2026-BG_428165.md) | GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA | FAHS-ANJRA |
-| 14/12/2026 09:00 | 70/PLT/2026 | [Achat de lait pour les nourrissons accompagnés leurs maman de la Prison Locale Tamesna](2026-12-14_70-PLT-2026_429207.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |
-| 13/12/2026 17:10 | BC/TA42/2026 | [Fourniture des produits alimentaires pour la DPETL de Taroudant - Tranche 1.](2026-12-13_BC-TA42-2026_428908.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |

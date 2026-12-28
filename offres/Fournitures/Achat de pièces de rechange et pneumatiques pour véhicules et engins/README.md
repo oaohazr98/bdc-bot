@@ -2,11 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 14/2026 | [Fourniture de piéces de rechange et de pneumatique pour les véhicules de la commune](2026-12-30_14-2026_437237.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
+| 30/12/2026 15:00 | 34/2026 | [grosses réparations de véhicules du parc communal](2026-12-30_34-2026_437848.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
+| 30/12/2026 16:15 | 56/2026/BC/ORTAF | [ACHAT DE PIECES DE RECHANGE ET DE PNEUMATIQUE (2ème partie).](2026-12-30_56-2026-BC-ORTAF_437914.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 
 ## Clôturés (51)
 

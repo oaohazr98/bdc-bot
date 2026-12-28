@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 12:00 | DP-083/OJD/2026 | [Achat de matériel informatique](2026-12-31_DP-083-OJD-2026_437843.md) | ONDA - AEROPORT OUJDA ANGADS | OUJDA-ANGAD |
 
 ## Clôturés (1)
 

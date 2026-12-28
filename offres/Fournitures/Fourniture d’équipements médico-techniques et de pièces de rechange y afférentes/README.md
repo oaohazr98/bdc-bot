@@ -2,22 +2,26 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 29/12/2026 09:00 | 158/2026/PSS/MOHAMMEDIA | [Travaux d’installation réseau fluides médicaux – fourniture et pose au profit de la polyclinique CNSS Mohammedia](2026-12-29_158-2026-PSS-MOHAMMEDIA_436791.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
+| 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 29/12/2026 15:00 | 60/2026/81700 | [Acquisition d’un réfrigérateur vitré pour pharmacie et laboratoire d’analyse médicale pour la polyclinique CNSS SETTAT.](2026-12-29_60-2026-81700_437374.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 30/12/2026 14:00 | 103/2026/DMSPSD | [Achat matériels médicaux technique destinées aux SRES relevant de la Délégation du Ministère de la Santé et de la Protec](2026-12-30_103-2026-DMSPSD_437799.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 30/12/2026 14:30 | 91/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-30_91-2026-EDST_437755.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 30/12/2026 15:45 | HLAT/24/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX (TONO PACHYMETRE)](2026-12-30_HLAT-24-2026_437905.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 15:50 | HLAT/23/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX](2026-12-30_HLAT-23-2026_437921.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+
+## Clôturés (107)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 28/12/2026 15:00 | 102/2026 | [Acquisition d’un autoclave vertical de laboratoire au profit de la Polyclinique CNSS Oujda](2026-12-28_102-2026_436481.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 28/12/2026 15:00 | 213/AE/2026 | [Acquisition et installation d’un groupe frigorifique complet pour la chambre froide positive de Tanger](2026-12-28_213-AE-2026_437108.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 28/12/2026 15:00 | 212/AE/2026 | [Acquisition et installation de projecteurs avec armoires de protection et de commande (Site Casa et Tanger ).](2026-12-28_212-AE-2026_437104.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 29/12/2026 09:00 | 158/2026/PSS/MOHAMMEDIA | [Travaux d’installation réseau fluides médicaux – fourniture et pose au profit de la polyclinique CNSS Mohammedia](2026-12-29_158-2026-PSS-MOHAMMEDIA_436791.md) | POLYCLINIQUE CNSS – MOHAMMEDIA | MOHAMMADIA |
-| 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-| 29/12/2026 15:00 | 60/2026/81700 | [Acquisition d’un réfrigérateur vitré pour pharmacie et laboratoire d’analyse médicale pour la polyclinique CNSS SETTAT.](2026-12-29_60-2026-81700_437374.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
-| 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-
-## Clôturés (104)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 12:00 | 130/2026/CHM6M | [acquisition de pièces de rechange pour bistouri électrique de marque Valleylab, modèle Force FX-8C, installé au niveau d](2026-12-28_130-2026-CHM6M_436458.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | 88/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-28_88-2026-EDST_437242.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 28/12/2026 12:00 | 60/2026 | [Achat de matériel médicaux destinés aux ambulances du CHPO](2026-12-28_60-2026_437238.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
@@ -115,6 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:45 | 27/2026 | [ACHAT DE CHAISES ROULANT ET CANNES POUR LA DELEGATION DU MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE A LA PROVINCE](2026-12-11_27-2026_426341.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE EL HAOUZ | AL HAOUZ |
 | 11/12/2026 15:30 | 250/2026/DMSPSNADOR | [Achat d’un incubateur néonatal.](2026-12-11_250-2026-DMSPSNADOR_426339.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE NADOR | NADOR |
 | 11/12/2026 15:30 | 81/CHPT/2026 | [Achat d’armoire à pharmacie avec serrure pour Le Centre Hospitalier Provincial de Taourirt](2026-12-11_81-CHPT-2026_426314.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 14:20 | 123/CHPZ/2026 | [ACHAT D’UNE ARMOIRE FRIGORIFIQUE DESTINEE AU STOCKAGE DES PRODUITS CHIMIQUES DE LABORATOIRE AU SEIN DU CENTRE HOSPITALIE](2026-12-11_123-CHPZ-2026_426169.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 11/12/2026 14:00 | 22/2026 | [Acquisition de matériel technique de santé.](2026-12-11_22-2026_425399.md) | C.T. de LAKHNAFIF | TAROUDANNT |
-| 11/12/2026 13:45 | 92/2026/DMSPST/ANNULATION | [Achat et pose du matériel médico technique pour ESSP relevant de la délégation du ministère de la santé et de la protect](2026-12-11_92-2026-DMSPST-ANNULATION_426100.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |

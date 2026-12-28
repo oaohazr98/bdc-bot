@@ -2,11 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 12:00 | 37/ENSSUP/2026 | [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_37-ENSSUP-2026_437266.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 30/12/2026 16:00 | 61/2026 | [Fourniture et entretien des Plantes au Profit de l’Agence Urbaine d’El Jadida- Sidi Bennour.](2026-12-30_61-2026_437785.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 30/12/2026 16:00 | 171/2026/IAV | [Achat de plants et de semence dans le cadre du projet MCRDV 2025](2026-12-30_171-2026-IAV_437702.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 30/12/2026 16:05 | 172/2026/IAV | [Achat d’intrants agricoles dans le cadre du projet MCRDV](2026-12-30_172-2026-IAV_437951.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 
 ## Clôturés (69)
 

@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 15:00 | 62/2026/DRHSOHH | [Prestation de déménagement, de manutention et de transport au profit de la Direction Régionale Hay Sidi Othmane Hay Hass](2026-12-30_62-2026-DRHSOHH_437866.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 
 ## Clôturés (4)
 

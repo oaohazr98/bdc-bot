@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 15:30 | 71/2026 | [Le présent avis a pour objet la révision et la réparation de matériel informatique (deux imprimantes multifonctions et u](2026-12-28_71-2026_437326.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 18:30 | 81/BC/2026 | [PRESTATION DE MAINTENANCE (RÉPARATION ET REMPLACEMENT DE LA LAMPE) DES VIDÉOPROJECTEURS DES ÉTABLISSEMENTS SCOLAIRES REL](2026-12-28_81-BC-2026_437392.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 28/12/2026 21:00 | 229/2026 | [Entretien et maintenance des équipements informatiques au profit de l'ENSA Safi](2026-12-28_229-2026_437107.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 09:00 | 36/2026 | [Entretien et réparation de matériel informatique](2026-12-29_36-2026_436736.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
@@ -14,11 +13,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 16/2026/DRANEFBMK | [Entretien et réparation du matériel informatique relevant de la Direction régionale de l’Agence nationale des eaux et fo](2026-12-29_16-2026-DRANEFBMK_436732.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA |
 | 29/12/2026 14:00 | 30/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-29_30-FONC-DRCAFM-2025_437465.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
 | 29/12/2026 16:00 | 29/2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-29_29-2026-DRANEF-SM-SAF_437437.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
+| 30/12/2026 13:50 | 73/CAO/2026 | ❌ [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_73-CAO-2026_437779.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 30/12/2026 15:00 | 74/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_74-CAO-2026_437850.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 30/12/2026 15:30 | 34/2026/Menara | [Entretien et réparation courant de matériel informatique.](2026-12-30_34-2026-Menara_437910.md) | Arrondissement MENARA | MAROC, MARRAKECH |
 
-## Clôturés (94)
+## Clôturés (95)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 28/12/2026 15:30 | 71/2026 | [Le présent avis a pour objet la révision et la réparation de matériel informatique (deux imprimantes multifonctions et u](2026-12-28_71-2026_437326.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 15/2026 | [L’exécution des prestations de refonte de l’architecture existante de l’infrastructure du SI](2026-12-28_15-2026_436452.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 28/12/2026 12:00 | 33/2026/DRANEFRSK | [Entretien et réparation de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et F](2026-12-28_33-2026-DRANEFRSK_436740.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | KENITRA |
 | 28/12/2026 12:00 | 63/2026 | [Maintenance et réparation des photocopieurs, imprimantes et vidéoprojecteurs de CF Social.](2026-12-28_63-2026_436733.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |

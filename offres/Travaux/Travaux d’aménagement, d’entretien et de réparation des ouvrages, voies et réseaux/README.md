@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -14,7 +14,9 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:00 | 27/2026 | [: Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_27-2026_437637.md) | Commune BOURROUS | REHAMNA |
 | 30/12/2026 12:00 | 58/2026 | [Travaux d'Aménagement de carrelage, Peinture de trottoirs et réfection des regards à la cité universitaire de Tanger](2026-12-30_58-2026_437572.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
 | 30/12/2026 12:00 | 032/2026 | [Travaux de réhabilitation, de maintenance et de mise à niveau du réseau de fibre optique et du système de vidéosurveilla](2026-12-30_032-2026_437568.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
+| 30/12/2026 14:00 | 28/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-30_28-2026_437763.md) | Commune BOURROUS | REHAMNA |
 | 30/12/2026 14:30 | 55/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-30_55-2026-BC-ORTAF_437582.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
+| 30/12/2026 15:00 | 29/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_29-2026_437841.md) | Commune BOURROUS | REHAMNA |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 
 ## Clôturés (233)
