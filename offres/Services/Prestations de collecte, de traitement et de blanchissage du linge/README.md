@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (15)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 10:00 | 153/2026/81800 | [Prestation de traitement de linge au profit de la polyclinique CNSS Marrakech](2026-12-29_153-2026-81800_436858.md) | POLYCLINIQUE CNSS – MARRAKECH | MARRAKECH |
-
-## Clôturés (14)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 09:00 | 129/2026/PSSINARA | [La prestation de blanchissage, ramassage et livraison avec mise a disposition du linge hospitalier au profit de la polyc](2026-12-28_129-2026-PSSINARA_436215.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 25/12/2026 15:55 | BC74/2026/81300 | [Prestation de blanchissage, ramassage et livraison du linge au profit de la polyclinique CNSS ZIRAOUI](2026-12-25_BC74-2026-81300_435824.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 23/12/2026 16:00 | 130/2026 | [Achat de la prestation de traitement de linge pour la polyclinique CNSS Tanger](2026-12-23_130-2026_434446.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |

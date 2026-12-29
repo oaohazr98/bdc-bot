@@ -2,22 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 22:00 | 189FCT-FSAC/2026 | [Achat de Matériel d'enseignement pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_189FCT-FSAC-2026_437282.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 29/12/2026 09:00 | 46/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-29_46-DP-2026_436896.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
-| 29/12/2026 09:00 | 51/26 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-29_51-26_437053.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
-| 29/12/2026 10:00 | AV-59-ESTS-2026 | [Achat de matériel d’enseignement](2026-12-29_AV-59-ESTS-2026_436867.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
-| 29/12/2026 10:00 | BC-128/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel dans le cadre projet PRIMA](2026-12-29_BC-128-2026_437448.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 29/12/2026 12:00 | 4/IFMD/2026 | [Achat de matériel pédagogiques pour la faculté de médecine dentaire de Casablanca](2026-12-29_4-IFMD-2026_436256.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
-| 29/12/2026 12:00 | 3/IFMD/2026 | [Achat de Matériel d’enseignement pour la Faculté de Médecine Dentaire de Casablanca](2026-12-29_3-IFMD-2026_436249.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
-| 29/12/2026 12:00 | 5.CPGELMIF2026 | [Achat de fournitures d'enseignement (consommables pour imprimantes 3D et machine CNC)](2026-12-29_5-CPGELMIF2026_437394.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
-| 29/12/2026 12:00 | 96/FSR/2026 | [Achat de matériel d'enseignement pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_96-FSR-2026_437378.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 15:40 | 173/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-29_173-ESTS-2026_437497.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 29/12/2026 16:30 | 056/2026 | [Acquisition de livres pour la bibliothèque universitaire Mohammed Sekkat](2026-12-29_056-2026_437493.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 29/12/2026 20:10 | 179/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT DOCUMENTATION OBLIGATOIRE](2026-12-29_179-ESTS-2026_437520.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 10:00 | 078/2026 | [Achat de livres pour le compte de la FLSHAC](2026-12-30_078-2026_437428.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | 13/12/FNC/2026 | [Achat de matériel d’enseignement au profit de la FEGG.](2026-12-30_13-12-FNC-2026_437590.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 30/12/2026 12:00 | 47/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-30_47-DP-2026_437588.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
@@ -33,12 +21,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:35 | 77/26 | [achat de matériels scientifiques](2026-12-30_77-26_438078.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 30/12/2026 18:15 | 147/2026/ENSAO | [Conception, fourniture, installation et mise en service d'un prototype de panneaux solaires photovoltaïques destiné à se](2026-12-30_147-2026-ENSAO_438109.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 17:30 | 19/2026 | ❌ [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_19-2026_438065.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 31/12/2026 17:45 | 257/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_257-2026_438677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 18:00 | 20/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_20-2026_438102.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 31/12/2026 18:20 | 261/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_261-2026_438690.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 18:25 | 83/2026 | [Achat de fournitures scolaires et de matériel d’Enseignement.](2026-12-31_83-2026_438692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
 
-## Clôturés (178)
+## Clôturés (190)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 20:10 | 179/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT DOCUMENTATION OBLIGATOIRE](2026-12-29_179-ESTS-2026_437520.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 16:30 | 056/2026 | [Acquisition de livres pour la bibliothèque universitaire Mohammed Sekkat](2026-12-29_056-2026_437493.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
+| 29/12/2026 15:40 | 173/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-29_173-ESTS-2026_437497.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 12:00 | 4/IFMD/2026 | [Achat de matériel pédagogiques pour la faculté de médecine dentaire de Casablanca](2026-12-29_4-IFMD-2026_436256.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 29/12/2026 12:00 | 3/IFMD/2026 | [Achat de Matériel d’enseignement pour la Faculté de Médecine Dentaire de Casablanca](2026-12-29_3-IFMD-2026_436249.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | Casablanca-Settat : Casablanca |
+| 29/12/2026 12:00 | 5.CPGELMIF2026 | [Achat de fournitures d'enseignement (consommables pour imprimantes 3D et machine CNC)](2026-12-29_5-CPGELMIF2026_437394.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
+| 29/12/2026 12:00 | 96/FSR/2026 | [Achat de matériel d'enseignement pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_96-FSR-2026_437378.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 10:00 | AV-59-ESTS-2026 | [Achat de matériel d’enseignement](2026-12-29_AV-59-ESTS-2026_436867.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 29/12/2026 10:00 | BC-128/2026 | [Achat de matériel scientifique pour le laboratoire génie industriel dans le cadre projet PRIMA](2026-12-29_BC-128-2026_437448.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
+| 29/12/2026 09:00 | 46/DP/2026 | [Achat de fournitures d’enseignements pour les activités parascolaires relevant de la DP de Rabat](2026-12-29_46-DP-2026_436896.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RABAT | RABAT |
+| 29/12/2026 09:00 | 51/26 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-29_51-26_437053.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA | SKHIRATE-TEMARA |
+| 28/12/2026 22:00 | 189FCT-FSAC/2026 | [Achat de Matériel d'enseignement pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_189FCT-FSAC-2026_437282.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 17:30 | 23/2026 | [ACHAT DE FOURNITURE D'ENSEIGNEMENT](2026-12-28_23-2026_437336.md) | LYCEE QUALIFIANT HASSAN II - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 14:00 | 13/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-28_13-2026_436354.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 12:00 | 122/FSTE-2026 | [Achat de matériel d'enseignement destiné au Département de Géosciences de la FST Errachidia](2026-12-28_122-FSTE-2026_436308.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
@@ -127,15 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 20/12/2026 09:00 | 124/2026 | [Acquisition de matériel d'enseignement](2026-12-20_124-2026_432850.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 19/12/2026 20:00 | 1/7/12/FNC/2026 | [Achat de matériel d’enseignement au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-19_1-7-12-FNC-2026_432849.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
 | 19/12/2026 14:00 | 160FCT-FSAC/2026 | [Achat de matériel d'enseignement pour (Laboratoire de Physique des Hautes Énergies et Matière Condensée-FSAC)](2026-12-19_160FCT-FSAC-2026_432639.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 19/12/2026 12:00 | 4.CPGELMIF2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT "KITS ARDUINO"](2026-12-19_4-CPGELMIF2026_431986.md) | LYCEE QUALIFIANT MOULAY IDRISS - CPGE FES | FES |
-| 19/12/2026 10:30 | 75/BC/ENSAF/2026 | [ACHAT DE MATERIEL D’ENSEIGNEMENT AU PROFIT DE L’ENSAF DANS LE CADRE DU P.E N°6/2023.](2026-12-19_75-BC-ENSAF-2026_432254.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE FES | MAROC, FES |
-| 19/12/2026 10:00 | 108/FSSM/2026 | [Achat de Matériel d’enseignement au profit de la Faculté des Sciences Semlalia de Marrakech](2026-12-19_108-FSSM-2026_432226.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 18/12/2026 17:30 | BC-260-ISSS-2026 | [Achat de matériel médical au profit du département SS de l’Institut Supérieur des Sciences de la Santé, Université Hassa](2026-12-18_BC-260-ISSS-2026_432142.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 18/12/2026 16:30 | 50/2026/CQA-SAT | [Achat de fournitures scolaires et pédagogiques.](2026-12-18_50-2026-CQA-SAT_432179.md) | Centre de Qualification Agricole de Souk Tlet Allal Tazi | KENITRA |
-| 18/12/2026 15:20 | 48/FMD/2026 | [Acquisition des ouvrages au profit de la Faculté de Médecine Dentaire de Casablanca](2026-12-18_48-FMD-2026_432016.md) | FACULTE DE MEDECINE DENTAIRE DE CASABLANCA | CASABLANCA |
-| 18/12/2026 15:15 | 3-1/12/12/INV/2026 | [Achat de matériel d’enseignement pour l’Ecole supérieure de technologie Laâyoune dans le cadre du projet digital](2026-12-18_3-1-12-12-INV-2026_432055.md) | ECOLE SUPERIEURE DE TECHNOLOGIE LAAYOUNE | LAAYOUNE |
-| 18/12/2026 15:00 | 19/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_19-12-FNC-2026_432019.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | 18/12/FNC/2026 | [Achat de matériel d’enseignement pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-18_18-12-FNC-2026_432009.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 15:00 | Consultation-107/2026 | [Acquisition de matériel scientifique pour les travaux pratiques destinés aux laboratoires des filières en industrie 4.0 ](2026-12-18_Consultation-107-2026_431920.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
-| 18/12/2026 14:00 | 14/12/FNC/2026 | [Achat de matériel de sonorisation pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-18_14-12-FNC-2026_431923.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 18/12/2026 14:00 | 36/2026ESTN_BI | [Achat de manuels et d'ouvrages pour la recherche scientifique.](2026-12-18_36-2026ESTN_BI_428655.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE NADOR | NADOR |

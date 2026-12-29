@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
+
+## Clôturés (190)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 15:00 | C106-2026 | [FOURNITURE ET INSTALLATION D’UNE PORTE COUPE-FEU](2026-12-29_C106-2026_434754.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
-| 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
-
-## Clôturés (189)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 13:00 | 53/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_53-2026_437250.md) | Commune MESKALA | ESSAOUIRA |
 | 28/12/2026 13:00 | 52/2026 | ❌ [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_52-2026_437245.md) | Commune MESKALA | ESSAOUIRA |
 | 28/12/2026 12:00 | 49/2026 | [Achat de produits de peinture , outillage d’application. La peinture est destinée aux travaux d’entretien ,de maintenanc](2026-12-28_49-2026_436373.md) | Arrondissement de BETTANA | SALE |
@@ -112,4 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:40 | 37/2026 | [ACHAT DE PEINTURE.](2026-12-16_37-2026_430147.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
 | 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
 | 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |
-| 15/12/2026 20:40 | 122/2026/BG | [ACHAT DE PEINTURE DESTINÉE AUX LOGEMENTS ADMINISTRATIFS RELEVANT DE LA PROVINCE DE CHEFCHAOUEN.](2026-12-15_122-2026-BG_429787.md) | GOUVERNEUR DE CHEFCHAOUEN | CHEFCHAOUEN |

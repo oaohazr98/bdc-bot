@@ -2,17 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 17:50 | 27/2026 | [Etude géotechnique et structurelle et diagnostic technique approfondi des pavillons A et C relevant du Centre Régional d](2026-12-31_27-2026_438610.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:30 | SAPSB/BC/14/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-14-2026_433967.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
-
-## Clôturés (39)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 12:00 | 21/2026 | [Etudes topographiques du terrain ( environ 35HA) qui abritera le CHU relevant du District sanitaire de Settat SETTAT](2026-12-28_21-2026_435156.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 28/12/2026 11:15 | 15/DR-Tanger/2026 | [Expertise géotechnique et structurelle du mur de soutènement de Complexe ASSADAKA, Quartier Ben Dibane à Tanger.](2026-12-28_15-DR-Tanger-2026_437148.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 10:30 | 76/2026 | [Expertise technique du mur de cloture de l'école ALQODS à Laayoune](2026-12-28_76-2026_436436.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |

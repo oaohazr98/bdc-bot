@@ -2,26 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (37)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 22:30 | 195FCT-FSAC/2026 | [Impressions pour la Journée Scientifique en collaboration avec l'ESITH le 2 Février (Equipe PGMB: laboratoire Santé, Env](2026-12-28_195FCT-FSAC-2026_437440.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 28/12/2026 23:30 | 99/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-28_99-FLSHM-MOH-2026_437453.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MOHAMMADIA |
-| 29/12/2026 09:00 | 074/2026 | [Prestation d’impression de livre pour le compte du Master spécialisé au sein de la faculté des lettres et des sciences h](2026-12-29_074-2026_437413.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 29/12/2026 09:00 | 077/2026 | [Prestation d’impression de livre pour le compte du laboratoire Etudes en Langue et Linguistique de la FLSHAC](2026-12-29_077-2026_437417.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 29/12/2026 09:00 | 076/2026 | [Prestation d’impression de livre pour le compte du Laboratoire de recherche sur les Différenciations Socio-anthropologiq](2026-12-29_076-2026_437416.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 29/12/2026 09:00 | 075/2026 | [Prestation d’impression de livre pour le compte du laboratoire d'études spatiales, culturelles et historiques de la FLSH](2026-12-29_075-2026_437415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 29/12/2026 09:30 | 119/2026 | [Conception graphique et impression de Roll-up destinés à un service relevant de la Direction Régionale de l’ONSSA de Tan](2026-12-29_119-2026_436992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, LARACHE |
-| 29/12/2026 10:00 | 133/2026 | [Prestation de conception, impression et fourniture de tableaux informatifs et de sensibilisation pour les services médic](2026-12-29_133-2026_436761.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
-| 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 29/12/2026 12:00 | 238/2026 | [Prestation d'impression à l'occasion de manifestations culturelle et sportive de l'ENSA Safi](2026-12-29_238-2026_437463.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 29/12/2026 13:10 | 080/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-29_080-2026_437480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 29/12/2026 14:30 | 239/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-29_239-2026_437466.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 29/12/2026 15:30 | 42/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_42-BC-2026_437491.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
-| 29/12/2026 17:00 | 175/ESTS/2026 | [IMPRESSION FEUILLES EXAMEN](2026-12-29_175-ESTS-2026_437507.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 12:00 | 2026/DP/16 | [Impression de l’ouvrage intitulé "شفاه الصمت" / "Labios del silencio" (langues arabe-francais-espagnol-zajal)](2026-12-30_2026-DP-16_429783.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 30/12/2026 12:00 | 18/2026/FONCT | [IMPRESSIONS POUR ORGANISATION DES ACTIVITES SCIENTIFIQUES DE LA FACULTE AU TITRE DE L'ANNEE 2027.](2026-12-30_18-2026-FONCT_437603.md) | FACULTE DE CHARIAA DE FES | FES |
 | 30/12/2026 12:00 | 51/12/PUCD/2026 | [Impression d’articles au profit du laboratoire IGPO de la Faculté polydisciplinaire de Sidi Bennour et du laboratoire ST](2026-12-30_51-12-PUCD-2026_437564.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
@@ -43,11 +27,31 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:05 | 46/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-30_46-BC-2026_438058.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 30/12/2026 17:30 | 11/2026/CRIDOE | [achat de supports imprimés et d'articles promotionnels au profit du Centre Régional d'Investissement de Dakhla Oued Edda](2026-12-30_11-2026-CRIDOE_437961.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 30/12/2026 18:25 | BCN55DR-FES/2026 | [Prestations D’impression des Diplômes des Centres relevant de la Direction Régionale de l’Entraide Nationale de la Régio](2026-12-30_BCN55DR-FES-2026_438090.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
+| 31/12/2026 16:20 | R1BCDGST17/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-31_R1BCDGST17-2026_438605.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
+| 31/12/2026 18:30 | 82/26 | [FRAIS D'IMPRESSION](2026-12-31_82-26_438683.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (351)
+## Clôturés (367)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 17:00 | 175/ESTS/2026 | [IMPRESSION FEUILLES EXAMEN](2026-12-29_175-ESTS-2026_437507.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 15:30 | 42/BC/2026 | [IMPRESSION DES DOCUMENTS AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_42-BC-2026_437491.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
+| 29/12/2026 15:00 | 92/FMPM/2026 | [Prestation d’impression au profit de la faculté de médecine et de pharmacie de Marrakech.](2026-12-29_92-FMPM-2026_436818.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 29/12/2026 14:30 | 72/BC/2026 | [Prestation d'impression des examens du contrôle continu au profit des élèves des établissements pionniers de l'enseignem](2026-12-29_72-BC-2026_437348.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 29/12/2026 14:30 | 239/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-29_239-2026_437466.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 29/12/2026 13:10 | 080/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-29_080-2026_437480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 12:00 | 238/2026 | [Prestation d'impression à l'occasion de manifestations culturelle et sportive de l'ENSA Safi](2026-12-29_238-2026_437463.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 29/12/2026 10:00 | 133/2026 | [Prestation de conception, impression et fourniture de tableaux informatifs et de sensibilisation pour les services médic](2026-12-29_133-2026_436761.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 29/12/2026 10:00 | 124/FSSM/2026 | [Prestation d'Impression personnalisée pour la Faculté des Sciences Semlalia de Marrakech.](2026-12-29_124-FSSM-2026_436683.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 29/12/2026 09:30 | 119/2026 | [Conception graphique et impression de Roll-up destinés à un service relevant de la Direction Régionale de l’ONSSA de Tan](2026-12-29_119-2026_436992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, LARACHE |
+| 29/12/2026 09:00 | 074/2026 | [Prestation d’impression de livre pour le compte du Master spécialisé au sein de la faculté des lettres et des sciences h](2026-12-29_074-2026_437413.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 077/2026 | [Prestation d’impression de livre pour le compte du laboratoire Etudes en Langue et Linguistique de la FLSHAC](2026-12-29_077-2026_437417.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 076/2026 | [Prestation d’impression de livre pour le compte du Laboratoire de recherche sur les Différenciations Socio-anthropologiq](2026-12-29_076-2026_437416.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 29/12/2026 09:00 | 075/2026 | [Prestation d’impression de livre pour le compte du laboratoire d'études spatiales, culturelles et historiques de la FLSH](2026-12-29_075-2026_437415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 28/12/2026 23:30 | 99/FLSHM-MOH/2026 | [Impression d'un ouvrage](2026-12-28_99-FLSHM-MOH-2026_437453.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MOHAMMADIA |
+| 28/12/2026 22:30 | 195FCT-FSAC/2026 | [Impressions pour la Journée Scientifique en collaboration avec l'ESITH le 2 Février (Equipe PGMB: laboratoire Santé, Env](2026-12-28_195FCT-FSAC-2026_437440.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 18:30 | 070/2026 | [impression des supports de communication pour différentes formation et séminaires au profit Master spécialisé de la FLSH](2026-12-28_070-2026_437395.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 28/12/2026 18:30 | 10/2026 | [IMPRESSION ET FAÇONNAGE DE CHEMISES CARTONNÉES NÉCESSAIRES AU FONCTIONNEMENT DE L’AGENCE URBAINE DE LAAYOUNE SAKIA EL HA](2026-12-28_10-2026_437365.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
 | 28/12/2026 17:50 | BC26/2026/ABHM | [Frais d’édition et d’impression](2026-12-28_BC26-2026-ABHM_437189.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
@@ -132,19 +136,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 47/2026 | [Impression des cachets et impression sur Papiers et sur différents tissus au profit la Direction Provinciale du MENPFPQ ](2026-12-24_47-2026_434818.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHICHAOUA | CHICHAOUA |
 | 24/12/2026 15:00 | 17/2026 | [Prestation d'impression des devoirs de contrôle continu au profit des élèves des établissements pionniers (Riyada) de la](2026-12-24_17-2026_434721.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TIZNIT | TIZNIT |
 | 24/12/2026 15:00 | 26/2026 | [Impression des feuilles d’examens au profit des FSJP de Ksar El Kebir et Tétouan et du FEG de Tétouan – Université Abdel](2026-12-24_26-2026_434961.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
-| 24/12/2026 15:00 | 47/2026 | [Impression d’ouvrage pour les Laboratoires de la Faculté des Lettres et des Sciences Humaines Saïs Fès 9081044](2026-12-24_47-2026_434416.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
-| 24/12/2026 14:15 | 25/2026 | [Frais d'impression au profit de laboratoire de LARGESS de la FEG d’El Jadida au titre de l’année 2026.](2026-12-24_25-2026_435008.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 14:00 | 84/2026 | [Frais de publicité, d'impression et de production de supports audio-visuels relative à l’organisation de la foire provin](2026-12-24_84-2026_434583.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
-| 24/12/2026 14:00 | 24/2026 | [Frais d'impression un ouvrage en faveur d’équipe de recherche de laboratoire de LARGESS de la FEG d’El Jadida au titre d](2026-12-24_24-2026_434984.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 14:00 | 57/12/FNC2026 | [Impression d’ouvrage pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-24_57-12-FNC2026_434301.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 24/12/2026 14:00 | 56/12/FNC2026 | [Impression d’ouvrage pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-24_56-12-FNC2026_434299.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 24/12/2026 14:00 | 162/2026 | [Conception, impression et fourniture de supports de communication (banderole, affiches, programmes et affiche pour pupit](2026-12-24_162-2026_427462.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 24/12/2026 13:00 | 23/FNC/2026/FSAO | [Prestation d’impression des actes du colloque international sur la poésie amazighe 2026.](2026-12-24_23-FNC-2026-FSAO_434794.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 24/12/2026 13:00 | 13/CPMAC/2026 | [Imprission sur des articles textiles et d'accessoires promotionnels personnalisés à l'effigie de la (CPMAC).](2026-12-24_13-CPMAC-2026_434907.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
-| 24/12/2026 13:00 | 11/CPMAC/2026 | [Impression sur supports de communication institutionnelle et d'articles promotionnels personnalisés au logo de la CPMAC.](2026-12-24_11-CPMAC-2026_434878.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
-| 24/12/2026 12:00 | 26/2026 | [Prestations d’impression, de tirage, de reproduction](2026-12-24_26-2026_434437.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
-| 24/12/2026 12:00 | 08/FSJPM/2026 | [Impression des ouvrages](2026-12-24_08-FSJPM-2026_434802.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE MARRAKECH | MAROC, MARRAKECH |
-| 24/12/2026 12:00 | 07/FSJPM/2026 | [Impression des ouvrages](2026-12-24_07-FSJPM-2026_434793.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE MARRAKECH | MAROC, MARRAKECH |
-| 24/12/2026 12:00 | 021/FLLAS/2026 | [Impression des feuilles d’examen au profit de la Faculté des Langues, Lettres et Arts de Safi](2026-12-24_021-FLLAS-2026_434688.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
-| 24/12/2026 12:00 | 91/12/FNC/2026 | [Conception et Impression des livres](2026-12-24_91-12-FNC-2026_434664.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
-| 24/12/2026 12:00 | 90/12/FNC/2026 | [Objet de la prestation : Conception et impression des agendas pour le compte de la Faculté des Lettres d’El Jadida.](2026-12-24_90-12-FNC-2026_434661.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |

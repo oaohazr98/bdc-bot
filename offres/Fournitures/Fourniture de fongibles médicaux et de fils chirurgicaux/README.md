@@ -6,14 +6,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 12:00 | 82/2026/SAPP/GSTTTA | [Achat des dispositifs médicaux pour le service de chirurgie cardiovasculaire](2026-12-29_82-2026-SAPP-GSTTTA_437208.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 30/12/2026 15:00 | 63/2026/81700 | [Achat des consommables médicaux pour la polyclinique CNSS SETTAT.](2026-12-30_63-2026-81700_437821.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 31/12/2026 20:00 | 83/2026/SAPP/GSTTTA | [Achat des dispositifs médicaux pour le service de chirurgie cardiovasculaire](2026-12-31_83-2026-SAPP-GSTTTA_438713.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (86)
+## Clôturés (87)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 12:00 | 82/2026/SAPP/GSTTTA | [Achat des dispositifs médicaux pour le service de chirurgie cardiovasculaire](2026-12-29_82-2026-SAPP-GSTTTA_437208.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | HER/49/2026 | [ACHAT DE FONGIBLE MEDICAUX ( CONTENEUR DE TRANSPORT STERILE )](2026-12-28_HER-49-2026_436327.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 12:00 | 20/2026 | [Achat de fongible pour la Division Hospitalier relevant du District de Settat](2026-12-28_20-2026_435142.md) | DISTRICT SANITAIRE SETTAT | SETTAT |
 | 28/12/2026 11:45 | BCHMS/54/2026 | [ACHAT DE FONGIBLES MEDICAUX](2026-12-28_BCHMS-54-2026_436063.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |

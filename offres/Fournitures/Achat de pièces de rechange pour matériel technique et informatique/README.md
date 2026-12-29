@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 10:00 | BC-153-PR-2026 | [Achat des cartouches d’imprimantes et de photocopieurs au profit de de l’INNIA de Settat.](2026-12-29_BC-153-PR-2026_437217.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
-| 29/12/2026 12:00 | 89/2026/SAD/GSTTTA | [L’Achat des Fournitures d’Informatique pour les besoins de l’Hôpital Universitaire Général Mohammed VI de Tanger.](2026-12-29_89-2026-SAD-GSTTTA_437215.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 29/12/2026 20:40 | 181/ESTS/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-29_181-ESTS-2026_437523.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 12:00 | 184/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Technique signé et cacheté obligatoire avant l'ouverture de l'avis d'a](2026-12-30_184-ESTS-2026_437605.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 12:00 | 151/2026 | [Achat cartouche de toner authentique pour des immprimantes: MFP M477fnw et MFP M479fnw](2026-12-30_151-2026_437584.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 30/12/2026 12:00 | 75/FSTBM/2026 | [Achat de disques SSD internes pour matériel informatique pour les structures de recherche et départements de la Faculté ](2026-12-30_75-FSTBM-2026_437551.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -16,10 +13,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 66/2026 | [Achat de matériel et petit outillage.](2026-12-30_66-2026_437922.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:20 | 04-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-30_04-26-BF-ERMO_437924.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 
-## Clôturés (139)
+## Clôturés (142)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 20:40 | 181/ESTS/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-29_181-ESTS-2026_437523.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 12:00 | 89/2026/SAD/GSTTTA | [L’Achat des Fournitures d’Informatique pour les besoins de l’Hôpital Universitaire Général Mohammed VI de Tanger.](2026-12-29_89-2026-SAD-GSTTTA_437215.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 29/12/2026 10:00 | BC-153-PR-2026 | [Achat des cartouches d’imprimantes et de photocopieurs au profit de de l’INNIA de Settat.](2026-12-29_BC-153-PR-2026_437217.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 28/12/2026 16:00 | BC-58.26/I/DR5 | [Achat des pièces de rechange pour matériel informatique au profit du personnel de la direction régionale de l’ONSSA de D](2026-12-28_BC-58-26-I-DR5_437197.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 28/12/2026 15:00 | 105-BC-ENSA-2026 | [achat de la fourniture scientifique au profit de l’ENSA de Berrechid](2026-12-28_105-BC-ENSA-2026_437082.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 14:00 | 103-BC-ENSA-2026 | [achat de pièces de rechange pour matériel technique](2026-12-28_103-BC-ENSA-2026_436909.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
@@ -117,6 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 20:55 | 11/2026 | [Fourniture pour matériel technique et informatique](2026-12-14_11-2026_429556.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
 | 14/12/2026 17:30 | 25/2026 | [Achat de fourniture informatique](2026-12-14_25-2026_429489.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 14/12/2026 15:00 | 22/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_22-2026_429276.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
-| 14/12/2026 15:00 | 20/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_20-2026_429118.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |
-| 14/12/2026 15:00 | 31/FNC/2026 | [Achat de fournitures informatique pour le compte de l' ENCG- DAKHLA](2026-12-14_31-FNC-2026_429389.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
-| 14/12/2026 12:00 | 32/2026 | [ACHAT DE FOURNITURES ET PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-14_32-2026_427636.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |

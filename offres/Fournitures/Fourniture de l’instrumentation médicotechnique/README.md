@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 11:00 | BCHSR/70/2026 | [Achat d'instrumentation médico-technique](2026-12-29_BCHSR-70-2026_436747.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 29/12/2026 11:00 | BCHSR/69/2026 | [Achat d'instrumentation médico-technique](2026-12-29_BCHSR-69-2026_436722.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 29/12/2026 11:00 | BCHSR/68/2026 | [Achat d'instrumentation médico-technique](2026-12-29_BCHSR-68-2026_436715.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
-| 29/12/2026 14:00 | 85/2026/SAD/GSTTTA | [L’Achat des instruments de la greffe de cornée pour le service d’ophtalmologie.](2026-12-29_85-2026-SAD-GSTTTA_435986.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 30/12/2026 13:55 | HLAT/20/2026 | [ACHAT D'INSTRUMENTATION MEDICALE](2026-12-30_HLAT-20-2026_437797.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 14:30 | 104/2026/DMSPSD | [Achat d’instrumentation médicotechnique destinées aux SRES relevant de la Délégation du Ministère de la Santé et de la P](2026-12-30_104-2026-DMSPSD_437832.md) | Délégation Provinciale de Driouch | DRIOUCH |
 
-## Clôturés (38)
+## Clôturés (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 14:00 | 85/2026/SAD/GSTTTA | [L’Achat des instruments de la greffe de cornée pour le service d’ophtalmologie.](2026-12-29_85-2026-SAD-GSTTTA_435986.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 29/12/2026 11:00 | BCHSR/70/2026 | [Achat d'instrumentation médico-technique](2026-12-29_BCHSR-70-2026_436747.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 29/12/2026 11:00 | BCHSR/69/2026 | [Achat d'instrumentation médico-technique](2026-12-29_BCHSR-69-2026_436722.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
+| 29/12/2026 11:00 | BCHSR/68/2026 | [Achat d'instrumentation médico-technique](2026-12-29_BCHSR-68-2026_436715.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 28/12/2026 11:40 | HER/52/2026 | [ACHAT D'INSTRUMENTATION MEDICO-TECHNIQUE](2026-12-28_HER-52-2026_437006.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 11:00 | R2/BCHSR/49/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-49-2026_434023.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |
 | 28/12/2026 11:00 | R2/BCHSR/47/2026 | [Achat d'instrumentation médico-technique.](2026-12-28_R2-BCHSR-47-2026_434011.md) | GSTRSK - HOPITAL DES SPÉCIALITÉS | RABAT |

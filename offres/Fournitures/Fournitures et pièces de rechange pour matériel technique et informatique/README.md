@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 22:00 | 190FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_190FCT-FSAC-2026_437284.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 29/12/2026 09:00 | 27/12/HB/2026 | [Achat de Matériel informatique](2026-12-29_27-12-HB-2026_437370.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 29/12/2026 10:30 | 25/2026/AREP-MS | [Achat de fourniture informatique au profit de l’Agence Régionale d'Exécution des Projets - Marrakech Safi.](2026-12-29_25-2026-AREP-MS_436952.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION MARRAKECH SAFI | MARRAKECH |
-| 29/12/2026 12:00 | 102/2026 | [Achat de fournitures informatiques de bureau pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_102-2026_436929.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 29/12/2026 12:00 | 80/FSR/2026 | [Achat de fournitures informatiques pour les besoins de de la faculté des Sciences 4 Avenue Ibn Battouta, Rabat](2026-12-29_80-FSR-2026_437023.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 105/FSR/2026 | [Achat de fournitures informatiques dans le cadre du programme Al Khawarizmi-5- pour les besoins de la Faculté des Scienc](2026-12-29_105-FSR-2026_437398.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 108/FSR/2026 | [Achat de fournitures informatiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_108-FSR-2026_437430.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | OFP/DOSI/540/2026 | [Acquisition des bandes de sauvegarde](2026-12-30_OFP-DOSI-540-2026_437101.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |
 | 30/12/2026 12:00 | 40/FLAM/2026 | [Achat de fournitures informatiques au profit de la Cité des Langues et de Culture](2026-12-30_40-FLAM-2026_437659.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 30/12/2026 13:00 | 390FSTM/2026 | [Achat de fournitures informatiques](2026-12-30_390FSTM-2026_437688.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -33,11 +26,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 80/12/FNC2026 | [Achat de fourniture informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_80-12-FNC2026_437898.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:30 | 115/2026/ESTg/GSTTTA | [achat de fongibles informatiques pour district sanitaire de Tanger](2026-12-30_115-2026-ESTg-GSTTTA_438069.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 30/12/2026 17:45 | 116/12/FNC/2026 | [Achat de Fournitures informatiques](2026-12-30_116-12-FNC-2026_438095.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 31/12/2026 16:25 | 67/2026/CRRAE | [Achat de Fourniture Informatique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-31_67-2026-CRRAE_438624.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 31/12/2026 17:00 | 93/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-31_93-2026-DRF_438640.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (389)
+## Clôturés (396)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 12:00 | 102/2026 | [Achat de fournitures informatiques de bureau pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_102-2026_436929.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
+| 29/12/2026 12:00 | 80/FSR/2026 | [Achat de fournitures informatiques pour les besoins de de la faculté des Sciences 4 Avenue Ibn Battouta, Rabat](2026-12-29_80-FSR-2026_437023.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 12:00 | 105/FSR/2026 | [Achat de fournitures informatiques dans le cadre du programme Al Khawarizmi-5- pour les besoins de la Faculté des Scienc](2026-12-29_105-FSR-2026_437398.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 12:00 | 108/FSR/2026 | [Achat de fournitures informatiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_108-FSR-2026_437430.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 10:30 | 25/2026/AREP-MS | [Achat de fourniture informatique au profit de l’Agence Régionale d'Exécution des Projets - Marrakech Safi.](2026-12-29_25-2026-AREP-MS_436952.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION MARRAKECH SAFI | MARRAKECH |
+| 29/12/2026 09:00 | 27/12/HB/2026 | [Achat de Matériel informatique](2026-12-29_27-12-HB-2026_437370.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 28/12/2026 22:00 | 190FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-28_190FCT-FSAC-2026_437284.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 28/12/2026 15:45 | 96-2026-BF | [Achat de fournitures informatiques dans le cadre de renforcement des effectifs des étudiants inscrits dans les domaines ](2026-12-28_96-2026-BF_437369.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 14:00 | 190/2026 | [Achat de consommables et de pièces de rechange pour imprimantes et photocopieurs au profit de la Faculté de Médecine et ](2026-12-28_190-2026_437278.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
 | 28/12/2026 12:00 | 17/12/HB/2026 | [Fournitures informatiques – Projet SMART VISION SYSTEM FOR EARLY GASTRO](2026-12-28_17-12-HB-2026_436193.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -131,10 +133,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 18:15 | 1/FNC/2026 | [Achat de Fourniture Informatique](2026-12-23_1-FNC-2026_434575.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
 | 23/12/2026 18:00 | 13/FNC/2026 | [Achat de Fourniture Informatique](2026-12-23_13-FNC-2026_434566.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 23/12/2026 18:00 | Consultation150-2026ENSAM | [Achat de kit de Nettoyage au profit de L'ENSAM de Meknès](2026-12-23_Consultation150-2026ENSAM_433327.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 23/12/2026 17:20 | 43-ABHOER-2026 | [Achat de consommables et pièces de rechange](2026-12-23_43-ABHOER-2026_434528.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
-| 23/12/2026 17:00 | 8/FNC/2026 | [Achat de fourniture informatique](2026-12-23_8-FNC-2026_434548.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
-| 23/12/2026 15:30 | 062/2026 | [Achat de fournitures informatiques au profit Master spécialisés de la faculté des lettres et des sciences humaines Ain C](2026-12-23_062-2026_434410.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 23/12/2026 14:45 | 05-2026 | [Achat Toner Imprimante Multifonctions](2026-12-23_05-2026_434363.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
-| 23/12/2026 12:30 | 8/1/FNC/2026 | [Achat de fournitures Informatiques pour le laboratoire 2GBEI](2026-12-23_8-1-FNC-2026_434186.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 23/12/2026 12:20 | 197/FSK/2026 | [Achat de Fournitures informatiques pour le département de Géologie (Pr. Mohamed Benammi)](2026-12-23_197-FSK-2026_434153.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 23/12/2026 12:00 | 14-12/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-23_14-12-2026_429147.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |

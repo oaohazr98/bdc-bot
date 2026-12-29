@@ -2,20 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 12:00 | HER/47/2026 | [REPARATION DES RESPIRATEURS DE REANIMATION](2026-12-29_HER-47-2026_435678.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 29/12/2026 12:00 | 84/FLB/2026 | [Réparation et maintenance de matériel technique Visite des lieux obligatoire : Lundi 28 décembre 2026 de 10h00 à 12h00](2026-12-29_84-FLB-2026_436743.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 29/12/2026 12:00 | 135/2026 | [intervention de remise en état et mise à niveau du dispositif de contrôle d’accès de l’ascenseur de la polyclinique CNSS](2026-12-29_135-2026_436889.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
-| 29/12/2026 12:00 | HLAT/18/2026 | [ENTRETIEN ET REPARATION DES PHOTOCOPIEURS](2026-12-29_HLAT-18-2026_437361.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 29/12/2026 12:00 | 38/ENSSUP/2026 | [Entretien et réparation de mobilier au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_38-ENSSUP-2026_437400.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
-| 29/12/2026 12:00 | 39/ENSSUP/2026 | [Entretien et réparation des installations techniques au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_39-ENSSUP-2026_437411.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
-| 29/12/2026 12:00 | 33/2026/Menara | [Entretien et réparation de matériel technique, de mobilier et des installations techniques.](2026-12-29_33-2026-Menara_437435.md) | Arrondissement MENARA | MARRAKECH |
-| 29/12/2026 14:00 | 31/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel de bureau « Climatiseurs » pour le compte de la Direction Régionale ](2026-12-29_31-FONC-DRCAFM-2025_437468.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | FES, MEKNES, IFRANE, SEFROU, BOULEMANE, TAZA |
-| 29/12/2026 16:00 | 61/2026/81700 | [remise en état de fauteuils convertibles en une seule place avec habillage en simili cuir](2026-12-29_61-2026-81700_437372.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
-| 29/12/2026 17:00 | 126/FSSM/2026 | [Entretien et réparation des ascenseurs de la Faculté des Sciences Semlalia de Marrakech (5 ascenseurs).](2026-12-29_126-FSSM-2026_437482.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
@@ -47,11 +37,23 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 12:00 | 09/2026 | [Réparation et remise en état de marche l'amplificateur de brillance](2026-12-31_09-2026_437757.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 08/2026 | [Demande de maintenance et de remise en état de marche de 3 climatiseurs gainables à l’hôpital de référence de KHemisset](2026-12-31_08-2026_437751.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 16:00 | 07/2026/SMG | [Entretien et réparation des photocopieurs et scanners de l’Office Régional de Mise en Valeur Agricole du Loukkos.](2026-12-31_07-2026-SMG_438036.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
+| 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
+| 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (273)
+## Clôturés (283)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 17:00 | 126/FSSM/2026 | [Entretien et réparation des ascenseurs de la Faculté des Sciences Semlalia de Marrakech (5 ascenseurs).](2026-12-29_126-FSSM-2026_437482.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 29/12/2026 16:00 | 61/2026/81700 | [remise en état de fauteuils convertibles en une seule place avec habillage en simili cuir](2026-12-29_61-2026-81700_437372.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 29/12/2026 14:00 | 31/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel de bureau « Climatiseurs » pour le compte de la Direction Régionale ](2026-12-29_31-FONC-DRCAFM-2025_437468.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | FES, MEKNES, IFRANE, SEFROU, BOULEMANE, TAZA |
+| 29/12/2026 12:00 | HER/47/2026 | [REPARATION DES RESPIRATEURS DE REANIMATION](2026-12-29_HER-47-2026_435678.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
+| 29/12/2026 12:00 | 84/FLB/2026 | [Réparation et maintenance de matériel technique Visite des lieux obligatoire : Lundi 28 décembre 2026 de 10h00 à 12h00](2026-12-29_84-FLB-2026_436743.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 29/12/2026 12:00 | 135/2026 | [intervention de remise en état et mise à niveau du dispositif de contrôle d’accès de l’ascenseur de la polyclinique CNSS](2026-12-29_135-2026_436889.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 29/12/2026 12:00 | HLAT/18/2026 | [ENTRETIEN ET REPARATION DES PHOTOCOPIEURS](2026-12-29_HLAT-18-2026_437361.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 29/12/2026 12:00 | 38/ENSSUP/2026 | [Entretien et réparation de mobilier au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_38-ENSSUP-2026_437400.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 29/12/2026 12:00 | 39/ENSSUP/2026 | [Entretien et réparation des installations techniques au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_39-ENSSUP-2026_437411.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 29/12/2026 12:00 | 33/2026/Menara | [Entretien et réparation de matériel technique, de mobilier et des installations techniques.](2026-12-29_33-2026-Menara_437435.md) | Arrondissement MENARA | MARRAKECH |
 | 28/12/2026 16:00 | FSJESM/BF36/2026 | [Travaux de réhabilitation et de remise en état des fauteuils de la salle de conférences de la Faculté des Sciences Jurid](2026-12-28_FSJESM-BF36-2026_436616.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 28/12/2026 16:00 | 45-ABHOER-2026 | [Entretien et réparation des climatiseurs de l’Agence du Bassin Hydraulique de l’Oum Er-Rabia.](2026-12-28_45-ABHOER-2026_437105.md) | AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA | BENI MELLAL |
 | 28/12/2026 15:00 | OFPPT/DRBK/CFPGA/13/2026 | [Entretien et réparation du matériel et outillage au profit de l’ISTA OUAOUIZERTH relevant du complexe de formation profe](2026-12-28_OFPPT-DRBK-CFPGA-13-2026_436710.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
@@ -142,13 +144,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 18:00 | 11/2026 | [Entretien, réparation et remise en état de fonctionnement des installations frigorifiques, des équipements de cuisson, d](2026-12-23_11-2026_434056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 23/12/2026 16:30 | 01/12/BC/2026 | [Prestations de maintenance et de réparation du matériel technique pour le compte du Complexe Horticole d’Agadir.](2026-12-23_01-12-BC-2026_434521.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
 | 23/12/2026 16:00 | 80/CUT/2026 | [Entretien et réparation des matériels de la Cité Universitaire de Tétouan.](2026-12-23_80-CUT-2026_434402.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 23/12/2026 16:00 | OFP/DRFM/CFBTP/N16/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques service destinés à la formati](2026-12-23_OFP-DRFM-CFBTP-N16-2026_433956.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE BTP FES | MAROC, FES |
-| 23/12/2026 15:30 | 23/2026 | [Prestations de maintenance des infrastructures et des équipements scolaires pour Les Etablissent scolaires relevant à La](2026-12-23_23-2026_434429.md) | DELEGATION DU MINISTERE DE L'EDUCATION NATIONALE D'AOUSSERD | AOUSSERD |
-| 23/12/2026 15:00 | 33/2026-BC-AUAH | [Entretien, maintenance et réparation avec pièces de rechanges de matériels de bureau.](2026-12-23_33-2026-BC-AUAH_434375.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
-| 23/12/2026 14:30 | 08/2026 | [Fourniture, pose et mise en état de marche des groupes frigorifiques d’une chambre froide positive complète au niveau de](2026-12-23_08-2026_434256.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-| 23/12/2026 14:00 | 73/2026 | [Entretien et réparation du matériel de bureau et materiels informatiques .au profit des etablissements scolaires et les ](2026-12-23_73-2026_433747.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | LAAYOUNE |
-| 23/12/2026 13:00 | 77/flb/2026 | [Réparation et maintenance de matériel technique Visite des lieux obligatoire : Mardi 22 décembre 2026 de 10h00 à 12h00](2026-12-23_77-flb-2026_434111.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 23/12/2026 13:00 | 103/2026 | [Entretien courant bimensuel d’un ascenseur de marque OTIS à l’annexe de la commune de Kénitra.](2026-12-23_103-2026_434172.md) | Commune urbaine de KENITRA | KENITRA |
-| 23/12/2026 13:00 | 26/BI/2026/STT | [Achat d’une prestation d’entretien et réparation du réseau informatique au profit du Centre Régional de la Recherche Agr](2026-12-23_26-BI-2026-STT_434122.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
-| 23/12/2026 12:10 | 29/2026 | [Maintenance de matériel de la buanderie ; chaudière et menuiserie](2026-12-23_29-2026_434064.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 23/12/2026 12:00 | FSBM_BC_136/26 | [Entretien et réparation de matériel scientifique et de laboratoire (LCPMA)](2026-12-23_FSBM_BC_136-26_433975.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |

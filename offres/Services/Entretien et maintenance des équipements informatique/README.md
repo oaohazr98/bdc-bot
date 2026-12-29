@@ -2,24 +2,26 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 21:00 | 229/2026 | [Entretien et maintenance des équipements informatiques au profit de l'ENSA Safi](2026-12-28_229-2026_437107.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 29/12/2026 09:00 | 36/2026 | [Entretien et réparation de matériel informatique](2026-12-29_36-2026_436736.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
-| 29/12/2026 10:00 | BC-156-PR-2026 | [Diagnostic, remise en état et mise à niveau de la plateforme Cloud privé basé sur Dell VxRail.](2026-12-29_BC-156-PR-2026_437211.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
-| 29/12/2026 12:00 | 16/2026/DRANEFBMK | [Entretien et réparation du matériel informatique relevant de la Direction régionale de l’Agence nationale des eaux et fo](2026-12-29_16-2026-DRANEFBMK_436732.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA |
-| 29/12/2026 14:00 | 30/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-29_30-FONC-DRCAFM-2025_437465.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
-| 29/12/2026 16:00 | 29/2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-29_29-2026-DRANEF-SM-SAF_437437.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 30/12/2026 13:50 | 73/CAO/2026 | ❌ [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_73-CAO-2026_437779.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 30/12/2026 15:00 | 74/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_74-CAO-2026_437850.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 30/12/2026 15:30 | 34/2026/Menara | [Entretien et réparation courant de matériel informatique.](2026-12-30_34-2026-Menara_437910.md) | Arrondissement MENARA | MAROC, MARRAKECH |
+| 31/12/2026 18:00 | BC62/DR-FES/2026 | [Entretien et réparation du matériel de la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et des cen](2026-12-31_BC62-DR-FES-2026_438681.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
+| 31/12/2026 18:20 | 61/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_61-2026-BC-AMSSNuR_438682.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 
-## Clôturés (96)
+## Clôturés (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 16:00 | 29/2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-29_29-2026-DRANEF-SM-SAF_437437.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
+| 29/12/2026 14:00 | 30/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-29_30-FONC-DRCAFM-2025_437465.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
+| 29/12/2026 12:00 | 16/2026/DRANEFBMK | [Entretien et réparation du matériel informatique relevant de la Direction régionale de l’Agence nationale des eaux et fo](2026-12-29_16-2026-DRANEFBMK_436732.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, KHENIFRA |
+| 29/12/2026 10:00 | BC-156-PR-2026 | [Diagnostic, remise en état et mise à niveau de la plateforme Cloud privé basé sur Dell VxRail.](2026-12-29_BC-156-PR-2026_437211.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
+| 29/12/2026 09:00 | 36/2026 | [Entretien et réparation de matériel informatique](2026-12-29_36-2026_436736.md) | Commune IDAOUGNIDIF | MAROC, CHTOUKA-AIT BAHA |
+| 28/12/2026 21:00 | 229/2026 | [Entretien et maintenance des équipements informatiques au profit de l'ENSA Safi](2026-12-28_229-2026_437107.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 28/12/2026 18:30 | 81/BC/2026 | [PRESTATION DE MAINTENANCE (RÉPARATION ET REMPLACEMENT DE LA LAMPE) DES VIDÉOPROJECTEURS DES ÉTABLISSEMENTS SCOLAIRES REL](2026-12-28_81-BC-2026_437392.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 28/12/2026 15:30 | 71/2026 | [Le présent avis a pour objet la révision et la réparation de matériel informatique (deux imprimantes multifonctions et u](2026-12-28_71-2026_437326.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 15/2026 | [L’exécution des prestations de refonte de l’architecture existante de l’infrastructure du SI](2026-12-28_15-2026_436452.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
@@ -114,5 +116,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 11/12/2026 14:00 | 39/2026/DRCTTH | [ENTRETIEN ET MAINTENANCE INFORMATIQUE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE REGION TANGER TETOUAN AL HOCEIMA](2026-12-11_39-2026-DRCTTH_426107.md) | DIRECTEUR REGIONAL DE LA CULTURE TANGER-TETOUAN-AL HOCEIMA | TANGER-ASSILAH |
 | 11/12/2026 14:00 | 45-2026 | [Maintenance et réparation de photocopieurs multifonctions au profit de l'ENAM.](2026-12-11_45-2026_426078.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |
 | 11/12/2026 14:00 | 16/2026 | [ENTRETIEN ET REPARATION DU MATERIEL INFORMATIQUE](2026-12-11_16-2026_425845.md) | DELEGATION DES PECHES MARITIMES TANTAN | TAN-TAN |
-| 11/12/2026 12:10 | 54/2026/DRSPSRO | [Entretien et réparation du matériel informatique destiné à la DRSPSRO.](2026-12-11_54-2026-DRSPSRO_425653.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 11/12/2026 12:00 | 07/2026 | [Entretien et maintenance des équipement informatique.](2026-12-11_07-2026_425744.md) | CONSERVATEUR DU PARC SHELLA RABAT | RABAT |

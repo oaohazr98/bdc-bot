@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 12:00 | 36/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique.](2026-12-29_36-2026-BC-AUAH_436989.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 30/12/2026 12:30 | 76/2026 | [ACHAT DES FOURNITURES D'IMPRESSION , AU PROFIT DES ETABLISSEMENTS SCOLAIRES ET DES SERVICES ADMINISTRATIFS RELEVANT DE L](2026-12-30_76-2026_437663.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 30/12/2026 12:45 | 98-2026-BF | [Achat de produits d’impression pour les photocopieuse au centre de tirage.](2026-12-30_98-2026-BF_437704.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 30/12/2026 14:30 | 17/2026 | [PUBLICITÉ DES ACTIVITÉS DE L'ARRONDISSEMENT AL FIDA](2026-12-30_17-2026_437758.md) | Arrondissement de AL-FIDA | CASABLANCA |
@@ -15,10 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:30 | 02-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d’œuvre (Impression) destinée à la formation des stagiaires de la Cité des Métiers et des Compétence](2026-12-30_02-26-BF-MO-IMPRESSION-CMC_437977.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 31/12/2026 17:55 | 18/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_18-2026_438089.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 
-## Clôturés (91)
+## Clôturés (92)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 12:00 | 36/2026-BC-AUAH | [Prestation d'impression et de reproduction photographique.](2026-12-29_36-2026-BC-AUAH_436989.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
 | 28/12/2026 15:30 | 42/DR-Marrakech/2026 | [Prestation d’impression des Roll up au profit de la Direction Régionale de l’Entraide Nationale de la Région Marrakech –](2026-12-28_42-DR-Marrakech-2026_436975.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 28/12/2026 12:30 | 16/2026 | [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-28_16-2026_436402.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 28/12/2026 12:00 | 01-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d'œuvre destinée à la formation des stagiaires de la Cité des Métiers et des Compétences Marrakech r](2026-12-28_01-26-BF-MO-IMPRESSION-CMC_436696.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |

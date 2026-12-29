@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 10:00 | BC62/2026/91100 | [Conception et impression en couleur des flyers recto-verso des points de proximité pour les agences rattachées à la Dire](2026-12-30_BC62-2026-91100_437178.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
+| 31/12/2026 17:04 | 133/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani.](2026-12-31_133-2026-81000_438628.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 
 ## Clôturés (26)
 

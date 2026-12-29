@@ -2,22 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
-| 29/12/2026 12:00 | 57/2026/81700 | [ACHAT d’HABILLEMENT DE TRAVAL AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_57-2026-81700_437181.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 13:00 | 18/2026 | [Achat de vêtements spéciaux, d’hygiène, de sécurité et de protection pour le compte des entités relevant de la DRSM.](2026-12-30_18-2026_437706.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 15:10 | 506/ENA/2026 | [Achat d'habillement pour l'ENA de Meknès](2026-12-30_506-ENA-2026_437795.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 30/12/2026 16:00 | 30/2026/CRRAK | [Achat d’habillement de travail.](2026-12-30_30-2026-CRRAK_437917.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 30/12/2026 16:15 | 45/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-30_45-2026-INRH-CRDAKHLA_437895.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
 | 30/12/2026 22:00 | BC/DSS/4/2026 | [Achat d'habillement au profit du personnel relevant du District Sanitaire Salé](2026-12-30_BC-DSS-4-2026_438001.md) | DISTRICT SANITAIRE SALE | SALE |
 
-## Clôturés (144)
+## Clôturés (146)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 12:00 | 57/2026/81700 | [ACHAT d’HABILLEMENT DE TRAVAL AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_57-2026-81700_437181.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 29/12/2026 10:00 | 58/2026 | [Fourniture des gilets matelassés sans manches pour les personnels de l’Entraide Nationale](2026-12-29_58-2026_436440.md) | ENTRAIDE NATIONALE | RABAT |
 | 28/12/2026 16:00 | BC43/2026/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2026-12-28_BC43-2026-ABHS_436168.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 28/12/2026 16:00 | 01/ASE/2026 | [Achat d’habillement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_01-ASE-2026_437257.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 13:00 | BC27/2026/ABHM | [Achat d’habillement](2026-12-28_BC27-2026-ABHM_437248.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
@@ -116,5 +116,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 25/DBM/2026 | [Achat d Habillement des agents de service mokhazenis chioukhs et moqademine urbains de la Province Nouaceur.](2026-12-14_25-DBM-2026_426970.md) | GOUVERNEUR DE LA PROVINCE DE NOUACEUR | NOUACEUR |
 | 14/12/2026 10:00 | 43/2026 | [Fourniture d’habillements de travail pour le personnel de l’Institut de Technologie des Pêches Maritimes de Tan-Tan](2026-12-14_43-2026_425619.md) | INSTITUT DE TECHNOLOGIE DES PECHES MARITIMES TAN TAN | TAN-TAN |
 | 14/12/2026 10:00 | 17/2026 | [ACHAT D'HABILLEMENT EN FAVEUR DES AGENTS DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_17-2026_427501.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 18-2026DMSPAZ | [ACHAT D HABILLEMENT POUR LE PERSONNEL DE LA DMSPS D ASSA ZAG](2026-12-14_18-2026DMSPAZ_428935.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ASSA ZAG | MAROC, ASSA-ZAG |
-| 14/12/2026 10:00 | 03/2026/SEGMA | [Achat de vêtement de travail pour le personnel du du Service de Gestion des Chantiers](2026-12-14_03-2026-SEGMA_428915.md) | DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES | RABAT |

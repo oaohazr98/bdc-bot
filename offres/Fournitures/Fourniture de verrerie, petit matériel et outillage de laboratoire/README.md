@@ -2,20 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 22:00 | 42/ESTE/2026 | [Achat de petit équipements et outillage](2026-12-28_42-ESTE-2026_437436.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 28/12/2026 22:30 | 43/ESTE/2026 | [Achat de fournitures et de produits pour les travaux de terrain et de laboratoire](2026-12-28_43-ESTE-2026_437447.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 29/12/2026 12:00 | 114/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_114-FSR-2026_437121.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 101/FSR/2026 | [Achat d'outillages dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, R](2026-12-29_101-FSR-2026_437074.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 103/FSR/2026 | [Achat d'outillages dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_103-FSR-2026_437381.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 14:00 | 171/ESTS/2026 | [ACHAT DE VERRERIE POUR LABORATOIRE](2026-12-29_171-ESTS-2026_437478.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 29/12/2026 14:45 | 90/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_90-FMPM-2026_436811.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 29/12/2026 15:00 | 26JZN0076 | [achat de fourniture de laboratoire, paramédical et de verrerie.](2026-12-29_26JZN0076_436695.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
-| 29/12/2026 15:00 | 031/2026 | [Achat de Réfrigérateur pour laboratoire](2026-12-29_031-2026_437489.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 29/12/2026 17:00 | 127/FSSM/2026 | [Achat de petits outillages pour la faculté des sciences Semlalia Marrakech](2026-12-29_127-FSSM-2026_437485.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 30/12/2026 12:00 | 127/FSTE-2026 | [Achat de Petit Outillage au profit du Département Sciences de l’Ingénieur de la Faculté des Sciences et Techniques d’Err](2026-12-30_127-FSTE-2026_437598.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 30/12/2026 12:00 | 52/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire LTI-2 de l’École Nationale des Sciences Appliquées d’El Jadida dans le](2026-12-30_52-12-PUCD-2026_437571.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 30/12/2026 13:00 | 52FCN2026 | [Achat de petit outillage pour l'EST Dakhla.](2026-12-30_52FCN2026_437666.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
@@ -33,11 +23,23 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 10:00 | AV-61-ESTS-2026 | [Achat de kits et composants électroniques pour laboratoire](2026-12-31_AV-61-ESTS-2026_437595.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 10:00 | AV-62-ESTS-2026 | [Achat de fournitures et produits de laboratoire](2026-12-31_AV-62-ESTS-2026_437604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 11:00 | 86/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-31_86-2026-INRH-SIEGE-CASABLANCA_437648.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 31/12/2026 17:40 | 256/2026 | [Achat d'outillage et petit matériel au profit de l'ENSA Safi](2026-12-31_256-2026_438669.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 18:00 | 51/FMD/2026 | [Achat de petit outillage au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-31_51-FMD-2026_438658.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 
-## Clôturés (174)
+## Clôturés (184)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 17:00 | 127/FSSM/2026 | [Achat de petits outillages pour la faculté des sciences Semlalia Marrakech](2026-12-29_127-FSSM-2026_437485.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 29/12/2026 15:00 | 26JZN0076 | [achat de fourniture de laboratoire, paramédical et de verrerie.](2026-12-29_26JZN0076_436695.md) | SOCIETE LE JARDIN ZOOLOGIQUE NATIONAL | RABAT |
+| 29/12/2026 15:00 | 031/2026 | [Achat de Réfrigérateur pour laboratoire](2026-12-29_031-2026_437489.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 29/12/2026 14:45 | 90/FMPM/2026 | [Achat de petit outillage au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_90-FMPM-2026_436811.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 29/12/2026 14:00 | 171/ESTS/2026 | [ACHAT DE VERRERIE POUR LABORATOIRE](2026-12-29_171-ESTS-2026_437478.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 29/12/2026 12:00 | 114/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_114-FSR-2026_437121.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 12:00 | 101/FSR/2026 | [Achat d'outillages dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, R](2026-12-29_101-FSR-2026_437074.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 12:00 | 103/FSR/2026 | [Achat d'outillages dans le cadre du projet STA pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_103-FSR-2026_437381.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 28/12/2026 22:30 | 43/ESTE/2026 | [Achat de fournitures et de produits pour les travaux de terrain et de laboratoire](2026-12-28_43-ESTE-2026_437447.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
+| 28/12/2026 22:00 | 42/ESTE/2026 | [Achat de petit équipements et outillage](2026-12-28_42-ESTE-2026_437436.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 28/12/2026 16:00 | 25/FNC/2026/FSAO | [ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE](2026-12-28_25-FNC-2026-FSAO_437320.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 28/12/2026 13:00 | 93-2026-BF | [Achat de verrerie, petit matériel et outillage pour les travaux pratiques des laboratoires.](2026-12-28_93-2026-BF_437322.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 28/12/2026 12:00 | 43/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-28_43-FMPE-2026_435740.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC, ERRACHIDIA |
@@ -128,13 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 12:30 | 21/2026 | [ACHAT DE PETIT MATERIEL.](2026-12-21_21-2026_433714.md) | GROUPEMENT TERRITORIALE AL WAHDA | OUEZZANE |
 | 21/12/2026 12:00 | BC-264-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-264-ISSS-2026_433324.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 21/12/2026 12:00 | BC-265-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-265-ISSS-2026_433317.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 21/12/2026 12:00 | BC-266-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-266-ISSS-2026_433312.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 21/12/2026 12:00 | BC-267-ISSS-2026 | [Achat de petit outillage dans le cadre du projet APART, au profit de l’Institut Supérieur des Sciences de la Santé de l’](2026-12-21_BC-267-ISSS-2026_433305.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 21/12/2026 11:00 | 229/2026 | [Achat de petit outillage et petit équipement](2026-12-21_229-2026_433172.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 21/12/2026 10:05 | 104/12/FNC/2026 | [Achat de Petit Outillage](2026-12-21_104-12-FNC-2026_432508.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 21/12/2026 10:00 | 84/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-21_84-2026-INRH-SIEGE-CASABLANCA_432021.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
-| 21/12/2026 09:30 | 711/BA/IAV/2026 | [Achat d’outillage de laboratoire dans le cadre du Projet 1675](2026-12-21_711-BA-IAV-2026_432043.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 21/12/2026 09:00 | 34/FMPE-2026 | [Achat de petit outillage de laboratoire destinée à la FMPE](2026-12-21_34-FMPE-2026_431937.md) | FACULTE DE MEDECINE ET DE PHARMACIE D'ERRACHIDIA | MAROC |
-| 21/12/2026 09:00 | 42/2026 | [Achat de petit outillage pour le Centre Régional des Métiers de l’Éducation et de la Formation de la région Marrakech-Sa](2026-12-21_42-2026_432462.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION MARRAKECH SAFI | MARRAKECH |
-| 21/12/2026 09:00 | 20/2026 | [Achat d’outillage et petit matériel.](2026-12-21_20-2026_432331.md) | Commune HRARA | MAROC, SAFI |
-| 21/12/2026 09:00 | 357FSTM/2026 | [Achat de petits outillages](2026-12-21_357FSTM-2026_432660.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |

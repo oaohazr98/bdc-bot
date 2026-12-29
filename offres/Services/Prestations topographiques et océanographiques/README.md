@@ -6,14 +6,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 30/12/2026 12:00 | 32/2026/BC | [L’étude topographique.](2026-12-30_32-2026-BC_437586.md) | Commune urbaine de SIDI IFNI | MAROC, SIDI IFNI |
 | 30/12/2026 16:30 | 63-2026 | [LES ÉTUDES TOPOGRAPHIQUES DES TRAVAUX DE CRÉATION DU LYCÉE QUALIFIANT IBN ZOHR C.T AIT IAZZA RELEVANT DE LA DIRECTION PR](2026-12-30_63-2026_437971.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
+| 31/12/2026 18:30 | 15-2026 | [Prestations Topographiques portant sur la Prise de Vue Aérienne par Drone, Etablissement des Orthophotos Plans et Plans ](2026-12-31_15-2026_438686.md) | AGENCE URBAINE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 
-## Clôturés (87)
+## Clôturés (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 28/12/2026 15:00 | SODEP/S/36/2026 | [Contrôle topographique des travaux de construction de deux (02) pistes dans la commune de Rbaa El Fouki, province de Taz](2026-12-28_SODEP-S-36-2026_436892.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
 | 28/12/2026 12:00 | 42/2026/AUBM | [Réalisation d’une prise de vues aériennes par drone, établissement des ortho-images et des plans de restitution pour des](2026-12-28_42-2026-AUBM_436267.md) | AGENCE URBAINE DE BENI MELLAL | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHOURIBGA |
 | 28/12/2026 12:00 | 41/2026 | [LEVÉ TOPOGRAPHIQUE POUR L’ÉTABLISSEMENT DE L’ARRÊTÉ D’ALIGNEMENT DES VOIES D’AMÉNAGEMENTS URBAINES](2026-12-28_41-2026_437052.md) | Commune urbaine de Sidi Abi AL Kanadil | MAROC, SALE |

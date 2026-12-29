@@ -6,8 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 28/12/2026 23:00 | 44/ESTE/2026 | [Achat de produits chimiques](2026-12-28_44-ESTE-2026_437451.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 29/12/2026 10:00 | 89/ONSSA/DRFM/2026 | [Achat de produits biologiques et chimiques pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-29_89-ONSSA-DRFM-2026_437111.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 30/12/2026 13:45 | 21/2026 | [Achat de produits Biologiques pour l’Unité de Virologie Alimentaire relevant du LRAR d'Agadir.](2026-12-30_21-2026_437759.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
 | 30/12/2026 14:00 | 22/2026 | [Achat de produits chimiques pour les services relevant de la Division Vétérinaire.](2026-12-30_22-2026_437765.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 15:15 | BC088-FSTS-2026 | [Achat de solvants et de réactifs chimiques pour le laboratoire PCPM de la Faculté des Sciences et Techniques de Settat.](2026-12-30_BC088-FSTS-2026_437878.md) | FACULTE DES SCIENCES ET TECHNIQUES DE SETTAT | SETTAT |
@@ -17,11 +15,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:00 | 128/FSSM/2026 | [Achat de matières premières pour le Laboratoire d’Agrobiotechnologie et de Bioingénierie de la Faculté des Sciences Seml](2026-12-30_128-FSSM-2026_437532.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 30/12/2026 16:00 | 84/2026/INRA | [Achat de produits phytosanitaires](2026-12-30_84-2026-INRA_405196.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
 | 30/12/2026 18:00 | 26/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-30_26-2026_438096.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
+| 31/12/2026 18:00 | 132/FSSM/2026 | [Achat de matière première au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-31_132-FSSM-2026_438661.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 31/12/2026 20:00 | 83/FSTBM/2026 | [Achat de produits chimiques pour le Laboratoire de Génie Biologique de la Faculté des Sciences et Techniques de Béni Mel](2026-12-31_83-FSTBM-2026_438706.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (138)
+## Clôturés (140)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 10:00 | 89/ONSSA/DRFM/2026 | [Achat de produits biologiques et chimiques pour le laboratoire régional des analyses et de recherches de Meknès](2026-12-29_89-ONSSA-DRFM-2026_437111.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 28/12/2026 23:00 | 44/ESTE/2026 | [Achat de produits chimiques](2026-12-28_44-ESTE-2026_437451.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 28/12/2026 16:00 | 26/FNC/2026/FSAO | [ACHAT DE PRODUITS CHIMIQUES ET SOLVANTS POUR LABORATOIRE DE CHIMIE DE LA FACULTE.](2026-12-28_26-FNC-2026-FSAO_437321.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
 | 28/12/2026 14:00 | 211/FZE/2026 | [Achat de produits de laboratoire pour le service de Microbiologie](2026-12-28_211-FZE-2026_436712.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 28/12/2026 12:30 | 109/12/FNC/2026 | [Achat de produits chimiques](2026-12-28_109-12-FNC-2026_436555.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
@@ -120,5 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 22:00 | 61/2026 | [Achat de de produits chimiques pour le fonctionnement du laboratoire de simulation et les salles des travaux pratiques r](2026-12-14_61-2026_429580.md) | DIRECTEUR DE L'INSTITUT SUPPERIEURE DES PROFESSIONS INFERMIERES ET TECHNIQUES DE SANTE FES | MEKNES |
 | 14/12/2026 16:00 | 70/2026 | [ACHAT DE RATICIDES DESTINE AU SERVICE DE SANTE ET ENVIRONNEMENT RELEVANT DE LA DELEGATION DE SANTE ET DE LA PROTECTION S](2026-12-14_70-2026_429431.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 14/12/2026 14:00 | BC-243-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-243-ISSS-2026_428241.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 14/12/2026 14:00 | BC-240-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-240-ISSS-2026_428184.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 14/12/2026 14:00 | BC-239-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OMAR », au profit de l’Institut Supérieur des Sciences de la S](2026-12-14_BC-239-ISSS-2026_428171.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |

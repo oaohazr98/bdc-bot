@@ -2,25 +2,25 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
-| 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
-| 29/12/2026 12:00 | 210/IS/2026 | [MISSION D'ASSISTANCE À L'ARRÊTÉ DES COMPTES COMPTABLES DE L’EXERCICE 2026.](2026-12-29_210-IS-2026_436778.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 29/12/2026 12:00 | 18/2026 | [Réalisation de la prestation du passage du FSEC au plan comptable des assurances (PCA)](2026-12-29_18-2026_437205.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
-| 29/12/2026 20:40 | 56/CUC/2026 | [Assistance technique pour inventorier le magasin de la CUC](2026-12-29_56-CUC-2026_437495.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | 70/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-30_70-2026_437623.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 30/12/2026 14:15 | 121/2026 | [Prestations d’Assistance administrative au profit de la direction régionale de l’ONSSA région Tanger Tétouan al Hoceima.](2026-12-30_121-2026_437815.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
 | 30/12/2026 16:00 | 09/2026/CRIDOE | [Assistance comptable, fiscale et juridique du Centre Régional d'Investissement de Dakhla Oued Eddahab : reprise de la co](2026-12-30_09-2026-CRIDOE_437431.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 31/12/2026 15:00 | 28/2026 | [Assistance pour la clôture de la convention N°1/2024 concurrent la gestion déléguée du service public des déchets ménage](2026-12-31_28-2026_437852.md) | Commune rurale de MY BOUSSELHAM | KENITRA |
 | 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
 
-## Clôturés (76)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 20:40 | 56/CUC/2026 | [Assistance technique pour inventorier le magasin de la CUC](2026-12-29_56-CUC-2026_437495.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |
+| 29/12/2026 12:00 | 16/2026/AUESS | [La réalisation de l’inventaire physique des immobilisations de l’Agence Urbaine d’Essaouira.](2026-12-29_16-2026-AUESS_436648.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
+| 29/12/2026 12:00 | 17/2026 | [Réalisation de l'inventaire physique des immobilisations du FSEC](2026-12-29_17-2026_436552.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | TANGER-ASSILAH, RABAT, CASABLANCA, MOHAMMADIA |
+| 29/12/2026 12:00 | 210/IS/2026 | [MISSION D'ASSISTANCE À L'ARRÊTÉ DES COMPTES COMPTABLES DE L’EXERCICE 2026.](2026-12-29_210-IS-2026_436778.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
+| 29/12/2026 12:00 | 18/2026 | [Réalisation de la prestation du passage du FSEC au plan comptable des assurances (PCA)](2026-12-29_18-2026_437205.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 28/12/2026 16:00 | 06/12/BC/2026 | [Prestation d'assistance et d'accompagnement à l'amélioration de l'organisation et de la gestion administrative des activ](2026-12-28_06-12-BC-2026_437304.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
 | 28/12/2026 15:30 | 36/2026 | [Assistance technique au profit de la cité universitaire saïss II FES](2026-12-28_36-2026_436688.md) | CITE UNIVERSITAIRE SAISS II FES | FES |
 | 28/12/2026 12:00 | 53/2026/BC/AMSSNuR | [La réalisation de l'inventaire physique des immobilisations, des stocks et des valeurs disponibles en caisses au titre d](2026-12-28_53-2026-BC-AMSSNuR_433596.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |

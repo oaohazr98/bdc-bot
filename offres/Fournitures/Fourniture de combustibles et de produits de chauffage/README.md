@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 29/12/2026 10:00 | 41/2026/SRERRACHIDIA/SAR/SI | [L'ACHAT DE CHARBON ANTHRACITE DE CALIBRE 10/20 POUR LA CHAUDIERE INSTALLEE AU SIEGE DU DISTRICT PROVINCIAL DE MIDELT REL](2026-12-29_41-2026-SRERRACHIDIA-SAR-SI_437246.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | MIDELT |
-
-## Clôturés (51)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 15:00 | CMC-FM59/2026 | [Achat de Gaz de Butane destinés à la formation pour la CMC Fès-Meknès](2026-12-28_CMC-FM59-2026_437116.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 28/12/2026 10:00 | 20/2026 | [ACHAT DE BOIS DE CHAUFFAGE POUR LES ÉTABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE KHENIFRA](2026-12-28_20-2026_437032.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHENIFRA | KHENIFRA |
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/03/2026 | [Achat de la matière d’œuvre et petits outillage pour la filière de Construction métallique des établissements du complex](2026-12-27_OFPPT-DRBK-CFPSSFBS-03-2026_436289.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |

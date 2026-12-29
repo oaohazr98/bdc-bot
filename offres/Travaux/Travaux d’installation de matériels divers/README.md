@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (18)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 10:00 | 22/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du Centre Régional ](2026-12-29_22-2026_437119.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-| 29/12/2026 12:00 | 119/2026/81000 | [Acquisition de plans d’évacuation, de la signalisation de sécurité incendie et des affiches hospitalières au profit de l](2026-12-29_119-2026-81000_436914.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 29/12/2026 14:00 | 33/2026/FSTBM | [FOURNITURE ET INSTALATION DE DIVERS CLIMATISEURS POUR de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_33-2026-FSTBM_380248.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 29/12/2026 15:00 | 030/2026 | [Achat et installation de Climatiseur](2026-12-29_030-2026_437488.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 29/12/2026 16:00 | 2026/DP/27 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-29_2026-DP-27_435975.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 29/12/2026 17:00 | 2026/DP/26 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV), extérieure (y compris le Mur de Clôtu](2026-12-29_2026-DP-26_435974.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
@@ -25,12 +19,22 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:50 | 48/2026 | [TRAVAUX D'INSTALLATION DE POTEAUX ET CABLAGE BOULEVARD MOHAMED V-COMMUNE DE SETTAT-](2026-12-30_48-2026_438039.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 31/12/2026 16:55 | 116/2026 | [La mise en sécurité des fluides médicaux par le Changement des installations fluides au profit de la polyclinique CNSS K](2026-12-31_116-2026_438644.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 31/12/2026 16:55 | 134/2026/81000 | [Acquisition et installation des portes en inox au profit de la Polyclinique CNSS Hay Hassani.](2026-12-31_134-2026-81000_438636.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
+| 31/12/2026 17:30 | 134/2026/PSSINARA | [la mise en sécurité du générateur d’oxygène et fluides médicaux pour la polyclinique CNSS Inara,](2026-12-31_134-2026-PSSINARA_438664.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
+| 31/12/2026 20:00 | 2026/DP/34 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y com](2026-12-31_2026-DP-34_438712.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (200)
+## Clôturés (206)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 17:00 | 2026/DP/26 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV), extérieure (y compris le Mur de Clôtu](2026-12-29_2026-DP-26_435974.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 29/12/2026 16:00 | 2026/DP/27 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-29_2026-DP-27_435975.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 29/12/2026 15:00 | 030/2026 | [Achat et installation de Climatiseur](2026-12-29_030-2026_437488.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 29/12/2026 14:00 | 33/2026/FSTBM | [FOURNITURE ET INSTALATION DE DIVERS CLIMATISEURS POUR de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_33-2026-FSTBM_380248.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 29/12/2026 12:00 | 119/2026/81000 | [Acquisition de plans d’évacuation, de la signalisation de sécurité incendie et des affiches hospitalières au profit de l](2026-12-29_119-2026-81000_436914.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 29/12/2026 10:00 | 22/2026 | [Fourniture, installation, raccordement et mise en service de climatiseurs 18000 BTU/h pour le compte du Centre Régional ](2026-12-29_22-2026_437119.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 28/12/2026 16:00 | 35/PMP/2026 | [Fourniture et pose d’équipements de vidéosurveillance.](2026-12-28_35-PMP-2026_436438.md) | DIRECTEUR DE LA PRISON DE KHEMISSET | KHEMISSET |
 | 28/12/2026 14:00 | 97/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-28_97-2026-PSSAGADIR_436928.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 14:00 | 96/2026/2PSSAGADIR | [Fourniture et installation d’une centrale d’oxygène 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-28_96-2026-2PSSAGADIR_436923.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
@@ -125,9 +129,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:00 | 17ERMO/2026 | [Entretien et réparation de matériel et outillage de la formation(Entretien et réparation des équipements frigorifiques) ](2026-12-18_17ERMO-2026_431860.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
 | 18/12/2026 13:00 | 91/2026 | [L’acquisition et l’installation d’une nouvelle centrale d’oxygène 2*6 à la polyclinique CNSS Oujda](2026-12-18_91-2026_431457.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 18/12/2026 12:15 | HER/27/2026 | [INSTALLATION DES FLUIDES MEDICAUX](2026-12-18_HER-27-2026_431695.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 18/12/2026 12:00 | 17/2026 | [Fourniture et installation d’un réseau informatique, électrique et d’un système de vidéosurveillance et de contrôle d’ac](2026-12-18_17-2026_431732.md) | AGENCE URBAINE DE LARACHE-OUEZZANE | LARACHE |
-| 18/12/2026 12:00 | 137/FNC/2026/IMSK | [TRAVAUX D’INSTALLATION DES CLIMATISEURS](2026-12-18_137-FNC-2026-IMSK_431624.md) | INSTITUT DES METIERS DE SPORT- KENITRA | KENITRA |
-| 18/12/2026 11:00 | 14/2026/ANDA | [Travaux d'installation de l'infrastructure réseau télécom à la représentation régionale de l'ANDA à Agadir.](2026-12-18_14-2026-ANDA_429900.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
-| 18/12/2026 10:00 | 76/I2S/2026 | [Fourniture, livraison, pose, installation et mise en service d’équipements techniques et sanitaires : (1) Distributeurs ](2026-12-18_76-I2S-2026_431428.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 18/12/2026 10:00 | 34/2026 | [Installation solaires photovoltaïque en autoconsommation, raccordée au réseau( au-dessus du bloc administratif), , d'une](2026-12-18_34-2026_431237.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-| 17/12/2026 15:00 | 12/2026 | [FOURNITURE ET POSE MATERIEL POUR AMENAGEMENT POINT D'EAU DE LA COMMUNE](2026-12-17_12-2026_430984.md) | Commune rurale de BENI GUIL | FIGUIG |

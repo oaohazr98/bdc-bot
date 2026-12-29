@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 10:00 | 30/2026 | [ACHAT D’OBJET D’ART OU CADEAU REMIS EN PRIX.](2026-12-29_30-2026_436781.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
-| 29/12/2026 11:00 | FD01/2026 | [Achat de la fourniture divers 2026](2026-12-29_FD01-2026_437096.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
-| 29/12/2026 12:00 | 107/FSR/2026 | [Distribution des prix pour la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_107-FSR-2026_437409.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 12:00 | 11/12/FNC/2026 | [Achat de drapeaux et des banderoles pour la FCHAM](2026-12-30_11-12-FNC-2026_437505.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 185/ESTS/2026 | [ACHAT DE DRAPEAUX](2026-12-30_185-ESTS-2026_437621.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -22,10 +19,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 
-## Clôturés (127)
+## Clôturés (130)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 12:00 | 107/FSR/2026 | [Distribution des prix pour la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_107-FSR-2026_437409.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 29/12/2026 11:00 | FD01/2026 | [Achat de la fourniture divers 2026](2026-12-29_FD01-2026_437096.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
+| 29/12/2026 10:00 | 30/2026 | [ACHAT D’OBJET D’ART OU CADEAU REMIS EN PRIX.](2026-12-29_30-2026_436781.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
 | 28/12/2026 18:30 | 071/2026 | [Achat de trophées pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-28_071-2026_437397.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 28/12/2026 15:30 | BC-05.26/E/DR5 | ❌ [Achat de portraits de SA MAJESTE et de drapeaux du Royaume du Maroc](2026-12-28_BC-05-26-E-DR5_437177.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES- DIRECTION REGIONALE DE LA REGION DRAA-TAFILALET | ERRACHIDIA |
 | 28/12/2026 12:00 | consultation10/2026 | [Achat de drapeaux au profit des facultés d'Errachidia](2026-12-28_consultation10-2026_436262.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
@@ -123,6 +123,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 19/2026/CCISDT | [Achats des Drapeaux et Portraits](2026-12-14_19-2026-CCISDT_425546.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE DRAA - TAFILALTE | OUARZAZATE |
 | 14/12/2026 10:00 | 19/2026 | [ACHAT DE PETIT MATERIEL DE PAVOISEMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_19-2026_427547.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 14/12/2026 10:00 | 59/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-14_59-2026_426924.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |
-| 14/12/2026 09:00 | 22/CTM/2026 | [Achat de Matériel de fête et de pavoisement](2026-12-14_22-CTM-2026_427471.md) | Commune rurale de M'SSICI | TINGHIR |
-| 14/12/2026 09:00 | 66/2026/INRA | [Achat de drapeaux](2026-12-14_66-2026-INRA_405214.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE | RABAT |
-| 14/12/2026 09:00 | BC/TE/36/2026 | [ACHAT DE Portrait Sa Majesté le Roi Mohammed VI ET DRAPEAUX POUR LA DPETL DE TETOUAN](2026-12-14_BC-TE-36-2026_428711.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT TETOUAN | TETOUAN |

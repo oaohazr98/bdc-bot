@@ -2,20 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 10:00 | 121/FSSM/2026 | [Études techniques des travaux d’aménagement des toilettes de la Faculté des Sciences Semlalia de Marrakech (24 toilettes](2026-12-29_121-FSSM-2026_436260.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 29/12/2026 10:00 | 19/2026 | [Etudes techniques et suivi des travaux relatifs à la réfection de l’étanchéité de l’annexe de Kenitra du Centre Régional](2026-12-29_19-2026_436667.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | KENITRA |
-| 29/12/2026 10:00 | 48/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-29_48-12-FNC-2026_436666.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 29/12/2026 10:00 | 35/2026 | [Étude technique et mise à jour de l'État parcellaire, Plan parcellaire et plan de redressement du douar Toumi à La Commu](2026-12-29_35-2026_437174.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
-| 29/12/2026 11:00 | 13/EHTP/2026 | [La réalisation de la formation sur le développement personnel au profit des étudiants de l'Ecole Hassania des Travaux Pu](2026-12-29_13-EHTP-2026_435155.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
-| 29/12/2026 12:00 | 50/2026/CUK1 | [Études techniques, suivi et réception provisoire et définitive des travaux d’aménagement à la Cité Universitaire Kénitra](2026-12-29_50-2026-CUK1_437458.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
-| 29/12/2026 12:00 | 35/2026/BC/CTN | [Étude technique de construction de la piste Amgane à la commune de Tamda Noumercid sur une longueur de cinq (05)km.](2026-12-29_35-2026-BC-CTN_437455.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
-| 29/12/2026 16:00 | BC44/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de l’Agence d](2026-12-29_BC44-2026-ABHS_436196.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
-| 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
-| 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 30/12/2026 12:00 | 42/2026 | [L’ÉTUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE À LA COMMUNE DE RAS LAKSAR - PROVINCE DE GUERCIF.](2026-12-30_42-2026_437615.md) | Commune rurale de RAS LAKSAR | GUERCIF |
 | 30/12/2026 12:00 | 19/2026 | [ETUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION DES ROUTES ET DES CHATEAUX D’EAU A LA COMMUNE SIDI CHIKER/ PROVINCE DE YOUSS](2026-12-30_19-2026_437594.md) | Commune SIDI CHIKER | YOUSSOUFIA |
 | 30/12/2026 12:00 | BC-DSSK/22/2026 | [ÉTUDE ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DES SERVICES DES URGENCES, DE MÉDECINE, DE PHTISIOLOGIE, DE CHIRURGIE ET DE LA ](2026-12-30_BC-DSSK-22-2026_437560.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
@@ -27,10 +17,20 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 10:00 | 58/2026 | [Organisation d'un Team Building au profit de la Chambre de Commerce d'Industrie et de Services Souss Massa](2026-12-31_58-2026_437707.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 70/2026 | [Etudes, suivi technique et réception des travaux d'aménagements aux sièges de la Présidence (Site Agdal et Al Irfane) de](2026-12-31_70-2026_437578.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 
-## Clôturés (387)
+## Clôturés (397)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
+| 29/12/2026 16:00 | BC44/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de l’Agence d](2026-12-29_BC44-2026-ABHS_436196.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
+| 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
+| 29/12/2026 12:00 | 50/2026/CUK1 | [Études techniques, suivi et réception provisoire et définitive des travaux d’aménagement à la Cité Universitaire Kénitra](2026-12-29_50-2026-CUK1_437458.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
+| 29/12/2026 12:00 | 35/2026/BC/CTN | [Étude technique de construction de la piste Amgane à la commune de Tamda Noumercid sur une longueur de cinq (05)km.](2026-12-29_35-2026-BC-CTN_437455.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
+| 29/12/2026 11:00 | 13/EHTP/2026 | [La réalisation de la formation sur le développement personnel au profit des étudiants de l'Ecole Hassania des Travaux Pu](2026-12-29_13-EHTP-2026_435155.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
+| 29/12/2026 10:00 | 121/FSSM/2026 | [Études techniques des travaux d’aménagement des toilettes de la Faculté des Sciences Semlalia de Marrakech (24 toilettes](2026-12-29_121-FSSM-2026_436260.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 29/12/2026 10:00 | 19/2026 | [Etudes techniques et suivi des travaux relatifs à la réfection de l’étanchéité de l’annexe de Kenitra du Centre Régional](2026-12-29_19-2026_436667.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | KENITRA |
+| 29/12/2026 10:00 | 48/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-29_48-12-FNC-2026_436666.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 29/12/2026 10:00 | 35/2026 | [Étude technique et mise à jour de l'État parcellaire, Plan parcellaire et plan de redressement du douar Toumi à La Commu](2026-12-29_35-2026_437174.md) | Commune urbaine de TAMALLALT | EL KELAA DES SRAGHNA |
 | 28/12/2026 17:15 | 145/2026/ENSAO | [L’organisation d’une formation en maîtrise des technologies de l’électronique embarquée en faveur des étudiants ingénieu](2026-12-28_145-2026-ENSAO_437388.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 28/12/2026 14:00 | 18/DR-BENIMELLAL/2026 | [Études techniques et suivi des travaux d'aménagement du Centre de Formation et d'Apprentissage (CFA) à Kasba Tadla Béni ](2026-12-28_18-DR-BENIMELLAL-2026_436848.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 28/12/2026 12:30 | 170/2026/IAV | [Etude technique pour l’amélioration de la gestion des archives physiques et numériques de l’IAV Hassan II-Rabat.](2026-12-28_170-2026-IAV_437091.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
@@ -121,13 +121,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 08:30 | BC30/2026 | [ETUDE TECHNIQUE POUR SUIVE LES TRAVAUX D’AMENAGEMENT DE LA PISTE DE LA MOSQUEE DE DOUAR BIRZAA SUR LONGUEUR :440 ML LARG](2026-12-24_BC30-2026_434403.md) | Commune MOUARID | ESSAOUIRA |
 | 23/12/2026 16:25 | 57/2026 | [Etude géotechniques du sol et le contrôle de la qualité des matériaux des travaux de mise à niveau de l'unité scolaire D](2026-12-23_57-2026_434498.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
 | 23/12/2026 16:15 | 56/2026 | [Etude géotechniques du sol et le contrôle de la qualité des matériaux des travaux d'extension des écoles,Province Fahs a](2026-12-23_56-2026_434485.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
-| 23/12/2026 16:05 | 55/2026 | [Etude géotechniques du sol et le contrôle de la qualité des matériaux des travaux de création de l'école ENNAHDA,Commune](2026-12-23_55-2026_434458.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
-| 23/12/2026 16:05 | BCN41/DR-FES/2026 | [Élaboration des études techniques et suivi des travaux d’aménagement du dépôt régional de Ras El Ma, relevant de l’Établ](2026-12-23_BCN41-DR-FES-2026_434280.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | MOULAY-YACOUB |
-| 23/12/2026 16:00 | 38/2026 | [Études, conseil et formation Objet de la prestation : indemnité pour organisation des concours et examens](2026-12-23_38-2026_434425.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 23/12/2026 15:15 | 54/2026 | [Réalisation des essais de contrôle de la qualité des TRAVAUX D’AEP AU PROFIT DE LA POPULATION DE LA REGION AIT DAOUD IGH](2026-12-23_54-2026_434412.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
-| 23/12/2026 15:15 | 54/2026 | [Etudes techniques et suivi des Travaux d'aménagement des salles de préscolaire relevant de la direction provinciale de l](2026-12-23_54-2026_434411.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
-| 23/12/2026 15:00 | 120/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation de la ](2026-12-23_120-2026-DRANEF-MS_433401.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | AL HAOUZ |
-| 23/12/2026 15:00 | 119/2026/DRANEF-MS | [L’assistance technique pour le suivi et le contrôle de l’exécution des travaux d'aménagement et de réhabilitation du Bât](2026-12-23_119-2026-DRANEF-MS_433392.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS MARRAKECH-SAFI | CHICHAOUA |
-| 23/12/2026 15:00 | 21/2026 | [Etude](2026-12-23_21-2026_434281.md) | CENTRALE D'ACHAT ET DEVELOPPEMENT DE LA REGION MINIERE DU TAFILALET ET DE FIGUIG | FIGUIG, ERRACHIDIA |
-| 23/12/2026 14:45 | 3/12/INV/2026 | [Elaboration des études techniques et le suivi des travaux de construction des salles à l’Ecole Supérieur de Technologie ](2026-12-23_3-12-INV-2026_434282.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 14:30 | 53/2026 | [Réalisation des essais de contrôle de la qualité des TRAVAUX D’AEP AU PROFIT DE LA POPULATION DE LA REGION AIT DAOUD IGH](2026-12-23_53-2026_434351.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |

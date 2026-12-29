@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 12:00 | 58/2026/81700 | [ACHAT DES PRODUIT D’ENTRETIEN AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_58-2026-81700_437206.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
-| 29/12/2026 12:00 | 109/FSR/2026 | [Achat de produits de nettoyage pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_109-FSR-2026_437438.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 30/12/2026 12:50 | 27/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-30_27-DR-LAAYOUNE-2026_437650.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 | 30/12/2026 13:30 | 20/2026 | [Achat des produits d’hygiène, de désinfection et de dénaturation pour le compte de la Direction Régionale de l’ONSSA de ](2026-12-30_20-2026_437749.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
@@ -15,10 +13,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 40/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-30_40-FNC-2026_438041.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 31/12/2026 10:00 | 21/2026 | [ACHAT DE PRODUIT DE NETTOYAGE AU COMPTE DE LA C.T DRARGA.](2026-12-31_21-2026_425740.md) | Commune de DRARGUA | MAROC, AGADIR IDA OU TANANE |
 
-## Clôturés (276)
+## Clôturés (278)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 12:00 | 58/2026/81700 | [ACHAT DES PRODUIT D’ENTRETIEN AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_58-2026-81700_437206.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 29/12/2026 12:00 | 109/FSR/2026 | [Achat de produits de nettoyage pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_109-FSR-2026_437438.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
 | 28/12/2026 12:00 | 2026/DP/28 | [Achat de produits de nettoyage](2026-12-28_2026-DP-28_435976.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 28/12/2026 11:00 | 21/DR-BENIMELLAL/2026 | [Achat des produits d'entretien pour les établissements relevant de la Direction Régionale de l'Entraide Nationale de la ](2026-12-28_21-DR-BENIMELLAL-2026_437196.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
@@ -117,5 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:30 | 30/2026/SMBC/CD | [ACHAT DE PRODUITS ET FOURNITURE DESINFECTANTS ET D'HYGIENE AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_30-2026-SMBC-CD_431984.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
 | 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
 | 18/12/2026 14:00 | 015/2026 | [Achat des produits desinfectant](2026-12-18_015-2026_431930.md) | Commune rurale de BNI SALAH | CHEFCHAOUEN |
-| 18/12/2026 13:30 | 17/DR-ERRACHDIA/2026 | [L'Achat des Produits d'entretien pour la Direction Régionale de l'Entraide Nationale de Draa-Tafilalet.](2026-12-18_17-DR-ERRACHDIA-2026_431530.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
-| 18/12/2026 12:00 | 78/2026 | [Achat de produits d’hygiène et de désinfection pour les services administratifs de la direction provinciale à Fès.](2026-12-18_78-2026_431498.md) | Direction Provinciale du MEN FES | FES |
