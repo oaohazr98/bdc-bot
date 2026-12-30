@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 112/2026/ESTg/GSTTTA | [Demande de devis pour la Réparation et la Fourniture d’accessoires et des pièces de rechange du microscope d’ORL marque ](2026-12-30_112-2026-ESTg-GSTTTA_437950.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 30/12/2026 16:00 | 63/2026 | [Diagnostic, réparation, protection électrique et remise en service du panneau d’affichage électronique à LED de l’Agence](2026-12-30_63-2026_437798.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 30/12/2026 16:15 | 136/2026 | [Entretien, Réparation et maintenance du standard téléphonique pour la polyclinique CNSS Tanger](2026-12-30_136-2026_437945.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 16:20 | 187/ESTS/2026 | [Entretien et Réparation de mobilier.](2026-12-30_187-ESTS-2026_437715.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 17:00 | 85/12/FNC/2026 | [TRAVAUX D’ENTRETIEN ET DE REPARATION DE MOBILIER DE BUREAU pour le compte de la Faculté des Lettres et des Sciences Huma](2026-12-30_85-12-FNC-2026_437953.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:00 | 81/12/FNC2026 | [entretien et réparation du matériel informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Aga](2026-12-30_81-12-FNC2026_437912.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 19:00 | 51/2026/CUK1 | [Maintenance et entretien de matériel informatique et technique de la Cité Universitaire de Kénitra 1.](2026-12-30_51-2026-CUK1_438122.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
@@ -43,10 +39,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 
-## Clôturés (298)
+## Clôturés (302)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:20 | 187/ESTS/2026 | [Entretien et Réparation de mobilier.](2026-12-30_187-ESTS-2026_437715.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 16:15 | 136/2026 | [Entretien, Réparation et maintenance du standard téléphonique pour la polyclinique CNSS Tanger](2026-12-30_136-2026_437945.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 16:00 | 112/2026/ESTg/GSTTTA | [Demande de devis pour la Réparation et la Fourniture d’accessoires et des pièces de rechange du microscope d’ORL marque ](2026-12-30_112-2026-ESTg-GSTTTA_437950.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 16:00 | 63/2026 | [Diagnostic, réparation, protection électrique et remise en service du panneau d’affichage électronique à LED de l’Agence](2026-12-30_63-2026_437798.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 15:20 | R1/HLAT/11/2026 | [Entretien et réparation des installations techniques.](2026-12-30_R1-HLAT-11-2026_437876.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 15:00 | BDC63/2026 | [REMISE EN ETAT DE FONCTIONEMENT ET ENTRETIEN CURATIVE ET PREVENTIVE DU GROUPE ELECTROGENE CHP BERKANE PENDANT UNE DUREE ](2026-12-30_BDC63-2026_437816.md) | CENTRE HOSPITALIER PROVINCIAL DE BERKANE | BERKANE |
 | 30/12/2026 15:00 | 130/FSSM/2026 | [Entretien et réparation du matériel d’impression de la Faculté des Sciences Semlalia de Marrakech](2026-12-30_130-FSSM-2026_437804.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -143,7 +143,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 10:00 | 26/2026/AUST | [Entretien et maintenance annuelle des climatiseurs de l’Agence Urbaine de Skhirate-Témara.](2026-12-25_26-2026-AUST_433412.md) | AGENCE URBAINE DE SKHIRATE - TEMARA | SKHIRATE-TEMARA |
 | 25/12/2026 10:00 | 77/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-25_77-2026-TDL_434913.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 25/12/2026 10:00 | HER/36/2026 | [REPARATION INJECTEUR AUTOMATIQUE MARQUE : MEDRAD STELLANT SN: 87024083](2026-12-25_HER-36-2026_434822.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 08:00 | 63/PLT02/2026 | [VÉRIFICATION ET ENTRETIEN DU POSTE TRANSFORMATEUR DE LA PRISON LOCALE DE TIFLET 02](2026-12-25_63-PLT02-2026_434740.md) | DIRECTEUR DE LA PRISON LOCALE DE TIFLET 2 | KHEMISSET |
-| 24/12/2026 16:30 | OFP/DRFM/CFSOCIAL/N09/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques; prestation destinée à la for](2026-12-24_OFP-DRFM-CFSOCIAL-N09-2026_434581.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
-| 24/12/2026 15:30 | 113/2026/81000 | [Acquisition de prestations d’impression de revêtements muraux décoratifs (papier peint).](2026-12-24_113-2026-81000_435043.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 24/12/2026 14:35 | 12/2026 | [Fourniture, pose et mise en état de marche de trois groupes frigorifiques d’une chambre froide positive complète au nive](2026-12-24_12-2026_434717.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |

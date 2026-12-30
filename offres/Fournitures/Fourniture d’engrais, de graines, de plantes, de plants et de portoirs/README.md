@@ -2,20 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 61/2026 | [Fourniture et entretien des Plantes au Profit de l’Agence Urbaine d’El Jadida- Sidi Bennour.](2026-12-30_61-2026_437785.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 171/2026/IAV | [Achat de plants et de semence dans le cadre du projet MCRDV 2025](2026-12-30_171-2026-IAV_437702.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 30/12/2026 16:05 | 172/2026/IAV | [Achat d’intrants agricoles dans le cadre du projet MCRDV](2026-12-30_172-2026-IAV_437951.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 30/12/2026 18:00 | 63/2026/CRRAE | ❌ [Décision d'annulation de BC N°82688-2026](2026-12-30_63-2026-CRRAE_436850.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 11:00 | 30/BI/2026/STT | [Achat d’engrais au profit du Centre Régional de la Recherche Agronomique de Settat](2026-12-31_30-BI-2026-STT_437968.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE SETTAT | SETTAT |
 
-## Clôturés (70)
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:05 | 172/2026/IAV | [Achat d’intrants agricoles dans le cadre du projet MCRDV](2026-12-30_172-2026-IAV_437951.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
+| 30/12/2026 16:00 | 61/2026 | [Fourniture et entretien des Plantes au Profit de l’Agence Urbaine d’El Jadida- Sidi Bennour.](2026-12-30_61-2026_437785.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 30/12/2026 16:00 | 171/2026/IAV | [Achat de plants et de semence dans le cadre du projet MCRDV 2025](2026-12-30_171-2026-IAV_437702.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
 | 29/12/2026 12:00 | 37/ENSSUP/2026 | [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_37-ENSSUP-2026_437266.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 12:30 | 53/2026CMC | [Achat de la matière d'œuvre pour la ferme pédagogique destinée à la formation au sein du pôle Agriculture et Agro-indust](2026-12-28_53-2026CMC_436944.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | NOUACEUR |
 | 28/12/2026 10:00 | 15/2026 | [Achat de petits outillages et matière d’œuvre pour la filière Espace Vert, destinés à la formation au Complexe de Format](2026-12-28_15-2026_435753.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |

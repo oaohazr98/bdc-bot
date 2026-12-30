@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:15 | 69/2026 | [Achat de produis d’hygiène et de désinfection pour les services administratifs relevant de la direction provinciale de L](2026-12-30_69-2026_437960.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 30/12/2026 17:00 | 40/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-30_40-FNC-2026_438041.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 30/12/2026 22:30 | 41/ENSSUP/2026 | [Fournitures et produits d’entretien et de nettoyage au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_41-ENSSUP-2026_438172.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 30/12/2026 23:59 | 246/2026 | [Achat de kits individuels de désinfection du matériel informatique au profit de l'ENSA Safi](2026-12-30_246-2026_438208.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -16,10 +15,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:00 | 29/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_29-SB-BC-2026_438528.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 16:30 | 30/SB-BC/2026 | [Achat de produits D'hygiène et de désinfection pour les établissements scolaires relevant de la direction provinciale de](2026-12-31_30-SB-BC-2026_438536.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (281)
+## Clôturés (282)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:15 | 69/2026 | [Achat de produis d’hygiène et de désinfection pour les services administratifs relevant de la direction provinciale de L](2026-12-30_69-2026_437960.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 30/12/2026 13:30 | 20/2026 | [Achat des produits d’hygiène, de désinfection et de dénaturation pour le compte de la Direction Régionale de l’ONSSA de ](2026-12-30_20-2026_437749.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 12:50 | 27/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-30_27-DR-LAAYOUNE-2026_437650.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
@@ -119,4 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 19/2026 | [Achat de produits d'entretien ménager](2026-12-18_19-2026_432057.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 16:00 | 18/2026 | [Achat de produits désinfectants.](2026-12-18_18-2026_432000.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 15:30 | 22/2026 | [Achat de fourniture d’hygiène et de santé pour le district sanitaire Sidi Bernoussi.](2026-12-18_22-2026_431889.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 18/12/2026 15:00 | 21/2026 | [Achat de produit d’hygiène (Eau de Javel) pour le district sanitaire Sidi Bernoussi](2026-12-18_21-2026_431864.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |

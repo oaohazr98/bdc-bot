@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:25 | 04-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-30_04-26-BI-PRD_438002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 30/12/2026 16:45 | 168/2026 | [Acquisition de matériel d'enseignement](2026-12-30_168-2026_438032.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 30/12/2026 17:00 | 140/FSJESO/2026 | [Acquisition de matériel d’enseignement au profit de la FSJESO](2026-12-30_140-FSJESO-2026_437964.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 30/12/2026 17:00 | 89/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_89-12-FNC2026_437993.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -40,10 +39,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:35 | 212/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_212-ESTS-2026_438748.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (197)
+## Clôturés (198)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:25 | 04-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-30_04-26-BI-PRD_438002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 30/12/2026 15:00 | 64/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_64-2026_437726.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
 | 30/12/2026 15:00 | 63/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_63-2026_437723.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
 | 30/12/2026 14:00 | 24/2026 | [Achat de livres au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-30_24-2026_437744.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
@@ -143,4 +143,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 002/2026 | [Achat de matière, Fournitures d’enseignement et pièces de rechange](2026-12-21_002-2026_432784.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
 | 21/12/2026 10:00 | 03/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-21_03-12-INV-2026_433104.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 68FC/2026 | [Achat de matériel d'enseignement](2026-12-21_68FC-2026_433380.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 21/12/2026 10:00 | 67FC/2026 | [Achat de matériel d'enseignement](2026-12-21_67FC-2026_433371.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |

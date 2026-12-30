@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:30 | 41/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-30_41-2026-DRANEF-CS_437888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
 | 30/12/2026 17:30 | 54/2026/DRPS | ❌ [Aménagement d'espaces verts, installation d'un réseau d'irrigation, fourniture de plantes, vidéosurveillance et travaux ](2026-12-30_54-2026-DRPS_438063.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 30/12/2026 21:25 | 16/12/FNC/2026 | [Exécution des Travaux d’aménagement des espaces verts sur une surface d’environ 1540 m2 de l’ENSIASD Taroudant.](2026-12-30_16-12-FNC-2026_438150.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 31/12/2026 12:03 | 21/2026/CTT | [AMENAGEMENT D’UN ESPACE VERT A KSER TALTFRAOUT LA COMMUNE TERRITORIALE TADIGHOUST.](2026-12-31_21-2026-CTT_438290.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
@@ -14,10 +13,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:20 | 57/2026/DRPS | [Aménagement d'espaces verts, installation d'un réseau d'irrigation, fourniture de plantes et travaux divers de réparatio](2026-12-31_57-2026-DRPS_438591.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (83)
+## Clôturés (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 41/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-30_41-2026-DRANEF-CS_437888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
 | 30/12/2026 15:45 | 09-2026 | [Fournitures et mise en place de la terre végétale](2026-12-30_09-2026_437887.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 14:00 | 46/2026 | [Aménagement de l’espace vert de la cité universitaire KENITRA 2.](2026-12-30_46-2026_437792.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 30/12/2026 12:00 | BC-150-PR-2026 | [Travaux d’aménagement paysager des espaces verts et de création d’un écran végétal au Centre d’Accueil et des Conférence](2026-12-30_BC-150-PR-2026_437554.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |

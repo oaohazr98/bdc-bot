@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 09/2026/CRIDOE | [Assistance comptable, fiscale et juridique du Centre Régional d'Investissement de Dakhla Oued Eddahab : reprise de la co](2026-12-30_09-2026-CRIDOE_437431.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 30/12/2026 23:35 | 79/FSTBM/2026 | [Prestation d'intérim par mise à disposition d'une (01) secrétaire d'administration au profit de la Faculté des sciences ](2026-12-30_79-FSTBM-2026_438192.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 15:00 | 28/2026 | [Assistance pour la clôture de la convention N°1/2024 concurrent la gestion déléguée du service public des déchets ménage](2026-12-31_28-2026_437852.md) | Commune rurale de MY BOUSSELHAM | KENITRA |
 | 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
 
-## Clôturés (83)
+## Clôturés (84)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:00 | 09/2026/CRIDOE | [Assistance comptable, fiscale et juridique du Centre Régional d'Investissement de Dakhla Oued Eddahab : reprise de la co](2026-12-30_09-2026-CRIDOE_437431.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 30/12/2026 14:15 | 121/2026 | [Prestations d’Assistance administrative au profit de la direction régionale de l’ONSSA région Tanger Tétouan al Hoceima.](2026-12-30_121-2026_437815.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
 | 30/12/2026 12:00 | 70/2026 | [Assistance technique pour la conception, le développement et la mise en service d'une application informatique intégrée ](2026-12-30_70-2026_437623.md) | CITE UNIVERSITAIRE TAZA | TAZA |
 | 29/12/2026 20:40 | 56/CUC/2026 | [Assistance technique pour inventorier le magasin de la CUC](2026-12-29_56-CUC-2026_437495.md) | CITE UNIVERSITAIRE CASABLANCA | CASABLANCA |

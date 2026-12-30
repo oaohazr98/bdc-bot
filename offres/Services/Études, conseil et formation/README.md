@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 17/2026/ABHL | [Organisation et animation d’une session de formation sur les principaux apports du décret n° 2-22-431 du 8 mars 2023 rel](2026-12-30_17-2026-ABHL_437883.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
-| 30/12/2026 16:00 | 13/2026 | [Etablissement par un architecte agréé par l’état du plan modificatif du SOUK TASKRA au centre de la CT SIDI AHMED ESSAYE](2026-12-30_13-2026_437786.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
 | 31/12/2026 09:00 | 74/2026 | [CONCEPTION DES ACTES DE L'UNIVERSITE](2026-12-31_74-2026_438117.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
 | 31/12/2026 10:00 | 58/2026 | [Organisation d'un Team Building au profit de la Chambre de Commerce d'Industrie et de Services Souss Massa](2026-12-31_58-2026_437707.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | 08/2026/CRMEFTTH | [«Etude et suivi technique des Travaux de réhabilitation, d'aménagement et mise à niveau du bloc des services matériels e](2026-12-31_08-2026-CRMEFTTH_438297.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
@@ -18,10 +16,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:00 | 70/2026 | [Etudes, suivi technique et réception des travaux d'aménagements aux sièges de la Présidence (Site Agdal et Al Irfane) de](2026-12-31_70-2026_437578.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 31/12/2026 19:30 | 2026/DP/33 | [Formation en ligne certifiante](2026-12-31_2026-DP-33_437542.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 
-## Clôturés (403)
+## Clôturés (405)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:00 | 17/2026/ABHL | [Organisation et animation d’une session de formation sur les principaux apports du décret n° 2-22-431 du 8 mars 2023 rel](2026-12-30_17-2026-ABHL_437883.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
+| 30/12/2026 16:00 | 13/2026 | [Etablissement par un architecte agréé par l’état du plan modificatif du SOUK TASKRA au centre de la CT SIDI AHMED ESSAYE](2026-12-30_13-2026_437786.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
 | 30/12/2026 14:00 | 55/2026 | [Formations en intelligence artificielle au profit de l’Agence Urbaine de Marrakech](2026-12-30_55-2026_437735.md) | AGENCE URBAINE DE MARRAKECH | MAROC, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
 | 30/12/2026 13:00 | 14/EHTP/2026 | [la réalisation de la prestation de formation des étudiants de l'Ecole Hassania des Travaux Publics dans les techniques d](2026-12-30_14-EHTP-2026_437544.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
 | 30/12/2026 13:00 | 27/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-30_27-2026-CRRAAGD_437738.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
@@ -120,5 +120,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 33/DPK/2026 | [ETUDES CONSEIL ET FORMATION D’AMENAGEMENT DE CENTRE DEUXIEME CHANCE ABI LHASSAN ALMORRAKCHI NOUVELLE GENERATION A KENITR](2026-12-24_33-DPK-2026_434778.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
 | 24/12/2026 12:00 | 38/2026 | [Etude technique et suivi des travaux d’ aménagements et protection contre les inondation de 02 (deux) terrains de proxim](2026-12-24_38-2026_434701.md) | Commune territorial AGUINANE | TATA |
 | 24/12/2026 12:00 | 31/2026 | [Etude technique des pistes et un ouvrage hydrauliques sur oued ziz à la C T M'zizel](2026-12-24_31-2026_434773.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
-| 24/12/2026 10:00 | 56/CNESTEN/2026 | [Prestation de formation en suite de logiciel Arc GIS au profit du personnel du CNESTEN](2026-12-24_56-CNESTEN-2026_431644.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 24/12/2026 10:00 | 33/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-24_33-12-FNC-2026_432751.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |

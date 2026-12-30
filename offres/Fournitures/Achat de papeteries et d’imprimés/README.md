@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-| 30/12/2026 16:30 | 17/2026 | [Achat des imprimés pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-30_17-2026_437983.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 30/12/2026 18:20 | 55/2026/DRPS | [Edition et impression des Agendas et note book de bureau 2026 au profit de personnel de la Direction Régionale des Provi](2026-12-30_55-2026-DRPS_438107.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 30/12/2026 23:30 | 245/2026 | [Achat papeterie au profit de l'ENSA Safi](2026-12-30_245-2026_438194.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 12:00 | 36/2026 | [Achat d’imprimés destinés au service affaires estudiantines de la cité universitaire d’Oujda.](2026-12-31_36-2026_438325.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
@@ -17,10 +15,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:05 | 01/FNC/FEGA/2026 | [Achat de papeterie au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_01-FNC-FEGA-2026_438593.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 18:10 | 259/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-31_259-2026_438684.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 
-## Clôturés (124)
+## Clôturés (126)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 16:30 | 17/2026 | [Achat des imprimés pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-30_17-2026_437983.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 30/12/2026 15:00 | 139/FSJESO/2026 | [Achat de papeterie (papier A4) au profit de la FSJESO](2026-12-30_139-FSJESO-2026_437830.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
 | 30/12/2026 12:00 | 13/12/FNC/2026 | [ACHAT D’IMPRIMÉS](2026-12-30_13-12-FNC-2026_437543.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 12/12/FNC/2026 | [ACHAT DE PAPETERIE](2026-12-30_12-12-FNC-2026_437509.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
@@ -119,5 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:30 | 009/2026 | [ACHAT DES IMPRIMES](2026-12-14_009-2026_427835.md) | Commune LOUADAINE | MOULAY-YACOUB |
 | 14/12/2026 09:30 | 13/2026 | [ACHAT D IMPRIMÉES AVEC LOGO DE GST CASA-SETTAT POUR LE DISTRICT SANITAIRE EL FIDA MERS SULTAN](2026-12-14_13-2026_428139.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
 | 14/12/2026 09:25 | 31/2026 | [Impression et tirage de plans profit de la Commune d'Amskroud.](2026-12-14_31-2026_426180.md) | Commune de AMSKROUD | AGADIR IDA OU TANANE |
-| 14/12/2026 09:00 | 71/2026 | [Achat des imprimés et documents au profit de la prison locale Bourkaiz](2026-12-14_71-2026_427221.md) | LE DIRECTEUR DE LA PRISON LOCALE BOURKAIZ FES | FES |
-| 14/12/2026 09:00 | 49/2026 | [Achat de fiches de suivi de prise en charge psychomotrice et orthophonique destinées à l’Hôpital des Spécialités Bougafe](2026-12-14_49-2026_427186.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |

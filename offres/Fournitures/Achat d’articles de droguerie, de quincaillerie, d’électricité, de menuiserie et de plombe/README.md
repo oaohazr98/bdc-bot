@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | consultation62/2026 | [Achat d'articles de la plomberie pour la présidence de l'Université Moulay Ismail Meknès](2026-12-30_consultation62-2026_437915.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
-| 30/12/2026 16:05 | 12/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_12-2026_437819.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
-| 30/12/2026 16:10 | 167/2026 | [Acquisition de fournitures de plomberie](2026-12-30_167-2026_437940.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 30/12/2026 16:10 | 188/ESTS/2026 | [Achat d'article de droguerie et d'électricité.](2026-12-30_188-ESTS-2026_437782.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 30/12/2026 16:15 | 55/2026 | [fourniture des équipements d’éclairage de la salle de réunion de l’École Supérieure Roi Fahd de Traduction – Tanger.](2026-12-30_55-2026_437985.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 30/12/2026 17:00 | 29/FLSHM/2026 | [Achat de fournitures de menuiserie au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_29-FLSHM-2026_438048.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 30/12/2026 17:00 | 87/12/FNC2026 | [Achat de fourniture d’électricité pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_87-12-FNC2026_437970.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:10 | 64/2026/EACCE | [Fourniture et livraison de socles porte-drapeaux et de chevalets en bois](2026-12-30_64-2026-EACCE_438056.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
@@ -41,10 +36,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:30 | 28/2026/CRRAAGD | [Achat de fournitures diverses au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-31_28-2026-CRRAAGD_438629.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
 | 06/01/2027 11:00 | 02/be/2027 | [Achat de conduites et accessoires hydrauliques pour le réseau d'alimentation en eau potable.](2027-01-06_02-be-2027_438782.md) | Commune TAKATE | ESSAOUIRA |
 
-## Clôturés (596)
+## Clôturés (601)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:15 | 55/2026 | [fourniture des équipements d’éclairage de la salle de réunion de l’École Supérieure Roi Fahd de Traduction – Tanger.](2026-12-30_55-2026_437985.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
+| 30/12/2026 16:10 | 167/2026 | [Acquisition de fournitures de plomberie](2026-12-30_167-2026_437940.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 30/12/2026 16:10 | 188/ESTS/2026 | [Achat d'article de droguerie et d'électricité.](2026-12-30_188-ESTS-2026_437782.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 16:05 | 12/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_12-2026_437819.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
+| 30/12/2026 16:00 | consultation62/2026 | [Achat d'articles de la plomberie pour la présidence de l'Université Moulay Ismail Meknès](2026-12-30_consultation62-2026_437915.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 30/12/2026 15:30 | 166/2026 | [Acquisition de fournitures de plomberie](2026-12-30_166-2026_437891.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 30/12/2026 15:00 | 59/2026 | [ACHAT DE LA MATIERE D'OEUVRE "PEINTURE" AU PROFIT DE CFPL TAOURIRT](2026-12-30_59-2026_437845.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
 | 30/12/2026 14:10 | 491/ENA/2026 | [Achat de petit matériel et outillage pour l'ENA de Meknès (projet- ASTER)](2026-12-30_491-ENA-2026_434875.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -140,8 +140,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 15:00 | 44/2026/FLDM | [Achat de fournitures de plomberie au profit de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de Fès.](2026-12-25_44-2026-FLDM_435649.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
 | 25/12/2026 15:00 | 104/2026 | [ACHAT DE MATERIEL DE PLOMBERIE AU PROFIT DE L’EST DE MEKNÈS - Envoi de la fiche technique obligatoire à l'adresse email ](2026-12-25_104-2026_434814.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 25/12/2026 14:45 | 37/2026 | [Achat de matériel électrique et d’éclairage au profit du District Sanitaire Casa-Anfa.](2026-12-25_37-2026_435726.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 25/12/2026 14:30 | 42/2026 | [ACHAT DE MATÉRIEL D'ENTRETIEN D'OUVRAGE D’ÉCLAIRAGE PUBLIC](2026-12-25_42-2026_435724.md) | Commune de LAQSABI TAGOUST | GUELMIM |
-| 25/12/2026 14:05 | 96/FLSHM-MOH/2026 | [Fourniture et installation électrique](2026-12-25_96-FLSHM-MOH-2026_435659.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 25/12/2026 14:00 | 48FCN2026 | [Achat des articles de plomberies et d’électricités pour l'EST Dakhla.](2026-12-25_48FCN2026_435615.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
-| 25/12/2026 14:00 | 48/2026 | [Achat de matière d’œuvre destinée à la filière « Conception et Assemblage » à l’ISMALA de Nouaceur.](2026-12-25_48-2026_435539.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
-| 25/12/2026 13:00 | 33/2026 | [Fourniture et pose de grillage et ces accessoires pour l'achevement d'aménagement Cimetière ALOUANA](2026-12-25_33-2026_435562.md) | Commune rurale de SIDI ALI BELQUASSEM | TAOURIRT |

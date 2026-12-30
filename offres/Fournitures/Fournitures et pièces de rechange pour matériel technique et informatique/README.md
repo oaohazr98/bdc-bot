@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 65/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-30_65-2026_437913.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 30/12/2026 16:35 | 13/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_13-2026_438014.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 30/12/2026 16:50 | 94/2026/EDST | [Achat d’outillage électricité destinés au service ingénierie et maintenance du district sanitaire de Tétouan.](2026-12-30_94-2026-EDST_437998.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 30/12/2026 17:00 | 94/2026/TDL | [Achat de fournitures informatique.](2026-12-30_94-2026-TDL_438022.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 17:00 | 255/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-30_255-2026_438008.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
@@ -45,10 +43,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 01/01/2027 14:00 | 94/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2027-01-01_94-2026-DRF_438780.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (408)
+## Clôturés (410)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:35 | 13/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_13-2026_438014.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
+| 30/12/2026 16:00 | 65/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-30_65-2026_437913.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 15:30 | 62/12/FNC/2026 | [Achat de fournitures informatique.](2026-12-30_62-12-FNC-2026_437854.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 15:15 | HLAT/22/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-22-2026_437875.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 15:10 | HLAT/21/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-21-2026_437855.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
@@ -147,5 +147,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | 23/12/HB/2026 | [Achat de Fournitures Informatiques](2026-12-24_23-12-HB-2026_434753.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 24/12/2026 12:00 | 56/2026 | [Achat de la matière d’œuvre - accessoire informatique pour complexe de formation Social Oujda.](2026-12-24_56-2026_433410.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | BCN53/SDLRSTP/2026 | [l’achat de fourniture informatique.](2026-12-24_BCN53-SDLRSTP-2026_434804.md) | SOCIETE DE DEVELOPPEMENT LOCAL RABAT SALE TEMARA PRESTATIONS | SALE |
-| 24/12/2026 12:00 | 07/2026/ANEPCE | [Achat de Fournitures Informatiques pour le besoin de la direction régionale de l’ANEP du Centre Est](2026-12-24_07-2026-ANEPCE_434680.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE EST | FES |
-| 24/12/2026 12:00 | 34/12/FOC/26 | [ACHAT DE FOURNITURE INFORMATIQUE AU PROFIT DE LA FLASH.](2026-12-24_34-12-FOC-26_434652.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |

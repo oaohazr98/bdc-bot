@@ -1390588,5 +1390588,1429 @@
   ],
   "fiche": "offres/Fournitures/Achat de matériel audiovisuel, sonore et de mise en lumière/2026-12-31_117-FSR-2026_438247.md",
   "ajoute_le": "30/12/2026 15:56"
+ },
+ "438804": {
+  "id": 438804,
+  "ref": "52/2026",
+  "objet": "Entretien et réparation des matériels de bureau et matériel informatique au sein de la DP BOUJDOUR",
+  "acheteur": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOUJDOUR",
+  "lieu": "MAROC",
+  "categorie": "Services",
+  "nature": "Entretien et maintenance des équipements informatique",
+  "mise_en_ligne": "30/12/2026 16:15",
+  "date_limite": "01/01/2027 16:20",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438804",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "CHANGEMENT PATIN KONICA MINOLTA C368",
+    "specs": "CHANGEMENT PATIN KONICA MINOLTA C368",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C368 - RACLETTE + DEVELOPEUR + DRUM",
+    "specs": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C368 - RACLETTE + DEVELOPEUR + DRUM",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "REPARATION RISOGRAPH RISO 370E CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "specs": "REPARATION RISOGRAPH RISO 370E CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C224 - RACLETTE + DEVELOPEUR + DRUM",
+    "specs": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C224 - RACLETTE + DEVELOPEUR + DRUM",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "REPARATION ET CHANGELMENT DE RACLETTE BIZHUN 235",
+    "specs": "REPARATION ET CHANGELMENT DE RACLETTE BIZHUN 235",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB C284 - RACLETTE + DEVELOPEUR + DRUM",
+    "specs": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB C284 - RACLETTE + DEVELOPEUR + DRUM",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB C227 - LES DOIGTS DE FOUR + RLX DE PRISION",
+    "specs": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB C227 - LES DOIGTS DE FOUR + RLX DE PRISION",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C257i - RACLETTE + DEVELOPEUR + DRUM",
+    "specs": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C257i - RACLETTE + DEVELOPEUR + DRUM",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "REPARATION RISOGRAPH RISO SF 5350E CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "specs": "REPARATION RISOGRAPH RISO SF 5350E CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "REPARATION RISOGRAPH RISO EZ 200E CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "specs": "REPARATION RISOGRAPH RISO EZ 200E CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "ENTRETIEN ET REPARATION IMPRIMANTE HP M1O2A - FILM + LA CARTE IMPRISION",
+    "specs": "ENTRETIEN ET REPARATION IMPRIMANTE HP M1O2A - FILM + LA CARTE IMPRISION",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "REPARATION RISOGRAPH RISO CV 3030 CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "specs": "REPARATION RISOGRAPH RISO CV 3030 CYLINDRE, NETTOYAGE ET ENTRETIEN DE LA PARTIE OPTIQUE",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C224 - RACLETTE + DEVELOPEUR + DRUM",
+    "specs": "PHOTOCOPIEUR KONICA MINOLTA BIZHUB COULEUR C224 - RACLETTE + DEVELOPEUR + DRUM",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "PHOTOCOPIEUR DEVELOP INEO +226 - FOUR COMPLETTE",
+    "specs": "PHOTOCOPIEUR DEVELOP INEO +226 - FOUR COMPLETTE",
+    "Unité de mesure": "UNITAIRE",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Services/Entretien et maintenance des équipements informatique/2027-01-01_52-2026_438804.md",
+  "ajoute_le": "30/12/2026 16:28"
+ },
+ "438803": {
+  "id": 438803,
+  "ref": "BC33/2026",
+  "objet": "FOURNITURE ET POSE DES PLAQUES SIGNALETIQUE EN PLEXIGLAS AU PROFIT DU DISTRICT SANITAIRE EL JADIDA.",
+  "acheteur": "DISTRICT SANITAIRE EL JADIDA",
+  "lieu": "EL JADIDA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "30/12/2026 16:11",
+  "date_limite": "01/01/2027 16:20",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438803",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "FOURNITURE ET POSE DES PLAQUES SIGNALETIQUES INTERNES EN PLEXIGLAS",
+    "specs": "FOURNITURE ET POSE DES PLAQUES SIGNALETIQUES INTERNES EN PLEXIGLAS, 60CM/20 CM AVEC IMPRESSION UV ET FIXATION SUR LE MUR TEXTES PERSONNALISEES SELON LES FORMATIONS SANITAIRES.",
+    "Unité de mesure": "UNITE",
+    "Quantité": "380",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2027-01-01_BC33-2026_438803.md",
+  "ajoute_le": "30/12/2026 16:28"
+ },
+ "438801": {
+  "id": 438801,
+  "ref": "214/YL/2026",
+  "objet": "Achat de VACCIN ANTIGRIPPE.",
+  "acheteur": "INSTITUT PASTEUR DU MAROC",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "30/12/2026 15:54",
+  "date_limite": "06/01/2027 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438801",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Vaccin trivalent contre la grippe",
+    "specs": "Voir termes de références ci-joint",
+    "Unité de mesure": "1 Dose",
+    "Quantité": "1500",
+    "TVA (%)": "0",
+    "Garanties exigées": "Voir référence ci-joint article n° 4"
+   }
+  ],
+  "conditions": [
+   "Arlicle 2 : Conditionnement Le conditionnement el lo morque des produits livrés por le Fournisseur doivent êIre conformes ô ceux mentionnés dons I'Autorisotion de Mise sur le Morché, el sur lo liste de colisoge,el/ou bon de livroison, le cos échéon1, un occord de I'AMMPS doit êîre envoyé à l'lPM, ovont",
+   "conslotée enlroînero le refus de réception des produits livrés.",
+   "Choque unité de conditionnement secondoire doil comporier un prospectus rédigé en longue orobe et/ou en longue fronçoise, tel qu'il est joint ou modèle vente, indiquont les mentions légoles suivonts :",
+   "Les conditions porticulières de slockoge et de conservotion ;",
+   "Pour les produits donl le dossier de L'Autorisotion de Mise sur le Morché ne prévoil pos de prospectus, les mentions précitées doivent conespondre ou modèle présenté pour I'oblention de I'AMM ;",
+   "2. Conditionnemenlsecondoire Le condilionnement secondoire doit permettre une identificotion du produil. ll doil obligotoiremenl porter les menlions légoles suivontes libellées en longue orobe etlou en longue fronçoise",
+   "Les conditions porticulières de slockoge et de conservolion ;",
+   "Les conditions de prescription et de déllvronce des produits relevont des substonces Vénéneuses:",
+   "Le conditionnement primoire doit permettre une idenlificotion du produit. ll doit obligotoiremenr porter les mentions légoles suivonies libellées en longue fronÇoise et/ou en longue orobe.",
+   "conformes por le moître d'ouvroge sero imputoble ou Fournisseur et lo non réception por le moître d'ouvroge ne justifie pos I'oclroi d'une prolongotion du déloi controctuel.",
+   "dons l'offre.",
+   "l'offre proposée et occeptée.",
+   "loute réception ne respeclonl pos ces clouses sero considérée non conforme por lo commission de réception.",
+   "réglementoire compétenle qui seroit motivé por un problème de motério-réocto-vigilonce ou de phormocovigilonce et qu'ils son't tololement conformes à tous égords oux spécificotions lcchniques et oux conditions stipulées dons le présent bon de commonde. Si un quelconque des produits foil I'objet d'un roppel, le Fournisseur en informero immédiolement I'lnslilul",
+   "en objet ci-dessus, ou le cas échéant attestation de renouvellement quinquennal si IAMM est expirée;",
+   "Le concurrent est tenue de déposer une copie de lâutorisation de Mise sur Marché de l'article ci- dessus , ou le cas échéant attestation de renouvellement quinquennal si l'AMM est expirée portant le numéro de l'avis susmentionné dans un délai de 48 Heures à compter de la date de confirmation du prix sur le portail des marchés publics au bureau dbrdre de lnsütut Pasteur du Maroc ou de l'envoyer par",
+   "Lieu d'exécution: lllnstitut Pasteur du Maroc à Casablanca.",
+   "Délai d'exécution: 30 jours à compter du lendemain de la date de notification du Bon de Commande.",
+   "Toutefois en cas d'urgence, ce délai de livraison peut être révisé à la baisse.",
+   "Les pénalités de retard : 1 pour 1000 du montant de bon de commande par jour de retard, plafonné à 8% du montant du bon de commande Délai de paiement: 120 jours à compter de la date de constatation du service fait.",
+   "Date et heure limites de récepüon des devis des concurrents : le o6/oL/2o27 à Llh.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchesp u blics.gov.ma."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat n214-yl-2026 et clauses techniques_001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438801/58390770"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2027-01-06_214-YL-2026_438801.md",
+  "ajoute_le": "30/12/2026 16:29"
+ },
+ "438800": {
+  "id": 438800,
+  "ref": "101/ODCO/2026",
+  "objet": "Prestation de nettoyage des locaux de l’Office du Développement de la Cooperation.",
+  "acheteur": "OFFICE DE DEVELOPPEMENT DE LA COOPERATION",
+  "lieu": "TANGER-ASSILAH, OUJDA-ANGAD, FES, RABAT, SALE, BENI MELLAL, CASABLANCA, MARRAKECH, ERRACHIDIA, AGADIR IDA OU TANANE, GUELMIM, LAAYOUNE, DAKHLA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "30/12/2026 15:44",
+  "date_limite": "01/01/2027 15:45",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438800",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Nettoyage et entretien des locaux : 16 agents (3 au siège, 1 par délégation régionale et antenne, soit 13), du lundi au vendredi de 8 h à 12 h.",
+    "specs": "Voir termes de référence",
+    "Unité de mesure": "Agent/jours",
+    "Quantité": "320",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir termes de référence"
+   }
+  ],
+  "conditions": [
+   "Total TTC du Developpemem Otice Lieu d'execution : Siege social de l'ODCO et ses delegations regionals au Maroc. delaCooperation MW Delai d'execution ou date de livraison de la prestation : 1 mois, du 04/01/2027 au 31/01/2027.",
+   "Date et heure limites de reception des devis des concurrents : 01/01/2027 a 15h45.",
+   "Les plis des concurrents sont deposes par voie electronique dans le portail marocain des marches publics accessible a l'adresse www.marchespublics.gov.ma NB 1: Toute offre proposant un prix unitaire Minimum DH HT inferieur a 125,64 sera systematiquement écarte.",
+   "NB 2: Le soumissionnaire retenu est tenu de presenter avec la lettre de confirmation de son offre, une attestation de reference justifiant des prestations similaires realises par le soumissionnaire, emanant de clients publics ou prives, ladite attestation doit etre transmise par courrier lectronique dans un delai de vingt-quatre (24) heures a compter de la reception de Pinvitation a confirmer son offre",
+   ", sous peine d'écartement.",
+   "concurrent devra respecter sous peine d'écartement de la concurrence.",
+   "5 Salons de réception 1 6 Depots magasins 4 7 Garage 1",
+   "5 Salons de réception 1 6 Depots magasins 1 7 Garage 1 Délegation regionale de lODcO a Tanger ;",
+   "5 Salons de reception 1 6 Depots magasins 1 O 11, Avenue Abderrahim Bouabid, Hay Riad- Rabat,L Tél: 0537-22-69-00, Fax : 0537-56-48-03 Email : odco@odco.gov.ma",
+   "5 Salons de reception 1 6 Depots magasins 1 Délegation regionale de l'oDco a Casablanca ;",
+   "5 Salons de réception 1 6 Depots magasins 1 Delegation régionale de l'ODcO a Fes ;",
+   "6 Dépots magasins 1 Delegation régionale de l'oDcO a Marrakech ;",
+   "5 Salons de réception Pa 1 6 Depots magasins 1 Offce Delegation regionale de l'ODcO a Beni Mellal ; Oe la Cooperation",
+   "5 Salons de réception 1 6 Depots magasins 1 Délégation régionale de l'oDcO a Guelmim ;",
+   "5 Salons de reception 1 6 Depots magasins 1 Délégation régionale de l'ODcO a Agadir ;",
+   "6 Dépots magasins 1 Delegationregionaledel'oDcoaLaayoune;",
+   "5 Salons de réception 1 6 Depots magasins 1 Delégation régionale del'oDcO a Dakhla ; N° Désignations Maroc Unites",
+   "5 Salons de reception 1 6 Depots magasins 1 Délégation régionale de l'oDcO a Errachidia ;",
+   "5 Salons de réception 1 6 Depots magasins 1 Antenne de l'ODCO a Salé ;",
+   "5 Salons de reception 1 6 Depots magasins 1",
+   "S'engager a respecter la réglementation de travail en vigueur (SMIG, CNSS, assurances, conges payés) ;",
+   "aptitudes physique et mentale, de bonne moralité, avoir une bonne condition physique, une bonne comprehension et allocution vis-a-vis du personnel et des visiteurs, avoir un niveau scolaire suffisant, ayant le sens d'accueil et de secourisme, une dynamique, une motivation dans l'exercice de leur prestations, capacité de",
+   "a l'egard du personnel et des visiteurs...etc. ;",
+   "tous renseignements ou informations concernant le personnel ou visiteurs de l'office du développement de la cooperation ;",
+   "Fournir un dossier sur chaque agent, notamment, les informations nécessaires sur son identite, son experience et son affectation munis des pieces suivantes: copie CIN légalisé, Fiche anthropométrique, deux photos, ainsi que toute autre piece demandée conformement a la législation du travail."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis 101 ODCO 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438800/58390319"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-01_101-ODCO-2026_438800.md",
+  "ajoute_le": "30/12/2026 16:30"
+ },
+ "438798": {
+  "id": 438798,
+  "ref": "114/MCK/2026",
+  "objet": "Travaux d’entretien et réparation des chaudières a gaz de la Maison centrale de Kenitra",
+  "acheteur": "DIRECTEUR DE LA MAISON CENTRALE DE KENITRA",
+  "lieu": "KENITRA",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "30/12/2026 16:16",
+  "date_limite": "07/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438798",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Entretien et reparation de la Chaudière à gaz",
+    "specs": "Remise en etat des chaudiéres à gaz de production eau chaude comprenant Ramonage changement des joints camotte carte electronique.thermostats de sécurité.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Fourniture et pose de Bruleur à gaz",
+    "specs": "Fourniture et pose de Bruleur à gaz",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Entretien du ballon de stockage d'eau chaude sanitaire de 4000 litres",
+    "specs": "Entretien du ballon de stockage d'eau chaude sanitaire de 4000 litres",
+    "Unité de mesure": "u",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Remiseenetatdeschaudieresagazde Entretienetreparationdela productioneauchaudecomprenantRamonage Chaudiere a gaz changementdesjointscamottecarte u 02 electronique.thermostatsdesecurite.",
+   "Lieu d'execution : Maison centrale de Kenitra",
+   "Visite de lieux : Une visite de lieux est programmee le 05/01/2027 -Une attestation de reference doit etre presenter avant l'ouverture des plis envoyer a 1'emaildelétablissement:maisoncentralekenitra@gmail.com",
+   "Delai d'execution : 15 jours a compter de lendemain de la date de notification du Bon de Commande.",
+   "Date et heure limites de reception des devis des concurrents : Leot/oha loHoo Les plis des concurrents sont deposesparvoie electronique dans le portail des marches publics accessible a l'adresse www.marchespublics.goy.ma FaitaKenitraLe3o/x/2o6"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "CHAUDIERE ENTRETIEN.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438798/58391383"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2027-01-07_114-MCK-2026_438798.md",
+  "ajoute_le": "30/12/2026 16:31"
+ },
+ "438797": {
+  "id": 438797,
+  "ref": "03/27/ELARJAT1",
+  "objet": "Achat de médicaments pour les détenus de la prison locale EL ARJAT 1",
+  "acheteur": "DIRECTEUR DE LA PRISON LOCALE EL ARJAT 1",
+  "lieu": "SALE",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "30/12/2026 15:37",
+  "date_limite": "01/01/2027 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438797",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "ACTRAPID HM 100UI 10ML BOITE DE 1 INJECTABLE",
+    "specs": "BOITE DE 1 INJECTABLE",
+    "Unité de mesure": "U",
+    "Quantité": "52",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "ADENOL LP 10MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "AIRCORT 250 G BOITE DE 200 DOSE",
+    "specs": "BOITE DE 200 DOSE",
+    "Unité de mesure": "U",
+    "Quantité": "58",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "ALIVIAR 50MG BOITE DE 20 GELULES",
+    "specs": "BOITE DE 20 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "54",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "ALPRAZ 0.5MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "48",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "AMAREL 1MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "ANTAGON 200MG BOITE DE 10 COMPRIME EFFERVESCENT",
+    "specs": "BOITE DE 10 COMPRIME EFFERVESCENT",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "ANTAGON 200MG 2ML BOITE DE 10 INJECTABLE",
+    "specs": "BOITE DE 10 INJECTABLE",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "ARCOXIA 90MG BOITE DE 7 COMPRIME",
+    "specs": "BOITE DE 7 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "ATENOR 100MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "18",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "AUREOMYCINE 3% POMMADE DERMIQUE",
+    "specs": "POMMADE DERMIQUE",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "AXONYL 25MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "BECIDOUZE BOITE DE 20 DRAGEES",
+    "specs": "BOITE DE 20 DRAGEES",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "BIOMYLASE 300U.CEIP BOITE DE 24 COMPRIME",
+    "specs": "BOITE DE 24 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "BIPROL 5MG BOITE DE 30 COMP SECABLE",
+    "specs": "BOITE DE 30 COMP SECABLE",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "BISOCARD 2.5MG BOITE DE 30 COMPRIME SECABLE",
+    "specs": "BOITE DE 30 COMPRIME SECABLE",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "BUCOCINE BOITE DE 20 COMPRIME",
+    "specs": "BOITE DE 20 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "CANAFLUCAN 150MG BOITE DE 4 GELULES",
+    "specs": "BOITE DE 4 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "CARDENSIEL 2.5MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "CARDIX 6.25MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "CIVASTINE 10MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "CLOPRAME 10MG BOITE DE 10 AMPOULES INJECTABLES",
+    "specs": "BOITE DE 10 AMPOULES INJECTABLES",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "CODOLIPRANE 400MG/20MG BOITE DE 16 COMPRIME",
+    "specs": "BOITE DE 16 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "18",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "COLCHICINE OPOCALCIUM 1MG BOITE DE 20 COMPRIME",
+    "specs": "BOITE DE 20 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "CONTALAX 5MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "CO-VARTEX 80MG/12.5MG BOITE DE 28 COMPRIME PELLICULE",
+    "specs": "BOITE DE 28 COMPRIME PELLICULE",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "COVERAM 10MG/5MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "CRESTOR 20MG BOITE DE 30 COMPRIME PELLICULE",
+    "specs": "BOITE DE 30 COMPRIME PELLICULE",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "DERMOFIX 2% 30G CREME",
+    "specs": "CREME",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "DERMOVAL 0.05% 10G CREME",
+    "specs": "CREME",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "EMOFLON 25G POMMADE RECTALE",
+    "specs": "POMMADE RECTALE",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "EOLE DUAL 10ML COLLYRE",
+    "specs": "COLLYRE",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "ESCIPLEX 10MG BOITE DE 28 COMPRIME SECABLE",
+    "specs": "BOITE DE 28 COMPRIME SECABLE",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "EXFORGE 5MG/160MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "EXFORGE HCT 5MG/12.5MG/160MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "EXFORGE HCT 5MG/25MG/160MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "FEBREX ADULTE SANS SUCRE BOITE DE 8 SACHETS",
+    "specs": "BOITE DE 8 SACHETS",
+    "Unité de mesure": "U",
+    "Quantité": "44",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "FLEXANAT 50G POMMADE",
+    "specs": "POMMADE",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "FLOTRAL 10MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#40",
+    "designation": "FORLAX 10G BOITE DE 20 SACHETS",
+    "specs": "BOITE DE 20 SACHETS",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#41",
+    "designation": "FOSTER AEROSOL BOITE DE 120 DOSES",
+    "specs": "BOITE DE 120 DOSES",
+    "Unité de mesure": "U",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#42",
+    "designation": "FURILAN 40MG BOITE DE 20 COMPRIME",
+    "specs": "BOITE DE 20 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#43",
+    "designation": "GAPREX 150MG BOITE DE 60 GELULES",
+    "specs": "BOITE DE 60 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#44",
+    "designation": "GLEMA 2MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#45",
+    "designation": "GLUCOVANCE 1000MG/5MG BOITE DE 30 COMPRIME PELLICULE",
+    "specs": "BOITE DE 30 COMPRIME PELLICULE",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#46",
+    "designation": "HEC 25G POMMADE DERMIQUE",
+    "specs": "POMMADE DERMIQUE",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#47",
+    "designation": "HEMOFAST 10G POMMADE",
+    "specs": "POMMADE",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#48",
+    "designation": "HEMOFAST SUPPO BOITE DE 6 SUPPO",
+    "specs": "BOITE DE 6 SUPPO",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#49",
+    "designation": "HEXOMEDINE 45ML SOLUTION",
+    "specs": "SOLUTION",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#50",
+    "designation": "HYE 10ML COLLYRE",
+    "specs": "COLLYRE",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#51",
+    "designation": "IPRADIA LP 1000MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#52",
+    "designation": "IRPHI 300MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#53",
+    "designation": "KERLONE 20MG BOITE DE 28 COMPRIME SECABLE",
+    "specs": "BOITE DE 28 COMPRIME SECABLE",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#54",
+    "designation": "LASILIX 40MG BOITE DE 20 COMPRIME",
+    "specs": "BOITE DE 20 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#55",
+    "designation": "LD NOR 40MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#56",
+    "designation": "LEVOTHYROX 50G BOITE DE 30 COMPRIME SECABLE",
+    "specs": "BOITE DE 30 COMPRIME SECABLE",
+    "Unité de mesure": "U",
+    "Quantité": "28",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#57",
+    "designation": "LONGAMYCINE 200MG BOITE DE 8 COMPRIME",
+    "specs": "BOITE DE 8 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "42",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#58",
+    "designation": "LOPERIUM 2MG BOITE DE 20 GELULES",
+    "specs": "BOITE DE 20 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#59",
+    "designation": "MEDIZAPIN 2.5MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#60",
+    "designation": "MIXTARD 30 HM 100UI/ML 10ML BOITE DE 1 INJECTABLE",
+    "specs": "BOITE DE 1 INJECTABLE",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#61",
+    "designation": "MYDOFLEX 150MG BOITE DE 30 COMPRIME PELLICULE",
+    "specs": "BOITE DE 30 COMPRIME PELLICULE",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#62",
+    "designation": "NEOFORTAN 160MG BOITE DE 10 COMPRIME EFFERVESCENT",
+    "specs": "BOITE DE 10 COMPRIME EFFERVESCENT",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#63",
+    "designation": "NODEP 50MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#64",
+    "designation": "O-LINE 10MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "18",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#65",
+    "designation": "OSMOSINE 260ML SIROP",
+    "specs": "SIROP",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#66",
+    "designation": "OTIPAX 0.04 20ML SOLUTION AURICULAIRE",
+    "specs": "SOLUTION AURICULAIRE",
+    "Unité de mesure": "U",
+    "Quantité": "46",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#67",
+    "designation": "OTOFA 200000UI 10ML SOLUTION AURICULAIRE",
+    "specs": "SOLUTION AURICULAIRE",
+    "Unité de mesure": "U",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#68",
+    "designation": "OTRIVINE 1% SPRAY NASAL",
+    "specs": "SPRAY NASAL",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#69",
+    "designation": "PENITARD 1.2MUI BOITE DE 1 INJECTABLE",
+    "specs": "BOITE DE 1 INJECTABLE",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#70",
+    "designation": "PRAVAFENIX 40MG/160MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#71",
+    "designation": "PRIRIL 5MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#72",
+    "designation": "QUERZO LP 150MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#73",
+    "designation": "RANOZYP 10MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#74",
+    "designation": "REXABAN 20MG BOITE DE 28 COMPRIME",
+    "specs": "BOITE DE 28 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#75",
+    "designation": "RISONEL 50 G 140 DOSES SPRAY NASAL",
+    "specs": "SPRAY NASAL",
+    "Unité de mesure": "U",
+    "Quantité": "42",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#76",
+    "designation": "ROSUVAS SUN 20MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#77",
+    "designation": "SAFLU 250 G/25 G120 DOSES AEROSOL",
+    "specs": "AEROSOL",
+    "Unité de mesure": "U",
+    "Quantité": "44",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#78",
+    "designation": "SCIPRALEX 10MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#79",
+    "designation": "SEROPLEX 10MG BOITE DE 28 COMPRIME SECABLE GM",
+    "specs": "BOITE DE 28 COMPRIME SECABLE GM",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#80",
+    "designation": "SPASFON 40MG BOITE DE 6 AMPOULES INJECTABLES",
+    "specs": "BOITE DE 6 AMPOULES INJECTABLES",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#81",
+    "designation": "STRESAM 50MG BOITE DE 60 GELULES",
+    "specs": "BOITE DE 60 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#82",
+    "designation": "SULPIDAL 50MG BOITE DE 20 GELULES",
+    "specs": "BOITE DE 20 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#83",
+    "designation": "SYMBICORT TURB 100/6 G 120 DOSES AEROSOL",
+    "specs": "AEROSOL",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#84",
+    "designation": "TANAKAN 40MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "48",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#85",
+    "designation": "TEGUMA 1% 15G CREME",
+    "specs": "CREME",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#86",
+    "designation": "TEMESTA 2.5MG BOITE DE 30 COMPRIME SECABLE",
+    "specs": "BOITEDE 30 COMPRIME SECABLE",
+    "Unité de mesure": "U",
+    "Quantité": "44",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#87",
+    "designation": "TIOVA ROTACAPS BOITE DE 15 GELULES",
+    "specs": "BOITE DE 15 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#88",
+    "designation": "TOBREX 5ML COLLYRE",
+    "specs": "COLLYRE",
+    "Unité de mesure": "U",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#89",
+    "designation": "TRAMAL 50MG BOITE DE 10 GELULES",
+    "specs": "BOITE DE 10 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#90",
+    "designation": "TRIBUTINE 150MG BOITE DE 20 GELULES",
+    "specs": "BOITE DE 20 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "44",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#91",
+    "designation": "TRICOVIVAX MINOXIDIL 5% 60ML SOLUTION TOPIQUE",
+    "specs": "SOLUTION TOPIQUE",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#92",
+    "designation": "ULTRALEVURE 250MG BOITE DE 20 GELULES",
+    "specs": "BOITE DE 20 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#93",
+    "designation": "VALPRO LP 500MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#94",
+    "designation": "VENDEP-XR 150MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#95",
+    "designation": "VENDEP-XR 75MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#96",
+    "designation": "VENOXYL 40ML GEL",
+    "specs": "GEL",
+    "Unité de mesure": "U",
+    "Quantité": "34",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#97",
+    "designation": "VISMED MULTI 10ML COLLYRE",
+    "specs": "COLLYRE",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#98",
+    "designation": "VITA C1000 SANS SUCRE BOITE DE 10 COMPRIME EFFERVESCENT",
+    "specs": "BOITE DE 10 COMPRIME EFFERVESCENT",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#99",
+    "designation": "XENID 100MG BOITE DE 10 SUPPO",
+    "specs": "BOITE DE 10 SUPPO",
+    "Unité de mesure": "U",
+    "Quantité": "38",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#100",
+    "designation": "XYCET 5MG BOITE DE 30 COMPRIME",
+    "specs": "BOITE DE 30 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#101",
+    "designation": "ZALERG 5ML COLLYRE",
+    "specs": "COLLYRE",
+    "Unité de mesure": "U",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#102",
+    "designation": "ZENTEL 400MG BOITE DE 1 COMPRIME",
+    "specs": "BOITE DE 1 COMPRIME",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#103",
+    "designation": "ZEPHIRUS 120MCG/20MCG BOITE DE 60 GELULES",
+    "specs": "BOITE DE 60 GELULES",
+    "Unité de mesure": "U",
+    "Quantité": "26",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "No Designation Caracteristiques et specifications Unite de Quantite Garanties mesure Exigees ACTRAPIDHM100UI10ML 1 BOITE DE1 INJECTABLE BOITE DE 1 INJECTABLE U 52",
+   "En cas d'urgence le concurrent attributaire d'offre devra livrer les medicaments demandes dans n'importe quel",
+   "Delai d'execution:9o Jours apres la date denotification de l'ordre de service.",
+   "Date et heure limites de reception des devis : le vendredi 1 janvier 2027 a 16h00.",
+   "Les plis des concurrents sont deposes par voie electronique dans le portail des marches publics accessible a l'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "30-12-2026-15-27-25.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438797/58390107"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2027-01-01_03-27-ELARJAT1_438797.md",
+  "ajoute_le": "30/12/2026 16:34"
+ },
+ "438796": {
+  "id": 438796,
+  "ref": "27/2026",
+  "objet": "Suivi travaux de construction de la liaison routiers au niveau du douar Lamjalaa sur une longueur de 0.595 k relevant de la Commune d’Issen Province de Taroudant",
+  "acheteur": "C.T. d'ISSEN",
+  "lieu": "TAROUDANNT",
+  "categorie": "Services",
+  "nature": "Contrôle et expertise techniques",
+  "mise_en_ligne": "30/12/2026 15:35",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438796",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Suivi travaux de construction de la liaison routiers au niveau du douar Lamjalaa sur une longueur de 0.595 k relevant de la Commune d’Issen Province de Taroudant",
+    "specs": "Le pilotage et la coordination des travaux. Coordination entre les différents partenaires. Fourniture des plans avec mention de bon pour exécution Effectuer la maitrise d’œuvre du projet lors de l’exécution. Y compris l’actualisation du dossier d’exécution, levés topographique et plans en cas de nécessité. Organisation des réunions de chantier et élaboration des PV des réunions. Contrôle de l’exécution des travaux.",
+    "Unité de mesure": "Forfait",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le BET doit fournir l’agrément D4 et D5"
+   },
+   {
+    "num": "#02",
+    "designation": "Décompte des travaux, réception provisoire et définitive des travaux.",
+    "specs": "Vérification mensuelle. Etablissement et vérification des attachements, métrés et des décomptes. Réceptions provisoires et définitives des travaux",
+    "Unité de mesure": "Forfait",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Le BET doit fournir l’agrément D4 et D5"
+   }
+  ],
+  "conditions": [
+   "taroudant. dossier d'execution.levestopographique ct plans en cas de necessite.",
+   "Decompte destravaux.receptionprovisoire et verification des attachements.metresetdes 02 definitive destravaux. decomptes.Receptionsprovisoires et Forfait 01 definitives des travaux NB:lesconcurrentsdoiventetre agrees dansle domaine d'activiteD4et D5(copiesdes agrementsdoiventetrepresenteparvoie",
+   "Dateetheurelimites dereception des devisdesconcurrents: 0.4...JAN..2027 .a12H00.",
+   "Delai d'execution:apartirdeladatedecommencement destravauxjusqu'a lareceptiondestravaux."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "controle technique BC 27 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438796/58390043"
+   }
+  ],
+  "fiche": "offres/Services/Contrôle et expertise techniques/2027-01-04_27-2026_438796.md",
+  "ajoute_le": "30/12/2026 16:35"
+ },
+ "438794": {
+  "id": 438794,
+  "ref": "BC01/2027/ABHS",
+  "objet": "Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dans la préfecture de Fès",
+  "acheteur": "AGENCE DU BASSIN HYDRAULIQUE DU SEBOU",
+  "lieu": "FES",
+  "categorie": "Fournitures",
+  "nature": "Achat d’habillement",
+  "mise_en_ligne": "30/12/2026 15:18",
+  "date_limite": "07/01/2027 16:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438794",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Achat et livraison de costumes y compris chemise et cravate, couleurs au choix du M.O",
+    "specs": "Achat et livraison de costumes y compris chemise et cravate, couleurs au choix du M.O Caractéristiques techniques • Tailles courantes : 46 à 58 • Finitions : • Veste : 4 boutons bas de manches superposés, 2 poches à rabats passepoilés, 1 poche poitrine ville. • Pantalon : 2 poches devant, 2 poches passepoilées au dos • Matières & compositions : • Fibre artificielle d'origine cellulosique qui offre un toucher doux, un aspect mat élégant et une bonne respirabilité. • Garantit une élasticité bi-extensible ou mono-extensible pour le confort de mouvement et évite la déformation aux coudes et aux genoux. • Propriétés techniques du tissu • Grammage moyen. Généralement compris entre 240 et 330 g/m² (poids idéal pour un usage 4 saisons). • Armure courante. Sergé (twill) fin, armure toile ou micro-motif (prince-de-galles, pied-de-poule). • Couleur au choix du M.O.",
+    "Unité de mesure": "U",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-dépôt au bureau d’ordre de l’ABHS avant le 07/01/2027 à 16H • Une caution (300,00) dirhams • des catalogues des habillements à livrer par leurs soins conformes qui répondent aux exigences de la présente consultation"
+   },
+   {
+    "num": "#02",
+    "designation": "Achat et livraison de chaussures y compris une paire de chaussette pour chaque paire de chaussure",
+    "specs": "Achat et livraison de chaussures y compris une paire de chaussette pour chaque paire de chaussure Caractéristiques techniques • Tige / Dessus : cuir gras (hydrophobe pour temps humide). • Doublure intérieure : cuir souple et respirant • Semelle extérieure : cuir (sec/cérémonie, pose d’un patin conseillé si glissant), gomme habillée (polyvalente) ou gomme crantée (pluie/hiver). • Semelle intérieure (cuir ou fibre de type Texon) • Pointures : 41 à 46 • Couleur au choix du M.O.",
+    "Unité de mesure": "Paire",
+    "Quantité": "7",
+    "TVA (%)": "20",
+    "Garanties exigées": "-dépôt au bureau d’ordre de l’ABHS avant le 07/01/2027 à 16H • Une caution (300,00) dirhams • des catalogues des habillements à livrer par leurs soins conformes qui répondent aux exigences de la présente consultation"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dans la préfecture de Fès Nature de la prestation : Achat d’habillement Lieu d’exécution : Siège de l’Agence du bassin Hydraulique du Sebou",
+   "Délai d'exécution : Le délai de livraison des effets d’habillement objet du présent bon de commande est fixé à quinze (15) jours, à compter de la date de notification dudit bon de commande au titulaire.",
+   "Garanties exigées : Seuls les concurrents ayant constitué et déposé dans le bureau d’ordre de l’ABHS dans un dernier délai le 07/01/2027 à 16H un cautionnement d’un montant de trois cents (300,00) seront invités à confirmer leurs offres sur le PMMP.",
+   "À défaut de constitution dudit cautionnement dans le délai imparti, le concurrent est considéré comme défaillant, son offre sera rejetée et le maître d’ouvrage procédera à l’envoi de la demande de confirmation de l’offre au concurrent classé immédiatement après lui par le PMMP, si ce dernier a satisfait cette exigence et ainsi de suite jusqu’au cinquième concurrent.",
+   "Le cautionnement lui sera restitué, ou la caution libérée, à la suite d’une mainlevée délivrée par le maître d’ouvrage, dans un délai maximum de deux (02) mois suivant la réception définitive des prestations.",
+   "Garanties Particulières : Seuls les concurrents ayant déposé dans le bureau d’ordre de l’ABHS avant le 07/01/2027 à 16H des catalogues des habillements à livrer par leurs soins conformes qui répondent aux exigences de la présente consultation seront invités à confirmer leurs offres sur le PMMP.",
+   "En cas de non-dépôt des catalogues par le soumissionnaire ou de non-acceptation desdits catalogues par le M.O, le concurrent sera considéré comme défaillant, son offre sera rejetée et le maître d’ouvrage procédera à l’envoi de la demande de confirmation de l’offre au concurrent classé immédiatement après lui par le PMMP, si ce dernier a satisfait cette exigence et ainsi de suite jusqu’au",
+   "Le jugement des catalogues se fera par une commission instituée par le M.O qui ne procédera qu’à l’examen des catalogues des concurrents ayant constitué le cautionnement exigé dans les délais impartis en respectant l’ordre de classement des offres arrêté par le PMMP.",
+   "Achat et livraison de costumes y compris chemise et cravate, couleurs au choix du M.O Caractéristiques techniques",
+   "Fibre artificielle d'origine cellulosique qui offre un toucher doux, un aspect mat élégant et une bonne respirabilité.",
+   "Achat et livraison de chaussures y compris une paire de chaussette pour chaque paire de chaussure Caractéristiques techniques",
+   "Modalité de règlement Le paiement sera fait après réception des effets d’habillement par le maître d’ouvrage et présentation par le prestataire d’une facture établie, en 5 exemplaires, dûment signée et arrêtée en toutes lettres, comporter les indications prévues par la réglementation en vigueur.",
+   "Pénalités de retard En cas de dépassement du délai de livraison des effets d’habillement objet de la présente consultation, une pénalité d’un (01) ‰ (un pour mille) par jour de retard sera appliquée sur le montant total du bon de commande.",
+   "Le montant cumulé de ces pénalités est plafonné à 8% du montant total du bon de commande qui résulte de la présente consultation.",
+   "Date et heure limites de dépôt des catalogues et du cautionnement demandé ainsi que la réception des devis des concurrents : 07 janvier 2027 à 16H.",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse : www.marchepublics.gov.ma. Cependant le cautionnement et les catalogues seront déposés dans le bureau d’ordre de l’Agence du Bassin Hydraulique du Sebou sis à Rue ABOU ALAA MAARI EN FACE LA FONTAINE. 17020 – FES."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis BC 01-2027 _achat d'effets d'habillement.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438794/58389708"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’habillement/2027-01-07_BC01-2027-ABHS_438794.md",
+  "ajoute_le": "30/12/2026 16:35"
  }
 }

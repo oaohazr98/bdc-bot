@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:30 | 63-2026 | [LES ÉTUDES TOPOGRAPHIQUES DES TRAVAUX DE CRÉATION DU LYCÉE QUALIFIANT IBN ZOHR C.T AIT IAZZA RELEVANT DE LA DIRECTION PR](2026-12-30_63-2026_437971.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 31/12/2026 12:00 | 84/2026 | [l’élaboration des levés topographiques parcellaires et de l'état de quartier : « Douiwar Oulad Saïd » (Commune de Taouna](2026-12-31_84-2026_438225.md) | Commune urbaine de TAOUNATE | TAOUNATE |
 | 31/12/2026 12:00 | 21/2026 | [Réalisation du dossier technique et juridique du règlement de copropriété de l’ensemble résidentiel AL IHSANE situé à la](2026-12-31_21-2026_437728.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 31/12/2026 18:30 | 15-2026 | [Prestations Topographiques portant sur la Prise de Vue Aérienne par Drone, Etablissement des Orthophotos Plans et Plans ](2026-12-31_15-2026_438686.md) | AGENCE URBAINE D'ERRACHIDIA | MAROC, ERRACHIDIA |
@@ -16,10 +15,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 07/01/2027 13:15 | 7/12/INV/2026 | [Prestations topographiques pour le morcellement du projet de la construction de l'École Nationale Supérieure d'Industrie](2027-01-07_7-12-INV-2026_438789.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | CHTOUKA-AIT BAHA |
 | 07/01/2027 13:15 | 6/12/INV/2026 | [Réalisation d’une étude topographique dans le cadre du projet de construction de la Faculté de Médecine Dentaire et de L](2027-01-07_6-12-INV-2026_438787.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (89)
+## Clôturés (90)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 63-2026 | [LES ÉTUDES TOPOGRAPHIQUES DES TRAVAUX DE CRÉATION DU LYCÉE QUALIFIANT IBN ZOHR C.T AIT IAZZA RELEVANT DE LA DIRECTION PR](2026-12-30_63-2026_437971.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 30/12/2026 12:00 | 32/2026/BC | [L’étude topographique.](2026-12-30_32-2026-BC_437586.md) | Commune urbaine de SIDI IFNI | MAROC, SIDI IFNI |
 | 29/12/2026 10:00 | 24/2026 | [Réalisation d’études topographiques pour le compte du Centre Régional des Métiers de l’Education et de la formation-RSK](2026-12-29_24-2026_437147.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 28/12/2026 15:00 | SODEP/S/36/2026 | [Contrôle topographique des travaux de construction de deux (02) pistes dans la commune de Rbaa El Fouki, province de Taz](2026-12-28_SODEP-S-36-2026_436892.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |

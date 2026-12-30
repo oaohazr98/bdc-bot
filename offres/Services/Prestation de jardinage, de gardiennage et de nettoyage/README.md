@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 19:00 | 21/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-31_21-2026_438697.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
 | 01/01/2027 15:00 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438776.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE GUELMIM | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 01/01/2027 15:30 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438793.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
+| 01/01/2027 15:45 | 101/ODCO/2026 | [Prestation de nettoyage des locaux de l’Office du Développement de la Cooperation.](2027-01-01_101-ODCO-2026_438800.md) | OFFICE DE DEVELOPPEMENT DE LA COOPERATION | TANGER-ASSILAH, OUJDA-ANGAD, FES, RABAT, SALE, BENI MELLAL, CASABLANCA, MARRAKECH, ERRACHIDIA, AGADIR IDA OU TANANE, GUELMIM, LAAYOUNE, DAKHLA |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |

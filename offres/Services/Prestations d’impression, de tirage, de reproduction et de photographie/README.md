@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 72/ENSIAS/2026 | [Prestation d'impression.](2026-12-30_72-ENSIAS-2026_437591.md) | ECOLE NATIONALE SUPERIEUR D'INFORMATIQUE ET D'ANALYSE DES SYSTEMES | RABAT |
-| 30/12/2026 16:30 | BC/33/2026 | [PRESTATION D'IMPRESSION ET REPRODUCTION PHOTOGRAPHIQUE](2026-12-30_BC-33-2026_437995.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 16:45 | 45/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-30_45-BC-2026_438030.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 30/12/2026 17:00 | 11/12/FNC/2026 | [Impression pour l’ESEFJ](2026-12-30_11-12-FNC-2026_438035.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 30/12/2026 17:00 | 82/12/FNC2026 | [Impression feuille d’examen pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_82-12-FNC2026_437919.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -40,10 +38,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (380)
+## Clôturés (382)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | BC/33/2026 | [PRESTATION D'IMPRESSION ET REPRODUCTION PHOTOGRAPHIQUE](2026-12-30_BC-33-2026_437995.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
+| 30/12/2026 16:00 | 72/ENSIAS/2026 | [Prestation d'impression.](2026-12-30_72-ENSIAS-2026_437591.md) | ECOLE NATIONALE SUPERIEUR D'INFORMATIQUE ET D'ANALYSE DES SYSTEMES | RABAT |
 | 30/12/2026 15:30 | OFP/DRSM/22/2026/CMC | [Edition des feuilles d’examen en faveur de la Cité des Métiers et des Compétences Souss-Massa.](2026-12-30_OFP-DRSM-22-2026-CMC_437901.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
 | 30/12/2026 15:10 | 31/2026 | [Frais d'impression au profit du laboratoire de LARGESS de la FEG d’El Jadida au titre de l’année 2026.](2026-12-30_31-2026_437885.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 30/12/2026 15:00 | 90/ONSSA/DRFM/2026 | [Fourniture, conception et impression de cachets administratifs pour la direction régionale de l’ONSSA de Fès-Meknès](2026-12-30_90-ONSSA-DRFM-2026_437833.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
@@ -142,5 +142,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 13:00 | 32-2026 | [Impression Agendas et calendriers pour le Centre Régional des Métiers de l’Education et de la Formation Beni Mellal – Kh](2026-12-25_32-2026_435575.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 25/12/2026 12:00 | 54/2026 | [Impression numérique des diplômes au profit de l’Ecole Nationale Supérieure d’Arts et Métiers de Casablanca](2026-12-25_54-2026_435185.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 25/12/2026 12:00 | 03/12/HB/2026 | [Impression d’ouvrage dans le cadre du projet « ibn khaldoun » pour le compte de la faculté des lettres et des sciences h](2026-12-25_03-12-HB-2026_435415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 12:00 | 91/I2S/2026 | [Prestation d’impression d’agendas.](2026-12-25_91-I2S-2026_435491.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 25/12/2026 12:00 | 62/12/FNC/2026 | [Impression d'ouvrages en faveur de l'équipe de recherche LARLANCO.](2026-12-25_62-12-FNC-2026_435397.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

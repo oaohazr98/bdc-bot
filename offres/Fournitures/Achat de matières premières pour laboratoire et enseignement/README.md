@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:30 | 201FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_201FCT-FSAC-2026_437986.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 30/12/2026 16:30 | 52/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-30_52-2026_437956.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
-| 30/12/2026 16:30 | 202FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_202FCT-FSAC-2026_438013.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 18:00 | 95/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-30_95-FMPM-2026_437941.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 23:30 | 206FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-30_206FCT-FSAC-2026_438189.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 10:00 | 037/2026 | [Achat de matières premières pour laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_037-2026_438203.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -19,10 +16,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 18:45 | 54/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-31_54-12-PUCD-2026_438688.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 31/12/2026 22:40 | 129/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_129-FSR-2026_438736.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (111)
+## Clôturés (114)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 201FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_201FCT-FSAC-2026_437986.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 16:30 | 52/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-30_52-2026_437956.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
+| 30/12/2026 16:30 | 202FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_202FCT-FSAC-2026_438013.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 15:50 | 100-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-30_100-2026-BF_437930.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 30/12/2026 15:00 | 67/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_67-2026_437740.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 30/12/2026 12:00 | 197FCT-FSAC/2026 | [Achat de matières premières pour département de biologie (DB -FSAC)](2026-12-30_197FCT-FSAC-2026_437646.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -120,6 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |
-| 15/12/2026 12:00 | CMC-FM47/2026 | [Achat de matières premières pour laboratoire et enseignement pour le Pôle Artisanat de la CMC Fès-Meknès](2026-12-15_CMC-FM47-2026_427041.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 14/12/2026 12:00 | 66/2026 | [Achat de matières premières pour le déroulement des travaux de recherche dans le cadre du projet: PRIMA-Agroforesteam (1](2026-12-14_66-2026_428431.md) | FACULTE DES SCIENCES ET TECHNIQUES DE FES | MAROC, FES |
-| 14/12/2026 12:00 | OFPPT/DRFM/CFPRI/N10/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-14_OFPPT-DRFM-CFPRI-N10-2026_428310.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |

@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (34)
+## ⏳ En cours (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 17/2026/TDL/CHB | [Achat de prestation d’hébergement (projet FAO-INRA)](2026-12-30_17-2026-TDL-CHB_437879.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 30/12/2026 16:30 | 39/2026 | [Frais d’hébergement, restauration (à Cameroun).](2026-12-30_39-2026_438003.md) | Collectivité territoriale de ARBAOUA | MAROC, KENITRA |
-| 30/12/2026 16:30 | 035/FLLAS/2026 | [Prestation de restauration au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-30_035-FLLAS-2026_437967.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
-| 30/12/2026 16:30 | 17/CPMAC/2026 | [: Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occas](2026-12-30_17-CPMAC-2026_438016.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 16:50 | 18/CPMAC/2026 | [Prestation de réception et de restauration au profit des membres, du personnel et des invités pour le compte de la Chamb](2026-12-30_18-CPMAC-2026_438043.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 17:42 | 116/2026/ESTg/GSTTTA | [Frais de restauration et de réception au profit du district sanitaire de Tanger](2026-12-30_116-2026-ESTg-GSTTTA_438088.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 30/12/2026 20:00 | 40/ENSSUP/2026 | [Restauration au profit de l'Ecole Normale Supérieure Tétouan.](2026-12-30_40-ENSSUP-2026_438136.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
@@ -41,10 +37,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 01/01/2027 16:00 | 05/ECIB/2026 | [Prestation de réception, de restauration liés aux actions ou assemblée et activités Du conseil de l’Etablissement de Coo](2027-01-01_05-ECIB-2026_438791.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 04/01/2027 12:00 | 54/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2027-01-04_54-2026-DPJL_438760.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
 
-## Clôturés (563)
+## Clôturés (567)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 39/2026 | [Frais d’hébergement, restauration (à Cameroun).](2026-12-30_39-2026_438003.md) | Collectivité territoriale de ARBAOUA | MAROC, KENITRA |
+| 30/12/2026 16:30 | 035/FLLAS/2026 | [Prestation de restauration au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-30_035-FLLAS-2026_437967.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 30/12/2026 16:30 | 17/CPMAC/2026 | [: Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occas](2026-12-30_17-CPMAC-2026_438016.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 30/12/2026 16:00 | 17/2026/TDL/CHB | [Achat de prestation d’hébergement (projet FAO-INRA)](2026-12-30_17-2026-TDL-CHB_437879.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 15:30 | 44/BC/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT AREF CASABLANCA-SETTAT.](2026-12-30_44-BC-2026_437880.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 30/12/2026 15:00 | 02-2027-HALIEUTIS-HEBERGEMENT | [Hébergement des participants à la 8ème édition du salon Halieutis à l’hôtel Beach club Agadir](2026-12-30_02-2027-HALIEUTIS-HEBERGEMENT_437823.md) | FEDERATION DES CHAMBRES DES PECHES MARITIMES | AGADIR IDA OU TANANE |
 | 30/12/2026 14:00 | 162/2026 | [Réception organisée au profit du personnel enseignant et administratif](2026-12-30_162-2026_437748.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
@@ -141,7 +141,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:00 | 23/2026/BP | [Prestations de réception et de restauration pendant l'organisation des réunions, journées d'études, congrès, cérémonies ](2026-12-24_23-2026-BP_434936.md) | Province de EL JADIDA | EL JADIDA |
 | 24/12/2026 16:00 | consultation04/2026 | [Réception (pause-café) à la Faculté des Langues, Lettres et des Arts d'Errachidia.](2026-12-24_consultation04-2026_435163.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 24/12/2026 15:55 | 53/12/FNC/2026 | [Réception et Restauration de l’Ecole Supérieure de l’Education et de la Formation d’Ait Melloul (Formation et Conférence](2026-12-24_53-12-FNC-2026_435182.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 24/12/2026 15:45 | 52/12/FNC/2026 | [Réception et Restauration (Evènement organisées par SR-ESEFA).](2026-12-24_52-12-FNC-2026_435164.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 24/12/2026 15:30 | 30/2026 | [Prestations de restauration pour les participants aux formations continues pour le compte du Centre Régional des Métiers](2026-12-24_30-2026_435061.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
-| 24/12/2026 15:30 | 34/2026 | [Restauration et réception à la commune de Bitit](2026-12-24_34-2026_435094.md) | Commune rurale de BITIT | EL-HAJEB |
-| 24/12/2026 15:30 | 51/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master IPDS-ESEFA).](2026-12-24_51-12-HB-2026_434755.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |

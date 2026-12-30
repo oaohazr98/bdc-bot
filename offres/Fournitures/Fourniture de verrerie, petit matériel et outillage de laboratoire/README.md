@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 251/2026 | [ACHAT D'OUTILLAGE ET MATERIEL D'ATELIER](2026-12-30_251-2026_437886.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 16:30 | 254/2026 | [ACHAT DE PETIT OUTILLAGE](2026-12-30_254-2026_437997.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 16:45 | 203FCT-FSAC/2026 | [Achat de petit outillage pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_203FCT-FSAC-2026_438033.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 17:00 | 22/FNC/2026 | [Achat de petit outillages Chimie Physique](2026-12-30_22-FNC-2026_438031.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 30/12/2026 17:00 | 114/12/FNC/2026 | [Achat de Petit Outillage](2026-12-30_114-12-FNC-2026_437946.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
@@ -38,10 +36,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 21:15 | 99/2026/LOARC | [ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2026-12-31_99-2026-LOARC_438729.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 31/12/2026 22:15 | 28/FNC/2026 | [Achat de petit outillage](2026-12-31_28-FNC-2026_438741.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (192)
+## Clôturés (194)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 254/2026 | [ACHAT DE PETIT OUTILLAGE](2026-12-30_254-2026_437997.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 16:00 | 251/2026 | [ACHAT D'OUTILLAGE ET MATERIEL D'ATELIER](2026-12-30_251-2026_437886.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 15:30 | 63/12/FNC/2026 | [Achat de petit outillage](2026-12-30_63-12-FNC-2026_437868.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 15:00 | 70/2026 | [Achat de matériel scientifique au profit de l’Ecole Normale Supérieure de Fès](2026-12-30_70-2026_437778.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 30/12/2026 14:45 | 99-2026-BF | [Achat de verrerie, petit matériel et outillage pour les travaux pratiques des laboratoires.](2026-12-30_99-2026-BF_437839.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
@@ -140,5 +140,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 113/FSTE-2026 | [Achats de petit outillage et petit équipement dans le cadre de Master TA SIDI](2026-12-23_113-FSTE-2026_433900.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 22/12/2026 16:00 | 75/2026/TDL | [Achat de petits outillages et de consommables de laboratoire.](2026-12-22_75-2026-TDL_433908.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 22/12/2026 12:00 | FSBM_BC_135/26 | [Achat de petit matériel et outillage dans le cadre du projet D3T4H2S "A data driven digital twin for improved hydrogen s](2026-12-22_FSBM_BC_135-26_432984.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 22/12/2026 12:00 | 79/FSR/2026 | [Achat d'outillages pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-22_79-FSR-2026_433417.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 22/12/2026 10:30 | 14/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire de chimie organique, bioorganique et environnement de la Faculté des S](2026-12-22_14-12-PUCD-2026_433666.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |

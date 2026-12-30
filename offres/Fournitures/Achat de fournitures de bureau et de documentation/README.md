@@ -2,20 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (64)
+## ⏳ En cours (54)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 17/2026 | [achat de fourniture de bureau](2026-12-30_17-2026_437585.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
-| 30/12/2026 16:00 | 01/2026/ANAPEC/DOD | [Achat et livraison des fournitures de bureau et toners à l’agence régionale ANAPEC DOD à Dakhla.](2026-12-30_01-2026-ANAPEC-DOD_437952.md) | ANAPEC -DIRECTION REGIONALE DE DAKHLA -OUED DAHAB | DAKHLA |
-| 30/12/2026 16:00 | 68/2026 | [Achat de fournitures de bureau pour la formation continue et les services administratifs relevant de la direction provin](2026-12-30_68-2026_437927.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
-| 30/12/2026 16:00 | 23/2026/CFPALHOCEIMA | [Acquisition de la Matière D’œuvre et Petit Outillage pour Les filières du secteur gestion et commerce .](2026-12-30_23-2026-CFPALHOCEIMA_437923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
-| 30/12/2026 16:00 | 14/2026/INV/BM | [ACQUISITION DE FOURNITURE DE BUREAU AU PROFIT DU DIRECTION PROVINCIALE DE BENI MELLAL.](2026-12-30_14-2026-INV-BM_437822.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
-| 30/12/2026 16:00 | consultation51/2026 | [Achat de fournitures de bureau pour la Présidence de l'Université Moulay Ismail Meknès.](2026-12-30_consultation51-2026_419681.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
-| 30/12/2026 16:28 | 94/2026 | [achat de Fournitures de bureau](2026-12-30_94-2026_437958.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
-| 30/12/2026 16:30 | JF-AA-22/2026 | [Acquisitions des ouvrages et revues.](2026-12-30_JF-AA-22-2026_436841.md) | COUR DES COMPTES | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
-| 30/12/2026 16:30 | JF-AA-21/2026 | [Acquisitions des ouvrages et revues.](2026-12-30_JF-AA-21-2026_436769.md) | COUR DES COMPTES | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
 | 30/12/2026 16:40 | 18/2026 | [Achat de fournitures de bureau destinées au district sanitaire Ain Sebaa Hay Mohammadi.](2026-12-30_18-2026_438012.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 30/12/2026 17:00 | 64/2026/81700 | [achat fournitures du bureau pour la polyclinique CNSS SETTAT.](2026-12-30_64-2026-81700_437963.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 17:00 | 41/FLAM/2026 | [Achat de fournitures de bureau au profit de la Faculté de Langue Arabe Marrakech](2026-12-30_41-FLAM-2026_438052.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
@@ -71,10 +61,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:30 | 28/2026 | [Acquisition de fournitures de bureau au profit du Centre Régional des Métiers de l'Education et de la Formation de la Ré](2026-12-31_28-2026_438666.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 31/12/2026 17:30 | BC32/2026/ABHM | [Achat de fourniture de bureau](2026-12-31_BC32-2026-ABHM_438662.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 
-## Clôturés (724)
+## Clôturés (734)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | JF-AA-22/2026 | [Acquisitions des ouvrages et revues.](2026-12-30_JF-AA-22-2026_436841.md) | COUR DES COMPTES | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 30/12/2026 16:30 | JF-AA-21/2026 | [Acquisitions des ouvrages et revues.](2026-12-30_JF-AA-21-2026_436769.md) | COUR DES COMPTES | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
+| 30/12/2026 16:28 | 94/2026 | [achat de Fournitures de bureau](2026-12-30_94-2026_437958.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
+| 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 16:00 | 17/2026 | [achat de fourniture de bureau](2026-12-30_17-2026_437585.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
+| 30/12/2026 16:00 | 01/2026/ANAPEC/DOD | [Achat et livraison des fournitures de bureau et toners à l’agence régionale ANAPEC DOD à Dakhla.](2026-12-30_01-2026-ANAPEC-DOD_437952.md) | ANAPEC -DIRECTION REGIONALE DE DAKHLA -OUED DAHAB | DAKHLA |
+| 30/12/2026 16:00 | 68/2026 | [Achat de fournitures de bureau pour la formation continue et les services administratifs relevant de la direction provin](2026-12-30_68-2026_437927.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
+| 30/12/2026 16:00 | 23/2026/CFPALHOCEIMA | [Acquisition de la Matière D’œuvre et Petit Outillage pour Les filières du secteur gestion et commerce .](2026-12-30_23-2026-CFPALHOCEIMA_437923.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
+| 30/12/2026 16:00 | 14/2026/INV/BM | [ACQUISITION DE FOURNITURE DE BUREAU AU PROFIT DU DIRECTION PROVINCIALE DE BENI MELLAL.](2026-12-30_14-2026-INV-BM_437822.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | MAROC, BENI MELLAL |
+| 30/12/2026 16:00 | consultation51/2026 | [Achat de fournitures de bureau pour la Présidence de l'Université Moulay Ismail Meknès.](2026-12-30_consultation51-2026_419681.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 30/12/2026 15:00 | 35/BI/2026/MRK | [Achat de fournitures de bureau pour Laboratoire agrobiotechnologie du CRRA de Marrakech.](2026-12-30_35-BI-2026-MRK_437844.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 14:00 | 22/2026 | [Achat de fournitures de bureau, de reprographies, informatiques et audio-visuelles du Lycée Qualifiant Mohamed VI de Mar](2026-12-30_22-2026_437769.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 30/12/2026 14:00 | 15/FONC/DRCATTH/2026 | [Achat de fournitures de bureau pour le compte de la Direction Régionale du Conseil Agricole de Tanger- Tétouan- Al Hocei](2026-12-30_15-FONC-DRCATTH-2026_437667.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
@@ -165,13 +165,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 27/12/2026 15:00 | 55/12/FNC/2026 | [Achat de fournitures de bureau](2026-12-27_55-12-FNC-2026_436813.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 13:00 | 50FCN2026 | [Achat de Fourniture de bureau pour l'est Dakhla.](2026-12-27_50FCN2026_436845.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
 | 27/12/2026 12:30 | 39/ENSAH/2026 | [Achat de fournitures de bureau au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-27_39-ENSAH-2026_436842.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
-| 27/12/2026 12:00 | 185FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-27_185FCT-FSAC-2026_436775.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 27/12/2026 12:00 | 184FCT-FSAC/2026 | [Achat de fournitures de bureau pour Département de mathématiques et informatique (DM - FSAC)](2026-12-27_184FCT-FSAC-2026_436719.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 27/12/2026 12:00 | 18/2026 | [Achat de fournitures de bureau pour le compte de l’Agence Urbaine d’Ouarzazate-Zagora-Tinghir](2026-12-27_18-2026_436548.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
-| 27/12/2026 11:00 | 17/2026 | [Achat de fourniture pour matériel technique et informatique pour le compte de l’AUOZT](2026-12-27_17-2026_436510.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE |
-| 27/12/2026 11:00 | 1/13/12/FNC/2026 | [Achat de fournitures de bureau au profit de la Faculté de Médecine et de Pharmacie de Guelmim.](2026-12-27_1-13-12-FNC-2026_436285.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE GUELMIM | GUELMIM |
-| 27/12/2026 11:00 | 1-2026 | [Achat de fourniture de bureau au profit du Fonds de Formation Professionnelle Inter-Entreprises Minières (FFPIEM)](2026-12-27_1-2026_435247.md) | FONDS DE FORMATION PROFESSIONNELLE INTER-ENTREPRISES MINIERES | MAROC, RABAT |
-| 26/12/2026 16:30 | 176FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatiq](2026-12-26_176FCT-FSAC-2026_436497.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 26/12/2026 16:30 | 138/CHPZ/2026 | [ACHAT DE SUPPORTS DE SIGNALÉTIQUE ET DE COMMUNICATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_138-CHPZ-2026_436459.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
-| 26/12/2026 16:30 | 45/2026 | [ACHAT DE FOURNITURES DE BUREAU, DE REPROGRAPHIE, ET INFORMATIQUES POUR LES LYCEES COLLEGIAL RELEVANT DE LA DIRECTION PRO](2026-12-26_45-2026_436405.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
-| 26/12/2026 16:30 | 44/2026 | [ACHAT DE FOURNITURES DE BUREAU, DE REPROGRAPHIE, ET INFORMATIQUES POUR LES LYCEES QUALIFIANT RELEVANT DE LA DIRECTION PR](2026-12-26_44-2026_436366.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |

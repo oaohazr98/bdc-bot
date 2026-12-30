@@ -2,29 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (121)
+## ⏳ En cours (102)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 12/12/HB/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-30_12-12-HB-2026_437593.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 11/12/FNC/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida](2026-12-30_11-12-FNC-2026_437575.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 37/12/fnc/2026 | [Achat d'imprimante pour E2MGC 2026.](2026-12-30_37-12-fnc-2026_437944.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 16:00 | 93/2026/edst | [FOURNITURE ET INSTALLATION DE MATERIEL INFORMATIQUE DESTINE AUX DIFFERENTS ETABLISSEMENTS DE SANTE RELEVANT DE DISTRICT ](2026-12-30_93-2026-edst_437936.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 30/12/2026 16:00 | 034/FLLAS/2026 | [Achat de fournitures informatiques au profit du Projet « PRS-SHS » (2e édition-2026) de la Faculté des Langues, Lettres ](2026-12-30_034-FLLAS-2026_437935.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
-| 30/12/2026 16:00 | 35/12/fnc/2026 | [Matériel informatique.](2026-12-30_35-12-fnc-2026_437931.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 16:00 | 34/12/fnc/2026 | [Matériel informatique.](2026-12-30_34-12-fnc-2026_437926.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 16:00 | 38/FNC/2026 | [Achat de matériel Informatique](2026-12-30_38-FNC-2026_437892.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
-| 30/12/2026 16:00 | 013/2026 | [Acquisition de licences logicielles en mode SaaS – Solution d’Intelligence Artificielle Générative Claude Team](2026-12-30_013-2026_437825.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |
-| 30/12/2026 16:00 | 60/2026 | [Achat de Matériel Informatique au profit de l’Agence Urbaine d’El Jadida - Sidi Bennour.](2026-12-30_60-2026_437777.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 2026/DP/29 | [Achat de matériel informatique](2026-12-30_2026-DP-29_435977.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 30/12/2026 16:00 | 2026/DP/05 | [Achat d'une extension d'écran portable de marque MagHub Trio Lite 15.6" Portable Screen Extender, ou équivalent](2026-12-30_2026-DP-05_349745.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 30/12/2026 16:10 | 12-2026 | [Achat Matériel Informatique : MacBook](2026-12-30_12-2026_437972.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
-| 30/12/2026 16:30 | 02-EQ-2026 | [Acquisition du matériel Informatique de l'éducation inclusive destiné aux établissements scolaires primaires relevant de](2026-12-30_02-EQ-2026_437999.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ | AL HAOUZ |
-| 30/12/2026 16:30 | 32/ANEF/2026 | [Achat d’une solution mobile sécurisée pour la délivrance, l’impression et le contrôle des permis de colportage pour le c](2026-12-30_32-ANEF-2026_437984.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
-| 30/12/2026 16:30 | 253/2026 | [Achat de pc portable](2026-12-30_253-2026_437975.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 16:30 | 252/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-30_252-2026_437969.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 16:30 | 38/2026 | [Achat de petit matériel pour le bureau communal d'hygiène d'Ifrane.](2026-12-30_38-2026_437962.md) | Commune urbaine de IFRANE | IFRANE |
-| 30/12/2026 16:30 | 62-2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT A LA DIRECTION PROVINCIALE DE L'AREFSM A ](2026-12-30_62-2026_437947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
 | 30/12/2026 16:55 | BC51/DR-FES/2026 | [Achat de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la Région Fès Meknès (2ème](2026-12-30_BC51-DR-FES-2026_438049.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 17:00 | 26/FLSHM/2026 | [Achat de matériel informatique au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_26-FLSHM-2026_438009.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
 | 30/12/2026 17:00 | 19/2026 | [Acquisition de quatre (04) Compteuses de billets au profit de la Commune de Tanger](2026-12-30_19-2026_436809.md) | Commune urbaine de TANGER | TANGER-ASSILAH |
@@ -128,10 +109,29 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 16:00 | 04/ECIB/2026 | [Achat de matériel d'informatique pour le compte DE L'ECIB](2027-01-01_04-ECIB-2026_438750.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
-## Clôturés (1551)
+## Clôturés (1570)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 02-EQ-2026 | [Acquisition du matériel Informatique de l'éducation inclusive destiné aux établissements scolaires primaires relevant de](2026-12-30_02-EQ-2026_437999.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ | AL HAOUZ |
+| 30/12/2026 16:30 | 32/ANEF/2026 | [Achat d’une solution mobile sécurisée pour la délivrance, l’impression et le contrôle des permis de colportage pour le c](2026-12-30_32-ANEF-2026_437984.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
+| 30/12/2026 16:30 | 253/2026 | [Achat de pc portable](2026-12-30_253-2026_437975.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 16:30 | 252/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-30_252-2026_437969.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 16:30 | 38/2026 | [Achat de petit matériel pour le bureau communal d'hygiène d'Ifrane.](2026-12-30_38-2026_437962.md) | Commune urbaine de IFRANE | IFRANE |
+| 30/12/2026 16:30 | 62-2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT A LA DIRECTION PROVINCIALE DE L'AREFSM A ](2026-12-30_62-2026_437947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
+| 30/12/2026 16:10 | 12-2026 | [Achat Matériel Informatique : MacBook](2026-12-30_12-2026_437972.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 30/12/2026 16:00 | 12/12/HB/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-30_12-12-HB-2026_437593.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
+| 30/12/2026 16:00 | 11/12/FNC/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida](2026-12-30_11-12-FNC-2026_437575.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
+| 30/12/2026 16:00 | 37/12/fnc/2026 | [Achat d'imprimante pour E2MGC 2026.](2026-12-30_37-12-fnc-2026_437944.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 16:00 | 93/2026/edst | [FOURNITURE ET INSTALLATION DE MATERIEL INFORMATIQUE DESTINE AUX DIFFERENTS ETABLISSEMENTS DE SANTE RELEVANT DE DISTRICT ](2026-12-30_93-2026-edst_437936.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
+| 30/12/2026 16:00 | 034/FLLAS/2026 | [Achat de fournitures informatiques au profit du Projet « PRS-SHS » (2e édition-2026) de la Faculté des Langues, Lettres ](2026-12-30_034-FLLAS-2026_437935.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
+| 30/12/2026 16:00 | 35/12/fnc/2026 | [Matériel informatique.](2026-12-30_35-12-fnc-2026_437931.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 16:00 | 34/12/fnc/2026 | [Matériel informatique.](2026-12-30_34-12-fnc-2026_437926.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 16:00 | 38/FNC/2026 | [Achat de matériel Informatique](2026-12-30_38-FNC-2026_437892.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 30/12/2026 16:00 | 013/2026 | [Acquisition de licences logicielles en mode SaaS – Solution d’Intelligence Artificielle Générative Claude Team](2026-12-30_013-2026_437825.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |
+| 30/12/2026 16:00 | 60/2026 | [Achat de Matériel Informatique au profit de l’Agence Urbaine d’El Jadida - Sidi Bennour.](2026-12-30_60-2026_437777.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 30/12/2026 16:00 | 2026/DP/29 | [Achat de matériel informatique](2026-12-30_2026-DP-29_435977.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 30/12/2026 16:00 | 2026/DP/05 | [Achat d'une extension d'écran portable de marque MagHub Trio Lite 15.6" Portable Screen Extender, ou équivalent](2026-12-30_2026-DP-05_349745.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 30/12/2026 15:40 | HLAT/25/2026 | [ACHAT DE MOBILIER MÉDICAL (TRANSPALETTE ET CHARIOT DE TRANSPORT)](2026-12-30_HLAT-25-2026_437909.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 15:40 | 08-2026 | [Achat Matériel Informatique : Pc Portable](2026-12-30_08-2026_437864.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 15:30 | 37/2026/ONCA | [Achat de matériel informatique pour le compte de l’Office National du Conseil Agricole.](2026-12-30_37-2026-ONCA_437867.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE | RABAT |
@@ -213,22 +213,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 16:00 | 20/2026 | [Acquisition, livraison, installation et mise en service d’équipements de réseau et de sécurité informatique, et de licen](2026-12-28_20-2026_435833.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 28/12/2026 16:00 | 08/12/FNC/2026 | [Achat de matériels informatiques au profit de l’ENSIASD Taroudant](2026-12-28_08-12-FNC-2026_436610.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 28/12/2026 16:00 | 70/FNC/ESTSB/26 | [Acquisition de matériel informatique (tablette tactile) au profit de l’École Supérieure de Technologie de Sidi Bennour](2026-12-28_70-FNC-ESTSB-26_436925.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
-| 28/12/2026 16:00 | 102/2026/DRANEF-FM | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Fès Meknè](2026-12-28_102-2026-DRANEF-FM_437226.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES | FES |
-| 28/12/2026 16:00 | 22/2026/DRANEF-TTA | [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Tanger-Té](2026-12-28_22-2026-DRANEF-TTA_437287.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | TETOUAN |
-| 28/12/2026 16:00 | 21/2026/DRANEF-TTA | ❌ [Achat de matériel informatique au profit de la Direction Régionale de l’Agence Nationale des Eaux et Forêts de Tanger-Té](2026-12-28_21-2026-DRANEF-TTA_437269.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA | TETOUAN |
-| 28/12/2026 16:00 | 49/12/PUCD/2026 | [Achat de matériels informatiques au profit de l’École Nationale des Sciences Appliquées d’El Jadida dans le cadre du pro](2026-12-28_49-12-PUCD-2026_437249.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 16:00 | 018/2026CFPMLYRACHID | [Achat de la matière d’œuvres et petit outillages électronique pour FAB LAB et impression 3D destinés à la formation pour](2026-12-28_018-2026CFPMLYRACHID_437367.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MOULAY RACHID | MAROC, CASABLANCA |
-| 28/12/2026 15:15 | 95-2026-BF | [Achat de matériel informatique et de logiciels dans le cadre de renforcement des effectifs des étudiants inscrits dans l](2026-12-28_95-2026-BF_437363.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
-| 28/12/2026 15:00 | 86/2026 | [ACQUISITION DE MATERIEL INFORMATIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE L’AREF FM A FES.](2026-12-28_86-2026_436496.md) | Direction Provinciale du MEN FES | FES |
-| 28/12/2026 15:00 | consultation121/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-28_consultation121-2026_437126.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES MEKNES | MEKNES |
-| 28/12/2026 14:45 | 41/DR-Marrakech/2026 | [Acquisition de machines de confection au profit des centres sociaux relevant des Directions Provinciales de l’Entraide N](2026-12-28_41-DR-Marrakech-2026_436953.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | ESSAOUIRA, REHAMNA |
-| 28/12/2026 14:45 | 44/2026 | [Achat des Ordinateurs de Bureau et des Imprimantes pour les établissements scolaires relevant de la direction provincial](2026-12-28_44-2026_437345.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE MEDIOUNA | MEDIOUNA |
-| 28/12/2026 14:30 | 27/2026 | [Acquisition de cachets techniques d’estampillage des viandes rouges pour les services vétérinaires relevant de la Direct](2026-12-28_27-2026_437296.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 14:10 | 59-2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DE LA DIRECTION PROVINCIALE DE L'AREFSM A TAROUDANT](2026-12-28_59-2026_437078.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
-| 28/12/2026 14:00 | 14/2026/SRHBCM/BM | [ACHAT DE PETIT MATERIEL DE SIGNALISATION.](2026-12-28_14-2026-SRHBCM-BM_436183.md) | Commune urbaine de LAATTAOUIA | EL KELAA DES SRAGHNA |
-| 28/12/2026 14:00 | 21/2026 | [Achat d’une imprimante](2026-12-28_21-2026_436165.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
-| 28/12/2026 14:00 | 40/DR-Marrakech/2026 | [Acquisition de matériel informatique au profit de la Direction Provinciale Essaouira relevant de la Direction Régionale ](2026-12-28_40-DR-Marrakech-2026_436940.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | ESSAOUIRA |
-| 28/12/2026 14:00 | 75-INV-2026 | [ACQUISITION DE MATÉRIEL INFORMATIQUE DESTINÉ AUX SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE NADOR –](2026-12-28_75-INV-2026_436936.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE NADOR | NADOR |
-| 28/12/2026 14:00 | 48/2026 | [Achat d'un abonnement de licences logicielles Microsoft 365, Office 365, Exchange Online et Microsoft Entra ID pour une ](2026-12-28_48-2026_436599.md) | DOMAINE DE LA REFORME DE L'ADMINISTRATION ET DE LA FONCTION PUBLIQUE | RABAT |
-| 28/12/2026 13:30 | 13/2026/SRHBCM/BM | [ACHAT DE FOURNITURES POUR ENTRETIEN COURANT DE MATERIEL TECHNIQUE :entretien des équipements de signalisation tricolore.](2026-12-28_13-2026-SRHBCM-BM_436161.md) | Commune urbaine de LAATTAOUIA | EL KELAA DES SRAGHNA |
-| 28/12/2026 13:30 | 20/2026 | [Acquisition de deux odinateurs](2026-12-28_20-2026_436155.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |

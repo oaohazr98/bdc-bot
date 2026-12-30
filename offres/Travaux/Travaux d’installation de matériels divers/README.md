@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:00 | 61F/2026 | [Travaux d'installation de matériel divers](2026-12-30_61F-2026_437955.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 30/12/2026 16:15 | BC/32/2026 | [Installation technique, raccordement et mise en service complète de deux climatiseurs Split mural Inverter pour le compt](2026-12-30_BC-32-2026_437980.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
-| 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:50 | 48/2026 | [TRAVAUX D'INSTALLATION DE POTEAUX ET CABLAGE BOULEVARD MOHAMED V-COMMUNE DE SETTAT-](2026-12-30_48-2026_438039.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 30/12/2026 19:00 | 95/2026/TDL | [Travaux d’aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-30_95-2026-TDL_438106.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 20:55 | 45/2026 | [fournitures et pose des climatiseurs pour les salles informatiques de l'école supérieure de Technologie Khénifra.](2026-12-30_45-2026_437701.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
@@ -34,10 +31,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (214)
+## Clôturés (217)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 30/12/2026 16:15 | BC/32/2026 | [Installation technique, raccordement et mise en service complète de deux climatiseurs Split mural Inverter pour le compt](2026-12-30_BC-32-2026_437980.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
+| 30/12/2026 16:00 | 61F/2026 | [Travaux d'installation de matériel divers](2026-12-30_61F-2026_437955.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 30/12/2026 15:30 | 108/2026 | [Travaux d’installation d’une porte coulissante automatique hermétique y compris la pose, les essais et la mise en servic](2026-12-30_108-2026_437783.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
 | 30/12/2026 13:15 | 19/2026 | [Acquisition et installation de matériel de climatisation pour le compte de la Direction régionale de l’ONSSA de Souss Ma](2026-12-30_19-2026_437730.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
@@ -135,6 +135,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 19/12/2026 15:00 | 92/2026 | [Acquisition et installation de caméras de surveillance pour le compte de la Faculté des Sciences de Tétouan.](2026-12-19_92-2026_432617.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
 | 18/12/2026 21:00 | 32/2026 | [TRAVAUX D'EXECUTION DES RALENTISSEURS EN ENROBE BITUMINEUX COLORE, DE LA SIGNALISATION HORIZONTALE ET VERTICALE A LA VIL](2026-12-18_32-2026_431975.md) | Commune urbaine de ASSA | ASSA-ZAG |
 | 18/12/2026 18:00 | 31/2026 | [Equipement de puit Lamhadi Par des plaques D’Energie Solaire et Accessoires au Douar LAMHADI , Commune M’ramer -](2026-12-18_31-2026_432232.md) | Commune M'RAMER | ESSAOUIRA |
-| 18/12/2026 17:00 | 191/FONC/2026/UIT | [Acquisition et installation d'un écran Led géant extérieur au profit de la Présidence de l’Université Ibn Tofail de Keni](2026-12-18_191-FONC-2026-UIT_432216.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
-| 18/12/2026 16:45 | 117/2026 | [Fourniture et travaux d'installation de climatiseurs](2026-12-18_117-2026_431853.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 18/12/2026 16:15 | 29.FLAM.2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_29-FLAM-2026_432162.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
