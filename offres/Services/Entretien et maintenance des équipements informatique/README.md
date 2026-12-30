@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 20:30 | 43/2026 | [Entretien et réparation du matériel d’impression (photocopieurs) au profit de l'école supérieure de Technologie Khénifra](2026-12-30_43-2026_437574.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 31/12/2026 14:00 | 218FCT-FSAC/2026 | [Entretien et réparation des équipements informatiques des salles de travaux pratiques INFO 1 à INFO 4 et maintenance de ](2026-12-31_218FCT-FSAC-2026_438418.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 14:40 | 40/12/fnc/2026 | [entretien et réparation des imprimantes 2026.](2026-12-31_40-12-fnc-2026_438490.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 14:50 | 41/12/fnc/2026 | [entretien et réparation d'une imprimante.](2026-12-31_41-12-fnc-2026_438496.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
@@ -16,10 +15,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:30 | 65/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-31_65-2026-DR4-ONSSA_437981.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 01/01/2027 16:20 | 52/2026 | [Entretien et réparation des matériels de bureau et matériel informatique au sein de la DP BOUJDOUR](2027-01-01_52-2026_438804.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOUJDOUR | MAROC |
 
-## Clôturés (108)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 20:30 | 43/2026 | [Entretien et réparation du matériel d’impression (photocopieurs) au profit de l'école supérieure de Technologie Khénifra](2026-12-30_43-2026_437574.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 20:00 | 39/2026 | [Entretien et réparation du matériel d’impression au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_39-2026_434120.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 19:00 | 129/FSTE-2026 | [Entretien et réparation du matériel informatique et logiciels](2026-12-30_129-FSTE-2026_438120.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 18:40 | BC57/DR-FES/2026 | [Entretien et réparation du matériel de la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et des cen](2026-12-30_BC57-DR-FES-2026_438119.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
@@ -119,4 +119,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 11/12/2026 17:00 | 60/2026 | [Entretien et maintenance des équipements informatique De l’Agence de l’Oriental.](2026-12-11_60-2026_426535.md) | AGENCE DE L'ORIENTAL | OUJDA-ANGAD |
 | 11/12/2026 16:10 | 38/2026/KH | [Réparation et Maintenance du Matériel Informatique de la Direction Provinciale de l'Equipement du Transport de Khemisset](2026-12-11_38-2026-KH_426362.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 11/12/2026 16:00 | 16/2026 | [Entretien et Réparation du matériel informatique relevant de la Direction Préfectorale de l’Habitat et de la Politique d](2026-12-11_16-2026_426348.md) | DIRECTEUR PREFECTORAL DU MINISTERE DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE A SALE | SALE |
-| 11/12/2026 15:30 | 66/ONSSA/DRFM/2026 | [Entretien et réparation du matériel informatique de la Direction Régionale de l’Office National de Sécurité Sanitaire de](2026-12-11_66-ONSSA-DRFM-2026_426351.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |

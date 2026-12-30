@@ -2,11 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 21:00 | 04/PG/2026 | [Hébergement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_04-PG-2026_438146.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 30/12/2026 23:00 | 75/2026/AUTTT | [Organisation d'une réception "pause café" et un déjeuner à l'occasion de l'Organisation des sessions de formation au pro](2026-12-30_75-2026-AUTTT_438180.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
 | 31/12/2026 10:00 | 07-12-2026-FNC | [Réalisation des prestations de réception relatives à l’organisation d'une conférence à FEG AIT MELLOUL.](2026-12-31_07-12-2026-FNC_438126.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 31/12/2026 10:30 | 87/2026/INRH/SIEGE/CASABLANCA | [Prestation d’hébergement en demi-pension (DP) au sein d’un hôtel 4 Etoiles . Du 26/01/2027 au 31/01/2027](2026-12-31_87-2026-INRH-SIEGE-CASABLANCA_437899.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
@@ -36,10 +35,11 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 02/01/2027 10:00 | 02/2027 | [LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE ](2027-01-02_02-2027_438811.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
 | 04/01/2027 12:00 | 54/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2027-01-04_54-2026-DPJL_438760.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
 
-## Clôturés (570)
+## Clôturés (571)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 21:00 | 04/PG/2026 | [Hébergement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_04-PG-2026_438146.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 30/12/2026 20:00 | 40/ENSSUP/2026 | [Restauration au profit de l'Ecole Normale Supérieure Tétouan.](2026-12-30_40-ENSSUP-2026_438136.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 30/12/2026 17:42 | 116/2026/ESTg/GSTTTA | [Frais de restauration et de réception au profit du district sanitaire de Tanger](2026-12-30_116-2026-ESTg-GSTTTA_438088.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:50 | 18/CPMAC/2026 | [Prestation de réception et de restauration au profit des membres, du personnel et des invités pour le compte de la Chamb](2026-12-30_18-CPMAC-2026_438043.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
@@ -139,4 +139,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 04//12/FNC/2026 | [RECEPTION DES PARTICIPANTS ET INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTE CHARIAA](2026-12-25_04-12-FNC-2026_433467.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 24/12/2026 16:00 | 31/2026 | [Prestations de restauration pour le compte du Centre Régional des Métiers de l’Education et de la Formation Beni Mellal ](2026-12-24_31-2026_435086.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
-| 24/12/2026 16:00 | 63/26 | [prestation d’hôtelier , d'hébergements de réception et de restauration](2026-12-24_63-26_435022.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |

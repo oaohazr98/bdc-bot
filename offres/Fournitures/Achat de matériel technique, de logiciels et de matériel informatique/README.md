@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (83)
+## ⏳ En cours (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 20:50 | 21/12/FNC/2026 | [Achat de materiel informatique](2026-12-30_21-12-FNC-2026_438149.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 30/12/2026 21:05 | 46/2026 | [Achat de matériel informatique au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_46-2026_437897.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 22:00 | 76/FSTBM/2026 | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-30_76-FSTBM-2026_438170.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 23:00 | 195/ESTS/2026 | [ACHAT DE MATERIEL TECHNIQUE](2026-12-30_195-ESTS-2026_438184.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 07:00 | 209FCT-FSAC/2026 | [Achat de Matériel informatique pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-31_209FCT-FSAC-2026_438200.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -90,10 +88,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 02/01/2027 10:00 | 56/2026/FLSHO | [Achats de matériels informatiques](2027-01-02_56-2026-FLSHO_438806.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
-## Clôturés (1590)
+## Clôturés (1592)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 21:05 | 46/2026 | [Achat de matériel informatique au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_46-2026_437897.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 30/12/2026 20:50 | 21/12/FNC/2026 | [Achat de materiel informatique](2026-12-30_21-12-FNC-2026_438149.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 30/12/2026 19:30 | 45/ESTE/2026 | [Achat de licences antivirus au profit de l'École Supérieure de Technologie d’Essaouira](2026-12-30_45-ESTE-2026_438130.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 30/12/2026 18:30 | 319/2026 | [Acquisition d’une clé de signature électronique au profit de l’Agence Marocaine du Médicament et des Produits de Santé](2026-12-30_319-2026_438101.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
 | 30/12/2026 18:30 | BCH/01/2026 | [Achat de matériel informatique au profit du groupement des collectivités territoriales HIFD ASSIHA Toudgha - Province de](2026-12-30_BCH-01-2026_438074.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HIFD ASSIHA TOUDGHA | TINGHIR |
@@ -192,5 +192,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:00 | 72/2026 | [Acquisition de matériel de photographie et de vidéographie destiné à la production de contenus visuels institutionnels e](2026-12-29_72-2026_437259.md) | MAISON DE L’ARTISAN | RABAT |
 | 29/12/2026 12:00 | 102/FSR/2026 | [Achat de matériel informatique dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn](2026-12-29_102-FSR-2026_437092.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 12:00 | 97/FSR/2026 | [Achat de matériel informatique dans le cadre du projet Master Sciences Biomédicales pour les besoins de la Faculté des S](2026-12-29_97-FSR-2026_437033.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 104/FSR/2026 | [Achat de matériel informatique dans le cadre du programme Al Khawarizmi-5-pour les besoins de la Faculté des Sciences 4 ](2026-12-29_104-FSR-2026_437393.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 30/FEGKS/2026 | [Achat d’imprimantes au profit de la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-29_30-FEGKS-2026_437414.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
