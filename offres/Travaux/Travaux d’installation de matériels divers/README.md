@@ -2,21 +2,23 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
-| 30/12/2026 12:00 | 13/2026/INV/BM | [ACHAT ET INSTALLATION DU MATERIAL DE CLIMATISATION AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-30_13-2026-INV-BM_437526.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | BENI MELLAL |
-| 30/12/2026 12:00 | 03/2026/CRMEFTTH | [« ACHAT ET INSTALLATION DU MATERILE DE CLIMATISATION AU PROFIT DU SIEGE DU CRMEFTTH A TANGER ET SON ANTENNE PROVINCIALE ](2026-12-30_03-2026-CRMEFTTH_437638.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH, TETOUAN |
-| 30/12/2026 13:15 | 19/2026 | [Acquisition et installation de matériel de climatisation pour le compte de la Direction régionale de l’ONSSA de Souss Ma](2026-12-30_19-2026_437730.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
-| 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
 | 30/12/2026 15:30 | 108/2026 | [Travaux d’installation d’une porte coulissante automatique hermétique y compris la pose, les essais et la mise en servic](2026-12-30_108-2026_437783.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 16:00 | 61F/2026 | [Travaux d'installation de matériel divers](2026-12-30_61F-2026_437955.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 30/12/2026 16:15 | BC/32/2026 | [Installation technique, raccordement et mise en service complète de deux climatiseurs Split mural Inverter pour le compt](2026-12-30_BC-32-2026_437980.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:50 | 48/2026 | [TRAVAUX D'INSTALLATION DE POTEAUX ET CABLAGE BOULEVARD MOHAMED V-COMMUNE DE SETTAT-](2026-12-30_48-2026_438039.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
+| 30/12/2026 19:00 | 95/2026/TDL | [Travaux d’aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-30_95-2026-TDL_438106.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 20:55 | 45/2026 | [fournitures et pose des climatiseurs pour les salles informatiques de l'école supérieure de Technologie Khénifra.](2026-12-30_45-2026_437701.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 30/12/2026 21:30 | 74/FSTBM/2026 | [Fourniture et installation de matériel et accessoires divers nécessaires pour le réseau internet aux salles de TP d'info](2026-12-30_74-FSTBM-2026_437540.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 31/12/2026 15:00 | 128/2026/81000 | [Acquisition et installation des espaces de déshabillage au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_128-2026-81000_438468.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
+| 31/12/2026 15:00 | 102-2026-BF | [Acquisition et installation de matériel et de câblage des réseaux informatique, téléphonique et électrique dans le cadre](2026-12-31_102-2026-BF_438443.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 31/12/2026 15:00 | 104/2026 | [Fourniture des équipements nécessaires à l'entretien et à la mise à niveau du circuit des fluides médicaux de la Polycli](2026-12-31_104-2026_438365.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 31/12/2026 15:30 | 109/2026 | [Travaux d’installation d’une porte coulissante ou battante automatique hermétique y compris la pose, les essais et la mi](2026-12-31_109-2026_438509.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 98/2026/PSSAGADIR | [Travaux Mise à niveau des mesures de sécurités des installations techniques au nivea des locaux technique de la Polyclin](2026-12-31_98-2026-PSSAGADIR_438538.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
@@ -28,12 +30,18 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:00 | 2026/DP/34 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y com](2026-12-31_2026-DP-34_438712.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 20:30 | 2026/DP/35 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-31_2026-DP-35_438722.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 04/01/2027 10:00 | 42/2026/SRERRACHIDIA/SAR/SM | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION DU PRE-CABLAGE RESEAU ELECTRIQUE ET CLIMATISATION DE LA SALLE TECHNIQUE AU BATIM](2027-01-04_42-2026-SRERRACHIDIA-SAR-SM_437461.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (208)
+## Clôturés (213)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
+| 30/12/2026 13:15 | 19/2026 | [Acquisition et installation de matériel de climatisation pour le compte de la Direction régionale de l’ONSSA de Souss Ma](2026-12-30_19-2026_437730.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
+| 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
+| 30/12/2026 12:00 | 13/2026/INV/BM | [ACHAT ET INSTALLATION DU MATERIAL DE CLIMATISATION AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-30_13-2026-INV-BM_437526.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | BENI MELLAL |
+| 30/12/2026 12:00 | 03/2026/CRMEFTTH | [« ACHAT ET INSTALLATION DU MATERILE DE CLIMATISATION AU PROFIT DU SIEGE DU CRMEFTTH A TANGER ET SON ANTENNE PROVINCIALE ](2026-12-30_03-2026-CRMEFTTH_437638.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH, TETOUAN |
 | 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 29/12/2026 17:00 | 2026/DP/26 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV), extérieure (y compris le Mur de Clôtu](2026-12-29_2026-DP-26_435974.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
@@ -129,8 +137,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:45 | 117/2026 | [Fourniture et travaux d'installation de climatiseurs](2026-12-18_117-2026_431853.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 18/12/2026 16:15 | 29.FLAM.2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_29-FLAM-2026_432162.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
 | 18/12/2026 16:00 | 20/2026 | [Stations de relevage et de pompage à douar Ouled Jilali Ben Larbi relevant de la commune Ouled Freiha Province de Settat](2026-12-18_20-2026_432084.md) | Commune rurale de OULAD FREIHA | SETTAT |
-| 18/12/2026 15:00 | 13/2026ERMO | [Entretien et réparation du Matériels et outillages de la Formation (Réparation et mise en marche de tourets à meuler pou](2026-12-18_13-2026ERMO_431836.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENGUERIR | REHAMNA |
-| 18/12/2026 14:45 | 123/FONC/2026/FLLA | [Installation d'un Climatiseur au profit de la FLLA.](2026-12-18_123-FONC-2026-FLLA_431883.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - KENITRA | KENITRA |
-| 18/12/2026 14:45 | 08/2026/DPA/48/SAHA | [Réalisation des travaux d’équipement de l’unité de transformation et de séchage du safran et des plantes aromatiques et ](2026-12-18_08-2026-DPA-48-SAHA_430541.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
-| 18/12/2026 14:00 | 30/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE .](2026-12-18_30-2026_431902.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
-| 18/12/2026 14:00 | 17ERMO/2026 | [Entretien et réparation de matériel et outillage de la formation(Entretien et réparation des équipements frigorifiques) ](2026-12-18_17ERMO-2026_431860.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |

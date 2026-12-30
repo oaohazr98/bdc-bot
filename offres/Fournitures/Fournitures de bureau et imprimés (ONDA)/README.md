@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 12:00 | DP_054/NDR/26 | [Fourniture de consommable de bureautique](2026-12-31_DP_054-NDR-26_438129.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
 
 ## Clôturés (9)
 

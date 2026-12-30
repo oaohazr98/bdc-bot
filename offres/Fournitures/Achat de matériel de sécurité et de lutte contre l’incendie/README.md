@@ -2,17 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 55/2026 | [Achat de petit matériel](2026-12-30_55-2026_437600.md) | Commune MESKALA | ESSAOUIRA |
 | 30/12/2026 14:00 | 19/2026 | [Acquisition des équipements de protection individuelle (EPI), destinés à la formation au Complexe de Formation Professio](2026-12-30_19-2026_437682.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
-
-## Clôturés (28)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 30/12/2026 12:00 | 55/2026 | [Achat de petit matériel](2026-12-30_55-2026_437600.md) | Commune MESKALA | ESSAOUIRA |
 | 28/12/2026 15:00 | C108-2026 | [Fourniture de chaussures de sécurité & Sabots de laboratoire](2026-12-28_C108-2026_435884.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 28/12/2026 11:00 | 17/2026 | [Acquisition des équipements de protection collective (EPC), destinés à la formation au Complexe de Formation Professionn](2026-12-28_17-2026_435789.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |
 | 28/12/2026 10:30 | 16/2026 | [Acquisition des équipements de protection individuelle (EPI), destinés à la formation au Complexe de Formation Professio](2026-12-28_16-2026_435776.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | CASABLANCA |

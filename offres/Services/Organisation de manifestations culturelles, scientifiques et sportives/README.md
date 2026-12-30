@@ -6,16 +6,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 45/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-30_45-2026_437570.md) | COMMUNE MAJJATE | MEKNES |
-| 30/12/2026 12:30 | 07RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-30_07RFM-2026_437607.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
 | 31/12/2026 09:00 | 181/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-31_181-2026-FSO_438011.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 31/12/2026 15:10 | 94/12/FNC/2026 | [Frais de restauration au profit des invités participants au colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية ](2026-12-31_94-12-FNC-2026_438435.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:15 | 29/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-31_29-2026_438522.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
+| 31/12/2026 15:30 | 90/12/FNC2026 | [Achat d’articles affiche, dossier… dans le cadre du colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية التكيف/ا](2026-12-31_90-12-FNC2026_438276.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 23:40 | 513/ENA/2026 | [Organisation d’un séminaire de formation et de team building au profit de 70 membres du personnel de l’ENA de Meknès à I](2026-12-31_513-ENA-2026_438753.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | IFRANE |
 
-## Clôturés (72)
+## Clôturés (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 12:30 | 07RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-30_07RFM-2026_437607.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
+| 30/12/2026 12:00 | 45/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-30_45-2026_437570.md) | COMMUNE MAJJATE | MEKNES |
 | 29/12/2026 12:00 | 237/2026 | [Organisation de manifestation culturelle et sportive au profit des clubs étudiants de l'ENSA Safi](2026-12-29_237-2026_437460.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 29/12/2026 10:00 | 37CUAR2026 | [frais d’organisation de manifestations culturelles et sportives à la Cité Universitaire Agdal Rabat](2026-12-29_37CUAR2026_437359.md) | CITE UNIVERSITAIRE AGDAL RABAT | RABAT |
 | 28/12/2026 22:30 | 196FCT-FSAC/2026 | [Restauraion pour la Journée Scientifique en collaboration avec l'ESITH le 2 Février (Equipe PGMB: laboratoire Santé, Env](2026-12-28_196FCT-FSAC-2026_437444.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 84/12/FNC/2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_84-12-FNC-2026_437948.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 18:00 | 65/2026/81700 | [Achat des des produits alimentaires pour la polyclinique CNSS SETTAT.](2026-12-30_65-2026-81700_438029.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 10:00 | 30/2026 | [Déjeuners pour l'organisation de : امتحانات الطور الثاني 2026](2026-12-31_30-2026_437994.md) | Dar El Hadith El Hassania | RABAT |
+| 31/12/2026 14:00 | 55/2026 | [ACHAT DE LA MATIERE D’OEUVRE “EPICERIE” AU PROFIT DE L’ISTA NADOR](2026-12-31_55-2026_438406.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 31/12/2026 14:42 | 125/2026/81000 | [Achats produits alimentaire](2026-12-31_125-2026-81000_438492.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 31/12/2026 15:00 | 58/2026 | [Achat de produits alimentaires à usage humain pour les personnes démunies de la commune Mechouar Fès - Jdid .](2026-12-31_58-2026_438368.md) | Commune urbaine de MECHOUAR FES JDID | FES |
+| 31/12/2026 15:07 | 19/12/FNC/2026 | [Achat des produits alimentaires au profit de l’ENSIASD Taroudant](2026-12-31_19-12-FNC-2026_438504.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 31/12/2026 15:40 | 58/2026 | [Achat de bouteille d’eau minérale (33cl)](2026-12-31_58-2026_438555.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 31/12/2026 17:15 | 20/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES](2026-12-31_20-12-FNC-2026_438652.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 22:30 | 28/DR-LAAYOUNE/2026 | [Achat de denrées alimentaires destinées aux personnes en difficulté relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_28-DR-LAAYOUNE-2026_438747.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |

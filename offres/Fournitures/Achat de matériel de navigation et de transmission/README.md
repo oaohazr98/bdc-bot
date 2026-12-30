@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 50/12/PUCD/2026 | [Achat de matériel scientifique au profit du laboratoire REDD de la Faculté des Lettres et des Sciences Humaines dans le ](2026-12-30_50-12-PUCD-2026_437308.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-
-## Clôturés (6)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 24/12/2026 17:05 | 56/2026/BC/AMSSNuR | [Acquisition, installation et mise en service d'une solution de géolocalisation pour les véhicules de service de l'AMSSNu](2026-12-24_56-2026-BC-AMSSNuR_435245.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 21/12/2026 11:00 | 228/2026 | [ACHAT D'UN GPS](2026-12-21_228-2026_433124.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 14/12/2026 15:00 | 216/2026 | [ACHAT D'UN GPS](2026-12-14_216-2026_428204.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |

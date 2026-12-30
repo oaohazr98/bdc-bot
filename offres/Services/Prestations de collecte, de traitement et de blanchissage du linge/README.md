@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 14:00 | 155/2026/81800 | [Prestation de traitement de linge au profit de la polyclinique CNSS Marrakech](2026-12-31_155-2026-81800_438426.md) | POLYCLINIQUE CNSS – MARRAKECH | MARRAKECH |
 
 ## Clôturés (15)
 

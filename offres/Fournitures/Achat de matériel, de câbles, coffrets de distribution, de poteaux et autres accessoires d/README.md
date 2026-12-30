@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:20 | 90/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-30_90-2026-EDST_437645.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-
-## Clôturés (11)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 25/12/2026 13:00 | 78/2026/EDST | [Acquisition de matériel techniques et audiovisuels destinés au District Sanitaire de Tétouan](2026-12-25_78-2026-EDST_435586.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 25/12/2026 10:00 | 135/ENSEM/2026 | [Achat et installation de câbles d'alimentation électriques pour la nouvelle résidence des étudiants (une caution bancair](2026-12-25_135-ENSEM-2026_434273.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 24/12/2026 09:00 | 1/2027 | [Achat et fourniture de matériels électriques pour l'entretien du réseau d'éclairage CT MALLALIENNE](2026-12-24_1-2027_434620.md) | Commune rurale de MALLALIENNE | TETOUAN |

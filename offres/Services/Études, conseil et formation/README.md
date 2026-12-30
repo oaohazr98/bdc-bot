@@ -2,25 +2,32 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 16:00 | 17/2026/ABHL | [Organisation et animation d’une session de formation sur les principaux apports du décret n° 2-22-431 du 8 mars 2023 rel](2026-12-30_17-2026-ABHL_437883.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
+| 30/12/2026 16:00 | 13/2026 | [Etablissement par un architecte agréé par l’état du plan modificatif du SOUK TASKRA au centre de la CT SIDI AHMED ESSAYE](2026-12-30_13-2026_437786.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
+| 31/12/2026 09:00 | 74/2026 | [CONCEPTION DES ACTES DE L'UNIVERSITE](2026-12-31_74-2026_438117.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
+| 31/12/2026 10:00 | 58/2026 | [Organisation d'un Team Building au profit de la Chambre de Commerce d'Industrie et de Services Souss Massa](2026-12-31_58-2026_437707.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 12:00 | 08/2026/CRMEFTTH | [«Etude et suivi technique des Travaux de réhabilitation, d'aménagement et mise à niveau du bloc des services matériels e](2026-12-31_08-2026-CRMEFTTH_438297.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
+| 31/12/2026 12:00 | BC/34/2026 | [Formations en intelligence artificielle pour le compte du personnel de l'AUGON](2026-12-31_BC-34-2026_438215.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
+| 31/12/2026 13:35 | BC31/2026 | [ENGAGEMENT D’UN BET AGRÉÉ POUR ÉTUDE ET DIAGNOSTIC DU SYSTEME DE SECURITE D’INCENDIE CENTRALISE DE L’HOPITAL PROVINCIAL ](2026-12-31_BC31-2026_438412.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 31/12/2026 15:00 | 22/2026 | [Formation et accompagnement du personnel du CRIO en matière d’agilité, de conduite du changement et de développement de ](2026-12-31_22-2026_438358.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 31/12/2026 15:25 | consultation66/2026 | [Contrôle et suivi de la qualité des travaux de construction d'une médiathèque au siège de L'École Normale Supérieure Mek](2026-12-31_consultation66-2026_437877.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 31/12/2026 16:00 | 70/2026 | [Etudes, suivi technique et réception des travaux d'aménagements aux sièges de la Présidence (Site Agdal et Al Irfane) de](2026-12-31_70-2026_437578.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 31/12/2026 19:30 | 2026/DP/33 | [Formation en ligne certifiante](2026-12-31_2026-DP-33_437542.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+
+## Clôturés (403)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 14:00 | 55/2026 | [Formations en intelligence artificielle au profit de l’Agence Urbaine de Marrakech](2026-12-30_55-2026_437735.md) | AGENCE URBAINE DE MARRAKECH | MAROC, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
+| 30/12/2026 13:00 | 14/EHTP/2026 | [la réalisation de la prestation de formation des étudiants de l'Ecole Hassania des Travaux Publics dans les techniques d](2026-12-30_14-EHTP-2026_437544.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
+| 30/12/2026 13:00 | 27/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-30_27-2026-CRRAAGD_437738.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 12:00 | 42/2026 | [L’ÉTUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION D’UN SOUK HEBDOMADAIRE À LA COMMUNE DE RAS LAKSAR - PROVINCE DE GUERCIF.](2026-12-30_42-2026_437615.md) | Commune rurale de RAS LAKSAR | GUERCIF |
 | 30/12/2026 12:00 | 19/2026 | [ETUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION DES ROUTES ET DES CHATEAUX D’EAU A LA COMMUNE SIDI CHIKER/ PROVINCE DE YOUSS](2026-12-30_19-2026_437594.md) | Commune SIDI CHIKER | YOUSSOUFIA |
 | 30/12/2026 12:00 | BC-DSSK/22/2026 | [ÉTUDE ET SUIVI DES TRAVAUX D’AMÉNAGEMENT DES SERVICES DES URGENCES, DE MÉDECINE, DE PHTISIOLOGIE, DE CHIRURGIE ET DE LA ](2026-12-30_BC-DSSK-22-2026_437560.md) | DISTRICT SANITAIRE SIDI KACEM | SIDI KACEM |
-| 30/12/2026 13:00 | 14/EHTP/2026 | [la réalisation de la prestation de formation des étudiants de l'Ecole Hassania des Travaux Publics dans les techniques d](2026-12-30_14-EHTP-2026_437544.md) | ECOLE HASSANIA DES TRAVAUX PUPLICS | CASABLANCA |
-| 30/12/2026 13:00 | 27/2026/CRRAAGD | [Suivi des travaux de fourniture et Installation de Paillasses Mobiles et Accessoires aux Laboratoires du Qualipôle de So](2026-12-30_27-2026-CRRAAGD_437738.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 14:00 | 55/2026 | [Formations en intelligence artificielle au profit de l’Agence Urbaine de Marrakech](2026-12-30_55-2026_437735.md) | AGENCE URBAINE DE MARRAKECH | MAROC, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA |
-| 30/12/2026 16:00 | 17/2026/ABHL | [Organisation et animation d’une session de formation sur les principaux apports du décret n° 2-22-431 du 8 mars 2023 rel](2026-12-30_17-2026-ABHL_437883.md) | AGENCE DU BASSIN HYDRAULIQUE DU LOUKKOS | TETOUAN |
-| 30/12/2026 16:00 | 13/2026 | [Etablissement par un architecte agréé par l’état du plan modificatif du SOUK TASKRA au centre de la CT SIDI AHMED ESSAYE](2026-12-30_13-2026_437786.md) | Commune rurale de SIDI AHMED ESSAYEH | ESSAOUIRA |
-| 31/12/2026 10:00 | 58/2026 | [Organisation d'un Team Building au profit de la Chambre de Commerce d'Industrie et de Services Souss Massa](2026-12-31_58-2026_437707.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 31/12/2026 16:00 | 70/2026 | [Etudes, suivi technique et réception des travaux d'aménagements aux sièges de la Présidence (Site Agdal et Al Irfane) de](2026-12-31_70-2026_437578.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
-
-## Clôturés (397)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 29/12/2026 16:30 | SAPSB/BC/13/2026 | [ETUDE TECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DOUAR](2026-12-29_SAPSB-BC-13-2026_432114.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |
 | 29/12/2026 16:00 | BC44/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de l’Agence d](2026-12-29_BC44-2026-ABHS_436196.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 | 29/12/2026 16:00 | BC46/2026/ABHS | [Formation de préparation en langue anglaise pour l’obtention du TOFEL au profit des cadres et responsables de la délégat](2026-12-29_BC46-2026-ABHS_436754.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | KENITRA |
@@ -115,9 +122,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 31/2026 | [Etude technique des pistes et un ouvrage hydrauliques sur oued ziz à la C T M'zizel](2026-12-24_31-2026_434773.md) | Commune rurale de M'ZIZEL | MAROC, MIDELT |
 | 24/12/2026 10:00 | 56/CNESTEN/2026 | [Prestation de formation en suite de logiciel Arc GIS au profit du personnel du CNESTEN](2026-12-24_56-CNESTEN-2026_431644.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 24/12/2026 10:00 | 33/12/FNC/2026 | [Suivi des travaux de construction d’un bloc dédié à la formation Digital à la Faculté des Sciences d'El Jadida -Province](2026-12-24_33-12-FNC-2026_432751.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 10:00 | 05/2026/CTOFH | [➢ ETUDE TECHNIQUE DES TRAVAUX DE CONSTRUCTION EN REVETEMENT BICOUCHE DES PISTES SUIVANTES : ❖ PISTE RELIANT RP3503 PASSA](2026-12-24_05-2026-CTOFH_434081.md) | Commune rurale de OULAD FARES EL HALLA | SETTAT |
-| 24/12/2026 10:00 | 32/2026/CPD | [Etudes et suivi des travaux de construction de routes non classées à la Province de Driouch.](2026-12-24_32-2026-CPD_434527.md) | CONSEIL DE LA PROVINCE DE DRIOUCH | DRIOUCH |
-| 24/12/2026 09:00 | 23/2026 | [ETUDE DES DIVERS PROJETS DE LA COMMUNE SIDI AHMED OU HAMED](2026-12-24_23-2026_434386.md) | Commune SIDI H'MAD OU HAMED | ESSAOUIRA |
-| 24/12/2026 08:30 | BC30/2026 | [ETUDE TECHNIQUE POUR SUIVE LES TRAVAUX D’AMENAGEMENT DE LA PISTE DE LA MOSQUEE DE DOUAR BIRZAA SUR LONGUEUR :440 ML LARG](2026-12-24_BC30-2026_434403.md) | Commune MOUARID | ESSAOUIRA |
-| 23/12/2026 16:25 | 57/2026 | [Etude géotechniques du sol et le contrôle de la qualité des matériaux des travaux de mise à niveau de l'unité scolaire D](2026-12-23_57-2026_434498.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |
-| 23/12/2026 16:15 | 56/2026 | [Etude géotechniques du sol et le contrôle de la qualité des matériaux des travaux d'extension des écoles,Province Fahs a](2026-12-23_56-2026_434485.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA | FAHS-ANJRA |

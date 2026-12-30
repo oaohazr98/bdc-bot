@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 12:00 | DP_055/NDR/26 | [Entretien et fourniture divers pour l’aéroport Nador El Aroui](2026-12-31_DP_055-NDR-26_438151.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
 
 ## Clôturés (2)
 

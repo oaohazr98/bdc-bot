@@ -2,27 +2,32 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 197FCT-FSAC/2026 | [Achat de matières premières pour département de biologie (DB -FSAC)](2026-12-30_197FCT-FSAC-2026_437646.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 30/12/2026 12:00 | AV-60-ESTS-2026 | [Achat de matières premières](2026-12-30_AV-60-ESTS-2026_437587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
-| 30/12/2026 12:00 | 8/12/FNC/2026 | [Achat de matières premières DEPARTEMENT GEOLOGIE](2026-12-30_8-12-FNC-2026_421983.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 15:00 | 67/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_67-2026_437740.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 30/12/2026 15:50 | 100-2026-BF | [Achat de matières premières pour les travaux pratiques des laboratoires.](2026-12-30_100-2026-BF_437930.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 30/12/2026 16:30 | 201FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_201FCT-FSAC-2026_437986.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 16:30 | 52/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-30_52-2026_437956.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 30/12/2026 16:30 | 202FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_202FCT-FSAC-2026_438013.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 18:00 | 95/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-30_95-FMPM-2026_437941.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
+| 30/12/2026 23:30 | 206FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-30_206FCT-FSAC-2026_438189.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 10:00 | 037/2026 | [Achat de matières premières pour laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_037-2026_438203.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 12:00 | 40/12/FNC/2026 | [ACHAT DE PILES](2026-12-31_40-12-FNC-2026_438166.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 12:00 | 06/2026 | [Achat de matières premières](2026-12-31_06-2026_437805.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
+| 31/12/2026 13:00 | 74/ESTC/2026 | [Achat de matière première pour le Département Génie mécanique](2026-12-31_74-ESTC-2026_438201.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 17:25 | 153/2026/FPL | [Achat de produits chimiques et de réactifs Dans le cadre du projet Medacornet de la FPL.](2026-12-31_153-2026-FPL_438663.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 18:45 | 54/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-31_54-12-PUCD-2026_438688.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 31/12/2026 22:40 | 129/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_129-FSR-2026_438736.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (106)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 12:00 | 197FCT-FSAC/2026 | [Achat de matières premières pour département de biologie (DB -FSAC)](2026-12-30_197FCT-FSAC-2026_437646.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 12:00 | AV-60-ESTS-2026 | [Achat de matières premières](2026-12-30_AV-60-ESTS-2026_437587.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
+| 30/12/2026 12:00 | 8/12/FNC/2026 | [Achat de matières premières DEPARTEMENT GEOLOGIE](2026-12-30_8-12-FNC-2026_421983.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 29/12/2026 15:45 | 91/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_91-FMPM-2026_436815.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 13:30 | 87/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_87-FMPM-2026_436671.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 182/2026 | [Achat de la matière première pour le laboratoire de chimie,biochimie environnement,nutrition et santé de la Faculté de M](2026-12-29_182-2026_436521.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
@@ -120,6 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | OFPPT/DRFM/CFPRI/N10/2026 | [Achat de fournitures et matières d'œuvre pour la formation du secteur « Fabrication mécanique » au profit du Complexe de](2026-12-14_OFPPT-DRFM-CFPRI-N10-2026_428310.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE ROUTE IMOUZZER FES | FES |
 | 14/12/2026 10:00 | BC83/BIS/ESTBM/26 | [Achat de matières premières pour Laboratoire d'Ingénierie et Technologie Appliqué au compte d'ESTBM](2026-12-14_BC83-BIS-ESTBM-26_427714.md) | ECOLE SUPERIEURE DE TECHNOLOGIE BENI MELLAL | BENI MELLAL |
 | 14/12/2026 10:00 | 133/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - L2BD](2026-12-14_133-2026-FSO_425561.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 14/12/2026 10:00 | 45/ISPM/2026 | [Achat de fuelsave diesel 60](2026-12-14_45-ISPM-2026_392583.md) | INSTITUT SUPERIEUR DES PECHES MARITIMES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 09:30 | 45/EXP/2026 | [Achat de matières premières pour laboratoire et enseignement au profit des collèges pionniers relevant de la direction p](2026-12-14_45-EXP-2026_428947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
-| 14/12/2026 09:00 | 101/2026 | [Acquisition de matières premières](2026-12-14_101-2026_428604.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |

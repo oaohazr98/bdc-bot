@@ -2,19 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (31)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 30/12/2026 12:00 | 14/2026 | [Réparation et maintenance du matériel technique du Service de Contrôle des Produits et Intrants relevant du LRAR d’Agadi](2026-12-30_14-2026_437622.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
-| 30/12/2026 12:00 | 31/12/fnc/2026 | [entretien et maintenance préventive et corrective de trois (03) ascenseurs des locaux de l’ENSA- Agadir, incluant les ré](2026-12-30_31-12-fnc-2026_437602.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 12:00 | 44/2026/INRH/CRDAKHLA | [Entretien & réparation des équipements technique du Centre Dakhla.](2026-12-30_44-2026-INRH-CRDAKHLA_437599.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
-| 30/12/2026 12:15 | HLAT/19/2026 | [TRAVAUX D'ENTRETIEN ET DE RÉPARATION DES EXTINCTEURS POUR L’HÔPITAL LALLA AICHA TEMARA ET SES ANNEXES.](2026-12-30_HLAT-19-2026_437669.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 30/12/2026 12:15 | 15/2026 | [Réparation et maintenance du matériel technique du Service de la Santé Animale et Végétale relevant du LRAR d’Agadir.](2026-12-30_15-2026_437628.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
-| 30/12/2026 12:30 | 37/2026/Y | [Entretien et réparation de matériels technique et informatique relevant de Direction provinciale de Youssoufia et du cen](2026-12-30_37-2026-Y_437441.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
-| 30/12/2026 12:45 | 198FCT-FSAC/2026 | [Entretien et réparation du matériel scientifique pour Département de Biologie (DB-FSAC)](2026-12-30_198FCT-FSAC-2026_437668.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
-| 30/12/2026 13:00 | 62/2026/81700 | [Entretien et réparation des machines a laver au profit de la polyclinique CNSS SETTAT.](2026-12-30_62-2026-81700_437698.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 15:00 | BDC63/2026 | [REMISE EN ETAT DE FONCTIONEMENT ET ENTRETIEN CURATIVE ET PREVENTIVE DU GROUPE ELECTROGENE CHP BERKANE PENDANT UNE DUREE ](2026-12-30_BDC63-2026_437816.md) | CENTRE HOSPITALIER PROVINCIAL DE BERKANE | BERKANE |
 | 30/12/2026 15:00 | 130/FSSM/2026 | [Entretien et réparation du matériel d’impression de la Faculté des Sciences Semlalia de Marrakech](2026-12-30_130-FSSM-2026_437804.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 30/12/2026 15:00 | 65/2026 | [Entretien et réparation du mobilier de bureau au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_65-2026_437774.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
@@ -25,6 +16,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:20 | 187/ESTS/2026 | [Entretien et Réparation de mobilier.](2026-12-30_187-ESTS-2026_437715.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 17:00 | 85/12/FNC/2026 | [TRAVAUX D’ENTRETIEN ET DE REPARATION DE MOBILIER DE BUREAU pour le compte de la Faculté des Lettres et des Sciences Huma](2026-12-30_85-12-FNC-2026_437953.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:00 | 81/12/FNC2026 | [entretien et réparation du matériel informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Aga](2026-12-30_81-12-FNC2026_437912.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 19:00 | 51/2026/CUK1 | [Maintenance et entretien de matériel informatique et technique de la Cité Universitaire de Kénitra 1.](2026-12-30_51-2026-CUK1_438122.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
+| 30/12/2026 21:30 | 64/2026/CRRAE | [Entretien et réparation des installations technique de laboratoire Palminra relevant de centre régional de la recherche ](2026-12-30_64-2026-CRRAE_438159.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 30/12/2026 21:50 | 65/2026/CRRAE | [Réparation de matériels technique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-30_65-2026-CRRAE_438167.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 11:00 | 25/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima.](2026-12-31_25-2026-CFPALHOCEIMA_438038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
 | 31/12/2026 12:00 | 05/2026/GST-CS/DSM | [ENTRETIEN, REPARATION ET MISE EN MARCHE D’UN AUTOCLAVE HORIZONTAL DU CHP DE MEDIOUNA RELEVANT DU DISTRICT SANITAIRE MEDI](2026-12-31_05-2026-GST-CS-DSM_437869.md) | DISTRICT SANITAIRE MEDIOUNA | MEDIOUNA |
 | 31/12/2026 12:00 | 15/2026/HKH-GST-RSK | [Réparation et mise en état du numériseur](2026-12-31_15-2026-HKH-GST-RSK_437842.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
@@ -34,14 +28,37 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 12:00 | 10/2026/HKH-GST-RSK | [Réparation et remise en état du numériseur](2026-12-31_10-2026-HKH-GST-RSK_437771.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 09/2026 | [Réparation et remise en état de marche l'amplificateur de brillance](2026-12-31_09-2026_437757.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 08/2026 | [Demande de maintenance et de remise en état de marche de 3 climatiseurs gainables à l’hôpital de référence de KHemisset](2026-12-31_08-2026_437751.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 04RGON/2026 | [Prestation de service d’entretien et maintenance d’Ascenseur de l’Agence Régionale de l’ANAPEC Guelmim Oued Noun.](2026-12-31_04RGON-2026_438302.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | GUELMIM |
+| 31/12/2026 12:00 | 47/BC/2026 | [ENTRETIEN ET REPARATION DU MATERIEL, RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI ET DE L’AREF DE CASABLANCA-S](2026-12-31_47-BC-2026_438084.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
+| 31/12/2026 12:00 | 120/2026 | [Réparation du matériel de laboratoire Régional d’analyses et de recherches de Casablanca relevant de la Direction Région](2026-12-31_120-2026_437996.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 31/12/2026 12:00 | HLAT/26/2026 | [ENTRETIEN ET REPARATION D'ECHOCARDIOGRAPHIE.](2026-12-31_HLAT-26-2026_437933.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 31/12/2026 12:20 | 0040-2026 | [Entretien et réparation du matériel technique, au profit de la direction régionale de l’Office National de Sécurité Sani](2026-12-31_0040-2026_438293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 31/12/2026 12:30 | 17/2026/HKH-GST-RSK | [Réparation et remise en état d'un TOCOCARDIOGRAPHE](2026-12-31_17-2026-HKH-GST-RSK_438340.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 14:00 | 35/RABAT/2026 | [Entretien et réparation de matériel de confection au profit de la direction Régionale de l'Entraide Nationale de la régi](2026-12-31_35-RABAT-2026_438402.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | KENITRA |
+| 31/12/2026 14:30 | FSBM_BC_136/26_BIS | [Entretien et réparation de matériel scientifique et de laboratoire (LCPMA)](2026-12-31_FSBM_BC_136-26_BIS_438198.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 15:00 | 71/2026 | [Entretien général du poste de transformation électrique et remplacement du câble électrique armé et de la boîte de coupu](2026-12-31_71-2026_438481.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 31/12/2026 15:00 | 137/2026 | [Entretien et Maintenance des caméras de surveillance pour la polyclinique CNSS Tanger](2026-12-31_137-2026_438459.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 31/12/2026 15:30 | 36/2026 | [entretien et réparation des matériels techniques pour District Sanitaire Sidi Bernoussi.](2026-12-31_36-2026_438428.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 31/12/2026 16:00 | 07/2026/SMG | [Entretien et réparation des photocopieurs et scanners de l’Office Régional de Mise en Valeur Agricole du Loukkos.](2026-12-31_07-2026-SMG_438036.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
+| 31/12/2026 16:00 | 90/2026 | [Entretien et réparation du matériel et mobilier de bureau](2026-12-31_90-2026_438440.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 92/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-31_92-2026-TDL_437916.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
-## Clôturés (285)
+## Clôturés (294)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 13:00 | 62/2026/81700 | [Entretien et réparation des machines a laver au profit de la polyclinique CNSS SETTAT.](2026-12-30_62-2026-81700_437698.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 30/12/2026 12:45 | 198FCT-FSAC/2026 | [Entretien et réparation du matériel scientifique pour Département de Biologie (DB-FSAC)](2026-12-30_198FCT-FSAC-2026_437668.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 12:30 | 37/2026/Y | [Entretien et réparation de matériels technique et informatique relevant de Direction provinciale de Youssoufia et du cen](2026-12-30_37-2026-Y_437441.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
+| 30/12/2026 12:15 | HLAT/19/2026 | [TRAVAUX D'ENTRETIEN ET DE RÉPARATION DES EXTINCTEURS POUR L’HÔPITAL LALLA AICHA TEMARA ET SES ANNEXES.](2026-12-30_HLAT-19-2026_437669.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 12:15 | 15/2026 | [Réparation et maintenance du matériel technique du Service de la Santé Animale et Végétale relevant du LRAR d’Agadir.](2026-12-30_15-2026_437628.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
+| 30/12/2026 12:00 | 14/2026 | [Réparation et maintenance du matériel technique du Service de Contrôle des Produits et Intrants relevant du LRAR d’Agadi](2026-12-30_14-2026_437622.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
+| 30/12/2026 12:00 | 31/12/fnc/2026 | [entretien et maintenance préventive et corrective de trois (03) ascenseurs des locaux de l’ENSA- Agadir, incluant les ré](2026-12-30_31-12-fnc-2026_437602.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 12:00 | 44/2026/INRH/CRDAKHLA | [Entretien & réparation des équipements technique du Centre Dakhla.](2026-12-30_44-2026-INRH-CRDAKHLA_437599.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
+| 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 29/12/2026 17:00 | 126/FSSM/2026 | [Entretien et réparation des ascenseurs de la Faculté des Sciences Semlalia de Marrakech (5 ascenseurs).](2026-12-29_126-FSSM-2026_437482.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -133,12 +150,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | Consultation153-2026ENSAM | [Achat de télécommande pour vidéoprojecteur au profit de L'ENSAM de Meknès](2026-12-24_Consultation153-2026ENSAM_434681.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-| 24/12/2026 12:00 | 115/2026 | [La réparation et la maintenance préventive des appareils H.P.L.C du Laboratoire Régional d’Analyses et de Recherches de ](2026-12-24_115-2026_434128.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-| 24/12/2026 12:00 | 67/2026 | [Entretien et réparation des équipements et installation de climatisation de la Maison de l’Artisan](2026-12-24_67-2026_434477.md) | MAISON DE L’ARTISAN | RABAT |
-| 24/12/2026 10:00 | BC91/2026 | [Entretien et réparation de l’espace d’acceuil de l’agence CNSS Guelmim](2026-12-24_BC91-2026_433766.md) | CNSS DIRECTION REGIONALE GUELMIM - OUED NOUN | MAROC, GUELMIM |
-| 24/12/2026 09:30 | 126/2026/PSSINARA | [prestation de recâblage et de mise en état d’une armoire électrique pour la polyclinique CNSS Inara](2026-12-24_126-2026-PSSINARA_434316.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
-| 24/12/2026 09:00 | OFPPT/DRBK/CFPGA/12/2026 | [Entretien et réparation du matériel et outillage au profit des établissements relevant du complexe de formation professi](2026-12-24_OFPPT-DRBK-CFPGA-12-2026_434433.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GRAND ATLAS | AZILAL |
-| 23/12/2026 21:00 | 45/2026/ESEFBM | [Travaux d’entretien et de réparation pour l’ESEF BM.](2026-12-23_45-2026-ESEFBM_434605.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION DE BENI MELLAL | BENI MELLAL |
-| 23/12/2026 20:00 | 2/FNC/2026 | [Entretien et réparation de mobilier](2026-12-23_2-FNC-2026_434604.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
-| 23/12/2026 19:30 | 9/FNC/2026 | [Entretien et réparation de mobilier](2026-12-23_9-FNC-2026_434597.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
-| 23/12/2026 18:00 | 11/2026 | [Entretien, réparation et remise en état de fonctionnement des installations frigorifiques, des équipements de cuisson, d](2026-12-23_11-2026_434056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |

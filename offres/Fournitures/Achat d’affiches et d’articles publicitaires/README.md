@@ -2,10 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 16/2026/SDR | [Travaux de rénovation et de remise en service de deux écrans LED multizones de dimensions 4 × 6 m chacun, comprenant le ](2026-12-31_16-2026-SDR_438219.md) | SOCIETE DE DEVELOPPEMENT REGIONAL "ORIENTAL SERVICES" SA | OUJDA-ANGAD |
+| 31/12/2026 15:00 | 200/EST/2026 | [Achat de banderoles commémoratives en matière plastique résistante destinées à la célébration des fêtes nationales maroc](2026-12-31_200-EST-2026_438425.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 17:04 | 133/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani.](2026-12-31_133-2026-81000_438628.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 
 ## Clôturés (27)

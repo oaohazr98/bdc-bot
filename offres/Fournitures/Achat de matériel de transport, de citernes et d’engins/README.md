@@ -6,16 +6,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 17/2026 | [ACHAT DES CHAINES NEIGE POUR VEHICULES.](2026-12-30_17-2026_437569.md) | Commune rurale de AIT ABBAS | AZILAL |
 | 30/12/2026 16:00 | 27/FOSCEF/2026 | [Achat de véhicule pour le compte de la Fondation de promotion des Œuvres Sociales et Culturelles au profit des Fonctionn](2026-12-30_27-FOSCEF-2026_437949.md) | FONDATION DE PROMOTION DES OEUVRES SOCIALES ET CULTURELLES AU PROFIT DES FONCTIONNAIRES DU DEPARTEMENT DES EAUX ET FORETS | RABAT |
 | 30/12/2026 16:00 | 43/2026 | [acquisition d’une voiture de service au profit ct moul bergui](2026-12-30_43-2026_437753.md) | Commune MOUL EL BERGUI | SAFI |
+| 31/12/2026 12:00 | BC28/2026/ABHM | [Achat d’un (01) véhicule SUV Diesel au profit de l’Agence du Bassin Hydraulique de la Moulouya (ABHM) – Oujda.](2026-12-31_BC28-2026-ABHM_438278.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 31/12/2026 16:30 | 23/2026/BCSB | [Achat de matériel d'engins (Compacteur, Plaque, Scie de Sol) au Profit de la commune de Sidi Bennour.](2026-12-31_23-2026-BCSB_438622.md) | Commune urbaine de SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 17:15 | 65/2026 | [Achat d’un véhicule de service 4x4 diesel, confortable, destiné à la Commune de Jaidate.](2026-12-31_65-2026_438656.md) | Commune JAIDATE | REHAMNA |
 
-## Clôturés (80)
+## Clôturés (81)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 12:00 | 17/2026 | [ACHAT DES CHAINES NEIGE POUR VEHICULES.](2026-12-30_17-2026_437569.md) | Commune rurale de AIT ABBAS | AZILAL |
 | 28/12/2026 12:00 | 28/2026 | [ACQUISITION D’UN FOURGON MORTUAIRE POUR LA COMMUNE D’IZNAGUEN PROVINCE D’OUARZAZATE.](2026-12-28_28-2026_435729.md) | Commune rurale de IZNAGUEN | OUARZAZATE |
 | 28/12/2026 11:00 | 20/2026/CTT | [Acquisition d’un motocycle triporteur utilitaire neuf au profit de la Commune Territoriale de Tadighoust.](2026-12-28_20-2026-CTT_435648.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
 | 28/12/2026 10:00 | 36/IGH/2026 | [ACQUISITION ET LIVRAISON D’UN PICKUP DOUBLE CABINE 4X4 DE MARQUE MITSUBISHI L200 4X4 GLX NP OU EQUIVALENT, AU PROFIT DE ](2026-12-28_36-IGH-2026_436490.md) | Commune urbaine de IRHERM | TAROUDANNT |

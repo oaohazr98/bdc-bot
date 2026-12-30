@@ -2,17 +2,17 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 22:30 | 80/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-31_80-2026_438742.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+
+## Clôturés (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:30 | 45/2026 | [TRAVAUX DE RACCORDEMENT](2026-12-30_45-2026_437613.md) | Commune urbaine de MECHOUAR DE CASA | CASABLANCA |
-| 31/12/2026 22:30 | 80/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-31_80-2026_438742.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-
-## Clôturés (18)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 29/12/2026 15:00 | 78/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-29_78-2026_437481.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 12:00 | 20/2026/CBS | [Curage du réseau d’assainissement de la Commune de Bni Smih](2026-12-29_20-2026-CBS_436636.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |
 | 25/12/2026 18:15 | 54/BC/2026 | [TRAVAUX DE RACCORDEMENT ET BRANCHEMENT AU RESEAUX PUBLIC D'ASSAINISSEMENT DU CENTRE DE FORMATION DU PRESCOLAIRE RELEVANT](2026-12-25_54-BC-2026_435949.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |

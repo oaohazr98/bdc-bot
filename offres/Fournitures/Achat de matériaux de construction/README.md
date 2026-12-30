@@ -2,11 +2,14 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 22:00 | 79/2026 | [Achat de matériel de construction( les échantillons et La présentation d'une caution de trois mille dirhams (3000,00 dhs](2026-12-30_79-2026_438165.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
+| 31/12/2026 14:00 | 38/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE.](2026-12-31_38-2026_438424.md) | Commune urbaine de BOUFKRANE | MEKNES |
+| 31/12/2026 15:00 | 90/2026 | [Achat des matériaux de construction pour le compte de la maison centrale moul bergui](2026-12-31_90-2026_435745.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
 | 31/12/2026 23:50 | 11/2026 | [achat de ciment](2026-12-31_11-2026_438743.md) | Commune rurale de BOUCHABEL | TAOUNATE |
 
 ## Clôturés (190)

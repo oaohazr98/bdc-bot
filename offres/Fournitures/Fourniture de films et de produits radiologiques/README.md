@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 15:15 | 123/2026 | [achats des Films numériques](2026-12-31_123-2026_438047.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
 ## Clôturés (18)
 

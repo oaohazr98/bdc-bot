@@ -2,25 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 30/12/2026 15:30 | 10-2026 | [Achat des Câbles](2026-12-30_10-2026_437907.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 30/12/2026 16:00 | 66/2026 | [Achat de matériel et petit outillage.](2026-12-30_66-2026_437922.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 30/12/2026 16:20 | 04-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-30_04-26-BF-ERMO_437924.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 30/12/2026 20:45 | 44/2026 | [Achat de fournitures informatiques et de logiciel au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_44-2026_437626.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 31/12/2026 13:30 | 247/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi ( INF )](2026-12-31_247-2026_438413.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 16:00 | 61/2026 | [Achat de fourniture Informatique](2026-12-31_61-2026_438532.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
+| 31/12/2026 16:20 | 254/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_254-2026_438594.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 16:25 | 252/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_252-2026_438549.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 21:15 | 27/FNC/2026 | [Achat de matériel technique](2026-12-31_27-FNC-2026_438728.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+
+## Clôturés (145)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 184/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Technique signé et cacheté obligatoire avant l'ouverture de l'avis d'a](2026-12-30_184-ESTS-2026_437605.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 12:00 | 151/2026 | [Achat cartouche de toner authentique pour des immprimantes: MFP M477fnw et MFP M479fnw](2026-12-30_151-2026_437584.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 30/12/2026 12:00 | 75/FSTBM/2026 | [Achat de disques SSD internes pour matériel informatique pour les structures de recherche et départements de la Faculté ](2026-12-30_75-FSTBM-2026_437551.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 30/12/2026 15:30 | 10-2026 | [Achat des Câbles](2026-12-30_10-2026_437907.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
-| 30/12/2026 16:00 | 66/2026 | [Achat de matériel et petit outillage.](2026-12-30_66-2026_437922.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
-| 30/12/2026 16:20 | 04-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-30_04-26-BF-ERMO_437924.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 31/12/2026 16:00 | 61/2026 | [Achat de fourniture Informatique](2026-12-31_61-2026_438532.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
-| 31/12/2026 16:20 | 254/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_254-2026_438594.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 16:25 | 252/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_252-2026_438549.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 21:15 | 27/FNC/2026 | [Achat de matériel technique](2026-12-31_27-FNC-2026_438728.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-
-## Clôturés (142)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 29/12/2026 20:40 | 181/ESTS/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-29_181-ESTS-2026_437523.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 12:00 | 89/2026/SAD/GSTTTA | [L’Achat des Fournitures d’Informatique pour les besoins de l’Hôpital Universitaire Général Mohammed VI de Tanger.](2026-12-29_89-2026-SAD-GSTTTA_437215.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 29/12/2026 10:00 | BC-153-PR-2026 | [Achat des cartouches d’imprimantes et de photocopieurs au profit de de l’INNIA de Settat.](2026-12-29_BC-153-PR-2026_437217.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
@@ -118,6 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
 | 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 14/12/2026 20:55 | 11/2026 | [Fourniture pour matériel technique et informatique](2026-12-14_11-2026_429556.md) | C.T. AHMER LAGLALCHA | TAROUDANNT |
-| 14/12/2026 17:30 | 25/2026 | [Achat de fourniture informatique](2026-12-14_25-2026_429489.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 14/12/2026 15:00 | 22/2026 | [Achat de fournitures pour matériel technique et informatique pour le compte du Service de la Formation Professionnelle d](2026-12-14_22-2026_429276.md) | CHEF DE SERVICE DE LA FORMATION PROFESSIONNELLE DE KHOURIBGA | KHOURIBGA |

@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 13:15 | BC30/2026 | [REPARATION ET REMISE EN SERVICE DES EQUIPEMENTS SUIVANT (Imageries et Bloc Opératoire) RELEVANT DU DISTRICT SANITAIRE EL](2026-12-31_BC30-2026_438394.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 31/12/2026 15:20 | BC85/2026/81300 | [Prise en charge de toutes les courses médicales entre la polyclinique CNSS ZIRAOUI et le Centre Régional De Transfusion ](2026-12-31_BC85-2026-81300_438520.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 
 ## Clôturés (10)

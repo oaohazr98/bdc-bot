@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (34)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 10/12/FNC/2026 | [RÉCEPTION DES INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTÉ CHARIAA](2026-12-30_10-12-FNC-2026_437483.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 30/12/2026 12:00 | 17/2026/FONCT | ❌ [FRAIS D'HEBERGEMENT DES INVITES AUX ACTIVITES SCIENTIFIQUES DE LA FACULTE POUR L'ANNEE 2027 (HEBERGEMENT SUR FES DANS UN](2026-12-30_17-2026-FONCT_437561.md) | FACULTE DE CHARIAA DE FES | FES |
-| 30/12/2026 12:00 | 16/2026/FONCT | [FRAIS DE RESTAURATION ET DE RECEPTION POUR L'ORGANISATION DES ACTIVITES SCIENTIFIQUES DE LA FACULTE POUR L'ANNEE 2027 (S](2026-12-30_16-2026-FONCT_437556.md) | FACULTE DE CHARIAA DE FES | FES |
-| 30/12/2026 13:00 | 76/26 | [prestation hôtelier , d'hébergement de réception](2026-12-30_76-26_437718.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 30/12/2026 13:00 | 19/2026/FONCT | [FRAIS D'HEBERGEMENT DES INVITES AUX ACTIVITES SCIENTIFIQUES DE LA FACULTE POUR L'ANNEE 2027 (HEBERGEMENT SUR FES DANS UN](2026-12-30_19-2026-FONCT_437714.md) | FACULTE DE CHARIAA DE FES | FES |
-| 30/12/2026 13:30 | 112/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 50 personnes, le mardi 23 mars 2027 dans le cadre de l’Atelier](2026-12-30_112-2026-CRRAR_437632.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-| 30/12/2026 14:00 | 162/2026 | [Réception organisée au profit du personnel enseignant et administratif](2026-12-30_162-2026_437748.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
 | 30/12/2026 15:00 | 02-2027-HALIEUTIS-HEBERGEMENT | [Hébergement des participants à la 8ème édition du salon Halieutis à l’hôtel Beach club Agadir](2026-12-30_02-2027-HALIEUTIS-HEBERGEMENT_437823.md) | FEDERATION DES CHAMBRES DES PECHES MARITIMES | AGADIR IDA OU TANANE |
 | 30/12/2026 15:30 | 44/BC/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT AREF CASABLANCA-SETTAT.](2026-12-30_44-BC-2026_437880.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 30/12/2026 16:00 | 17/2026/TDL/CHB | [Achat de prestation d’hébergement (projet FAO-INRA)](2026-12-30_17-2026-TDL-CHB_437879.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -21,10 +14,21 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:30 | 17/CPMAC/2026 | [: Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occas](2026-12-30_17-CPMAC-2026_438016.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 16:50 | 18/CPMAC/2026 | [Prestation de réception et de restauration au profit des membres, du personnel et des invités pour le compte de la Chamb](2026-12-30_18-CPMAC-2026_438043.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 17:42 | 116/2026/ESTg/GSTTTA | [Frais de restauration et de réception au profit du district sanitaire de Tanger](2026-12-30_116-2026-ESTg-GSTTTA_438088.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 20:00 | 40/ENSSUP/2026 | [Restauration au profit de l'Ecole Normale Supérieure Tétouan.](2026-12-30_40-ENSSUP-2026_438136.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 30/12/2026 21:00 | 04/PG/2026 | [Hébergement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_04-PG-2026_438146.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 30/12/2026 23:00 | 75/2026/AUTTT | [Organisation d'une réception "pause café" et un déjeuner à l'occasion de l'Organisation des sessions de formation au pro](2026-12-30_75-2026-AUTTT_438180.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
+| 31/12/2026 10:00 | 07-12-2026-FNC | [Réalisation des prestations de réception relatives à l’organisation d'une conférence à FEG AIT MELLOUL.](2026-12-31_07-12-2026-FNC_438126.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 31/12/2026 10:30 | 87/2026/INRH/SIEGE/CASABLANCA | [Prestation d’hébergement en demi-pension (DP) au sein d’un hôtel 4 Etoiles . Du 26/01/2027 au 31/01/2027](2026-12-31_87-2026-INRH-SIEGE-CASABLANCA_437899.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
+| 31/12/2026 11:30 | 32/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-31_32-2026_438179.md) | Commune OULAD IMLOUL | REHAMNA |
+| 31/12/2026 13:50 | 107/2026 | [Organisation d’une pause-café à l’occasion de la visite d’une délégation de la ville de Paterson USA (Le 12 Janvier 2027](2026-12-31_107-2026_438342.md) | Commune urbaine de KENITRA | KENITRA |
+| 31/12/2026 14:00 | 27/2026/ABHDON | [Prestation d’hébergement en hôtel 4* et 3* pour la réunion du conseil d’administration de l’Agence du Bassin hydraulique](2026-12-31_27-2026-ABHDON_438401.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM, TAN-TAN |
+| 31/12/2026 15:15 | 91/12/FNC/2026 | [Frais de réception au profit des invités participants au colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية الت](2026-12-31_91-12-FNC-2026_438292.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 15:20 | 73/12/FNC/2026 | [Frais de réception au profit des invités participants au colloque « تقديم كتاب سوس الانسان والمجال والتاريخ » Organisé à](2026-12-31_73-12-FNC-2026_437733.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:40 | 178/2026 | [Prestation de pause-café améliorée pour le 21 janvier 2027](2026-12-31_178-2026_438557.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 31/12/2026 16:00 | 19/CPMAC/2026 | [Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occasio](2026-12-31_19-CPMAC-2026_438230.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 19/12/FNC/2026 | [Couverture des besoins en réception de la Faculté Chariaa Ait Melloul](2026-12-31_19-12-FNC-2026_438625.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 17:00 | 59/2026 | [Réception à l’occasion de l’Organisation d’un séminaire sous le thème sous le thème « صعوبة المقاولة » au profit de la C](2026-12-31_59-2026_438626.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 17:30 | BC65-2026 | [Pause café et service a l'occasion d'une visite de la commission provincial](2026-12-31_BC65-2026_436512.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 31/12/2026 17:35 | BC66-2026 | [frais de restauration au profit du personnel de l'établissement](2026-12-31_BC66-2026_438672.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 31/12/2026 18:00 | 03/12/FNC/2026 | [PAUSE-CAFE AMELIOREE AU PROFIT DE LA FACULTE DES SCIENCES JURIDIQUES ET POLITIQUE AGADIR.](2026-12-31_03-12-FNC-2026_438673.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 18:00 | 80/26 | [frais de réception](2026-12-31_80-26_438670.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
@@ -35,11 +39,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 19:45 | 04/12/FNC-FEGA/2026 | [PAUSE-CAFE AMELIOREE AU PROFIT DE LA FACULE D ECONOMIE ET DE GESTION AGADIR.](2026-12-31_04-12-FNC-FEGA-2026_438693.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 20:00 | 05/12/FNC/FEGA/2026 | [RESTAURATION POUR COLLOQUE, FACULTE D’ECONOMIE ET DE GESTION AGADIR.](2026-12-31_05-12-FNC-FEGA-2026_438695.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 20:15 | 06/12/FNC/FEGA/2026 | [RESTAURATION ET PAUSE CAFE POUR COLLOQUE, FACULTE D’ECONOMIE ET DE GESTION AGADIR.](2026-12-31_06-12-FNC-FEGA-2026_438701.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
+| 01/01/2027 16:00 | BC-PH-2026 | [Prestations d’hébergements au profit des responsables du Ministère Délégué Chargé de l'Artisanat et de l’économie Solida](2027-01-01_BC-PH-2026_438765.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | RABAT |
 
-## Clôturés (554)
+## Clôturés (561)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | 162/2026 | [Réception organisée au profit du personnel enseignant et administratif](2026-12-30_162-2026_437748.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
+| 30/12/2026 13:30 | 112/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 50 personnes, le mardi 23 mars 2027 dans le cadre de l’Atelier](2026-12-30_112-2026-CRRAR_437632.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
+| 30/12/2026 13:00 | 76/26 | [prestation hôtelier , d'hébergement de réception](2026-12-30_76-26_437718.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 30/12/2026 13:00 | 19/2026/FONCT | [FRAIS D'HEBERGEMENT DES INVITES AUX ACTIVITES SCIENTIFIQUES DE LA FACULTE POUR L'ANNEE 2027 (HEBERGEMENT SUR FES DANS UN](2026-12-30_19-2026-FONCT_437714.md) | FACULTE DE CHARIAA DE FES | FES |
+| 30/12/2026 12:00 | 10/12/FNC/2026 | [RÉCEPTION DES INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTÉ CHARIAA](2026-12-30_10-12-FNC-2026_437483.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 30/12/2026 12:00 | 17/2026/FONCT | ❌ [FRAIS D'HEBERGEMENT DES INVITES AUX ACTIVITES SCIENTIFIQUES DE LA FACULTE POUR L'ANNEE 2027 (HEBERGEMENT SUR FES DANS UN](2026-12-30_17-2026-FONCT_437561.md) | FACULTE DE CHARIAA DE FES | FES |
+| 30/12/2026 12:00 | 16/2026/FONCT | [FRAIS DE RESTAURATION ET DE RECEPTION POUR L'ORGANISATION DES ACTIVITES SCIENTIFIQUES DE LA FACULTE POUR L'ANNEE 2027 (S](2026-12-30_16-2026-FONCT_437556.md) | FACULTE DE CHARIAA DE FES | FES |
 | 29/12/2026 12:00 | 31/ANEF/2026 | [Frais d’organisation d’un atelier sur l’Aménagement des Bassins Versants, le 4 janvier 2027 (hébergement, restauration e](2026-12-29_31-ANEF-2026_437194.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
 | 29/12/2026 10:00 | BC-154-PR-2026 | [Prestations de réception et de restauration à l’occasion de : Clôture d’une série de formations au profit du personnel d](2026-12-29_BC-154-PR-2026_437203.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 09:30 | 111/12/FNC/2026 | [Prestations de réception dans le cadre d’une journée de formation continue et d’une journée doctorale](2026-12-29_111-12-FNC-2026_437376.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
@@ -133,10 +145,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:30 | 51/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master IPDS-ESEFA).](2026-12-24_51-12-HB-2026_434755.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 15:30 | 50/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master TEIP-ESEFA).](2026-12-24_50-12-HB-2026_434749.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 24/12/2026 15:00 | 71/BA/IAV/2026 | [Prestation de restauration dans le cadre du Projet 1668.](2026-12-24_71-BA-IAV-2026_435027.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |
-| 24/12/2026 15:00 | 29/2026 | [Hébergement des participants aux formations continues pour le compte du Centre Régional des Métiers de l’Education et de](2026-12-24_29-2026_434999.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
-| 24/12/2026 14:00 | 07/2026/CPM | [Prestation de restauration pour le compte du Conseil Préfectoral de Mohammedia.](2026-12-24_07-2026-CPM_434806.md) | PREFECTURE de MOHAMMEDIA | MOHAMMADIA |
-| 24/12/2026 14:00 | 709/2026 | [Hébergement Dans Le Cadre De La Soutenance De Thèse De Khali Yassin Le 28/12/2026 Département Maths](2026-12-24_709-2026_434990.md) | FACULTE DES SCIENCES MEKNES | MEKNES |
-| 24/12/2026 14:00 | 23/2026/INV/DRCA-CS | [Restauration des participants aux journées de formation organisées par la Direction Régionale du Conseil Agricole de Cas](2026-12-24_23-2026-INV-DRCA-CS_434950.md) | Direction Regionale de l'Office National du Conseil Agricole de Casablanca-Settat | EL JADIDA, SIDI BENNOUR |
-| 24/12/2026 14:00 | BC-121/2026 | [Réception et restauration au profit des invités, des participants aux réunions, concours, du comité d'organisations, des](2026-12-24_BC-121-2026_434897.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 24/12/2026 14:00 | BC-120/2026 | [Frais d’hébergement au profit du personnel, des professeurs, des invités, des participants aux séminaires, colloques , e](2026-12-24_BC-120-2026_434889.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 24/12/2026 13:30 | 96/2026 | [Prestation de restauration (déjeuners ou dîners) dans un établissement haut de gamme située à Tétouan, au profit des inv](2026-12-24_96-2026_434929.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |

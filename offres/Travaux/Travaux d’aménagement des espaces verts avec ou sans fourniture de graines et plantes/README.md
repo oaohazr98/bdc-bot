@@ -2,22 +2,25 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | BC-150-PR-2026 | [Travaux d’aménagement paysager des espaces verts et de création d’un écran végétal au Centre d’Accueil et des Conférence](2026-12-30_BC-150-PR-2026_437554.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
-| 30/12/2026 14:00 | 46/2026 | [Aménagement de l’espace vert de la cité universitaire KENITRA 2.](2026-12-30_46-2026_437792.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
 | 30/12/2026 15:45 | 09-2026 | [Fournitures et mise en place de la terre végétale](2026-12-30_09-2026_437887.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:30 | 41/2026/DRANEF-CS | [Exécution des travaux de Sylviculture et conduite des peuplements forestiers dans la Forêt de Bouskoura-Mediouna, sur un](2026-12-30_41-2026-DRANEF-CS_437888.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | NOUACEUR, MEDIOUNA |
 | 30/12/2026 17:30 | 54/2026/DRPS | ❌ [Aménagement d'espaces verts, installation d'un réseau d'irrigation, fourniture de plantes, vidéosurveillance et travaux ](2026-12-30_54-2026-DRPS_438063.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 30/12/2026 21:25 | 16/12/FNC/2026 | [Exécution des Travaux d’aménagement des espaces verts sur une surface d’environ 1540 m2 de l’ENSIASD Taroudant.](2026-12-30_16-12-FNC-2026_438150.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 31/12/2026 12:03 | 21/2026/CTT | [AMENAGEMENT D’UN ESPACE VERT A KSER TALTFRAOUT LA COMMUNE TERRITORIALE TADIGHOUST.](2026-12-31_21-2026-CTT_438290.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
+| 31/12/2026 12:30 | 256/2026 | [Fourniture et travaux de plantation du Gazon sur l'espace vert de la FSTT.](2026-12-31_256-2026_438308.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 31/12/2026 16:20 | 57/2026/DRPS | [Aménagement d'espaces verts, installation d'un réseau d'irrigation, fourniture de plantes et travaux divers de réparatio](2026-12-31_57-2026-DRPS_438591.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
-## Clôturés (80)
+## Clôturés (82)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | 46/2026 | [Aménagement de l’espace vert de la cité universitaire KENITRA 2.](2026-12-30_46-2026_437792.md) | CITE UNIVERSITAIRE KENITRA 2 | KENITRA |
+| 30/12/2026 12:00 | BC-150-PR-2026 | [Travaux d’aménagement paysager des espaces verts et de création d’un écran végétal au Centre d’Accueil et des Conférence](2026-12-30_BC-150-PR-2026_437554.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 29/12/2026 12:00 | 36/ENSSUP/2026 | [Travaux d’aménagement des espaces verts au profit de l'Ecole Normale Supérieure Tétouan](2026-12-29_36-ENSSUP-2026_437258.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 28/12/2026 22:00 | 74/2026 | [Travaux de clôture en grillage métallique d’un terrain agricole au Douar Anmes Commune ARBAA AIT AHMAD.](2026-12-28_74-2026_437427.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 28/12/2026 15:00 | 26/2026/CRRAAGD | [Travaux d’aménagement et d’entretien des espaces verts du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-28_26-2026-CRRAAGD_437240.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |

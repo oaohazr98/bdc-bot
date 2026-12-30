@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:33 | 507/ENA/2026 | [Location d’un camion pour la collecte des déchets pour l'Ecole Nationale d'Agriculture de Meknès](2026-12-31_507-ENA-2026_438451.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 31/12/2026 17:00 | 31/SB-BC/2026 | [Transport de mobilier et matériel scolaire te de denrée alimentaire pour Les Etablissements Scolaires relevant de la dir](2026-12-31_31-SB-BC-2026_438545.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 
 ## Clôturés (72)

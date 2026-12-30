@@ -2,23 +2,27 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:50 | 27/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-30_27-DR-LAAYOUNE-2026_437650.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
-| 30/12/2026 13:30 | 20/2026 | [Achat des produits d’hygiène, de désinfection et de dénaturation pour le compte de la Direction Régionale de l’ONSSA de ](2026-12-30_20-2026_437749.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
-| 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
 | 30/12/2026 16:15 | 69/2026 | [Achat de produis d’hygiène et de désinfection pour les services administratifs relevant de la direction provinciale de L](2026-12-30_69-2026_437960.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 30/12/2026 17:00 | 40/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-30_40-FNC-2026_438041.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
+| 30/12/2026 22:30 | 41/ENSSUP/2026 | [Fournitures et produits d’entretien et de nettoyage au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_41-ENSSUP-2026_438172.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
+| 30/12/2026 23:59 | 246/2026 | [Achat de kits individuels de désinfection du matériel informatique au profit de l'ENSA Safi](2026-12-30_246-2026_438208.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 10:00 | 21/2026 | [ACHAT DE PRODUIT DE NETTOYAGE AU COMPTE DE LA C.T DRARGA.](2026-12-31_21-2026_425740.md) | Commune de DRARGUA | MAROC, AGADIR IDA OU TANANE |
+| 31/12/2026 13:15 | BC31/2026/ABHM | [Achat de détergent, produits de Nettoyage et de droguerie.](2026-12-31_BC31-2026-ABHM_438405.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
+| 31/12/2026 14:00 | 103/2026 | [Achat de produits d’entretien](2026-12-31_103-2026_438357.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 31/12/2026 16:00 | 29/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_29-SB-BC-2026_438528.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 16:30 | 30/SB-BC/2026 | [Achat de produits D'hygiène et de désinfection pour les établissements scolaires relevant de la direction provinciale de](2026-12-31_30-SB-BC-2026_438536.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (278)
+## Clôturés (281)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | CONS66/2026 | [Achat de fournitures et de produits d’entretien et de nettoyage pour la CNSS.](2026-12-30_CONS66-2026_434725.md) | CAISSE NATIONALE DE SECURITE SOCIALE | CASABLANCA |
+| 30/12/2026 13:30 | 20/2026 | [Achat des produits d’hygiène, de désinfection et de dénaturation pour le compte de la Direction Régionale de l’ONSSA de ](2026-12-30_20-2026_437749.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
+| 30/12/2026 12:50 | 27/DR-LAAYOUNE/2026 | [ACHAT DES PRODUITS D’ENTRETIEN AU PROFIT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LAAYOUNE.](2026-12-30_27-DR-LAAYOUNE-2026_437650.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 | 29/12/2026 12:00 | 58/2026/81700 | [ACHAT DES PRODUIT D’ENTRETIEN AU PROFIT DE LA POLYCLINIQUE CNSS SETTAT.](2026-12-29_58-2026-81700_437206.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 29/12/2026 12:00 | 109/FSR/2026 | [Achat de produits de nettoyage pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_109-FSR-2026_437438.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 28/12/2026 14:00 | 80/CF/2026 | [Acquisition de diffuseurs de parfum d'ambiance au profit de la Faculté des Sciences de l'Éducation – Rabat](2026-12-28_80-CF-2026_436245.md) | FACULTE DES SCIENCES DE L'EDUCATION | RABAT |
@@ -116,6 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 16:00 | 18/2026 | [Achat de produits désinfectants.](2026-12-18_18-2026_432000.md) | Commune rurale de OULAD FREIHA | SETTAT |
 | 18/12/2026 15:30 | 22/2026 | [Achat de fourniture d’hygiène et de santé pour le district sanitaire Sidi Bernoussi.](2026-12-18_22-2026_431889.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 18/12/2026 15:00 | 21/2026 | [Achat de produit d’hygiène (Eau de Javel) pour le district sanitaire Sidi Bernoussi](2026-12-18_21-2026_431864.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 18/12/2026 14:30 | 30/2026/SMBC/CD | [ACHAT DE PRODUITS ET FOURNITURE DESINFECTANTS ET D'HYGIENE AU PROFIT DE LA COMMUNE DE DAKHLA.](2026-12-18_30-2026-SMBC-CD_431984.md) | Commune urbaine de ED-DAKHLA | DAKHLA |
-| 18/12/2026 14:00 | 37/2026 | [Achat des conteneurs poubelles au profit de la commune Dar Oum Soltane.](2026-12-18_37-2026_431685.md) | COMMUNE DAR OUM SOLTANE | MEKNES |
-| 18/12/2026 14:00 | 015/2026 | [Achat des produits desinfectant](2026-12-18_015-2026_431930.md) | Commune rurale de BNI SALAH | CHEFCHAOUEN |

@@ -2,20 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | HMAS/15/2026 | [Achat de réactifs pour le centre de proximité de Tabriquet pour automates : CELLTAC G+, LIFTRONIC H8 et ERBA EC90](2026-12-30_HMAS-15-2026_437610.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 30/12/2026 12:30 | HMAS/16/2026 | [Achat de réactifs de Biochimie pour le centre de proximité de Tabriquet pour Automate de biochimie BA400 Biosystems](2026-12-30_HMAS-16-2026_437652.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
-| 30/12/2026 14:00 | 42/DTZ/INV/2026 | [Achat de matériel médical destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_42-DTZ-INV-2026_437739.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 30/12/2026 14:30 | 490/ENA/2026 | [Achat de Réactifs de Laboratoire pour l'ENA de Meknès (Projet ASTER)](2026-12-30_490-ENA-2026_434854.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 30/12/2026 23:20 | 183/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES NON MEDICAMENTEUX](2026-12-30_183-ESTS-2026_437537.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 13:00 | BC29/2026 | [ACHAT DE CONSOMMABLES PHARMACEUTIQUES POUR LE DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC29-2026_438392.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
+| 04/01/2027 10:00 | 48-2026 | [achats des produits chimiques pour CS SALAMA 3 relevant du District Sanitaire Moulay Rachid](2027-01-04_48-2026_438766.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
 
-## Clôturés (106)
+## Clôturés (109)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | 42/DTZ/INV/2026 | [Achat de matériel médical destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_42-DTZ-INV-2026_437739.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
+| 30/12/2026 12:30 | HMAS/16/2026 | [Achat de réactifs de Biochimie pour le centre de proximité de Tabriquet pour Automate de biochimie BA400 Biosystems](2026-12-30_HMAS-16-2026_437652.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
+| 30/12/2026 12:00 | HMAS/15/2026 | [Achat de réactifs pour le centre de proximité de Tabriquet pour automates : CELLTAC G+, LIFTRONIC H8 et ERBA EC90](2026-12-30_HMAS-15-2026_437610.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
 | 29/12/2026 12:00 | 81/2026/SAPP/GSTTTA | [achat des tubes de prélèvement sanguin EDTA pour les services hospitaliers](2026-12-29_81-2026-SAPP-GSTTTA_437207.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 127/2026/CHM6M | [Acquisition d’une bouteille de gaz DLCO de 10 litres destinés aux mesures, à la calibration et à la vérification, adapté](2026-12-28_127-2026-CHM6M_435013.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 28/12/2026 12:00 | HMAS/13-2026 | [Achat des produits biologiques et chimiques des Automates Marques : « CELLTAC G », « ERBA XL 300 », « ERBA XL 1000 » et ](2026-12-28_HMAS-13-2026_436866.md) | GST - HOPITAL PREFECTORAL MOULAY ABDELLAH - SALE | SALE |
@@ -113,6 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:55 | 23/2026 | [Achat de produits pharmaceutiques pour les bureaux d'hygiène et les centres hospitaliers et dispensaires.](2026-12-11_23-2026_426230.md) | PREFECTURE de SALE | SALE |
 | 11/12/2026 15:50 | 22/2026 | [Achat de produits pharmaceutiques pour les bureaux d'hygiène et les centres hospitaliers et dispensaires.](2026-12-11_22-2026_426218.md) | PREFECTURE de SALE | SALE |
 | 11/12/2026 15:45 | 21/2026 | [Achat de produits pharmaceutiques pour les bureaux d'hygiène et les centres hospitaliers et dispensaires](2026-12-11_21-2026_426208.md) | PREFECTURE de SALE | SALE |
-| 11/12/2026 15:00 | 50/DMSBM/2026 | [ACHAT DE REACTIFS ET PRODUITS DE LABORATOIRE AU PROFIT DU CSU NIVEAU 2 D’EL KSIBA RELAVANT DE LA DELEGATION PROVINCIALE ](2026-12-11_50-DMSBM-2026_426232.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BENI MELLAL | BENI MELLAL |
-| 11/12/2026 14:30 | 49/DMSBM/2026 | [ACHAT DE REACTIFS ET DE PRODUITS DE LABORATOIRE DESTINES A L’ UNITE MOBILE DES ANALYSES BIOLOGIQUE RELAVANT DE LA DELEGA](2026-12-11_49-DMSBM-2026_426148.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BENI MELLAL | BENI MELLAL |
-| 11/12/2026 14:05 | 68/2026 | [ACHAT DE RÉACTIFS POUR LE LABORATOIRE DU CHP HASSAN II - BOUARFA](2026-12-11_68-2026_426137.md) | CENTRE HOSPITALIER PROVINCIAL DE FIGUIG | FIGUIG |

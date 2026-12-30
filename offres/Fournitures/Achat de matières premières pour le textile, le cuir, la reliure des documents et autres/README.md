@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 43/12/FOC/26 | [Achat d'accessoire et matériel artistiques et culturels nationaux](2026-12-30_43-12-FOC-26_437548.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-
-## Clôturés (30)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 29/12/2026 12:00 | 53-CADOE-2026 | [Achat de matières premières au profit des artisans de la Région Dakhla Oued Eddahab](2026-12-29_53-CADOE-2026_437391.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 28/12/2026 15:30 | 02-26-BF-MO-TX-CMC | [Achat de la matière d’œuvre (textile) destinée à la formation des stagiaires de la Cité des Métiers et des Compétences M](2026-12-28_02-26-BF-MO-TX-CMC_436821.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 28/12/2026 10:00 | 172/2026/FSO | [Achat de matières premières pour la Faculté des Sciences d’Oujda - LPGES](2026-12-28_172-2026-FSO_436291.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |

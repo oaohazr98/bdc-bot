@@ -2,27 +2,36 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 27/2026 | [: Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_27-2026_437637.md) | Commune BOURROUS | REHAMNA |
-| 30/12/2026 12:00 | 58/2026 | [Travaux d'Aménagement de carrelage, Peinture de trottoirs et réfection des regards à la cité universitaire de Tanger](2026-12-30_58-2026_437572.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
-| 30/12/2026 12:00 | 032/2026 | [Travaux de réhabilitation, de maintenance et de mise à niveau du réseau de fibre optique et du système de vidéosurveilla](2026-12-30_032-2026_437568.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
-| 30/12/2026 14:00 | 28/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-30_28-2026_437763.md) | Commune BOURROUS | REHAMNA |
 | 30/12/2026 14:30 | 55/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-30_55-2026-BC-ORTAF_437582.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 | 30/12/2026 15:00 | 29/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_29-2026_437841.md) | Commune BOURROUS | REHAMNA |
 | 30/12/2026 18:00 | 49/2026 | [Travaux d'approfondissement manuel d'un puit existant (creusement supplémentaire avec cuvelage, captage et accessoires) ](2026-12-30_49-2026_438091.md) | Commune rurale de S. ABDELLAH OU SAID | TAROUDANNT |
+| 30/12/2026 21:00 | -47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_47-2026_438140.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
+| 30/12/2026 22:00 | 48/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_48-2026_438145.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 31/12/2026 10:00 | 72/2026 | [Fourniture et pose d’abris à structure métallique légère pour le stationnement des véhicules du personnel de la Directio](2026-12-31_72-2026_437988.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 31/12/2026 10:00 | 139/ENSEM/2026 | [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques (une caution bancaire de 2000 DH est ](2026-12-31_139-ENSEM-2026_438134.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
+| 31/12/2026 10:00 | 138/ENSEM/2026 | ❌ [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques](2026-12-31_138-ENSEM-2026_438132.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
+| 31/12/2026 12:00 | 118/FSR/2026 | [Aménagement du Service des Ressources Humaines de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_118-FSR-2026_438246.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | 41/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL.](2026-12-31_41-2026_437061.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 31/12/2026 14:00 | 34/GCTCS/2026 | [TRAVAUX DE REPARATION DE LA CLOTURE DU CIMETIERE AL GHOFRANE ;SIS A COMMUNE MEJJATIA OULED TALEB PROVINCE DE MEDIOUNE](2026-12-31_34-GCTCS-2026_437824.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
+| 31/12/2026 15:00 | 29/2026 | [Aménagement d'un ouvrage d'art au douar tikhroubine agadir](2026-12-31_29-2026_438369.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
+| 31/12/2026 15:30 | 30/2026 | [Aménagement de deux ouvrages d'art un au douar rguiba et un au douar agadir](2026-12-31_30-2026_438452.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 31/12/2026 16:25 | 89/2026 | [réparation d’une fuite du réseau d’eau potable à l’entrée de l’hôpital HASSAN II FNIDEQ et complexe medio social FNIDEQ.](2026-12-31_89-2026_438614.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
 | 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
 
-## Clôturés (238)
+## Clôturés (242)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | 28/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-30_28-2026_437763.md) | Commune BOURROUS | REHAMNA |
+| 30/12/2026 12:00 | 27/2026 | [: Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_27-2026_437637.md) | Commune BOURROUS | REHAMNA |
+| 30/12/2026 12:00 | 58/2026 | [Travaux d'Aménagement de carrelage, Peinture de trottoirs et réfection des regards à la cité universitaire de Tanger](2026-12-30_58-2026_437572.md) | CITE UNIVERSITAIRE DE TANGER | TANGER-ASSILAH |
+| 30/12/2026 12:00 | 032/2026 | [Travaux de réhabilitation, de maintenance et de mise à niveau du réseau de fibre optique et du système de vidéosurveilla](2026-12-30_032-2026_437568.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
 | 29/12/2026 16:00 | 28/2026/DRANEF-SM/SAF | [Travaux d’aménagement des logements administratifs relevant de la Direction Régionale de l’Agence Nationale des Eaux et ](2026-12-29_28-2026-DRANEF-SM-SAF_437410.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 29/12/2026 14:30 | BC81/2026/81300 | [Changement et à la pose de prises murales d’oxygène médical au niveau de la Polyclinique CNSS Ziraoui](2026-12-29_BC81-2026-81300_436966.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 29/12/2026 14:00 | 112/FSR/2026 | [Aménagement des espaces extérieurs à l'ANNEXE 2 de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_112-FSR-2026_437487.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -119,7 +128,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 19/12/2026 16:15 | 33/2026 | [TRAVAUX DE CONSTRUCTION DE DEUX SALLES DE PRESCOLAIRE A LA COMMUNE TERRITORIALE LAMHADI AU NIVEAU DE DOUAR OULED M’HAMME](2026-12-19_33-2026_432815.md) | C.T. LAMHADI | TAROUDANNT |
 | 19/12/2026 15:00 | 32/2026 | [Construction d’un Terrain à proximité au Douar EL FAIDA.](2026-12-19_32-2026_432384.md) | C.T. LAMHADI | TAROUDANNT |
 | 19/12/2026 15:00 | 15/2026 | [Entretien courant des cimetières](2026-12-19_15-2026_432435.md) | Commune OUARGUI | EL KELAA DES SRAGHNA |
-| 19/12/2026 12:00 | 50/2026 | [Travaux d’aménagement et d’entretien des voies et alles des terrains de sport de la cité universitaire de Beni Mellal. *](2026-12-19_50-2026_401870.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 19/12/2026 12:00 | 34/cud/2026 | [Travaux de mise a niveau des regards au sein des bâtiments de la cite universitaire dhar lmahrez fes](2026-12-19_34-cud-2026_431762.md) | CITE UNIVERSITAIRE DHAR LMAHRAZ FES | FES |
-| 19/12/2026 12:00 | 72/2026 | [travaux d’aménagement des allée extérieure en béton ,des pavés autobloquants y/c plateforme en béton armé destinée pour ](2026-12-19_72-2026_429191.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 19/12/2026 12:00 | 88/2026 | [Travaux d’entretien du puit situé à l’annexe de la Cité Universitaire Marrakech.](2026-12-19_88-2026_432427.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |

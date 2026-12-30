@@ -2,28 +2,32 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
-| 30/12/2026 12:00 | 11/12/FNC/2026 | [Achat de drapeaux et des banderoles pour la FCHAM](2026-12-30_11-12-FNC-2026_437505.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 30/12/2026 12:00 | 185/ESTS/2026 | [ACHAT DE DRAPEAUX](2026-12-30_185-ESTS-2026_437621.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 30/12/2026 13:15 | consultation65/2026 | [Achat des drapeaux et d'une banderole étoile pour la Présidence de l'Université Moulay Ismail Meknès.](2026-12-30_consultation65-2026_437746.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
-| 30/12/2026 14:00 | 52/2026 | [Achat des drapeaux pour réception et cérémonies officielles.](2026-12-30_52-2026_437767.md) | CITE UNIVERSITAIRE SAFI | SAFI |
-| 30/12/2026 14:00 | 16/2026 | [Achat de matériel de fêtes et de pavoisement](2026-12-30_16-2026_437732.md) | Arrondissement de AL-FIDA | CASABLANCA |
-| 30/12/2026 14:00 | 16/FON/DRCATTH/2026 | [Achat de portraits officiels pour le compte de la Direction Régionale du Conseil Agricole de Tanger- Tétouan- Al Hoceima](2026-12-30_16-FON-DRCATTH-2026_437687.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 30/12/2026 15:30 | 68/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_68-2026_437789.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 30/12/2026 15:30 | 74/2026 | [Achat de badges pour le personnel des établissements sanitaires relevant de la délégation provinciale de la santé et de ](2026-12-30_74-2026_437647.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 30/12/2026 16:29 | 95/2026 | [ACHAT DE DRAPEAUX](2026-12-30_95-2026_438018.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 12:00 | 18/12/FNC/2026 | [Achat de Portrait de SA MAJESTE et des Drapeaux au profit de l’ENSIASD Taroudant](2026-12-31_18-12-FNC-2026_438322.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 31/12/2026 13:00 | 126/FSR/2026 | [Distribution des prix pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_126-FSR-2026_438343.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 14:45 | 127/FSR/2026 | [Distribution des Trophées pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_127-FSR-2026_438478.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 14:45 | 501/ENA/2026 | [Achat de Drapeaux nationaux et portraits officiels pour l'ENA de Meknès](2026-12-31_501-ENA-2026_435705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 21:30 | 101/2026/LOARC | [ACHAT DE PORTRAITS DE SA MAJESTÉ LE ROI MOHAMED VI, DE DRAPEAUX ET DE PLAQUES DE SIGNALISATION EN PVC](2026-12-31_101-2026-LOARC_438732.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 
-## Clôturés (130)
+## Clôturés (137)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 14:00 | 52/2026 | [Achat des drapeaux pour réception et cérémonies officielles.](2026-12-30_52-2026_437767.md) | CITE UNIVERSITAIRE SAFI | SAFI |
+| 30/12/2026 14:00 | 16/2026 | [Achat de matériel de fêtes et de pavoisement](2026-12-30_16-2026_437732.md) | Arrondissement de AL-FIDA | CASABLANCA |
+| 30/12/2026 14:00 | 16/FON/DRCATTH/2026 | [Achat de portraits officiels pour le compte de la Direction Régionale du Conseil Agricole de Tanger- Tétouan- Al Hoceima](2026-12-30_16-FON-DRCATTH-2026_437687.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
+| 30/12/2026 13:15 | consultation65/2026 | [Achat des drapeaux et d'une banderole étoile pour la Présidence de l'Université Moulay Ismail Meknès.](2026-12-30_consultation65-2026_437746.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 30/12/2026 12:00 | BC41DPE/2026 | ❌ [Achat des drapeaux nationaux destine aux différentes formations sanitaires relevant du delegation de la sante et de la p](2026-12-30_BC41DPE-2026_417770.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA | ERRACHIDIA |
+| 30/12/2026 12:00 | 11/12/FNC/2026 | [Achat de drapeaux et des banderoles pour la FCHAM](2026-12-30_11-12-FNC-2026_437505.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 30/12/2026 12:00 | 185/ESTS/2026 | [ACHAT DE DRAPEAUX](2026-12-30_185-ESTS-2026_437621.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 12:00 | 107/FSR/2026 | [Distribution des prix pour la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_107-FSR-2026_437409.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 11:00 | FD01/2026 | [Achat de la fourniture divers 2026](2026-12-29_FD01-2026_437096.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 29/12/2026 10:00 | 30/2026 | [ACHAT D’OBJET D’ART OU CADEAU REMIS EN PRIX.](2026-12-29_30-2026_436781.md) | Commune urbaine de OULAD TAIMA | TAROUDANNT |
@@ -117,10 +121,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 28/2026 | [Achat petit matériel fongible de décoration et de pavoisement](2026-12-14_28-2026_428603.md) | Commune rurale de AL MAJJATIA OULED TALEB | MEDIOUNA |
 | 14/12/2026 12:00 | 14/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-14_14-12-FOC-26_429228.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 14/12/2026 10:00 | 39/2026 | [Achat des mats des drapeau](2026-12-14_39-2026_427775.md) | Commune rurale de ALNIF | TINGHIR |
-| 14/12/2026 10:00 | 31/E/2026 | [Achat de drapeaux officiels et banderoles de pavoisement du Royaume du Maroc pour le compte de la Direction Provinciale ](2026-12-14_31-E-2026_427014.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK | CASABLANCA |
-| 14/12/2026 10:00 | 48/2026 | [Achat de trophées au profit de la Chambre de Commerce d’Industrie et des Services Souss Massa](2026-12-14_48-2026_426948.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 14/12/2026 10:00 | 14/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET DE PAVOISEMENT](2026-12-14_14-2026_426035.md) | Commune rurale de O. Si. ALI BEN YOUSSEF | EL JADIDA |
-| 14/12/2026 10:00 | 28/2026 | [Achat de drapeaux officiels et de banderoles](2026-12-14_28-2026_425634.md) | Commune rurale de AIN LEHJER | TAOURIRT |
-| 14/12/2026 10:00 | 19/2026/CCISDT | [Achats des Drapeaux et Portraits](2026-12-14_19-2026-CCISDT_425546.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE DRAA - TAFILALTE | OUARZAZATE |
-| 14/12/2026 10:00 | 19/2026 | [ACHAT DE PETIT MATERIEL DE PAVOISEMENT AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_19-2026_427547.md) | Commune rurale de AIT OUAFQA | TIZNIT |
-| 14/12/2026 10:00 | 59/2026 | [Achat Portrait Officiel de Sa Majesté le Roi Que Dieu le Glorifie POUR LE COMPTE DE LA DPEE DE MEKNES](2026-12-14_59-2026_426924.md) | LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES | MEKNES |

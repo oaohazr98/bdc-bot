@@ -6,21 +6,24 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 12:00 | 25/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech.](2026-12-30_25-FLSHM-2026_437619.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 30/12/2026 12:00 | 24/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_24-FLSHM-2026_437616.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 30/12/2026 12:00 | 25/HB/2026/FSTBM | [Achat de Matériel de Laboratoire, pour le Laboratoire de recherche LGB de la Faculté des Sciences et Techniques Béni Mel](2026-12-30_25-HB-2026-FSTBM_437555.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 14:30 | 33/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-30_33-12-fnc-2026_437781.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 15:00 | 248/2026 | [Acquisition d'un ensemble complet d'analyse électrochimique](2026-12-30_248-2026_437567.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 17:00 | 93/2026/TDL | [Achat de matériel scientifique.](2026-12-30_93-2026-TDL_437966.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 17:20 | 12/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT](2026-12-30_12-12-FNC-2026_438075.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 30/12/2026 20:20 | 20/12/FNC/2026 | [Achat de matériel de TP , Dépatement chimie](2026-12-30_20-12-FNC-2026_438143.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 30/12/2026 22:30 | 204FCT-FSAC/2026 | [Achat de matériel scientifique pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatiq](2026-12-30_204FCT-FSAC-2026_438178.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 14:35 | 16/12/INV/2026 | [Achat de matériel scientifique](2026-12-31_16-12-INV-2026_438484.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 22:00 | 84/FSTBM/2026 | [Fourniture et installation de maquette expérimentale photovoltaïque pour laboratoire DATA4EARTH de la Faculté des Scienc](2026-12-31_84-FSTBM-2026_438707.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 22:15 | 210/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-31_210-ESTS-2026_438739.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:20 | 88/FSTBM/2026 | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-31_88-FSTBM-2026_438744.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (124)
+## Clôturés (127)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 12:00 | 25/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech.](2026-12-30_25-FLSHM-2026_437619.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 12:00 | 24/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_24-FLSHM-2026_437616.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 12:00 | 25/HB/2026/FSTBM | [Achat de Matériel de Laboratoire, pour le Laboratoire de recherche LGB de la Faculté des Sciences et Techniques Béni Mel](2026-12-30_25-HB-2026-FSTBM_437555.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 29/12/2026 19:15 | 178/ESTS/2026 | [ACHAT DE MATERIEL DE DIAGNOSTIC DE RECHERCHE DE DETECTION DE SIGNALISATION DE DEFAUT DE MATERIEL DE MESURE](2026-12-29_178-ESTS-2026_437516.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 14:00 | 88/FMPM/2026 | [Achat de matériel scientifique au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-29_88-FMPM-2026_436676.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 29/12/2026 12:00 | 99/FSR/2026 | [Achat de matériel scientifique dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn](2026-12-29_99-FSR-2026_437038.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -118,6 +121,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:10 | 09/12/FNC/2026 | [Achat de matériel scientifique département chimie](2026-12-17_09-12-FNC-2026_431090.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 17/12/2026 12:00 | 61/FNC/ESTSB/26 | [Achat de matériel scientifique au profit de l’École Supérieure de Technologie de Sidi Bennour.](2026-12-17_61-FNC-ESTSB-26_430625.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 17/12/2026 12:00 | BC-245-ISSS-2026 | [Achat de matériel scientifique et technique dans le cadre du projet APRT 2026 « OSDS », au profit de l’Institut Supérieu](2026-12-17_BC-245-ISSS-2026_430313.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
-| 17/12/2026 12:00 | FSBM_BC_127/26 | [Achat de matériel scientifique de mesure pour le département de chimie](2026-12-17_FSBM_BC_127-26_430855.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 17/12/2026 09:00 | 474/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès ( projet CPROMA)](2026-12-17_474-ENA-2026_430377.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 17/12/2026 08:00 | 46/2026/INRH/CRC | [Achat de matériels pour le laboratoire de Biotoxines marines du CR Casablanca.](2026-12-17_46-2026-INRH-CRC_430479.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
