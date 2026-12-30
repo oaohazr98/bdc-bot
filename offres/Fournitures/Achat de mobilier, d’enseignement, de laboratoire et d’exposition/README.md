@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 29/12/2026 23:00 | 72/FSTBM/2026 | [Achat des tableaux magnétiques pour salles d'enseignement de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_72-FSTBM-2026_437535.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 14:00 | 40/DTZ/INV/2026 | [Achat de mobilier de bureau destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_40-DTZ-INV-2026_437651.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 30/12/2026 14:00 | 46/DTZ/INV/2026 | [Achat de mobilier de bureau destiné à la Scolarisation de rattrapage et amélioration de l'efficacité de l'éducation non ](2026-12-30_46-DTZ-INV-2026_437793.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 30/12/2026 14:00 | 41/DTZ/INV/2026 | [Achat de mobilier d'enseignement destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_41-DTZ-INV-2026_437722.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
@@ -15,12 +14,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:40 | 56/2026 | [Poste marguerite avec séparation et support unité centrale et Bureau professeur](2026-12-30_56-2026_438028.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 31/12/2026 10:00 | 21/2026 | [Aquisition de pupitres au profit des établissements scolaires relevant de la direction provinciale de l’AREFTTH a Tétoua](2026-12-31_21-2026_438067.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
 | 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
+| 31/12/2026 16:15 | 52/2026 | ❌ [Achat de matériel d’enseignement au profit de l’École Supérieure de Technologie (EST) de Khénifra .](2026-12-31_52-2026_438567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 31/12/2026 16:30 | 44/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-31_44-2026_438596.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
 | 31/12/2026 19:25 | 84/2026 | [Achat de Mobilier d’Enseignement](2026-12-31_84-2026_438704.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
+| 31/12/2026 21:55 | 211/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT](2026-12-31_211-ESTS-2026_438737.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 22:00 | 29/2026/FDAS | [Achat de matériels d’enseignement pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanc](2026-12-31_29-2026-FDAS_438731.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
+| 31/12/2026 23:30 | 512/ENA/2026 | [Acquisition de mobilier pédagogique au profit de l’École Nationale d’Agriculture de Meknès.](2026-12-31_512-ENA-2026_438752.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 
-## Clôturés (60)
+## Clôturés (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 29/12/2026 23:00 | 72/FSTBM/2026 | [Achat des tableaux magnétiques pour salles d'enseignement de la Faculté des Sciences et Techniques Béni Mellal](2026-12-29_72-FSTBM-2026_437535.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 29/12/2026 18:45 | 177/ESTS/2026 | [ACHAT DE MOBILER D'ENSEIGNEMENT ET DE LABORATOIRES](2026-12-29_177-ESTS-2026_437510.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 14:00 | FSJESM/BF37/2026 | [Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement à temps aménagé de ](2026-12-29_FSJESM-BF37-2026_437472.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |
 | 29/12/2026 14:00 | FSJESM/BF38/2026 | [Achat de mobilier d’enseignement (tables individuelles et chaises) destiné aux salles d’enseignement de la Faculté des S](2026-12-29_FSJESM-BF38-2026_437473.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES - MOHAMMEDIA | MOHAMMADIA |

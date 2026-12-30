@@ -2,13 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:00 | 45/2026 | [Frais d’animation artistique et culturelle à l’occasion de la fête nationale d’amazigh (14 janvier 2027) pour le compte ](2026-12-30_45-2026_437570.md) | COMMUNE MAJJATE | MEKNES |
 | 30/12/2026 12:30 | 07RFM/2026 | [Organisation de manifestations scientifiques sur le thème la promotion des mesures de l'emploi dans la région de Fès-Mek](2026-12-30_07RFM-2026_437607.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION FES MEKNES | FES |
 | 31/12/2026 09:00 | 181/2026/FSO | [Frais de restauration pour la Faculté des Sciences d’Oujda](2026-12-31_181-2026-FSO_438011.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
+| 31/12/2026 15:15 | 29/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-31_29-2026_438522.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
+| 31/12/2026 23:40 | 513/ENA/2026 | [Organisation d’un séminaire de formation et de team building au profit de 70 membres du personnel de l’ENA de Meknès à I](2026-12-31_513-ENA-2026_438753.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | IFRANE |
 
 ## Clôturés (72)
 

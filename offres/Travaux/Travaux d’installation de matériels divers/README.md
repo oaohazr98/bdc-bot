@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-| 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 30/12/2026 12:00 | 13/2026/INV/BM | [ACHAT ET INSTALLATION DU MATERIAL DE CLIMATISATION AU PROFIT DE LA DIRECTION PROVINCIAL DE BENI MELLAL](2026-12-30_13-2026-INV-BM_437526.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENI MELLAL | BENI MELLAL |
 | 30/12/2026 12:00 | 03/2026/CRMEFTTH | [« ACHAT ET INSTALLATION DU MATERILE DE CLIMATISATION AU PROFIT DU SIEGE DU CRMEFTTH A TANGER ET SON ANTENNE PROVINCIALE ](2026-12-30_03-2026-CRMEFTTH_437638.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH, TETOUAN |
@@ -19,16 +17,25 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:50 | 48/2026 | [TRAVAUX D'INSTALLATION DE POTEAUX ET CABLAGE BOULEVARD MOHAMED V-COMMUNE DE SETTAT-](2026-12-30_48-2026_438039.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
+| 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 98/2026/PSSAGADIR | [Travaux Mise à niveau des mesures de sécurités des installations techniques au nivea des locaux technique de la Polyclin](2026-12-31_98-2026-PSSAGADIR_438538.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:05 | 66/2026/CRRAE | [Travaux d’agencement et d’installation d’équipement technique pour le centre régional de la recherche agronomique Errach](2026-12-31_66-2026-CRRAE_438590.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 16:55 | 116/2026 | [La mise en sécurité des fluides médicaux par le Changement des installations fluides au profit de la polyclinique CNSS K](2026-12-31_116-2026_438644.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 31/12/2026 16:55 | 134/2026/81000 | [Acquisition et installation des portes en inox au profit de la Polyclinique CNSS Hay Hassani.](2026-12-31_134-2026-81000_438636.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 17:30 | 134/2026/PSSINARA | [la mise en sécurité du générateur d’oxygène et fluides médicaux pour la polyclinique CNSS Inara,](2026-12-31_134-2026-PSSINARA_438664.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
+| 31/12/2026 19:00 | 18/2026/TDL/CHB | [Travaux d'installation d'un séchoir solaire statique ventilé pour le séchage du paprika, équipé de tables mobiles et d'u](2026-12-31_18-2026-TDL-CHB_438595.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 31/12/2026 20:00 | 2026/DP/34 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y com](2026-12-31_2026-DP-34_438712.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 31/12/2026 20:30 | 2026/DP/35 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-31_2026-DP-35_438722.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (206)
+## Clôturés (208)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 09:00 | 113/2026 | ❌ [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_113-2026_436431.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 09:00 | 121/2026 | [Installations des sources d’oxygène du nouveau local de réanimation](2026-12-30_121-2026_436572.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 29/12/2026 17:00 | 2026/DP/26 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV), extérieure (y compris le Mur de Clôtu](2026-12-29_2026-DP-26_435974.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 29/12/2026 16:00 | 2026/DP/27 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-29_2026-DP-27_435975.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 29/12/2026 15:00 | 030/2026 | [Achat et installation de Climatiseur](2026-12-29_030-2026_437488.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -127,5 +134,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 14:45 | 08/2026/DPA/48/SAHA | [Réalisation des travaux d’équipement de l’unité de transformation et de séchage du safran et des plantes aromatiques et ](2026-12-18_08-2026-DPA-48-SAHA_430541.md) | DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE | BOULEMANE |
 | 18/12/2026 14:00 | 30/2026 | [ACHAT ET POSE DES CAMERAS DE SERVEILLANCE .](2026-12-18_30-2026_431902.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES DRAA TAFILALET DE DISTRIBUTION | ERRACHIDIA |
 | 18/12/2026 14:00 | 17ERMO/2026 | [Entretien et réparation de matériel et outillage de la formation(Entretien et réparation des équipements frigorifiques) ](2026-12-18_17ERMO-2026_431860.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE EN TOURISME MARRAKECH | MARRAKECH |
-| 18/12/2026 13:00 | 91/2026 | [L’acquisition et l’installation d’une nouvelle centrale d’oxygène 2*6 à la polyclinique CNSS Oujda](2026-12-18_91-2026_431457.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 18/12/2026 12:15 | HER/27/2026 | [INSTALLATION DES FLUIDES MEDICAUX](2026-12-18_HER-27-2026_431695.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |

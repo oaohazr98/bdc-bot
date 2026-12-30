@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -27,10 +27,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:05 | 46/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-30_46-BC-2026_438058.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 30/12/2026 17:30 | 11/2026/CRIDOE | [achat de supports imprimés et d'articles promotionnels au profit du Centre Régional d'Investissement de Dakhla Oued Edda](2026-12-30_11-2026-CRIDOE_437961.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 30/12/2026 18:25 | BCN55DR-FES/2026 | [Prestations D’impression des Diplômes des Centres relevant de la Direction Régionale de l’Entraide Nationale de la Régio](2026-12-30_BCN55DR-FES-2026_438090.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
+| 31/12/2026 15:15 | 251/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-31_251-2026_438526.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 16:00 | 24/2026 | [Fourniture et impression des Notebooks au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_24-2026_438588.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
+| 31/12/2026 16:00 | 020/2026 | [Fourniture et impression des notebook format 17 × 24 cm, livré avec un stylo assorti à la couleur du notebook au profit ](2026-12-31_020-2026_438561.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
+| 31/12/2026 16:00 | 14/26 | [Impression de documents pour répondre aux besoins de la Fédération des Chambres Marocaines de Commerce, d’Industrie et d](2026-12-31_14-26_438540.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
+| 31/12/2026 16:05 | 179/2026 | [Prestations d'impression](2026-12-31_179-2026_438586.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:20 | R1BCDGST17/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-31_R1BCDGST17-2026_438605.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 31/12/2026 18:30 | 82/26 | [FRAIS D'IMPRESSION](2026-12-31_82-26_438683.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 21:00 | 2026/DP/15 | [PRESTATIONS D’IMPRESSION](2026-12-31_2026-DP-15_438725.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 
 ## Clôturés (367)
 

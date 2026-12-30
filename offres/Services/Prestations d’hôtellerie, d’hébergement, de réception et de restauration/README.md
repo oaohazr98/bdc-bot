@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:50 | 18/CPMAC/2026 | [Prestation de réception et de restauration au profit des membres, du personnel et des invités pour le compte de la Chamb](2026-12-30_18-CPMAC-2026_438043.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 17:42 | 116/2026/ESTg/GSTTTA | [Frais de restauration et de réception au profit du district sanitaire de Tanger](2026-12-30_116-2026-ESTg-GSTTTA_438088.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 31/12/2026 10:30 | 87/2026/INRH/SIEGE/CASABLANCA | [Prestation d’hébergement en demi-pension (DP) au sein d’un hôtel 4 Etoiles . Du 26/01/2027 au 31/01/2027](2026-12-31_87-2026-INRH-SIEGE-CASABLANCA_437899.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
+| 31/12/2026 15:40 | 178/2026 | [Prestation de pause-café améliorée pour le 21 janvier 2027](2026-12-31_178-2026_438557.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:30 | 19/12/FNC/2026 | [Couverture des besoins en réception de la Faculté Chariaa Ait Melloul](2026-12-31_19-12-FNC-2026_438625.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 17:00 | 59/2026 | [Réception à l’occasion de l’Organisation d’un séminaire sous le thème sous le thème « صعوبة المقاولة » au profit de la C](2026-12-31_59-2026_438626.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 17:35 | BC66-2026 | [frais de restauration au profit du personnel de l'établissement](2026-12-31_BC66-2026_438672.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |

@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 10:00 | 119/2026 | [La maintenance préventive et corrective du système de vidéosurveillance de la polyclinique CNSS EL JADIDA](2026-12-30_119-2026_436569.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-
-## Clôturés (26)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 16:00 | 74/2026/AUTTT | [Maintenance et réparation du matériels informatique de logiciels et de progiciels de l’Agence Urbaine de Taroudannt-Tizn](2026-12-28_74-2026-AUTTT_437357.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
 | 28/12/2026 13:00 | 42/2026 | [Entretien des logiciels et pro logiciels de la régie des recettes de la commune de Meknès](2026-12-28_42-2026_435876.md) | Commune urbaine de MEKNES | MEKNES |
 | 28/12/2026 09:30 | 35/2026 | [Service de maintenance et d'assistance des progiciels GENERAFI, Sage Comptabilité 100 C (3 postes) et Sage Paie 100 Sala](2026-12-28_35-2026_435999.md) | AGENCE URBAINE DE TAZA | TAZA |

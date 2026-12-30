@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -25,8 +25,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 10:00 | 22/2026 | [acquisition de matelas au profit des internats relevant de la direction provinciale de l’AREFTTH a Tétouan au titre de l](2026-12-31_22-2026_438079.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
 | 31/12/2026 10:00 | 60/2026 | [Achat d’articles de sport](2026-12-31_60-2026_438044.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
 | 31/12/2026 11:00 | 154/2026/81800 | [Fourniture et installation d'une hotte professionnelle d'extraction en inox pour la cuisine de la polyclinique CNSS Marr](2026-12-31_154-2026-81800_437775.md) | POLYCLINIQUE CNSS – MARRAKECH | MARRAKECH |
+| 31/12/2026 16:00 | 18/12/FNC/2026 | [Achat de matériel et articles de cuisine](2026-12-31_18-12-FNC-2026_438583.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 16:15 | 180/2026 | [Acquisition d'articles de sport](2026-12-31_180-2026_438598.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:20 | 181/2026 | [Acquisition d'une table de ping-pong](2026-12-31_181-2026_438612.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 
 ## Clôturés (272)

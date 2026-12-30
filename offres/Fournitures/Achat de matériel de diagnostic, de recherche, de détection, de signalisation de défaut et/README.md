@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:00 | 248/2026 | [Acquisition d'un ensemble complet d'analyse électrochimique](2026-12-30_248-2026_437567.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 17:00 | 93/2026/TDL | [Achat de matériel scientifique.](2026-12-30_93-2026-TDL_437966.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 17:20 | 12/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT](2026-12-30_12-12-FNC-2026_438075.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 31/12/2026 22:00 | 84/FSTBM/2026 | [Fourniture et installation de maquette expérimentale photovoltaïque pour laboratoire DATA4EARTH de la Faculté des Scienc](2026-12-31_84-FSTBM-2026_438707.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 31/12/2026 22:15 | 210/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-31_210-ESTS-2026_438739.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 22:20 | 88/FSTBM/2026 | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-31_88-FSTBM-2026_438744.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
 ## Clôturés (124)
 

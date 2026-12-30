@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
-| 30/12/2026 10:00 | 01/nettoyage/2027 | [PRESTATIONS DE NETTOYAGE DES BATIMENTS ADMINISTARTIFS RELEVANT DE LA DIRECTION PROVINCIALE DE L'EDUCATION NATIONALE, DU ](2026-12-30_01-nettoyage-2027_437525.md) | DIRECTEUR PROVINCIAL DU MEN A TARFAYA | TARFAYA |
-| 30/12/2026 10:00 | 34/ADS-CRG/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-30_34-ADS-CRG-2026_437503.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION GUELMIM OUED NOUNE | MAROC, GUELMIM |
 | 30/12/2026 10:30 | 35/ADS-CRG/2026 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2026-12-30_35-ADS-CRG-2026_437504.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION GUELMIM OUED NOUNE | MAROC, GUELMIM |
 | 30/12/2026 12:00 | GARDCMC/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes de la Cité des Métiers et des Compéten](2026-12-30_GARDCMC-2027_436562.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA |
 | 30/12/2026 12:00 | 103/12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté des Sciences Agadir Du 02/01/2027 Au 30/06/2027](2026-12-30_103-12-FNC-2026_437618.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -24,19 +21,32 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:00 | 27/2026 | [Nettoyage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l’Aménagement du Te](2026-12-30_27-2026_437803.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
 | 30/12/2026 15:00 | 26/2026 | [Surveillance et Gardiennage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l](2026-12-30_26-2026_437791.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
 | 30/12/2026 15:15 | 91/ONSSA/DRFM/2026 | [Prestations de jardinage, de fourniture de végétaux et d’entretien des espaces verts de la Direction Régionale de l’ONSS](2026-12-30_91-ONSSA-DRFM-2026_437856.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU |
+| 31/12/2026 15:30 | 12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté Sciences Humaines et Sociales de Taroudant du 01/](2026-12-31_12-FNC-2026_438517.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
+| 31/12/2026 16:00 | 13/FNC/2026 | [Prestations de gardiennage et de surveillance des locaux de la Faculté des Sciences Humaines et Sociales de Taroudant du](2026-12-31_13-FNC-2026_438579.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
+| 31/12/2026 16:00 | 02/2027 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_02-2027_438551.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 01/2027 | ❌ [Gardiennage, sécurité, accueil et surveillance de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_01-2027_438524.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 16:25 | 07/FNC/FEGA/2026 | [prestation de jardinage, entretien des espaces verts de 12 mois (du 01/01/2027 au 31/12/2027) au profit de la Faculté d’](2026-12-31_07-FNC-FEGA-2026_438619.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 08/FNC/FEGA/2026 | [Prestation de nettoyage et d’entretien des locaux durant la période de 12 mois (du 01/01/2027 au 31/12/2027) au profit d](2026-12-31_08-FNC-FEGA-2026_438627.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 3/CASM/2027 | [Jardinage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_3-CASM-2027_438621.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 2/CASM/2027 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_2-CASM-2027_438608.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 01/CASM/2027 | [Gardiennage, sécurité, accueil et surveillance de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027](2026-12-31_01-CASM-2027_438599.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 16:30 | 47/ESTE/2026 | [Prestation de nettoyage et d'entretien des locaux de l’Ecole Supérieure de Technologie d’Essaouira.](2026-12-31_47-ESTE-2026_438562.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 31/12/2026 17:00 | 04/CASM/2027 | [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_04-CASM-2027_438648.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 17:00 | 04/CASM/2026 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027](2026-12-31_04-CASM-2026_438635.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 02/12/FNC/2026 | [Nettoyage et entretien de propreté de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12 mois (du 1 janvie](2026-12-31_02-12-FNC-2026_438589.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 01/12/FNC/2026 | [prestation de jardinage, entretien des espaces verts de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12](2026-12-31_01-12-FNC-2026_438585.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 19:00 | 21/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-31_21-2026_438697.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
+| 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 
-## Clôturés (168)
+## Clôturés (171)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 10:00 | GARDDRDT/2027 | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-30_GARDDRDT-2027_436567.md) | OFPPT - DIRECTION REGIONALE DRAA TAFILALET | ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA |
+| 30/12/2026 10:00 | 01/nettoyage/2027 | [PRESTATIONS DE NETTOYAGE DES BATIMENTS ADMINISTARTIFS RELEVANT DE LA DIRECTION PROVINCIALE DE L'EDUCATION NATIONALE, DU ](2026-12-30_01-nettoyage-2027_437525.md) | DIRECTEUR PROVINCIAL DU MEN A TARFAYA | TARFAYA |
+| 30/12/2026 10:00 | 34/ADS-CRG/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-30_34-ADS-CRG-2026_437503.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION GUELMIM OUED NOUNE | MAROC, GUELMIM |
 | 29/12/2026 16:00 | 47/2026/OFPPT/DRBK | [Le gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise](2026-12-29_47-2026-OFPPT-DRBK_436516.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA |
 | 29/12/2026 15:30 | 34/FEGKS/2026 | [Prestation de gardiennage et surveillance des locaux de la Faculté d’Economie et Gestion D’EL KELAA DES SRAGHNA allant d](2026-12-29_34-FEGKS-2026_437496.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 29/12/2026 13:00 | 17-12-2026-FNC | [Prestations de nettoyage des bâtiments administratifs et pédagogiques de la FSJP Ait Melloul du 02/01/2027 AU 30/06/2027](2026-12-29_17-12-2026-FNC_437469.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AIT MELLOUL | INEZGANE-AIT MELLOUL |
@@ -134,6 +144,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 21/12/2026 16:00 | 22/2026/CAGOR | [Prestation de gardiennage et de surveillance des locaux administratifs, techniques et dépendances de la Chambre d’Agricu](2026-12-21_22-2026-CAGOR_433415.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, BERKANE, FIGUIG |
 | 21/12/2026 09:00 | 5/12/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027 Au 31/12/2027.](2026-12-21_5-12-FNC-2026_432928.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 21/12/2026 09:00 | 13/12/2026 | [Prestations de maintenance de propreté pour les locaux administratifs et pédagogiques de l’EST Guelmim](2026-12-21_13-12-2026_433476.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 21/12/2026 09:00 | 18/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-21_18-2026_433251.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
-| 21/12/2026 09:00 | 12/12/FNC/2026 | [Tavaux d’entretien pour le paysagisme d’intérieur de l’EST Guelmim](2026-12-21_12-12-FNC-2026_432929.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - GUELMIM | GUELMIM |
-| 21/12/2026 09:00 | 4/12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté d'Economie et de Gestion de Guelmim Du 02/01/2027](2026-12-21_4-12-FNC-2026_432927.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |

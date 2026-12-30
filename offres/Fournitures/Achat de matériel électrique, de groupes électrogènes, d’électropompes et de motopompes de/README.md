@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:30 | 03/DAR/2026 | [Achat de matériel pour l’élevage de poulets fermiers](2026-12-30_03-DAR-2026_437642.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 31/12/2026 09:00 | 68/2026 | [Fourniture, Installation et Mise en Service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine d’El Jadida-Sidi ](2026-12-31_68-2026_438110.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 31/12/2026 09:00 | 67/2026 | [Fourniture, Installation et Mise en Service des Projecteurs Solaires LED au Siège de l’Agence Urbaine d’El Jadida-Sidi B](2026-12-31_67-2026_438104.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 31/12/2026 16:00 | 06/CEA-INFRASTRUCTURE/2026 | [la fourniture, l'installation, le paramétrage et la mise en service de quatre(04) caméras de vidéosurveillance extérieur](2026-12-31_06-CEA-INFRASTRUCTURE-2026_438577.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 
 ## Clôturés (75)
 

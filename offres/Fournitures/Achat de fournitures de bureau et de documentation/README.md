@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (48)
+## ⏳ En cours (52)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 09:00 | 25/BC-E/2026 | [Achat des ramettes A4 et des toners au profit de la Direction provinciale Nouaceur au titre de l’année 2026.](2026-12-30_25-BC-E-2026_437143.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE NOUASSER | NOUACEUR |
-| 30/12/2026 10:00 | 70/2026 | [Achat de fournitures de bureau pour l’ENCG Casablanca.](2026-12-30_70-2026_437456.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
 | 30/12/2026 12:00 | 08/2026/4C | [Fourniture de six (06) cachets et tampons officiels – Présidence 4C Maroc](2026-12-30_08-2026-4C_437635.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 30/12/2026 12:00 | 04/2026 | [Achat de matière, fourniture d’enseignement Et pièces de rechange.](2026-12-30_04-2026_437633.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 12:00 | 32/12/fnc/2026 | [Fourniture de bureau](2026-12-30_32-12-fnc-2026_437609.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
@@ -46,19 +44,27 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 10:00 | 48/2026/CBD | [Achat de fournitures de bureau et de documentation](2026-12-31_48-2026-CBD_437579.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
 | 31/12/2026 10:00 | 122/2026 | [Achat des ouvrages pour la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaires (régi](2026-12-31_122-2026_438073.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
+| 31/12/2026 15:00 | 18/2026 | [Achat de fournitures de bureau pour le compte du Programme de Valorisation Durable des Ksour et Kasbah du Maroc](2026-12-31_18-2026_438513.md) | DIRECTEUR NATIONAL DU PROGRAMME DE VALORISATION DURABLE DES KSOUR ET KASBAH | RABAT |
+| 31/12/2026 15:15 | 19/2026 | [Achat de fournitures pour matériels informatiques pour le compte du Programme de Valorisation Durable des Ksour et Kasba](2026-12-31_19-2026_438527.md) | DIRECTEUR NATIONAL DU PROGRAMME DE VALORISATION DURABLE DES KSOUR ET KASBAH | RABAT |
+| 31/12/2026 15:35 | BC88/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-31_BC88-2026-81300_438547.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 31/12/2026 16:00 | 56/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL NADOR](2026-12-31_56-2026_438516.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 31/12/2026 16:10 | 20/2026 | [Achat de fournitures de bureau](2026-12-31_20-2026_438600.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 31/12/2026 16:10 | 02/FNC/FEGA/2026 | [Achat d'encre pour duplicopieurs Riso au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_02-FNC-FEGA-2026_438597.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:15 | 03/FNC/FEGA/2026 | [Achat de fournitures de bureau au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_03-FNC-FEGA-2026_438611.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:30 | 138/2026 | [Achat des onduleurs pour la polyclinique CNSS Tanger](2026-12-31_138-2026_438581.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 31/12/2026 17:00 | 28/2026/ABHSM | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DE L'ABHSM.](2026-12-31_28-2026-ABHSM_438637.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 17:00 | 66/2026/81700 | [Achat des fournitures de bureau pour la polyclinique CNSS SETTAT](2026-12-31_66-2026-81700_438603.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 17:00 | 68/2026/81700 | [achat fournitures informatique pour la polyclinique CNSS SETTAT.](2026-12-31_68-2026-81700_438601.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 31/12/2026 17:00 | 04/12/FNC/2026 | [Achat de fourniture de bureaux.](2026-12-31_04-12-FNC-2026_438572.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 17:30 | 28/2026 | [Acquisition de fournitures de bureau au profit du Centre Régional des Métiers de l'Education et de la Formation de la Ré](2026-12-31_28-2026_438666.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 31/12/2026 17:30 | BC32/2026/ABHM | [Achat de fourniture de bureau](2026-12-31_BC32-2026-ABHM_438662.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 
-## Clôturés (705)
+## Clôturés (707)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 10:00 | 70/2026 | [Achat de fournitures de bureau pour l’ENCG Casablanca.](2026-12-30_70-2026_437456.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | CASABLANCA |
+| 30/12/2026 09:00 | 25/BC-E/2026 | [Achat des ramettes A4 et des toners au profit de la Direction provinciale Nouaceur au titre de l’année 2026.](2026-12-30_25-BC-E-2026_437143.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE NOUASSER | NOUACEUR |
 | 29/12/2026 15:30 | 43/BC/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-29_43-BC-2026_437494.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
 | 29/12/2026 12:00 | 27/2026/FDAS | [Achat de fournitures de bureau pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-29_27-2026-FDAS_436853.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 29/12/2026 12:00 | 101/FB/2026 | [Achat de fournitures de bureau](2026-12-29_101-FB-2026_436673.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
@@ -157,5 +163,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 17:00 | 40/AURS/2026 | [Achat de fournitures de bureau](2026-12-25_40-AURS-2026_435810.md) | AGENCE URBAINE DE RABAT-SALE | RABAT |
 | 25/12/2026 16:40 | 66/2026 | [« ACHAT DE FOURNITURES DE BUREAU AU PROFIT DES SERVICES ADMINISTRATIFS RELEVANT DE LA DIRECTION PROVINCIALE DE L’AREF-DT](2026-12-25_66-2026_435492.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 16:30 | 25/GCTBKD/2026 | [Achat de fournitures de bureau au profit du Groupement des Collectivités Territoriales Béni Mellal-Khénifra de Distribut](2026-12-25_25-GCTBKD-2026_435746.md) | GROUPEMENT DES COLLECTIVITES TERRITORIELLES BENI MELLAL-KHENIFRA DE DISTRIBUTION | BENI MELLAL |
-| 25/12/2026 15:00 | 22/2026/CRRAAGD | [Achat de fournitures de bureau au profit du Centre Régional de la Recherche Agronomique d’Agadir.](2026-12-25_22-2026-CRRAAGD_435219.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 15:00 | 99/2026 | [Achat des fournitures de bureau](2026-12-25_99-2026_435193.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |

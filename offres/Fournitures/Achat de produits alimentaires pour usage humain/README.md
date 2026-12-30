@@ -2,23 +2,25 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 10:00 | 23/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB](2026-12-30_23-2026_437529.md) | Province de EL HAJEB | EL-HAJEB |
 | 30/12/2026 15:00 | BC39/2026/CMR | [Fourniture des produits alimentaires pour le compte de la CMR](2026-12-30_BC39-2026-CMR_437810.md) | LA CAISSE MAROCAINE DES RETRAITES | RABAT |
 | 30/12/2026 16:15 | 12MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-30_12MOPLLOUDAYA-BF-2026_437976.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 30/12/2026 16:45 | 28/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-30_28-2026_438034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 30/12/2026 17:00 | 84/12/FNC/2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_84-12-FNC-2026_437948.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 18:00 | 65/2026/81700 | [Achat des des produits alimentaires pour la polyclinique CNSS SETTAT.](2026-12-30_65-2026-81700_438029.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 10:00 | 30/2026 | [Déjeuners pour l'organisation de : امتحانات الطور الثاني 2026](2026-12-31_30-2026_437994.md) | Dar El Hadith El Hassania | RABAT |
+| 31/12/2026 15:40 | 58/2026 | [Achat de bouteille d’eau minérale (33cl)](2026-12-31_58-2026_438555.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 31/12/2026 17:15 | 20/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES](2026-12-31_20-12-FNC-2026_438652.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 31/12/2026 22:30 | 28/DR-LAAYOUNE/2026 | [Achat de denrées alimentaires destinées aux personnes en difficulté relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_28-DR-LAAYOUNE-2026_438747.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 
-## Clôturés (128)
+## Clôturés (129)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 10:00 | 23/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB](2026-12-30_23-2026_437529.md) | Province de EL HAJEB | EL-HAJEB |
 | 29/12/2026 16:00 | 13/2026 | [Acquisition et livraison de produits de boulangerie et de pâtisserie destinés à l’alimentation des stagiaires internes d](2026-12-29_13-2026_436947.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
 | 29/12/2026 10:00 | BC-155-PR-2026 | [Achat des produits alimentaires pour les réceptions à la Présidence de l’Université Hassan Premier Settat.](2026-12-29_BC-155-PR-2026_437190.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 28/12/2026 17:00 | 03/PG/2026 | [Achat de produits alimentaires pour usage humain au profit de l'Ecole Normale Supérieure Tétouan](2026-12-28_03-PG-2026_437256.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
@@ -118,4 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:00 | 52/2026 | [Achat de produits alimentaires (Fête Manifeste de l’Indépendance, Fête du Travail et les sessions ordinaires et extraord](2026-12-14_52-2026_426768.md) | COMMUNE DE RISLANE | BERKANE |
 | 14/12/2026 11:00 | 28/2026 | [restauration](2026-12-14_28-2026_426647.md) | Commune rurale de MAAZIZ | KHEMISSET |
 | 14/12/2026 10:00 | 30/2026/AZ | [Fourniture de produits alimentaires pour les agents chargés de l'entretien du réseau routier de la Direction Provinciale](2026-12-14_30-2026-AZ_427832.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL | AZILAL |
-| 14/12/2026 10:00 | 77/2026 | [Achat et fourniture de bouteilles d’eau minérale pour les tribunaux de la circonscription judiciaire de Casablanca.](2026-12-14_77-2026_428683.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |

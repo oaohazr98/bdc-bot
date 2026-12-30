@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:15 | 69/2026 | [Achat de produis d’hygiène et de désinfection pour les services administratifs relevant de la direction provinciale de L](2026-12-30_69-2026_437960.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
 | 30/12/2026 17:00 | 40/FNC/2026 | [Achat de produits d’hygiène et de nettoyage](2026-12-30_40-FNC-2026_438041.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 31/12/2026 10:00 | 21/2026 | [ACHAT DE PRODUIT DE NETTOYAGE AU COMPTE DE LA C.T DRARGA.](2026-12-31_21-2026_425740.md) | Commune de DRARGUA | MAROC, AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 29/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_29-SB-BC-2026_438528.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
+| 31/12/2026 16:30 | 30/SB-BC/2026 | [Achat de produits D'hygiène et de désinfection pour les établissements scolaires relevant de la direction provinciale de](2026-12-31_30-SB-BC-2026_438536.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 
 ## Clôturés (278)
 

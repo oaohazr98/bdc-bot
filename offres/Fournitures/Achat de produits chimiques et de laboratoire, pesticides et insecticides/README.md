@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 18:00 | 26/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-30_26-2026_438096.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 18:00 | 132/FSSM/2026 | [Achat de matière première au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-31_132-FSSM-2026_438661.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 31/12/2026 20:00 | 83/FSTBM/2026 | [Achat de produits chimiques pour le Laboratoire de Génie Biologique de la Faculté des Sciences et Techniques de Béni Mel](2026-12-31_83-FSTBM-2026_438706.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 31/12/2026 20:35 | 85/FSTBM/2026 | [Achat de produits et consommables de laboratoire pour la Faculté des Sciences et Techniques de Béni Mellal](2026-12-31_85-FSTBM-2026_438708.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 31/12/2026 22:40 | 128/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_128-FSR-2026_438724.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
 ## Clôturés (140)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -26,8 +26,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 80/12/FNC2026 | [Achat de fourniture informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_80-12-FNC2026_437898.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:30 | 115/2026/ESTg/GSTTTA | [achat de fongibles informatiques pour district sanitaire de Tanger](2026-12-30_115-2026-ESTg-GSTTTA_438069.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 30/12/2026 17:45 | 116/12/FNC/2026 | [Achat de Fournitures informatiques](2026-12-30_116-12-FNC-2026_438095.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 31/12/2026 15:10 | FSBM_BC_145/26 | [Achat de fournitures accessoires pour les écrans interactifs dans le cadre de la digitalisation](2026-12-31_FSBM_BC_145-26_438519.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 15:10 | 13/26 | [Achat de fournitures pour matériel informatique pour répondre aux besoins de la Fédération des Chambres Marocaines de Co](2026-12-31_13-26_438514.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
+| 31/12/2026 15:20 | 105/ENSATE/2026 | [Achat de Fournitures Informatiques - Projet de recherche](2026-12-31_105-ENSATE-2026_438541.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 31/12/2026 15:40 | 105/FLSHM-MOH/2026 | [Achat de fourniture informatique](2026-12-31_105-FLSHM-MOH-2026_438544.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 31/12/2026 16:25 | 67/2026/CRRAE | [Achat de Fourniture Informatique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-31_67-2026-CRRAE_438624.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 17:00 | 93/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-31_93-2026-DRF_438640.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
+| 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 
 ## Clôturés (396)
 

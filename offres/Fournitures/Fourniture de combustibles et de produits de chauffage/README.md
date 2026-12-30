@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 16:05 | BC61/DR-FES/2026 | [Achat de bois de chauffage destiné à la Direction Provinciale de l’Entraide Nationale d’El Hajeb, relevant de la Directi](2026-12-31_BC61-DR-FES-2026_438578.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | EL-HAJEB |
 
 ## Clôturés (52)
 

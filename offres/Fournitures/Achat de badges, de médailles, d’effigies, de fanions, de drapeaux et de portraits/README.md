@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 16:29 | 95/2026 | [ACHAT DE DRAPEAUX](2026-12-30_95-2026_438018.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
+| 31/12/2026 21:30 | 101/2026/LOARC | [ACHAT DE PORTRAITS DE SA MAJESTÉ LE ROI MOHAMED VI, DE DRAPEAUX ET DE PLAQUES DE SIGNALISATION EN PVC](2026-12-31_101-2026-LOARC_438732.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 
 ## Clôturés (130)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -23,8 +23,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 10:00 | AV-61-ESTS-2026 | [Achat de kits et composants électroniques pour laboratoire](2026-12-31_AV-61-ESTS-2026_437595.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 10:00 | AV-62-ESTS-2026 | [Achat de fournitures et produits de laboratoire](2026-12-31_AV-62-ESTS-2026_437604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 11:00 | 86/2026/INRH/SIEGE/CASABLANCA | [Acquisition de tubes en polypropylène de 50 ml pour le laboratoire de Chimie.](2026-12-31_86-2026-INRH-SIEGE-CASABLANCA_437648.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | CASABLANCA |
+| 31/12/2026 15:35 | 106/ENSATE/2026 | [Achat de de petit outillage et autre matériel pour les travaux pratiques - Projet Recherche](2026-12-31_106-ENSATE-2026_438553.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 31/12/2026 17:40 | 256/2026 | [Achat d'outillage et petit matériel au profit de l'ENSA Safi](2026-12-31_256-2026_438669.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 18:00 | 51/FMD/2026 | [Achat de petit outillage au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-31_51-FMD-2026_438658.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 31/12/2026 21:00 | 87/FSTBM/2026 | [Achat de petit outillage de laboratoire pour le Laboratoire de Génie Biologique de la Faculté des Sciences et Techniques](2026-12-31_87-FSTBM-2026_438716.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 31/12/2026 21:00 | 86/FSTBM/2026 | [Achat de composants électroniques et électriques pour le Département de Génie Électrique de la Faculté des Sciences et T](2026-12-31_86-FSTBM-2026_438711.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 31/12/2026 21:15 | 99/2026/LOARC | [ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2026-12-31_99-2026-LOARC_438729.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
+| 31/12/2026 22:15 | 28/FNC/2026 | [Achat de petit outillage](2026-12-31_28-FNC-2026_438741.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
 ## Clôturés (184)
 

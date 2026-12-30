@@ -2,19 +2,19 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 10:00 | 62/2026 | [ACHAT ET POSE DES EQUIPEMENTS POUR ADDUCTION EN EAU POTABLE AU DOUARS AIT OUGRAM ET AFAYANE](2026-12-30_62-2026_437527.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 30/12/2026 16:00 | 16/2026 | [Travaux de raccordement au réseau d'eau potable de 18 (dix-huit) écoles primaires relevant de la direction provinciale d](2026-12-30_16-2026_437902.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
 | 31/12/2026 12:00 | 36/2026 | [Electrification de 12 foyers aux différents douars : LOUIZA, LAHOUID,Milli, DAYAA LHAMRA, ISALALEN, JERAOUA, ET COMMUNE ](2026-12-31_36-2026_436318.md) | COMMUNE DE FEZOUANE | BERKANE |
 | 31/12/2026 19:00 | 57/BC/2026 | [TRAVAUX DE BRANCHEMENT AU RESEAUX PUBLIC DE L’EAUX POTABLE DU CENTRE DE FORMATION DU PRESCOLAIRE RELEVANT DE LA DIRECTIO](2026-12-31_57-BC-2026_438702.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
 
-## Clôturés (74)
+## Clôturés (75)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 10:00 | 62/2026 | [ACHAT ET POSE DES EQUIPEMENTS POUR ADDUCTION EN EAU POTABLE AU DOUARS AIT OUGRAM ET AFAYANE](2026-12-30_62-2026_437527.md) | Commune AIT OUADRIM | CHTOUKA-AIT BAHA |
 | 29/12/2026 14:00 | 15/2026 | [Equipement du réservoir d’eau du Douar Rbabaa par des panneaux d’énergie solaires.](2026-12-29_15-2026_437017.md) | Commune LAGDADRA | ESSAOUIRA |
 | 28/12/2026 12:00 | 16/2026 | [Travaux d’extension du réseau d’éclairage public au centre de la commune de RiaH Pièces exigées : -Déclaration sur l’hon](2026-12-28_16-2026_437298.md) | Commune rurale de RIAH | BERRECHID |
 | 28/12/2026 11:05 | 61-2026 | [TRAVAUX DE BRANCHEMENT AU RESEAU D'ELECTRICITE DE 11 ETABLISSEMENT SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE TAR](2026-12-28_61-2026_437184.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |

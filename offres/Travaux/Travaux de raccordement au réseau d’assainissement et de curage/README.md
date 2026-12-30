@@ -2,11 +2,12 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 12:30 | 45/2026 | [TRAVAUX DE RACCORDEMENT](2026-12-30_45-2026_437613.md) | Commune urbaine de MECHOUAR DE CASA | CASABLANCA |
+| 31/12/2026 22:30 | 80/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-31_80-2026_438742.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 
 ## Clôturés (18)
 

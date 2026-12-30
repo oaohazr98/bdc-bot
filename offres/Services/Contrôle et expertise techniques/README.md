@@ -2,13 +2,14 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 16:00 | 64/2026 | [Réalisation d'une expertise technique du matériels, mobiliers, petit matériel, petit outillage et accessoires hors servi](2026-12-30_64-2026_437802.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:45 | 115/12/FNC/2026 | [Étude, diagnostic, analyse du réseau électrique global et assistance technique pour la fiabilisation de l’alimentation é](2026-12-30_115-12-FNC-2026_438017.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 10:00 | 62/2026 | [Diagnostic et étude technique au niveau des installations électriques du siège de l’Agence Urbaine d’El Jadida-Sidi Benn](2026-12-31_62-2026_437790.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 31/12/2026 16:00 | 36/dpk/2026 | [Expertise technique du Lycée qualifiant najib mahfoud à kasba mehdia province de Kénitra.](2026-12-31_36-dpk-2026_438529.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
 
 ## Clôturés (63)
 

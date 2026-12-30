@@ -2,7 +2,7 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 | 31/12/2026 16:25 | 89/2026 | [réparation d’une fuite du réseau d’eau potable à l’entrée de l’hôpital HASSAN II FNIDEQ et complexe medio social FNIDEQ.](2026-12-31_89-2026_438614.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
+| 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
 
 ## Clôturés (238)
 

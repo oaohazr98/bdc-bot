@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -18,6 +18,8 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:30 | 58-2026 | [Acquisition moniteur fœtal (cardiotocographe) avec monitorage maternel pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_58-2026_438081.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 17:35 | 59-2026 | [Acquisition Moniteur de surveillance multiparamétrique compact (12 pouces minimum) pour le district sanitaire Hôpital La](2026-12-30_59-2026_438086.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 22:00 | 105/2026/DMSPSD | [Achat de mobilier hospitalier destinés à la Délégation du Ministère de la Santé et de la Protection Sociale de la Provin](2026-12-31_105-2026-DMSPSD_438738.md) | Délégation Provinciale de Driouch | DRIOUCH |
+| 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
 ## Clôturés (110)
 

@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:15 | AABC/34/2026/IF | [Etude géotechnique de renforcement de la RP 7216 du PK 0+000 au PK 24+000 relevant de la DPETL d’Ifrane.](2026-12-31_AABC-34-2026-IF_438569.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 31/12/2026 17:50 | 27/2026 | [Etude géotechnique et structurelle et diagnostic technique approfondi des pavillons A et C relevant du Centre Régional d](2026-12-31_27-2026_438610.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 
 ## Clôturés (41)

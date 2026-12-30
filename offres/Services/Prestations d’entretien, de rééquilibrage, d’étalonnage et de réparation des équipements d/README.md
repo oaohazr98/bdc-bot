@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 20:45 | 320/2026 | [Remise en état et mise en marche de la centrale de traitement d’air (CTA) et de ses équipements - Laboratoire National d](2026-12-31_320-2026_438675.md) | AGENCE MAROCAINE DU MEDICAMENT ET DES PRODUITS DE SANTE | RABAT |
 
 ## Clôturés (9)
 

@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -12,6 +12,10 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 15:30 | 10-2026 | [Achat des Câbles](2026-12-30_10-2026_437907.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:00 | 66/2026 | [Achat de matériel et petit outillage.](2026-12-30_66-2026_437922.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:20 | 04-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-30_04-26-BF-ERMO_437924.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
+| 31/12/2026 16:00 | 61/2026 | [Achat de fourniture Informatique](2026-12-31_61-2026_438532.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
+| 31/12/2026 16:20 | 254/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_254-2026_438594.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 16:25 | 252/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_252-2026_438549.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 21:15 | 27/FNC/2026 | [Achat de matériel technique](2026-12-31_27-FNC-2026_438728.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
 ## Clôturés (142)
 

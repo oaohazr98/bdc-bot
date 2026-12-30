@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (97)
+## ⏳ En cours (103)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 10:00 | 06/2026 | [ACHAT D'IMPRIMANTE A BADGE POUR LE COMPTE DU CONSEIL SUPERIEUR DU POUVOIR JUDICIAIRE.](2026-12-30_06-2026_436827.md) | Conseil Supérieur du Pouvoir Judiciaire | MAROC, RABAT |
-| 30/12/2026 10:00 | 26/BC-E/2026 | [ACHAT D'UN ORDINATEUR PORTABLE AU PROFIT DE LA DIRECTION PROVINCIALE NOUACEUR AU TITRE DE L'ANNEE 2026](2026-12-30_26-BC-E-2026_437152.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE NOUASSER | NOUACEUR |
 | 30/12/2026 12:00 | 26/2026 | ❌ [achat de fourniture pour matériel informatique au profit du Conseil Provincial de Berkane -Province de Berkane-](2026-12-30_26-2026_416635.md) | Province de BERKANE | BERKANE |
 | 30/12/2026 12:00 | 06/BI/2026 | [Acquisition d'ordinateurs de bureau complets (unité centrale, écran, clavier, souris et licences) pour les services de l](2026-12-30_06-BI-2026_436898.md) | CHAMBRE D'AGRICULTURE DE LA REGION RABAT SALE KENITRA | KENITRA |
 | 30/12/2026 12:00 | 10/2026/CARMS | [Acquisition, installation et mise en exploitation de matériel informatique](2026-12-30_10-2026-CARMS_437498.md) | CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI | MARRAKECH |
@@ -93,21 +91,31 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 12:00 | 11/2026/HKH-GST-RSK | [Achat d'une sonde endovaginale ( gynecologie et obstétrique ) et imprimante thermique pour échodoppler](2026-12-31_11-2026-HKH-GST-RSK_437817.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:00 | 16/CRISCS/2026 | [Achat et installation des onduleurs pour le Centre Régional d'Investissement de la Région de Casablanca Settat.](2026-12-31_16-CRISCS-2026_438057.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
 | 31/12/2026 12:00 | 16/CRICS/26 | ❌ [Achat et installation des onduleurs pour le Centre Régional d'Investissement de la Région de Casablanca Settat](2026-12-31_16-CRICS-26_437918.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
+| 31/12/2026 15:30 | 69/2026 | [Achat de Matériels techniques au Profit de l’Agence Urbaine d’El Jadida - Sidi Bennour.](2026-12-31_69-2026_438554.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
+| 31/12/2026 15:30 | 261/2026 | [Achat d'une tablette](2026-12-31_261-2026_438525.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 31/12/2026 15:30 | 152/2026/ENSAO | [Achat de matériel technique et scientifique](2026-12-31_152-2026-ENSAO_438521.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 31/12/2026 15:50 | 201/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-31_201-ESTS-2026_438575.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 16:00 | 262/2026 | [ACHAT D'UN PC PORTABLE](2026-12-31_262-2026_438571.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 31/12/2026 16:05 | 29/2026 | [Acquisition des ordinateurs de bureau pour le CRCF du CFP Khouribga](2026-12-31_29-2026_438592.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 31/12/2026 16:20 | 107/ENSATE/2026 | [Achat de matériel Informatique - Projet Recherche](2026-12-31_107-ENSATE-2026_438617.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 31/12/2026 16:30 | 43/DR-Marrakech/2026 | [Acquisition de matériel informatique au profit de la Direction Régionale de l'Entraide Nationale de la Région Marrakech-](2026-12-31_43-DR-Marrakech-2026_438620.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 31/12/2026 17:00 | 135/2026/81000 | [Acquisition, Installation, et mise en marche de l’écran interactif tactile de projection](2026-12-31_135-2026-81000_438649.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 17:00 | 204/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-31_204-ESTS-2026_438638.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 17:00 | 75/FNC/ESTSB/26 | [Acquisition de matériel informatique (tablette tactile 5G) au profit de l’École Supérieure de Technologie de Sidi Bennou](2026-12-31_75-FNC-ESTSB-26_438604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 31/12/2026 17:00 | 74/FNC/ESTSB/26 | [Achat de matériel informatique dans le cadre du Projet Digital 2026, avec attestation d’authenticité du constructeur ou ](2026-12-31_74-FNC-ESTSB-26_438584.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 17:05 | 205/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE FICHE TECHNIQUE CACHETEE ET SIGNEE OBLIGATOIRE AVANT L'OUVERTURE.](2026-12-31_205-ESTS-2026_438647.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 17:10 | 153/2026/ENSAO | [Achat de matériel technique et scientifique](2026-12-31_153-2026-ENSAO_438654.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 17:30 | 45/DR-MARRAKECH/2026 | [Acquisition de machines de confection au profit des centres sociaux relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_45-DR-MARRAKECH-2026_438634.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 31/12/2026 18:00 | 81/26 | [Achat de matériels informatiques](2026-12-31_81-26_438680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 31/12/2026 21:20 | 63/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_63-2026-BC-AMSSNuR_438730.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 
-## Clôturés (1509)
+## Clôturés (1511)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 10:00 | 06/2026 | [ACHAT D'IMPRIMANTE A BADGE POUR LE COMPTE DU CONSEIL SUPERIEUR DU POUVOIR JUDICIAIRE.](2026-12-30_06-2026_436827.md) | Conseil Supérieur du Pouvoir Judiciaire | MAROC, RABAT |
+| 30/12/2026 10:00 | 26/BC-E/2026 | [ACHAT D'UN ORDINATEUR PORTABLE AU PROFIT DE LA DIRECTION PROVINCIALE NOUACEUR AU TITRE DE L'ANNEE 2026](2026-12-30_26-BC-E-2026_437152.md) | CHARGE DE LA GESTION DE LA DELEGATION A LA PROVINCE NOUASSER | NOUACEUR |
 | 29/12/2026 22:00 | 15/2026/TDL/CHB | [Achat de matériel informatique](2026-12-29_15-2026-TDL-CHB_437528.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 29/12/2026 17:30 | 30/DSHH/2026/GST-CS | [Achat, livraison , installation et mise en service de 77 téléviseurs avec supports muraux, destinés aux services hospita](2026-12-29_30-DSHH-2026-GST-CS_437385.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
 | 29/12/2026 16:30 | 176/ESTS/2026 | [MATERIEL INFORMATIQUE](2026-12-29_176-ESTS-2026_437501.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -206,5 +214,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:30 | 101-BC-ENSA-2026 | [achat du matériel informatique pour l'ENSA de Berrechid](2026-12-28_101-BC-ENSA-2026_436370.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BERRCHID | BERRECHID |
 | 28/12/2026 10:30 | 50/2026 | [Fourniture, l'installation, la configuration et la mise en service d'un système de gestion des temps et des présences ba](2026-12-28_50-2026_435899.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, CASABLANCA |
 | 28/12/2026 10:30 | 66/2026 | [Achat de matériels informatiques pour les services administratifs relevant de la direction provinciale de L;AREF Fès Mek](2026-12-28_66-2026_436727.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU | SEFROU |
-| 28/12/2026 10:30 | 119/26 | [Achat de matériel informatique au profit des enseignants de l'ENS de Meknès.](2026-12-28_119-26_436980.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
-| 28/12/2026 10:30 | 14/DR-Tanger/2026 | [Acquisition de matériel technique pour le dépôt de la Direction Régionale de l’Entraide Nationale de Tanger et le dépôt ](2026-12-28_14-DR-Tanger-2026_437058.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH, TETOUAN |

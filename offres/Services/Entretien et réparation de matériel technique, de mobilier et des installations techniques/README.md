@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (33)
+## ⏳ En cours (31)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-| 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 10:30 | 06/2026/HKH-GST-RSK | [Maintenance préventive et curative des équipements du centre d’hémodialyse installé à l’hôpital de référence de khemisse](2026-12-30_06-2026-HKH-GST-RSK_436878.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 30/12/2026 12:00 | 14/2026 | [Réparation et maintenance du matériel technique du Service de Contrôle des Produits et Intrants relevant du LRAR d’Agadi](2026-12-30_14-2026_437622.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, INEZGANE-AIT MELLOUL |
 | 30/12/2026 12:00 | 31/12/fnc/2026 | [entretien et maintenance préventive et corrective de trois (03) ascenseurs des locaux de l’ENSA- Agadir, incluant les ré](2026-12-30_31-12-fnc-2026_437602.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
@@ -40,10 +38,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (283)
+## Clôturés (285)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 10:00 | 118/2026 | [Maintenance préventive et curative des ascenseurs de la polyclinique CNSS EL JADIDA.](2026-12-30_118-2026_436565.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 30/12/2026 10:00 | 116/2026 | [Achat de prestation d’activation, maintenance préventive et corrective du système d’incendie de la polyclinique CNSS EL ](2026-12-30_116-2026_436501.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 29/12/2026 17:00 | 126/FSSM/2026 | [Entretien et réparation des ascenseurs de la Faculté des Sciences Semlalia de Marrakech (5 ascenseurs).](2026-12-29_126-FSSM-2026_437482.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 16:00 | 61/2026/81700 | [remise en état de fauteuils convertibles en une seule place avec habillage en simili cuir](2026-12-29_61-2026-81700_437372.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 29/12/2026 14:00 | 31/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel de bureau « Climatiseurs » pour le compte de la Direction Régionale ](2026-12-29_31-FONC-DRCAFM-2025_437468.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | FES, MEKNES, IFRANE, SEFROU, BOULEMANE, TAZA |
@@ -142,5 +142,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 20:00 | 2/FNC/2026 | [Entretien et réparation de mobilier](2026-12-23_2-FNC-2026_434604.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
 | 23/12/2026 19:30 | 9/FNC/2026 | [Entretien et réparation de mobilier](2026-12-23_9-FNC-2026_434597.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 23/12/2026 18:00 | 11/2026 | [Entretien, réparation et remise en état de fonctionnement des installations frigorifiques, des équipements de cuisson, d](2026-12-23_11-2026_434056.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TOURISME - CASABLANCA | CASABLANCA |
-| 23/12/2026 16:30 | 01/12/BC/2026 | [Prestations de maintenance et de réparation du matériel technique pour le compte du Complexe Horticole d’Agadir.](2026-12-23_01-12-BC-2026_434521.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II - COMPLEXE HORTICOLE D'AGADIR | MAROC, INEZGANE-AIT MELLOUL |
-| 23/12/2026 16:00 | 80/CUT/2026 | [Entretien et réparation des matériels de la Cité Universitaire de Tétouan.](2026-12-23_80-CUT-2026_434402.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
