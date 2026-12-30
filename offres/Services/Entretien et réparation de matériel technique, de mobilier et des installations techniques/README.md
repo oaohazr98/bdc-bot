@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (36)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | BDC63/2026 | [REMISE EN ETAT DE FONCTIONEMENT ET ENTRETIEN CURATIVE ET PREVENTIVE DU GROUPE ELECTROGENE CHP BERKANE PENDANT UNE DUREE ](2026-12-30_BDC63-2026_437816.md) | CENTRE HOSPITALIER PROVINCIAL DE BERKANE | BERKANE |
-| 30/12/2026 15:00 | 130/FSSM/2026 | [Entretien et réparation du matériel d’impression de la Faculté des Sciences Semlalia de Marrakech](2026-12-30_130-FSSM-2026_437804.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 30/12/2026 15:00 | 65/2026 | [Entretien et réparation du mobilier de bureau au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_65-2026_437774.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 30/12/2026 15:20 | R1/HLAT/11/2026 | [Entretien et réparation des installations techniques.](2026-12-30_R1-HLAT-11-2026_437876.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 16:00 | 112/2026/ESTg/GSTTTA | [Demande de devis pour la Réparation et la Fourniture d’accessoires et des pièces de rechange du microscope d’ORL marque ](2026-12-30_112-2026-ESTg-GSTTTA_437950.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:00 | 63/2026 | [Diagnostic, réparation, protection électrique et remise en service du panneau d’affichage électronique à LED de l’Agence](2026-12-30_63-2026_437798.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:15 | 136/2026 | [Entretien, Réparation et maintenance du standard téléphonique pour la polyclinique CNSS Tanger](2026-12-30_136-2026_437945.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
@@ -45,11 +41,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 
-## Clôturés (294)
+## Clôturés (298)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:20 | R1/HLAT/11/2026 | [Entretien et réparation des installations techniques.](2026-12-30_R1-HLAT-11-2026_437876.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 15:00 | BDC63/2026 | [REMISE EN ETAT DE FONCTIONEMENT ET ENTRETIEN CURATIVE ET PREVENTIVE DU GROUPE ELECTROGENE CHP BERKANE PENDANT UNE DUREE ](2026-12-30_BDC63-2026_437816.md) | CENTRE HOSPITALIER PROVINCIAL DE BERKANE | BERKANE |
+| 30/12/2026 15:00 | 130/FSSM/2026 | [Entretien et réparation du matériel d’impression de la Faculté des Sciences Semlalia de Marrakech](2026-12-30_130-FSSM-2026_437804.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
+| 30/12/2026 15:00 | 65/2026 | [Entretien et réparation du mobilier de bureau au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_65-2026_437774.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 30/12/2026 13:00 | 62/2026/81700 | [Entretien et réparation des machines a laver au profit de la polyclinique CNSS SETTAT.](2026-12-30_62-2026-81700_437698.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 12:45 | 198FCT-FSAC/2026 | [Entretien et réparation du matériel scientifique pour Département de Biologie (DB-FSAC)](2026-12-30_198FCT-FSAC-2026_437668.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 12:30 | 37/2026/Y | [Entretien et réparation de matériels technique et informatique relevant de Direction provinciale de Youssoufia et du cen](2026-12-30_37-2026-Y_437441.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA | MAROC, YOUSSOUFIA |
@@ -146,7 +147,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:30 | OFP/DRFM/CFSOCIAL/N09/2026 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques; prestation destinée à la for](2026-12-24_OFP-DRFM-CFSOCIAL-N09-2026_434581.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 24/12/2026 15:30 | 113/2026/81000 | [Acquisition de prestations d’impression de revêtements muraux décoratifs (papier peint).](2026-12-24_113-2026-81000_435043.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 24/12/2026 14:35 | 12/2026 | [Fourniture, pose et mise en état de marche de trois groupes frigorifiques d’une chambre froide positive complète au nive](2026-12-24_12-2026_434717.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-| 24/12/2026 14:00 | 116/2026 | [Entretien et réparation des matériels techniques relevant de la Direction Régionale de l’ONSSA – Région de Tanger-Tétoua](2026-12-24_116-2026_434986.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
-| 24/12/2026 13:00 | Consultation153-2026ENSAM | [Achat de télécommande pour vidéoprojecteur au profit de L'ENSAM de Meknès](2026-12-24_Consultation153-2026ENSAM_434681.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 24/12/2026 12:30 | 12/2026/AUESS | [Réparation des photocopieuses Konica Minolta Bizhub C454e, C458e, C300i et télévision samsung smart tv 65.](2026-12-24_12-2026-AUESS_433846.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
-| 24/12/2026 12:00 | 114/2026 | [La réparation de 3 groupes de climatisation TRANE du Laboratoire Régional d’Analyses et de Recherches de Casablanca rele](2026-12-24_114-2026_432399.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |

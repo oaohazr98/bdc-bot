@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | 63/2026/81700 | [Achat des consommables médicaux pour la polyclinique CNSS SETTAT.](2026-12-30_63-2026-81700_437821.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 14:30 | R1DGST92026 | [ACHAT DE KITS DE PRELEVEMENT DANS LE CADRE DE LA RIPOSTE ANT-DIPHTERIE](2026-12-31_R1DGST92026_438461.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 31/12/2026 15:30 | BC172/2026/GST-CS | [ACHAT DE DISPOSITIFS MEDICAUX](2026-12-31_BC172-2026-GST-CS_438542.md) | HOPITAL 20 AOUT 1953 | CASABLANCA |
 | 31/12/2026 15:30 | BC171/2026/GST-CS | [ACHAT DE DISPOSITIFS MEDICAUX](2026-12-31_BC171-2026-GST-CS_438539.md) | HOPITAL 20 AOUT 1953 | CASABLANCA |
@@ -14,10 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:00 | 83/2026/SAPP/GSTTTA | [Achat des dispositifs médicaux pour le service de chirurgie cardiovasculaire](2026-12-31_83-2026-SAPP-GSTTTA_438713.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 10/12/2027 15:00 | 104/2026 | [PIEGE A EAU POUR RESPIRATEUR D’ANESTHESIE](2027-12-10_104-2026_425309.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 
-## Clôturés (87)
+## Clôturés (88)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:00 | 63/2026/81700 | [Achat des consommables médicaux pour la polyclinique CNSS SETTAT.](2026-12-30_63-2026-81700_437821.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 29/12/2026 12:00 | 82/2026/SAPP/GSTTTA | [Achat des dispositifs médicaux pour le service de chirurgie cardiovasculaire](2026-12-29_82-2026-SAPP-GSTTTA_437208.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 28/12/2026 12:00 | HER/49/2026 | [ACHAT DE FONGIBLE MEDICAUX ( CONTENEUR DE TRANSPORT STERILE )](2026-12-28_HER-49-2026_436327.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 28/12/2026 12:00 | 20/2026 | [Achat de fongible pour la Division Hospitalier relevant du District de Settat](2026-12-28_20-2026_435142.md) | DISTRICT SANITAIRE SETTAT | SETTAT |

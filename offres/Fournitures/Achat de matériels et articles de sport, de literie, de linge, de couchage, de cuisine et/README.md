@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 14:40 | 28/DR-CASABLANCA/2026 | [l’acquisition du matériel de cuisine pour le centre de protection sociale Commune de Had Soualem à Berrechid relevant de](2026-12-30_28-DR-CASABLANCA-2026_437838.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |
-| 30/12/2026 15:00 | 265/2026 | [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 22 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-30_265-2026_437837.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 30/12/2026 15:00 | 30/2026 | [Achat de blouses blanches médicales, Pyjamas et Polaire au profit du District Sanitaire Sidi Bernoussi](2026-12-30_30-2026_437808.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 30/12/2026 15:05 | 505/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-30_505-ENA-2026_437705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 30/12/2026 15:15 | 22/DR-GUELMIM/2026 | [Acquisition du matériel de cuisine au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued](2026-12-30_22-DR-GUELMIM-2026_437724.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
-| 30/12/2026 15:30 | 111/2026 | [Achat d’un lave-vaisselle au profit de l’École Supérieure de Technologie de Meknès (EST Meknès). - La fiche technique do](2026-12-30_111-2026_437710.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 30/12/2026 17:00 | 74/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_74-12-FNC-2026_437846.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:15 | 83/2026 | [Acquisition d’une machine à laver automatique au profit des établissements sanitaires relevant du District Sanitaire M’d](2026-12-30_83-2026_438054.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 30/12/2026 17:30 | BC53/DR-FES/2026 | [Achat de matériel de cuisine destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès](2026-12-30_BC53-DR-FES-2026_438080.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
@@ -35,10 +29,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 
-## Clôturés (278)
+## Clôturés (284)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 111/2026 | [Achat d’un lave-vaisselle au profit de l’École Supérieure de Technologie de Meknès (EST Meknès). - La fiche technique do](2026-12-30_111-2026_437710.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
+| 30/12/2026 15:15 | 22/DR-GUELMIM/2026 | [Acquisition du matériel de cuisine au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued](2026-12-30_22-DR-GUELMIM-2026_437724.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
+| 30/12/2026 15:05 | 505/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-30_505-ENA-2026_437705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 30/12/2026 15:00 | 265/2026 | [ACHAT D'UNE MACHINE A LAVER GRAND FORMAT 22 KG AVEC SUPPORT D'IMMOBILISATION POUR LE SERVICE DE BUANDERIE DE L'HOPITAL M](2026-12-30_265-2026_437837.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 30/12/2026 15:00 | 30/2026 | [Achat de blouses blanches médicales, Pyjamas et Polaire au profit du District Sanitaire Sidi Bernoussi](2026-12-30_30-2026_437808.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 30/12/2026 14:40 | 28/DR-CASABLANCA/2026 | [l’acquisition du matériel de cuisine pour le centre de protection sociale Commune de Had Soualem à Berrechid relevant de](2026-12-30_28-DR-CASABLANCA-2026_437838.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |
 | 30/12/2026 14:15 | 115/2026 | [Fourniture et pose des rideaux en tissu pour les différents services de la polyclinique CNSS Kenitra](2026-12-30_115-2026_437812.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 30/12/2026 12:45 | 37/FNC/2026 | [Achat d'articles de sport pour le compte de l'ENCG DAKHLA](2026-12-30_37-FNC-2026_437640.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 30/12/2026 12:30 | 04/2026/CRMEFTTH | [ACHAT DU MOBILIER D’INTERNAT AU PROFIT DE L’INTERNATI DU SIEGE DU CRMEFTTH A TANGER ». EXERCICE 2026](2026-12-30_04-2026-CRMEFTTH_437678.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
@@ -133,9 +133,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
 | 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
 | 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |
-| 22/12/2026 12:00 | 35/ESTE/2026 | [Achat d’articles de sport](2026-12-22_35-ESTE-2026_433875.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 22/12/2026 11:30 | 26/DR-Marrakech/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Youssoufia-Errhamna-Kala](2026-12-22_26-DR-Marrakech-2026_433580.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | EL KELAA DES SRAGHNA, REHAMNA, YOUSSOUFIA |
-| 22/12/2026 09:30 | 29/2026 | [Achat de linge hospitalier (draps, couvertures, taies d’oreiller et housses de matelas) au profit du District Sanitaire ](2026-12-22_29-2026_433882.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 22/12/2026 09:00 | ENSA/BC0072/2026 | [ACHAT DE MINIBAR ET CAFETIERE AU PROFIT DE L’ECOLE NATIONALE DES SCIENCES APPLIQUEES DE KENITRA](2026-12-22_ENSA-BC0072-2026_433193.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES KENITRA | KENITRA |
-| 22/12/2026 09:00 | BC25/2026 | [ACHAT DE DRAPS POUR DISTRICT SANITAIRE EL JADIDA.](2026-12-22_BC25-2026_433803.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
-| 21/12/2026 18:00 | 47/BC/2026 | [Achat de Matériel de cuisine au profit du Centre de la deuxième chance (ENF) Relevant de de la direction provinciale de ](2026-12-21_47-BC-2026_433842.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |

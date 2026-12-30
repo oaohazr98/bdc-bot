@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 17:00 | 20/CPMAC/2026 | [Réalisation d’un film institutionnel pour la Chambre des Pêches Maritimes de l’Atlantique Centre-Agadir (CPMAC) à l'occa](2026-12-31_20-CPMAC-2026_438650.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, GUELMIM, TAN-TAN, SIDI IFNI |
 | 31/12/2026 17:30 | 21/CPMAC/2026 | [Couverture vidéo et photos de la participation de la Chambre des Pêches Maritimes de l’Atlantique Centre (CPMAC) à l'occ](2026-12-31_21-CPMAC-2026_438667.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 04/01/2027 10:00 | 75/CTAMRI/2026 | [Réalisation et conception des prestations de publicité et support multimédia de la commune Tamri](2027-01-04_75-CTAMRI-2026_438761.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 
 ## Clôturés (14)
 

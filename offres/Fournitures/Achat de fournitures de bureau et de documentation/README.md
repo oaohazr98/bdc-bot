@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (65)
+## ⏳ En cours (64)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | 35/BI/2026/MRK | [Achat de fournitures de bureau pour Laboratoire agrobiotechnologie du CRRA de Marrakech.](2026-12-30_35-BI-2026-MRK_437844.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 16:00 | 115/2026 | [Achat des fournitures de bureau](2026-12-30_115-2026_436474.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 30/12/2026 16:00 | 17/2026 | [achat de fourniture de bureau](2026-12-30_17-2026_437585.md) | GROUPEMENT DES COMMUNES DE BENI MELLAL POUR LA GESTION DU SERVICE D'HYGIENE ET SALUBRITE | MAROC, BENI MELLAL |
 | 30/12/2026 16:00 | 01/2026/ANAPEC/DOD | [Achat et livraison des fournitures de bureau et toners à l’agence régionale ANAPEC DOD à Dakhla.](2026-12-30_01-2026-ANAPEC-DOD_437952.md) | ANAPEC -DIRECTION REGIONALE DE DAKHLA -OUED DAHAB | DAKHLA |
@@ -72,10 +71,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:30 | 28/2026 | [Acquisition de fournitures de bureau au profit du Centre Régional des Métiers de l'Education et de la Formation de la Ré](2026-12-31_28-2026_438666.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 31/12/2026 17:30 | BC32/2026/ABHM | [Achat de fourniture de bureau](2026-12-31_BC32-2026-ABHM_438662.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 
-## Clôturés (723)
+## Clôturés (724)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:00 | 35/BI/2026/MRK | [Achat de fournitures de bureau pour Laboratoire agrobiotechnologie du CRRA de Marrakech.](2026-12-30_35-BI-2026-MRK_437844.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 14:00 | 22/2026 | [Achat de fournitures de bureau, de reprographies, informatiques et audio-visuelles du Lycée Qualifiant Mohamed VI de Mar](2026-12-30_22-2026_437769.md) | LYCEE QUALIFIANT TECHNIQUE MOHAMED VI - MARRAKECH | MAROC, MARRAKECH |
 | 30/12/2026 14:00 | 15/FONC/DRCATTH/2026 | [Achat de fournitures de bureau pour le compte de la Direction Régionale du Conseil Agricole de Tanger- Tétouan- Al Hocei](2026-12-30_15-FONC-DRCATTH-2026_437667.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 30/12/2026 14:00 | 05/2026 | [Achat de fournitures de bureau, de reprographies informatiques et audio-visuelles.](2026-12-30_05-2026_437660.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
@@ -175,4 +175,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:30 | 138/CHPZ/2026 | [ACHAT DE SUPPORTS DE SIGNALÉTIQUE ET DE COMMUNICATION POUR LE CENTRE HOSPITALIER PROVINCIAL DE ZAGORA.](2026-12-26_138-CHPZ-2026_436459.md) | CENTRE HOSPITALIER PROVINCIAL DE ZAGORA | ZAGORA |
 | 26/12/2026 16:30 | 45/2026 | [ACHAT DE FOURNITURES DE BUREAU, DE REPROGRAPHIE, ET INFORMATIQUES POUR LES LYCEES COLLEGIAL RELEVANT DE LA DIRECTION PRO](2026-12-26_45-2026_436405.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
 | 26/12/2026 16:30 | 44/2026 | [ACHAT DE FOURNITURES DE BUREAU, DE REPROGRAPHIE, ET INFORMATIQUES POUR LES LYCEES QUALIFIANT RELEVANT DE LA DIRECTION PR](2026-12-26_44-2026_436366.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |
-| 26/12/2026 16:30 | 43/2026 | [ACHAT DE MATIERES, FOURNITURES D'ENSEIGNEMENT ET PIECES DE RECHANGE POUR LES LYCEES QUALIFIANT RELEVANT DE LA DIRECTION ](2026-12-26_43-2026_436330.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA | ESSAOUIRA |

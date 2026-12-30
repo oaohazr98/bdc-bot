@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:30 | 108/2026 | [Travaux d’installation d’une porte coulissante automatique hermétique y compris la pose, les essais et la mise en servic](2026-12-30_108-2026_437783.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 16:00 | 61F/2026 | [Travaux d'installation de matériel divers](2026-12-30_61F-2026_437955.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 30/12/2026 16:15 | BC/32/2026 | [Installation technique, raccordement et mise en service complète de deux climatiseurs Split mural Inverter pour le compt](2026-12-30_BC-32-2026_437980.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
@@ -18,6 +17,7 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 15:00 | 128/2026/81000 | [Acquisition et installation des espaces de déshabillage au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_128-2026-81000_438468.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 15:00 | 102-2026-BF | [Acquisition et installation de matériel et de câblage des réseaux informatique, téléphonique et électrique dans le cadre](2026-12-31_102-2026-BF_438443.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 31/12/2026 15:00 | 104/2026 | [Fourniture des équipements nécessaires à l'entretien et à la mise à niveau du circuit des fluides médicaux de la Polycli](2026-12-31_104-2026_438365.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 31/12/2026 15:25 | 131/2026/81000 | [Achat de matériels de stérilisation](2026-12-31_131-2026-81000_438511.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 15:30 | 109/2026 | [Travaux d’installation d’une porte coulissante ou battante automatique hermétique y compris la pose, les essais et la mi](2026-12-31_109-2026_438509.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
@@ -31,12 +31,14 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:30 | 2026/DP/35 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-31_2026-DP-35_438722.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 04/01/2027 10:00 | 42/2026/SRERRACHIDIA/SAR/SM | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION DU PRE-CABLAGE RESEAU ELECTRIQUE ET CLIMATISATION DE LA SALLE TECHNIQUE AU BATIM](2027-01-04_42-2026-SRERRACHIDIA-SAR-SM_437461.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
+| 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (213)
+## Clôturés (214)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 108/2026 | [Travaux d’installation d’une porte coulissante automatique hermétique y compris la pose, les essais et la mise en servic](2026-12-30_108-2026_437783.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 14:00 | 35/26 | [Travaux d'Installation et de mise en service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine de Fès, et ce, c](2026-12-30_35-26_437048.md) | AGENCE URBAINE DE FES | FES |
 | 30/12/2026 13:15 | 19/2026 | [Acquisition et installation de matériel de climatisation pour le compte de la Direction régionale de l’ONSSA de Souss Ma](2026-12-30_19-2026_437730.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |
 | 30/12/2026 12:00 | 68/2026 | [Fourniture et installation de divers matériels à l’ENCG Casablanca.](2026-12-30_68-2026_436844.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
@@ -136,4 +138,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 18/12/2026 17:00 | 191/FONC/2026/UIT | [Acquisition et installation d'un écran Led géant extérieur au profit de la Présidence de l’Université Ibn Tofail de Keni](2026-12-18_191-FONC-2026-UIT_432216.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 18/12/2026 16:45 | 117/2026 | [Fourniture et travaux d'installation de climatiseurs](2026-12-18_117-2026_431853.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 18/12/2026 16:15 | 29.FLAM.2026 | [Achat et installation de matériel de sonorisation au profit de la Faculté de Langue Arabe Marrakech](2026-12-18_29-FLAM-2026_432162.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
-| 18/12/2026 16:00 | 20/2026 | [Stations de relevage et de pompage à douar Ouled Jilali Ben Larbi relevant de la commune Ouled Freiha Province de Settat](2026-12-18_20-2026_432084.md) | Commune rurale de OULAD FREIHA | SETTAT |

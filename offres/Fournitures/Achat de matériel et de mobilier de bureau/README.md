@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (84)
+## ⏳ En cours (80)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | 66/2026 | [Achat de matériel et mobilier de bureau au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_66-2026_437780.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 30/12/2026 15:00 | 11/26 | [Achat de mobilier de bureau destiné à la Fédération des Chambres Marocaines de Commerce, d'Industrie et de Services (FCM](2026-12-30_11-26_437745.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
-| 30/12/2026 15:30 | 65/12/FNC/2026 | [Achat de matériel et mobilier de bureau](2026-12-30_65-12-FNC-2026_437889.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 30/12/2026 15:30 | 21/DR-GUELMIM/2026 | [Achat de mobilier de bureau au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued Noun.](2026-12-30_21-DR-GUELMIM-2026_437711.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 16:00 | 033/2026 | [Achat de matériel de bureau au profit de la Faculté des Sciences appliquées de Safi.](2026-12-30_033-2026_437954.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 16:00 | 34/DPK/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-30_34-DPK-2026_437900.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
 | 30/12/2026 16:00 | 15/CRICS/2026 | [Achat et installation de mobilier de bureau pour le siège du Centre Régional d'Investissement de la Région de Casablanca](2026-12-30_15-CRICS-2026_437703.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
@@ -91,10 +87,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 11:00 | 31/2026 | [Achat de mobilier de bureau pour District Sanitaire Sidi Bernoussi](2027-01-01_31-2026_438220.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (826)
+## Clôturés (830)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 65/12/FNC/2026 | [Achat de matériel et mobilier de bureau](2026-12-30_65-12-FNC-2026_437889.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 30/12/2026 15:30 | 21/DR-GUELMIM/2026 | [Achat de mobilier de bureau au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued Noun.](2026-12-30_21-DR-GUELMIM-2026_437711.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
+| 30/12/2026 15:00 | 66/2026 | [Achat de matériel et mobilier de bureau au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_66-2026_437780.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 30/12/2026 15:00 | 11/26 | [Achat de mobilier de bureau destiné à la Fédération des Chambres Marocaines de Commerce, d'Industrie et de Services (FCM](2026-12-30_11-26_437745.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
 | 30/12/2026 14:10 | 26/DR-CASABLANCA/2026 | [Achat de Mobilier de bureau pour les directions provinciales relevant de la Direction Régionale de l’Entraide Nationale ](2026-12-30_26-DR-CASABLANCA-2026_437811.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA, MOHAMMADIA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SIDI BENNOUR |
 | 30/12/2026 14:00 | AVISN58/2026 | [: Achat de matériel de bureau pour le compte de l’Ecole Nationale de l’Intelligence Artificielle et du Digital de Berkan](2026-12-30_AVISN58-2026_437654.md) | ECOLE NATIONALE DE L'INTELLIGNCE ARTIFICIELLE ET DU DIGITAL - BERKANE | BERKANE |
 | 30/12/2026 14:00 | 25/DR-CASABLANCA/2026 | [l’acquisition de matériel de bureau pour le centre de protection sociale commune Hed Soualem à Berrechid relevant de la ](2026-12-30_25-DR-CASABLANCA-2026_437800.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |
@@ -191,7 +191,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | BC-149-PR-2026 | [Fourniture et pose de mobilier, d’articles d’aménagement, de décoration et d’équipement destinés au Centre d’Accueil et ](2026-12-28_BC-149-PR-2026_435964.md) | PRESIDENCE DE L'UNIVERSITE HASSAN I | SETTAT |
 | 28/12/2026 10:00 | 31/12/PUCD/2026 | [Achat de Matériel de bureau au profit du Pôle des Etudes Doctorales de l’Université Chouaib Doukkali d’El Jadida.](2026-12-28_31-12-PUCD-2026_435963.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 28/12/2026 10:00 | 36/12/PUCD/2026 | [Achat de mobilier de bureau au profit de la Plateforme Technologique de l’Université Chouaib Doukkali d’El Jadida.](2026-12-28_36-12-PUCD-2026_436554.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 10:00 | 26/DR-DAKHLA/2026 | [Acquisition de mobilier de bureau au profit de la direction régionale de l’entraide nationale de DAKHLA OUED EDDAHAB](2026-12-28_26-DR-DAKHLA-2026_436825.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE DAKHLA OUED EDDAHAB | DAKHLA |
-| 28/12/2026 10:00 | 17/2026 | [Achat de Matériel de bureau au profit du centre d’excellence de la Faculté des Sciences Juridiques et Politiques d’El Ja](2026-12-28_17-2026_436794.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 10:00 | 80//ESTKS/2026 | [Fourniture, installation et mise en service d’une fontaine d’eau filtrée au profit de l’Ecole supérieure de Technologie ](2026-12-28_80-ESTKS-2026_436746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 28/12/2026 10:00 | 79/ESTKS/2026 | [Achat de mobilier de bureau au profit de l’Ecole supérieure de Technologie d’El Kelâa des Sraghna.](2026-12-28_79-ESTKS-2026_436741.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |

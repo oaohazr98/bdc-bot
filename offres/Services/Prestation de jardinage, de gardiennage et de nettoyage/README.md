@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (38)
+## ⏳ En cours (40)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | 27/2026 | [Nettoyage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l’Aménagement du Te](2026-12-30_27-2026_437803.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
-| 30/12/2026 15:00 | 26/2026 | [Surveillance et Gardiennage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l](2026-12-30_26-2026_437791.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
-| 30/12/2026 15:15 | 91/ONSSA/DRFM/2026 | [Prestations de jardinage, de fourniture de végétaux et d’entretien des espaces verts de la Direction Régionale de l’ONSS](2026-12-30_91-ONSSA-DRFM-2026_437856.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU |
 | 31/12/2026 12:00 | 167/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_167-2026_438312.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD, JERADA, BERKANE, FIGUIG |
 | 31/12/2026 12:00 | 30/ADS-CRTTA/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de l’Agence de Développement Social à Tanger et à A](2026-12-31_30-ADS-CRTTA-2026_438295.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
 | 31/12/2026 12:00 | 29/ADS-CRTTA/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de l’Agence de Développement Social à Tanger et ](2026-12-31_29-ADS-CRTTA-2026_438291.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
@@ -41,14 +38,22 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:00 | 02/12/FNC/2026 | [Nettoyage et entretien de propreté de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12 mois (du 1 janvie](2026-12-31_02-12-FNC-2026_438589.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 17:00 | 01/12/FNC/2026 | [prestation de jardinage, entretien des espaces verts de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12](2026-12-31_01-12-FNC-2026_438585.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 19:00 | 21/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-31_21-2026_438697.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
+| 01/01/2027 15:00 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438776.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE GUELMIM | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
+| 01/01/2027 15:30 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438793.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 02/01/2027 10:30 | 02/CRD/2027 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2027-01-02_02-CRD-2027_438770.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
+| 02/01/2027 10:30 | 01/CRD/2027 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2027-01-02_01-CRD-2027_438768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
+| 04/01/2027 10:00 | 23/SMGA/DAAJ/2026 | [ENTRETIEN ET NETTOYAGE DES BATIMENTS ADMINISTRATIFS << CHELLAH » GERES PAR LA DIRECTION DES AFFAIRES ADMINISTRATIVES ET ](2027-01-04_23-SMGA-DAAJ-2026_438792.md) | MINISTERE DE L'EQUIPEMENT ET DE L'EAU | RABAT |
 
-## Clôturés (183)
+## Clôturés (186)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:15 | 91/ONSSA/DRFM/2026 | [Prestations de jardinage, de fourniture de végétaux et d’entretien des espaces verts de la Direction Régionale de l’ONSS](2026-12-30_91-ONSSA-DRFM-2026_437856.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU |
+| 30/12/2026 15:00 | 27/2026 | [Nettoyage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l’Aménagement du Te](2026-12-30_27-2026_437803.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
+| 30/12/2026 15:00 | 26/2026 | [Surveillance et Gardiennage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l](2026-12-30_26-2026_437791.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
 | 30/12/2026 14:00 | 001-2027-FCPM-NETTOYAGE | [Prestation nettoyage des locaux administratifs de la Fédération des chambres des pêches maritimes - Rabat.](2026-12-30_001-2027-FCPM-NETTOYAGE_437760.md) | FEDERATION DES CHAMBRES DES PECHES MARITIMES | RABAT |
 | 30/12/2026 14:00 | 27/ADS-CRLA/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-30_27-ADS-CRLA-2026_437725.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 30/12/2026 14:00 | 26/ADS-CRLA/2026 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2026-12-30_26-ADS-CRLA-2026_437719.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
@@ -146,6 +151,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:45 | 07/2026 | [Hygiène et nettoyage des locaux des hôpitaux relevant du centre hospitalier provincial de Sidi Bennour du 01/01/2026 au ](2026-12-23_07-2026_434203.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 12:10 | 1/2027-2 | [Prestation de jardinage, de gardiennage et de nettoyage des locaux de la DELEGATION REGIONALE DE TOURISME DE MARRAKECH-s](2026-12-23_1-2027-2_432876.md) | DELEGUE REGIONAL DE TOURISME MARRAKECH-SAFI | MARRAKECH, ESSAOUIRA, SAFI |
 | 23/12/2026 12:00 | 12/12/FNC/2026 | [Prestation de jardinage et d'entretien des espaces verts de l’Ecole Nationale de Commerce et de Gestion d’Agadir du mois](2026-12-23_12-12-FNC-2026_433503.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 12:00 | 11/12/FNC/2026 | [Prestation de nettoyage et d'entretien de propreté des locaux de l'Ecole Nationale de Commerce et de Gestion d'Agadir Du](2026-12-23_11-12-FNC-2026_433425.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 11:00 | 0033-2026 | [Nettoyage des locaux de l’ONSSA-DR12](2026-12-23_0033-2026_433068.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
-| 23/12/2026 10:00 | OFP/DAL/DAG/SL/N03/2026 | [Entretien et nettoyage des locaux administratifs et des espaces verts du siège de L’OFPPT et son Annexe-Casablanca.](2026-12-23_OFP-DAL-DAG-SL-N03-2026_433158.md) | OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL | CASABLANCA |

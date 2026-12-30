@@ -6,8 +6,6 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | 02-2027-HALIEUTIS-HEBERGEMENT | [Hébergement des participants à la 8ème édition du salon Halieutis à l’hôtel Beach club Agadir](2026-12-30_02-2027-HALIEUTIS-HEBERGEMENT_437823.md) | FEDERATION DES CHAMBRES DES PECHES MARITIMES | AGADIR IDA OU TANANE |
-| 30/12/2026 15:30 | 44/BC/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT AREF CASABLANCA-SETTAT.](2026-12-30_44-BC-2026_437880.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
 | 30/12/2026 16:00 | 17/2026/TDL/CHB | [Achat de prestation d’hébergement (projet FAO-INRA)](2026-12-30_17-2026-TDL-CHB_437879.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 16:30 | 39/2026 | [Frais d’hébergement, restauration (à Cameroun).](2026-12-30_39-2026_438003.md) | Collectivité territoriale de ARBAOUA | MAROC, KENITRA |
 | 30/12/2026 16:30 | 035/FLLAS/2026 | [Prestation de restauration au profit de la Faculté des Langues, Lettres et Arts de Safi.](2026-12-30_035-FLLAS-2026_437967.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS DE SAFI | MAROC, SAFI |
@@ -40,11 +38,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:00 | 05/12/FNC/FEGA/2026 | [RESTAURATION POUR COLLOQUE, FACULTE D’ECONOMIE ET DE GESTION AGADIR.](2026-12-31_05-12-FNC-FEGA-2026_438695.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 20:15 | 06/12/FNC/FEGA/2026 | [RESTAURATION ET PAUSE CAFE POUR COLLOQUE, FACULTE D’ECONOMIE ET DE GESTION AGADIR.](2026-12-31_06-12-FNC-FEGA-2026_438701.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 01/01/2027 16:00 | BC-PH-2026 | [Prestations d’hébergements au profit des responsables du Ministère Délégué Chargé de l'Artisanat et de l’économie Solida](2027-01-01_BC-PH-2026_438765.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | RABAT |
+| 01/01/2027 16:00 | 05/ECIB/2026 | [Prestation de réception, de restauration liés aux actions ou assemblée et activités Du conseil de l’Etablissement de Coo](2027-01-01_05-ECIB-2026_438791.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
+| 04/01/2027 12:00 | 54/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2027-01-04_54-2026-DPJL_438760.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
 
-## Clôturés (561)
+## Clôturés (563)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 44/BC/2026 | [PRESTATIONS DE RESTAURATION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT AREF CASABLANCA-SETTAT.](2026-12-30_44-BC-2026_437880.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
+| 30/12/2026 15:00 | 02-2027-HALIEUTIS-HEBERGEMENT | [Hébergement des participants à la 8ème édition du salon Halieutis à l’hôtel Beach club Agadir](2026-12-30_02-2027-HALIEUTIS-HEBERGEMENT_437823.md) | FEDERATION DES CHAMBRES DES PECHES MARITIMES | AGADIR IDA OU TANANE |
 | 30/12/2026 14:00 | 162/2026 | [Réception organisée au profit du personnel enseignant et administratif](2026-12-30_162-2026_437748.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE SETTAT | SETTAT |
 | 30/12/2026 13:30 | 112/2026/CRRAR | [Prestations de restauration (pause-café et déjeuner) pour 50 personnes, le mardi 23 mars 2027 dans le cadre de l’Atelier](2026-12-30_112-2026-CRRAR_437632.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 30/12/2026 13:00 | 76/26 | [prestation hôtelier , d'hébergement de réception](2026-12-30_76-26_437718.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
@@ -143,5 +145,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:30 | 30/2026 | [Prestations de restauration pour les participants aux formations continues pour le compte du Centre Régional des Métiers](2026-12-24_30-2026_435061.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION BNI MELLAL-KHENIFRA | BENI MELLAL |
 | 24/12/2026 15:30 | 34/2026 | [Restauration et réception à la commune de Bitit](2026-12-24_34-2026_435094.md) | Commune rurale de BITIT | EL-HAJEB |
 | 24/12/2026 15:30 | 51/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master IPDS-ESEFA).](2026-12-24_51-12-HB-2026_434755.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 24/12/2026 15:30 | 50/12/HB/2026 | [Réception et Restauration (Conférence et évènement organisées par Master TEIP-ESEFA).](2026-12-24_50-12-HB-2026_434749.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 24/12/2026 15:00 | 71/BA/IAV/2026 | [Prestation de restauration dans le cadre du Projet 1668.](2026-12-24_71-BA-IAV-2026_435027.md) | INSTITUT AGRONOMIQUE ET VETERINAIRE HASSAN II | RABAT |

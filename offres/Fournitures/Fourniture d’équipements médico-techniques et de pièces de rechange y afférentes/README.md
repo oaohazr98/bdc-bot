@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (17)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 14:30 | 91/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-30_91-2026-EDST_437755.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 30/12/2026 15:45 | HLAT/24/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX (TONO PACHYMETRE)](2026-12-30_HLAT-24-2026_437905.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 30/12/2026 15:50 | HLAT/23/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX](2026-12-30_HLAT-23-2026_437921.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 17:00 | 53-2026 | [Acquisition d’un résecteur monopolaire complet pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_53-2026_438040.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 17:15 | 55-2026 | [Acquisition de plaques neutres réutilisables pour bistouri électrique pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_55-2026_438066.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 17:15 | 54-2026 | [Acquisition d’un jeu de sondes pour lithotriptie pneumatique](2026-12-30_54-2026_438062.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
@@ -27,10 +24,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
-## Clôturés (111)
+## Clôturés (114)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:50 | HLAT/23/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX](2026-12-30_HLAT-23-2026_437921.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 15:45 | HLAT/24/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX (TONO PACHYMETRE)](2026-12-30_HLAT-24-2026_437905.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 14:30 | 91/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-30_91-2026-EDST_437755.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 30/12/2026 14:00 | 103/2026/DMSPSD | [Achat matériels médicaux technique destinées aux SRES relevant de la Délégation du Ministère de la Santé et de la Protec](2026-12-30_103-2026-DMSPSD_437799.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 29/12/2026 15:00 | 60/2026/81700 | [Acquisition d’un réfrigérateur vitré pour pharmacie et laboratoire d’analyse médicale pour la polyclinique CNSS SETTAT.](2026-12-29_60-2026-81700_437374.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 29/12/2026 10:00 | 112/2026 | [Acquisition d’une couveuse](2026-12-29_112-2026_436426.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
@@ -128,6 +128,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 17:45 | 71/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE D’ALHOCEIMA](2026-12-11_71-2026_426581.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | AL HOCEIMA |
 | 11/12/2026 17:15 | 97/2026/DMSPST | [L’acquisition d’un moniteur fœtal et un doppler fœtal au profit des ESSP relevant de la délégation de ministère de la Sa](2026-12-11_97-2026-DMSPST_426561.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
 | 11/12/2026 17:00 | 69/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE DE CHICHAOUA](2026-12-11_69-2026_426538.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | CHICHAOUA |
-| 11/12/2026 16:30 | 47/2026/CHP/FBS | [Achat de matériel Médicotechniques au profit du CHP Fkih ben Saleh](2026-12-11_47-2026-CHP-FBS_426436.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
-| 11/12/2026 16:05 | 89/2026/DMSPST/ANNULATION | [L’acquisition d’un moniteur fœtal et un doppler fœtal au profit des ESSP relevant de la délégation de ministère de la Sa](2026-12-11_89-2026-DMSPST-ANNULATION_426442.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 11/12/2026 16:05 | 113/2026 | [achat des Moniteurs Multiparamétrique, des Thermo-Hygromètres numériques mural et les Thermomètres Numériques pour le ce](2026-12-11_113-2026_426412.md) | CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA | MAROC, KHENIFRA |

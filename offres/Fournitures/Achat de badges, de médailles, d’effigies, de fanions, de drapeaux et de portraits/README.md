@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:30 | 68/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_68-2026_437789.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
-| 30/12/2026 15:30 | 74/2026 | [Achat de badges pour le personnel des établissements sanitaires relevant de la délégation provinciale de la santé et de ](2026-12-30_74-2026_437647.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 30/12/2026 16:29 | 95/2026 | [ACHAT DE DRAPEAUX](2026-12-30_95-2026_438018.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | 18/12/FNC/2026 | [Achat de Portrait de SA MAJESTE et des Drapeaux au profit de l’ENSIASD Taroudant](2026-12-31_18-12-FNC-2026_438322.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
@@ -16,11 +14,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 14:45 | 501/ENA/2026 | [Achat de Drapeaux nationaux et portraits officiels pour l'ENA de Meknès](2026-12-31_501-ENA-2026_435705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 21:30 | 101/2026/LOARC | [ACHAT DE PORTRAITS DE SA MAJESTÉ LE ROI MOHAMED VI, DE DRAPEAUX ET DE PLAQUES DE SIGNALISATION EN PVC](2026-12-31_101-2026-LOARC_438732.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
+| 04/01/2027 12:00 | 22/2026 | [Prestation d’achat de cadeaux pour la clôture de la compagne de sensibilisation du programme TAHFIZ-NISWA.](2027-01-04_22-2026_438777.md) | REGION de ORIENTAL | OUJDA-ANGAD |
 
-## Clôturés (137)
+## Clôturés (139)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 68/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_68-2026_437789.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
+| 30/12/2026 15:30 | 74/2026 | [Achat de badges pour le personnel des établissements sanitaires relevant de la délégation provinciale de la santé et de ](2026-12-30_74-2026_437647.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
 | 30/12/2026 14:00 | 52/2026 | [Achat des drapeaux pour réception et cérémonies officielles.](2026-12-30_52-2026_437767.md) | CITE UNIVERSITAIRE SAFI | SAFI |
 | 30/12/2026 14:00 | 16/2026 | [Achat de matériel de fêtes et de pavoisement](2026-12-30_16-2026_437732.md) | Arrondissement de AL-FIDA | CASABLANCA |
 | 30/12/2026 14:00 | 16/FON/DRCATTH/2026 | [Achat de portraits officiels pour le compte de la Direction Régionale du Conseil Agricole de Tanger- Tétouan- Al Hoceima](2026-12-30_16-FON-DRCATTH-2026_437687.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
@@ -119,5 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 20/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET PAVOISEMENT Commune Sidi Hcine](2026-12-14_20-2026_426545.md) | Commune de SIDI HCINE | KHENIFRA |
 | 14/12/2026 12:00 | 29/2026 | [Acquisition de trophées et de diplômes avec porte-documents.](2026-12-14_29-2026_426963.md) | COMMUNE HAD BOUMOUSSA | FQUIH BEN SALAH |
 | 14/12/2026 12:00 | 28/2026 | [Achat petit matériel fongible de décoration et de pavoisement](2026-12-14_28-2026_428603.md) | Commune rurale de AL MAJJATIA OULED TALEB | MEDIOUNA |
-| 14/12/2026 12:00 | 14/12/FOC/26 | [Achat de drapeau pour la FLASH AM](2026-12-14_14-12-FOC-26_429228.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 14/12/2026 10:00 | 39/2026 | [Achat des mats des drapeau](2026-12-14_39-2026_427775.md) | Commune rurale de ALNIF | TINGHIR |

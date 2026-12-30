@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:30 | 10-2026 | [Achat des Câbles](2026-12-30_10-2026_437907.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:00 | 66/2026 | [Achat de matériel et petit outillage.](2026-12-30_66-2026_437922.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:20 | 04-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-30_04-26-BF-ERMO_437924.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 30/12/2026 20:45 | 44/2026 | [Achat de fournitures informatiques et de logiciel au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_44-2026_437626.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
@@ -16,10 +15,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:25 | 252/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_252-2026_438549.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 21:15 | 27/FNC/2026 | [Achat de matériel technique](2026-12-31_27-FNC-2026_438728.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (145)
+## Clôturés (146)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 10-2026 | [Achat des Câbles](2026-12-30_10-2026_437907.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 12:00 | 184/ESTS/2026 | [Achat de matériel informatique Envoie de la Fiche Technique signé et cacheté obligatoire avant l'ouverture de l'avis d'a](2026-12-30_184-ESTS-2026_437605.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 12:00 | 151/2026 | [Achat cartouche de toner authentique pour des immprimantes: MFP M477fnw et MFP M479fnw](2026-12-30_151-2026_437584.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BENI MELLAL | MAROC, BENI MELLAL |
 | 30/12/2026 12:00 | 75/FSTBM/2026 | [Achat de disques SSD internes pour matériel informatique pour les structures de recherche et départements de la Faculté ](2026-12-30_75-FSTBM-2026_437551.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -119,4 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 12:00 | 59/2026/DRHSOHH | [Achat de toners pour imprimantes et photocopieurs.](2026-12-15_59-2026-DRHSOHH_426776.md) | CNSS DIRECTION REGIONALE HAY SIDI OTHMANE HAY HASSANI | CASABLANCA |
 | 15/12/2026 11:00 | 32/2026 | [Achat de toner au profit de la commune d’ER-RICH](2026-12-15_32-2026_428669.md) | Commune urbaine de ER-RICH | MIDELT |
 | 15/12/2026 10:00 | 51/CNESTEN/2026 | [Acquisition de 03 carte électronique pour le système de protection périmétrique (y compris l’installation et la mise en ](2026-12-15_51-CNESTEN-2026_426764.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |
-| 15/12/2026 10:00 | 31/CNESTEN/2026 | [Acquisition et livraison de pièces de rechange pour le matériel informatique pour le CNESTEN](2026-12-15_31-CNESTEN-2026_425749.md) | CENTRE NATIONAL DE L'ENERGIE, DES SCIENCES ET DES TECHNIQUES NUCLEAIRES | MAROC, KENITRA |

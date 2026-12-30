@@ -2,13 +2,14 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 16:00 | 16/2026 | [Travaux de raccordement au réseau d'eau potable de 18 (dix-huit) écoles primaires relevant de la direction provinciale d](2026-12-30_16-2026_437902.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LARACHE | LARACHE |
 | 31/12/2026 12:00 | 36/2026 | [Electrification de 12 foyers aux différents douars : LOUIZA, LAHOUID,Milli, DAYAA LHAMRA, ISALALEN, JERAOUA, ET COMMUNE ](2026-12-31_36-2026_436318.md) | COMMUNE DE FEZOUANE | BERKANE |
 | 31/12/2026 19:00 | 57/BC/2026 | [TRAVAUX DE BRANCHEMENT AU RESEAUX PUBLIC DE L’EAUX POTABLE DU CENTRE DE FORMATION DU PRESCOLAIRE RELEVANT DE LA DIRECTIO](2026-12-31_57-BC-2026_438702.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’EL HAJEB | EL-HAJEB |
+| 01/01/2027 13:00 | 39/BG/2026 | [ELECTRIFICATION PREMIERE CATEGORIE SIEGE ANNEXE ENNASSIM ET ANNEXE ELWOROUD ET LOGEMENT CAÏD ANNEXE ELWOROUD ET CAÏD ANN](2027-01-01_39-BG-2026_438773.md) | Gouverneur de la Province de Tinghir | TINGHIR |
 
 ## Clôturés (75)
 

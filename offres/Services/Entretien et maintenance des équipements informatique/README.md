@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:00 | 74/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_74-CAO-2026_437850.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 30/12/2026 15:30 | 34/2026/Menara | [Entretien et réparation courant de matériel informatique.](2026-12-30_34-2026-Menara_437910.md) | Arrondissement MENARA | MAROC, MARRAKECH |
 | 30/12/2026 18:40 | BC57/DR-FES/2026 | [Entretien et réparation du matériel de la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et des cen](2026-12-30_BC57-DR-FES-2026_438119.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 19:00 | 129/FSTE-2026 | [Entretien et réparation du matériel informatique et logiciels](2026-12-30_129-FSTE-2026_438120.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 20:00 | 39/2026 | [Entretien et réparation du matériel d’impression au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_39-2026_434120.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
@@ -20,10 +18,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 18:20 | 61/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_61-2026-BC-AMSSNuR_438682.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 31/12/2026 20:30 | 65/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-31_65-2026-DR4-ONSSA_437981.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 
-## Clôturés (103)
+## Clôturés (105)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 34/2026/Menara | [Entretien et réparation courant de matériel informatique.](2026-12-30_34-2026-Menara_437910.md) | Arrondissement MENARA | MAROC, MARRAKECH |
+| 30/12/2026 15:00 | 74/CAO/2026 | [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_74-CAO-2026_437850.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 30/12/2026 13:50 | 73/CAO/2026 | ❌ [Entretien et remplacement des pièces de Photocopieur Konica Minolta bizhub C360i en faveur de la chambre d'artisanat de ](2026-12-30_73-CAO-2026_437779.md) | CHAMBRE DE L'ARTISANAT DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 29/12/2026 16:00 | 29/2026/DRANEF-SM/SAF | [Entretien et réparation du matériel informatique (imprimantes et ordinateurs) relevant de la Direction Régionale de l'AN](2026-12-29_29-2026-DRANEF-SM-SAF_437437.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, TAROUDANNT, TIZNIT |
 | 29/12/2026 14:00 | 30/FONC/DRCAFM/2025 | [Prestation d’entretien et de réparation du matériel informatique pour le compte de la Direction Régionale du Conseil Agr](2026-12-29_30-FONC-DRCAFM-2025_437465.md) | OFFICE NATIONAL DU CONSEIL AGRICOLE DIRECTION REGIONALE FES MEKNES | MEKNES |
@@ -122,5 +122,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 11/12/2026 15:00 | 36/PT/BG/2026 | [Entretien et réparation matériel informatique au siège de la province de Tan-Tan](2026-12-11_36-PT-BG-2026_426245.md) | GOUVERNEUR DE LA PROVINCE DE TAN TAN | TAN-TAN |
 | 11/12/2026 15:00 | 19/CONSULTATION/2026/DRA-DT | [REPARATION ET INSTALATION DE MACHINE IMPRIMENTE HP LASER,](2026-12-11_19-CONSULTATION-2026-DRA-DT_426223.md) | DIRECTION REGIONALE DE L’AGRICULTURE DRAA - TAFILALET | ERRACHIDIA |
 | 11/12/2026 14:30 | Consultation-105/2026 | [Entretien et réparation des imprimantes et photocopieurs pour le compte de l’Ecole Nationale des Sciences Appliquées de ](2026-12-11_Consultation-105-2026_426149.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES BENI MELLAL | BENI MELLAL |
-| 11/12/2026 14:00 | 39/2026/DRCTTH | [ENTRETIEN ET MAINTENANCE INFORMATIQUE AU PROFIT DE LA DIRECTION REGIONALE DE LA CULTURE REGION TANGER TETOUAN AL HOCEIMA](2026-12-11_39-2026-DRCTTH_426107.md) | DIRECTEUR REGIONAL DE LA CULTURE TANGER-TETOUAN-AL HOCEIMA | TANGER-ASSILAH |
-| 11/12/2026 14:00 | 45-2026 | [Maintenance et réparation de photocopieurs multifonctions au profit de l'ENAM.](2026-12-11_45-2026_426078.md) | ECOLE NATIONALE D'ARCHITECTURE MARRAKECH | MARRAKECH |

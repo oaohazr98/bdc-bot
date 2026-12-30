@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (30)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 14:40 | 21/FNC/2026 | [Achat de matériel audio-visuel](2026-12-30_21-FNC-2026_437840.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 30/12/2026 15:20 | 72-ESEFB-2026 | [Acquisition d’équipements audiovisuels au profit de l’École Supérieure de l’Éducation et de la Formation de Berrechid.](2026-12-30_72-ESEFB-2026_437762.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 30/12/2026 16:20 | 11-2026 | [Achat de matériel audio-visuel](2026-12-30_11-2026_437965.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 17:10 | 24/DR-BENIMELLAL/2026 | [Acquisition du matériel de sonorisation destiné au siège de la Direction régionale de l'Entraide Nationale à la région d](2026-12-30_24-DR-BENIMELLAL-2026_438064.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
 | 30/12/2026 17:32 | BCN52/PDR-FES/2026 | [L’ achat d’ appareil photo pour Espace Multifonction pour femme EMF AL KARIA TAOUNATE relevant de la Direction Régionale](2026-12-30_BCN52-PDR-FES-2026_438070.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | TAOUNATE |
@@ -19,6 +17,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 12:00 | 121/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-31_121-2026_438245.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
 | 31/12/2026 12:00 | 28V/2026/FDAS | [Achat de matériels audiovisuel pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-31_28V-2026-FDAS_438243.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 116/FSR/2026 | [Achat de matériel audiovisuel pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_116-FSR-2026_438148.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | 117/FSR/2026 | [Achat de matériel audiovisuel (Ecran mural) pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_117-FSR-2026_438247.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 12:15 | 59/12/FNC/2026 | [Acquisition d’un Haut-parleur pour le département de Géologie de la Faculté des Sciences D’El Jadida.](2026-12-31_59-12-FNC-2026_438233.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 13:00 | 176/2026/FSJES/UMI | [ACHAT DES TELEPHONES PORTABLES](2026-12-31_176-2026-FSJES-UMI_438352.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 31/12/2026 13:00 | BCHPAS/46/2026 | [Achat de matériel technique (connecteurs pour téléviseurs)](2026-12-31_BCHPAS-46-2026_438337.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -37,10 +36,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:00 | 15/FNC/2026 | [Achat de matériel audiovisuel](2026-12-31_15-FNC-2026_438717.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 20:15 | 26/FNC/2026 | [Achat de matériel audio visuel](2026-12-31_26-FNC-2026_438720.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (248)
+## Clôturés (250)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:20 | 72-ESEFB-2026 | [Acquisition d’équipements audiovisuels au profit de l’École Supérieure de l’Éducation et de la Formation de Berrechid.](2026-12-30_72-ESEFB-2026_437762.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
+| 30/12/2026 14:40 | 21/FNC/2026 | [Achat de matériel audio-visuel](2026-12-30_21-FNC-2026_437840.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 30/12/2026 12:00 | 23/20216 | ❌ [Décision d’annulation concernant le bon de commande n°21/2026](2026-12-30_23-20216_436097.md) | Commune rurale de TAFERSIT | DRIOUCH |
 | 30/12/2026 10:00 | 35/FEGKS/2026 | [Achat de matériel audio-visuel pour la Faculté d’Économie et de Gestion El Kelâa des Sraghna.](2026-12-30_35-FEGKS-2026_437511.md) | FACULTE D'ECONOMIE ET DE GESTION D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 29/12/2026 23:40 | 73/FSTBM/2026 | [Fourniture de matériel et accessoires de sonorisation des Amphis de la Faculté des Sciences et Techniques Beni Mellal](2026-12-29_73-FSTBM-2026_437539.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -139,5 +140,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 21/2026 | [achat de matériel audiovisuel, sonore et de mise en lumiére](2026-12-21_21-2026_432445.md) | Commune rurale de TAFERSIT | DRIOUCH |
 | 21/12/2026 11:00 | 32/2026 | [Achat de matériel audiovisuel au profit de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_32-2026_433515.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
 | 21/12/2026 10:30 | 105/FSTM/2026 | [Achat de matériel audiovisuel (Solution de visioconférence) pour la FSTM](2026-12-21_105-FSTM-2026_432899.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 21/12/2026 10:00 | 83/I2S/2026 | [Achat, livraison, montage, formation et mise en service de matériel audiovisuels destinés à l'Institut des Sciences du S](2026-12-21_83-I2S-2026_432498.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 21/12/2026 10:00 | 76/2026 | [Achat d'un écran LED intérieur (pitch ≤ 2,5 mm) pour l'amphithéâtre de l'École Nationale des Sciences Appliquées de Khou](2026-12-21_76-2026_432207.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |

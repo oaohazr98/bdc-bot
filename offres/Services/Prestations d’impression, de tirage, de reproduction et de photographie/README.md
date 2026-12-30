@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (35)
+## ⏳ En cours (33)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 14:20 | 27/DR-CASABLANCA/2026 | [Impression des diplômes attribués aux lauréats des CEF relevant de la Direction Régionale de l’Entraide Nationale Casabl](2026-12-30_27-DR-CASABLANCA-2026_437818.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
-| 30/12/2026 15:00 | 90/ONSSA/DRFM/2026 | [Fourniture, conception et impression de cachets administratifs pour la direction régionale de l’ONSSA de Fès-Meknès](2026-12-30_90-ONSSA-DRFM-2026_437833.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
-| 30/12/2026 15:10 | 31/2026 | [Frais d'impression au profit du laboratoire de LARGESS de la FEG d’El Jadida au titre de l’année 2026.](2026-12-30_31-2026_437885.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 30/12/2026 15:30 | OFP/DRSM/22/2026/CMC | [Edition des feuilles d’examen en faveur de la Cité des Métiers et des Compétences Souss-Massa.](2026-12-30_OFP-DRSM-22-2026-CMC_437901.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
 | 30/12/2026 16:00 | 72/ENSIAS/2026 | [Prestation d'impression.](2026-12-30_72-ENSIAS-2026_437591.md) | ECOLE NATIONALE SUPERIEUR D'INFORMATIQUE ET D'ANALYSE DES SYSTEMES | RABAT |
 | 30/12/2026 16:30 | BC/33/2026 | [PRESTATION D'IMPRESSION ET REPRODUCTION PHOTOGRAPHIQUE](2026-12-30_BC-33-2026_437995.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 16:45 | 45/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-30_45-BC-2026_438030.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
@@ -40,12 +36,18 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 21:00 | 2026/DP/15 | [PRESTATIONS D’IMPRESSION](2026-12-31_2026-DP-15_438725.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
+| 01/01/2027 14:00 | 11/2026/Annulation | ❌ [Décision annulation avis BC 11/2026 : Le présent bon de commande est annulé en raison d’incomplétude de document relatif](2027-01-01_11-2026-Annulation_438774.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN REGION GUELMIM -OUED NOUN | GUELMIM |
+| 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (376)
+## Clôturés (380)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | OFP/DRSM/22/2026/CMC | [Edition des feuilles d’examen en faveur de la Cité des Métiers et des Compétences Souss-Massa.](2026-12-30_OFP-DRSM-22-2026-CMC_437901.md) | OFPPT/DIRECTION REGIONALE DE SOUS MASSA - DRAA | AGADIR IDA OU TANANE |
+| 30/12/2026 15:10 | 31/2026 | [Frais d'impression au profit du laboratoire de LARGESS de la FEG d’El Jadida au titre de l’année 2026.](2026-12-30_31-2026_437885.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 15:00 | 90/ONSSA/DRFM/2026 | [Fourniture, conception et impression de cachets administratifs pour la direction régionale de l’ONSSA de Fès-Meknès](2026-12-30_90-ONSSA-DRFM-2026_437833.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
+| 30/12/2026 14:20 | 27/DR-CASABLANCA/2026 | [Impression des diplômes attribués aux lauréats des CEF relevant de la Direction Régionale de l’Entraide Nationale Casabl](2026-12-30_27-DR-CASABLANCA-2026_437818.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 30/12/2026 14:00 | 39/2026/AUKH | [Conception ,Personnalisation ,Impression et Fourniture des agendas et des Coffrets VIP et Standards pour le compte de l’](2026-12-30_39-2026-AUKH_437500.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
 | 30/12/2026 14:00 | 26/2026/ABHDON | [IMPRESSION DES DOCUMENTS AU PROFIT DE L’ABHDON.](2026-12-30_26-2026-ABHDON_437768.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM |
 | 30/12/2026 13:00 | 138/FSJESO/2026 | [Impression de l’ouvrage « Sociologie du travail social au Maroc : du discours à la pratique » au profit de la FSJESO.](2026-12-30_138-FSJESO-2026_437685.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
@@ -142,7 +144,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 03/12/HB/2026 | [Impression d’ouvrage dans le cadre du projet « ibn khaldoun » pour le compte de la faculté des lettres et des sciences h](2026-12-25_03-12-HB-2026_435415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 12:00 | 91/I2S/2026 | [Prestation d’impression d’agendas.](2026-12-25_91-I2S-2026_435491.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 25/12/2026 12:00 | 62/12/FNC/2026 | [Impression d'ouvrages en faveur de l'équipe de recherche LARLANCO.](2026-12-25_62-12-FNC-2026_435397.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 10:00 | 37/2026/AUKH | [Conception, Personnalisation, Impression et Fourniture des agendas et des Coffrets VIP et Standards pour le compte de l’](2026-12-25_37-2026-AUKH_434121.md) | AGENCE URBAINE DE KHEMISSET | KHEMISSET |
-| 25/12/2026 10:00 | 03/12/FNC/2026 | [Impression du Livre pour laboratoire de recherche: " مناهج النقد الفقهي عند مالكية الغرب الإسلامي " deuxième édition](2026-12-25_03-12-FNC-2026_435218.md) | FACULTE DE CHARIAA DE AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
-| 25/12/2026 09:00 | 108/26 | [Impression de livre intitulé"التربية الدامجة في عصر التيكنولوجيا الذكية و التحديات الفرص الراهنة و الرهانات المستقبلية '](2026-12-25_108-26_434920.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
-| 25/12/2026 09:00 | 107/26 | [Impression de livre intitulé"الدرس البلاغي بالمغرب و منهج علمائه في تعريف المسطلح'' au profit de l'ENS de Meknès](2026-12-25_107-26_434914.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |

@@ -2,11 +2,13 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 22:30 | 80/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-31_80-2026_438742.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
+| 01/01/2027 14:00 | 27/2026 | [Travaux de raccordement au réseau d’assainissement et de curage au centre de zaggota – commune de zaggota](2027-01-01_27-2026_438778.md) | Commune rurale de ZAGGOTA | SIDI KACEM |
+| 04/01/2027 12:00 | 26/2026 | ❌ [Travaux de raccordement au réseau d’assainissement et de curage au centre de zaggota – commune de zaggota](2027-01-04_26-2026_438769.md) | Commune rurale de ZAGGOTA | SIDI KACEM |
 
 ## Clôturés (19)
 

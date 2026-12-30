@@ -2,17 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (74)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 14:30 | 59/2026 | [Travaux d'aménagement du bâtiment abritant le centre régional du développement des capacités à Sidi Slimane relevant de ](2026-12-30_59-2026_437813.md) | ENTRAIDE NATIONALE | SIDI SLIMANE |
-| 30/12/2026 14:30 | 17/2026 | [Aménagement du bâtiment administratif :Fourniture et installation de réseau internet et système de vidéosurveillance ave](2026-12-30_17-2026_437743.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
-| 30/12/2026 15:00 | 134/2026/CHM6M | [La Réalisation des Travaux de Mise à Niveau des urgences Pédiatriques de l'hôpital Mère-Enfant relevant du Centre Hospit](2026-12-30_134-2026-CHM6M_437851.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
-| 30/12/2026 15:00 | 165/2026 | [Travaux d'entretien d'un bloc sanitaire et du magasin de fournitures](2026-12-30_165-2026_437847.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 30/12/2026 15:00 | 53/2026 | [Travaux de peinture et de finition de la salle de réunion de l’École Supérieure Roi Fahd de Traduction – Tanger.](2026-12-30_53-2026_437827.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
-| 30/12/2026 15:30 | 07-2026 | [Aménagement 4 salles d’étude au niveau du FSJPT](2026-12-30_07-2026_437903.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
-| 30/12/2026 15:30 | 54/2026 | [Prestations de réalisation des installations des équipements de la salle de réunion de l’École Supérieure Roi Fahd de Tr](2026-12-30_54-2026_437870.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 30/12/2026 16:00 | 08/2026/ANLCA | [Travaux d’aménagement des Locaux de l’Agence Nationale de Lutte Contre l’Analphabétisme – Direction Régionale de Drâa-Ta](2026-12-30_08-2026-ANLCA_437636.md) | AGENCE NATIONALE DE LUTTE CONTRE L'ANALPHABETISME | ERRACHIDIA |
 | 30/12/2026 16:00 | 04/2026 | [Travaux d’aménagement des agences de la région RSK](2026-12-30_04-2026_437920.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE RABAT SALE KENITRA | RABAT, KENITRA, KHEMISSET, SIDI KACEM |
 | 30/12/2026 16:00 | 19-2026 | [Entretien et réparation des immeubles à usage professionnel du Complexe de formation professionnelle de Berrechid : four](2026-12-30_19-2026_437829.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BERRECHID | MAROC, BERRECHID |
@@ -88,10 +81,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 | 11/01/2027 12:00 | 138/2026 | [la synchronisation de l'ordre des phases au niveau de l'installation électrique du CC Mechraa Belksiri.](2027-01-11_138-2026_438217.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (844)
+## Clôturés (851)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 07-2026 | [Aménagement 4 salles d’étude au niveau du FSJPT](2026-12-30_07-2026_437903.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 30/12/2026 15:30 | 54/2026 | [Prestations de réalisation des installations des équipements de la salle de réunion de l’École Supérieure Roi Fahd de Tr](2026-12-30_54-2026_437870.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
+| 30/12/2026 15:00 | 134/2026/CHM6M | [La Réalisation des Travaux de Mise à Niveau des urgences Pédiatriques de l'hôpital Mère-Enfant relevant du Centre Hospit](2026-12-30_134-2026-CHM6M_437851.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
+| 30/12/2026 15:00 | 165/2026 | [Travaux d'entretien d'un bloc sanitaire et du magasin de fournitures](2026-12-30_165-2026_437847.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 30/12/2026 15:00 | 53/2026 | [Travaux de peinture et de finition de la salle de réunion de l’École Supérieure Roi Fahd de Traduction – Tanger.](2026-12-30_53-2026_437827.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
+| 30/12/2026 14:30 | 59/2026 | [Travaux d'aménagement du bâtiment abritant le centre régional du développement des capacités à Sidi Slimane relevant de ](2026-12-30_59-2026_437813.md) | ENTRAIDE NATIONALE | SIDI SLIMANE |
+| 30/12/2026 14:30 | 17/2026 | [Aménagement du bâtiment administratif :Fourniture et installation de réseau internet et système de vidéosurveillance ave](2026-12-30_17-2026_437743.md) | Commune rurale de AIT OUASSIF | MAROC, TINGHIR |
 | 30/12/2026 14:00 | 146/2026/ENSAO | [Travaux d’aménagement et de réparation et de remise en état](2026-12-30_146-2026-ENSAO_437627.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 14:00 | 03/2026 | [Travaux d’entretien et de réparation de d’hôtel pédagogique et de l’Internat de l’ISHR Laâyoune du Complexe de formation](2026-12-30_03-2026_437677.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE LAAYOUNE | LAAYOUNE |
 | 30/12/2026 14:00 | 93/2026 | [Travaux d'entretien et réparation des portes blindes et des cellules des détenus pour le compte de la maison cen trale m](2026-12-30_93-2026_437601.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
@@ -185,10 +185,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 52/2026 | [Réalisation d'une expertise technique du matériels, mobiliers, petit matériel, petit outillage et accessoires hors servi](2026-12-28_52-2026_435798.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 28/12/2026 10:00 | 203/HB/FSK/2026 | [Achat de fournitures et de supports de communication (20FC/2024)](2026-12-28_203-HB-FSK-2026_436823.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 | 28/12/2026 10:00 | 87/2026/EDST | [Travaux d’entretien de service de maternité d’hôpital civil Saniat R’mel relevant de la District Sanitaire de la provinc](2026-12-28_87-2026-EDST_436723.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 28/12/2026 10:00 | 34/2026 | [Fourniture et pose des plaques de signalisation aux diverses formations relevant du district sanitaire Mohammedia](2026-12-28_34-2026_437233.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
-| 28/12/2026 10:00 | 75/26 | [travaux d’aménagement](2026-12-28_75-26_437221.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 28/12/2026 10:00 | 41/ENSAH/2026 | [Travaux d’entretien et réparation des Salles Pédagogiques au profit de L’École Nationale des Sciences Appliquées d’Al Ho](2026-12-28_41-ENSAH-2026_437214.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
-| 28/12/2026 10:00 | 184/2026 | [Fourniture et pose de garde-corps personnalisé pour la Faculté de Médecine et de Pharmacie de Casablanca](2026-12-28_184-2026_437136.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE CASABLANCA | CASABLANCA |
-| 28/12/2026 10:00 | 115/FSTM/2026 | [Travaux d’aménagement d’une buvette au profit des fonctionnaires de la FSTM](2026-12-28_115-FSTM-2026_437124.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 28/12/2026 09:45 | 21/2026/CP | [TRAVAUX D’AMÉNAGEMENT DU PARC PROVINCIAL ET DAR DIAFA A LA VILLE DE BOUJDOUR](2026-12-28_21-2026-CP_428420.md) | Province de BOUJDOUR | BOUJDOUR |
-| 28/12/2026 09:30 | 12/2026 | [TRAVAUX D’AMENAGEMENT DES LOCAUX DU DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI.](2026-12-28_12-2026_436344.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |

@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (40)
+## ⏳ En cours (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:10 | HLAT/21/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-21-2026_437855.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 30/12/2026 15:15 | HLAT/22/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-22-2026_437875.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 30/12/2026 15:30 | 62/12/FNC/2026 | [Achat de fournitures informatique.](2026-12-30_62-12-FNC-2026_437854.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 30/12/2026 16:00 | 65/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-30_65-2026_437913.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 16:35 | 13/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_13-2026_438014.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 30/12/2026 16:50 | 94/2026/EDST | [Achat d’outillage électricité destinés au service ingénierie et maintenance du district sanitaire de Tétouan.](2026-12-30_94-2026-EDST_437998.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
@@ -46,11 +43,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:25 | 67/2026/CRRAE | [Achat de Fourniture Informatique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-31_67-2026-CRRAE_438624.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 17:00 | 93/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-31_93-2026-DRF_438640.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 01/01/2027 14:00 | 94/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2027-01-01_94-2026-DRF_438780.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (405)
+## Clôturés (408)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:30 | 62/12/FNC/2026 | [Achat de fournitures informatique.](2026-12-30_62-12-FNC-2026_437854.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
+| 30/12/2026 15:15 | HLAT/22/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-22-2026_437875.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 30/12/2026 15:10 | HLAT/21/2026 | [ACHAT DE FONGIBLES INFORMATIQUES](2026-12-30_HLAT-21-2026_437855.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 14:15 | 23/2026 | [Achat de fournitures informatiques pour le compte de la Direction Régionale de l'ONSSA de Souss Massa](2026-12-30_23-2026_437772.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 14:00 | 199FCT-FSAC/2026 | [Achat de fournitures informatiques pour Département de biologie (DB-FSAC)](2026-12-30_199FCT-FSAC-2026_437773.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 14:00 | 392FSTM/2026 | [Achat de fournitures informatiques](2026-12-30_392FSTM-2026_437741.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
@@ -148,6 +149,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | BCN53/SDLRSTP/2026 | [l’achat de fourniture informatique.](2026-12-24_BCN53-SDLRSTP-2026_434804.md) | SOCIETE DE DEVELOPPEMENT LOCAL RABAT SALE TEMARA PRESTATIONS | SALE |
 | 24/12/2026 12:00 | 07/2026/ANEPCE | [Achat de Fournitures Informatiques pour le besoin de la direction régionale de l’ANEP du Centre Est](2026-12-24_07-2026-ANEPCE_434680.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE EST | FES |
 | 24/12/2026 12:00 | 34/12/FOC/26 | [ACHAT DE FOURNITURE INFORMATIQUE AU PROFIT DE LA FLASH.](2026-12-24_34-12-FOC-26_434652.md) | FACULTE DES LANGUES, DES ARTS ET DES SCIENCES HUMAINES AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 24/12/2026 12:00 | 12/2026 | [ACHAT DE FOURNITURE POUR EINFORMATIQUE](2026-12-24_12-2026_434638.md) | Arrondissement de AL-FIDA | CASABLANCA |
-| 24/12/2026 12:00 | 117/FSTE-2026 | [Achat de fourniture informatique destiné au Département de Géosciences de la FST Errachidia](2026-12-24_117-FSTE-2026_434320.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 24/12/2026 12:00 | 40/2026 | [Achat de disque dur externe au profit de la FMSN](2026-12-24_40-2026_434748.md) | FONDATION MOHAMMED VI POUR LES OEUVRES SOCIALES DU PERSONNEL DE LA SURETE NATIONALE | RABAT |

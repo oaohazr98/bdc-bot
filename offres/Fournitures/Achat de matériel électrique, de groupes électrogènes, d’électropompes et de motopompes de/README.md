@@ -6,16 +6,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 15:10 | 35/TIG/2026. | [Fourniture et installation d’une pompe immergée au puits du douar imsker , commune Tigouga, province de Taroudant](2026-12-30_35-TIG-2026_437861.md) | C.T. de TIGOUGA | TAROUDANNT |
 | 30/12/2026 16:30 | 03/DAR/2026 | [Achat de matériel pour l’élevage de poulets fermiers](2026-12-30_03-DAR-2026_437642.md) | GOUVERNEUR DE KHEMISSET | KHEMISSET |
 | 31/12/2026 09:00 | 68/2026 | [Fourniture, Installation et Mise en Service d’une Centrale Photovoltaïque au Siège de l’Agence Urbaine d’El Jadida-Sidi ](2026-12-31_68-2026_438110.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 31/12/2026 09:00 | 67/2026 | [Fourniture, Installation et Mise en Service des Projecteurs Solaires LED au Siège de l’Agence Urbaine d’El Jadida-Sidi B](2026-12-31_67-2026_438104.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 31/12/2026 16:00 | 06/CEA-INFRASTRUCTURE/2026 | [la fourniture, l'installation, le paramétrage et la mise en service de quatre(04) caméras de vidéosurveillance extérieur](2026-12-31_06-CEA-INFRASTRUCTURE-2026_438577.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 06/01/2027 10:00 | 01/be/2027 | [Acquisition des pompes immergées pour divers puits de la commune](2027-01-06_01-be-2027_438775.md) | Commune TAKATE | ESSAOUIRA |
 
-## Clôturés (76)
+## Clôturés (77)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 15:10 | 35/TIG/2026. | [Fourniture et installation d’une pompe immergée au puits du douar imsker , commune Tigouga, province de Taroudant](2026-12-30_35-TIG-2026_437861.md) | C.T. de TIGOUGA | TAROUDANNT |
 | 30/12/2026 13:00 | 11/2026/CARMS | [Fourniture et installation d'une pompe de relevage pour fosse](2026-12-30_11-2026-CARMS_437513.md) | CHAMBRE D'AGRICULTURE DE LA REGION MARRAKECH SAFI | MARRAKECH |
 | 28/12/2026 18:00 | CFAZ25/2026 | [Fourniture, pose et mise en service d'une pompe submersible avec broyeur intégré, destinée au relevage des eaux usées no](2026-12-28_CFAZ25-2026_437005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 28/12/2026 15:00 | 45/12/PUCD/2026 | [Achat de matériel scientifique au profit du laboratoire LEE-4 de la Faculté des sciences d’El Jadida dans le cadre proje](2026-12-28_45-12-PUCD-2026_437227.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
