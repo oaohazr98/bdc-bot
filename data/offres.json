@@ -1392012,5 +1392012,1121 @@
   ],
   "fiche": "offres/Fournitures/Achat d’habillement/2027-01-07_BC01-2027-ABHS_438794.md",
   "ajoute_le": "30/12/2026 16:35"
+ },
+ "438813": {
+  "id": 438813,
+  "ref": "15/2026/SDR-CSD",
+  "objet": "Achat de fournitures de bureau pour le compte de la société de Développement Régional Casablanca Settat Développement",
+  "acheteur": "SDR CASABLANCA SETTAT DEVELOPPEMENT",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "30/12/2026 18:45",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438813",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "CACHET AUTOMATIQUE C30 – ENCRE BLEU",
+    "specs": "CACHET AUTOMATIQUE C30 – ENCRE BLEU",
+    "Unité de mesure": "u",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "CACHET GRIFFE R40 – ENCRE BLEU",
+    "specs": "CACHET GRIFFE R40 – ENCRE BLEU",
+    "Unité de mesure": "u",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "CACHET ROND DIAMETRE 45 mm – ENCRE ROUGE",
+    "specs": "CACHET ROND DIAMETRE 45 mm – ENCRE ROUGE",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "CACHET TYPE TRODAT 4911 – 38 x 14 mm – ENCRE BLEU",
+    "specs": "CACHET TYPE TRODAT 4911 – 38 x 14 mm – ENCRE BLEU",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "CACHET TYPE TRODAT 4913 – 58 x 22 mm – ENCRE BLEU",
+    "specs": "CACHET TYPE TRODAT 4913 – 58 x 22 mm – ENCRE BLEU",
+    "Unité de mesure": "u",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "67 du reglement desmarches delaSDR.",
+   "Lieu d'execution : Siege de la societe de développement Regional Casablanca-Settat Developpement -Parc Industriel Ahl Loughlam Essalam 2, Batiment de Services 1er étage ArrondissementSidiMoumen,Prefectured'arrondissementsSidiBernoussi,CASABLANCA.",
+   "Delai d'execution : 2 jours ouvrables, a partir de la date de notification de l'attribution du bon de commande.",
+   "Les concurrents doivent deposerleursdossiersparvoieélectronique dansleportaildes marches publics www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 15-2026-SDR.CSD.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438813/58397127"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2027-01-04_15-2026-SDR-CSD_438813.md",
+  "ajoute_le": "30/12/2026 20:24"
+ },
+ "438811": {
+  "id": 438811,
+  "ref": "02/2027",
+  "objet": "LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE IBN ALKHATIB Centre des CPGE LAAYOUNE.",
+  "acheteur": "Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE",
+  "lieu": "LAAYOUNE",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "30/12/2026 18:04",
+  "date_limite": "02/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438811",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Petit déjeuner",
+    "specs": "MENU ORDINAIRE « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "4340",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Déjeuner",
+    "specs": "MENU ORDINAIRE « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "4650",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Diner",
+    "specs": "MENU ORDINAIRE « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "4340",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "F'tour Ramadan",
+    "specs": "MENU DE RAMADAN « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "3080",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Dîner Ramdan",
+    "specs": "MENU DE RAMADAN « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "3080",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "S’hour Ramdan",
+    "specs": "MENU DE RAMADAN « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "3080",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Le lieu d’exécution est L’internat du LYCEE LISSANE EDDINE IBN AL KHATIB Centre des CPGE LAAYOUNE relevant de l’AREF LAAYOUNE SAKIA ALMHAMRA.",
+   "Lieu d’exécution des prestations Repas INTERNAT LYCEE LISSANE EDDINE IBN ALKHATIB",
+   "et mis à la disposition du prestataire du service pour exécution après la certification du Médecin de la santé scolaire. Tout changement dans ce plan doit avoir l’accord de l’administration 5.",
+   "l’établissement et mis à la disposition du prestataire du service pour exécution après la certification du Médecin de la santé scolaire. Tout changement dans ce plan doit avoir l’accord de l’administration.",
+   "PLAT PRINCIPAL (GROSSE PIECE) Viande sans os 02 fois par semaine 120 grammes",
+   "(conventionné) est seul autorisé à prescrire un menu approprié pour les élèves soumis à des conditions d’équilibre diététique ou à un régime spécifique, des menus conséquents seront servis à condition que le directeur de l’établissement concerné en avise le titulaire du bon de commande.",
+   "Il est spécifié que les produits alimentaires devront répondre à toutes les normes de qualité, d’hygiène, de salubrité conformément à la législation en vigueur.",
+   "livraisons des repas doivent s'effectuer selon les horaires fixés par écrit signé en commun accord avec l’administration de l’établissement.",
+   "RECEPTION DES REPAS.",
+   "2. La réception est faite par le directeur de l’établissement, le gestionnaire des services financiers et matériel et le surveillant général de l’internat qui doivent vérifier :",
+   "➢ La conformité aux conditions d’hygiène.",
+   "4. Quand des risques sanitaires sont avérés au moment de la réception des repas ou au cours des contrôles effectués par l’Administration de l’Etablissement, le titulaire sera sommé de retirer immédiatement la consommation des repas contestés, indépendamment des poursuites qui pourraient être engagées dans la législation sur la répression des fraudes et la conformité sanitaire ainsi que des sanctions contractuelles qui pourraient être prises. Le titulaire",
+   "5. Quand le titulaire n’a pas remédié aux anomalies constatées, ou quand il n’a pas procédé à la livraison des repas conformément aux prescriptions de la commande, l’administration de l’établissement est en droit de s’approvisionner immédiatement chez d’autres fournisseurs pour assurer le service au dépend du prestataire. Les dépenses occasionnées seront déduites des factures et de la caution définitive du titulaire en sus des frais relatifs au",
+   "réglementaires.",
+   "2- L'autocontrôle commence de la réception, stockage, transformations, distribution, jusqu'au lavage vaisselle et doit être assisté par un hygiéniste.",
+   "au moins (3) jours dans les conditions exigées par la réglementation en vigueur.",
+   "CONDITIONS PARTICULIERES CONCERNANT LE TITULAIRE.",
+   "➢ La liste nominative avec numéros de CIN ainsi que la qualification du personnel doivent être fournies au Directeur de l’établissement avant son affectation sur le site.",
+   "➢ La répartition du personnel doit se faire de façon à assurer les services dans les bonnes conditions à savoir 06 personnes au moins devraient être présentes au petit déjeuner, 06 personnes pendant le déjeuner et 06 personnes au repas du dîner. Pour le mois du RAMADAN, la totalité de l’équipe doit être présente durant les repas à servir (FTOUR, Dîner et SHOR). En cas de repos hebdomadaire ou congés de quelque nature que ce soit, le",
+   "d) Le prestataire s'engage à appliquer les textes légaux et réglementaires en vigueur en matière de Sécurité Sociale, de Législation du Travail et de Législation Fiscale.",
+   "e) En termes d'hygiène du personnel, le Titulaire devra mettre en application toutes les mesures réglementaires prévues. Un règlement intérieur du Titulaire devra être affiché dans les locaux mis à sa disposition.",
+   "h) Le prestataire aura la responsabilité de la définition des tâches, de l’organisation et de la qualification du personnel. Il indiquera dans sa proposition :",
+   "La liste du personnel et sa qualification ;",
+   "représentant du gérant sur le lieu de service est obligatoire, à défaut un assistant qui aura les pleins pouvoirs de prise de décision et de responsabilité. Une coordination sans faille doit être mise en place entre la production et le self afin d’éviter les arrêts et le manque de produit.",
+   "2. VISITES MEDICALES :"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "CPT SUR BC 02-2027.RCE.CPGE.LSH DV.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438811/58395561"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2027-01-02_02-2027_438811.md",
+  "ajoute_le": "30/12/2026 20:25"
+ },
+ "438809": {
+  "id": 438809,
+  "ref": "10/RDT/2026",
+  "objet": "ACHAT DE FOURNITURES DE BUREAU ET DE PAPETERIE AU PROFIT DU CONSEIL DE LA RÉGION DRÂA-TAFILALET.",
+  "acheteur": "REGION DE DRAA TAFILALET",
+  "lieu": "ERRACHIDIA",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "30/12/2026 18:50",
+  "date_limite": "07/01/2027 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438809",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Agrafes 24/6 cuivrée boite de 1000 ag",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#2",
+    "designation": "Agrafes 8/4 cuivrée boite de 1000 ag",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#3",
+    "designation": "Agrafeuse 12",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#4",
+    "designation": "Agrafeuse 24/6",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#5",
+    "designation": "Bloc-notes A4 (13,5x21) 50 pages",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#6",
+    "designation": "Bloc-notes A5 (13,5x21) 30 pages",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "600",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#7",
+    "designation": "BOITE 12 CRAYONS",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#8",
+    "designation": "Boite de 100 unités trombones plastifiées 25 mm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#9",
+    "designation": "Boite de 12 Stylos pilot bille bleu G-2 07",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#10",
+    "designation": "Boite de 12 Stylos pilot bille noire G-2 07",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#11",
+    "designation": "Boite de 50 Stylos à bille bleu",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#12",
+    "designation": "Boite de 50 Stylos à bille noire",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#13",
+    "designation": "Boite de classement en plastique dos de 12 cm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#14",
+    "designation": "Boite de classement en plastique dos de 4 cm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#15",
+    "designation": "calculatrice simple",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#16",
+    "designation": "cartable noire",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#17",
+    "designation": "chemise à sangle plastififée différentes couleurs",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#18",
+    "designation": "Chevalets rouge",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#19",
+    "designation": "Chevalets vert",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#20",
+    "designation": "Ciseaux de bureau 10 cm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#21",
+    "designation": "Ciseaux de bureau 17 cm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#22",
+    "designation": "Classeur chrono grand format 32x28",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#23",
+    "designation": "corbeille à dossiers 3 etages",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#24",
+    "designation": "corbeille à papier metal 218*280",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#25",
+    "designation": "Cutter rétractable 18 mm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#26",
+    "designation": "Cutter rétractable 9 mm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#27",
+    "designation": "Dateur arab",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#28",
+    "designation": "Dévidoir pour scotch de bureau standard en 19 mm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#29",
+    "designation": "Lot de 20 gommes blanches A 20 pour crayons",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#30",
+    "designation": "Lot de 24 unités de Bâton colle pm 8,2g",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#31",
+    "designation": "Lot de 3 unités de Tube de colle liquide 21g",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#32",
+    "designation": "Marqueur effaçable boite de 12 ,4 couleur",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#33",
+    "designation": "Marqueur permanents boite de 12, 4 couleur",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#34",
+    "designation": "Mouilleur a bille retative",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#35",
+    "designation": "Paquet de 100 couvetures A4 format2l0x297",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#36",
+    "designation": "Paquet de 100 chemise bulle en blanche",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#37",
+    "designation": "Paquet de 100 chemise bulle en bleu",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "Une bonne qualité"
+   },
+   {
+    "num": "#38",
+    "designation": "Paquet de 100 chemise bulle en rouje",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#39",
+    "designation": "Paquet de 100 chemise bulle en vert",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#40",
+    "designation": "PAQUET DE 100 CHEMISE CARTON EN COULEURS",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#41",
+    "designation": "Paquet de 100 Feuillets transparentes format 210x297",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#42",
+    "designation": "Paquet de 12 chemises à rabats Format 32x24 avec élastiques (1er choix)",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#43",
+    "designation": "Parafeure 16 volet 24/32",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#44",
+    "designation": "Parafeure 6 volet 24/32",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#45",
+    "designation": "perforatrice de papier a deux troue",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#46",
+    "designation": "Pochette de 4 fluorescents pointe biseautée 4 couleurs",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#47",
+    "designation": "Port vue 20",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#48",
+    "designation": "Port vue 60",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#49",
+    "designation": "porte document",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#50",
+    "designation": "Ramettes de papier laser A3 80 g/m2 (1er choix)",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#51",
+    "designation": "Ramettes de papier laser A4 80 g/m2 (1er choix)",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#52",
+    "designation": "Registre 2 mains",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#53",
+    "designation": "Registre 3 mains",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#54",
+    "designation": "Registre 4 mains",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#55",
+    "designation": "Registre 5 mains",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#56",
+    "designation": "Règle plat 30cm",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#57",
+    "designation": "Scotch Adhésive d’Emballage Transparent 48mm x l00m",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#58",
+    "designation": "Scotch De 8 Rouleaux De Ruban Adhésif Transparent 550 19mm X 33 M",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#59",
+    "designation": "stick notes différentes couleurs",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   },
+   {
+    "num": "#60",
+    "designation": "Taille crayon",
+    "specs": "Une bonne qualité",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "une caution provisoire de 3000 dh"
+   }
+  ],
+  "conditions": [
+   "corbeille à dossiers 3 etages Unité 20 24",
+   "Marqueur effaçable boite de 12 ,4 couleur Unité 30 33",
+   "Marqueur permanents boite de 12, 4 couleur Unité 20 34",
+   "Total TTC (DH) Garanties exigées :",
+   "Les concurrents doivent constituer une caution provisoire de 3000 dh est envoyer une copie de récépissé à l’adresse électronique : servicemarcherrdt@gmail.com Avant la date fixée pour l’ouverture des devis. Les concurrents n’ayant pas satisfait cette condition seront évincé de la concurrence.",
+   "Le concurrent attributaire doit déposer dans un délai de 48 heures, l’original de la caution provisoire au siège du CONSEIL DE LA RÉGION DRÂA-TAFILALET Le non présentation de la dite la caution provisoire dans le délai imparti entrainera l’écartement automatique de son offre.",
+   "La caution provisoire sera confisquée en cas de désistement du concurrent attributaire ou de non-respect de son engagement à réaliser la prestation.",
+   "Lieu d’exécution : Errachidia Délai de livraison : 20 jours Date et heure limites de réception des devis des concurrents : 07/01/2027 à 09 h 00 Les devis des concurrents doivent être déposés par voie électronique sur le portail des marchés publics, accessible à l’adresse"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC_10_2026_ RDT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438809/58394424"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2027-01-07_10-RDT-2026_438809.md",
+  "ajoute_le": "30/12/2026 20:25"
+ },
+ "438808": {
+  "id": 438808,
+  "ref": "28/2026/ABHDON",
+  "objet": "Restauration Des Participants Aux Réunions Du Conseil D’administration Au Profit De L’agence Du Bassin Hydraulique De Draa Oued Noun.",
+  "acheteur": "Agence du Bassain Hydraulique de DRAA OUED NOUN",
+  "lieu": "TAN-TAN",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "30/12/2026 17:17",
+  "date_limite": "01/01/2027 18:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438808",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Déjeuner à Tan-Tan : Repas servis à table (table de 10 personnes)",
+    "specs": "- Plat n° 1 : Grande salade riche et variée y/c assaisonnement, composée de : salade verte, tomates, concombre, carottes râpées, betteraves, pomme de terre, maïs, riz, haricots verts, poivrons, oignons, olives, œufs durs, thon et avocat… etc., présentée en grand plat par table. - Plat n° 2 : Plat de poisson frais au four (pageot ou courbine), mariné à la chermoula (ail, coriandre, persil, cumin, paprika, citron, huile d’olive), cuit au four sur lit de pommes de terre, tomates, poivrons et carottes, servi avec rondelles de citron et olives. - Plat n° 3 : Tajine de viande de chameau (dromadaire) bien cuite et tendre, mijotée avec oignons, épices marocaines (gingembre, safran, cumin, poivre), garnie de légumes de saison (carottes, pommes de terre, petits pois ou courgettes) ou de pruneaux et amandes grillées, servi en tajine par table. - Dessert : corbeilles de fruits variés de saison (orange, pomme, banane, raisin, ananas… etc.) et/ou dessert sucré (crème caramel, salade de fruits). - Boissons diverses : boissons gazeuses variées (canettes ou bouteilles de 33 cl) et eau minérale plate (bouteilles de 50 cl ou 1,5 l), servies fraîches et à volonté. Le pain doit être frais, bien cuit et servi à volonté. - Service : le prestataire prend à sa charge la mise en place de tout le mobilier et matériel nécessaire à la bonne exécution de la prestation : tables, chaises prestige, nappes prestige, assiettes adéquates, fourchettes, cuillères, couteaux, verres, papier mouchoir, lingettes, chauffe-plats… et le service de ménage et de débarrassage. Le matériel mis en place doit être de première qualité donnant un aspect qui répond aux règles de l’art du service. Le prestataire prend à sa charge la mise en place d’une équipe de serveurs qualifiés en effectifs suffisants pour la bonne exécution du service.",
+    "Unité de mesure": "TABLE",
+    "Quantité": "8",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Eau minérale, gâteaux marocains et thé marocain y compris livraison à Tan-Tan",
+    "specs": "- Eau minérale. - Gâteaux marocains. - Thé marocain. - Le service comprend : tous les outils de présentation (tables, nappes, plateaux, théières, verres, assiettes, papier mouchoir…), le service de ménage et de débarrassage. Le matériel mis en place doit être de première qualité donnant un aspect qui répond aux règles de l’art du service. Le prestataire prend à sa charge la mise en place d’une équipe de serveurs qualifiés en effectifs suffisants pour la bonne exécution du service.",
+    "Unité de mesure": "PERSONNE",
+    "Quantité": "60",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Décoration florale naturelle – salle de réunion",
+    "specs": "- Un (01) grand bateau de fleurs naturelles. - Deux (02) compositions florales naturelles de taille moyenne. - Huit (08) petites compositions florales naturelles.",
+    "Unité de mesure": "U",
+    "Quantité": "11",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution : Tan-Tan.",
+   "Date etheurelimite dereception des devis des concurrents: Q .1 DEC 2026 ..a 18h00.",
+   "NB : Le prestataire doit presenter a 1'administration une copie originale de la caution d'un montant de 2 000,00DH (Deux mille dirhams),et ce dans un delai de 24 heures apres la confirmation de son offre.",
+   "A defaut de fournir les pieces exigees dans les delais impartis, 1'offre du prestataire sera écartée et le maitre d'ouvrage passera au concurrent suivant.",
+   "Les plis des concurrents sont deposés par voie electronique dans le portail des marches publics accessible a1'adresse:www.marchespublics.gov.ma.",
+   "Inscrite au registre de commerce sous le n°:.. a Affiliee a la CNSS sous le n°:",
+   "ARTICLE-2:PIECESCONSTITUTIVESDUBONDECOMMANDE Les pieces constitutives du bon de commande sont :",
+   "ARTICLE-3 :VALIDITEDELACOMMANDE signature de bon de commande par le Directeur de I'Agence du Bassin Hydraulique de Draa Oued Noun.",
+   "ARTICLE -4 : CONDITIONS GENERALES Le prestataire s'engage a executer les prestations conformement a la législation en vigueur.",
+   "l'avis d'achat. La date, I'heure et le lieu de la prestation a Tan-Tan ainsi que le nombre definitif de convives seront confirmes au prestataire au moins 24 heures a l'avance.",
+   "ARTICLE -5 : DELAIS D'EXECUTION Le delai maximum d'execution est de 01 mois a compter de la date de la signature du present Bon de commande.",
+   "ARTICLE -6 : PENALITES DE RETARD 3 En cas de depassement du delai d'execution fixe dans le bon de commande, np (lw nod un) t p aaeno! aneued aun aisad ne nbidde eias !",
+   "montant du bon de commande par jour de retard, sans que le total des penalites ne puisse depasser 10 % du montant dudit bon de commande.",
+   "ARTICLE -7 : MODE DE REGLEMENT Le reglement des prestations realisees par le titulaire au titre du bon de commande issu de la presente consultation sera effectue a la fin de la realisation de toute la prestation.",
+   "representant le montant inscrit aubordereau des prix.",
+   "Le reglement de ces honoraires sera effectue au nom du titulaire du bon de commande lors de la reception de l'ensemble des prestations objet de la presente consultation.",
+   "Le paiement se fera par virement au compte du fournisseur designe dans la factureoudansl'attestationdeRiB.",
+   "normes en la matiere, les prestations decrites dans la presente consultation et se déclare libre de toutes restrictions légales et de toutes obligations envers des tiers qui pourraient restreindre en tout ou en partie I'execution de ses obligations.",
+   "5. Les prestations servies doivent correspondre aux menus et aux normes de qualite requises. En cas de non-conformite (quantité, qualite ou composition), le prestataire doit remplacer les produits concermes sans frais supplementaires.",
+   "MONTANTDUBONDECOMMANDE:",
+   "Enlettres . (Dirhams TTC) LU ETACCEPTEPAR LETITULAIRE ORDONNATEUR Directeur deI'Agence du BassinHydraulique de Draa Oued Noun"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis_d'achat_28-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438808/58393750"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2027-01-01_28-2026-ABHDON_438808.md",
+  "ajoute_le": "30/12/2026 20:26"
+ },
+ "438807": {
+  "id": 438807,
+  "ref": "140/2026",
+  "objet": "Branchement MT du PT du site SDK_901 du réseau National TETRA et Fibre Optique de la DGSN à Jbel Tissera à Sidi Kacem.",
+  "acheteur": "CHEF DE LA SURETE PROVINCIAL DE KENITRA",
+  "lieu": "SIDI KACEM",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "30/12/2026 16:53",
+  "date_limite": "14/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438807",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Pylône métallique galvanise (FTP)",
+    "specs": "Pylône métallique galvanise (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "T",
+    "Quantité": "1.2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Massif de fondation normal (FTP)",
+    "specs": "Massif de fondation normal (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "M3",
+    "Quantité": "7.344",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Menuiserie métallique galvanisée (FTP)",
+    "specs": "Menuiserie métallique galvanisée (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "KG",
+    "Quantité": "160",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "Raccord de dérivation à broche pour réseau HTA nu en Almelec de section adéquate + connecteur HTA pour broche (RDB+CBO)(FTP)",
+    "specs": "Raccord de dérivation à broche pour réseau HTA nu en Almelec de section adéquate + connecteur HTA pour broche (RDB+CBO) (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "Plus value pour remanie nappe 2ème catégorie (Main-d’œuvre)",
+    "specs": "Plus value pour remanie nappe 2ème catégorie (Main-d’œuvre) consistance M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "ACM à C/C 50 A 24 KV Courant nominal de service 400A + terre (FTP)",
+    "specs": "((ACM à C/C 50 A 24 KV Courant nominal de service 400A + terre (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "Transfèrement IACM + terre",
+    "specs": "Transfèrement IACM + terre consistance M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "Transfèrement dans limites chantier d’un armement existant",
+    "specs": "Transfèrement dans limites chantier d’un armement existant consistance M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "Fourniture câble Almelec 34,4 mm2",
+    "specs": "Fourniture câble Almelec 34,4 mm2 consistance F (voir détails ci-joints)",
+    "Unité de mesure": "KG",
+    "Quantité": "6.08",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Transport, déroulage, réglage, compris élagage d’arbres éventuels (sans dessouchage) du conducteur almelec 34,4 mm2",
+    "specs": "Transport, déroulage, réglage, compris éclairage d’arbres éventuels (sans dessouchage) du conducteur almelec 34,4 mm2 consistance M (voir détails ci-joints)",
+    "Unité de mesure": "Km-Unif",
+    "Quantité": "0.06",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Chaine d’isolateur à long fut en matériaux composites norme 11 compris accessoires + pince d’ancrage (isolement 24 KV) (FTP)",
+    "specs": "Chaine d’isolation à long fut en matériaux composites norme 11 compris accessoires + pince d’ancrage (isolement 24 KV) (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Chaine d’isolateur à long fut en matériaux composites norme 11 compris accessoires + pince d’alignement (isolement 24 KV) (FTP)",
+    "specs": "Chaine d’isolateur à long fut en matériaux composites norme 11 compris accessoires + pince d’alignement (isolement 24 KV) (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Chaine d’isolateur à long fut en matériaux composites norme 11 compris accessoires + manchon d’ancrage (isolement 24 KV) (FTP)",
+    "specs": "Chaine d’isolateur à long fut en matériaux composites norme 11 compris accessoires + manchon d’ancrage (isolement 24 KV) (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Plaque d’identification (IRD) grand modèle (FTP)",
+    "specs": "Plaque d’identification (IRD) grand modèle (FTP) consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Génie civil poste de transformation aérien type H61 sur pylône métallique galvanisé type ouvert",
+    "specs": "Génie civil poste de transformation aérien type H61 sur pylône métallique galvanisé type ouvert consistance F+M (voir descriptif ci-joint)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Équipement et montage poste type H61 24 KV triphasé + basse tension",
+    "specs": "Équipement et montage poste type H61 24 KV triphasé + basse tension consistance F+M (voir descriptif ci-joint)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Fourniture transformateur de puissance triphasé 22KV/B2 H61 bornes 24 KV 50 KVA",
+    "specs": "Fourniture transformateur de puissance triphasé 22KV/B2 H61 bornes 24 KV 50 KVA consistance F (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Cabine pour armoire de comptage de dimensions adéquates",
+    "specs": "Cabine pour armoire de comptage de dimensions adéquates consistance F+M (voir détails ci-joints)",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution :Jbel Tissera a Sidi Kacem.",
+   "Delai d'execution : 45 jours. 14_1AN_2027 Date et heure limite dereception des devis des concurrents:- Les plis des concurrents sont disposés par voie électronique dans le portail des marchés publics accessible a l'adressewww.marchespublics.gov.ma.",
+   "visitecontradictoireenpresenced'unrepresentantdelaSRM-RSK.",
+   "Norme HN63Si0)d'unseul depart pour5oKVAavectringlerieetpoignee decommande."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AV 140.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438807/58392767"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2027-01-14_140-2026_438807.md",
+  "ajoute_le": "30/12/2026 20:27"
+ },
+ "438806": {
+  "id": 438806,
+  "ref": "56/2026/FLSHO",
+  "objet": "Achats de matériels informatiques",
+  "acheteur": "FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA",
+  "lieu": "OUJDA-ANGAD",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "30/12/2026 16:42",
+  "date_limite": "02/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438806",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Disque dur SSD externe 512 Gb",
+    "specs": "Disque dur SSD externe 512 Go USB-C 3.2 Gen 2, vitesses de lecture et d’écriture allant jusqu’à 2000 Mo/s.",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Important : • La documentation technique est obligatoire et doit être envoyée, avant la date limite de réception des devis, à l’adresse mail suivante : magasin.flsho@ump.ac.ma, Faute de quoi son offre sera rejetée. • Tout attributaire de bons de command"
+   },
+   {
+    "num": "#2",
+    "designation": "Disque dur SSD externe 1 To",
+    "specs": "Disque dur SSD externe 1 To USB-C 3.2 Gen 2, vitesses de lecture et d’écriture allant jusqu’à 2000 Mo/s.",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Important : • La documentation technique est obligatoire et doit être envoyée, avant la date limite de réception des devis, à l’adresse mail suivante : magasin.flsho@ump.ac.ma, Faute de quoi son offre sera rejetée. • Tout attributaire de bons de command"
+   }
+  ],
+  "conditions": [
+   "La documentation technique est obligatoire et doit être envoyée, avant la date limite de réception des devis, à l’adresse mail suivante : magasin.flsho@ump.ac.ma, Faute de quoi son offre sera rejetée.",
+   "non-livraison, sera exclu de la présente consultation. L’administration se réserve le droit de rejeter toute offre émanant d’un concurrent ayant été défaillant dans le cadre de l’exécution de précédents bons de commande.",
+   "Garanties exigées :",
+   "État : Produit neuf dans son emballage d’origine, jamais utilisé.",
+   "Garantie : 1 AN.",
+   "Ce délai commence à courir à partir du lendemain de la date de la réception de l’article • Lieu de livraison : La Faculté des Lettres et des Sciences Humaines Oujda ; Bd Mohammed VI, 60050 Oujda, Maroc",
+   "Délai d’exécution : 7 jours ;",
+   "Date et heure limites de réception des devis des concurrents : le 02/01/2026 à 10h00 Les plis des concurrents doivent être déposés par voie électronique dans le portail des marchés publics accessible à l’adresse www.marchespublics.gov.ma ;"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 56-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438806/58392631"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2027-01-02_56-2026-FLSHO_438806.md",
+  "ajoute_le": "30/12/2026 20:27"
+ },
+ "438805": {
+  "id": 438805,
+  "ref": "49/2026",
+  "objet": "Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district sanitaire ain chock ) relevant du district sanitaire AIN CHOCK du 05/01/2027 au 30/06/2027",
+  "acheteur": "DISTRICT SANITAIRE AIN CHOCK",
+  "lieu": "CASABLANCA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "30/12/2026 16:29",
+  "date_limite": "02/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438805",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district sanitaire ain chock ) relevant du district sanitaire AIN CHOCK",
+    "specs": "Désherbage des espaces verts. Nettoyage et évacuation des déchets vers la décharge publique, élagage des arbres , palmiers et Arbustes, tonte du gazon, arrosage des plantations, coupe des haies s’il y a lieu, entretien et arrosage des plantes d’intérieurs existants des 9 établissements de soins de santé primaire (centre de soins primaire Ain chock, Laayoune, Dakhla, CDTMR, Al moustakbal, Ennour, Sidi massaoud et Lamkanssa et el Mezabiyine) et siège du district sanitaire AIN CHOCK Avec un passage une fois par mois pour chaque établissement en concertation avec l’administration du district sanitaire AIN CHOCK",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "formations sanitaires(09 Nettoyageetévacuation desdechets etablissementsdesoinsdesante versla decharge publique,elagage des primaireetsiegedudistrict arbres,palmiersetArbustes,tontedu sanitaire ain chock)relevantdu gazon,arrosage desplantations,coupe",
+   "Delaid'execution:DU05/01/2027AU30/06/2027 Visitedeslieux:unevisitedeslieuxavantlaconfirmationlasoumission CASABLANCALe:30/12/2026Signe: DISTRICT SANITAIRE"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AA 49-2026.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438805/58391753"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-02_49-2026_438805.md",
+  "ajoute_le": "30/12/2026 20:27"
  }
 }

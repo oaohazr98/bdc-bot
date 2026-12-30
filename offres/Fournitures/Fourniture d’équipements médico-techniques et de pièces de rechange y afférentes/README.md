@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (17)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 17:00 | 53-2026 | [Acquisition d’un résecteur monopolaire complet pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_53-2026_438040.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 30/12/2026 17:15 | 55-2026 | [Acquisition de plaques neutres réutilisables pour bistouri électrique pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_55-2026_438066.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 30/12/2026 17:15 | 54-2026 | [Acquisition d’un jeu de sondes pour lithotriptie pneumatique](2026-12-30_54-2026_438062.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 30/12/2026 17:25 | 57-2026 | [Acquisition ECG 12 Pistes sur chariote pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_57-2026_438077.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 30/12/2026 17:25 | 56-2026 | [Acquisition Doppler fœtal de poche pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_56-2026_438071.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 30/12/2026 17:30 | 58-2026 | [Acquisition moniteur fœtal (cardiotocographe) avec monitorage maternel pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_58-2026_438081.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
-| 30/12/2026 17:35 | 59-2026 | [Acquisition Moniteur de surveillance multiparamétrique compact (12 pouces minimum) pour le district sanitaire Hôpital La](2026-12-30_59-2026_438086.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 23:50 | 86/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_86-2026_438176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 30/12/2026 23:50 | 85/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-30_85-2026_438174.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 30/12/2026 23:50 | 84/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_84-2026_438155.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
@@ -24,10 +17,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
-## Clôturés (114)
+## Clôturés (121)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 17:35 | 59-2026 | [Acquisition Moniteur de surveillance multiparamétrique compact (12 pouces minimum) pour le district sanitaire Hôpital La](2026-12-30_59-2026_438086.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:30 | 58-2026 | [Acquisition moniteur fœtal (cardiotocographe) avec monitorage maternel pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_58-2026_438081.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:25 | 57-2026 | [Acquisition ECG 12 Pistes sur chariote pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_57-2026_438077.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:25 | 56-2026 | [Acquisition Doppler fœtal de poche pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_56-2026_438071.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:15 | 55-2026 | [Acquisition de plaques neutres réutilisables pour bistouri électrique pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_55-2026_438066.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:15 | 54-2026 | [Acquisition d’un jeu de sondes pour lithotriptie pneumatique](2026-12-30_54-2026_438062.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
+| 30/12/2026 17:00 | 53-2026 | [Acquisition d’un résecteur monopolaire complet pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_53-2026_438040.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 15:50 | HLAT/23/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX](2026-12-30_HLAT-23-2026_437921.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 15:45 | HLAT/24/2026 | [ACHAT DES EQUIPEMENTS BIOMEDICAUX (TONO PACHYMETRE)](2026-12-30_HLAT-24-2026_437905.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 30/12/2026 14:30 | 91/2026/EDST | [ACHAT D'ACCESSOIRES COMPATIBLES AVEC LE GENERATEUR D’ENERGIE CHIRURGICALE ETHICON GEN11 AU PROFIT DE L’HOPITAL DES SPECI](2026-12-30_91-2026-EDST_437755.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
@@ -121,10 +121,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 12:00 | 101/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_101-2026_426786.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 12:00 | 100/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_100-2026_426772.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 12/12/2026 00:00 | 86/chpt/2026 | [Achat de Matériel Médicaux Technique destine au service d’hospitalisation pour le Centre Hospitalier Provincial de Taour](2026-12-12_86-chpt-2026_426748.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 23:47 | 85/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_85-chpt-2026_426742.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 23:00 | 84/chpt/2026 | [Achat de matériel médicaux technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_84-chpt-2026_426728.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 23:00 | 83/chpt/2026 | [Achat De Matériel Médicaux Technique pour le service maternité pour le Centre Hospitalier Provincial de Taourirt.](2026-12-11_83-chpt-2026_426724.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 22:20 | 82/CHPT/2026 | [Achat De Matériel Médicaux Technique Destiné pour le Centre Hospitalier Provincial de Taourirt](2026-12-11_82-CHPT-2026_426706.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |
-| 11/12/2026 17:45 | 71/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE D’ALHOCEIMA](2026-12-11_71-2026_426581.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | AL HOCEIMA |
-| 11/12/2026 17:15 | 97/2026/DMSPST | [L’acquisition d’un moniteur fœtal et un doppler fœtal au profit des ESSP relevant de la délégation de ministère de la Sa](2026-12-11_97-2026-DMSPST_426561.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE TAOURIRTE | TAOURIRT |
-| 11/12/2026 17:00 | 69/2026 | [ACQUISITION DE MATERIEL MEDICAL AU PROFIT DE LA PRISON LOCALE DE CHICHAOUA](2026-12-11_69-2026_426538.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | CHICHAOUA |

@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (9)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 18:00 | 95/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-30_95-FMPM-2026_437941.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 23:30 | 206FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-30_206FCT-FSAC-2026_438189.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 10:00 | 037/2026 | [Achat de matières premières pour laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_037-2026_438203.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 12:00 | 40/12/FNC/2026 | [ACHAT DE PILES](2026-12-31_40-12-FNC-2026_438166.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
@@ -16,10 +15,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 18:45 | 54/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-31_54-12-PUCD-2026_438688.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 31/12/2026 22:40 | 129/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_129-FSR-2026_438736.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (114)
+## Clôturés (115)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 18:00 | 95/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-30_95-FMPM-2026_437941.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 16:30 | 201FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_201FCT-FSAC-2026_437986.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 16:30 | 52/2026 | [Acquisition de matières premières destinées à l’enseignement des filières « Maintenance » et « Conception et Assemblage ](2026-12-30_52-2026_437956.md) | OFPPT/ DIRETION RÉGIONALE CASABLANCA SETTAT | MAROC, NOUACEUR |
 | 30/12/2026 16:30 | 202FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_202FCT-FSAC-2026_438013.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -119,4 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | Consultation134-2026ENSAM | [Achat de matières premières de laboratoire de recherche au profit de L'ENSAM de Meknès](2026-12-16_Consultation134-2026ENSAM_426919.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
 | 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
 | 16/12/2026 12:00 | 44/ESEFO/2026 | ❌ [ACHAT DE MATIÈRE PREMIÈRE - PHYSIQUE INDUSTRIELLE](2026-12-16_44-ESEFO-2026_427447.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |
-| 15/12/2026 14:00 | 049/2026 | [Achat de matières premières pour les travaux de laboratoire et d’enseignement en fabrication numérique au profit de la C](2026-12-15_049-2026_429574.md) | PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA | CASABLANCA |

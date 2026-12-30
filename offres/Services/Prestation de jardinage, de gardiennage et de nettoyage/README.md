@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (41)
+## ⏳ En cours (42)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 02/01/2027 10:00 | 49/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2027-01-02_49-2026_438805.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 02/01/2027 10:30 | 02/CRD/2027 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2027-01-02_02-CRD-2027_438770.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
 | 02/01/2027 10:30 | 01/CRD/2027 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2027-01-02_01-CRD-2027_438768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
 | 04/01/2027 10:00 | 23/SMGA/DAAJ/2026 | [ENTRETIEN ET NETTOYAGE DES BATIMENTS ADMINISTRATIFS << CHELLAH » GERES PAR LA DIRECTION DES AFFAIRES ADMINISTRATIVES ET ](2027-01-04_23-SMGA-DAAJ-2026_438792.md) | MINISTERE DE L'EQUIPEMENT ET DE L'EAU | RABAT |

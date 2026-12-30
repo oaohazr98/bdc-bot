@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (22)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 17:00 | 74/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_74-12-FNC-2026_437846.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:15 | 83/2026 | [Acquisition d’une machine à laver automatique au profit des établissements sanitaires relevant du District Sanitaire M’d](2026-12-30_83-2026_438054.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
-| 30/12/2026 17:30 | BC53/DR-FES/2026 | [Achat de matériel de cuisine destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès](2026-12-30_BC53-DR-FES-2026_438080.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 21:35 | 192/ESTS/2026 | [ACHAT DES ARTICLES DE SPORT](2026-12-30_192-ESTS-2026_438158.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 09:15 | 75/2026 | [ACHAT DES MARMITES DE CUISINE](2026-12-31_75-2026_438121.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
 | 31/12/2026 09:30 | 15/12/FNC/2026 | [Achat des articles de sport au profit de l’ESEFJ](2026-12-31_15-12-FNC-2026_438123.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
@@ -29,10 +26,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 
-## Clôturés (284)
+## Clôturés (287)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 17:30 | BC53/DR-FES/2026 | [Achat de matériel de cuisine destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès](2026-12-30_BC53-DR-FES-2026_438080.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
+| 30/12/2026 17:15 | 83/2026 | [Acquisition d’une machine à laver automatique au profit des établissements sanitaires relevant du District Sanitaire M’d](2026-12-30_83-2026_438054.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 30/12/2026 17:00 | 74/12/FNC/2026 | [Achat d’articles de sport pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_74-12-FNC-2026_437846.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 15:30 | 111/2026 | [Achat d’un lave-vaisselle au profit de l’École Supérieure de Technologie de Meknès (EST Meknès). - La fiche technique do](2026-12-30_111-2026_437710.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
 | 30/12/2026 15:15 | 22/DR-GUELMIM/2026 | [Acquisition du matériel de cuisine au profit de la Direction Régionale de l’Entraide Nationale de la région Guelmim-Oued](2026-12-30_22-DR-GUELMIM-2026_437724.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 15:05 | 505/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-30_505-ENA-2026_437705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -130,6 +130,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
 | 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |
 | 22/12/2026 16:30 | 18/2026 | [L’acquisition, l’installation et la mise en service des équipements frigorifiques au profit de l’internat de ISTA KHOURI](2026-12-22_18-2026_433185.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
-| 22/12/2026 12:15 | 27/DR-MARRAKECH/2026 | [Achat de matériel de cuisine au profit des Directions Provinciales de l’Entraide Nationale de : Safi-Essaouira-El Haouz ](2026-12-22_27-DR-MARRAKECH-2026_433583.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | AL HAOUZ, ESSAOUIRA, SAFI |
-| 22/12/2026 12:00 | BCHPAS/37/2026 | [ACHAT D'ARTICLES HÔTELIER](2026-12-22_BCHPAS-37-2026_432605.md) | HOPITAL ARRAZI - SALE | SALE |
-| 22/12/2026 12:00 | BCHPAS/36/2026 | [ACHAT DE LINGE](2026-12-22_BCHPAS-36-2026_432586.md) | HOPITAL ARRAZI - SALE | SALE |

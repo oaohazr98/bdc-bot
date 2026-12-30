@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (46)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 17:00 | 74/2026 | [Verification, Entretien et Recharge des Extincteurs de la prison locale de Rommani.](2026-12-30_74-2026_437873.md) | DIRECTION DE LA PRISON LOCALE DE ROMMANI | RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE |
-
-## Clôturés (45)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 16:00 | CFAZ26/2026 | [Entretien et Recharge complète des extincteurs au niveau des établissements de formation OFPPT /CFP AZEMMOUR SIDI BENNOU](2026-12-30_CFAZ26-2026_437890.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
 | 30/12/2026 13:00 | 88/2026 | [Prestation de recharge, l'entretien et vérification des extincteurs](2026-12-30_88-2026_434896.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
 | 30/12/2026 12:00 | ACH26-0045 | [Demande de devis pour la vérification et la recharge des extincteurs des fourrières](2026-12-30_ACH26-0045_436371.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |

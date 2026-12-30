@@ -2,23 +2,23 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 17:00 | 93/2026/TDL | [Achat de matériel scientifique.](2026-12-30_93-2026-TDL_437966.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 30/12/2026 17:20 | 12/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT](2026-12-30_12-12-FNC-2026_438075.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
-| 30/12/2026 20:20 | 20/12/FNC/2026 | [Achat de matériel de TP , Dépatement chimie](2026-12-30_20-12-FNC-2026_438143.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 30/12/2026 22:30 | 204FCT-FSAC/2026 | [Achat de matériel scientifique pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatiq](2026-12-30_204FCT-FSAC-2026_438178.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 14:35 | 16/12/INV/2026 | [Achat de matériel scientifique](2026-12-31_16-12-INV-2026_438484.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 22:00 | 84/FSTBM/2026 | [Fourniture et installation de maquette expérimentale photovoltaïque pour laboratoire DATA4EARTH de la Faculté des Scienc](2026-12-31_84-FSTBM-2026_438707.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 22:15 | 210/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-31_210-ESTS-2026_438739.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:20 | 88/FSTBM/2026 | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-31_88-FSTBM-2026_438744.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (129)
+## Clôturés (132)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 20:20 | 20/12/FNC/2026 | [Achat de matériel de TP , Dépatement chimie](2026-12-30_20-12-FNC-2026_438143.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 30/12/2026 17:20 | 12/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT](2026-12-30_12-12-FNC-2026_438075.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 30/12/2026 17:00 | 93/2026/TDL | [Achat de matériel scientifique.](2026-12-30_93-2026-TDL_437966.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 15:00 | 248/2026 | [Acquisition d'un ensemble complet d'analyse électrochimique](2026-12-30_248-2026_437567.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 30/12/2026 14:30 | 33/12/fnc/2026 | [achat de matériel de diagnostic, de recherche, de détection, de signalisation de défaut et de matériel de mesure pour le](2026-12-30_33-12-fnc-2026_437781.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 12:00 | 25/FLSHM/2026 | [Achat de matériel scientifique au profit de la faculté des lettres et des sciences humaines de Marrakech.](2026-12-30_25-FLSHM-2026_437619.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
@@ -116,6 +116,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 16:40 | 150/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-17_150-ESTS-2026_431473.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 17/12/2026 14:30 | 0162/HB/FSK/2026 | [Achat de matériel de mesure dans le cadre de la formation continue LUS : Aménagement Hydroagricoles (LUS-AHAG 37FC/2024)](2026-12-17_0162-HB-FSK-2026_431228.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
-| 17/12/2026 14:00 | 49/FSTBM/2025 | [Matériel scientifique pour le Laboratoire LGB de la Faculté des Sciences et Techniques Béni Mellal](2026-12-17_49-FSTBM-2025_408796.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 17/12/2026 14:00 | 30/2026 | [Achat de matériel scientifique au profit de laboratoire Pr KHABACH 9081072.](2026-12-17_30-2026_431181.md) | FACULTE DES LETTRE ET DES SCIENCES HUMAINES-SAIS FES | FES |
-| 17/12/2026 12:10 | 09/12/FNC/2026 | [Achat de matériel scientifique département chimie](2026-12-17_09-12-FNC-2026_431090.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |

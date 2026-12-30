@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:50 | 48/2026 | [TRAVAUX D'INSTALLATION DE POTEAUX ET CABLAGE BOULEVARD MOHAMED V-COMMUNE DE SETTAT-](2026-12-30_48-2026_438039.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
-| 30/12/2026 19:00 | 95/2026/TDL | [Travaux d’aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-30_95-2026-TDL_438106.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 20:55 | 45/2026 | [fournitures et pose des climatiseurs pour les salles informatiques de l'école supérieure de Technologie Khénifra.](2026-12-30_45-2026_437701.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 21:30 | 74/FSTBM/2026 | [Fourniture et installation de matériel et accessoires divers nécessaires pour le réseau internet aux salles de TP d'info](2026-12-30_74-FSTBM-2026_437540.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
@@ -31,10 +29,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (217)
+## Clôturés (219)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 19:00 | 95/2026/TDL | [Travaux d’aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-30_95-2026-TDL_438106.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 16:50 | 48/2026 | [TRAVAUX D'INSTALLATION DE POTEAUX ET CABLAGE BOULEVARD MOHAMED V-COMMUNE DE SETTAT-](2026-12-30_48-2026_438039.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 30/12/2026 16:30 | 13-2026 | [Installation Complète des vidéoprojecteurs](2026-12-30_13-2026_438007.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:15 | BC/32/2026 | [Installation technique, raccordement et mise en service complète de deux climatiseurs Split mural Inverter pour le compt](2026-12-30_BC-32-2026_437980.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
 | 30/12/2026 16:00 | 61F/2026 | [Travaux d'installation de matériel divers](2026-12-30_61F-2026_437955.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
@@ -133,5 +133,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 169/2026/FSJES/UMI | [TRAVAUX D'EXTENSION ET DE CENTRALISATION DES CAMÉRAS DE SURVEILLANCE DANS LES LOCAUX DE LA FSJES MEKNES](2026-12-21_169-2026-FSJES-UMI_433064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 19/12/2026 20:00 | 73/2026 | [Fourniture et installation d’une pompe à eau au douar Ait Ihy](2026-12-19_73-2026_432907.md) | Collectivité territoriale de ARBAA AIT AHMED | TIZNIT |
 | 19/12/2026 15:00 | 92/2026 | [Acquisition et installation de caméras de surveillance pour le compte de la Faculté des Sciences de Tétouan.](2026-12-19_92-2026_432617.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 18/12/2026 21:00 | 32/2026 | [TRAVAUX D'EXECUTION DES RALENTISSEURS EN ENROBE BITUMINEUX COLORE, DE LA SIGNALISATION HORIZONTALE ET VERTICALE A LA VIL](2026-12-18_32-2026_431975.md) | Commune urbaine de ASSA | ASSA-ZAG |
-| 18/12/2026 18:00 | 31/2026 | [Equipement de puit Lamhadi Par des plaques D’Energie Solaire et Accessoires au Douar LAMHADI , Commune M’ramer -](2026-12-18_31-2026_432232.md) | Commune M'RAMER | ESSAOUIRA |

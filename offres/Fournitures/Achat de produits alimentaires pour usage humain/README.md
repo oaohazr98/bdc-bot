@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:45 | 28/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-30_28-2026_438034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
-| 30/12/2026 17:00 | 84/12/FNC/2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_84-12-FNC-2026_437948.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 18:00 | 65/2026/81700 | [Achat des des produits alimentaires pour la polyclinique CNSS SETTAT.](2026-12-30_65-2026-81700_438029.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 10:00 | 30/2026 | [Déjeuners pour l'organisation de : امتحانات الطور الثاني 2026](2026-12-31_30-2026_437994.md) | Dar El Hadith El Hassania | RABAT |
 | 31/12/2026 14:00 | 55/2026 | [ACHAT DE LA MATIERE D’OEUVRE “EPICERIE” AU PROFIT DE L’ISTA NADOR](2026-12-31_55-2026_438406.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 31/12/2026 14:42 | 125/2026/81000 | [Achats produits alimentaire](2026-12-31_125-2026-81000_438492.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
@@ -18,10 +15,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:15 | 20/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES](2026-12-31_20-12-FNC-2026_438652.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 22:30 | 28/DR-LAAYOUNE/2026 | [Achat de denrées alimentaires destinées aux personnes en difficulté relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_28-DR-LAAYOUNE-2026_438747.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 
-## Clôturés (131)
+## Clôturés (134)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 18:00 | 65/2026/81700 | [Achat des des produits alimentaires pour la polyclinique CNSS SETTAT.](2026-12-30_65-2026-81700_438029.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
+| 30/12/2026 17:00 | 84/12/FNC/2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_84-12-FNC-2026_437948.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 16:45 | 28/2026 | [Acquisition des produits alimentaires pour usage humain destiné à l’internat l’ISTA Khouribga produit Viande et Abats, V](2026-12-30_28-2026_438034.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 30/12/2026 16:15 | 12MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-30_12MOPLLOUDAYA-BF-2026_437976.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 30/12/2026 15:00 | BC39/2026/CMR | [Fourniture des produits alimentaires pour le compte de la CMR](2026-12-30_BC39-2026-CMR_437810.md) | LA CAISSE MAROCAINE DES RETRAITES | RABAT |
 | 30/12/2026 10:00 | 23/2026 | [ACHAT DE PRODUITS ALIMENTAIRES A USAGE HUMAIN AU PROFIT DU CONSEIL PROVINCIAL D'EL-HAJEB](2026-12-30_23-2026_437529.md) | Province de EL HAJEB | EL-HAJEB |
@@ -119,6 +119,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 122/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-14_122-2026-ISTAHTT_428632.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
 | 14/12/2026 12:00 | 07MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (VIANDE, VOLAILLE ET POISSON) pour la formation des filières aide cuisinier au sein du Centr](2026-12-14_07MOPLLOUDAYA-BF-2026_427899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
 | 14/12/2026 12:00 | 09/12/fnc/2026 | [besoins alimentaires](2026-12-14_09-12-fnc-2026_428196.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
-| 14/12/2026 12:00 | 08MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (Fruits et Légumes) pour la formation des filières aide cuisinier au sein du Centre de forma](2026-12-14_08MOPLLOUDAYA-BF-2026_427484.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |
-| 14/12/2026 11:00 | 56/2026/HZ | [Produit alimentaire pour le compte de la DPETL d'Al Haouz](2026-12-14_56-2026-HZ_427652.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ELHAOUZ | AL HAOUZ |
-| 14/12/2026 11:00 | 52/2026 | [Achat de produits alimentaires (Fête Manifeste de l’Indépendance, Fête du Travail et les sessions ordinaires et extraord](2026-12-14_52-2026_426768.md) | COMMUNE DE RISLANE | BERKANE |

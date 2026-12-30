@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (15)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 18:00 | 49/2026 | [Travaux d'approfondissement manuel d'un puit existant (creusement supplémentaire avec cuvelage, captage et accessoires) ](2026-12-30_49-2026_438091.md) | Commune rurale de S. ABDELLAH OU SAID | TAROUDANNT |
 | 30/12/2026 21:00 | -47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_47-2026_438140.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 30/12/2026 22:00 | 48/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_48-2026_438145.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 31/12/2026 10:00 | 72/2026 | [Fourniture et pose d’abris à structure métallique légère pour le stationnement des véhicules du personnel de la Directio](2026-12-31_72-2026_437988.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
@@ -22,10 +21,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
 | 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
 
-## Clôturés (244)
+## Clôturés (245)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 18:00 | 49/2026 | [Travaux d'approfondissement manuel d'un puit existant (creusement supplémentaire avec cuvelage, captage et accessoires) ](2026-12-30_49-2026_438091.md) | Commune rurale de S. ABDELLAH OU SAID | TAROUDANNT |
 | 30/12/2026 15:00 | 29/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_29-2026_437841.md) | Commune BOURROUS | REHAMNA |
 | 30/12/2026 14:30 | 55/2026/BC/ORTAF | [TRAVAUX DE CONSTRUCTION D’UN DALLOT DOUBLE SUR LA PISTE RELIANT RN 15 ET AIN DOUN AU DOUAR BOUAYACH À LA CT AMERCID PROV](2026-12-30_55-2026-BC-ORTAF_437582.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | MIDELT |
 | 30/12/2026 14:00 | 28/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad Ouasslam](2026-12-30_28-2026_437763.md) | Commune BOURROUS | REHAMNA |
@@ -125,4 +125,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 54/2026 | [Travaux d’aménagement du mur de clôture des cimetières au sien de la commune](2026-12-21_54-2026_432941.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
 | 21/12/2026 09:00 | 82/12/FNC/2026 | [Travaux d’entretien et de réparation du réseau électrique : la remise en état du câble d’alimentation électrique desserv](2026-12-21_82-12-FNC-2026_432787.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |
 | 19/12/2026 17:00 | 38/2026CB | [Travaux d'aménagement du cimetière communal de Bejaâd par creusement de fosses funéraires.](2026-12-19_38-2026CB_432573.md) | Commune urbaine de BEJAAD | KHOURIBGA |
-| 19/12/2026 16:15 | 33/2026 | [TRAVAUX DE CONSTRUCTION DE DEUX SALLES DE PRESCOLAIRE A LA COMMUNE TERRITORIALE LAMHADI AU NIVEAU DE DOUAR OULED M’HAMME](2026-12-19_33-2026_432815.md) | C.T. LAMHADI | TAROUDANNT |

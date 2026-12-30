@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 17:00 | 29/FLSHM/2026 | [Achat de fournitures de menuiserie au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_29-FLSHM-2026_438048.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 30/12/2026 17:00 | 87/12/FNC2026 | [Achat de fourniture d’électricité pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_87-12-FNC2026_437970.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:10 | 64/2026/EACCE | [Fourniture et livraison de socles porte-drapeaux et de chevalets en bois](2026-12-30_64-2026-EACCE_438056.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
-| 30/12/2026 17:40 | 114/2026/ESTg/GSTTTA | [Achat d’articles et accessoires de plomberie pour district sanitaire de Tanger](2026-12-30_114-2026-ESTg-GSTTTA_438085.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 30/12/2026 18:00 | 31/2026/CRRAK | [Achat de fournitures diverses](2026-12-30_31-2026-CRRAK_438027.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 30/12/2026 22:10 | 242/2026 | [Achat d'articles de droguerie à usage artistique destinés à la réalisation de travaux de peinture et de décoration dans ](2026-12-30_242-2026_438175.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 12:00 | 16/12/FNC/2026 | [Achat d'outillage et de matériel d'atelier](2026-12-31_16-12-FNC-2026_438305.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 12:00 | 122/FSR/2026 | [Achat d'articles de plomberie pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_122-FSR-2026_438259.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -36,10 +31,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:30 | 28/2026/CRRAAGD | [Achat de fournitures diverses au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-31_28-2026-CRRAAGD_438629.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
 | 06/01/2027 11:00 | 02/be/2027 | [Achat de conduites et accessoires hydrauliques pour le réseau d'alimentation en eau potable.](2027-01-06_02-be-2027_438782.md) | Commune TAKATE | ESSAOUIRA |
 
-## Clôturés (601)
+## Clôturés (606)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 18:00 | 31/2026/CRRAK | [Achat de fournitures diverses](2026-12-30_31-2026-CRRAK_438027.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
+| 30/12/2026 17:40 | 114/2026/ESTg/GSTTTA | [Achat d’articles et accessoires de plomberie pour district sanitaire de Tanger](2026-12-30_114-2026-ESTg-GSTTTA_438085.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 17:10 | 64/2026/EACCE | [Fourniture et livraison de socles porte-drapeaux et de chevalets en bois](2026-12-30_64-2026-EACCE_438056.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | CASABLANCA |
+| 30/12/2026 17:00 | 29/FLSHM/2026 | [Achat de fournitures de menuiserie au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_29-FLSHM-2026_438048.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 17:00 | 87/12/FNC2026 | [Achat de fourniture d’électricité pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_87-12-FNC2026_437970.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 16:15 | 55/2026 | [fourniture des équipements d’éclairage de la salle de réunion de l’École Supérieure Roi Fahd de Traduction – Tanger.](2026-12-30_55-2026_437985.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 30/12/2026 16:10 | 167/2026 | [Acquisition de fournitures de plomberie](2026-12-30_167-2026_437940.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 30/12/2026 16:10 | 188/ESTS/2026 | [Achat d'article de droguerie et d'électricité.](2026-12-30_188-ESTS-2026_437782.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -135,8 +135,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | CMC-FM58/2026 | [Achat de matière d’œuvre et de petit outillage destinés à la formation pour la CMC Fès-Meknès](2026-12-25_CMC-FM58-2026_435660.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
 | 25/12/2026 16:00 | 147/2026 | [Acquisition de fournitures de plomberie](2026-12-25_147-2026_435652.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 25/12/2026 15:20 | 45/2026/FLDM | [Achat de fournitures électriques au profit de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de Fès.](2026-12-25_45-2026-FLDM_435679.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
-| 25/12/2026 15:00 | 15/FLSHM/2026 | [Achat de fournitures électriques au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-25_15-FLSHM-2026_435744.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 25/12/2026 15:00 | 52/2026 | [Acquisition et installation d’une cuvette WC complète – Marque ROCA ou similaire au profit de l’agences Dakhla .](2026-12-25_52-2026_435719.md) | CNSS DIRECTION REGIONALE DAKHLA- OUED EDDAHAB | DAKHLA |
-| 25/12/2026 15:00 | 44/2026/FLDM | [Achat de fournitures de plomberie au profit de la Faculté des Lettres et des Sciences Humaines Dhar El Mahraz de Fès.](2026-12-25_44-2026-FLDM_435649.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DHAR EL MEHRAZ FES | FES |
-| 25/12/2026 15:00 | 104/2026 | [ACHAT DE MATERIEL DE PLOMBERIE AU PROFIT DE L’EST DE MEKNÈS - Envoi de la fiche technique obligatoire à l'adresse email ](2026-12-25_104-2026_434814.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - MEKNES | MEKNES |
-| 25/12/2026 14:45 | 37/2026 | [Achat de matériel électrique et d’éclairage au profit du District Sanitaire Casa-Anfa.](2026-12-25_37-2026_435726.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |

@@ -2,16 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (32)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:45 | 168/2026 | [Acquisition de matériel d'enseignement](2026-12-30_168-2026_438032.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 30/12/2026 17:00 | 140/FSJESO/2026 | [Acquisition de matériel d’enseignement au profit de la FSJESO](2026-12-30_140-FSJESO-2026_437964.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
-| 30/12/2026 17:00 | 89/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_89-12-FNC2026_437993.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:00 | 88/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_88-12-FNC2026_437987.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:35 | 77/26 | [achat de matériels scientifiques](2026-12-30_77-26_438078.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 30/12/2026 18:15 | 147/2026/ENSAO | [Conception, fourniture, installation et mise en service d'un prototype de panneaux solaires photovoltaïques destiné à se](2026-12-30_147-2026-ENSAO_438109.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 30/12/2026 23:30 | 207FCT-FSAC/2026 | [Achat de Matériel d'enseignement pour commission pédagogique (CP-FSAC)](2026-12-30_207FCT-FSAC-2026_438191.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 38/12/fnc/2026 | [achat de matériels d’enseignement au profit de l’ENSA-Agadir 2026.](2026-12-31_38-12-fnc-2026_438274.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | AV-63-ESTS-2026 | [Achat de matériel d’enseignement : écrans interactifs](2026-12-31_AV-63-ESTS-2026_438270.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
@@ -39,10 +33,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:35 | 212/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_212-ESTS-2026_438748.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (198)
+## Clôturés (204)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 18:15 | 147/2026/ENSAO | [Conception, fourniture, installation et mise en service d'un prototype de panneaux solaires photovoltaïques destiné à se](2026-12-30_147-2026-ENSAO_438109.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 30/12/2026 17:35 | 77/26 | [achat de matériels scientifiques](2026-12-30_77-26_438078.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 30/12/2026 17:00 | 140/FSJESO/2026 | [Acquisition de matériel d’enseignement au profit de la FSJESO](2026-12-30_140-FSJESO-2026_437964.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES D'OUJDA | OUJDA-ANGAD |
+| 30/12/2026 17:00 | 89/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_89-12-FNC2026_437993.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:00 | 88/12/FNC2026 | [Achat de matériel d’enseignement pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_88-12-FNC2026_437987.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 16:45 | 168/2026 | [Acquisition de matériel d'enseignement](2026-12-30_168-2026_438032.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 30/12/2026 16:25 | 04-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-30_04-26-BI-PRD_438002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
 | 30/12/2026 15:00 | 64/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_64-2026_437726.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
 | 30/12/2026 15:00 | 63/2026 | [Achat de matériel d’enseignement au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_63-2026_437723.md) | ECOLE NORMALE SUPERIEURE DE FES | FES |
@@ -137,9 +137,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 21/12/2026 15:00 | QH03/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière ODAO destinés à l](2026-12-21_QH03-2026_433708.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 21/12/2026 12:00 | AA_BC_72_2026ACAD | [Achat de fournitures d’enseignement au profit de l’Education non Formelle - relevant de la direction provinciale de Jera](2026-12-21_AA_BC_72_2026ACAD_432322.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 21/12/2026 11:00 | OFPPT/DRBK/CFP-BM2-05PL/2026 | [Achat de la matière d'œuvre et petits outillages pour la filière : Coiffure destinée à la formation au niveau de Centre ](2026-12-21_OFPPT-DRBK-CFP-BM2-05PL-2026_432807.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BENI MELLAL 2 | BENI MELLAL |
-| 21/12/2026 10:30 | 07/2026/BF/CFP | [Achat de la matière d'œuvre et petit outillage pour la formation au sein du CFP ESSAOUIRA "Fournitures scolaires et maté](2026-12-21_07-2026-BF-CFP_432306.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ESSAOUIRA | ESSAOUIRA |
-| 21/12/2026 10:00 | 35-2026-CFP-TETOUAN1 | [Achat de matières d’œuvres et petit outillage (Coiffure) destinés à la formation en faveur des établissements relevant d](2026-12-21_35-2026-CFP-TETOUAN1_432189.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TETOUAN 1 | TETOUAN |
-| 21/12/2026 10:00 | 82/I2S/2026 | [Solution éducative intelligente destinée à l’enseignement universitaire, conçue pour équiper une salle de cour de l'Inst](2026-12-21_82-I2S-2026_431949.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 21/12/2026 10:00 | 002/2026 | [Achat de matière, Fournitures d’enseignement et pièces de rechange](2026-12-21_002-2026_432784.md) | LYCEE TECHNIQUE QUALIFIANT ALMAGHREB AL ARABI - OUJDA | OUJDA-ANGAD |
-| 21/12/2026 10:00 | 03/12/INV/2026 | [Achat d’ouvrage en faveur d’équipe de recherche LRLSD.](2026-12-21_03-12-INV-2026_433104.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 21/12/2026 10:00 | 68FC/2026 | [Achat de matériel d'enseignement](2026-12-21_68FC-2026_433380.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |

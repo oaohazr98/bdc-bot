@@ -2,22 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (73)
+## ⏳ En cours (61)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 17:00 | 28/FLSHM/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_28-FLSHM-2026_438023.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 30/12/2026 17:00 | 27/FLSHM/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_27-FLSHM-2026_438015.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
-| 30/12/2026 17:00 | 76/12/FNC/2026 | [Achat de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-30_76-12-FNC-2026_437859.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:00 | 75/12/FNC/2026 | [Achat de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_75-12-FNC-2026_437858.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:15 | 14/12/FNC/2026 | [Achat de matériel et mobilier du bureau au profit de L’ENSIASD Taroudant](2026-12-30_14-12-FNC-2026_437942.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
-| 30/12/2026 17:30 | 113/2026/ESTg/GSTTTA | [achat de mobilier de bureau pour district sanitaire de Tanger.](2026-12-30_113-2026-ESTg-GSTTTA_437989.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 30/12/2026 18:00 | BC56/DR-FES/2026 | [Achat d’un coffre-fort destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès (2ème tranche).](2026-12-30_BC56-DR-FES-2026_438103.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
-| 30/12/2026 18:00 | 40/2026/ANRUR | [Achat de mobilier de bureau au profit de l’ANRUR.](2026-12-30_40-2026-ANRUR_438092.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
-| 30/12/2026 18:30 | BCH/03/2026 | [Achat de mobilier de bureau au profit du groupement des collectivités territoriales HIFD ASSIHA Toudgha - Province de Ti](2026-12-30_BCH-03-2026_438099.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HIFD ASSIHA TOUDGHA | TINGHIR |
-| 30/12/2026 18:30 | 12/DR-Tanger/2026 | [Achat de mobilier de bureau pour la Direction Régionale de l’Entraide Nationale de la Région de Tanger-Tétouan-Al Hoceim](2026-12-30_12-DR-Tanger-2026_436424.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH, TETOUAN, FAHS-ANJRA, LARACHE, OUEZZANE |
-| 30/12/2026 18:30 | 14/12/INV/2026 | [Achat de matériel de bureau](2026-12-30_14-12-INV-2026_438114.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 30/12/2026 19:00 | 14-2026 | [Achat Mobilier de Bureau](2026-12-30_14-2026_438124.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 22:00 | 96/2026/TDL | [Achat de matériel et mobilier de bureau.](2026-12-30_96-2026-TDL_438135.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 22:15 | 77/FSTBM/2026 | [Achat de mobilier de bureau (rayonnage de rangement ) pour Bibliothèque de la Faculté des Sciences et Technique Béni Mel](2026-12-30_77-FSTBM-2026_438173.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 23:10 | 26/HB/2026/FSTBM | [Achat de matériel de bureau (copieurs numériques multifonction) pour Equipe formation LIASD de la FACULTE DES SCIENCES E](2026-12-30_26-HB-2026-FSTBM_438183.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -80,10 +68,22 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 11:00 | 31/2026 | [Achat de mobilier de bureau pour District Sanitaire Sidi Bernoussi](2027-01-01_31-2026_438220.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (837)
+## Clôturés (849)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 19:00 | 14-2026 | [Achat Mobilier de Bureau](2026-12-30_14-2026_438124.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
+| 30/12/2026 18:30 | BCH/03/2026 | [Achat de mobilier de bureau au profit du groupement des collectivités territoriales HIFD ASSIHA Toudgha - Province de Ti](2026-12-30_BCH-03-2026_438099.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HIFD ASSIHA TOUDGHA | TINGHIR |
+| 30/12/2026 18:30 | 12/DR-Tanger/2026 | [Achat de mobilier de bureau pour la Direction Régionale de l’Entraide Nationale de la Région de Tanger-Tétouan-Al Hoceim](2026-12-30_12-DR-Tanger-2026_436424.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH, TETOUAN, FAHS-ANJRA, LARACHE, OUEZZANE |
+| 30/12/2026 18:30 | 14/12/INV/2026 | [Achat de matériel de bureau](2026-12-30_14-12-INV-2026_438114.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 18:00 | BC56/DR-FES/2026 | [Achat d’un coffre-fort destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès (2ème tranche).](2026-12-30_BC56-DR-FES-2026_438103.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
+| 30/12/2026 18:00 | 40/2026/ANRUR | [Achat de mobilier de bureau au profit de l’ANRUR.](2026-12-30_40-2026-ANRUR_438092.md) | Agence Nationale pour la Rénovation Urbaine et la Réhabilitation des Bâtiments Menaçant Ruine | MAROC, RABAT |
+| 30/12/2026 17:30 | 113/2026/ESTg/GSTTTA | [achat de mobilier de bureau pour district sanitaire de Tanger.](2026-12-30_113-2026-ESTg-GSTTTA_437989.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 17:15 | 14/12/FNC/2026 | [Achat de matériel et mobilier du bureau au profit de L’ENSIASD Taroudant](2026-12-30_14-12-FNC-2026_437942.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 30/12/2026 17:00 | 28/FLSHM/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_28-FLSHM-2026_438023.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 17:00 | 27/FLSHM/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-30_27-FLSHM-2026_438015.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |
+| 30/12/2026 17:00 | 76/12/FNC/2026 | [Achat de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-30_76-12-FNC-2026_437859.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 17:00 | 75/12/FNC/2026 | [Achat de mobilier de bureau pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_75-12-FNC-2026_437858.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 16:35 | BC50/DR-FES/2026 | [Achat de mobilier de bureau destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès (2ème tranc](2026-12-30_BC50-DR-FES-2026_438024.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 16:20 | 31-12/2026 | [Achat d’un photocopieur](2026-12-30_31-12-2026_437934.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 30/12/2026 16:05 | 189/ESTS/2026 | [ACHAT DE MATERIEL ET DE MOBILIER DE BUREAU.](2026-12-30_189-ESTS-2026_437872.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -172,15 +172,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 108/2026/ESTg/GSTTTA | [achat de mobilier de bureau pour district sanitaire de Tanger.](2026-12-28_108-2026-ESTg-GSTTTA_435777.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
 | 28/12/2026 12:00 | 207/IS/2026 | [Fourniture de tables pour le laboratoire Biobank.](2026-12-28_207-IS-2026_435764.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 28/12/2026 12:00 | 74/CCISRSK/2026 | [ACHAT DE Matériel De Bureau Pour la Chambre de Commerce, d’Industrie et de Services de la Région de Rabat-Salé-Kenitra (](2026-12-28_74-CCISRSK-2026_434926.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
-| 28/12/2026 12:00 | 17/INV/2026/AZ | [ACQUISITION DU MATERIEL D ENSEIGNEMENT AU PROFIT DES ETABLISSEMENTS SCOLAIRES.](2026-12-28_17-INV-2026-AZ_436635.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'AZILAL | AZILAL |
-| 28/12/2026 12:00 | 262/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-28_262-2026_436702.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 28/12/2026 12:00 | BC49/DR-FES/2026 | [Achat de mobilier de bureau destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et aux Dire](2026-12-28_BC49-DR-FES-2026_436167.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA |
-| 28/12/2026 12:00 | consultation11/2026 | [Achat de matériel et mobilier de bureau](2026-12-28_consultation11-2026_436433.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
-| 28/12/2026 12:00 | 22/DR-BENIMELLAL/2026 | [Acquisition du mobilier de bureau destiné à la Direction régionale et les directions provinciales de l'Entraide National](2026-12-28_22-DR-BENIMELLAL-2026_437193.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL |
-| 28/12/2026 11:30 | 24/DR-ERRACHIDIA/2026 | [l’Acquisition de Mobilier de Bureau destiné à la Direction Régionale de l’Entraide Nationale Draa-Tafilalet.](2026-12-28_24-DR-ERRACHIDIA-2026_435841.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
-| 28/12/2026 11:00 | 88/2026 | [achat de matériels de bureau](2026-12-28_88-2026_435957.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 28/12/2026 11:00 | BC13/2026/DRCAMS | ❌ [Achat de mobilier de bureau pour le compte de la Direction Régionale du Conseil Agricole de Marrakech-Safi](2026-12-28_BC13-2026-DRCAMS_435688.md) | DIRECTION REGIONALE DE L'OFFICE NATIONAL DU CONSEIL AGRICOLE REGION DE MARRAKECH-SAFI | MARRAKECH |
-| 28/12/2026 11:00 | 27/2026 | [Achat de petits équipements au profit de l’Institut Supérieur de la Magistrature.](2026-12-28_27-2026_436997.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
-| 28/12/2026 10:30 | 46/FMD/2026 | [Achat de mobilier de bureau au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-28_46-FMD-2026_436091.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
-| 28/12/2026 10:15 | 13/DR-Tanger/2026 | [Acquisition de matériel de bureau pour la Direction Régionale de l’Entraide Nationale de la Région de Tanger-Tétouan-Al ](2026-12-28_13-DR-Tanger-2026_436449.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH |
-| 28/12/2026 10:15 | 35/DR-Marrakech/2026 | [Achat de mobilier de bureau au profit de La Direction Régionale de l’Entraide Nationale de la Région Marrakech-Safi.](2026-12-28_35-DR-Marrakech-2026_436893.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |

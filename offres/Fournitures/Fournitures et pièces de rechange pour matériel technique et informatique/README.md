@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (36)
+## ⏳ En cours (28)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:50 | 94/2026/EDST | [Achat d’outillage électricité destinés au service ingénierie et maintenance du district sanitaire de Tétouan.](2026-12-30_94-2026-EDST_437998.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
-| 30/12/2026 17:00 | 94/2026/TDL | [Achat de fournitures informatique.](2026-12-30_94-2026-TDL_438022.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 30/12/2026 17:00 | 255/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-30_255-2026_438008.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 17:00 | 80/12/FNC2026 | [Achat de fourniture informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_80-12-FNC2026_437898.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:30 | 115/2026/ESTg/GSTTTA | [achat de fongibles informatiques pour district sanitaire de Tanger](2026-12-30_115-2026-ESTg-GSTTTA_438069.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 30/12/2026 17:45 | 116/12/FNC/2026 | [Achat de Fournitures informatiques](2026-12-30_116-12-FNC-2026_438095.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 30/12/2026 20:00 | 46/ESTE/2026 | [Achat de fourniture informatique](2026-12-30_46-ESTE-2026_438137.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 30/12/2026 20:15 | 07/2026/CRMEFTTH | [« ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DU CRMEFTTH ET SES ANTENNES PROVINCIALES ». EXERCICE 2026](2026-12-30_07-2026-CRMEFTTH_438131.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
 | 30/12/2026 23:35 | 208FCT-FSAC/2026 | [Achat de Fournitures informatiques pour (Formation continue-FSAC)](2026-12-30_208FCT-FSAC-2026_438197.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 217FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-31_217FCT-FSAC-2026_438321.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 17/12/FNC/2026 | [Achat de fournitures informatiques et de logiciels, dans le cadre du Projet AVENIR - ESEFJ](2026-12-31_17-12-FNC-2026_438296.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
@@ -43,10 +35,18 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 01/01/2027 14:00 | 94/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2027-01-01_94-2026-DRF_438780.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (410)
+## Clôturés (418)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 20:15 | 07/2026/CRMEFTTH | [« ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DU CRMEFTTH ET SES ANTENNES PROVINCIALES ». EXERCICE 2026](2026-12-30_07-2026-CRMEFTTH_438131.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
+| 30/12/2026 20:00 | 46/ESTE/2026 | [Achat de fourniture informatique](2026-12-30_46-ESTE-2026_438137.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
+| 30/12/2026 17:45 | 116/12/FNC/2026 | [Achat de Fournitures informatiques](2026-12-30_116-12-FNC-2026_438095.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
+| 30/12/2026 17:30 | 115/2026/ESTg/GSTTTA | [achat de fongibles informatiques pour district sanitaire de Tanger](2026-12-30_115-2026-ESTg-GSTTTA_438069.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
+| 30/12/2026 17:00 | 94/2026/TDL | [Achat de fournitures informatique.](2026-12-30_94-2026-TDL_438022.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 30/12/2026 17:00 | 255/2026 | [ACHAT DE FOURNITURE INFORMATIQUE](2026-12-30_255-2026_438008.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
+| 30/12/2026 17:00 | 80/12/FNC2026 | [Achat de fourniture informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir.](2026-12-30_80-12-FNC2026_437898.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 30/12/2026 16:50 | 94/2026/EDST | [Achat d’outillage électricité destinés au service ingénierie et maintenance du district sanitaire de Tétouan.](2026-12-30_94-2026-EDST_437998.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 30/12/2026 16:35 | 13/2026 | [achat de divers articles de petit outillage & petit équipements au profit de l'AULSH](2026-12-30_13-2026_438014.md) | AGENCE URBAINE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 30/12/2026 16:00 | 65/2026 | [Achat de fournitures pour le matériel technique et informatique.](2026-12-30_65-2026_437913.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
 | 30/12/2026 15:30 | 62/12/FNC/2026 | [Achat de fournitures informatique.](2026-12-30_62-12-FNC-2026_437854.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
@@ -139,11 +139,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:30 | 63/2026/SAD/GSTTTA | [L'ACHAT DE MANODETENDEURS AVEC BARBOTEURS.](2026-12-24_63-2026-SAD-GSTTTA_434547.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 16:30 | 20/2026 | [Achat de la Matière d'œuvre (Gestion et reseau) pour CFP Khouribga](2026-12-24_20-2026_434539.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
 | 24/12/2026 16:30 | 90/2026 | [Achat de diverses fournitures informatiques au profit de l’administration de la Cité Universitaire Marrakech.](2026-12-24_90-2026_435180.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |
-| 24/12/2026 15:30 | 141/2026 | [Certificat électronique classe 3 de signature électronique sur support cryptographique USB](2026-12-24_141-2026_435113.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 24/12/2026 14:00 | 52/2026/AREP-CS | [ACHAT DES TONERS AU PROFIT DE L’AGENCE REGIONALE D’EXECUTION DES PROJETS, REGION CASABLANCA-SETTAT](2026-12-24_52-2026-AREP-CS_434535.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS CASABLANCA SETTAT | CASABLANCA |
-| 24/12/2026 14:00 | 44/2026 | [Achat des fournitures informatiques pour La Faculté d’Economie et de Gestion de Béni Mellal](2026-12-24_44-2026_434995.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 24/12/2026 14:00 | 43/2026 | [Achat des fournitures informatiques pour La Faculté d’Economie et de Gestion de Béni Mellal](2026-12-24_43-2026_434988.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 24/12/2026 14:00 | 90/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-24_90-2026-DRF_434952.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
-| 24/12/2026 13:00 | 23/12/HB/2026 | [Achat de Fournitures Informatiques](2026-12-24_23-12-HB-2026_434753.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
-| 24/12/2026 12:00 | 56/2026 | [Achat de la matière d’œuvre - accessoire informatique pour complexe de formation Social Oujda.](2026-12-24_56-2026_433410.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | BCN53/SDLRSTP/2026 | [l’achat de fourniture informatique.](2026-12-24_BCN53-SDLRSTP-2026_434804.md) | SOCIETE DE DEVELOPPEMENT LOCAL RABAT SALE TEMARA PRESTATIONS | SALE |

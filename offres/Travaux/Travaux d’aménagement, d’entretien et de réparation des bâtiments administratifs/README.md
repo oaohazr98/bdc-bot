@@ -2,13 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (67)
+## ⏳ En cours (65)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 16:50 | 190/ESTS/2026 | [TRAVAUX D'AMENAGEMENT D'ENTRETIEN ET DE REPARATION DE LA BUVETTE DE L'ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI](2026-12-30_190-ESTS-2026_438025.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 30/12/2026 17:00 | 266/2026 | [TRAVAUX D'ENTRETIEN DES L'ANCIEN MORGUE DE FONCTION - PROVINCE DE CHEFCHAOUEN](2026-12-30_266-2026_438019.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 30/12/2026 17:00 | 63/2026/EACCE | [Travaux de rénovation au niveau du bâtiment administratif de l’EACCE à Marrakech](2026-12-30_63-2026-EACCE_438006.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MARRAKECH |
 | 30/12/2026 22:55 | 205FCT-FSAC/2026 | [Travaux d’installation et de mise à niveau des infrastructures informatiques et réseaux, y compris le câblage et l’inter](2026-12-30_205FCT-FSAC-2026_438182.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 09:00 | 22/2026/SAP/IMM | [Travaux de réfection des parties effondrées du marbre de deux façades du bâtiment abritant les services du 3ème Arrondis](2026-12-31_22-2026-SAP-IMM_437681.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 31/12/2026 09:00 | 23/2026/SAP/IMM | [Travaux de réfection des parties effondrées du marbre de deux façades du bâtiment abritant les services du 3ème Arrondis](2026-12-31_23-2026-SAP-IMM_437860.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
@@ -73,11 +70,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 07/01/2027 10:00 | 114/MCK/2026 | [Travaux d’entretien et réparation des chaudières a gaz de la Maison centrale de Kenitra](2027-01-07_114-MCK-2026_438798.md) | DIRECTEUR DE LA MAISON CENTRALE DE KENITRA | KENITRA |
 | 07/01/2027 12:00 | 137/2026 | [Fourniture, installation et mise en service de deux climatiseurs SPLIT-système mural réversible 12000 BTU/H type inverte](2027-01-07_137-2026_437354.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 | 11/01/2027 12:00 | 138/2026 | [la synchronisation de l'ordre des phases au niveau de l'installation électrique du CC Mechraa Belksiri.](2027-01-11_138-2026_438217.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
+| 14/01/2027 12:00 | 140/2026 | [Branchement MT du PT du site SDK_901 du réseau National TETRA et Fibre Optique de la DGSN à Jbel Tissera à Sidi Kacem.](2027-01-14_140-2026_438807.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (860)
+## Clôturés (863)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 17:00 | 266/2026 | [TRAVAUX D'ENTRETIEN DES L'ANCIEN MORGUE DE FONCTION - PROVINCE DE CHEFCHAOUEN](2026-12-30_266-2026_438019.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
+| 30/12/2026 17:00 | 63/2026/EACCE | [Travaux de rénovation au niveau du bâtiment administratif de l’EACCE à Marrakech](2026-12-30_63-2026-EACCE_438006.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MARRAKECH |
+| 30/12/2026 16:50 | 190/ESTS/2026 | [TRAVAUX D'AMENAGEMENT D'ENTRETIEN ET DE REPARATION DE LA BUVETTE DE L'ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI](2026-12-30_190-ESTS-2026_438025.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 16:35 | 60/BC/2026 | [TRAVAUX DE RÉFECTION DE LA TOITURE D’UN BÂTIMENT DE LA DIRECTION, SUR UNE SUPERFICIE DE 315 M², ET DE RÉFECTION DE L’INS](2026-12-30_60-BC-2026_438020.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TATA | TATA |
 | 30/12/2026 16:30 | 13/2026 | [TRAVAUX D’ENTRETIEN ET REPARATION DE L’ISTA NTIC, ISHT GUELMIM RELEVANT DE LA DIRECTION REGIONALE DES PROVINCES DU SUD D](2026-12-30_13-2026_437959.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE GUELMIM | GUELMIM |
 | 30/12/2026 16:25 | 27/2026 | [Entretien et réparation immeuble de l’établissement CRCF du CFP Khouribga](2026-12-30_27-2026_438004.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
@@ -175,6 +176,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 74/2026 | [TRAVAUX D’AMENAGEMENT ET DE RÉHABILITATION DU SIEGE DE L'INSPECTION PROVINCIALE RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-28_74-2026_436255.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 28/12/2026 11:00 | 86/FMPM/2026 | [Travaux d’entretien et réparation des bâtiments administratifs au profit de la Faculté de Médecine et de Pharmacie de Ma](2026-12-28_86-FMPM-2026_436205.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 28/12/2026 11:00 | 71/CCISRSK/2026 | [travaux d’aménagement d’un logement de la Chambre de commerce, d’industrie et de services de la région de Rabat Salé Ken](2026-12-28_71-CCISRSK-2026_435501.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
-| 28/12/2026 11:00 | 52/12/FNC/2026 | [Travaux d’entretien et de réparation des locaux administratifs de la Faculté des Sciences d’El Jadida.](2026-12-28_52-12-FNC-2026_437182.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 11:00 | 04-26-ERIUP-AERBA | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs : Travaux d’aménagement au Centre de Qu](2026-12-28_04-26-ERIUP-AERBA_437009.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | AL HAOUZ |
-| 28/12/2026 11:00 | 03-26-ERIUP-AERBA | [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs : Travaux d’aménagement de l’ISTA Texti](2026-12-28_03-26-ERIUP-AERBA_437002.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |

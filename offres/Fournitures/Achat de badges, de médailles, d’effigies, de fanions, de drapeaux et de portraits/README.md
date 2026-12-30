@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | 18/12/FNC/2026 | [Achat de Portrait de SA MAJESTE et des Drapeaux au profit de l’ENSIASD Taroudant](2026-12-31_18-12-FNC-2026_438322.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 31/12/2026 13:00 | 126/FSR/2026 | [Distribution des prix pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_126-FSR-2026_438343.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 14:45 | 127/FSR/2026 | [Distribution des Trophées pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_127-FSR-2026_438478.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -15,10 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 21:30 | 101/2026/LOARC | [ACHAT DE PORTRAITS DE SA MAJESTÉ LE ROI MOHAMED VI, DE DRAPEAUX ET DE PLAQUES DE SIGNALISATION EN PVC](2026-12-31_101-2026-LOARC_438732.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 04/01/2027 12:00 | 22/2026 | [Prestation d’achat de cadeaux pour la clôture de la compagne de sensibilisation du programme TAHFIZ-NISWA.](2027-01-04_22-2026_438777.md) | REGION de ORIENTAL | OUJDA-ANGAD |
 
-## Clôturés (140)
+## Clôturés (141)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 16:29 | 95/2026 | [ACHAT DE DRAPEAUX](2026-12-30_95-2026_438018.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
 | 30/12/2026 15:30 | 68/2026 | [Achat de portraits de SA MAJESTE, de drapeaux et de banderoles au profit de l’Ecole Normale Supérieure de Fès.](2026-12-30_68-2026_437789.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 30/12/2026 15:30 | 74/2026 | [Achat de badges pour le personnel des établissements sanitaires relevant de la délégation provinciale de la santé et de ](2026-12-30_74-2026_437647.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
@@ -118,4 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | BC.NU.12.NKOB.2026 | [ACQUISITION DE MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-14_BC-NU-12-NKOB-2026_429093.md) | Commune rurale de N'KOB | ZAGORA |
 | 14/12/2026 13:00 | 40/36 | [Achat des tapis rouges](2026-12-14_40-36_427122.md) | Commune de M'RIZIG | SETTAT |
 | 14/12/2026 12:00 | 20/2026 | [ACHAT DE PETIT MATERIEL FONGIBLE DE DECORATION ET PAVOISEMENT Commune Sidi Hcine](2026-12-14_20-2026_426545.md) | Commune de SIDI HCINE | KHENIFRA |
-| 14/12/2026 12:00 | 29/2026 | [Acquisition de trophées et de diplômes avec porte-documents.](2026-12-14_29-2026_426963.md) | COMMUNE HAD BOUMOUSSA | FQUIH BEN SALAH |

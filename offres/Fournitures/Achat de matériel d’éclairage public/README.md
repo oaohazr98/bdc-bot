@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 08:30 | 57/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-31_57-2026_438108.md) | Commune MESKALA | ESSAOUIRA |
+| 31/12/2026 12:00 | 08/2026/O.G | ❌ [Décision d'annulation bc N° 03/2026/O.G](2026-12-31_08-2026-O-G_423650.md) | commune OULAD GOUAOUCH | KHOURIBGA |
+
+## Clôturés (129)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 16:55 | 49/2026 | [ACQUISITION DE LUMINAIRES LED A HAUT RENDEMENT ENERGETIQUE DESTINÉS A L’ECLAIRAGE PUBLIC -COMMUNE DE SETTAT-](2026-12-30_49-2026_438045.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
-| 31/12/2026 08:30 | 57/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-31_57-2026_438108.md) | Commune MESKALA | ESSAOUIRA |
-| 31/12/2026 12:00 | 08/2026/O.G | ❌ [Décision d'annulation bc N° 03/2026/O.G](2026-12-31_08-2026-O-G_423650.md) | commune OULAD GOUAOUCH | KHOURIBGA |
-
-## Clôturés (128)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 12:00 | BC66/2026/CTAS | [Fourniture et pose des lampadaires solaires avec poteau d’acier galvanisé](2026-12-30_BC66-2026-CTAS_437563.md) | Commune rurale de AIN SBIT | KHEMISSET |
 | 29/12/2026 15:00 | 13/2026 | [Entretien courant d’électricité public pour la Commune de Sidi Laaroussi (la main d’œuvre sera assurée par la commune).](2026-12-29_13-2026_436594.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |
 | 28/12/2026 13:30 | 54/2026 | [ACHAT ET POSE DE MATERIEL D’ENTRETIEN POUR ECLAIRAGE PUBLIC POUR LA COMMUNE MESKALA](2026-12-28_54-2026_437251.md) | Commune MESKALA | ESSAOUIRA |
@@ -113,4 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 11:30 | 16/2026 | [ENTRETIEN ET REPARATION COURANT DE RESEAUX ET D'INSTALLATION D'ELECTRICITE](2026-12-14_16-2026_426468.md) | COMMUNE OULAD CHRIF | TAZA |
 | 14/12/2026 11:00 | 33/2026/BC | [ACHAT DE MATERIEL D'ENTRETIEN](2026-12-14_33-2026-BC_427008.md) | Commune de MIRLEFT | SIDI IFNI |
 | 14/12/2026 11:00 | 12/2026 | [Achat de matériel d’entretien (éclairage public)](2026-12-14_12-2026_426031.md) | Commune rurale de AIT BOURZOUINE | EL-HAJEB |
-| 14/12/2026 11:00 | BC/20/2026 | [fourniture et pose d’un totem lumineux de signalisation au profit de Service de l’Equipement, du Transport et de la Logi](2026-12-14_BC-20-2026_427970.md) | CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE BERRECHID | BERRECHID |
