@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 05/01/2027 10:00 | 16/2026 | [Achat de linge hospitalier (draps, couvertures, Protège oreiller imperméable, Oreiller et housses de matelas) au profit ](2027-01-05_16-2026_438138.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+
+## Clôturés (306)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
-| 05/01/2027 10:00 | 16/2026 | [Achat de linge hospitalier (draps, couvertures, Protège oreiller imperméable, Oreiller et housses de matelas) au profit ](2027-01-05_16-2026_438138.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-
-## Clôturés (305)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 16:20 | 181/2026 | [Acquisition d'une table de ping-pong](2026-12-31_181-2026_438612.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:15 | 180/2026 | [Acquisition d'articles de sport](2026-12-31_180-2026_438598.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -112,4 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:20 | 22/DR-CASABLANCA/2026 | [l’acquisition du matériel pour le centre d’éducation et de formation El Koudia relevant de la direction préfectorale de ](2026-12-25_22-DR-CASABLANCA-2026_435199.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | CASABLANCA |
 | 25/12/2026 12:00 | 30/2026 | [Achat de machine à laver professionnel](2026-12-25_30-2026_435526.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 25/12/2026 12:00 | 48/2026 | [ACHAT D ARTICLES DE SPORT](2026-12-25_48-2026_435374.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
-| 25/12/2026 12:00 | 20/DR-CASABLANCA/2026 | [l’acquisition du matériel pour le centre de protection sociale Commune de Had Soualem à Berrechid relevant de la Directi](2026-12-25_20-DR-CASABLANCA-2026_435188.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |

@@ -2,18 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 17:00 | 20/CPMAC/2026 | [Réalisation d’un film institutionnel pour la Chambre des Pêches Maritimes de l’Atlantique Centre-Agadir (CPMAC) à l'occa](2026-12-31_20-CPMAC-2026_438650.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, GUELMIM, TAN-TAN, SIDI IFNI |
-| 31/12/2026 17:30 | 21/CPMAC/2026 | [Couverture vidéo et photos de la participation de la Chambre des Pêches Maritimes de l’Atlantique Centre (CPMAC) à l'occ](2026-12-31_21-CPMAC-2026_438667.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
 | 04/01/2027 10:00 | 75/CTAMRI/2026 | [Réalisation et conception des prestations de publicité et support multimédia de la commune Tamri](2027-01-04_75-CTAMRI-2026_438761.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 
-## Clôturés (14)
+## Clôturés (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 17:30 | 21/CPMAC/2026 | [Couverture vidéo et photos de la participation de la Chambre des Pêches Maritimes de l’Atlantique Centre (CPMAC) à l'occ](2026-12-31_21-CPMAC-2026_438667.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 20/CPMAC/2026 | [Réalisation d’un film institutionnel pour la Chambre des Pêches Maritimes de l’Atlantique Centre-Agadir (CPMAC) à l'occa](2026-12-31_20-CPMAC-2026_438650.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, GUELMIM, TAN-TAN, SIDI IFNI |
 | 29/12/2026 18:00 | 11/2026 | [Impression et façonnage de cinquante (50) exemplaires de l’ouvrage « Restructuration des quartiers de la ville d’Es-Sema](2026-12-29_11-2026_437506.md) | AGENCE URBAINE DE LAAYOUNE | LAAYOUNE |
 | 29/12/2026 12:00 | 71/2026 | [Publicité et référencement de l’Application Mobile ARTISWAY dédiée aux points d’intérêt en lien avec l’artisanat.](2026-12-29_71-2026_436726.md) | MAISON DE L’ARTISAN | RABAT |
 | 28/12/2026 17:40 | BC25/2026/ABHM | [Frais de production et de diffusion de support de communication / Réunion du Conseil du Bassin Hydraulique de la Moulouy](2026-12-28_BC25-2026-ABHM_437180.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | BERKANE |

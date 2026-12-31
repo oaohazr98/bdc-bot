@@ -2,21 +2,21 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 18:30 | 15-2026 | [Prestations Topographiques portant sur la Prise de Vue Aérienne par Drone, Etablissement des Orthophotos Plans et Plans ](2026-12-31_15-2026_438686.md) | AGENCE URBAINE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 01/01/2027 12:30 | 31/2026/BP | [Etudes topographiques relatif aux travaux de réhabilitation de Hay Ahbass-Lot Voirie](2027-01-01_31-2026-BP_438758.md) | PREFECTURE de CASABLANCA | CASABLANCA |
 | 02/01/2027 10:00 | 65/2026 | [Étude topographique relative à la construction de salles de préscolaire à l'École Primaire Lakrarma Centre (2 salles) et](2027-01-02_65-2026_438785.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 02/01/2027 10:00 | 64/2026 | [Étude topographique relative à la construction de salles de préscolaire à l'École Primaire Alimam Chafii (4 salles), l'É](2027-01-02_64-2026_438784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
 | 07/01/2027 13:15 | 7/12/INV/2026 | [Prestations topographiques pour le morcellement du projet de la construction de l'École Nationale Supérieure d'Industrie](2027-01-07_7-12-INV-2026_438789.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | CHTOUKA-AIT BAHA |
 | 07/01/2027 13:15 | 6/12/INV/2026 | [Réalisation d’une étude topographique dans le cadre du projet de construction de la Faculté de Médecine Dentaire et de L](2027-01-07_6-12-INV-2026_438787.md) | PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR | AGADIR IDA OU TANANE |
 
-## Clôturés (92)
+## Clôturés (93)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 18:30 | 15-2026 | [Prestations Topographiques portant sur la Prise de Vue Aérienne par Drone, Etablissement des Orthophotos Plans et Plans ](2026-12-31_15-2026_438686.md) | AGENCE URBAINE D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 31/12/2026 12:00 | 84/2026 | [l’élaboration des levés topographiques parcellaires et de l'état de quartier : « Douiwar Oulad Saïd » (Commune de Taouna](2026-12-31_84-2026_438225.md) | Commune urbaine de TAOUNATE | TAOUNATE |
 | 31/12/2026 12:00 | 21/2026 | [Réalisation du dossier technique et juridique du règlement de copropriété de l’ensemble résidentiel AL IHSANE situé à la](2026-12-31_21-2026_437728.md) | Conseil de la Préfecture de Rabat | RABAT |
 | 30/12/2026 16:30 | 63-2026 | [LES ÉTUDES TOPOGRAPHIQUES DES TRAVAUX DE CRÉATION DU LYCÉE QUALIFIANT IBN ZOHR C.T AIT IAZZA RELEVANT DE LA DIRECTION PR](2026-12-30_63-2026_437971.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |

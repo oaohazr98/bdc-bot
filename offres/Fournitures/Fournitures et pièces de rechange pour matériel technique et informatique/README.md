@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 17:00 | 93/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-31_93-2026-DRF_438640.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
-| 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 01/01/2027 14:00 | 94/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2027-01-01_94-2026-DRF_438780.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (443)
+## Clôturés (445)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
+| 31/12/2026 17:00 | 93/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-31_93-2026-DRF_438640.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 31/12/2026 16:25 | 67/2026/CRRAE | [Achat de Fourniture Informatique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-31_67-2026-CRRAE_438624.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 15:40 | 105/FLSHM-MOH/2026 | [Achat de fourniture informatique](2026-12-31_105-FLSHM-MOH-2026_438544.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 31/12/2026 15:20 | 105/ENSATE/2026 | [Achat de Fournitures Informatiques - Projet de recherche](2026-12-31_105-ENSATE-2026_438541.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
@@ -112,5 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 17:00 | 24-12/2026 | ❌ [Achat de Fournitures Informatiques au profit de l’École Nationale de Commerce et de Gestion de Tanger (ENCGT)](2026-12-25_24-12-2026_435905.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 25/12/2026 16:45 | 165/ESTS/2026 | [ACHAT DE PIECES DE RECHANGE POUR MATERIEL INFORMATIQUE](2026-12-25_165-ESTS-2026_435887.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 25/12/2026 16:00 | 12/2026 | [Achat de Fourniture pour Matériel Technique et Informatique](2026-12-25_12-2026_435378.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
-| 25/12/2026 16:00 | 15/12/FNC/2026 | [Achat de Piles Bouton Lithium CR2032 3V pour PC.](2026-12-25_15-12-FNC-2026_435369.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 16:00 | 68/2026 | [ACHAT DE FOURNITURE POUR MATERIEL INFORMATIQUE AU PROFIT DU LA DIRECTION PROVINCIALE DE L’AREF-DT A ERRACHIDIA.](2026-12-25_68-2026_435818.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |

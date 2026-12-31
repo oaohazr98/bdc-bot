@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 19:25 | 84/2026 | [Achat de Mobilier d’Enseignement](2026-12-31_84-2026_438704.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
 | 31/12/2026 21:55 | 211/ESTS/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT](2026-12-31_211-ESTS-2026_438737.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:00 | 29/2026/FDAS | [Achat de matériels d’enseignement pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanc](2026-12-31_29-2026-FDAS_438731.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 31/12/2026 23:30 | 512/ENA/2026 | [Acquisition de mobilier pédagogique au profit de l’École Nationale d’Agriculture de Meknès.](2026-12-31_512-ENA-2026_438752.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 
-## Clôturés (77)
+## Clôturés (78)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 19:25 | 84/2026 | [Achat de Mobilier d’Enseignement](2026-12-31_84-2026_438704.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
 | 31/12/2026 16:30 | 44/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-31_44-2026_438596.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
 | 31/12/2026 16:15 | 52/2026 | ❌ [Achat de matériel d’enseignement au profit de l’École Supérieure de Technologie (EST) de Khénifra .](2026-12-31_52-2026_438567.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 31/12/2026 15:25 | 130/2026/81000 | [Achat de mobilier pour la salle de formation](2026-12-31_130-2026-81000_438487.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |

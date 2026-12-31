@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (26)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 17:00 | 04/CASM/2027 | [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_04-CASM-2027_438648.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 31/12/2026 17:00 | 04/CASM/2026 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027](2026-12-31_04-CASM-2026_438635.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
-| 31/12/2026 17:00 | 02/12/FNC/2026 | [Nettoyage et entretien de propreté de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12 mois (du 1 janvie](2026-12-31_02-12-FNC-2026_438589.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 17:00 | 01/12/FNC/2026 | [prestation de jardinage, entretien des espaces verts de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12](2026-12-31_01-12-FNC-2026_438585.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 19:00 | 21/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-31_21-2026_438697.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
 | 01/01/2027 15:00 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438776.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE GUELMIM | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 01/01/2027 15:30 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438793.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 01/01/2027 15:45 | 101/ODCO/2026 | [Prestation de nettoyage des locaux de l’Office du Développement de la Cooperation.](2027-01-01_101-ODCO-2026_438800.md) | OFFICE DE DEVELOPPEMENT DE LA COOPERATION | TANGER-ASSILAH, OUJDA-ANGAD, FES, RABAT, SALE, BENI MELLAL, CASABLANCA, MARRAKECH, ERRACHIDIA, AGADIR IDA OU TANANE, GUELMIM, LAAYOUNE, DAKHLA |
@@ -23,9 +18,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 02/01/2027 12:00 | 35/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2027-01-02_35-2026_438829.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 02/01/2027 15:50 | 23/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2027-01-02_23-2026_438802.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
 | 02/01/2027 16:10 | 24/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DES DELEGATIONS PROVINCIALES DU TOURISME DE OUARZAZATE ET TATA PAR 02 AGENTS DE S](2027-01-02_24-2026_438876.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | OUARZAZATE, TATA |
+| 02/01/2027 18:15 | 09-12-2026-FNC | [Prestations de jardinage et d'entretien des espaces verts de la FEG AIT MELLOUL du 05/01/2027 au 04/04/2027](2027-01-02_09-12-2026-FNC_438815.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
+| 02/01/2027 18:15 | 08-12-2026-FNC | [Prestations de nettoyage des bâtiments administratifs et pédagogiques de la FEG Ait Melloul du 05/01/2027 AU 04/04/2027;](2027-01-02_08-12-2026-FNC_438814.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 04/01/2027 10:00 | 23/SMGA/DAAJ/2026 | [ENTRETIEN ET NETTOYAGE DES BATIMENTS ADMINISTRATIFS << CHELLAH » GERES PAR LA DIRECTION DES AFFAIRES ADMINISTRATIVES ET ](2027-01-04_23-SMGA-DAAJ-2026_438792.md) | MINISTERE DE L'EQUIPEMENT ET DE L'EAU | RABAT |
 | 04/01/2027 12:00 | 28/ADS-CRF/2026 | [Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l ADS à la région de Fês er ](2027-01-04_28-ADS-CRF-2026_438828.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES | FES, MEKNES |
+| 04/01/2027 12:00 | 01/01/FNC/2027 | [Frais de nettoyage, d'entretien et de propreté des locaux de la Faculté Chariaa d'Ait Melloul Du 04/01/2027 Au 30/06/202](2027-01-04_01-01-FNC-2027_438875.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 04/01/2027 12:00 | 125/2026 | [Prestation de service de surveillance et gardiennage](2027-01-04_125-2026_438873.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 04/01/2027 16:00 | 01-2027 | [Prestation de surveillance et gardiennage de la Délégation Régionale du Tourisme à Fès, du 25 janvier au 24 décembre 202](2027-01-04_01-2027_438874.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | FES |
+| 04/01/2027 16:00 | 04-2027 | [Prestation d’Entretien et de nettoyage de la Délégation Provinciale du Tourisme à Al Hoceima, du 25 janvier au 24 décemb](2027-01-04_04-2027_438879.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | AL HOCEIMA |
+| 04/01/2027 16:00 | 03-2027 | [Prestation d’Entretien et de nettoyage des locaux de la Délégation Régionale du Tourisme à Fès, du 25 janvier au 24 déce](2027-01-04_03-2027_438878.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | FES |
+| 04/01/2027 16:00 | 02-2027 | [Prestation de surveillance et gardiennage de la Délégation Provinciale du Tourisme à AL Hoceima, du 25 janvier au 24 déc](2027-01-04_02-2027_438877.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | AL HOCEIMA |
+| 05/01/2027 10:00 | 55/12/PUCD/2026 | [Prestation de jardinage au profit de la Présidence de l’Université Chouaib Doukkali du 01/01/2027 au 31/12/2027.](2027-01-05_55-12-PUCD-2026_438881.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 06/01/2027 10:00 | 195/FONC/2026/UIT | [Travaux d’entretien des espaces verts intérieurs et extérieurs des Etablissements relevant de l’Université Ibn Tofail de](2027-01-06_195-FONC-2026-UIT_438856.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 06/01/2027 10:00 | 100/FNC/2026 | [Prestations d’hygiène et de nettoyage des locaux administratifs au profit de l’Ecole Supérieure de Technologie de Kenitr](2027-01-06_100-FNC-2026_438846.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
 | 06/01/2027 10:00 | 194/FONC/2026/UIT | [Prestations d’hygiène et de nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail d](2027-01-06_194-FONC-2026-UIT_438843.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
@@ -33,10 +36,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 06/01/2027 10:00 | 151/FONC/2026 | [Prestation d'hygiène et de nettoyage des locaux administratifs de la Faculté d'Économie et de Gestion de Kénitra](2027-01-06_151-FONC-2026_438867.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 06/01/2027 10:00 | 204/FSK/2026 | [Prestations d’hygiène et de nettoyage des locaux administratifs de la Faculté des Sciences de Kénitra](2027-01-06_204-FSK-2026_438851.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 
-## Clôturés (213)
+## Clôturés (218)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 19:00 | 21/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-31_21-2026_438697.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
+| 31/12/2026 17:00 | 04/CASM/2027 | [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_04-CASM-2027_438648.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 04/CASM/2026 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027](2026-12-31_04-CASM-2026_438635.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 02/12/FNC/2026 | [Nettoyage et entretien de propreté de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12 mois (du 1 janvie](2026-12-31_02-12-FNC-2026_438589.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 17:00 | 01/12/FNC/2026 | [prestation de jardinage, entretien des espaces verts de la Faculté des Sciences Juridiques et Politique d’Agadir pour 12](2026-12-31_01-12-FNC-2026_438585.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 08/FNC/FEGA/2026 | [Prestation de nettoyage et d’entretien des locaux durant la période de 12 mois (du 01/01/2027 au 31/12/2027) au profit d](2026-12-31_08-FNC-FEGA-2026_438627.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 3/CASM/2027 | [Jardinage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_3-CASM-2027_438621.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 16:30 | 2/CASM/2027 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_2-CASM-2027_438608.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
@@ -132,8 +140,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | 44/ADS-CRRSK/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-25_44-ADS-CRRSK-2026_435568.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
 | 25/12/2026 16:00 | 0037-2026 | [Entretien des espaces verts du site des services provinciaux de Dakhla, au profit de la direction régionale de l’Office ](2026-12-25_0037-2026_435623.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
 | 25/12/2026 15:00 | 97/BG/2026 | [Prestations de nettoyage du siège de la Préfecture d'Arrondissement Hay Hassani -Casablanca- et de la piscine de la rési](2026-12-25_97-BG-2026_435716.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE HAY HASSANI | CASABLANCA |
-| 25/12/2026 14:00 | 58/12/FNC/2026 | [frais de nettoyage et d'entretien de propreté des locaux de la Faculté des Lettres et des Sciences Humaines d’Agadir Du ](2026-12-25_58-12-FNC-2026_434946.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 13:00 | 25/CRO/2026 | [Réalisation des prestations de nettoyage dans les locaux de la coordination régionale de l'Agence de Développement Socia](2026-12-25_25-CRO-2026_435421.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 25/12/2026 12:30 | 49/2026/CAGCS | [Nettoyage des locaux du siège administratif de la Chambre d'Agriculture de la région Casablanca-Settat à El Jadida et de](2026-12-25_49-2026-CAGCS_434641.md) | Chambre d'Agriculture de la Région Casasblanca - Settat | EL JADIDA, MEDIOUNA, BENSLIMANE, SETTAT |
-| 25/12/2026 12:15 | 27/ADS-CRF/2026 | [Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l’ADS à la région de Fès et ](2026-12-25_27-ADS-CRF-2026_435394.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES | FES, MEKNES |
-| 25/12/2026 12:00 | 46/DPT-TANGER/2026 | [PRESTATION DE NETTOYAGE DU SIEGE DE LA DELEGATION DU TOURISME A TANGER](2026-12-25_46-DPT-TANGER-2026_435502.md) | DELEGUE PROVINCIAL DU TOURISME DE TANGER | MAROC, TANGER-ASSILAH |

@@ -2,22 +2,22 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 18:30 | 82/26 | [FRAIS D'IMPRESSION](2026-12-31_82-26_438683.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 21:00 | 2026/DP/15 | [PRESTATIONS D’IMPRESSION](2026-12-31_2026-DP-15_438725.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 01/01/2027 14:00 | 11/2026/Annulation | ❌ [Décision annulation avis BC 11/2026 : Le présent bon de commande est annulé en raison d’incomplétude de document relatif](2027-01-01_11-2026-Annulation_438774.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN REGION GUELMIM -OUED NOUN | GUELMIM |
 | 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (406)
+## Clôturés (409)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
+| 31/12/2026 18:30 | 82/26 | [FRAIS D'IMPRESSION](2026-12-31_82-26_438683.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 31/12/2026 16:20 | R1BCDGST17/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-31_R1BCDGST17-2026_438605.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 31/12/2026 16:05 | 179/2026 | [Prestations d'impression](2026-12-31_179-2026_438586.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:00 | 24/2026 | [Fourniture et impression des Notebooks au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_24-2026_438588.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
@@ -115,6 +115,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 18:35 | BC-124/2026 | [Impression d’attestations au profit de la Présidence de l'Université sultan moulay Slimane de Béni Mellal](2026-12-26_BC-124-2026_436499.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
 | 26/12/2026 18:00 | 83/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit des laboratoires de la Faculté des lettres et d](2026-12-26_83-flb-2026_436480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 26/12/2026 17:00 | 138/2026/ENSAO | [Impression pour la cérémonie de remise des diplômes](2026-12-26_138-2026-ENSAO_436486.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 26/12/2026 16:00 | 112/26 | [Impression de livre intitulé"المقاربات البيداغوجية الأسس والاجراءات au profit de l'ENS de Meknès](2026-12-26_112-26_435601.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
-| 26/12/2026 15:30 | 69-ESEFB-2026 | [Prestation d’Impression des Documents au profit de l’école supérieure de l’éducation et de la formation de Berrechid.](2026-12-26_69-ESEFB-2026_436342.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
-| 26/12/2026 14:30 | 41/ESTE/2026 | [Prestation d'impression](2026-12-26_41-ESTE-2026_436325.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |

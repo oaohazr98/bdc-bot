@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 18:00 | BC62/DR-FES/2026 | [Entretien et réparation du matériel de la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et des cen](2026-12-31_BC62-DR-FES-2026_438681.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
-| 31/12/2026 18:20 | 61/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_61-2026-BC-AMSSNuR_438682.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
-| 31/12/2026 20:30 | 65/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-31_65-2026-DR4-ONSSA_437981.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
 | 01/01/2027 16:20 | 52/2026 | [Entretien et réparation des matériels de bureau et matériel informatique au sein de la DP BOUJDOUR](2027-01-01_52-2026_438804.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BOUJDOUR | MAROC |
 
-## Clôturés (113)
+## Clôturés (116)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 20:30 | 65/2026/DR4/ONSSA | [Entretien et réparation du matériel informatique au profit des services relevant de la Direction Régionale de l’Oriental](2026-12-31_65-2026-DR4-ONSSA_437981.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
+| 31/12/2026 18:20 | 61/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_61-2026-BC-AMSSNuR_438682.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
+| 31/12/2026 18:00 | BC62/DR-FES/2026 | [Entretien et réparation du matériel de la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès et des cen](2026-12-31_BC62-DR-FES-2026_438681.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 31/12/2026 16:00 | 87/2026 | [Maintenance Préventive Et Corrective Des Photocopieurs, Avec Remise En État De Bon Fonctionnement, Installé aux Établiss](2026-12-31_87-2026_438376.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 31/12/2026 14:50 | 41/12/fnc/2026 | [entretien et réparation d'une imprimante.](2026-12-31_41-12-fnc-2026_438496.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 14:40 | 40/12/fnc/2026 | [entretien et réparation des imprimantes 2026.](2026-12-31_40-12-fnc-2026_438490.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
@@ -112,6 +112,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 12/2026 | [ENTRETIEN ET REPARATION COURANT DE MATERIEL INFORMATIQUE AU PROFIT DE LA COMMUNE AIT OUAFQA, PROVINCE DE TIZNIT.](2026-12-14_12-2026_427361.md) | Commune rurale de AIT OUAFQA | TIZNIT |
 | 14/12/2026 10:00 | 78/2026 | [Entretien et Maintenance des salles informatiques du tribunal premier instance pénal (ancien bâtiment) de Casablanca ; c](2026-12-14_78-2026_428942.md) | DIRECTION PROVINCIALE DE LA JUSTICE DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D’APPEL DE CASABLANCA | CASABLANCA, MOHAMMADIA, BENSLIMANE |
 | 14/12/2026 09:15 | 35/2026 | [ENTRETIEN ET REPARATION DE MATERIEL TECHNIQUE ET INFORMATIQUE.](2026-12-14_35-2026_427089.md) | Commune rurale de DIR EL KSIBA | BENI MELLAL |
-| 14/12/2026 09:00 | 31CT.SB/2026 | [Entretien et réparation courant de matériel informatique, PC portable et imprimante au profit de la commune territoriale](2026-12-14_31CT-SB-2026_427754.md) | C.T. SIDI BORJA | TAROUDANNT |
-| 13/12/2026 17:00 | BC/TA41/2026 | [Maintenance du matériel informatique au profit de la direction provinciale de l’Equipement, du Transport et de la Logist](2026-12-13_BC-TA41-2026_428810.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT DU TRANSPORT ET DE LA LOGISTIQUE DE TAROUDANT | MAROC, TAROUDANNT |
-| 12/12/2026 12:00 | 22/2026 | [Maintenance du matériel informatique pour le compte de la direction provinciale de l'agriculture de khémisset.](2026-12-12_22-2026_426497.md) | DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET | KHEMISSET |

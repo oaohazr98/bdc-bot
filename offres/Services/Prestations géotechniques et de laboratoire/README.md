@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (44)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 17:50 | 27/2026 | [Etude géotechnique et structurelle et diagnostic technique approfondi des pavillons A et C relevant du Centre Régional d](2026-12-31_27-2026_438610.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
-
-## Clôturés (43)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 16:15 | AABC/34/2026/IF | [Etude géotechnique de renforcement de la RP 7216 du PK 0+000 au PK 24+000 relevant de la DPETL d’Ifrane.](2026-12-31_AABC-34-2026-IF_438569.md) | DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE | IFRANE |
 | 31/12/2026 13:30 | 15/BG/2026 | [Etude géotechnique et contrôle de la qualité des travaux de construction d'un bâtiment pour les forces auxiliaires au ni](2026-12-31_15-BG-2026_438318.md) | WALI DE LA REGION DAKHLA OUED EDDAHAB GOUVERNEUR OUED EDDAHAB | OUED ED DAHAB |
 | 29/12/2026 16:30 | SAPSB/BC/12/2026 | [ETUDE GEOTECHNIQUE DE CONSTRUCTION EN BICOUCHE DE LA LIAISON ROUTIERE RELIANT LA RN11 ET DOUAR LAARJ OULAD AAMARA PAR DO](2026-12-29_SAPSB-BC-12-2026_432087.md) | SOCIETE AMENAGEMENT DE LA PROVINCE DE SIDI BENNOUR | SIDI BENNOUR |

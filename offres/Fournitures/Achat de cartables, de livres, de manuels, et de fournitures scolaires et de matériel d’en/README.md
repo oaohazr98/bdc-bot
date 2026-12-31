@@ -2,26 +2,26 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 17:30 | 19/2026 | ❌ [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_19-2026_438065.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 31/12/2026 17:45 | 257/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_257-2026_438677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 18:00 | 20/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_20-2026_438102.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 31/12/2026 18:20 | 261/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_261-2026_438690.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 18:25 | 83/2026 | [Achat de fournitures scolaires et de matériel d’Enseignement.](2026-12-31_83-2026_438692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
-| 31/12/2026 18:45 | 21/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_21-2026_438116.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 31/12/2026 18:55 | 22/2026 | [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_22-2026_438127.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 31/12/2026 21:15 | 54/2026 | [Achat d’accessoires et de matériel de musique, artistiques et culturels nationaux destinés à l’équipement des clubs para](2026-12-31_54-2026_438726.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 31/12/2026 21:45 | 53/2026 | [Achat de matériel d’enseignement au profit de l’École Supérieure de Technologie (EST) de Khénifra .](2026-12-31_53-2026_438718.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:35 | 212/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_212-ESTS-2026_438748.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (219)
+## Clôturés (226)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 18:55 | 22/2026 | [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_22-2026_438127.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 31/12/2026 18:45 | 21/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_21-2026_438116.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 31/12/2026 18:25 | 83/2026 | [Achat de fournitures scolaires et de matériel d’Enseignement.](2026-12-31_83-2026_438692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
+| 31/12/2026 18:20 | 261/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_261-2026_438690.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 18:00 | 20/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_20-2026_438102.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+| 31/12/2026 17:45 | 257/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_257-2026_438677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 17:30 | 19/2026 | ❌ [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_19-2026_438065.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 31/12/2026 16:00 | 43/2026 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-31_43-2026_438582.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
 | 31/12/2026 16:00 | QH07/2026 | [Passation d’un bon de commande relatif à l’achat de fournitures scolaires destinés à la formation pour les filières de l](2026-12-31_QH07-2026_438568.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 16:00 | 106/FLSHM-MOH/2026 | [Achat de matériel d'enseignement](2026-12-31_106-FLSHM-MOH-2026_438565.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -115,10 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 40/2026 | [Achat de Fourniture d’enseignement au profit du centre de la formation continue de l’Académie Régionale d’Education et d](2026-12-24_40-2026_434428.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
 | 24/12/2026 12:00 | 78/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-24_78-2026_434557.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
 | 24/12/2026 12:00 | 75/2026 | [Achat de Hotte aspirante pour rejet externe pour les travaux pratiques de chimie au sein du département Génie des procéd](2026-12-24_75-2026_431752.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
-| 24/12/2026 10:00 | 57/2026 | [1.Acquisition d’ordinateur et d’imprimante pour le compte des établissements scolaires relevant de la direction provinci](2026-12-24_57-2026_434621.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
-| 23/12/2026 16:00 | 02-26-BI-PRD | [Achat de matériel technico-pédagogique (matériel d'enseignement : électricité de bâtiment) pour la filière Électricité d](2026-12-23_02-26-BI-PRD_434155.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
-| 23/12/2026 16:00 | 01-26-BI-PRD | [Achat du matériel technico pédagogiques (Achat de matériel d'enseignement : coiffure et esthétique) pour la filière coif](2026-12-23_01-26-BI-PRD_434107.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | REHAMNA |
-| 23/12/2026 15:45 | OFP/DRFM/CFBTP/N15/2026 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’enseignement ; matière d’œuvre à](2026-12-23_OFP-DRFM-CFBTP-N15-2026_433954.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE BTP FES | MAROC, FES |
-| 23/12/2026 15:30 | 20/2026 | [Achat de matériel d'enseignement au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-23_20-2026_433936.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
-| 23/12/2026 15:00 | 24/EXP/2026 | [Achat de Fournitures d'enseignement au profit des établissements scolaires relevant de la Direction Provinciale de TAOUR](2026-12-23_24-EXP-2026_433948.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 15:00 | 37/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-23_37-2026_434345.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |

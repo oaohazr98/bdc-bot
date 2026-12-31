@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (38)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 17:45 | 124/2026 | [Entretien et maintenance des trois broyeurs compacts des troncs et branches d’arbres pour le service de la Protection de](2026-12-31_124-2026_438676.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
-
-## Clôturés (37)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 16:45 | 166/2026 | [Entretien du véhicule de service N° Immatriculation : (M 147750) RENAULT KANGOO.](2026-12-30_166-2026_438037.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
 | 30/12/2026 12:30 | 49/2026 | [Entretien et réparation de voiture de service CITROYEN XSARA - DIESEL](2026-12-30_49-2026_437577.md) | CITE UNIVERSITAIRE DE NADOR | NADOR |
 | 28/12/2026 10:00 | 164/2026 | [Entretien du véhicule de service N° Immatriculation : (M 147750) RENAULT KANGOO.](2026-12-28_164-2026_437133.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |

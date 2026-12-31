@@ -6,12 +6,13 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:40 | 020/2026CFPMLYRACHID | [Entretien et réparation du poste de transformation électrique de ISTA INDU Moulay Rachid Relevant du CFP Moulay Rachid](2026-12-31_020-2026CFPMLYRACHID_438615.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MOULAY RACHID | MAROC, CASABLANCA |
+| 04/01/2027 11:00 | 24/2026 | [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2027-01-04_24-2026_438838.md) | Commune rurale de TAFTECHNA | ZAGORA |
 
-## Clôturés (29)
+## Clôturés (30)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:40 | 020/2026CFPMLYRACHID | [Entretien et réparation du poste de transformation électrique de ISTA INDU Moulay Rachid Relevant du CFP Moulay Rachid](2026-12-31_020-2026CFPMLYRACHID_438615.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MOULAY RACHID | MAROC, CASABLANCA |
 | 31/12/2026 16:30 | 019/2026CFPMLYRACHID | [Entretien et réparation du poste de transformation électrique du CF JMRA Relevant du CFP Moulay Rachid.](2026-12-31_019-2026CFPMLYRACHID_438606.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE MOULAY RACHID | MAROC, CASABLANCA |
 | 30/12/2026 15:00 | 23/2026 | [Travaux de transfert de 2ème catégorie du PT au centre de la Commune Territoriale de Taftechna Province de Zagora](2026-12-30_23-2026_437865.md) | Commune rurale de TAFTECHNA | ZAGORA |
 | 29/12/2026 14:20 | BC80/2026/81300 | [Travaux de remplacement partiel des tableaux électriques des chambres des patients de la Polyclinique CNSS Ziraoui](2026-12-29_BC80-2026-81300_436949.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |

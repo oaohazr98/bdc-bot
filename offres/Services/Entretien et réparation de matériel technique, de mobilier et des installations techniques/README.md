@@ -2,20 +2,20 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 17:00 | 92/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-31_92-2026-TDL_437916.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
-| 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 
-## Clôturés (329)
+## Clôturés (332)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
+| 31/12/2026 17:00 | 92/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-31_92-2026-TDL_437916.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 31/12/2026 16:00 | 07/2026/SMG | [Entretien et réparation des photocopieurs et scanners de l’Office Régional de Mise en Valeur Agricole du Loukkos.](2026-12-31_07-2026-SMG_438036.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 31/12/2026 16:00 | 90/2026 | [Entretien et réparation du matériel et mobilier de bureau](2026-12-31_90-2026_438440.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 15:30 | 36/2026 | [entretien et réparation des matériels techniques pour District Sanitaire Sidi Bernoussi.](2026-12-31_36-2026_438428.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
@@ -113,6 +113,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 13:00 | 19/2026 | [Entretien et réparations des installations techniques, électriques, électroniques, sanitaires et divers dans le siège de](2026-12-27_19-2026_436528.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE, TINGHIR, ZAGORA |
 | 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
 | 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |
-| 26/12/2026 16:00 | 69/2026 | [Entretien, nettoyage, détartrage et maintenance des chauffe-eaux solaires au profit de la Cité Universitaire de Taza](2026-12-26_69-2026_436389.md) | CITE UNIVERSITAIRE TAZA | TAZA |
-| 26/12/2026 16:00 | 68/26 | [Entretient et réparation du matériels et mobilier](2026-12-26_68-26_436361.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 26/12/2026 13:00 | 76/PLT/2026 | [Travaux de maintenance et de réparation d'une borne automatique de distribution de tickets d'attente](2026-12-26_76-PLT-2026_436083.md) | DIRECETEUR DE PRISON LOCALE TAMESNA | SKHIRATE-TEMARA |

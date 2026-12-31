@@ -2,26 +2,26 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:55 | 116/2026 | [La mise en sécurité des fluides médicaux par le Changement des installations fluides au profit de la polyclinique CNSS K](2026-12-31_116-2026_438644.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
-| 31/12/2026 16:55 | 134/2026/81000 | [Acquisition et installation des portes en inox au profit de la Polyclinique CNSS Hay Hassani.](2026-12-31_134-2026-81000_438636.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
-| 31/12/2026 17:30 | 134/2026/PSSINARA | [la mise en sécurité du générateur d’oxygène et fluides médicaux pour la polyclinique CNSS Inara,](2026-12-31_134-2026-PSSINARA_438664.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
-| 31/12/2026 19:00 | 18/2026/TDL/CHB | [Travaux d'installation d'un séchoir solaire statique ventilé pour le séchage du paprika, équipé de tables mobiles et d'u](2026-12-31_18-2026-TDL-CHB_438595.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 31/12/2026 20:00 | 2026/DP/34 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y com](2026-12-31_2026-DP-34_438712.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 31/12/2026 20:30 | 2026/DP/35 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-31_2026-DP-35_438722.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 04/01/2027 10:00 | 42/2026/SRERRACHIDIA/SAR/SM | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION DU PRE-CABLAGE RESEAU ELECTRIQUE ET CLIMATISATION DE LA SALLE TECHNIQUE AU BATIM](2027-01-04_42-2026-SRERRACHIDIA-SAR-SM_437461.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 04/01/2027 13:00 | 89/2026 | [Travaux d'éclairage public à Souk Tlat et Marché municipal d'Inezgane.](2027-01-04_89-2026_438849.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (231)
+## Clôturés (237)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 20:30 | 2026/DP/35 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-31_2026-DP-35_438722.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 31/12/2026 20:00 | 2026/DP/34 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y com](2026-12-31_2026-DP-34_438712.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 31/12/2026 19:00 | 18/2026/TDL/CHB | [Travaux d'installation d'un séchoir solaire statique ventilé pour le séchage du paprika, équipé de tables mobiles et d'u](2026-12-31_18-2026-TDL-CHB_438595.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
+| 31/12/2026 17:30 | 134/2026/PSSINARA | [la mise en sécurité du générateur d’oxygène et fluides médicaux pour la polyclinique CNSS Inara,](2026-12-31_134-2026-PSSINARA_438664.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
+| 31/12/2026 16:55 | 116/2026 | [La mise en sécurité des fluides médicaux par le Changement des installations fluides au profit de la polyclinique CNSS K](2026-12-31_116-2026_438644.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
+| 31/12/2026 16:55 | 134/2026/81000 | [Acquisition et installation des portes en inox au profit de la Polyclinique CNSS Hay Hassani.](2026-12-31_134-2026-81000_438636.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 16:05 | 66/2026/CRRAE | [Travaux d’agencement et d’installation d’équipement technique pour le centre régional de la recherche agronomique Errach](2026-12-31_66-2026-CRRAE_438590.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
@@ -116,9 +116,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 25/2026 | [Fourniture et installation matériel de pompage](2026-12-22_25-2026_432916.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
 | 22/12/2026 10:00 | 30/2026-GST/FM | [Travaux d’installation de matériels divers.](2026-12-22_30-2026-GST-FM_433480.md) | GROUPEMENT SANITAIRE TERRITORIAL FES - MEKNES | FES |
 | 22/12/2026 09:00 | 76/2026 | [Travaux d’installation des climatiseurs au profit de la faculté de médecine et de pharmacie de Béni Mellal.](2026-12-22_76-2026_433445.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 21/12/2026 14:30 | 52/2026 | [Achat et installation d’un système de pompage solaire pour l’équipement d’un forage](2026-12-21_52-2026_432651.md) | Collectivité territoriale de AIT ISSAFEN | TIZNIT |
-| 21/12/2026 14:00 | 23/2026 | [POSE DE PETIT MATÉRIEL DE SIGNALISATION ET DE POTEAUX DE FEUX TRICOLORES.](2026-12-21_23-2026_433341.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |
-| 21/12/2026 14:00 | 38/2026/DRANEF-CS | [Travaux de fourniture et d’installations de Ventilo-Convecteurs Type Plafonnier Gainable pour l’aménagement du système i](2026-12-21_38-2026-DRANEF-CS_433464.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS CASABLANCA SETTAT | CASABLANCA |
-| 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
-| 21/12/2026 12:00 | 15-2026 | [Fourniture et installation de climatiseurs et d'un système de sonorisation au profit du CRMEF SOUSS MASSA-siège principa](2026-12-21_15-2026_433034.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
-| 21/12/2026 12:00 | 56F/2026 | [Fourniture et pose d’une installation solaire photovoltaïque hybride pour le grand bâtiment administratif de la Faculté ](2026-12-21_56F-2026_433053.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |

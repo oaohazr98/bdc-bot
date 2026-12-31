@@ -2,17 +2,17 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
+
+## Clôturés (258)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
-| 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
-
-## Clôturés (257)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 16:25 | 89/2026 | [réparation d’une fuite du réseau d’eau potable à l’entrée de l’hôpital HASSAN II FNIDEQ et complexe medio social FNIDEQ.](2026-12-31_89-2026_438614.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 31/12/2026 15:30 | 30/2026 | [Aménagement de deux ouvrages d'art un au douar rguiba et un au douar agadir](2026-12-31_30-2026_438452.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 31/12/2026 15:00 | 29/2026 | [Aménagement d'un ouvrage d'art au douar tikhroubine agadir](2026-12-31_29-2026_438369.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
@@ -112,4 +112,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 11:00 | 33/2026 | [Exécution des Ralentisseur de vitesse dos d’âne en caoutchouc jaune/noir 100*35*5cm au profit de la commune de BAB MARZO](2026-12-21_33-2026_432413.md) | COMMUNE BAB MARZOUKA | TAZA |
 | 21/12/2026 10:20 | 51/2026 | [AMENAGEMENT DE LA PISTE ALLANT AU DOUAR AMZAOUROU SUR 4 KM A LA CT TISRASSE GESTION 2026](2026-12-21_51-2026_433495.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
 | 21/12/2026 10:15 | 50/2026 | [APPROFONDISSEMENT DE DEUX PUITS CREUSES PAR SONDAGE AU DOUARS; IDAKHSSAN ET BOUMAZIR CT TISRASSE GESTION 2026](2026-12-21_50-2026_433452.md) | C.T. de TISRASSE | MAROC, TAROUDANNT |
-| 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |

@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (134)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 18:10 | 259/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-31_259-2026_438684.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-
-## Clôturés (133)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 16:05 | 01/FNC/FEGA/2026 | [Achat de papeterie au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_01-FNC-FEGA-2026_438593.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 67/2026/81700 | [achat des imprimés pour la polyclinique CNSS SETTAT.](2026-12-31_67-2026-81700_438580.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 16:00 | BCHPAS/47/2026 | [ACHAT D'INMPRIME TECHNIQUE](2026-12-31_BCHPAS-47-2026_438533.md) | HOPITAL ARRAZI - SALE | SALE |
@@ -111,4 +110,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 12:00 | 30-2026 | [Achat des imprimes pour la prison locale Berrechid](2026-12-14_30-2026_427638.md) | DIRECTEUR DE LA PRISON LOCALE DE BERRCHID | BERRECHID |
 | 14/12/2026 11:00 | 221/26 | [FOURNITURE DE CARNET DE GASOIL POUR LE PARC AUTO DU CHP DE JERADA](2026-12-14_221-26_425432.md) | Centre Hospitalier Provincial de Jerada | JERADA |
 | 14/12/2026 10:00 | 48-2026 | [Impression de dossier administratif, releve des congés et des permissions, correspondances ou affaires confidentielles e](2026-12-14_48-2026_427592.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
-| 14/12/2026 10:00 | 102/ISITT/2026 | [achat d’imprimés pour le compte de l’ISITT](2026-12-14_102-ISITT-2026_428475.md) | INSTITUT SUPERIEUR INTERNATIONAL DU TOURISME DE TANGER | TANGER-ASSILAH |

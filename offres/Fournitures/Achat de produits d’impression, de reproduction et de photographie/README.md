@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (101)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 17:55 | 18/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_18-2026_438089.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-
-## Clôturés (100)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 15:15 | 15/2026 | [Achat de fourniture produits d'impression au profit des Services administratifs du centre des examens dépendant de la di](2026-12-31_15-2026_438456.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'El FIDA MERS SULTAN | CASABLANCA |
 | 30/12/2026 21:50 | 09-FC-2026. | [Achat de produits d’impression pour l’IPSM de Mohammedia](2026-12-30_09-FC-2026_438169.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 30/12/2026 16:30 | 93/ONSSA/DRFM/2026 | [Achat de produits d'impression pour le compte de la Direction Régional de l’ONSSA Fès – Meknès](2026-12-30_93-ONSSA-DRFM-2026_437990.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
@@ -111,4 +110,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 11/12/2026 14:30 | 43/EXP/2026 | [Achat des toners pour le siège de la direction provinciale et les établissements scolaires relevant de la direction prov](2026-12-11_43-EXP-2026_426207.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Fqih Ben Saleh | FQUIH BEN SALAH |
 | 11/12/2026 14:00 | 57/2026 | [FOURNITURE ET IMPRESSION DE BANDEROLES POUR LA DIRECTION REGIONALE GUELMIME OUED NOUN](2026-12-11_57-2026_426002.md) | DIRECTEUR REGIONAL DU MINISTERE DE LA JEUNESSE ET DES SPORTS REGION GUELMIM OUED NOUN | GUELMIM |
 | 11/12/2026 13:00 | 13/2026/drfpm | [Achat de fournitures pour matériel technique et informatique pour la Délégation Régionale de la Formation Professionnell](2026-12-11_13-2026-drfpm_425915.md) | DELEGUE REGIONAL DE LA FORMATION PROFESSIONNELLE DU CENTRE SUD MEKNES | MEKNES |
-| 11/12/2026 12:00 | 15/BC/2026 | [Conception, impression et fourniture de supports de communication et d’imprimés nécessaires à l’organisation du 1er Cong](2026-12-11_15-BC-2026_425448.md) | Province de AL HOCEIMA | AL HOCEIMA |

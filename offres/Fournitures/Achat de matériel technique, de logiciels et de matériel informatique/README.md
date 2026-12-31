@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:45 | 248/2026 | [Achat de matériel de bureau au profit de l'ENSA Safi](2026-12-31_248-2026_438431.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 17:00 | 135/2026/81000 | [Acquisition, Installation, et mise en marche de l’écran interactif tactile de projection](2026-12-31_135-2026-81000_438649.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
-| 31/12/2026 17:00 | 204/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-31_204-ESTS-2026_438638.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 17:00 | 75/FNC/ESTSB/26 | [Acquisition de matériel informatique (tablette tactile 5G) au profit de l’École Supérieure de Technologie de Sidi Bennou](2026-12-31_75-FNC-ESTSB-26_438604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
-| 31/12/2026 17:00 | 74/FNC/ESTSB/26 | [Achat de matériel informatique dans le cadre du Projet Digital 2026, avec attestation d’authenticité du constructeur ou ](2026-12-31_74-FNC-ESTSB-26_438584.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
-| 31/12/2026 17:05 | 205/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE FICHE TECHNIQUE CACHETEE ET SIGNEE OBLIGATOIRE AVANT L'OUVERTURE.](2026-12-31_205-ESTS-2026_438647.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 17:10 | 153/2026/ENSAO | [Achat de matériel technique et scientifique](2026-12-31_153-2026-ENSAO_438654.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 31/12/2026 17:30 | 45/DR-MARRAKECH/2026 | [Acquisition de machines de confection au profit des centres sociaux relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_45-DR-MARRAKECH-2026_438634.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
-| 31/12/2026 18:00 | 81/26 | [Achat de matériels informatiques](2026-12-31_81-26_438680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 31/12/2026 21:20 | 63/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_63-2026-BC-AMSSNuR_438730.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 01/01/2027 16:00 | 04/ECIB/2026 | [Achat de matériel d'informatique pour le compte DE L'ECIB](2027-01-01_04-ECIB-2026_438750.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 02/01/2027 10:00 | 56/2026/FLSHO | [Achats de matériels informatiques](2027-01-02_56-2026-FLSHO_438806.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
@@ -25,10 +16,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 05/01/2027 10:00 | 18/2026 | [Acquisition de photocopieurs multifonctions couleur avec accessoires au profit des services (RH, Achats et Approvisionne](2027-01-05_18-2026_438142.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 06/01/2027 12:00 | 62/2026 | [Achat de matériel informatique](2027-01-06_62-2026_438817.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 
-## Clôturés (1660)
+## Clôturés (1669)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 18:00 | 81/26 | [Achat de matériels informatiques](2026-12-31_81-26_438680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
+| 31/12/2026 17:30 | 45/DR-MARRAKECH/2026 | [Acquisition de machines de confection au profit des centres sociaux relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_45-DR-MARRAKECH-2026_438634.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
+| 31/12/2026 17:10 | 153/2026/ENSAO | [Achat de matériel technique et scientifique](2026-12-31_153-2026-ENSAO_438654.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 31/12/2026 17:05 | 205/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE FICHE TECHNIQUE CACHETEE ET SIGNEE OBLIGATOIRE AVANT L'OUVERTURE.](2026-12-31_205-ESTS-2026_438647.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 17:00 | 135/2026/81000 | [Acquisition, Installation, et mise en marche de l’écran interactif tactile de projection](2026-12-31_135-2026-81000_438649.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
+| 31/12/2026 17:00 | 204/ESTS/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-31_204-ESTS-2026_438638.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 17:00 | 75/FNC/ESTSB/26 | [Acquisition de matériel informatique (tablette tactile 5G) au profit de l’École Supérieure de Technologie de Sidi Bennou](2026-12-31_75-FNC-ESTSB-26_438604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 31/12/2026 17:00 | 74/FNC/ESTSB/26 | [Achat de matériel informatique dans le cadre du Projet Digital 2026, avec attestation d’authenticité du constructeur ou ](2026-12-31_74-FNC-ESTSB-26_438584.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SIDI BENNOUR | SIDI BENNOUR |
+| 31/12/2026 16:45 | 248/2026 | [Achat de matériel de bureau au profit de l'ENSA Safi](2026-12-31_248-2026_438431.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:30 | 43/DR-Marrakech/2026 | [Acquisition de matériel informatique au profit de la Direction Régionale de l'Entraide Nationale de la Région Marrakech-](2026-12-31_43-DR-Marrakech-2026_438620.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
 | 31/12/2026 16:20 | 107/ENSATE/2026 | [Achat de matériel Informatique - Projet Recherche](2026-12-31_107-ENSATE-2026_438617.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 31/12/2026 16:05 | 29/2026 | [Acquisition des ordinateurs de bureau pour le CRCF du CFP Khouribga](2026-12-31_29-2026_438592.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
@@ -120,12 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 77/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_77-12-FNC-2026_437874.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 16:55 | BC51/DR-FES/2026 | [Achat de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la Région Fès Meknès (2ème](2026-12-30_BC51-DR-FES-2026_438049.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 16:30 | 02-EQ-2026 | [Acquisition du matériel Informatique de l'éducation inclusive destiné aux établissements scolaires primaires relevant de](2026-12-30_02-EQ-2026_437999.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ | AL HAOUZ |
-| 30/12/2026 16:30 | 32/ANEF/2026 | [Achat d’une solution mobile sécurisée pour la délivrance, l’impression et le contrôle des permis de colportage pour le c](2026-12-30_32-ANEF-2026_437984.md) | AGENCE NATIONALE DES EAUX ET FORETS | RABAT |
-| 30/12/2026 16:30 | 253/2026 | [Achat de pc portable](2026-12-30_253-2026_437975.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 16:30 | 252/2026 | [ACHAT DE MATERIEL INFORMATIQUE](2026-12-30_252-2026_437969.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
-| 30/12/2026 16:30 | 38/2026 | [Achat de petit matériel pour le bureau communal d'hygiène d'Ifrane.](2026-12-30_38-2026_437962.md) | Commune urbaine de IFRANE | IFRANE |
-| 30/12/2026 16:30 | 62-2026 | [ACHAT DE MATERIEL INFORMATIQUE AU PROFIT DES ETABLISSEMENTS SCOLAIRES RELEVANT A LA DIRECTION PROVINCIALE DE L'AREFSM A ](2026-12-30_62-2026_437947.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAROUDANT | TAROUDANNT |
-| 30/12/2026 16:10 | 12-2026 | [Achat Matériel Informatique : MacBook](2026-12-30_12-2026_437972.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
-| 30/12/2026 16:00 | 12/12/HB/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida.](2026-12-30_12-12-HB-2026_437593.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 11/12/FNC/2026 | [Achat de matériel informatique au profit de l’Ecole Nationale de Commerce et de Gestion d’El Jadida](2026-12-30_11-12-FNC-2026_437575.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION D'EL JADIDA | EL JADIDA |
-| 30/12/2026 16:00 | 37/12/fnc/2026 | [Achat d'imprimante pour E2MGC 2026.](2026-12-30_37-12-fnc-2026_437944.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
