@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:15 | BC31/2026/ABHM | [Achat de détergent, produits de Nettoyage et de droguerie.](2026-12-31_BC31-2026-ABHM_438405.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
-| 31/12/2026 14:00 | 103/2026 | [Achat de produits d’entretien](2026-12-31_103-2026_438357.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 31/12/2026 16:00 | 29/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_29-SB-BC-2026_438528.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 16:30 | 30/SB-BC/2026 | [Achat de produits D'hygiène et de désinfection pour les établissements scolaires relevant de la direction provinciale de](2026-12-31_30-SB-BC-2026_438536.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (286)
+## Clôturés (288)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:00 | 103/2026 | [Achat de produits d’entretien](2026-12-31_103-2026_438357.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
+| 31/12/2026 13:15 | BC31/2026/ABHM | [Achat de détergent, produits de Nettoyage et de droguerie.](2026-12-31_BC31-2026-ABHM_438405.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 31/12/2026 10:00 | 21/2026 | [ACHAT DE PRODUIT DE NETTOYAGE AU COMPTE DE LA C.T DRARGA.](2026-12-31_21-2026_425740.md) | Commune de DRARGUA | MAROC, AGADIR IDA OU TANANE |
 | 30/12/2026 23:59 | 246/2026 | [Achat de kits individuels de désinfection du matériel informatique au profit de l'ENSA Safi](2026-12-30_246-2026_438208.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 22:30 | 41/ENSSUP/2026 | [Fournitures et produits d’entretien et de nettoyage au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_41-ENSSUP-2026_438172.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
@@ -113,5 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 20/12/2026 12:00 | 15/2026 | [Achat de produits d’entretien et de nettoyage](2026-12-20_15-2026_415069.md) | Commune EL GANTOUR | YOUSSOUFIA |
 | 19/12/2026 22:00 | 37/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_37-2026_432880.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
 | 19/12/2026 22:00 | 79/2026 | [entretien et renouvellement de petit matériel](2026-12-19_79-2026_432891.md) | Commune de BOUMIA | MIDELT |
-| 19/12/2026 15:15 | CPA/16/2026 | [ACHAT DES PRODUITS D’ENTRETIEN MÉNAGER](2026-12-19_CPA-16-2026_432709.md) | Province de AOUSSERD | AOUSSERD |
-| 19/12/2026 15:00 | 16/2026/CPA | ❌ [DECISION D'ANNULATION, LE PRESIDENT DU CONSEIL PROVINCIAL D’AOUSSERD - Vu le décret N°2.22.431 du 15 Chaabane 1444 (08 M](2026-12-19_16-2026-CPA_432643.md) | Province de AOUSSERD | AOUSSERD |

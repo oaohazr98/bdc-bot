@@ -1395987,5 +1395987,2177 @@
   ],
   "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2027-01-05_16-2026_438138.md",
   "ajoute_le": "31/12/2026 12:40"
+ },
+ "438861": {
+  "id": 438861,
+  "ref": "39/2026",
+  "objet": "Etude Technique des Travaux d’Aménagement des Voies Urbaines",
+  "acheteur": "Commune urbaine de SAIDIA",
+  "lieu": "BERKANE",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "31/12/2026 15:05",
+  "date_limite": "06/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438861",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Reconnaissance et identification foncière",
+    "specs": "-Reconnaissance sur le terrain et identification des emprises des pistes et voies concernées par les projets d'aménagement ; -Réalisation des levés topographiques et délimitation des emprises existantes et projetées ; -Identification de la situation foncière des terrains traversés par les pistes et voies concernées ; -Vérification de l'appartenance des terrains au domaine public, au domaine privé de l'État, aux collectivités territoriales ou à des propriétés privées ; -Recherche et collecte des informations foncières disponibles auprès des administrations et organismes compétents, notamment la Conservation foncière, les services des Domaines et les autorités concernées ; -Identification des éventuelles contraintes foncières et des empiètements sur les propriétés privées ; -Établissement d'un état récapitulatif des terrains concernés, précisant leur situation foncière et les éventuelles difficultés rencontrées.",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "Études techniques :",
+    "specs": "-Diagnostic de l'état actuel des pistes et voies concernées ; Réalisation des études topographiques ; -Réalisation des études géotechniques nécessaires ; -Élaboration des propositions techniques d'aménagement ; -Études de dimensionnement des structures de chaussée ; -Études d'assainissement et de drainage des eaux pluviales, si nécessaire ; -Élaboration des plans techniques, profils en long et en travers ; -Établissement des métrés, du bordereau des prix et de l'estimation financière des travaux.",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "Dossier final",
+    "specs": "-Élaboration des rapports techniques et fonciers ; Remise des plans et documents graphiques ; -Établissement des dossiers de consultation des entreprises (DCE) pour la réalisation des travaux.",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "bordereau desprixetdeI'estimation financiere destravaux.",
+   "3 Dossier final -Elaboration des rapports techniques et fonciers; Ft 01 Remisedesplansetdocuments graphiques ;",
+   "Etablissement des dossiers de consultation desentreprises(DcE) pourla realisation des travaux.",
+   "Delai d'execution:(45) jours a compter dela dateprescriteparIordre deservice."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis bc etude voirie.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438861/58425600"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2027-01-06_39-2026_438861.md",
+  "ajoute_le": "31/12/2026 15:21"
+ },
+ "438860": {
+  "id": 438860,
+  "ref": "01/2027/DRAFM",
+  "objet": "Frais de réalisation des analyses physico-chimiques des huiles d’olive vierges extra dans le cadre du concours national de la qualité de l’huile d’olive, au titre de la campagne oléicole 2026/2027.",
+  "acheteur": "DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION FES -MEKNES",
+  "lieu": "MEKNES",
+  "categorie": "Services",
+  "nature": "Prestations de contrôle et d’analyse des échantillons prélevés sur les produits, matériel",
+  "mise_en_ligne": "31/12/2026 15:02",
+  "date_limite": "07/01/2027 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438860",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Acidité : NF EN ISO 660",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "103",
+    "TVA (%)": "20",
+    "Garanties exigées": "* Les Soumissionnaires devront impérativement disposer d’une accréditation d’un organisme reconnu ILAC/EA en cours de validité, conformément à la norme ISO/IEC 17025, couvrant l’ensemble des paramètres analytiques listés. * Toute offre ne satisfaisant pas"
+   },
+   {
+    "num": "#02",
+    "designation": "Indice de Peroxyde : ISO 3960",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "103",
+    "TVA (%)": "20",
+    "Garanties exigées": "* Les Soumissionnaires devront impérativement disposer d’une accréditation d’un organisme reconnu ILAC/EA en cours de validité, conformément à la norme ISO/IEC 17025, couvrant l’ensemble des paramètres analytiques listés. * Toute offre ne satisfaisant pas"
+   },
+   {
+    "num": "#03",
+    "designation": "Absorbance dans l'Ultraviolet : ISO 3656 / COI/T.20/Doc.19",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "103",
+    "TVA (%)": "20",
+    "Garanties exigées": "* Les Soumissionnaires devront impérativement disposer d’une accréditation d’un organisme reconnu ILAC/EA en cours de validité, conformément à la norme ISO/IEC 17025, couvrant l’ensemble des paramètres analytiques listés. * Toute offre ne satisfaisant pas"
+   },
+   {
+    "num": "#04",
+    "designation": "Composition en Acides Gras et Acides Gras Trans : ISO 12966-2 / ISO 12966-4",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "103",
+    "TVA (%)": "20",
+    "Garanties exigées": "* Les Soumissionnaires devront impérativement disposer d’une accréditation d’un organisme reconnu ILAC/EA en cours de validité, conformément à la norme ISO/IEC 17025, couvrant l’ensemble des paramètres analytiques listés. * Toute offre ne satisfaisant pas"
+   },
+   {
+    "num": "#05",
+    "designation": "Composition en stérols : COI/T.20/Doc.10",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "* Les Soumissionnaires devront impérativement disposer d’une accréditation d’un organisme reconnu ILAC/EA en cours de validité, conformément à la norme ISO/IEC 17025, couvrant l’ensemble des paramètres analytiques listés. * Toute offre ne satisfaisant pas"
+   }
+  ],
+  "conditions": [
+   "Designation /Caracteristiques et Unite quantite Garanties exigees No specifications Acidite:NFENISO660 U 103 *Les Soumissionnaires devrnt imperativementdisposer",
+   "3 COI/T.20/Doc.19 en cours de validite, Composition enAcidesGrasetAcides U 103 conformementalanorme 4 Gras Trans:ISO 12966-2/ISO 12966-4 ISO/IEC17025,couvrant 1'ensemble desparametres",
+   "Toute offre ne satisfaisant 5 Compositionensterols:COI/T.20/Doc.10 U 30 pascetteconditionserarejetee d'office.",
+   "(voirles pieces jointes) Lieu d'execution:La Direction Regionale dePAgricultureFes-Meknes Delai d'execution ou datedelivraison de laprestation:1ojour s.",
+   "Date et heure limites de reception des devis des concurrents:07/01/2027 a 11 h00.",
+   "Les documents justifiantyl’accreditation d’un organisme reconnuILAC/EA,en cours de validiteet conformementalanormeISO/IEC17025,doiventetredeposesavantle07/01/2027a10H30minselon I'une desmodalitessuivantes:",
+   "ou deposes au bureau desmarchespublics de la DirectionRegionale de l'Agriculture deFes- Meknes,sisauboulevardMohammed Harrigua,V.N.Meknes,avant Iouverture desplis.",
+   "Toute offrenesatisfaisantpascetteconditionserarejetee d’office.",
+   "Les plis des concurrents sont deposes:par voie electronique dans le portail des marches publics accessiblea l'adressewww.marchespublics.gov.ma.",
+   "Lelaboratoire devra obligatoirementrealiserles analysessuivantes:",
+   "3.Accreditation（conditioneliminatoire) Lelaboratoiresoumissionnaire devraimperativement disposer d'une accreditationd'un organisme reconnu ILAC/EA en cours de validite,conformement a la norme ISo/IEC 17025, couvrant I'ensemble des parametres analytiques listes.",
+   "4.Delaisd'execution Ledelaiglobal derealisationetderestitutiondesresultatsnedevraenaucuncasdepasserdix(10) joursouvrablesacompterdeladatedereceptioneffectivedeséchantillonsparlelaboratoire.",
+   "organisme reconnu ILAC/EA en cours de validite,conformement alar norme ISO/IEC17025,couvrantIensembledesparametresanalytiqueslistes;",
+   "Les pieces administratives usuelles devront etre jointes a la facture."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat du bc N°01-2027.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438860/58425429"
+   }
+  ],
+  "fiche": "offres/Services/Prestations de contrôle et d’analyse des échantillons prélevés sur les produits, matériel/2027-01-07_01-2027-DRAFM_438860.md",
+  "ajoute_le": "31/12/2026 15:21"
+ },
+ "438857": {
+  "id": 438857,
+  "ref": "91/2026",
+  "objet": "Étude technique relative à la Régularisation de la situation foncière du terrain T22939/60 destinés à des activités",
+  "acheteur": "Commune urbaine de INEZGANE",
+  "lieu": "INEZGANE-AIT MELLOUL",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "31/12/2026 15:03",
+  "date_limite": "04/01/2027 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438857",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Réalisation de la délimitation de cinq lots de terrain ; destinées aux showrooms dans la zone SUD-EST sur la RN-1 ; en bon et due forme (implantation des bornes sur terrain par des piquets cimentés sur socle en béton, suivant les normes prise en vigueur).",
+    "specs": "Réalisation de la délimitation de cinq lots de terrain ; destinées aux showrooms dans la zone SUD-EST sur la RN-1 ; en bon et due forme (implantation des bornes sur terrain par des piquets cimentés sur socle en béton, suivant les normes prise en vigueur).",
+    "Unité de mesure": "lot",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#02",
+    "designation": "Établissement d’un état parcellaire à échelle approprié comprenant les distances établies avec précision et les numéros de bornes, tout en mentionnant les coordonnées et la surface de chaque lot ainsi les références foncières, appuyé par les certificats de propriété.",
+    "specs": "Établissement d’un état parcellaire à échelle approprié comprenant les distances établies avec précision et les numéros de bornes, tout en mentionnant les coordonnées et la surface de chaque lot ainsi les références foncières, appuyé par les certificats de propriété.",
+    "Unité de mesure": "lot",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#03",
+    "designation": "Réalisation du projet de morcellement relative de ces lots du titre mère T22939/60, à une échelle appropriée comprenant tous les détails nécessaires des lots destinés au showrooms.",
+    "specs": "Réalisation du projet de morcellement relative de ces lots du titre mère T22939/60, à une échelle appropriée comprenant tous les détails nécessaires des lots destinés au showrooms.",
+    "Unité de mesure": "forfait",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#04",
+    "designation": "Préparation de la démarche de demande d’autorisation de morcellement et son suivi (le dossier à déposer sur la plateforme Rokhas et assurer le suivi). (Le prestataire doit fournir tous les documents liés aux dossiers à sa charge et établir les documents nécessaires entrant dans sa spécialité).",
+    "specs": "Préparation de la démarche de demande d’autorisation de morcellement et son suivi (le dossier à déposer sur la plateforme Rokhas et assurer le suivi). (Le prestataire doit fournir tous les documents liés aux dossiers à sa charge et établir les documents nécessaires entrant dans sa spécialité).",
+    "Unité de mesure": "forfait",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#05",
+    "designation": "Établissement du dossier technique de Morcellement (livraison d’un récapitulé avec plan cadastral et procès-verbal de bornage de chaque parcelle, validée par le cadastre).",
+    "specs": "Établissement du dossier technique de Morcellement (livraison d’un récapitulé avec plan cadastral et procès-verbal de bornage de chaque parcelle, validée par le cadastre).",
+    "Unité de mesure": "lot",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#06",
+    "designation": "Établissement des plans cotés à l’échelle des lots de terrains destinés aux showrooms parties du T22939/60 et le terrain de l’ancien marché gros de superficie de 6ha T1441/60, montrant les détails existants apparentes réseau et divers.....",
+    "specs": "Établissement des plans cotés à l’échelle des lots de terrains destinés aux showrooms parties du T22939/60 et le terrain de l’ancien marché gros de superficie de 6ha T1441/60, montrant les détails existants apparentes réseau et divers.....",
+    "Unité de mesure": "lot",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#07",
+    "designation": "Réalisation des orthophotos : Réalisation des prises de vues aérienne par Drone après obtention de l’autorisation de vol des autorités locales et préparation des orthophotos (d’une qualité choisie par le maître d’ouvrage) des deux zones abritant lesdits terrains.",
+    "specs": "Réalisation des orthophotos : Réalisation des prises de vues aérienne par Drone après obtention de l’autorisation de vol des autorités locales et préparation des orthophotos (d’une qualité choisie par le maître d’ouvrage) des deux zones abritant lesdits terrains.",
+    "Unité de mesure": "zone",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Décisions d’inscription avec une attestation de situation régulière vis-à-vis l’ordre national des ingénieurs géomètres topographes (ONIGT) en copie conforme à déposer au bureau d’ordre/E-mail cii.servicecomptabilite@gmail.com"
+   }
+  ],
+  "conditions": [
+   "No DESIGNATION UNITE QUANTITE Garantiesexiges Realisationdeladelimitationdecinqlotsdeterrain;",
+   "normespriseenvigueur).",
+   "03 comprenanttouslesdetailsnecessairesdeslotsdestines Forfait avec une attestation de au showrooms. situationregulierevis-a- Preparationdelademarchededemande visI'ordrenational des d'autorisation demorcellementetson suivi(ledossier ingenieursgeometres",
+   "a deposersurlaplateformeRokhasetassurerlesuivi) topographes(ONIGT) 04 Forfait en copie conformea (Leprestatairedoitfournir touslesdocumentsliesaux deposeraubureau dossiersasachargeetetablirlesdocumentsnecessaires d'ordre",
+   "05 (livraisond'unrecapituleavecplancadastraletproces- lot 5 cii.servicecomptabilite@ verbal debornagedechaqueparcelle,valideeparle gmail.com cadastre).",
+   "Delais d'executionde laprestation:40Jours Lieu d'execution:La bande verte sur Pavenue des FARs a Inezgane.",
+   "Les devis desconcurrents sontdeposesparvoieelectronique dans leportail desmarchespublics accessiblea l'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT N°91-2026_0001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438857/58425591"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2027-01-04_91-2026_438857.md",
+  "ajoute_le": "31/12/2026 15:22"
+ },
+ "438856": {
+  "id": 438856,
+  "ref": "195/FONC/2026/UIT",
+  "objet": "Travaux d’entretien des espaces verts intérieurs et extérieurs des Etablissements relevant de l’Université Ibn Tofail de Kénitra.",
+  "acheteur": "PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA",
+  "lieu": "KENITRA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "31/12/2026 14:37",
+  "date_limite": "06/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438856",
+  "articles": [
+   {
+    "num": "#195/FONC/2026/UIT-1",
+    "designation": "Travaux d’entretien des espaces verts intérieurs et extérieurs des Etablissements relevant de l’Université Ibn Tofail de Kénitra.",
+    "specs": "Les prestations sont assurées par un effectif de 26 agents à raison de 4 heures par jour et par agent, 06 jours par semaine du lundi au samedi pour une durée de 2 mois conformément aux prescriptions techniques du bon de commande. Les prestations comprennent la mobilisation du personnel ainsi que la fourniture, à la charge du titulaire, d’équipements, tenues de travail nécessaires à leur bonne exécution. Voir le cahier des charges en annexe.",
+    "Unité de mesure": "Mois",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Le concurrent est tenu de respecter le SMIG applicable durant la période d’exécution des prestations ainsi que l’ensemble des obligations légales, sociales et réglementaires en vigueur - Caution provisoire de 3000 DHS"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 Travaux d’entretien",
+   "réglementaires en vigueur",
+   "Caution provisoire de 3000 DHS Lieu d’exécution : l’Université Ibn Tofail de Kénitra Délai d’exécution ou date de livraison de la prestation : 2 mois",
+   "Date et heure limites de réception des devis des concurrents : le 06/01/2027 à 10h00 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma.",
+   "Les conditions et garanties exigées par le maitre d’ouvrage sont détaillées en cahier des charges NB 1 : le prix unitaire est le prix mensuel global pour les 26 agents à la fois, et non pour un seul agent.",
+   "NB 2 : toute offre inférieure au minimum indiqué ci-dessus, ou dont le sous-détail fait apparaître un salaire, des congés ou des cotisations inférieurs aux minima légaux, sera écartée.",
+   "commerce du concurrent couvrent la prestation objet du présent avis ; à défaut, l’offre sera écartée.",
+   "NB 4 : Tout concurrent est tenu de constituer une caution provisoire fixée à 3 000 DH. Elle doit être transmise à l’adresse électronique marchespublics@uit.ac.ma ou déposée manuellement à la division du budget et affaires financières avant la date limite d’ouverture des plis, soit le 06/01/2027 à 10h00. Toute candidature ne comportant pas cette garantie sera rejetée.",
+   "Le décret royal n° 330-66 du 10 moharrem 1387 (21 avril 1967) portant règlement général de comptabilité publique tel qu’il a été modifié et complété ;",
+   "Textes législatifs et réglementaires en vigueur relatifs au travail, à la sécurité sociale et aux accidents de travail ;",
+   "Tous les textes législatifs et réglementaires concernant l’emploi, les salaires de la main d’œuvre particulièrement le décret royal n° 2.73.685 du 12 Kaada 1393 (08 décembre 1973) portant revalorisation du salaire minimum dans l’industrie, le commerce, les professions libérales et l’agriculture.",
+   "l’Administration sur l’application de tout règlement technique complémentaire.",
+   "procédures, des documents et des pièces relatifs aux marchés publics.",
+   "Tous les textes réglementaires rendus applicables à la date d’ouverture des plis.",
+   "travail en vigueur (loi n° 65-99 portant Code du travail, dahir portant loi n° 1-72-184 relatif à la CNSS, loi n° 65-00 relative à l’AMO, loi n° 18-12 relative aux accidents du travail et maladies professionnelles. À ce titre, il s’engage à :",
+   "1. Rémunération et régularité : Verser régulièrement les salaires dans les délais légaux, respecter le SMIG en vigueur (voir annexe), remettre les bulletins de paie conformes et veiller à la concordance entre les déclarations CNSS, les salaires réels et les périodes travaillées.",
+   "3. Protection sociale et assurances : Maintenir l’affiliation à la CNSS, déclarer l’ensemble du personnel affecté, payer les cotisations dues, garantir l’AMO et disposer d’une assurance valide couvrant les accidents du travail et maladies professionnelles.",
+   "4. Contrôle et pièces justificatives : Fournir au maître d’ouvrage, avant le démarrage puis à l’appui des factures : la liste nominative du personnel affecté, l’attestation de régularité/affiliation CNSS et bordereaux de déclaration de salaires (BDS), les justificatifs de paiement des salaires et l’attestation d’assurance AT/MP en cours de validité.",
+   "coordination expose le prestataire à la mise en demeure, à la retenue/suspension du paiement jusqu’à régularisation ou à la résiliation du bon de commande à ses torts exclusifs.",
+   "Article 7 : CONDITIONS ET RÈGLEMENT DES SOMMES DUES Le règlement des sommes dues au titulaire sera effectué à terme échu, après réception et vérification des prestations réalisées, sur présentation des factures établies en cinq (5) exemplaires et dûment signées par le titulaire.",
+   "À l'appui de chaque demande de paiement, le titulaire est tenu de fournir les pièces justificatives suivantes :",
+   "Les documents justifiant le respect de ses obligations en matière de paiement des salaires des agents affectés à l'exécution des prestations, notamment le respect du SMIG en vigueur, le paiement des charges sociales et des taxes applicables ;",
+   "Le bordereau de déclaration des salaires auprès de la CNSS, concernant les agents affectés à l'exécution des prestations du présent marché ;",
+   "L'attestation délivrée par la CNSS justifiant la déclaration effective du personnel, accompagnée de la liste nominative des agents affectés à l'exécution des prestations ;",
+   "Le maître d'ouvrage se réserve le droit de suspendre le règlement des factures jusqu'à la production de l'ensemble des pièces justificatives susmentionnées."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 195-FONC-2026-UIT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438856/58425014"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-06_195-FONC-2026-UIT_438856.md",
+  "ajoute_le": "31/12/2026 15:22"
+ },
+ "438855": {
+  "id": 438855,
+  "ref": "90/2026",
+  "objet": "TRAVAUX DE RÉFECTION DE L'ÉTANCHÉITÉ DU COMPLEXE CULTURE LA QUARTIER LES AMICALES INEZGANE.",
+  "acheteur": "Commune urbaine de INEZGANE",
+  "lieu": "INEZGANE-AIT MELLOUL",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "31/12/2026 15:03",
+  "date_limite": "04/01/2027 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438855",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "PRÉPARATION DU SUPPORT ET RÉALISATION DE LA NOUVELLE FORME DE PENTE",
+    "specs": "Après vérification de l'état de l'étanchéité existante conservée, les travaux comprendront : Nettoyage et dépoussiérage de la surface existante. Réparation des fissures et des zones dégradées à l'aide de produits compatibles avec le support existant. Mise en œuvre d'un système d'accrochage ou de désolidarisation adapté, permettant la réalisation de la nouvelle forme de pente sur l'étanchéité existante. Exécution d'une nouvelle forme de pente au mortier de ciment dosé à 350 kg de CPJ 35, d'une épaisseur moyenne de 2 à 3 cm, soigneusement dressée et talochée, avec une pente minimale de 1,5 % vers les entrées d'eaux pluviales, sans contre-pente ni flache. Réalisation des gorges à talon arrondi (rayon minimum de 4 cm) à la base de tous les reliefs et reprise des engravures en tête des acrotères, si nécessaire. L'ensemble des travaux devra être réalisé conformément aux règles de l'art et aux prescriptions techniques, en veillant à ne pas détériorer l'étanchéité existante conservée. Ouvrage payé au mètre carré (m²), y compris toutes sujétions de préparation, de fourniture et d'exécution.",
+    "Unité de mesure": "m²",
+    "Quantité": "140",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "COMPLEXE D'ÉTANCHÉITÉ MONOCOUCHE EN PARTIES COURANTES (SYSTÈME ROCKFLEX)",
+    "specs": "Fourniture et mise en œuvre d'un nouveau revêtement d'étanchéité monocouche soudable à base de bitume modifié (gamme ROCKFLEX), posé en adhérence totale sur le support remis en état, comprenant : 1.Imprégnation : Application d'un Enduit d'Imprégnation à Froid (EIF) type Bitulife EIF ou équivalent, sur support sec, propre et dépoussiéré, à raison de 250 à 300 g/m². 2.Couche d'étanchéité monocouche : Fourniture et pose par soudage en plein au chalumeau d'une membrane bitumineuse élastomère, armée d'un polyester non-tissé, type ROCKFLEX E40 PY 160 ARD (épaisseur 4 mm), autoprotégée par finition ardoisée. La membrane sera posée avec des recouvrements longitudinaux et transversaux, dont les joints seront soigneusement soudés au chalumeau. Les travaux comprendront également le traitement des joints, des angles, des raccordements avec l'étanchéité existante conservée et de tous les points singuliers nécessaires à la parfaite continuité de l'étanchéité. Les raccordements entre les parties neuves et existantes devront assurer une parfaite continuité de l'étanchéité, sans différence de niveau à la surface finie de la terrasse. Ouvrage payé au mètre carré (m²), mesuré en projection horizontale entre nus intérieurs des acrotères, y compris toutes sujétions de fourniture et de pose.",
+    "Unité de mesure": "m²",
+    "Quantité": "140",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "PRIX N° 03 : ÉTANCHÉITÉ DES RELEVÉS SUR ACROTÈRES ET ÉMERGENCES",
+    "specs": "Exécution de la nouvelle étanchéité des relevés sur acrotères, souches de ventilation, gaines et émergences diverses (hauteur minimale de 15 cm au-dessus de la protection lourde), comprenant : 1.Application d'une couche d'EIF sur toute la hauteur du relief sain. 2.Mise en place d'une équerre de renfort de 0,25 m de développé en membrane ROCKFLEX E 35 PY180, soudée en plein (10 cm sur le relief et 15 cm sur la partie courante). 3.Application d'une feuille de relevé en membrane autoprotégée par granulats minéraux (ardoise) type ROCKFLEX E 40 PY160 ARD (épaisseur 4,0 mm), soudée en plein sur toute la hauteur du relief avec un talon de 15 cm minimum en partie courante (décalé de 5 cm par rapport à l'équerre). Les relevés seront soigneusement raccordés à l'étanchéité des parties courantes afin de garantir une parfaite continuité du complexe d'étanchéité. » Ouvrage payé au mètre linéaire (ml), y compris découpes et soudures dans les angles.",
+    "Unité de mesure": "ML",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "PRIX N° 04 : PROTECTION DES RELEVÉS PAR SOLIN GRILLAGÉ NEUF",
+    "specs": "Exécution d'une protection mécanique des relevés d'étanchéité par un solin grillagé neuf au mortier de ciment dosé à 350 kg de CPJ 35, d'épaisseur 3 à 4 cm, armé d'un grillage galvanisé à maille fine fixé en tête du relevé par clous spits (3 fixations/ml) dans l'engravure nettoyée. Réalisation de joints de fractionnement verticaux tous les 2 mètres linéaires et d'un joint horizontal de 2 cm en pied au-dessus de la protection lourde. Ouvrage payé au mètre linéaire (ml).",
+    "Unité de mesure": "ML",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "PRIX N° 05 : FOURNITURE ET POSE DE DESCENTES D'EAUX PLUVIALES EN PVC TOUS DIAMETRE",
+    "specs": "Ce prix comprend fourniture et pose de descentes d'eaux pluviales en PVC tous diamètres destinés à assurer l'évacuation des eaux pluviales recueillies au niveau de la terrasse, conformément aux recommandations du bureau de contrôle. Les travaux comprendront : Fourniture et pose de conduites en PVC adaptées à l'évacuation des eaux pluviales. La fourniture et la mise en place des colliers de fixation et accessoires nécessaires à la fixation des descentes ; La réalisation des raccords, joints et assemblages entre les différents tronçons de conduites ; Le raccordement des descentes au réseau d'évacuation existant ; Vérification du bon écoulement des eaux pluviales et de l'absence de fuites au niveau des conduites et de leurs raccordements. Ouvrage payé au mètre linéaire (ML).",
+    "Unité de mesure": "ML",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "PRIX N° 06 : FOURNITURE ET POSE DE GARGOUILLES POUR ÉVACUATION DES EAUX PLUVIALES",
+    "specs": "Fourniture et pose de gargouilles destinées à assurer l'évacuation des eaux pluviales au niveau de la terrasse, conformément aux recommandations du bureau de contrôle. Les travaux comprendront : Fourniture de gargouilles adaptées à la configuration de la terrasse et compatibles avec le complexe d'étanchéité retenu ; Réalisation des réservations et ouvertures nécessaires à leur mise en place. Mise en place et fixation des gargouilles. Réalisation des renforts d'étanchéité au droit des raccordements à l'aide de membranes compatibles avec le système ROCKFLEX retenu. Traitement soigné des jonctions afin d'éviter toute infiltration d'eau. Vérification du bon écoulement des eaux pluviales et de la bonne exécution des raccordements. L'ensemble devra être exécuté conformément aux règles de l'art, aux plans d'exécution et aux prescriptions techniques du système d'étanchéité. Ouvrage payé à l'unité (U), y compris fourniture, pose, raccordements et toutes sujétions d'exécution.",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "PRIX N° 07 : ESSAIS ET CONTRÔLE DE L'ÉTANCHÉITÉ APRÈS EXÉCUTION",
+    "specs": "Après achèvement des travaux de réfection de l'étanchéité, l'entreprise devra procéder aux vérifications et essais nécessaires afin de s'assurer de la bonne exécution du complexe d'étanchéité et du bon fonctionnement des dispositifs d'évacuation des eaux pluviales. Les prestations comprendront : Vérification visuelle de l'ensemble des surfaces étanchées. Contrôle des soudures, recouvrements et raccordements des membranes. Vérification des relevés d'étanchéité et des points singuliers. Contrôle des raccordements au niveau des gargouilles et des descentes d'eaux pluviales. Réalisation d'un essai d'étanchéité adapté au système mis en œuvre, après accord du bureau de contrôle. Vérification de l'absence d'infiltrations. Reprise de toute anomalie ou malfaçon constatée avant réception des travaux. Ouvrage payé au forfait (F), toutes sujétions comprises.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "fournitureet depose.",
+   "Delaisd'executiondelaprestation:45Jours Lieud'execution:COMPLEXECULTURELAQUARTIERLESAMICALESINEZGANE.",
+   "Date et heure limites dereception des devis des concurrents:Le 0...Janv..2021.. a..1.3:.mcm Les devis des concurrents sont deposesparvoieelectronique dans leportail desmarchespublics accessiblea I'adressewww.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHA N° 90-2026_0001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438855/58425588"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2027-01-04_90-2026_438855.md",
+  "ajoute_le": "31/12/2026 15:23"
+ },
+ "438854": {
+  "id": 438854,
+  "ref": "03/2026",
+  "objet": "Achat de produit pharmaceutiques, de pansement et d'accessoires de médecine et de pharmacie, pour le Centre hospitalier provincial de taounate relevant Du District Sanitaire Taounate",
+  "acheteur": "DISTRICT SANITAIRE TAOUNATE",
+  "lieu": "TAOUNATE",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab",
+  "mise_en_ligne": "31/12/2026 14:28",
+  "date_limite": "05/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438854",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.8",
+    "specs": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.8",
+    "Unité de mesure": "Unité",
+    "Quantité": "120",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.10 L.16 A 20CM RIGIDE ET ATRAUMATIQUE",
+    "specs": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.10 L.16 A 20CM RIGIDE ET ATRAUMATIQUE",
+    "Unité de mesure": "Unité",
+    "Quantité": "120",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.12 L.40 A 45 CM RIGIDE ET ATRAUMATIQUE",
+    "specs": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.12 L.40 A 45 CM RIGIDE ET ATRAUMATIQUE",
+    "Unité de mesure": "Unité",
+    "Quantité": "160",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.14 L.16 A 20CM RIGIDE ET ATRAUMATIQUE",
+    "specs": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.14 L.16 A 20CM RIGIDE ET ATRAUMATIQUE",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.16 L.40 A 45CM RIGIDE ET ATRAUMATIQUE",
+    "specs": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.16 L.40 A 45CM RIGIDE ET ATRAUMATIQUE",
+    "Unité de mesure": "Unité",
+    "Quantité": "160",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.18 L.40 A 45CM RIGIDE ET ATRAUMATIQUE",
+    "specs": "SONDE VESICALE DE FOLEY A DOUBLE VOIES CH.18 L.40 A 45CM RIGIDE ET ATRAUMATIQUE",
+    "Unité de mesure": "Unité",
+    "Quantité": "120",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "AIGUILLE SPINALE AVEC TROCART POUR PONCTION LOMBAIRE G.25 L.88 A 90MM",
+    "specs": "AIGUILLE SPINALE AVEC TROCART POUR PONCTION LOMBAIRE G.25 L.88 A 90MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "800",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "CANULE ENDOVEINEUSE (CATHETER COURT PERIPHERIQUE IV) EN PLASTIQUE G.20",
+    "specs": "CANULE ENDOVEINEUSE (CATHETER COURT PERIPHERIQUE IV) EN PLASTIQUE G.20",
+    "Unité de mesure": "Unité",
+    "Quantité": "2000",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "CANULE ENDOVEINEUSE (CATHETER COURT PERIPHERIQUE IV) EN PLASTIQUE G.22",
+    "specs": "CANULE ENDOVEINEUSE (CATHETER COURT PERIPHERIQUE IV) EN PLASTIQUE G.22",
+    "Unité de mesure": "Unité",
+    "Quantité": "3000",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "CANULE ENDOVEINEUSE (CATHETER COURT PERIPHERIQUE IV) EN PLASTIQUE G.24",
+    "specs": "CANULE ENDOVEINEUSE (CATHETER COURT PERIPHERIQUE IV) EN PLASTIQUE G.24",
+    "Unité de mesure": "Unité",
+    "Quantité": "5000",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 20 ML",
+    "specs": "SERINGUE HYPODERMIQUE NON-AUTOBLOQUANTE 20 ML",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "CANULE ORO_PHARYNGIENNE DE GUEDEL EN PLASTIQUE TAILLE 1",
+    "specs": "CANULE ORO_PHARYNGIENNE DE GUEDEL EN PLASTIQUE TAILLE 1",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "CANULE ORO_PHARYNGIENNE DE GUEDEL EN PLASTIQUE TAILLE 3",
+    "specs": "CANULE ORO_PHARYNGIENNE DE GUEDEL EN PLASTIQUE TAILLE 3",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "KIT DE NEBULISATION RESPIRATOIRE POUR ADULTE comprenant : tubulure + réservoir + pince nez",
+    "specs": "KIT DE NEBULISATION RESPIRATOIRE POUR ADULTE comprenant : tubulure + réservoir + pince nez",
+    "Unité de mesure": "Unité",
+    "Quantité": "600",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "MASQUE D’OXYGENE SIMPLE POUR ADULTE",
+    "specs": "MASQUE D’OXYGENE SIMPLE POUR ADULTE",
+    "Unité de mesure": "Unité",
+    "Quantité": "600",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "SONDE D'ASPIRATION TRACHEO-BRONCHIQUE CH.12 L.40 A 50CM",
+    "specs": "SONDE D'ASPIRATION TRACHEO-BRONCHIQUE CH.12 L.40 A 50CM",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 3 MM",
+    "specs": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 3 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 3,5 MM",
+    "specs": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 3,5 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 4 MM",
+    "specs": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 4 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 4,5 MM",
+    "specs": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 4,5 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 5 MM",
+    "specs": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 5 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 5,5 MM",
+    "specs": "SONDE D'INTUBATION ORO-NASO-TRACHEALE AVEC BALLONNET 5,5 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "BANDELETTES POUR LA MESURE DE LA GLYCEMIE SUR LECTEUR DE LA GLYCEMIE MARQUE ON CALL PLUS",
+    "specs": "BANDELETTES POUR LA MESURE DE LA GLYCEMIE SUR LECTEUR DE LA GLYCEMIE MARQUE ON CALL PLUS",
+    "Unité de mesure": "Boite de 50 U",
+    "Quantité": "80",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "BANDELETTES REACTIVES URINAIRES A 5 PARAMETRES",
+    "specs": "BANDELETTES REACTIVES URINAIRES A 5 PARAMETRES",
+    "Unité de mesure": "Boite de 100 U",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "ELECTRODE DE SURVEILLANCE CARDIAQUE PREGELIFIEE ET AUTO-ADHESIF ADULTES-ENFANTS",
+    "specs": "ELECTRODE DE SURVEILLANCE CARDIAQUE PREGELIFIEE ET AUTO-ADHESIF ADULTES-ENFANTS",
+    "Unité de mesure": "Boite de 50 U",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "GANT D'EXAMEN EN LATEX TAILLE MOYENNE NON STERILE",
+    "specs": "GANT D'EXAMEN EN LATEX TAILLE MOYENNE NON STERILE",
+    "Unité de mesure": "Boite de 100 U",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "GANT EN LATEX POUDRE TAILLE 7,5 STERILE",
+    "specs": "GANT EN LATEX POUDRE TAILLE 7,5 STERILE",
+    "Unité de mesure": "Boite",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "GANT EN LATEX POUDRE TAILLE 7",
+    "specs": "GANT EN LATEX POUDRE TAILLE 7",
+    "Unité de mesure": "Boite",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "BANDE DE FIXATION EN GAZE HYDROPHILE 5M X 0,07 M",
+    "specs": "BANDE DE FIXATION EN GAZE HYDROPHILE 5M X 0,07 M",
+    "Unité de mesure": "Unité",
+    "Quantité": "1000",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "BANDE DE FIXATION EN GAZE HYDROPHILE 5M X 0,10 M",
+    "specs": "BANDE DE FIXATION EN GAZE HYDROPHILE 5M X 0,10 M",
+    "Unité de mesure": "Unité",
+    "Quantité": "1000",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 10CM x 3M",
+    "specs": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 10CM x 3M",
+    "Unité de mesure": "Unité",
+    "Quantité": "500",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 15CM x 3M",
+    "specs": "BANDE DE PLATRE FIN DE SULFATE DE CALCIUM 15CM x 3M",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#33",
+    "designation": "COMPRESSE TISSEE EN GAZE HYDROPHILE 7,5x7,5CM STERILE",
+    "specs": "COMPRESSE TISSEE EN GAZE HYDROPHILE 7,5x7,5CM STERILE",
+    "Unité de mesure": "Sachet de 10 U",
+    "Quantité": "300",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "POLYAMIDE MONOFIL SERTI N° 3/0 3/8 CT 24 à 26MM",
+    "specs": "POLYAMIDE MONOFIL SERTI N° 3/0 3/8 CT 24 à 26MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "300",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#35",
+    "designation": "POLYAMIDE MONOFIL SERTI N° 4/0 3/8 CT 22 à 24MM",
+    "specs": "POLYAMIDE MONOFIL SERTI N° 4/0 3/8 CT 22 à 24MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#36",
+    "designation": "SOIE NOIRE TRESSEE SERTI N° 3/0 3/8 CR 16 à 18MM",
+    "specs": "SOIE NOIRE TRESSEE SERTI N° 3/0 3/8 CR 16 à 18MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#37",
+    "designation": "TRESSE SYNTHETIQUE A RESORPTION RAPIDE N° 3/0 3/8 CT 19 à 24 MM",
+    "specs": "TRESSE SYNTHETIQUE A RESORPTION RAPIDE N° 3/0 3/8 CT 19 à 24 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "160",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#38",
+    "designation": "TRESSE SYNTHETIQUE A RESORPTION RAPIDE N° 4/0 3/8 CT 19 à 24 MM",
+    "specs": "TRESSE SYNTHETIQUE A RESORPTION RAPIDE N° 4/0 3/8 CT 19 à 24 MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "150",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#39",
+    "designation": "TRESSE SYNTHETIQUE RESORBABLE SERTI N° 4/0 1/2 CR 13 à 15MM",
+    "specs": "TRESSE SYNTHETIQUE RESORBABLE SERTI N° 4/0 1/2 CR 13 à 15MM",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#40",
+    "designation": "GEL POUR ECHOGRAPHIE",
+    "specs": "GEL POUR ECHOGRAPHIE",
+    "Unité de mesure": "Bidon de 5L",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#41",
+    "designation": "DÉTERGENT - DÉSINFECTANT POUR SOLS, SURFACES ET MOBILIER",
+    "specs": "DÉTERGENT - DÉSINFECTANT POUR SOLS, SURFACES ET MOBILIER",
+    "Unité de mesure": "Bidon de 5L",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#42",
+    "designation": "DÉSINFECTANT DE HAUT NIVEAU POUR DES DISPOSITIFS MÉDICAUX",
+    "specs": "DÉSINFECTANT DE HAUT NIVEAU POUR DES DISPOSITIFS MÉDICAUX",
+    "Unité de mesure": "Bidon de 5L",
+    "Quantité": "60",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#43",
+    "designation": "GEL HYDROALCOOLIQUE POUR FRICTION ET LAVAGE CHIRURGICAL DES MAINS",
+    "specs": "GEL HYDROALCOOLIQUE POUR FRICTION ET LAVAGE CHIRURGICAL DES MAINS",
+    "Unité de mesure": "Flacon de 500ml avec pompe",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#44",
+    "designation": "MASQUE A OXYGENE AVEC RESERVOIR( HAUTE CONCENTRATION) ADULTE",
+    "specs": "MASQUE A OXYGENE AVEC RESERVOIR( HAUTE CONCENTRATION) ADULTE",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution: Centrehospitalier provincial de TAOUNATE Delaid’executionoudatedelivraisondelaprestation:22joursacompterdu lendemaindela datedenotification duBonde Commande.",
+   "Les plis desconcurrentssontdeposesparvoieelectronique dansleportail desmarches publics accessible a l'adressewww.marchespublics.gov.ma DirecteyrDistrictSanitaire WdeTadunateparInterim Dr.ELHASSANI Mohammed"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "A.ACHAT 03.2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438854/58424773"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab/2027-01-05_03-2026_438854.md",
+  "ajoute_le": "31/12/2026 15:23"
+ },
+ "438852": {
+  "id": 438852,
+  "ref": "82/2026",
+  "objet": "ACHAT DE MEDICAMENT POUR L HOPITAL AZZAMOURI DE KENITRA",
+  "acheteur": "GST - HOPITAL AZZAMOURI KENITRA",
+  "lieu": "KENITRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "31/12/2026 14:44",
+  "date_limite": "04/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438852",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "MORPHINE CHLORHYDRATE",
+    "specs": "MORPHINE CHLORHYDRATE 10|1 MG/ML AMP INJECTABLE",
+    "Unité de mesure": "AMP DE 1 ML",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "RESPECTER LA LOI 17-04 PRECISEMENT L ARTICLE 26 RELATIF A LA DISTRIBUTION DES MEDICAMENTS"
+   },
+   {
+    "num": "#02",
+    "designation": "PARACETAMOL 10|1 MG/ML",
+    "specs": "PARACETAMOL 10|1 MG/ML FL DE 100 ML INJECTABLE",
+    "Unité de mesure": "FLACON OU POCHE DE 100 ML",
+    "Quantité": "4000",
+    "TVA (%)": "0",
+    "Garanties exigées": "RESPECTER LA LOI 17-04 PRECISEMENT L ARTICLE 26 RELATIF A LA DISTRIBUTION DES MEDICAMENTS"
+   },
+   {
+    "num": "#03",
+    "designation": "PROPOFOL 10|1 MG/ML",
+    "specs": "PROPOFOL 10|1 MG/ML AMPOULE OU FLACON DE 20 ML INJECTABLE",
+    "Unité de mesure": "AMP OU FL",
+    "Quantité": "1000",
+    "TVA (%)": "0",
+    "Garanties exigées": "RESPECTER LA LOI 17-04 PRECISEMENT L ARTICLE 26 RELATIF A LA DISTRIBUTION DES MEDICAMENTS"
+   },
+   {
+    "num": "#04",
+    "designation": "NORADRENALINE 2|1 MG/ML",
+    "specs": "NORADRENALINE 2|1 MG/ML AMP DE 4ML INJECTABLE",
+    "Unité de mesure": "AMP DE 4ML",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "RESPECTER LA LOI 17-04 PRECISEMENT L ARTICLE 26 RELATIF A LA DISTRIBUTION DES MEDICAMENTS"
+   }
+  ],
+  "conditions": [
+   "Lieu d'exécution :HZK",
+   "Délai d'exécution : 7 Jours",
+   "Date et heure limites de réception des devis :0410112027 RESPECTERLALoIIT-04PRECISEMENTLARTICLE26RELATIFALADISTRIBUTIONDES MEDICAMENTS Les plis des concurents sont déposés par voie électronique dans le portail des marchés publics accessible à"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "104.pdf",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438852/58425224"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2027-01-04_82-2026_438852.md",
+  "ajoute_le": "31/12/2026 15:24"
+ },
+ "438850": {
+  "id": 438850,
+  "ref": "36-12/2026",
+  "objet": "Renouvellement des licences Microsoft Office 365",
+  "acheteur": "ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "31/12/2026 14:32",
+  "date_limite": "02/01/2027 15:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438850",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Renouvellement de cent (100) licences Microsoft Office 365 A3 (NCE – Education Faculty Pricing), pour une durée d’abonnement de dix (10) mois, avec une date d’expiration des licences fixée au 04 octobre 2027.",
+    "specs": "Renouvellement de cent (100) licences Microsoft Office 365 A3 (NCE – Education Faculty Pricing), pour une durée d’abonnement de dix (10) mois, avec une date d’expiration des licences fixée au 04 octobre 2027.",
+    "Unité de mesure": "U",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "L’attribution du bon de commande ne sera effectuée qu’après validation, par le service informatique de l’École, de la compatibilité de la version de Microsoft Office proposée avec la version actuellement utilisée par l’établissement."
+   }
+  ],
+  "conditions": [
+   "Quantité Garanties exigées 01 Renouvellement de cent (100) licences Microsoft Office 365 A3 (NCE – Education",
+   "Dernier délai de réponse : La réponse doit être déposée avant le 02/01/ 2027 à 15h00.",
+   "Lieu de livraison : ENCG DE TANGER.",
+   "Période de livraison : Uniquement les jours ouvrables (du lundi au vendredi), au plus tard à 14h59."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'Achat réf 36-12-2026- Renouvellement_Licences_Microsoft_Office_365.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438850/58424864"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2027-01-02_36-12-2026_438850.md",
+  "ajoute_le": "31/12/2026 15:24"
+ },
+ "438849": {
+  "id": 438849,
+  "ref": "89/2026",
+  "objet": "Travaux d'éclairage public à Souk Tlat et Marché municipal d'Inezgane.",
+  "acheteur": "Commune urbaine de INEZGANE",
+  "lieu": "INEZGANE-AIT MELLOUL",
+  "categorie": "Travaux",
+  "nature": "Travaux d’installation de matériels divers",
+  "mise_en_ligne": "31/12/2026 15:03",
+  "date_limite": "04/01/2027 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438849",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Fourniture et pose d'un luminaire LED d'éclairage public, modèle HC13 (HS-HC13), puissance 100W, flux lumineux 10 000 lm, efficacité lumineuse 100 lm/W, température de couleur 3000K–6500K, tension d'alimentation 220-240V AC, indice de protection IP66, résistance mécanique IK08, durée de vie 50 000 heures, y compris accessoires de fixation, raccordement électrique et toutes sujétions de pose et de mise en service.",
+    "specs": "Fourniture et pose d'un luminaire LED d'éclairage public, modèle HC13 (HS-HC13), puissance 100W, flux lumineux 10 000 lm, efficacité lumineuse 100 lm/W, température de couleur 3000K–6500K, tension d'alimentation 220-240V AC, indice de protection IP66, résistance mécanique IK08, durée de vie 50 000 heures, y compris accessoires de fixation, raccordement électrique et toutes sujétions de pose et de mise en service.",
+    "Unité de mesure": "U",
+    "Quantité": "147",
+    "TVA (%)": "20",
+    "Garanties exigées": "Certificate CE de conformité/Déclaration d'absence de scintillement visible et d'effet stroboscopique(Declaration of No Visible Flicker/Stroboscopic Effect).(Pour plus de détails,voir l'avis d'achat sur les PJ)E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#02",
+    "designation": "Fourniture et pose de console galvanisé compatible au luminaire demandé , la couleur aux choix du maître d’ouvrage",
+    "specs": "Fourniture et pose de console galvanisé compatible au luminaire demandé , la couleur aux choix du maître d’ouvrage",
+    "Unité de mesure": "U",
+    "Quantité": "147",
+    "TVA (%)": "20",
+    "Garanties exigées": "Certificate CE de conformité/Déclaration d'absence de scintillement visible et d'effet stroboscopique(Declaration of No Visible Flicker/Stroboscopic Effect).(Pour plus de détails,voir l'avis d'achat sur les PJ)E-mail cii.servicecomptabilite@gmail.com"
+   },
+   {
+    "num": "#03",
+    "designation": "Depose des luminaires existants .",
+    "specs": "Depose des luminaires existants .",
+    "Unité de mesure": "U",
+    "Quantité": "147",
+    "TVA (%)": "20",
+    "Garanties exigées": "Certificate CE de conformité/Déclaration d'absence de scintillement visible et d'effet stroboscopique(Declaration of No Visible Flicker/Stroboscopic Effect).(Pour plus de détails,voir l'avis d'achat sur les PJ)E-mail cii.servicecomptabilite@gmail.com"
+   }
+  ],
+  "conditions": [
+   "oN Designation des fournitures et Unite Qte Garantie exigee ouvrages Fourniture etpose d'un luminaire ·Certificate CE deconformite.",
+   "electrique et toutes sujetions de exigees dansles24 heures qui suivent la pose et de mise en service. reception del'invitationdeconfirmation de Fourniture et pose de console son devispar lemaitre d'ouvrage aupres du galvanise compatible au Bureau desmarchespublicsdela Commune",
+   "offreet depasser al'offre suivante.",
+   "03 Depose des luminaires existants. U 147 cii.servicecomptabilite@gmail.com NB:",
+   "Delaisd'execution delaprestation:20Jours Lieu d'execution:SoukTlatetMarchemunicipal d'Inezgane.",
+   "Les devis des concurrents sont deposes par voie electronique dansTe portail des marches publics accessible a I'adressewww.marchespublics.gov.ma. LEPRESIDENT nez FachidE"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT N°89-2026_0001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438849/58425570"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’installation de matériels divers/2027-01-04_89-2026_438849.md",
+  "ajoute_le": "31/12/2026 15:24"
+ },
+ "438847": {
+  "id": 438847,
+  "ref": "01/2027",
+  "objet": "Frais de restauration et de réception pour l'organisation des activités scientifiques de la Faculté Sciences Juridiques et Politiques de Fès. Toute offre anormalement basse ou excessive par rapport à l'estimation du maitre d'ouvrage sera écartée. Estimation du maitre d’ouvrage : 302 000,00 DH TTC (TROIS CENT DEUX MILLE Dirhams et 00 Cts). Le prestataire doit fournir une attestation qui justifie son activité de Restauration sur l’Email : Service.economique.fsjpf@usmba.ac.ma , avant la date et heure limite d'ouverture des plis.",
+  "acheteur": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES",
+  "lieu": "FES",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "31/12/2026 14:31",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438847",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Table -Type 1",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "TABLE",
+    "Quantité": "10",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Table -Type 2",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "TABLE",
+    "Quantité": "15",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Table -Type 3",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "TABLE",
+    "Quantité": "10",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Table -Type 4",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "TABLE",
+    "Quantité": "10",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Table -Type 5",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "TABLE",
+    "Quantité": "70",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Menu individuel",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "PERSONNE",
+    "Quantité": "50",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Pause-Café-Type 1",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "PERSONNE",
+    "Quantité": "1000",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Pause-Café VIP- Type 2",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "PERSONNE",
+    "Quantité": "250",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Petit déjeuner",
+    "specs": "Voir les termes de référence",
+    "Unité de mesure": "PERSONNE",
+    "Quantité": "150",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Frais de restauration et de réception pour l'organisation des activités scientifiques de la Faculté Sciences Juridiques et Politiques de Fès.",
+   "Toute offre anormalement basse ou excessive par rapport à l'estimation du maitre d'ouvrage sera écartée. Estimation du maitre d’ouvrage : 302 000,00 DH TTC (TROIS CENT DEUX MILLE Dirhams et 00 Cts).",
+   "Le prestataire doit fournir une attestation qui justifie son activité de Restauration sur l’Email :",
+   "Service.economique.fsjpf@usmba.ac.ma , avant la date et heure limite d'ouverture des plis.",
+   "✓ Une attestation d'un organisme public, justifiant l'exécution de l'activité du \"traiteur\" ;",
+   "Lieu d’exécution du Projet : La Faculté Sciences Juridiques et Politiques de Fès.",
+   "Délai d’exécution : De la date de notification du bon de commande jusqu'à le 31/12/2027.",
+   "Date et Heure limite de réception des Offres des concurrents : LUNDI 04/01/2027 à 12h00 Les Offres des Concurrents sont déposées par voie électronique via le portail des marchés publics accessible par l’adresse suivante : www.marchespublics.gov.ma ----------------------------------------------------------------------------------------------------------------",
+   "OBJET : Frais de restauration et de réception pour l'organisation des activités scientifiques de la Faculté Sciences Juridiques et Politiques de Fès.",
+   "Registre de commerce de Fès Sous le N° ……………………………… Identifient commun des entreprises : ………………………………………………………..",
+   "OBJET : Frais de restauration et de réception pour l'organisation des activités scientifiques de la Faculté Sciences Juridiques et Politiques de Fès ----------------------------------------------------------------------------------------------------------------",
+   "Restauration et de réception.",
+   "Type de repas : Restauration et/ou réception par personne ou table selon l’article et menu demandée.",
+   "Conditions générales :",
+   "▪ Qualifications et compétences : Le personnel mobilisé doit posséder les qualifications et compétences nécessaires pour assurer un service de haute qualité répondant aux normes professionnelles.",
+   "B- Conditions d’Hygiène Dans La Prestation :",
+   "Le respect des normes d’hygiène est fondamental dans la prestation de la restauration et de la réception. Le titulaire doit respecter scrupuleusement les conditions d’hygiène suivantes :",
+   "▪ Hygiène des locaux : Maintenir des normes d’hygiène rigoureuses dans les locaux où la prestation est effectuée.",
+   "▪ Hygiène du personnel : Le personnel doit respecter les normes d’hygiène personnelle strictes, y compris le port d’un uniforme propre et l’utilisation d’équipements de protection individuelle.",
+   "strictement tenu de respecter les normes d’hygiène avec une rigueur absolue lors du stockage des aliments. Il doit maintenir des conditions hygiéniques optimales pour garantir une manipulation soigneuse des produits, prévenant ainsi toute forme de contamination.",
+   "stockage, et garantie d’une cuisson appropriée pour assurer la sécurité alimentaire. De plus, le titulaire doit informer le Maître d’ouvrage des mesures prises dans ce sens chaque fois que celui-ci en fait la demande.",
+   "▪ Formation du personnel : Formation du personnel sur les bonnes pratiques d’hygiène alimentaire et de sécurité.",
+   "▪ Conformité aux normes légales : Respecter l’ensemble des lois et règlements relatifs à l’hygiène alimentaire et à la sécurité.",
+   "Article 6 – Modalité de règlement :",
+   "La Faculté Sciences Juridiques et Politiques de Fès s’engage à effectuer le règlement des factures établies par événement organisé au plus tard 60 jours à partir de la date de facturation par virement bancaire."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'Achat 01.2027 restauration & réception.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438847/58424869"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2027-01-04_01-2027_438847.md",
+  "ajoute_le": "31/12/2026 15:24"
+ },
+ "438846": {
+  "id": 438846,
+  "ref": "100/FNC/2026",
+  "objet": "Prestations d’hygiène et de nettoyage des locaux administratifs au profit de l’Ecole Supérieure de Technologie de Kenitra",
+  "acheteur": "ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA",
+  "lieu": "KENITRA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "31/12/2026 13:39",
+  "date_limite": "06/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438846",
+  "articles": [
+   {
+    "num": "#100/FNC/2026",
+    "designation": "Entretien et nettoyage des locaux administratifs de l’Ecole Supérieure de Technologie de Kenitra",
+    "specs": "Les prestations sont assurées par un effectif de 6 agents à raison de 4 heures par jour et par agent, 06 jours par semaine du lundi au samedi pour une durée de 2 mois conformément aux prescriptions techniques du bon de commande. Les prestations comprennent la mobilisation du personnel ainsi que la fourniture, à la charge du titulaire, d’équipements, tenues de travail, produits de nettoyage et consommables nécessaires à leur bonne exécution. Voir le cahier des charges en annexe.",
+    "Unité de mesure": "Mois",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Le concurrent est tenu de respecter le SMIG applicable durant la période d’exécution des prestations ainsi que l’ensemble des obligations légales, sociales et réglementaires en vigueur - Caution provisoire de 600 DHS"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 Entretien et",
+   "réglementaires en vigueur",
+   "Caution provisoire de 600 DHS Lieu d’exécution : l’Université Ibn Tofail de Kénitra Délai d’exécution ou date de livraison de la prestation : 2 mois",
+   "Date et heure limites de réception des devis des concurrents : le 06/01/2027 à 10h00 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma.",
+   "Les conditions et garanties exigées par le maitre d’ouvrage sont détaillées en cahier des charges NB 1 : le prix unitaire est le prix mensuel global pour les 6 agents à la fois, et non pour un seul agent.",
+   "NB 2 : toute offre inférieure au minimum indiqué ci-dessus, ou dont le sous-détail fait apparaître un salaire, des congés ou des cotisations inférieurs aux minima légaux, sera écartée.",
+   "commerce du concurrent couvrent la prestation objet du présent avis ; à défaut, l’offre sera écartée.",
+   "NB 4 : Tout concurrent est tenu de constituer une caution provisoire fixée à 600 DH. Elle doit être transmise à l’adresse électronique estkmarchepublic@gmail.com ou déposée manuellement au service économique de l’Ecole Supérieure de Technologie de Kenitra avant la date limite d’ouverture des plis, soit le 06/01/2027 à 10h00. Toute candidature ne comportant pas cette garantie sera rejetée.",
+   "Le décret royal n° 330-66 du 10 moharrem 1387 (21 avril 1967) portant règlement général de comptabilité publique tel qu’il a été modifié et complété ;",
+   "Textes législatifs et réglementaires en vigueur relatifs au travail, à la sécurité sociale et aux accidents de travail ;",
+   "Tous les textes législatifs et réglementaires concernant l’emploi, les salaires de la main d’œuvre particulièrement le décret royal n° 2.73.685 du 12 Kaada 1393 (08 Décembre 1973) portant revalorisation du salaire minimum dans l’industrie, le commerce, les professions libérales et l’agriculture.",
+   "l’Administration sur l’application de tout règlement technique complémentaire.",
+   "procédures, des documents et des pièces relatifs aux marchés publics.",
+   "Tous les textes réglementaires rendus applicables à la date d’ouverture des plis.",
+   "travail en vigueur (loi n° 65-99 portant Code du travail, dahir portant loi n° 1-72-184 relatif à la CNSS, loi n° 65-00 relative à l’AMO, loi n° 18-12 relative aux accidents du travail et maladies professionnelles. À ce titre, il s’engage à :",
+   "1. Rémunération et régularité : Verser régulièrement les salaires dans les délais légaux, respecter le SMIG en vigueur (voir annexe), remettre les bulletins de paie conformes et veiller à la concordance entre les déclarations CNSS, les salaires réels et les périodes travaillées.",
+   "3. Protection sociale et assurances : Maintenir l’affiliation à la CNSS, déclarer l’ensemble du personnel affecté, payer les cotisations dues, garantir l’AMO et disposer d’une assurance valide couvrant les accidents du travail et maladies professionnelles.",
+   "4. Contrôle et pièces justificatives : Fournir au maître d’ouvrage, avant le démarrage puis à l’appui des factures/décomptes : la liste nominative du personnel affecté, l’attestation de régularité/affiliation CNSS et bordereaux de déclaration de salaires (BDS), les justificatifs de paiement des salaires et l’attestation d’assurance AT/MP en cours de validité.",
+   "coordination expose le prestataire à la mise en demeure, à la retenue/suspension du paiement jusqu’à régularisation ou à la résiliation du bon de commande à ses torts exclusifs.",
+   "Article 8 : CONDITIONS ET RÈGLEMENT DES SOMMES DUES Le règlement des sommes dues au titulaire sera effectué à terme échu, après réception et vérification des prestations réalisées, sur présentation des factures établies en cinq (5) exemplaires et dûment signées par le titulaire.",
+   "À l'appui de chaque demande de paiement, le titulaire est tenu de fournir les pièces justificatives suivantes :",
+   "Les documents justifiant le respect de ses obligations en matière de paiement des salaires des agents affectés à l'exécution des prestations, notamment le respect du SMIG en vigueur, le paiement des charges sociales et des taxes applicables ;",
+   "Le bordereau de déclaration des salaires auprès de la CNSS, concernant les agents affectés à l'exécution des prestations du présent marché ;",
+   "L'attestation délivrée par la CNSS justifiant la déclaration effective du personnel, accompagnée de la liste nominative des agents affectés à l'exécution des prestations ;",
+   "Le maître d'ouvrage se réserve le droit de suspendre le règlement des factures jusqu'à la production de l'ensemble des pièces justificatives susmentionnées."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 100-FNC-2026-EST.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438846/58423601"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-06_100-FNC-2026_438846.md",
+  "ajoute_le": "31/12/2026 15:25"
+ },
+ "438845": {
+  "id": 438845,
+  "ref": "BC-275-ISSS-2026",
+  "objet": "Prestation de restauration pour l’Institut Supérieur des Sciences de la Santé -Settat.",
+  "acheteur": "INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT",
+  "lieu": "MAROC, SETTAT",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "31/12/2026 14:04",
+  "date_limite": "04/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438845",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Pause-café spéciale /Personne",
+    "specs": "• Gâteaux d’amendes spéciales • Gâteaux soirée spéciales • Gâteaux salé spéciales • Viennoiseries spéciales • Carafes jus variés naturels (orange, pêche, avocat, fraise) • Grande théière de thé • Café • Eaux minérale bouteille de 50 cl • Matériels et service",
+    "Unité de mesure": "Personne",
+    "Quantité": "30",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "✓ Lieu d’exécution : Institut Supérieur des Sciences de la Santé Settat, Complexe universitaire route de Casablanca Km 3,5.",
+   "✓ Date de livraison: 07/01/2027 l’heure sera fixé par l’administration ✓ Date et Heure limite de réception des devis des concurrents : 04/01/2027 à 10h.",
+   "✓ Délai de paiement : 120 jours ✓ Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l’adresse www.marchespublics.gov.ma Complexe Universitaire, Route de Casablanca, B.P, 555 Settat"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'insertion au portail N°275.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438845/58424153"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2027-01-04_BC-275-ISSS-2026_438845.md",
+  "ajoute_le": "31/12/2026 15:25"
+ },
+ "438844": {
+  "id": 438844,
+  "ref": "49-2026",
+  "objet": "Achat de réactifs pour laboratoire de biologie médicale de l’hôpital Sidi Othmane relevant du District Sanitaire Moulay Rachid",
+  "acheteur": "DISTRICT SANITAIRE MOULAY RACHID",
+  "lieu": "CASABLANCA",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab",
+  "mise_en_ligne": "31/12/2026 13:13",
+  "date_limite": "04/01/2027 10:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438844",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Réactif Aspartate Aminotransférase (AST/GOT), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif Aspartate Aminotransférase (AST/GOT), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 8xA60 ml+8xB15 ml",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Réactif de Glucose enzymatique en point final, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif de Glucose enzymatique en point final, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 10xA60 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Réactif Fer sérique (=Iron-Ferrozine), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif Fer sérique (=Iron-Ferrozine), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 10xA60 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Réactif de g-glutamyl transférase (GGT), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif de g-glutamyl transférase (GGT), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 4xA60 ml+4xB15 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Réactif Calcium, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif Calcium, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 10xA60 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Contrôle Biochimique Niveau I (normal), adapté pour automate biosystèmes BA400.",
+    "specs": "Contrôle Biochimique Niveau I (normal), adapté pour automate biosystèmes BA400.",
+    "Unité de mesure": "Coffret de 5x5ml",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Contrôle biochimique Niveau II (pathologique) adapté pour automate biosystèmes BA400",
+    "specs": "Contrôle biochimique Niveau II (pathologique) adapté pour automate biosystèmes BA400",
+    "Unité de mesure": "Coffret de 5x5ml",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Réactif Acide urique enzymatique en point final, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif Acide urique enzymatique en point final, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 10xA60 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Réactif Cholestérol Total, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif Cholestérol Total, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "01 Coffret de 10xA60 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Réactif de LDH, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif de LDH, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 8xA60 ml+8xB15 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Réactif de Bilirubine total, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif de Bilirubine total, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 8xA60 ml+8xB15 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Réactif de Triglycérides, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif de Triglycérides, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 10xA60 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Contrôle Rhumatoïdes (Niveau I), (Antistreptolysine O, Protéine C-Réactive, Facteurs Rhumatoïdes), immunoturbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Contrôle Rhumatoïdes (Niveau I), (Antistreptolysine O, Protéine C-Réactive, Facteurs Rhumatoïdes), immunoturbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 3x1 ml.",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Contrôle Rhumatoïdes (Niveau II), (Antistreptolysine O, Protéine C-Réactive, Facteurs Rhumatoïdes), immunoturbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Contrôle Rhumatoïdes (Niveau II), (Antistreptolysine O, Protéine C-Réactive, Facteurs Rhumatoïdes), immunoturbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 3x1 ml.",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Calibreur (standard) d’antistreptolysine ASLO immunoturbidimétrique, adapté pour automate",
+    "specs": "Calibreur (standard) d’antistreptolysine ASLO immunoturbidimétrique, adapté pour automate",
+    "Unité de mesure": "Coffret de 1x1 ml",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Réactif d'Antistreptolysine O (ASO) immuno- turbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif d'Antistreptolysine O (ASO) immuno- turbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 1xA60 ml+1xB15 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Réactif Protéine total (Biuret), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif Protéine total (Biuret), adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 2xA60 ml+2xB20 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Réactifs standard ferritine, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactifs standard ferritine, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 1x3ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Réactifs de protéine contrôle 1, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactifs de protéine contrôle 1, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 3x1 ml",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Réactifs de protéine contrôle 2, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactifs de protéine contrôle 2, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 3x1 ml",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Réactif de Protéine C Réactive (CRP) immuno-turbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Réactif de Protéine C Réactive (CRP) immuno-turbidimétrique, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "Coffret de 4xA60 ml+ 4xB15 ml",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Solution de lavage concentrée, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "specs": "Solution de lavage concentrée, adapté pour automate biosystèmes BA400, y compris le flaconnage",
+    "Unité de mesure": "FLACON W1 500 ml",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Réactifs pour dosage de l’hémoglobine du sang sur automate SYSMEX XN -530",
+    "specs": "Réactifs pour dosage de l’hémoglobine du sang sur automate SYSMEX XN -530",
+    "Unité de mesure": "FLACON de 500ml",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Agent de lyse utilisé pour la détermination de la numération de la formule sanguine dans le sang sur automate SYSMEX XN -530",
+    "specs": "Agent de lyse utilisé pour la détermination de la numération de la formule sanguine dans le sang sur automate SYSMEX XN -530",
+    "Unité de mesure": "FLACON de 2000 ML",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Détergent alcalin pour l’analyseur d’hématologie sur automate SYSMEX XN-530",
+    "specs": "Détergent alcalin pour l’analyseur d’hématologie sur automate SYSMEX XN-530",
+    "Unité de mesure": "FLACON de 50ml",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "SERUM test anti-AB",
+    "specs": "SERUM test anti-AB",
+    "Unité de mesure": "Flacon de 10 ml",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "SERUM test anti-D",
+    "specs": "SERUM test anti-D",
+    "Unité de mesure": "Flacon de 10 ml",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "Réactif de Coombs (Ou réactif d’antiglobuline humaine)",
+    "specs": "Réactif de Coombs (Ou réactif d’antiglobuline humaine)",
+    "Unité de mesure": "Flacon de 10 ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "Céphaline - kaolin adaptable au coagulométre URIT, Coffret de (1-6x ck + 2-6x2 ml activateur)",
+    "specs": "Céphaline - kaolin adaptable au coagulométre URIT, Coffret de (1-6x ck + 2-6x2 ml activateur)",
+    "Unité de mesure": "Coffret",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "Kit de coloration rapide May Grunwald Giemsa (MGG)",
+    "specs": "Kit de coloration rapide May Grunwald Giemsa (MGG)",
+    "Unité de mesure": "Kit de 1000ml",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "No des prix Designation Conditionnement Quantite ReactifAspartateAminotransferase(AsT/GoT),adaptepourautomate Coffret de 8xA60 02 1 biosystemesBA400,y comprisleflaconnage. ml+8xB15ml Reactif de Glucose enzymatiqueenpointfinal,adaptepourautomate Coffret de 01",
+   "Lieu d'execution:hopitalsidi Othmane service delaboratoirerelevantduDistrict SanitaireMoulayRachid.AvenueAl joulaneCasablanca Delaid'executiondelaprestation:10 jours Date et heurelimites dereceptiondes devis desconcurrents:04/01/2027a10h30min",
+   "Le devis doitetre depose parvoie electronique dans leportail des marches publics accessibleal'adressewww.marchespublics.gov.ma GICasablanca-Settat space Sanitaire Centre"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis BC 49-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438844/58422673"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab/2027-01-04_49-2026_438844.md",
+  "ajoute_le": "31/12/2026 15:25"
+ },
+ "438843": {
+  "id": 438843,
+  "ref": "194/FONC/2026/UIT",
+  "objet": "Prestations d’hygiène et de nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail de Kénitra",
+  "acheteur": "PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA",
+  "lieu": "KENITRA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "31/12/2026 13:00",
+  "date_limite": "06/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438843",
+  "articles": [
+   {
+    "num": "#194/FONC/2025/UIT-1",
+    "designation": "Entretien et nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail de Kénitra",
+    "specs": "Les prestations sont assurées par un effectif de 50 agents à raison de 4 heures par jour et par agent, 06 jours par semaine du lundi au samedi pour une durée de 2 mois conformément aux prescriptions techniques du bon de commande. Les prestations comprennent la mobilisation du personnel ainsi que la fourniture, à la charge du titulaire, d’équipements, tenues de travail, produits de nettoyage et consommables nécessaires à leur bonne exécution. Voir le cahier des charges en annexe.",
+    "Unité de mesure": "Mois",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Le concurrent est tenu de respecter le SMIG applicable durant la période d’exécution des prestations ainsi que l’ensemble des obligations légales, sociales et réglementaires en vigueur - Caution provisoire de 6000 DHS"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 Entretien et nettoyage",
+   "réglementaires en vigueur",
+   "Caution provisoire de 6000 DHS Lieu d’exécution : l’Université Ibn Tofail de Kénitra Délai d’exécution ou date de livraison de la prestation : 2 mois",
+   "Date et heure limites de réception des devis des concurrents : le 06/01/2027 à 10h00 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma.",
+   "Les conditions et garanties exigées par le maitre d’ouvrage sont détaillées en cahier des charges NB 1 : le prix unitaire est le prix mensuel global pour les 50 agents à la fois, et non pour un seul agent.",
+   "NB 2 : toute offre inférieure au minimum indiqué ci-dessus, ou dont le sous-détail fait apparaître un salaire, des congés ou des cotisations inférieurs aux minima légaux, sera écartée.",
+   "commerce du concurrent couvrent la prestation objet du présent avis ; à défaut, l’offre sera écartée.",
+   "NB 4 : Tout concurrent est tenu de constituer une caution provisoire fixée à 6 000 DH. Elle doit être transmise à l’adresse électronique marchespublics@uit.ac.ma ou déposée manuellement à la division du budget et affaires financières avant la date limite d’ouverture des plis, soit le 06/01/2027 à 10h00. Toute candidature ne comportant pas cette garantie sera rejetée.",
+   "Le décret royal n° 330-66 du 10 moharrem 1387 (21 avril 1967) portant règlement général de comptabilité publique tel qu’il a été modifié et complété ;",
+   "Textes législatifs et réglementaires en vigueur relatifs au travail, à la sécurité sociale et aux accidents de travail ;",
+   "Tous les textes législatifs et réglementaires concernant l’emploi, les salaires de la main d’œuvre particulièrement le décret royal n° 2.73.685 du 12 Kaada 1393 (08 décembre 1973) portant revalorisation du salaire minimum dans l’industrie, le commerce, les professions libérales et l’agriculture.",
+   "l’Administration sur l’application de tout règlement technique complémentaire.",
+   "procédures, des documents et des pièces relatifs aux marchés publics.",
+   "Tous les textes réglementaires rendus applicables à la date d’ouverture des plis.",
+   "Ecole Supérieure de l'Education et de la formation - Ecole Nationale Supérieure de Chimie -",
+   "travail en vigueur (loi n° 65-99 portant Code du travail, dahir portant loi n° 1-72-184 relatif à la CNSS, loi n° 65-00 relative à l’AMO, loi n° 18-12 relative aux accidents du travail et maladies professionnelles. À ce titre, il s’engage à :",
+   "1. Rémunération et régularité : Verser régulièrement les salaires dans les délais légaux, respecter le SMIG en vigueur (voir annexe), remettre les bulletins de paie conformes et veiller à la concordance entre les déclarations CNSS, les salaires réels et les périodes travaillées.",
+   "3. Protection sociale et assurances : Maintenir l’affiliation à la CNSS, déclarer l’ensemble du personnel affecté, payer les cotisations dues, garantir l’AMO et disposer d’une assurance valide couvrant les accidents du travail et maladies professionnelles.",
+   "4. Contrôle et pièces justificatives : Fournir au maître d’ouvrage, avant le démarrage puis à l’appui des factures : la liste nominative du personnel affecté, l’attestation de régularité/affiliation CNSS et bordereaux de déclaration de salaires (BDS), les justificatifs de paiement des salaires et l’attestation d’assurance AT/MP en cours de validité.",
+   "coordination expose le prestataire à la mise en demeure, à la retenue/suspension du paiement jusqu’à régularisation ou à la résiliation du bon de commande à ses torts exclusifs.",
+   "Article 8 : CONDITIONS ET RÈGLEMENT DES SOMMES DUES Le règlement des sommes dues au titulaire sera effectué à terme échu, après réception et vérification des prestations réalisées, sur présentation des factures établies en cinq (5) exemplaires et dûment signées par le titulaire.",
+   "À l'appui de chaque demande de paiement, le titulaire est tenu de fournir les pièces justificatives suivantes :",
+   "Les documents justifiant le respect de ses obligations en matière de paiement des salaires des agents affectés à l'exécution des prestations, notamment le respect du SMIG en vigueur, le paiement des charges sociales et des taxes applicables ;",
+   "Le bordereau de déclaration des salaires auprès de la CNSS, concernant les agents affectés à l'exécution des prestations du présent marché ;",
+   "L'attestation délivrée par la CNSS justifiant la déclaration effective du personnel, accompagnée de la liste nominative des agents affectés à l'exécution des prestations ;"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat 194-FONC-2026-UIT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438843/58422200"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-06_194-FONC-2026-UIT_438843.md",
+  "ajoute_le": "31/12/2026 15:25"
+ },
+ "438842": {
+  "id": 438842,
+  "ref": "50/2026",
+  "objet": "ELABORATION D’UNE EXPERTISE RELATIVE AUX TRAVAUX DE REVETEMENT GAZON SYNTHETIQUE DU TERRAIN ANNEXE DE LA COMMUNE DE SETTAT–COMMUNE DE SETTAT- -PROVINCE DE SETTAT-",
+  "acheteur": "Commune urbaine de SETTAT",
+  "lieu": "MAROC, SETTAT",
+  "categorie": "Services",
+  "nature": "Contrôle et expertise techniques",
+  "mise_en_ligne": "31/12/2026 12:53",
+  "date_limite": "04/01/2027 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438842",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Elaboration d’une expertise relative aux travaux de revêtement gazon synthétiques du terrain annexe de la commune de Settat",
+    "specs": "Etablissement d’une expertise sur les travaux de revêtement gazon synthétiques du terrain annexe de la commune de Settat par vérification des caractéristiques suivantes conformément au CPS : - Mono filament en polyéthylène - Charge de remplissage (minimum : 16 Kg/m² de sable siliceux minimum + 6 Kg/m² minimum en RPU (SBR encapsulé vert) - Nature du fil : Polyéthylène monofilament droite - Nombre de touffes : ≥ 10 000/m² Etablissement d'un rapport d'expertise qui synthèse les résultats des investigations. Livrables en forme définitive : 04 exemplaire papiers plus un CD",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Les soumissionnaires doivent fournir les documents suivants dans un délai de 24 heures avant la confirmation du devis soit dans un pli fermé au siège de Commune de Settat ou Soit par mail à l'adresse « servicetechniquesettat@gmail.com »: • Un laboratoire"
+   }
+  ],
+  "conditions": [
+   "N° Designation Caracteristiques et Unitede Qte Garanties exigees specifications mesure Etablissementd'uneexpertise surles travauxderevetement",
+   "Mono filament en delaide24heures polyethylene avant la Charge de remplissage confirmation du （minimum:16Kg/m²desable devissoitdansun",
+   "Lieu d'execution:CommunedeSettat Delaid'executionoudatedelivraisondelaprestation:1mois Les plis des concurrents sont deposesparvoieelectronique dansleportail des marchespublicsaccessiblesa l'adressewww.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D ACHAT 50-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438842/58421937"
+   }
+  ],
+  "fiche": "offres/Services/Contrôle et expertise techniques/2027-01-04_50-2026_438842.md",
+  "ajoute_le": "31/12/2026 15:26"
+ },
+ "438840": {
+  "id": 438840,
+  "ref": "02/2026",
+  "objet": "Achat de médicaments pour le Centre hospitalier provincial de taounate relevant Du District Sanitaire Taounate.",
+  "acheteur": "DISTRICT SANITAIRE TAOUNATE",
+  "lieu": "TAOUNATE",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "31/12/2026 12:36",
+  "date_limite": "05/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438840",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "ACIDE TRANEXAMIQUE 500mg/5ml INJECTABLE",
+    "specs": "ACIDE TRANEXAMIQUE 500mg/5ml INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "430",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#02",
+    "designation": "AMIODARONE 150mg INJECTABLE",
+    "specs": "AMIODARONE 150mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#03",
+    "designation": "AMPICILLINE 1G INJECTABLE",
+    "specs": "AMPICILLINE 1G INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "60",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#04",
+    "designation": "CEFTRIAXONE IV/IM 250mg INJECTABLE",
+    "specs": "CEFTRIAXONE IV/IM 250mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "400",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#05",
+    "designation": "CEFTRIAXONE IV/IM 500mg INJECTABLE",
+    "specs": "CEFTRIAXONE IV/IM 500mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "350",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#06",
+    "designation": "CIPROFLOXACINE 200mg INJECTABLE",
+    "specs": "CIPROFLOXACINE 200mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "80",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#07",
+    "designation": "DOBUTAMINE 250mg INJECTABLE",
+    "specs": "DOBUTAMINE 250mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "60",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#08",
+    "designation": "DIAZÉPAM 10mg INJECTABLE",
+    "specs": "DIAZÉPAM 10mg INJECTABLE",
+    "Unité de mesure": "Boite",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#09",
+    "designation": "ETAMSYLATE 250mg INJECTABLE",
+    "specs": "ETAMSYLATE 250mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "FER (SELS FERREUX) 100mg/5ml INJECTABLE",
+    "specs": "FER (SELS FERREUX) 100mg/5ml INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "GLUCOSE 30% - Flacon de 125ml INJECTABLE",
+    "specs": "GLUCOSE 30% - Flacon de 125ml INJECTABLE",
+    "Unité de mesure": "Flacon de 125ml",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "INSULINE HUMAINE A ACTION INTERMEDIAIRE SIMPLE 100UI/ml INJECTABLE",
+    "specs": "INSULINE HUMAINE A ACTION INTERMEDIAIRE SIMPLE 100UI/ml INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "METHYLPREDNISOLONE 120mg INJECTABLE",
+    "specs": "METHYLPREDNISOLONE 120mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "240",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "METHYLPREDNISOLONE 40mg/ml INJECTABLE",
+    "specs": "METHYLPREDNISOLONE 40mg/ml INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "120",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "METRONIDAZOLE 500mg INJECTABLE",
+    "specs": "METRONIDAZOLE 500mg INJECTABLE",
+    "Unité de mesure": "Poche",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "NEFOPAM 20mg INJECTABLE",
+    "specs": "NEFOPAM 20mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "250",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "NEOSTIGMINE 0,5mg INJECTABLE",
+    "specs": "NEOSTIGMINE 0,5mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "102",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "PARACETAMOL 1g INJECTABLE",
+    "specs": "PARACETAMOL 1g INJECTABLE",
+    "Unité de mesure": "Poche",
+    "Quantité": "1100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "NORADRENALINE 8mg INJECTABLE",
+    "specs": "NORADRENALINE 8mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "PHENOBARBITAL 40mg INJECTABLE",
+    "specs": "PHENOBARBITAL 40mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "80",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "PHLOROGLUCINOL OU PHLOROGLUCINOL + TRIMETHYLPHLOROGLUCINOL 40mg INJECTABLE",
+    "specs": "PHLOROGLUCINOL OU PHLOROGLUCINOL + TRIMETHYLPHLOROGLUCINOL 40mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "780",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "PRODUIT DE CONTRASTE NON IONIQUE 300mg INJECTABLE",
+    "specs": "PRODUIT DE CONTRASTE NON IONIQUE 300mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "150",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "SERUM ANTI-TETANIQUE 1 500UI INJECTABLE",
+    "specs": "SERUM ANTI-TETANIQUE 1 500UI INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "SODIUM BICARBONATE 1,4% INJECTABLE",
+    "specs": "SODIUM BICARBONATE 1,4% INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "SOLUTION DE REMPLISSAGE VASCULAIRE A BASE DE GELATINE FLUIDE MODIFIEE INJECTABLE",
+    "specs": "SOLUTION DE REMPLISSAGE VASCULAIRE A BASE DE GELATINE FLUIDE MODIFIEE INJECTABLE",
+    "Unité de mesure": "Poche",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "VANCOMYCINE 250mg INJECTABLE",
+    "specs": "VANCOMYCINE 250mg INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "GENTAMICINE 160mg INJECTABLE",
+    "specs": "GENTAMICINE 160mg INJECTABLE",
+    "Unité de mesure": "Ampoule",
+    "Quantité": "120",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "CAFEINE CITRATE 20MG/ML MIN INJECTABLE",
+    "specs": "CAFEINE CITRATE 20MG/ML MIN INJECTABLE",
+    "Unité de mesure": "Flacon",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:Centre hospitalierprovincial deTAOUNATE Delai d'execution ou datede livraison dela prestation:15jours a compterdu lendemain de la datedenotification duBon de Commande.",
+   "Les plis desconcurrentssont deposesparvoie electronique dansle portail des marches publics accessible a l'adressewww.marchespublics.gov.ma Directeur District Sanitaire de Taounate parInterim D.ELHASSANI Mohammed"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438840/58419987"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2027-01-05_02-2026_438840.md",
+  "ajoute_le": "31/12/2026 15:26"
+ },
+ "438839": {
+  "id": 438839,
+  "ref": "193/FONC/2026/UIT",
+  "objet": "Prestations d’hygiène et de nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail de Kénitra",
+  "acheteur": "PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA",
+  "lieu": "KENITRA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "31/12/2026 12:31",
+  "date_limite": "06/01/2027 10:00",
+  "annule": true,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438839",
+  "articles": [
+   {
+    "num": "#193/FONC/2026/UIT-1",
+    "designation": "Entretien et nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail de Kénitra",
+    "specs": "Les prestations sont assurées par un effectif de 50 agents à raison de 4 heures par jour et par agent, 06 jours par semaine du lundi au samedi pour une durée de 2 mois conformément aux prescriptions techniques du bon de commande. Les prestations comprennent la mobilisation du personnel ainsi que la fourniture, à la charge du titulaire, d’équipements, tenues de travail, produits de nettoyage et consommables nécessaires à leur bonne exécution. Voir le cahier des charges en annexe.",
+    "Unité de mesure": "Mois",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-Le concurrent est tenu de respecter le SMIG applicable durant la période d’exécution des prestations ainsi que l’ensemble des obligations légales, sociales et réglementaires en vigueur - Caution provisoire de 6000 DHS"
+   }
+  ],
+  "conditions": [
+   "Garanties exigées 1 Entretien et nettoyage",
+   "réglementaires en vigueur",
+   "Caution provisoire de 6000 DHS Lieu d’exécution : l’Université Ibn Tofail de Kénitra Délai d’exécution ou date de livraison de la prestation : 2 mois",
+   "Date et heure limites de réception des devis des concurrents : le 06/01/2027 à 10h00 Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma.",
+   "Les conditions et garanties exigées par le maitre d’ouvrage sont détaillées en cahier des charges NB 1 : le prix unitaire est le prix mensuel global pour les 50 agents à la fois, et non pour un seul agent.",
+   "NB 2 : toute offre inférieure au minimum indiqué ci-dessus, ou dont le sous-détail fait apparaître un salaire, des congés ou des cotisations inférieurs aux minima légaux, sera écartée.",
+   "commerce du concurrent couvrent la prestation objet du présent avis ; à défaut, l’offre sera écartée.",
+   "NB 4 : Tout concurrent est tenu de constituer une caution provisoire fixée à 6 000 DH. Elle doit être transmise à l’adresse électronique marchespublics@uit.ac.ma ou déposée manuellement à la division du budget et affaires financières avant la date limite d’ouverture des plis, soit le 06/01/2027 à 10h00. Toute candidature ne comportant pas cette garantie sera rejetée.",
+   "Le décret royal n° 330-66 du 10 moharrem 1387 (21 avril 1967) portant règlement général de comptabilité publique tel qu’il a été modifié et complété ;",
+   "Textes législatifs et réglementaires en vigueur relatifs au travail, à la sécurité sociale et aux accidents de travail ;",
+   "Tous les textes législatifs et réglementaires concernant l’emploi, les salaires de la main d’œuvre particulièrement le décret royal n° 2.73.685 du 12 Kaada 1393 (08 décembre 1973) portant revalorisation du salaire minimum dans l’industrie, le commerce, les professions libérales et l’agriculture.",
+   "l’Administration sur l’application de tout règlement technique complémentaire.",
+   "procédures, des documents et des pièces relatifs aux marchés publics.",
+   "Tous les textes réglementaires rendus applicables à la date d’ouverture des plis.",
+   "Ecole Supérieure de l'Education et de la formation - Ecole Nationale Supérieure de Chimie -",
+   "travail en vigueur (loi n° 65-99 portant Code du travail, dahir portant loi n° 1-72-184 relatif à la CNSS, loi n° 65-00 relative à l’AMO, loi n° 18-12 relative aux accidents du travail et maladies professionnelles. À ce titre, il s’engage à :",
+   "1. Rémunération et régularité : Verser régulièrement les salaires dans les délais légaux, respecter le SMIG en vigueur (voir annexe), remettre les bulletins de paie conformes et veiller à la concordance entre les déclarations CNSS, les salaires réels et les périodes travaillées.",
+   "3. Protection sociale et assurances : Maintenir l’affiliation à la CNSS, déclarer l’ensemble du personnel affecté, payer les cotisations dues, garantir l’AMO et disposer d’une assurance valide couvrant les accidents du travail et maladies professionnelles.",
+   "4. Contrôle et pièces justificatives : Fournir au maître d’ouvrage, avant le démarrage puis à l’appui des factures : la liste nominative du personnel affecté, l’attestation de régularité/affiliation CNSS et bordereaux de déclaration de salaires (BDS), les justificatifs de paiement des salaires et l’attestation d’assurance AT/MP en cours de validité.",
+   "coordination expose le prestataire à la mise en demeure, à la retenue/suspension du paiement jusqu’à régularisation ou à la résiliation du bon de commande à ses torts exclusifs.",
+   "Article 8 : CONDITIONS ET RÈGLEMENT DES SOMMES DUES Le règlement des sommes dues au titulaire sera effectué à terme échu, après réception et vérification des prestations réalisées, sur présentation des factures établies en cinq (5) exemplaires et dûment signées par le titulaire.",
+   "À l'appui de chaque demande de paiement, le titulaire est tenu de fournir les pièces justificatives suivantes :",
+   "Les documents justifiant le respect de ses obligations en matière de paiement des salaires des agents affectés à l'exécution des prestations, notamment le respect du SMIG en vigueur, le paiement des charges sociales et des taxes applicables ;",
+   "Le bordereau de déclaration des salaires auprès de la CNSS, concernant les agents affectés à l'exécution des prestations du présent marché ;",
+   "L'attestation délivrée par la CNSS justifiant la déclaration effective du personnel, accompagnée de la liste nominative des agents affectés à l'exécution des prestations ;"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Télécharger",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/annulation/438839/58421454"
+   },
+   {
+    "nom": "Avis d'achat 193-FONC-2026-UIT.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438839/58419945"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-06_193-FONC-2026-UIT_438839.md",
+  "ajoute_le": "31/12/2026 15:26"
+ },
+ "438834": {
+  "id": 438834,
+  "ref": "35-12/2026",
+  "objet": "Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger",
+  "acheteur": "ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Services",
+  "nature": "Organisation de manifestations culturelles, scientifiques et sportives",
+  "mise_en_ligne": "31/12/2026 13:26",
+  "date_limite": "04/01/2027 09:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438834",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Hébergement de trois (03) personnes dans un hôtel 4 étoiles à Tanger, en chambres (Single), en demi-pension, pour deux (02) nuitées par personne, soit six (06) nuitées au total, du 07 au 09 janvier 2027.",
+    "specs": "Hébergement de trois (03) personnes dans un hôtel classé 4 étoiles situé à Tanger, chacune en chambre individuelle (Single), avec formule demi-pension, pour une durée de deux (02) nuitées par personne, du 07 janvier 2027 (date d’arrivée) au 09 janvier 2027 (date de départ).",
+    "Unité de mesure": "Nuitée",
+    "Quantité": "6",
+    "TVA (%)": "10",
+    "Garanties exigées": "Proposition d'au moins trois (03) hôtels 4 étoiles à Tanger, conformes aux exigences du présent avis d'achat. Dates de séjour ajustables selon les besoins de l'Administration. Autres modalités précisées en annexe."
+   },
+   {
+    "num": "#02",
+    "designation": "Hébergement d'une (01) personne dans un hôtel 4 étoiles à Tanger, en chambre (Single), en demi-pension, pour une (01) nuitée, du 07 au 08 janvier 2027.",
+    "specs": "Hébergement d’une (01) personne dans un hôtel classé 4 étoiles situé à Tanger, en chambre individuelle (Single), avec formule demi-pension, pour une durée d’une (01) nuitée, du 07 janvier 2027 (date d’arrivée) au 08 janvier 2027 (date de départ).",
+    "Unité de mesure": "Nuitée",
+    "Quantité": "1",
+    "TVA (%)": "10",
+    "Garanties exigées": "Proposition d'au moins trois (03) hôtels 4 étoiles à Tanger, conformes aux exigences du présent avis d'achat. Dates de séjour ajustables selon les besoins de l'Administration. Autres modalités précisées en annexe."
+   }
+  ],
+  "conditions": [
+   "Date limite de dépôt des offres : Les offres doivent être déposées au plus tard le 04 janvier 2027 à 09h00.",
+   ". Conditions et spécifications techniques exigées",
+   "1. Droit de rejet des offres L’Administration se réserve le droit de rejeter toute offre jugée incomplète, non conforme ou ne répondant pas aux conditions et exigences définies dans le présent avis d’achat.",
+   "2. Non-respect des conditions exigées Tout manquement aux conditions et spécifications exigées, notamment celles relatives au classement de l’hôtel, à sa localisation ou à la qualité des prestations proposées, pourra entraîner l’annulation de la commande par l’Administration, sans que le prestataire puisse",
+   "3. Conditions tarifaires Les prix proposés par le prestataire doivent être fermes, définitifs et non révisables pendant toute la durée d'exécution de la prestation. Ils doivent comprendre l’ensemble des taxes, frais et charges applicables.",
+   "aux adresses e-mail communiquées par ce dernier dans son offre. Ces échanges seront considérés comme valables et opposables aux parties.",
+   "4 étoiles, conformément à la réglementation en vigueur.",
+   "6. Conditions d’annulation et de modification des réservations Le prestataire devra communiquer, de manière claire et détaillée, les conditions applicables à l’annulation ou à la modification des réservations, en précisant notamment les délais de préavis requis ainsi que les éventuels frais ou pénalités susceptibles d’être appliqués.",
+   "accompagnée des justificatifs correspondants, dans un délai maximal de vingt-quatre (24) heures suivant la notification de l’attribution de la commande.",
+   "L’ensemble des prestations fournies devra être strictement conforme aux exigences du présent avis d’achat, notamment en ce qui concerne le classement officiel 4 étoiles de l’hôtel, sa localisation à Tanger, la disponibilité des chambres individuelles (Single), les conditions de confort et d’équipement, ainsi que la qualité des services d’hébergement et de restauration,"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat réf 35-12-2026 -Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger-CIGED'26 – ENCG Tanger.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438834/58423048"
+   }
+  ],
+  "fiche": "offres/Services/Organisation de manifestations culturelles, scientifiques et sportives/2027-01-04_35-12-2026_438834.md",
+  "ajoute_le": "31/12/2026 15:27"
+ },
+ "438823": {
+  "id": 438823,
+  "ref": "23/2026",
+  "objet": "Etude Technique relative à l’aménagement de 23 ruelles à la commune de Toulal.",
+  "acheteur": "Commune urbaine de TOULAL",
+  "lieu": "MAROC, MEKNES",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "31/12/2026 12:42",
+  "date_limite": "06/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438823",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "MISSION N° 1 : ÉTUDES APS / APD – DIAGNOSTIC ET AMÉNAGEMENT",
+    "specs": "Diagnostic technique approfondi, reconnaissance du site et études relatives à l’aménagement de 23 ruelles sis à la commune de Toulal. Consistance des prestations : • Réalisation d'une visite technique et établissement d'un reportage photographique de l'état existant. • Élaboration d'un rapport de diagnostic réseau assainissement existant • Réalisation d’un rapport technique par un laboratoire qualifié concernant état existant • Établissement des plans (trace en plan et profile en longe et profile type en travers des rues concernées. • Réalisation du levé topographique des terrasses et relevé des métrés et surfaces. • Établissement des métrés détaillés, DQE et estimation prévisionnelle du coût des travaux. Livrables : Dossier APS/APD complet, rapports techniques, plans architecturaux et techniques, album photographique et DQE. N.B. : Les plans topographiques devront être signés par un Ingénieur Géomètre Topographe inscrit à l'ONIGT. Remise : 02 exemplaires papier signés et cachetés et une version numérique (DWG ; Word et Excel)",
+    "Unité de mesure": "FORFAIT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Fournir une attestation d’agrément de type D17 NB : L’attestation d’agrément exiges par l’avis d’achat sur bon de commande Doivent être déposés au Bureau d’ordre de la commune de Toulal. ou par voie électroniques à l’adresse mail : slimaneidoumzil@gmail"
+   },
+   {
+    "num": "#2",
+    "designation": "MISSION 2 : Établissement PE et DCE",
+    "specs": "Élaboration : PE ; Métrés ; BPU ; CPS ; RC. Consistance des prestations : • Etablissement des plans d’exécution PE définitif. • Établissement du Bordereau des Prix estimatif (BPU) définitif. • Élaboration du Cahier des Prescriptions Spéciales CPS. • Établissement règlement de consultation RC • Présence ouverture de plis appel offre. Livrables : Dossier d'exécution et DCE complet comprenant les plans PE, métrés, BPU, CPS et RC. Remise : 05 exemplaires papier signés et cachetés et une version numérique (DWG, Excel et Word)",
+    "Unité de mesure": "FORFAIT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Fournir une attestation d’agrément de type D17 NB : L’attestation d’agrément exiges par l’avis d’achat sur bon de commande Doivent être déposés au Bureau d’ordre de la commune de Toulal. ou par voie électroniques à l’adresse mail : slimaneidoumzil@gmail"
+   }
+  ],
+  "conditions": [
+   "Nu Designation Caracteristiques et specifications U Qte Garanties Exigees Diagnostic technique approfondi,reconnaissance du site et etudesrelativesal'amenagementde23ruellessisala communedeToulal.",
+   "Realisationd'unevisitetechniqueetetablissement attestation d'un reportage photographique deI'état existant. d'agrement de Elaboration d'un rapport de diagnosticreseau type D17 assainissementexistant NB:",
+   "MISSIONN1: Realisation d'un rapport techniquepar un laboratoire L'attestation ETUDESAPS/ d'agrement APD- qualifieconcernantetatexistant exigespar DIAGNOSTICET Etablissementdesplans(traceenplanetprofile en l'avis d'achat",
+   "Etablissementdesmetres detailles,DQEet deposes au estimationprevisionnelleducoutdestravaux. Bureaud'ordre dela Livrables:DossierAPS/APDcomplet,rapportstechniques, communede",
+   "Remise:02exemplairespapiersignesetcachetesetune mail:",
+   "MISSION2: Elaborationdu Cahier desPrescriptionsSpécialesCPS. date limite de Etablissement Etablissementreglement deconsultation RC reception des 2 FT 1 devis.",
+   "Livrables:Dossierd'executionetDcEcompletcomprenant lesplansPE,metres,BPU,CPSetRC.",
+   "Remise:05exemplairespapiersignesetcachetesetune versionnumerique（DWG,ExceletWord) 1/2 Ler Eeeuctn: CummuneTuudd prekeure deMekn",
+   "Au pius rurd e juur davrabie prcedant k date limite dereepton des devis."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis 23.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438823/58420591"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2027-01-06_23-2026_438823.md",
+  "ajoute_le": "31/12/2026 15:27"
+ },
+ "438818": {
+  "id": 438818,
+  "ref": "137/2026",
+  "objet": "Travaux d’entretien du bâtiment administratif « Maison de la Diète Méditerranéenne » – Tranche II.",
+  "acheteur": "Commune urbaine de CHEFCHAOUEN",
+  "lieu": "CHEFCHAOUEN",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "31/12/2026 15:08",
+  "date_limite": "02/01/2027 15:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438818",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Dépose de la charpente existante, y compris son démontage, son évacuation et toutes sujétions nécessaires à la réalisation des travaux.",
+    "specs": "Ce prix comprend le démontage soigné, la manutention, le chargement, l’évacuation des éléments déposés ainsi que le nettoyage des lieux, y compris toutes les fournitures, la main-d’œuvre, le matériel et toutes les sujétions nécessaires à la parfaite exécution des travaux.",
+    "Unité de mesure": "F",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Nettoyage et préparation du support existant.",
+    "specs": "Ce prix comprend le nettoyage, le grattage, le dépoussiérage et la préparation du support avant l’exécution des travaux, y compris toutes les fournitures, la main-d’œuvre et toutes les sujétions nécessaires à la parfaite réalisation des travaux.",
+    "Unité de mesure": "M2",
+    "Quantité": "92",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Réparation et préparation du support de la toiture-terrasse inclinée, y compris toutes les sujétions nécessaires à la bonne exécution des travaux.",
+    "specs": "Ce prix comprend le nettoyage, le décapage des parties dégradées ou non adhérentes, la réparation des fissures et des irrégularités, le rebouchage des défauts ainsi que le ragréage des surfaces, afin d’obtenir un support propre, sain, stable et apte à recevoir les travaux d’étanchéité et de couverture. Ce prix comprend également toutes les fournitures, la main-d’œuvre, le matériel, l’outillage ainsi que toutes les sujétions nécessaires à la parfaite exécution des travaux.",
+    "Unité de mesure": "M2",
+    "Quantité": "92",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Application d’une couche primaire d’adhérence sur support préparé, y compris toutes les sujétions nécessaires à la bonne exécution des travaux.",
+    "specs": "Ce prix comprend le nettoyage, le dépoussiérage et le séchage du support, la fourniture d’un primaire d’adhérence compatible avec le support et le système d’étanchéité prévu, ainsi que son application uniforme sur l’ensemble des surfaces au moyen d’outils appropriés, dans les conditions et selon le dosage prescrits par le fabricant. Ce prix comprend également toutes les fournitures, la main-d’œuvre, le matériel, l’outillage ainsi que toutes les sujétions nécessaires à la parfaite exécution des travaux, conformément aux règles de l’art.",
+    "Unité de mesure": "M2",
+    "Quantité": "92",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Étanchéité multicouche de la toiture-terrasse inclinée, au choix du maître d’ouvrage (M.O.), y compris toutes les sujétions nécessaires à la bonne exécution des travaux.",
+    "specs": "Ce prix comprend la fourniture et la mise en œuvre d’un complexe d’étanchéité multicouche adapté à la nature du support et aux conditions d’utilisation de la toiture. Les travaux comprennent la préparation du support préalablement nettoyé et primairisé,la fourniture et la pose des différentes couches d’étanchéité avec exécution soignée des recouvrements et des assemblages, ainsi que le traitement des relevés d’étanchéité, des rives, des raccordements, des joints, des pénétrations et des autres points singuliers. Ce prix comprend également toutes les fournitures, les membranes ou produits d’étanchéité, les accessoires, les éléments de fixation, la main-d’œuvre, le matériel, l’outillage, ainsi que les essais et contrôles nécessaires et toutes les sujétions de mise en œuvre, conformément aux règles de l’art, aux prescriptions du fabricant et aux exigences du maître d’ouvrage.",
+    "Unité de mesure": "M2",
+    "Quantité": "92",
+    "TVA (%)": "20",
+    "Garanties exigées": "Garantie contre les infiltrations"
+   },
+   {
+    "num": "#6",
+    "designation": "Fourniture et pose de tuiles rouges au choix du maître d’ouvrage (M.O.), y compris toutes les sujétions nécessaires à la bonne exécution des travaux.",
+    "specs": "Ce prix comprend la fourniture et la mise en œuvre de tuiles de qualité appropriée, conformes au modèle, à la forme, aux dimensions et à la teinte validés par le maître d’ouvrage. La pose sera réalisée sur un support préalablement préparé, avec alignement, calage et fixation des tuiles, ainsi que l’exécution des raccordements nécessaires, notamment au niveau des rives, des faîtages et des points singuliers. Ce prix comprend également toutes les fournitures, les accessoires de fixation et de pose, la main-d’œuvre, le matériel, l’outillage, les coupes, les ajustements et les pertes, ainsi que toutes les sujétions nécessaires à la parfaite exécution des travaux, conformément aux règles de l’art et aux prescriptions du maître d’ouvrage.",
+    "Unité de mesure": "M2",
+    "Quantité": "92",
+    "TVA (%)": "20",
+    "Garanties exigées": "Fiche technique des tuiles proposées"
+   },
+   {
+    "num": "#7",
+    "designation": "Fourniture et application de peinture vinylique de premier choix, type Astral ou similaire, sur façade et murs extérieurs.",
+    "specs": "Fourniture et application de peinture vinylique de premier choix sur façades extérieures, après préparation des supports, comprenant une couche d’impression et deux couches de peinture, teinte au choix du maître d’ouvrage, avec toutes les sujétions d’exécution, notamment les travaux en hauteur et les moyens de protection nécessaires.",
+    "Unité de mesure": "M2",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Fourniture et application de peinture vinylique de premier choix, type Astral ou similaire, sur plafonds et murs intérieurs.",
+    "specs": "Fourniture et application de peinture vinylique sur murs et plafonds intérieurs, comprenant la préparation des supports, le rebouchage des imperfections, l’application d’une couche de pré-impression, l’enduit de finition et deux couches de peinture, teinte au choix du maître d’ouvrage, pour un rendu lisse, uniforme et homogène.",
+    "Unité de mesure": "M2",
+    "Quantité": "90",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC 137-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438818/58402075"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2027-01-02_137-2026_438818.md",
+  "ajoute_le": "31/12/2026 15:27"
  }
 }

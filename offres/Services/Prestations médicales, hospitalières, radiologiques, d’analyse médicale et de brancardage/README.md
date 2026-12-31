@@ -2,17 +2,16 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:15 | BC30/2026 | [REPARATION ET REMISE EN SERVICE DES EQUIPEMENTS SUIVANT (Imageries et Bloc Opératoire) RELEVANT DU DISTRICT SANITAIRE EL](2026-12-31_BC30-2026_438394.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 31/12/2026 15:20 | BC85/2026/81300 | [Prise en charge de toutes les courses médicales entre la polyclinique CNSS ZIRAOUI et le Centre Régional De Transfusion ](2026-12-31_BC85-2026-81300_438520.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-
-## Clôturés (10)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 31/12/2026 13:15 | BC30/2026 | [REPARATION ET REMISE EN SERVICE DES EQUIPEMENTS SUIVANT (Imageries et Bloc Opératoire) RELEVANT DU DISTRICT SANITAIRE EL](2026-12-31_BC30-2026_438394.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 28/12/2026 10:00 | 131/2026/PSSINARA | [prestation de transport de sang au profit de la Polyclinique CNSS INARA,](2026-12-28_131-2026-PSSINARA_436837.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
 | 25/12/2026 16:15 | 30/2026/menara | [frais d’hospitalisation en faveur des indigents, interventions chirurgicales : HERNIE - VESICULE – GOITRE-Cholédoque-APP](2026-12-25_30-2026-menara_435863.md) | Arrondissement MENARA | MARRAKECH |
 | 25/12/2026 16:15 | 29/206/MENARA | [frais des opérations de circoncision en faveur des enfants dans une clinique à Marrakech](2026-12-25_29-206-MENARA_435847.md) | Arrondissement MENARA | MARRAKECH |

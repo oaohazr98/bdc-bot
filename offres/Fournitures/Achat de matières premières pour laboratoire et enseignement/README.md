@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:00 | 74/ESTC/2026 | [Achat de matière première pour le Département Génie mécanique](2026-12-31_74-ESTC-2026_438201.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 17:25 | 153/2026/FPL | [Achat de produits chimiques et de réactifs Dans le cadre du projet Medacornet de la FPL.](2026-12-31_153-2026-FPL_438663.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 18:45 | 54/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-31_54-12-PUCD-2026_438688.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 31/12/2026 22:40 | 129/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_129-FSR-2026_438736.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (119)
+## Clôturés (120)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 13:00 | 74/ESTC/2026 | [Achat de matière première pour le Département Génie mécanique](2026-12-31_74-ESTC-2026_438201.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 12:00 | 40/12/FNC/2026 | [ACHAT DE PILES](2026-12-31_40-12-FNC-2026_438166.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | 06/2026 | [Achat de matières premières](2026-12-31_06-2026_437805.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 10:00 | 037/2026 | [Achat de matières premières pour laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_037-2026_438203.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -114,4 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 16:40 | 46/2026 | [Achat de matières premières au profit de l’Ecole Normale Supérieure de Fès.](2026-12-16_46-2026_430655.md) | ECOLE NORMALE SUPERIEURE DE FES | MAROC, FES |
 | 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |

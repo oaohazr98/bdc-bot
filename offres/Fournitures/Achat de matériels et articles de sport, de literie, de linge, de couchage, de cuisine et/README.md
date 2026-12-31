@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (11)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:00 | AVBC87/ENSC/2026 | [Achat de matériels de cuisine](2026-12-31_AVBC87-ENSC-2026_438375.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
-| 31/12/2026 13:00 | 37/2026 | [Achat d’articles de sport au profit des résidents de la cite universitaire OUJDA.](2026-12-31_37-2026_438336.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
-| 31/12/2026 13:00 | 91/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-31_91-2026-SAD-GSTTTA_438112.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 31/12/2026 14:30 | 509/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-31_509-ENA-2026_438447.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 31/12/2026 15:25 | 129/2026/81000 | [Achat de divers matériel de cuisine pour la polyclinique CNSS Hay Hassani](2026-12-31_129-2026-81000_438506.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 31/12/2026 16:00 | 18/12/FNC/2026 | [Achat de matériel et articles de cuisine](2026-12-31_18-12-FNC-2026_438583.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 16:15 | 180/2026 | [Acquisition d'articles de sport](2026-12-31_180-2026_438598.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:20 | 181/2026 | [Acquisition d'une table de ping-pong](2026-12-31_181-2026_438612.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -18,10 +13,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 05/01/2027 10:00 | 16/2026 | [Achat de linge hospitalier (draps, couvertures, Protège oreiller imperméable, Oreiller et housses de matelas) au profit ](2027-01-05_16-2026_438138.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (296)
+## Clôturés (301)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:25 | 129/2026/81000 | [Achat de divers matériel de cuisine pour la polyclinique CNSS Hay Hassani](2026-12-31_129-2026-81000_438506.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 31/12/2026 14:30 | 509/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-31_509-ENA-2026_438447.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 31/12/2026 13:00 | AVBC87/ENSC/2026 | [Achat de matériels de cuisine](2026-12-31_AVBC87-ENSC-2026_438375.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
+| 31/12/2026 13:00 | 37/2026 | [Achat d’articles de sport au profit des résidents de la cite universitaire OUJDA.](2026-12-31_37-2026_438336.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
+| 31/12/2026 13:00 | 91/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-31_91-2026-SAD-GSTTTA_438112.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 31/12/2026 12:00 | 121/FSR/2026 | [Achat d'articles de sport pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_121-FSR-2026_438255.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 12:00 | 18/MDD/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-31_18-MDD-2026_438212.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TINGHIR | MAROC, TINGHIR |
 | 31/12/2026 11:00 | 154/2026/81800 | [Fourniture et installation d'une hotte professionnelle d'extraction en inox pour la cuisine de la polyclinique CNSS Marr](2026-12-31_154-2026-81800_437775.md) | POLYCLINIQUE CNSS – MARRAKECH | MARRAKECH |
@@ -117,8 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:30 | 82/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-24_82-2026-SAD-GSTTTA_435108.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 16:20 | 03-26-BF-FD-CMC | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie : Achat d’article](2026-12-24_03-26-BF-FD-CMC_435082.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 24/12/2026 15:30 | 44-2026 | [Achat de linges pour l’hôpital sidi Othmane relevant du District Sanitaire Moulay Rachid.](2026-12-24_44-2026_435106.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
-| 24/12/2026 15:15 | 40/2026 | [Achat d’objets d’arts remis en prix pour le compte de l’Arrondissement Yacoub EL Mansour](2026-12-24_40-2026_435103.md) | Arrondissement de YACOUB EL MANSOUR | RABAT |
-| 24/12/2026 14:30 | 137/2026 | [Acquisition des articles de sport](2026-12-24_137-2026_435019.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
-| 24/12/2026 10:00 | 40/2026 | [Achat des Matériels sportif](2026-12-24_40-2026_434466.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |

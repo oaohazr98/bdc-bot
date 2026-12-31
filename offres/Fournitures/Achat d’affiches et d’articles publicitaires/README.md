@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 17:04 | 133/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani.](2026-12-31_133-2026-81000_438628.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
+
+## Clôturés (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 15:00 | 200/EST/2026 | [Achat de banderoles commémoratives en matière plastique résistante destinées à la célébration des fêtes nationales maroc](2026-12-31_200-EST-2026_438425.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 17:04 | 133/2026/81000 | [Achat des plaques signalétiques pour la Polyclinique CNSS Hay Hassani.](2026-12-31_133-2026-81000_438628.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
-
-## Clôturés (28)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 12:00 | 16/2026/SDR | [Travaux de rénovation et de remise en service de deux écrans LED multizones de dimensions 4 × 6 m chacun, comprenant le ](2026-12-31_16-2026-SDR_438219.md) | SOCIETE DE DEVELOPPEMENT REGIONAL "ORIENTAL SERVICES" SA | OUJDA-ANGAD |
 | 30/12/2026 10:00 | BC62/2026/91100 | [Conception et impression en couleur des flyers recto-verso des points de proximité pour les agences rattachées à la Dire](2026-12-30_BC62-2026-91100_437178.md) | CNSS DIRECTION REGIONALE RABAT SALE | RABAT, SALE, SKHIRATE-TEMARA |
 | 28/12/2026 13:00 | 16/CPMAC/2026 | [Acquisition de coffrets agendas et accessoires institutionnels personnalisés, année 2027](2026-12-28_16-CPMAC-2026_437093.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |

@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 15:15 | 123/2026 | [achats des Films numériques](2026-12-31_123-2026_438047.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
-
-## Clôturés (18)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 16:00 | DSS/3/2026 | [Achat de films de radiologie destinés au CDTMR et au centre de référence relevant District sanitaire Salé](2026-12-28_DSS-3-2026_436353.md) | DISTRICT SANITAIRE SALE | SALE |
 | 28/12/2026 09:20 | 55/2026 | [Achat des films de mammographie](2026-12-28_55-2026_436630.md) | Delegue du Ministere de la Sante à la Province de Tinghir | TINGHIR |
 | 26/12/2026 12:00 | 25/2026 | [Achat de films numériques pour développement](2026-12-26_25-2026_436037.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |

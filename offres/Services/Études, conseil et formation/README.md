@@ -6,19 +6,22 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:35 | BC31/2026 | [ENGAGEMENT D’UN BET AGRÉÉ POUR ÉTUDE ET DIAGNOSTIC DU SYSTEME DE SECURITE D’INCENDIE CENTRALISE DE L’HOPITAL PROVINCIAL ](2026-12-31_BC31-2026_438412.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
-| 31/12/2026 15:00 | 22/2026 | [Formation et accompagnement du personnel du CRIO en matière d’agilité, de conduite du changement et de développement de ](2026-12-31_22-2026_438358.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 31/12/2026 15:25 | consultation66/2026 | [Contrôle et suivi de la qualité des travaux de construction d'une médiathèque au siège de L'École Normale Supérieure Mek](2026-12-31_consultation66-2026_437877.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
 | 31/12/2026 16:00 | 70/2026 | [Etudes, suivi technique et réception des travaux d'aménagements aux sièges de la Présidence (Site Agdal et Al Irfane) de](2026-12-31_70-2026_437578.md) | PRESIDENCE DE L'UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 31/12/2026 19:30 | 2026/DP/33 | [Formation en ligne certifiante](2026-12-31_2026-DP-33_437542.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
+| 04/01/2027 13:00 | 91/2026 | [Étude technique relative à la Régularisation de la situation foncière du terrain T22939/60 destinés à des activités](2027-01-04_91-2026_438857.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 05/01/2027 10:00 | 06-2026 | [l’étude géotechnique de fondation du terrain support du projet concernant les travaux de construction et d’équipement du](2027-01-05_06-2026_438831.md) | Province de JERADA | JERADA |
 | 05/01/2027 11:00 | 07/2026 | [l’étude topographique de fondation du terrain support du projet concernant les travaux de construction et d’équipement d](2027-01-05_07-2026_438826.md) | Province de JERADA | JERADA |
+| 06/01/2027 10:00 | 39/2026 | [Etude Technique des Travaux d’Aménagement des Voies Urbaines](2027-01-06_39-2026_438861.md) | Commune urbaine de SAIDIA | BERKANE |
+| 06/01/2027 12:00 | 23/2026 | [Etude Technique relative à l’aménagement de 23 ruelles à la commune de Toulal.](2027-01-06_23-2026_438823.md) | Commune urbaine de TOULAL | MAROC, MEKNES |
 | 08/01/2027 10:00 | DPETL27/2026 | [Etude de dédoublement de la RP 3016 Du PK 0+000 au PK 6+700- Province de médiouna -](2027-01-08_DPETL27-2026_438795.md) | DIRECTEUR REGIONAL D'EQUIPEMENT GRAND CASA ET DIRECTEUR PROVINCIAL D'EQUIPEMENT DU GRAND CASA | MEDIOUNA |
 
-## Clôturés (409)
+## Clôturés (412)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:25 | consultation66/2026 | [Contrôle et suivi de la qualité des travaux de construction d'une médiathèque au siège de L'École Normale Supérieure Mek](2026-12-31_consultation66-2026_437877.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |
+| 31/12/2026 15:00 | 22/2026 | [Formation et accompagnement du personnel du CRIO en matière d’agilité, de conduite du changement et de développement de ](2026-12-31_22-2026_438358.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DE L'ORIENTAL | OUJDA-ANGAD |
+| 31/12/2026 13:35 | BC31/2026 | [ENGAGEMENT D’UN BET AGRÉÉ POUR ÉTUDE ET DIAGNOSTIC DU SYSTEME DE SECURITE D’INCENDIE CENTRALISE DE L’HOPITAL PROVINCIAL ](2026-12-31_BC31-2026_438412.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 31/12/2026 12:00 | 08/2026/CRMEFTTH | [«Etude et suivi technique des Travaux de réhabilitation, d'aménagement et mise à niveau du bloc des services matériels e](2026-12-31_08-2026-CRMEFTTH_438297.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
 | 31/12/2026 12:00 | BC/34/2026 | [Formations en intelligence artificielle pour le compte du personnel de l'AUGON](2026-12-31_BC-34-2026_438215.md) | AGENCE URBAINE DE GUELMIM OUED NOUN | GUELMIM |
 | 31/12/2026 10:00 | 58/2026 | [Organisation d'un Team Building au profit de la Chambre de Commerce d'Industrie et de Services Souss Massa](2026-12-31_58-2026_437707.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
@@ -116,6 +119,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 35/2026 | [ACTUALISATION D’ETUDE TECHNIQUE DE CONSTRUCTION DE LA LIAISON ROUTIERE NON CLASSEE RELIANT LA ROUTE NATIONALE N°8 A LA R](2026-12-24_35-2026_433089.md) | Commune LAHSINATE | ESSAOUIRA |
 | 24/12/2026 12:00 | 11/BC/ANPME/2026 | [Élaboration du bilan social de l’ANPME au titre de l’exercice 2026.](2026-12-24_11-BC-ANPME-2026_433472.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
 | 24/12/2026 12:00 | 10/BC/ANPME/2026 | [Mise à jour du manuel des procédures de la Direction Administrative et Financière (DAF) de l’ANPME.](2026-12-24_10-BC-ANPME-2026_433449.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
-| 24/12/2026 12:00 | 48/2026 | [ÉTUDES TECHNIQUES ET SUIVI DES TRAVAUX RELATIFS À LA FOURNITURE ET POSE DES ABRIS MÉTALLIQUES POUR VOYAGEURS À LA NOUVEL](2026-12-24_48-2026_434408.md) | Commune urbaine de ERRACHIDIA | ERRACHIDIA |
-| 24/12/2026 12:00 | 73/CCISRSK/2026 | [formation en langue anglais au Profit de la Chambre de Commerce d’Industrie et de Services de la Région de Rabat-Salé-Ké](2026-12-24_73-CCISRSK-2026_434397.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT, KENITRA, KHEMISSET |
-| 24/12/2026 12:00 | 27/2026 | [Etude technique](2026-12-24_27-2026_434296.md) | Commune AGAFAY | MARRAKECH |

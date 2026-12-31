@@ -2,21 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (39)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:00 | 54/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_54-2026_438341.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
-| 31/12/2026 13:00 | 05/CEA-INFRASTRUCTURE/2026 | [Nettoyage pour le complexe Bouskoura](2026-12-31_05-CEA-INFRASTRUCTURE-2026_438339.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 31/12/2026 13:30 | 56/2026/DRPS | [PRESTATION DE NETTOYAGE, D’ENTRETIEN ET D’HYGIÈNE DES LOCAUX ET ÉTABLISSEMENTS RELEVANT DE LA DIRECTION RÉGIONALE DES PR](2026-12-31_56-2026-DRPS_438395.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
-| 31/12/2026 14:00 | 61/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_61-2026_438355.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
-| 31/12/2026 14:30 | 09/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-31_09-2026-4C_438472.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
-| 31/12/2026 14:30 | 508/ENA/2026 | [Prestations de jardinage et d’entretien des espaces verts de l’École Nationale d’Agriculture de Meknès.](2026-12-31_508-ENA-2026_438433.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 31/12/2026 14:31 | 510/ENA/2026 | [Prestations de jardinage et d’entretien des espaces verts de l’École Nationale d’Agriculture de Meknès.](2026-12-31_510-ENA-2026_438473.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 31/12/2026 15:00 | 32-AUKSS-2026 | [Prestation des travaux d'entretien de l'espace vert du siège de l'Agence Urbaine de Kénitra-Sidi Kacem-Sidi Slimane.](2026-12-31_32-AUKSS-2026_438488.md) | AGENCE URBAINE DE KENITRA-SIDI KACEM | MAROC, KENITRA |
-| 31/12/2026 15:00 | 02/2027 | [Prestation de jardinage et d’entretien des espaces verts au niveau du siège de l’Agence Urbaine d’Oujda](2026-12-31_02-2027_438469.md) | AGENCE URBAINE D'OUJDA | OUJDA-ANGAD |
-| 31/12/2026 15:00 | 0041-2026 | [Prestation de Gardiennage et surveillance des locaux des services de la Direction Régional de l’ONSSA (Région de Dakhla ](2026-12-31_0041-2026_438386.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
-| 31/12/2026 15:00 | 16/2026/ANDA | [Entretien et nettoyage des locaux de la représentation régionale de l’ANDA à Agadir](2026-12-31_16-2026-ANDA_438303.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
 | 31/12/2026 15:30 | 12/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de la Faculté Sciences Humaines et Sociales de Taroudant du 01/](2026-12-31_12-FNC-2026_438517.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 15:30 | 11/FNC/2026 | [Frais d'entretien des espaces verts de la Faculté Sciences Humaines et Sociales de Taroudant Du janvier Au Mars 2027.](2026-12-31_11-FNC-2026_438493.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 16:00 | 13/FNC/2026 | [Prestations de gardiennage et de surveillance des locaux de la Faculté des Sciences Humaines et Sociales de Taroudant du](2026-12-31_13-FNC-2026_438579.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
@@ -45,11 +34,26 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 02/01/2027 12:00 | 35/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2027-01-02_35-2026_438829.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 04/01/2027 10:00 | 23/SMGA/DAAJ/2026 | [ENTRETIEN ET NETTOYAGE DES BATIMENTS ADMINISTRATIFS << CHELLAH » GERES PAR LA DIRECTION DES AFFAIRES ADMINISTRATIVES ET ](2027-01-04_23-SMGA-DAAJ-2026_438792.md) | MINISTERE DE L'EQUIPEMENT ET DE L'EAU | RABAT |
 | 04/01/2027 12:00 | 28/ADS-CRF/2026 | [Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l ADS à la région de Fês er ](2027-01-04_28-ADS-CRF-2026_438828.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES | FES, MEKNES |
+| 06/01/2027 10:00 | 195/FONC/2026/UIT | [Travaux d’entretien des espaces verts intérieurs et extérieurs des Etablissements relevant de l’Université Ibn Tofail de](2027-01-06_195-FONC-2026-UIT_438856.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
+| 06/01/2027 10:00 | 100/FNC/2026 | [Prestations d’hygiène et de nettoyage des locaux administratifs au profit de l’Ecole Supérieure de Technologie de Kenitr](2027-01-06_100-FNC-2026_438846.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
+| 06/01/2027 10:00 | 194/FONC/2026/UIT | [Prestations d’hygiène et de nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail d](2027-01-06_194-FONC-2026-UIT_438843.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
+| 06/01/2027 10:00 | 193/FONC/2026/UIT | ❌ [Prestations d’hygiène et de nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail d](2027-01-06_193-FONC-2026-UIT_438839.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 
-## Clôturés (191)
+## Clôturés (202)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:00 | 32-AUKSS-2026 | [Prestation des travaux d'entretien de l'espace vert du siège de l'Agence Urbaine de Kénitra-Sidi Kacem-Sidi Slimane.](2026-12-31_32-AUKSS-2026_438488.md) | AGENCE URBAINE DE KENITRA-SIDI KACEM | MAROC, KENITRA |
+| 31/12/2026 15:00 | 02/2027 | [Prestation de jardinage et d’entretien des espaces verts au niveau du siège de l’Agence Urbaine d’Oujda](2026-12-31_02-2027_438469.md) | AGENCE URBAINE D'OUJDA | OUJDA-ANGAD |
+| 31/12/2026 15:00 | 0041-2026 | [Prestation de Gardiennage et surveillance des locaux des services de la Direction Régional de l’ONSSA (Région de Dakhla ](2026-12-31_0041-2026_438386.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
+| 31/12/2026 15:00 | 16/2026/ANDA | [Entretien et nettoyage des locaux de la représentation régionale de l’ANDA à Agadir](2026-12-31_16-2026-ANDA_438303.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | AGADIR IDA OU TANANE |
+| 31/12/2026 14:31 | 510/ENA/2026 | [Prestations de jardinage et d’entretien des espaces verts de l’École Nationale d’Agriculture de Meknès.](2026-12-31_510-ENA-2026_438473.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 31/12/2026 14:30 | 09/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-31_09-2026-4C_438472.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
+| 31/12/2026 14:30 | 508/ENA/2026 | [Prestations de jardinage et d’entretien des espaces verts de l’École Nationale d’Agriculture de Meknès.](2026-12-31_508-ENA-2026_438433.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 31/12/2026 14:00 | 61/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_61-2026_438355.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TAOURIRT-GUERCIF | TAOURIRT |
+| 31/12/2026 13:30 | 56/2026/DRPS | [PRESTATION DE NETTOYAGE, D’ENTRETIEN ET D’HYGIÈNE DES LOCAUX ET ÉTABLISSEMENTS RELEVANT DE LA DIRECTION RÉGIONALE DES PR](2026-12-31_56-2026-DRPS_438395.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
+| 31/12/2026 13:00 | 54/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_54-2026_438341.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 31/12/2026 13:00 | 05/CEA-INFRASTRUCTURE/2026 | [Nettoyage pour le complexe Bouskoura](2026-12-31_05-CEA-INFRASTRUCTURE-2026_438339.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 31/12/2026 12:00 | 167/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_167-2026_438312.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD, JERADA, BERKANE, FIGUIG |
 | 31/12/2026 12:00 | 30/ADS-CRTTA/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de l’Agence de Développement Social à Tanger et à A](2026-12-31_30-ADS-CRTTA-2026_438295.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
 | 31/12/2026 12:00 | 29/ADS-CRTTA/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de l’Agence de Développement Social à Tanger et ](2026-12-31_29-ADS-CRTTA-2026_438291.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
@@ -139,14 +143,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 24/12/2026 15:00 | 01-01-FNC-2027 | [La prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Laâyoune. D](2026-12-24_01-01-FNC-2027_435092.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - LAAYOUNE | LAAYOUNE |
 | 24/12/2026 14:50 | 13/2026 | [Hygiène et nettoyage des locaux des hôpitaux relevant du centre hospitalier provincial de Sidi Bennour du 01/01/2027 au ](2026-12-24_13-2026_435069.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 24/12/2026 13:00 | 13/12/FNC/2026 | [Prestation de Nettoyage et entretien de propreté des bâtiments relevant de L'Ecole Supérieure de Technologie - Agadir ( ](2026-12-24_13-12-FNC-2026_434643.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 24/12/2026 13:00 | 12/12/FNC/2026 | [Prestation de jardinage et d'entretien des espaces verts et du terrain de Football de L'Ecole Supérieure de Technologie ](2026-12-24_12-12-FNC-2026_434637.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 24/12/2026 12:00 | 12/BC/ANPME/2026 | [Travaux de jardinage et d’entretien des espaces verts de l’ANPME.](2026-12-24_12-BC-ANPME-2026_433529.md) | AGENCE NATIONALE POUR LA PROMOTION DE LA PETITE ET MOYENNE ENTREPRISE | RABAT |
-| 24/12/2026 12:00 | 04FNC2027 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Supérieure de Technologie de DAKHLA Du 02/01/2027 Au](2026-12-24_04FNC2027_434356.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - DAKHLA | DAKHLA |
-| 24/12/2026 12:00 | 01/2027 | [Nettoyage du bâtiment de l’inspection Régionale de l’Aménagement du Territoire National, de l’Urbanisme et de l’Architec](2026-12-24_01-2027_434257.md) | INSPECTION REGIONALE D'URBANISME,D'ARCHITECTURE ET AMENAGEMENT DU TERRITOIRE DE L'ORIENTAL | OUJDA-ANGAD |
-| 24/12/2026 12:00 | 3.2027 | [nettoyage des locaux de la DPT Guelmim 2027](2026-12-24_3-2027_434801.md) | DELEGUE REGIONAL DE TOURISME AGADIR ID-OU-TANANE | GUELMIM |
-| 23/12/2026 18:00 | BC-37/AREP-DOE/2026 | [Prestations de sécurité, de surveillance et de gardiennage du siège de l’Agence Régionale d’Exécution des Projets de la ](2026-12-23_BC-37-AREP-DOE-2026_434565.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
-| 23/12/2026 18:00 | BC-36/AREP-DOE/2026 | [Prestations de nettoyage et d’entretien du siège de l’Agence Régionale d’Exécution des Projets de la Région de Dakhla-Ou](2026-12-23_BC-36-AREP-DOE-2026_434562.md) | AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION DE DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
-| 23/12/2026 16:30 | 06/2026/4C | [Réalisation des prestations de nettoyage et travaux d’entretien des espaces verts des locaux du Centre 4C Maroc.](2026-12-23_06-2026-4C_432280.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
-| 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
-| 23/12/2026 16:00 | 19/2026 | [Prestation relative au nettoyage du siège des bâtiments administratifs de la commune d’EL HAJEB du 01/01/2027 au 30/06/2](2026-12-23_19-2026_434444.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
-| 23/12/2026 14:45 | 03/DRTO/2026 | [Gardiennage et surveillance du siège de la Délégation Régionale du Tourisme de l’Oriental du 01/02/2027 au 26/12/2027](2026-12-23_03-DRTO-2026_434360.md) | DELEGATION REGIONALE DU TOURISME OUJDA-ANGAD | OUJDA-ANGAD |

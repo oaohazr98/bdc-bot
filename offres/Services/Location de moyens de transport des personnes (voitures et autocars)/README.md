@@ -2,19 +2,19 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:00 | 105/12/FNC/2026 | [Location de matériel de transport au profit des étudiant de la faculté des sciences Agadir (Master STE département CHIMI](2026-12-31_105-12-FNC-2026_438414.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 20:00 | 17/12/FNC/2026 | [Location de voiture pour la Faculté de Médecine et de Pharmacie Laayoune.](2026-12-31_17-12-FNC-2026_438714.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | TANGER-ASSILAH, MDIQ-FNIDEQ, TETOUAN, FAHS-ANJRA, LARACHE, AL HOCEIMA, CHEFCHAOUEN, OUEZZANE, OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, SALE, SKHIRATE-TEMARA, KENITRA, KHEMISSET, SIDI KACEM, SIDI SLIMANE, BENI MELLAL, AZILAL, FQUIH BEN SALAH, KHENIFRA, KHOURIBGA, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR, MARRAKECH, CHICHAOUA, AL HAOUZ, EL KELAA DES SRAGHNA, ESSAOUIRA, REHAMNA, SAFI, YOUSSOUFIA, ERRACHIDIA, OUARZAZATE, MIDELT, TINGHIR, ZAGORA, AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA, GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 04/01/2027 12:00 | 25/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2027-01-04_25-2026_438609.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 04/01/2027 13:00 | 04/GCT-CS/2026 | [LOCATION DE VEHICULES AUTOMOBILES POUR UNE PERIODE DE 180 JOURS.](2027-01-04_04-GCT-CS-2026_438779.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
 
-## Clôturés (40)
+## Clôturés (41)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:00 | 105/12/FNC/2026 | [Location de matériel de transport au profit des étudiant de la faculté des sciences Agadir (Master STE département CHIMI](2026-12-31_105-12-FNC-2026_438414.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 21:30 | 05/PG/2026 | [Location de moyens de transport pour les étudiants et les participants aux diverses sorties de l'Ecole Normale Supérieur](2026-12-30_05-PG-2026_438157.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 30/12/2026 17:30 | 19/2026 | [Location d’une voiture y compris la réalisation des prestations connexes](2026-12-30_19-2026_438072.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
 | 29/12/2026 12:00 | 34/ENCGM/2026 | [Location d'un véhicule de type autocar, climatisé, en bon état, avec chauffeur professionnel, pour une durée d'une journ](2026-12-29_34-ENCGM-2026_437457.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MOHAMMADIA, MARRAKECH |

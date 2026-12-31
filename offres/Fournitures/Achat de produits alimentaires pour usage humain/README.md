@@ -2,23 +2,23 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:00 | 55/2026 | [ACHAT DE LA MATIERE D’OEUVRE “EPICERIE” AU PROFIT DE L’ISTA NADOR](2026-12-31_55-2026_438406.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
-| 31/12/2026 14:42 | 125/2026/81000 | [Achats produits alimentaire](2026-12-31_125-2026-81000_438492.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
-| 31/12/2026 15:00 | 58/2026 | [Achat de produits alimentaires à usage humain pour les personnes démunies de la commune Mechouar Fès - Jdid .](2026-12-31_58-2026_438368.md) | Commune urbaine de MECHOUAR FES JDID | FES |
-| 31/12/2026 15:07 | 19/12/FNC/2026 | [Achat des produits alimentaires au profit de l’ENSIASD Taroudant](2026-12-31_19-12-FNC-2026_438504.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 31/12/2026 15:40 | 58/2026 | [Achat de bouteille d’eau minérale (33cl)](2026-12-31_58-2026_438555.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 31/12/2026 17:15 | 20/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES](2026-12-31_20-12-FNC-2026_438652.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 22:30 | 28/DR-LAAYOUNE/2026 | [Achat de denrées alimentaires destinées aux personnes en difficulté relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_28-DR-LAAYOUNE-2026_438747.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 04/01/2027 10:00 | 58/2026/DRPS | [Achat de produits alimentaires (épicerie, conserves, pain, viandes, volailles, poissons frais, fruits et légumes) pour l](2027-01-04_58-2026-DRPS_438836.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 
-## Clôturés (135)
+## Clôturés (139)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:07 | 19/12/FNC/2026 | [Achat des produits alimentaires au profit de l’ENSIASD Taroudant](2026-12-31_19-12-FNC-2026_438504.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
+| 31/12/2026 15:00 | 58/2026 | [Achat de produits alimentaires à usage humain pour les personnes démunies de la commune Mechouar Fès - Jdid .](2026-12-31_58-2026_438368.md) | Commune urbaine de MECHOUAR FES JDID | FES |
+| 31/12/2026 14:42 | 125/2026/81000 | [Achats produits alimentaire](2026-12-31_125-2026-81000_438492.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 31/12/2026 14:00 | 55/2026 | [ACHAT DE LA MATIERE D’OEUVRE “EPICERIE” AU PROFIT DE L’ISTA NADOR](2026-12-31_55-2026_438406.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 31/12/2026 10:00 | 30/2026 | [Déjeuners pour l'organisation de : امتحانات الطور الثاني 2026](2026-12-31_30-2026_437994.md) | Dar El Hadith El Hassania | RABAT |
 | 30/12/2026 18:00 | 65/2026/81700 | [Achat des des produits alimentaires pour la polyclinique CNSS SETTAT.](2026-12-30_65-2026-81700_438029.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 30/12/2026 17:00 | 84/12/FNC/2026 | [Achat de produits alimentaires pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_84-12-FNC-2026_437948.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -115,7 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:00 | OFP/DRFM/CFSOCIAL/N03/2026 | [Achat de produits alimentaires pour usage humain ; matière d’œuvre destinés à la formation au profit du Complexe de Form](2026-12-14_OFP-DRFM-CFSOCIAL-N03-2026_428098.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 14/12/2026 12:00 | 45/CRIMS/2026 | [Achat de produits alimentaires pour usage humains pour le Centre Régional d'Investissement Marrakech - Safi](2026-12-14_45-CRIMS-2026_426546.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH |
 | 14/12/2026 12:00 | 30/DTR/2026 | [l’achat de produits alimentaires destinés aux réceptions organisées par la DTR](2026-12-14_30-DTR-2026_427099.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |
-| 14/12/2026 12:00 | CMC-FM46/2026 | [Achat d’épicerie destinés à la formation pour la CMC Fès-Meknès](2026-12-14_CMC-FM46-2026_426673.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 14/12/2026 12:00 | 29/2026 | [Achat d'articles de réception pour la FSJES Salé](2026-12-14_29-2026_385993.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES DE SALE | SALE |
-| 14/12/2026 12:00 | 122/2026/ISTAHTT | [Achat de denrées alimentaires pour le compte de l’Institut Spécialisée de Technologie Appliquée Hôtelière et Touristique](2026-12-14_122-2026-ISTAHTT_428632.md) | INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUÉE ET HÔTELIÈRE ET TOURISTIQUE DE TOUARGA - RABAT | RABAT |
-| 14/12/2026 12:00 | 07MOPLLOUDAYA/BF/2026 | [Achat de la matière d’œuvre (VIANDE, VOLAILLE ET POISSON) pour la formation des filières aide cuisinier au sein du Centr](2026-12-14_07MOPLLOUDAYA-BF-2026_427899.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZLI | MARRAKECH |

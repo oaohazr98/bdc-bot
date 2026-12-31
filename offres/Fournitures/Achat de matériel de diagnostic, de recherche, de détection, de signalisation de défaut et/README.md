@@ -2,19 +2,19 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:35 | 16/12/INV/2026 | [Achat de matériel scientifique](2026-12-31_16-12-INV-2026_438484.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 22:00 | 84/FSTBM/2026 | [Fourniture et installation de maquette expérimentale photovoltaïque pour laboratoire DATA4EARTH de la Faculté des Scienc](2026-12-31_84-FSTBM-2026_438707.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 22:15 | 210/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-31_210-ESTS-2026_438739.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:20 | 88/FSTBM/2026 | [Achat de matériel scientifique pour laboratoires de recherches de la Faculté des Sciences et Techniques Béni Mellal](2026-12-31_88-FSTBM-2026_438744.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 
-## Clôturés (133)
+## Clôturés (134)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:35 | 16/12/INV/2026 | [Achat de matériel scientifique](2026-12-31_16-12-INV-2026_438484.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 30/12/2026 22:30 | 204FCT-FSAC/2026 | [Achat de matériel scientifique pour Laboratoire de Génie Électrique, Industriel, Traitement de l'Information, Informatiq](2026-12-30_204FCT-FSAC-2026_438178.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 20:20 | 20/12/FNC/2026 | [Achat de matériel de TP , Dépatement chimie](2026-12-30_20-12-FNC-2026_438143.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 30/12/2026 17:20 | 12/12/FNC/2026 | [Achat de matériel scientifique pour les travaux pratiques de la filière SVT](2026-12-30_12-12-FNC-2026_438075.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
@@ -114,4 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 18/12/2026 10:00 | 29/12/FNC/2026 | [Acquisition de Matériel Scientifique pour le Département de Géologie de la Faculté des Sciences D’El Jadida. HORS TAXE -](2026-12-18_29-12-FNC-2026_430593.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 18/12/2026 09:00 | 476/ENA/2026 | [Achat de matériel de mesure pour l'ENA de Meknès - Projet Maewa](2026-12-18_476-ENA-2026_431227.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 17/12/2026 16:40 | 150/ESTS/2026 | [ACHAT DE MATERIEL DE MESURE](2026-12-17_150-ESTS-2026_431473.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 17/12/2026 16:30 | 115/2026 | [Acquisition de matériel scientifique](2026-12-17_115-2026_431431.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |

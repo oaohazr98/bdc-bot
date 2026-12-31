@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:00 | 176/2026/FSJES/UMI | [ACHAT DES TELEPHONES PORTABLES](2026-12-31_176-2026-FSJES-UMI_438352.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
-| 31/12/2026 13:00 | BCHPAS/46/2026 | [Achat de matériel technique (connecteurs pour téléviseurs)](2026-12-31_BCHPAS-46-2026_438337.md) | HOPITAL ARRAZI - SALE | SALE |
-| 31/12/2026 13:00 | 109/2026 | [achat de télévision pour la prison locale nador](2026-12-31_109-2026_438328.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
-| 31/12/2026 13:00 | 97/ENSATE/2026 | [Achat de Matériel d'enseignement - Formation Continue DCA GLDW](2026-12-31_97-ENSATE-2026_438279.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 31/12/2026 13:40 | 84/2026 | [Acquisition d'écran Interactif ViewBoard 86" 4K VIEWSONIC IFP8632 pour l'ENSA Khouribga](2026-12-31_84-2026_438281.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
-| 31/12/2026 14:30 | 151/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-31_151-2026-ENSAO_438477.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 31/12/2026 14:35 | FSBM_BC_143/26 | [Achat d'une Station haute performance pour production audiovisuelle dans le cadre de la digitalisation](2026-12-31_FSBM_BC_143-26_438485.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 31/12/2026 14:35 | FSBM_BC_142/26 | [Achat de casque de réalité virtuelle dans le cadre des primes d'excellence](2026-12-31_FSBM_BC_142-26_438482.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 31/12/2026 15:25 | 60/2026/BC/AMSSNuR | [Acquisition, installation, intégration, configuration et mise en service de solutions audio, visioconférence et affichag](2026-12-31_60-2026-BC-AMSSNuR_438537.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 31/12/2026 15:30 | BCDGST182026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-31_BCDGST182026_438523.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 31/12/2026 16:00 | 132/FSTE-2026 | [Achat de matériel et équipement audiovisuel pour les amphithéatres de la FST](2026-12-31_132-FSTE-2026_438437.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 17:35 | 21/12/FNC/2026 | [Achat de matériel de sonorisation portable](2026-12-31_21-12-FNC-2026_438671.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
@@ -23,10 +14,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:00 | 15/FNC/2026 | [Achat de matériel audiovisuel](2026-12-31_15-FNC-2026_438717.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 20:15 | 26/FNC/2026 | [Achat de matériel audio visuel](2026-12-31_26-FNC-2026_438720.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (263)
+## Clôturés (272)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:25 | 60/2026/BC/AMSSNuR | [Acquisition, installation, intégration, configuration et mise en service de solutions audio, visioconférence et affichag](2026-12-31_60-2026-BC-AMSSNuR_438537.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
+| 31/12/2026 14:35 | FSBM_BC_143/26 | [Achat d'une Station haute performance pour production audiovisuelle dans le cadre de la digitalisation](2026-12-31_FSBM_BC_143-26_438485.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 14:35 | FSBM_BC_142/26 | [Achat de casque de réalité virtuelle dans le cadre des primes d'excellence](2026-12-31_FSBM_BC_142-26_438482.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 14:30 | 151/2026/ENSAO | [Achat de matériel audio-visuel](2026-12-31_151-2026-ENSAO_438477.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
+| 31/12/2026 13:40 | 84/2026 | [Acquisition d'écran Interactif ViewBoard 86" 4K VIEWSONIC IFP8632 pour l'ENSA Khouribga](2026-12-31_84-2026_438281.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
+| 31/12/2026 13:00 | 176/2026/FSJES/UMI | [ACHAT DES TELEPHONES PORTABLES](2026-12-31_176-2026-FSJES-UMI_438352.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
+| 31/12/2026 13:00 | BCHPAS/46/2026 | [Achat de matériel technique (connecteurs pour téléviseurs)](2026-12-31_BCHPAS-46-2026_438337.md) | HOPITAL ARRAZI - SALE | SALE |
+| 31/12/2026 13:00 | 109/2026 | [achat de télévision pour la prison locale nador](2026-12-31_109-2026_438328.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
+| 31/12/2026 13:00 | 97/ENSATE/2026 | [Achat de Matériel d'enseignement - Formation Continue DCA GLDW](2026-12-31_97-ENSATE-2026_438279.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 31/12/2026 12:15 | 59/12/FNC/2026 | [Acquisition d’un Haut-parleur pour le département de Géologie de la Faculté des Sciences D’El Jadida.](2026-12-31_59-12-FNC-2026_438233.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 12:00 | 65/ENCG-UMI/2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-31_65-ENCG-UMI-2026_438251.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
 | 31/12/2026 12:00 | 121/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-31_121-2026_438245.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
@@ -118,12 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:00 | 78/CUT/2026 | [Achat de fourniture audio-visuel pour la Cité Universitaire de Tétouan.](2026-12-23_78-CUT-2026_434384.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
 | 23/12/2026 15:00 | 159/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL FICHE TECHNIQUE A ENVOYER AVANT ATTRIBUTION DU BON DE COMMANDE](2026-12-23_159-ESTS-2026_434380.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 23/12/2026 15:00 | 09/12/FNC/2026 | [Achat de matériel d'enseignement pour Amphis de l'Ecole.](2026-12-23_09-12-FNC-2026_434276.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
-| 23/12/2026 14:00 | 03/2026/C.TT | [Achat des matériels de sonorisation, pour La Commune de Tan-Tan, Province de Tan-Tan.](2026-12-23_03-2026-C-TT_434105.md) | Commune urbaine de TAN-TAN | TAN-TAN |
-| 23/12/2026 12:00 | 111/FSTE-2026 | [Achat de matériel audio-visuel dans le cadre du Master TA SIDI](2026-12-23_111-FSTE-2026_433896.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 23/12/2026 10:00 | 27/BI/2026/MRK | [Achat sur bons de commande de matériels audiovisuels du CRRA de Marrakech.](2026-12-23_27-BI-2026-MRK_433442.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 15:00 | 74/FMPM/2026 | [Achat d'accessoire et matériel artistiques et culturels nationaux au profit de la Faculté de médecine et de pharmacie.](2026-12-22_74-FMPM-2026_433092.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 22/12/2026 15:00 | 20/2026 | [Achat de matériel audiovisuel- Téléviseur Smart TV - 98 pouces](2026-12-22_20-2026_433901.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
-| 22/12/2026 12:30 | 13/2026 | [Achat de matériel didactique, pédagogique et audio-visuel pour le compte de la Direction Régionale de l’ONSSA de Souss M](2026-12-22_13-2026_433641.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE SOUSS - MASSA | MAROC, AGADIR IDA OU TANANE |
-| 22/12/2026 12:00 | 24/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-22_24-ENCGM-2026_433399.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
-| 22/12/2026 12:00 | 28-INV-2026 | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-22_28-INV-2026_433813.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
-| 22/12/2026 09:00 | 66/2026 | [Achat de microphones cravate sans fil rechargeables destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_66-2026_433242.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |

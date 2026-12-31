@@ -2,14 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (8)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:00 | 35/RABAT/2026 | [Entretien et réparation de matériel de confection au profit de la direction Régionale de l'Entraide Nationale de la régi](2026-12-31_35-RABAT-2026_438402.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | KENITRA |
-| 31/12/2026 14:30 | FSBM_BC_136/26_BIS | [Entretien et réparation de matériel scientifique et de laboratoire (LCPMA)](2026-12-31_FSBM_BC_136-26_BIS_438198.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 31/12/2026 15:00 | 71/2026 | [Entretien général du poste de transformation électrique et remplacement du câble électrique armé et de la boîte de coupu](2026-12-31_71-2026_438481.md) | CITE UNIVERSITAIRE TAZA | TAZA |
-| 31/12/2026 15:00 | 137/2026 | [Entretien et Maintenance des caméras de surveillance pour la polyclinique CNSS Tanger](2026-12-31_137-2026_438459.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 31/12/2026 15:30 | 36/2026 | [entretien et réparation des matériels techniques pour District Sanitaire Sidi Bernoussi.](2026-12-31_36-2026_438428.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 31/12/2026 16:00 | 07/2026/SMG | [Entretien et réparation des photocopieurs et scanners de l’Office Régional de Mise en Valeur Agricole du Loukkos.](2026-12-31_07-2026-SMG_438036.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS | LARACHE |
 | 31/12/2026 16:00 | 90/2026 | [Entretien et réparation du matériel et mobilier de bureau](2026-12-31_90-2026_438440.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
@@ -19,10 +15,14 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 
-## Clôturés (322)
+## Clôturés (326)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:00 | 71/2026 | [Entretien général du poste de transformation électrique et remplacement du câble électrique armé et de la boîte de coupu](2026-12-31_71-2026_438481.md) | CITE UNIVERSITAIRE TAZA | TAZA |
+| 31/12/2026 15:00 | 137/2026 | [Entretien et Maintenance des caméras de surveillance pour la polyclinique CNSS Tanger](2026-12-31_137-2026_438459.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 31/12/2026 14:30 | FSBM_BC_136/26_BIS | [Entretien et réparation de matériel scientifique et de laboratoire (LCPMA)](2026-12-31_FSBM_BC_136-26_BIS_438198.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 14:00 | 35/RABAT/2026 | [Entretien et réparation de matériel de confection au profit de la direction Régionale de l'Entraide Nationale de la régi](2026-12-31_35-RABAT-2026_438402.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | KENITRA |
 | 31/12/2026 12:30 | 17/2026/HKH-GST-RSK | [Réparation et remise en état d'un TOCOCARDIOGRAPHE](2026-12-31_17-2026-HKH-GST-RSK_438340.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 12:20 | 0040-2026 | [Entretien et réparation du matériel technique, au profit de la direction régionale de l’Office National de Sécurité Sani](2026-12-31_0040-2026_438293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
 | 31/12/2026 12:00 | 05/2026/GST-CS/DSM | [ENTRETIEN, REPARATION ET MISE EN MARCHE D’UN AUTOCLAVE HORIZONTAL DU CHP DE MEDIOUNA RELEVANT DU DISTRICT SANITAIRE MEDI](2026-12-31_05-2026-GST-CS-DSM_437869.md) | DISTRICT SANITAIRE MEDIOUNA | MEDIOUNA |
@@ -119,7 +119,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 12:00 | 33/EXP/Z/2026 | ❌ [Entretien et réparation du matériel du bureau pour le compte de la Direction Provinciale de l’AREF-F.M à TAZA](2026-12-26_33-EXP-Z-2026_436141.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
 | 26/12/2026 12:00 | 15/2026 | [Réparation du video-colonoscope Marque FUJINON Modèle EC-530FL N° Série 1C654K048 au niveau de l’Hôpital Provincial Dist](2026-12-26_15-2026_435944.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 26/12/2026 10:00 | 118/FSSM/2026 | [Prestation d’entretien et de réparation des extracteurs d’air et des hottes de paillasse au profit de la Faculté des Sci](2026-12-26_118-FSSM-2026_435653.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
-| 25/12/2026 18:00 | CFAZ24/2026 | [Entretien et réparation des blocs sanitaires au niveau de l'ISTHT EL HAOUZIA CF AZEMMOUR SIDI BENNOUR](2026-12-25_CFAZ24-2026_435602.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AZEMMOUR SIDI BENNOUR | EL JADIDA |
-| 25/12/2026 17:30 | 61/2026/DR4/ONSSA | [Maintenance des installations techniques et téléphoniques](2026-12-25_61-2026-DR4-ONSSA_435371.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 25/12/2026 17:15 | 64/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-25_64-2026-DR4-ONSSA_435915.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
-| 25/12/2026 17:00 | 13/2026 | [Entretien du poste de transformation HTA/BT de l’Agence Urbaine d’Errachidia-Midelt, traitement de la fuite d’huile du t](2026-12-25_13-2026_435885.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |

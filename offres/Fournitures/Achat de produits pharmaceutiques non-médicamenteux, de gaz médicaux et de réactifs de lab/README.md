@@ -2,18 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 04/01/2027 10:00 | 48-2026 | [achats des produits chimiques pour CS SALAMA 3 relevant du District Sanitaire Moulay Rachid](2027-01-04_48-2026_438766.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
+| 04/01/2027 10:30 | 49-2026 | [Achat de réactifs pour laboratoire de biologie médicale de l’hôpital Sidi Othmane relevant du District Sanitaire Moulay ](2027-01-04_49-2026_438844.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
+| 05/01/2027 10:00 | 23/2026 | [Achat d'oxygène médical en bouteille (y compris consigne) pour les établissements sanitaires du District Sanitaire Sidi ](2027-01-05_23-2026_438812.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 05/01/2027 12:00 | 03/2026 | [Achat de produit pharmaceutiques, de pansement et d'accessoires de médecine et de pharmacie, pour le Centre hospitalier ](2027-01-05_03-2026_438854.md) | DISTRICT SANITAIRE TAOUNATE | TAOUNATE |
+
+## Clôturés (112)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 13:00 | BC29/2026 | [ACHAT DE CONSOMMABLES PHARMACEUTIQUES POUR LE DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC29-2026_438392.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
-| 04/01/2027 10:00 | 48-2026 | [achats des produits chimiques pour CS SALAMA 3 relevant du District Sanitaire Moulay Rachid](2027-01-04_48-2026_438766.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
-| 05/01/2027 10:00 | 23/2026 | [Achat d'oxygène médical en bouteille (y compris consigne) pour les établissements sanitaires du District Sanitaire Sidi ](2027-01-05_23-2026_438812.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-
-## Clôturés (111)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 23:20 | 183/ESTS/2026 | [ACHAT DE PRODUITS PHARMACEUTIQUES NON MEDICAMENTEUX](2026-12-30_183-ESTS-2026_437537.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 14:30 | 490/ENA/2026 | [Achat de Réactifs de Laboratoire pour l'ENA de Meknès (Projet ASTER)](2026-12-30_490-ENA-2026_434854.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 30/12/2026 14:00 | 42/DTZ/INV/2026 | [Achat de matériel médical destiné à la garantie du droit de scolarisation des enfants à besoins spécifiques](2026-12-30_42-DTZ-INV-2026_437739.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA | TAZA |
@@ -113,4 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 12:00 | 160/2026/FSJES/UMI | [ACHAT DE PRODUITS PHARMACEUTIQUES](2026-12-12_160-2026-FSJES-UMI_425691.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 11/12/2026 19:00 | 95/2026 | [ACQUISITION D'ÉQUIPEMENTS DE PROTECTION INDIVIDUELLE AU PROFIT DE LA DÉLÉGATION DU MINISTÈRE DE LA SANTÉ ET DE LA PROTEC](2026-12-11_95-2026_424974.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
 | 11/12/2026 16:00 | 235/2026/CHPG | [achat des dispositifs médicaux (ophtalmologie) pour CHP Guercif.](2026-12-11_235-2026-CHPG_426323.md) | Centre Hospitalier Provincial de Guercif | GUERCIF |
-| 11/12/2026 15:55 | 23/2026 | [Achat de produits pharmaceutiques pour les bureaux d'hygiène et les centres hospitaliers et dispensaires.](2026-12-11_23-2026_426230.md) | PREFECTURE de SALE | SALE |

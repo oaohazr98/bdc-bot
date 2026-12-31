@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:00 | BCDSR/32/2026 | [Achat d'équipement médico technique](2026-12-31_BCDSR-32-2026_438391.md) | DISTRICT SANITAIRE RABAT | RABAT |
-| 31/12/2026 13:00 | BC28/2026 | [ACHAT D’APPAREILS DE DESINFECTION PAR VOIE AERIENNE DVA POUR DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC28-2026_438378.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
-| 31/12/2026 14:00 | 124/2026/81000 | [acquisition et installation de centrale de vide](2026-12-31_124-2026-81000_438448.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 31/12/2026 22:00 | 105/2026/DMSPSD | [Achat de mobilier hospitalier destinés à la Délégation du Ministère de la Santé et de la Protection Sociale de la Provin](2026-12-31_105-2026-DMSPSD_438738.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
-## Clôturés (125)
+## Clôturés (128)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:00 | 124/2026/81000 | [acquisition et installation de centrale de vide](2026-12-31_124-2026-81000_438448.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 31/12/2026 13:00 | BCDSR/32/2026 | [Achat d'équipement médico technique](2026-12-31_BCDSR-32-2026_438391.md) | DISTRICT SANITAIRE RABAT | RABAT |
+| 31/12/2026 13:00 | BC28/2026 | [ACHAT D’APPAREILS DE DESINFECTION PAR VOIE AERIENNE DVA POUR DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC28-2026_438378.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 30/12/2026 23:50 | 86/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_86-2026_438176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 30/12/2026 23:50 | 85/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-30_85-2026_438174.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
@@ -114,6 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 12:00 | BCN52-2026 | [L'achat d'un microscope pour le diagnostic des échantillons biologiques dans la prison locale de Khenifra](2026-12-13_BCN52-2026_427060.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |
 | 13/12/2026 12:00 | 97/2026/GST | [ACHAT ET INSTALLATION D’EQUIPEMENT MEDICO-HOSPITALIER DE DISTRICT SANITAIRE DE OUAZZANE.](2026-12-13_97-2026-GST_427348.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
 | 12/12/2026 17:00 | 50/2026 | [ACHAT DES ACCESSOIRES DE L’EEG DE LA MARQUE NEUROSOFT ET DE MODELE NEURON-SPECTUM-4/EPM/S](2026-12-12_50-2026_427661.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |
-| 12/12/2026 16:30 | 103/2026 | [d’assurer l’achat des matériels médico techniques pour les ESSP relevant de la Délégation du Ministère de la Santé et de](2026-12-12_103-2026_427617.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BERKANE | BERKANE |
-| 12/12/2026 16:30 | 30/2026/CHPESS | [l’Achat de Matériel medico technique pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdella](2026-12-12_30-2026-CHPESS_426741.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
-| 12/12/2026 16:00 | 89/DPSPSG/2026 | [ACHAT DE FOURNITURE MEDICO - TECHNIQUES DE THERAPIE ET REEDUCATION FONCTIONNELLE POUR LE CENTRE INTEGRE REGIONAL D’APPAR](2026-12-12_89-DPSPSG-2026_424284.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |

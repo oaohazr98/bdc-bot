@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:00 | 38/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE.](2026-12-31_38-2026_438424.md) | Commune urbaine de BOUFKRANE | MEKNES |
-| 31/12/2026 15:00 | 90/2026 | [Achat des matériaux de construction pour le compte de la maison centrale moul bergui](2026-12-31_90-2026_435745.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
 | 31/12/2026 23:50 | 11/2026 | [achat de ciment](2026-12-31_11-2026_438743.md) | Commune rurale de BOUCHABEL | TAOUNATE |
 
-## Clôturés (192)
+## Clôturés (194)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:00 | 90/2026 | [Achat des matériaux de construction pour le compte de la maison centrale moul bergui](2026-12-31_90-2026_435745.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
+| 31/12/2026 14:00 | 38/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE.](2026-12-31_38-2026_438424.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
 | 30/12/2026 22:00 | 79/2026 | [Achat de matériel de construction( les échantillons et La présentation d'une caution de trois mille dirhams (3000,00 dhs](2026-12-30_79-2026_438165.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 15:00 | C106-2026 | [FOURNITURE ET INSTALLATION D’UNE PORTE COUPE-FEU](2026-12-29_C106-2026_434754.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
@@ -112,5 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 14:00 | 14/2026 | [Achat de matériaux de construction pour les cimetières à la commune de Bni Mathar](2026-12-16_14-2026_429828.md) | Commune rurale de BNI MATHAR | JERADA |
 | 16/12/2026 14:00 | 50/2026/KH | [Fourniture de matériaux de construction pour l’entretien du réseau routier de la DPETL de Khémisset.](2026-12-16_50-2026-KH_430293.md) | DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET | MAROC, KHEMISSET |
 | 16/12/2026 13:00 | 18/2026 | [ACHAT DE PEINTURE](2026-12-16_18-2026_430162.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
-| 16/12/2026 13:00 | 52/2026 | [Achat de produits de ferronneries.](2026-12-16_52-2026_430102.md) | Collectivité Territoriale de TATOFT | LARACHE |
-| 16/12/2026 12:40 | 37/2026 | [ACHAT DE PEINTURE.](2026-12-16_37-2026_430147.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |

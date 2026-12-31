@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:00 | 102/ENSATE/2026 | ❌ [Achat de de petit outillage et autre matériel pour les travaux pratiques - Projet Recherche](2026-12-31_102-ENSATE-2026_438438.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 31/12/2026 14:00 | 76/ESTC/2026 | [Achat d'outillage pour le Département Génie mécanique de l'ESTC](2026-12-31_76-ESTC-2026_438396.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
-| 31/12/2026 14:45 | 103/ENSATE/2026 | [Achat de petit outillage et autre matériel pour les travaux pratiques - Enseignement](2026-12-31_103-ENSATE-2026_438491.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 31/12/2026 15:00 | 16/12/FNC/2026 | [Achat des fournitures consommables pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune](2026-12-31_16-12-FNC-2026_438449.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
-| 31/12/2026 15:15 | 81/2026/FSTBM | [Achat de composants électroniques et mécaniques pour les travaux pratiques du département de génie mécanique de la Facul](2026-12-31_81-2026-FSTBM_438404.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 15:35 | 106/ENSATE/2026 | [Achat de de petit outillage et autre matériel pour les travaux pratiques - Projet Recherche](2026-12-31_106-ENSATE-2026_438553.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 31/12/2026 17:40 | 256/2026 | [Achat d'outillage et petit matériel au profit de l'ENSA Safi](2026-12-31_256-2026_438669.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 18:00 | 51/FMD/2026 | [Achat de petit outillage au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-31_51-FMD-2026_438658.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
@@ -19,10 +14,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 21:15 | 99/2026/LOARC | [ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2026-12-31_99-2026-LOARC_438729.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 31/12/2026 22:15 | 28/FNC/2026 | [Achat de petit outillage](2026-12-31_28-FNC-2026_438741.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (211)
+## Clôturés (216)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:15 | 81/2026/FSTBM | [Achat de composants électroniques et mécaniques pour les travaux pratiques du département de génie mécanique de la Facul](2026-12-31_81-2026-FSTBM_438404.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 31/12/2026 15:00 | 16/12/FNC/2026 | [Achat des fournitures consommables pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune](2026-12-31_16-12-FNC-2026_438449.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |
+| 31/12/2026 14:45 | 103/ENSATE/2026 | [Achat de petit outillage et autre matériel pour les travaux pratiques - Enseignement](2026-12-31_103-ENSATE-2026_438491.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 31/12/2026 14:00 | 102/ENSATE/2026 | ❌ [Achat de de petit outillage et autre matériel pour les travaux pratiques - Projet Recherche](2026-12-31_102-ENSATE-2026_438438.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
+| 31/12/2026 14:00 | 76/ESTC/2026 | [Achat d'outillage pour le Département Génie mécanique de l'ESTC](2026-12-31_76-ESTC-2026_438396.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 12:30 | 131/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-31_131-FSTE-2026_438361.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 31/12/2026 12:30 | 130/FSTE-2026 | [Achat de Petit outillage au profit du Département de Biologie de la Faculté des Sciences et Techniques d’Errachidia](2026-12-31_130-FSTE-2026_438272.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 31/12/2026 12:30 | 60/12/FNC/2026 | [Acquisition d’un détendeur pour le département de Chimie de la Faculté des Sciences D’El Jadida.](2026-12-31_60-12-FNC-2026_438253.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
@@ -118,8 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 74/ESTKS/2026 | [Achat de petit outillage pour la réalisation des travaux pratiques au profit de l’Ecole Supérieure de Technologie-El Kel](2026-12-25_74-ESTKS-2026_435400.md) | ECOLE SUPERIEURE DE TECHNOLOGIE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
 | 25/12/2026 12:00 | 364FSTM/2026 | [Achat de petit matériel et outillage](2026-12-25_364FSTM-2026_434675.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 12:00 | 51/FSTBM/2026 | [Achat de petit outillage pour laboratoires de recherche de la Faculté des Sciences et Techniques Béni Mellal](2026-12-25_51-FSTBM-2026_409825.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 25/12/2026 09:00 | 358FSTM/2026 | [Achat de petits outillages](2026-12-25_358FSTM-2026_432995.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 25/12/2026 09:00 | 355FSTM/2026 | [Achat de petits outillages](2026-12-25_355FSTM-2026_432604.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 24/12/2026 21:00 | 21/FNC/2026/FSAO | [ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE](2026-12-24_21-FNC-2026-FSAO_434490.md) | FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE | OUARZAZATE |
-| 24/12/2026 16:30 | 220/2026 | [Achat de petit matériel et outillage au profit de l’ENSA de Safi (INF)](2026-12-24_220-2026_435158.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 24/12/2026 15:30 | 77/ONSSA/DRFM/2026 | [Achat des fournitures techniques vétérinaires au profit de la direction régionale de l'ONSSA Fès-Meknès](2026-12-24_77-ONSSA-DRFM-2026_435072.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |

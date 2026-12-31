@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:00 | 126/FSR/2026 | [Distribution des prix pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_126-FSR-2026_438343.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 14:45 | 127/FSR/2026 | [Distribution des Trophées pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_127-FSR-2026_438478.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 14:45 | 501/ENA/2026 | [Achat de Drapeaux nationaux et portraits officiels pour l'ENA de Meknès](2026-12-31_501-ENA-2026_435705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 21:30 | 101/2026/LOARC | [ACHAT DE PORTRAITS DE SA MAJESTÉ LE ROI MOHAMED VI, DE DRAPEAUX ET DE PLAQUES DE SIGNALISATION EN PVC](2026-12-31_101-2026-LOARC_438732.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 04/01/2027 12:00 | 22/2026 | [Prestation d’achat de cadeaux pour la clôture de la compagne de sensibilisation du programme TAHFIZ-NISWA.](2027-01-04_22-2026_438777.md) | REGION de ORIENTAL | OUJDA-ANGAD |
 
-## Clôturés (142)
+## Clôturés (145)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:45 | 127/FSR/2026 | [Distribution des Trophées pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_127-FSR-2026_438478.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 14:45 | 501/ENA/2026 | [Achat de Drapeaux nationaux et portraits officiels pour l'ENA de Meknès](2026-12-31_501-ENA-2026_435705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 31/12/2026 13:00 | 126/FSR/2026 | [Distribution des prix pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_126-FSR-2026_438343.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 12:00 | 18/12/FNC/2026 | [Achat de Portrait de SA MAJESTE et des Drapeaux au profit de l’ENSIASD Taroudant](2026-12-31_18-12-FNC-2026_438322.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 30/12/2026 17:00 | 83/12/FNC/2026 | [ACHAT DU Portrait ET DRAPEAU pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-30_83-12-FNC-2026_437932.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 16:29 | 95/2026 | [ACHAT DE DRAPEAUX](2026-12-30_95-2026_438018.md) | CHAMBRE DE L'ARTISANAT DE LA REGION FES MEKNES | MAROC, FES |
@@ -114,6 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 22:00 | 47/CRO-DOE/2026 | [Achat des prix destinés aux gagnants du concours « جائزة الإبداع في الثوابت الدينية والسيرة النبوية »au profit du consei](2026-12-14_47-CRO-DOE-2026_429571.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 17:45 | 88/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-14_88-2026_429497.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 14/12/2026 16:00 | 24/2026 | [Achat de prix et récompenses](2026-12-14_24-2026_429427.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
-| 14/12/2026 15:00 | 37/2026 | [Achat des drapeaux Nationaux pour La Faculté d’Economie et de Gestion de Béni Mellall](2026-12-14_37-2026_427606.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
-| 14/12/2026 14:00 | BC.NU.12.NKOB.2026 | [ACQUISITION DE MATÉRIEL DES FÊTES ET DE PAVOISEMENT](2026-12-14_BC-NU-12-NKOB-2026_429093.md) | Commune rurale de N'KOB | ZAGORA |
-| 14/12/2026 13:00 | 40/36 | [Achat des tapis rouges](2026-12-14_40-36_427122.md) | Commune de M'RIZIG | SETTAT |

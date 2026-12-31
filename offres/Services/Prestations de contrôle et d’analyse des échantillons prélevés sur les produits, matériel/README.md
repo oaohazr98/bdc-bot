@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 07/01/2027 11:00 | 01/2027/DRAFM | [Frais de réalisation des analyses physico-chimiques des huiles d’olive vierges extra dans le cadre du concours national ](2027-01-07_01-2027-DRAFM_438860.md) | DIRECTEUR REGIONAL D'AGRICULTURE DE LA REGION FES -MEKNES | MEKNES |
 
 ## Clôturés (25)
 

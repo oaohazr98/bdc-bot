@@ -2,15 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:55 | 33/2026 | [Achat de matériel d’enseignement au profit des amphithéâtres de la Faculté d’Économie et de Gestion (FEG) d’El Jadida, a](2026-12-31_33-2026_438311.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 31/12/2026 13:00 | 35/DPK/2026 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-31_35-DPK-2026_438349.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
-| 31/12/2026 13:30 | FSBM_BC_139/26 | [Achat de matériel d'enseignements dans le cadre de la digitalisation](2026-12-31_FSBM_BC_139-26_434001.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
-| 31/12/2026 14:00 | 97/MR/2026 | [Achat de matières et fournitures d'enseignement pour la direction provinciale de Marrakech](2026-12-31_97-MR-2026_438439.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
-| 31/12/2026 14:00 | 61/2026 | [Achat de matériel d’enseignement dans le cadre des primes d’excellence](2026-12-31_61-2026_438429.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 31/12/2026 16:00 | 43/2026 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-31_43-2026_438582.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
 | 31/12/2026 16:00 | QH07/2026 | [Passation d’un bon de commande relatif à l’achat de fournitures scolaires destinés à la formation pour les filières de l](2026-12-31_QH07-2026_438568.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 16:00 | 106/FLSHM-MOH/2026 | [Achat de matériel d'enseignement](2026-12-31_106-FLSHM-MOH-2026_438565.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -26,10 +21,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:35 | 212/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_212-ESTS-2026_438748.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (211)
+## Clôturés (216)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 14:00 | 97/MR/2026 | [Achat de matières et fournitures d'enseignement pour la direction provinciale de Marrakech](2026-12-31_97-MR-2026_438439.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
+| 31/12/2026 14:00 | 61/2026 | [Achat de matériel d’enseignement dans le cadre des primes d’excellence](2026-12-31_61-2026_438429.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
+| 31/12/2026 13:30 | FSBM_BC_139/26 | [Achat de matériel d'enseignements dans le cadre de la digitalisation](2026-12-31_FSBM_BC_139-26_434001.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
+| 31/12/2026 13:00 | 35/DPK/2026 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-31_35-DPK-2026_438349.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
+| 31/12/2026 12:55 | 33/2026 | [Achat de matériel d’enseignement au profit des amphithéâtres de la Faculté d’Économie et de Gestion (FEG) d’El Jadida, a](2026-12-31_33-2026_438311.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 12:20 | 082/2026 | [Achat de Cartables pour différentes formation et séminaires au profit Master spécialisé de la FLSH AC](2026-12-31_082-2026_438350.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 38/12/fnc/2026 | [achat de matériels d’enseignement au profit de l’ENSA-Agadir 2026.](2026-12-31_38-12-fnc-2026_438274.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 12:00 | AV-63-ESTS-2026 | [Achat de matériel d’enseignement : écrans interactifs](2026-12-31_AV-63-ESTS-2026_438270.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
@@ -125,8 +125,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 14:30 | 28/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-23_28-SB-BC-2026_434171.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 23/12/2026 14:00 | 89/I2S/2026 | [Achat de matériel d’enseignement dans le cadre du projet de recherche « les plantes médicinales et récupération sportive](2026-12-23_89-I2S-2026_434250.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
 | 23/12/2026 12:10 | 41/BC/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-23_41-BC-2026_434092.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |
-| 23/12/2026 12:00 | 20/2026/FLLAN | [Achat de matériel d'enseignement et de laboratoire: Vidéoprojecteur destiné aux laboratoires de recherche de la faculté](2026-12-23_20-2026-FLLAN_434014.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - NADOR | NADOR |
-| 23/12/2026 12:00 | 19/EXP/2026 | [Achat de Fournitures d’enseignement au profit des établissements scolaires primaires, secondaire collégial et secondaire](2026-12-23_19-EXP-2026_433969.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BEN MSIK | CASABLANCA |
-| 23/12/2026 12:00 | 28/EXP/2026 | [Achat de Fournitures d'enseignement au profit des écoles pionnier (Activités TARL) 2éme tranche relevant de la direction](2026-12-23_28-EXP-2026_433955.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
-| 23/12/2026 12:00 | 114/FSTE-2026 | [Achat de matériel d'enseignement dans le cadre du Master TA SIDI](2026-12-23_114-FSTE-2026_433903.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
-| 23/12/2026 12:00 | 28/LQIT/2026 | [Achat de matières et fournitures d'enseignement et pièces de rechange du Lycée Qualifiant Ibn Taymia de Marrakech](2026-12-23_28-LQIT-2026_433958.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |

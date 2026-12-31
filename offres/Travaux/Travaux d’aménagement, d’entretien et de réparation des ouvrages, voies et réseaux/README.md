@@ -2,21 +2,21 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 14:00 | 34/GCTCS/2026 | [TRAVAUX DE REPARATION DE LA CLOTURE DU CIMETIERE AL GHOFRANE ;SIS A COMMUNE MEJJATIA OULED TALEB PROVINCE DE MEDIOUNE](2026-12-31_34-GCTCS-2026_437824.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
-| 31/12/2026 15:00 | 29/2026 | [Aménagement d'un ouvrage d'art au douar tikhroubine agadir](2026-12-31_29-2026_438369.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 31/12/2026 15:30 | 30/2026 | [Aménagement de deux ouvrages d'art un au douar rguiba et un au douar agadir](2026-12-31_30-2026_438452.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 31/12/2026 16:25 | 89/2026 | [réparation d’une fuite du réseau d’eau potable à l’entrée de l’hôpital HASSAN II FNIDEQ et complexe medio social FNIDEQ.](2026-12-31_89-2026_438614.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
 | 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
 
-## Clôturés (253)
+## Clôturés (255)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:00 | 29/2026 | [Aménagement d'un ouvrage d'art au douar tikhroubine agadir](2026-12-31_29-2026_438369.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
+| 31/12/2026 14:00 | 34/GCTCS/2026 | [TRAVAUX DE REPARATION DE LA CLOTURE DU CIMETIERE AL GHOFRANE ;SIS A COMMUNE MEJJATIA OULED TALEB PROVINCE DE MEDIOUNE](2026-12-31_34-GCTCS-2026_437824.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
 | 31/12/2026 12:00 | 118/FSR/2026 | [Aménagement du Service des Ressources Humaines de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_118-FSR-2026_438246.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 12:00 | 41/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL.](2026-12-31_41-2026_437061.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
@@ -115,5 +115,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 20/2026 | [Travaux d’aménagement du terrain de sport à la commune Khemis Sidi Yahia.](2026-12-21_20-2026_431816.md) | Commune rurale de KHEMIS SIDI YAHYA | KHEMISSET |
 | 21/12/2026 10:00 | 27/2026 | [Entretien du réseau d'éclairage public à la commune Ain Jemaa](2026-12-21_27-2026_432277.md) | COMMUNE AIN JEMAA | MEKNES |
 | 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
-| 21/12/2026 10:00 | 05/2026 | [: aménagement de Ralentisseur de vitesse (dos d'âne) en caoutchouc au profit de la commune Outabouabane.](2026-12-21_05-2026_432835.md) | Commune rurale de OUTA BOUABANE | TAOUNATE |
-| 21/12/2026 10:00 | 52/2026 | [TRAVAUX D'AMENAGEMENT DE DALLAGE AU CENTRE AIT BEN ATTOU A LA COMMUNE TIGRIGRA](2026-12-21_52-2026_432723.md) | CT TIGRIGRA | IFRANE |

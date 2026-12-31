@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (13)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:45 | 09/2026/CRMEFTTH | [IMPRESSION REVUE SCIENTIFIQUE SEMESTRILLE PUBLIEE PAR LE CRMEF TANGER TETOUAN ALHOCEIMA «من مجلة معارف تربوية العدد 9 و ](2026-12-31_09-2026-CRMEFTTH_438372.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
-| 31/12/2026 13:10 | 138/2026 | [Achat de toners ORIGINALS pour les imprimantes de la faculté au titre de l’année universitaire 2026-2027 pour le compte ](2026-12-31_138-2026_435075.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
-| 31/12/2026 13:30 | AV44/BC/2026 | [PRESTATION D’impression](2026-12-31_AV44-BC-2026_438367.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
-| 31/12/2026 14:00 | 23/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-31_23-2026-AUT_438242.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
-| 31/12/2026 15:00 | 121/26 | [Impression d'un article au profit de l'école normale supérieure de Meknès](2026-12-31_121-26_438420.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
-| 31/12/2026 15:15 | 251/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-31_251-2026_438526.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 15:20 | 72/12/FNC2026 | [Impression d’ouvrage en faveur d’équipe de recherche MAHMCI](2026-12-31_72-12-FNC2026_437690.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:30 | 71/12/FNC2026 | [Impression d’ouvrage en faveur d’équipe de recherche GEAMDD](2026-12-31_71-12-FNC2026_437672.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 24/2026 | [Fourniture et impression des Notebooks au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_24-2026_438588.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
 | 31/12/2026 16:00 | 020/2026 | [Fourniture et impression des notebook format 17 × 24 cm, livré avec un stylo assorti à la couleur du notebook au profit ](2026-12-31_020-2026_438561.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
@@ -27,10 +20,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (393)
+## Clôturés (400)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:20 | 72/12/FNC2026 | [Impression d’ouvrage en faveur d’équipe de recherche MAHMCI](2026-12-31_72-12-FNC2026_437690.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 15:15 | 251/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-31_251-2026_438526.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 15:00 | 121/26 | [Impression d'un article au profit de l'école normale supérieure de Meknès](2026-12-31_121-26_438420.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
+| 31/12/2026 14:00 | 23/2026/AUT | [Fourniture et impression des notebooks format A5 et des coffrets de bureau individuel pour l’année 2027](2026-12-31_23-2026-AUT_438242.md) | AGENCE URBAINE DE TANGER | TANGER-ASSILAH |
+| 31/12/2026 13:30 | AV44/BC/2026 | [PRESTATION D’impression](2026-12-31_AV44-BC-2026_438367.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
+| 31/12/2026 13:10 | 138/2026 | [Achat de toners ORIGINALS pour les imprimantes de la faculté au titre de l’année universitaire 2026-2027 pour le compte ](2026-12-31_138-2026_435075.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
+| 31/12/2026 12:45 | 09/2026/CRMEFTTH | [IMPRESSION REVUE SCIENTIFIQUE SEMESTRILLE PUBLIEE PAR LE CRMEF TANGER TETOUAN ALHOCEIMA «من مجلة معارف تربوية العدد 9 و ](2026-12-31_09-2026-CRMEFTTH_438372.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
 | 31/12/2026 12:00 | 171/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-31_171-2026_438307.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 12:00 | 175/2026/FSJES/UMI | [IMPRESSON DES CHEMISES À RABATS](2026-12-31_175-2026-FSJES-UMI_438285.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 31/12/2026 12:00 | 57/2026 | [Impression pour la conférence « The 3rd International Workshop on Artificial Intelligence, Mechanical and Civil Engineer](2026-12-31_57-2026_438273.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
@@ -124,10 +124,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 12:00 | 36/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-26_36-12-FNC-2026_436120.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 26/12/2026 12:00 | 97/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-26_97-FLSHM-MOH-2026_436068.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 26/12/2026 12:00 | 27/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-26_27-2026_436040.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |
-| 26/12/2026 08:00 | 22/FSJPKS/2026 | [Impression personnalisée au profit de la FSJPKS](2026-12-26_22-FSJPKS-2026_435935.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA |
-| 25/12/2026 17:15 | 36/FLAM/2026 | [Prestation d'impression au profit de la Faculté de Langue Arabe Marrakech ( Edition d'ouvrage ) Merci de lire attentivem](2026-12-25_36-FLAM-2026_435919.md) | FACULTE DE LANGUE ARABE MARRAKECH | MARRAKECH |
-| 25/12/2026 17:00 | Consultation166-2026ENSAM | [Prestations d'impression au profit de L'ENSAM de Meknès](2026-12-25_Consultation166-2026ENSAM_435663.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 25/12/2026 16:30 | 48/CRIMS/2026 | [Prestation d'impression pour le Conseil d'Administration du CRI MS](2026-12-25_48-CRIMS-2026_435769.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH |
-| 25/12/2026 16:00 | 14/12/FNC/2026 | [Conception et impression dossiers d’inscription et feuilles d'examen](2026-12-25_14-12-FNC-2026_435790.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 16:00 | 45/2026/OFPPT/DRBK | [Impression des livrets de la formation par apprentissage pour le compte de la Direction Régionale Béni Mellal – Khénifra](2026-12-25_45-2026-OFPPT-DRBK_435676.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
-| 25/12/2026 16:00 | 16/26 | [Prestation d'impression et reproduction photographique.](2026-12-25_16-26_435640.md) | AGENCE URBAINE DE NADOR | NADOR |

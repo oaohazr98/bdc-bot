@@ -2,18 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:05 | BC83/2026/81300 | [Location de photocopieur et imprimantes au profit de la polyclinique CNSS ZIRAOUI pour 12 mois à partir de 01/01/2027 au](2026-12-31_BC83-2026-81300_438503.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 31/12/2026 15:10 | BC84/2026/81300 | [Location et recharge appareils diffuseurs période du 01/01/2027 au 31/12/2027 au profit de la polyclinique CNSS Ziraoui](2026-12-31_BC84-2026-81300_438512.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 01/01/2027 12:00 | 17/CEA-CC/2026 | [Prestation de sonorisation et d’éclairage scénique et d’ambiance de l’événement « ID YENNAYER »](2027-01-01_17-CEA-CC-2026_437103.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 
-## Clôturés (23)
+## Clôturés (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:10 | BC84/2026/81300 | [Location et recharge appareils diffuseurs période du 01/01/2027 au 31/12/2027 au profit de la polyclinique CNSS Ziraoui](2026-12-31_BC84-2026-81300_438512.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
+| 31/12/2026 15:05 | BC83/2026/81300 | [Location de photocopieur et imprimantes au profit de la polyclinique CNSS ZIRAOUI pour 12 mois à partir de 01/01/2027 au](2026-12-31_BC83-2026-81300_438503.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 30/12/2026 12:00 | 117/2026 | [location des imprimantes et photocopieurs u compris le consommable nécessaire pour la polyclinique cnss el jadida](2026-12-30_117-2026_436514.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
 | 28/12/2026 11:00 | 134/2026 | [Location des photocopieurs et imprimantes pour la polyclinique CNSS Tanger](2026-12-28_134-2026_436787.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 28/12/2026 10:30 | 97/2026 | [Location de matériel de fête à l’occasion des festivités année AMAZIGH 2027 pendant 5 jours dans les espaces désignées](2026-12-28_97-2026_436641.md) | Commune urbaine de TIZNIT | TIZNIT |

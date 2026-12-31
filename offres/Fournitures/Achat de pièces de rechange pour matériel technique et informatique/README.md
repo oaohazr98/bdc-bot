@@ -2,20 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 13:30 | 247/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi ( INF )](2026-12-31_247-2026_438413.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:00 | 61/2026 | [Achat de fourniture Informatique](2026-12-31_61-2026_438532.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
 | 31/12/2026 16:20 | 254/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_254-2026_438594.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:25 | 252/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_252-2026_438549.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 21:15 | 27/FNC/2026 | [Achat de matériel technique](2026-12-31_27-FNC-2026_438728.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (149)
+## Clôturés (150)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 13:30 | 247/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi ( INF )](2026-12-31_247-2026_438413.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 20:45 | 44/2026 | [Achat de fournitures informatiques et de logiciel au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_44-2026_437626.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 16:20 | 04-26-BF-ERMO | [Entretien et réparation de matériel et outillage : achat de pièces de rechange pour matériel technique et informatique «](2026-12-30_04-26-BF-ERMO_437924.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 30/12/2026 16:00 | 66/2026 | [Achat de matériel et petit outillage.](2026-12-30_66-2026_437922.md) | AGENCE URBAINE EL JADIDA | EL JADIDA |
@@ -115,4 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 12:00 | 43/2026 | [achat de fournitures pour matériel informatique et technique](2026-12-16_43-2026_429818.md) | Commune BNI OUAL | SIDI KACEM |
 | 16/12/2026 10:00 | 33/2026 | [Achat de pièces de rechange pour matériel technique composé d’hydromètres du secteur M4M7 à Fquih Ben Salah.](2026-12-16_33-2026_426818.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TADLA | FQUIH BEN SALAH |
 | 15/12/2026 16:00 | 25/2026 | [Achat de matières d’œuvre et de petit outillage destinés à la formation des stagiaires des filières Infrastructure digit](2026-12-15_25-2026_425504.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE ANFA | CASABLANCA |
-| 15/12/2026 15:00 | 110/2026/PFG/BG | [Achat de fournitures pour matériel informatique pour secrétariat général de la province de Figuig](2026-12-15_110-2026-PFG-BG_429604.md) | GOUVERNEUR DE LA PROVINCE DE FIGUIG | FIGUIG |

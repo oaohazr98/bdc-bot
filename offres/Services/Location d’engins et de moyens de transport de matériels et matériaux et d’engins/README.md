@@ -2,17 +2,17 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 17:00 | 31/SB-BC/2026 | [Transport de mobilier et matériel scolaire te de denrée alimentaire pour Les Etablissements Scolaires relevant de la dir](2026-12-31_31-SB-BC-2026_438545.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
+
+## Clôturés (73)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 14:33 | 507/ENA/2026 | [Location d’un camion pour la collecte des déchets pour l'Ecole Nationale d'Agriculture de Meknès](2026-12-31_507-ENA-2026_438451.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 31/12/2026 17:00 | 31/SB-BC/2026 | [Transport de mobilier et matériel scolaire te de denrée alimentaire pour Les Etablissements Scolaires relevant de la dir](2026-12-31_31-SB-BC-2026_438545.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
-
-## Clôturés (72)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 15:00 | 36/2026/BC/CTN | [location d’engins pour entretien des pistes à la CT de Tamda Noumercid.](2026-12-28_36-2026-BC-CTN_436411.md) | Commune rurale de TAMDA NOUMERCID | AZILAL |
 | 28/12/2026 12:00 | 35/2026BC.CT.BINELOUIDANE | [LOCATION DE MATERIEL DE TRANSPORT ET ENGIN](2026-12-28_35-2026BC-CT-BINELOUIDANE_436416.md) | Commune rurale de BIN EL OUIDANE | MAROC, AZILAL |
 | 28/12/2026 11:00 | 25/2026 | [Location des engins pour aménagement de la piste reliant RN N°8(dar bekha) et RRN°2213 (assoufit) de la commune Mejji, P](2026-12-28_25-2026_434520.md) | Commune MEJJI | ESSAOUIRA |

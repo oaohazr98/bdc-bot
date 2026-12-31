@@ -2,11 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 16:00 | 36/dpk/2026 | [Expertise technique du Lycée qualifiant najib mahfoud à kasba mehdia province de Kénitra.](2026-12-31_36-dpk-2026_438529.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KENITRA | KENITRA |
+| 04/01/2027 11:00 | 50/2026 | [ELABORATION D’UNE EXPERTISE RELATIVE AUX TRAVAUX DE REVETEMENT GAZON SYNTHETIQUE DU TERRAIN ANNEXE DE LA COMMUNE DE SETT](2027-01-04_50-2026_438842.md) | Commune urbaine de SETTAT | MAROC, SETTAT |
 | 04/01/2027 12:00 | 27/2026 | [Suivi travaux de construction de la liaison routiers au niveau du douar Lamjalaa sur une longueur de 0.595 k relevant de](2027-01-04_27-2026_438796.md) | C.T. d'ISSEN | TAROUDANNT |
 
 ## Clôturés (66)

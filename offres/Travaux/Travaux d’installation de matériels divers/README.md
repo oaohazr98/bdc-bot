@@ -2,14 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (19)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:00 | 128/2026/81000 | [Acquisition et installation des espaces de déshabillage au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_128-2026-81000_438468.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
-| 31/12/2026 15:00 | 102-2026-BF | [Acquisition et installation de matériel et de câblage des réseaux informatique, téléphonique et électrique dans le cadre](2026-12-31_102-2026-BF_438443.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
-| 31/12/2026 15:00 | 104/2026 | [Fourniture des équipements nécessaires à l'entretien et à la mise à niveau du circuit des fluides médicaux de la Polycli](2026-12-31_104-2026_438365.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
-| 31/12/2026 15:25 | 131/2026/81000 | [Achat de matériels de stérilisation](2026-12-31_131-2026-81000_438511.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 15:30 | 109/2026 | [Travaux d’installation d’une porte coulissante ou battante automatique hermétique y compris la pose, les essais et la mi](2026-12-31_109-2026_438509.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
@@ -24,12 +20,17 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 04/01/2027 10:00 | 42/2026/SRERRACHIDIA/SAR/SM | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION DU PRE-CABLAGE RESEAU ELECTRIQUE ET CLIMATISATION DE LA SALLE TECHNIQUE AU BATIM](2027-01-04_42-2026-SRERRACHIDIA-SAR-SM_437461.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
+| 04/01/2027 13:00 | 89/2026 | [Travaux d'éclairage public à Souk Tlat et Marché municipal d'Inezgane.](2027-01-04_89-2026_438849.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (222)
+## Clôturés (226)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:25 | 131/2026/81000 | [Achat de matériels de stérilisation](2026-12-31_131-2026-81000_438511.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
+| 31/12/2026 15:00 | 128/2026/81000 | [Acquisition et installation des espaces de déshabillage au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_128-2026-81000_438468.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
+| 31/12/2026 15:00 | 102-2026-BF | [Acquisition et installation de matériel et de câblage des réseaux informatique, téléphonique et électrique dans le cadre](2026-12-31_102-2026-BF_438443.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
+| 31/12/2026 15:00 | 104/2026 | [Fourniture des équipements nécessaires à l'entretien et à la mise à niveau du circuit des fluides médicaux de la Polycli](2026-12-31_104-2026_438365.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 30/12/2026 21:30 | 74/FSTBM/2026 | [Fourniture et installation de matériel et accessoires divers nécessaires pour le réseau internet aux salles de TP d'info](2026-12-30_74-FSTBM-2026_437540.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 20:55 | 45/2026 | [fournitures et pose des climatiseurs pour les salles informatiques de l'école supérieure de Technologie Khénifra.](2026-12-30_45-2026_437701.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
@@ -126,7 +127,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
 | 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 21/12/2026 10:00 | 30/2026 | [Travaux d’installation des stores pour salle de réunion au sein de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_30-2026_433491.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
-| 21/12/2026 09:00 | 482/ENA/2026 | [Travaux de fourniture et d'installation des climatiseurs split au profit de l'ENA de Meknès](2026-12-21_482-ENA-2026_431867.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
-| 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 248/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE BAB AIN )PROVINCE DE CHEFCHAOUEN](2026-12-21_248-2026_432494.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
