@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 15:15 | 15/2026 | [Achat de fourniture produits d'impression au profit des Services administratifs du centre des examens dépendant de la di](2026-12-31_15-2026_438456.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'El FIDA MERS SULTAN | CASABLANCA |
+| 31/12/2026 17:55 | 18/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_18-2026_438089.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
+
+## Clôturés (99)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 21:50 | 09-FC-2026. | [Achat de produits d’impression pour l’IPSM de Mohammedia](2026-12-30_09-FC-2026_438169.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
-| 31/12/2026 15:15 | 15/2026 | [Achat de fourniture produits d'impression au profit des Services administratifs du centre des examens dépendant de la di](2026-12-31_15-2026_438456.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'El FIDA MERS SULTAN | CASABLANCA |
-| 31/12/2026 17:55 | 18/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_18-2026_438089.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-
-## Clôturés (98)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 16:30 | 93/ONSSA/DRFM/2026 | [Achat de produits d'impression pour le compte de la Direction Régional de l’ONSSA Fès – Meknès](2026-12-30_93-ONSSA-DRFM-2026_437990.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 30/12/2026 16:30 | 02-26-BF-MO-IMPRESSION-CMC | [Achat de la matière d’œuvre (Impression) destinée à la formation des stagiaires de la Cité des Métiers et des Compétence](2026-12-30_02-26-BF-MO-IMPRESSION-CMC_437977.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
 | 30/12/2026 16:20 | consultation55/2026 | [Achat de toners originaux et certifiés pour la Présidence de l'Université Moulay Ismail.](2026-12-30_consultation55-2026_427006.md) | PRESIDENCE DE L'UNIVERSITE MOULAY ISMAIL MEKNES | MAROC, MEKNES |

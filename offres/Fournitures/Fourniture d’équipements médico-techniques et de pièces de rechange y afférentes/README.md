@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 23:50 | 86/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_86-2026_438176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
-| 30/12/2026 23:50 | 85/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-30_85-2026_438174.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
-| 30/12/2026 23:50 | 84/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_84-2026_438155.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 31/12/2026 12:00 | 07/2026/HKH-GST-RSK | [Achat d’un moniteur LCD pour amplificateur de brillance avec montage et essais](2026-12-31_07-2026-HKH-GST-RSK_436882.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 13:00 | BCDSR/32/2026 | [Achat d'équipement médico technique](2026-12-31_BCDSR-32-2026_438391.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 31/12/2026 13:00 | BC28/2026 | [ACHAT D’APPAREILS DE DESINFECTION PAR VOIE AERIENNE DVA POUR DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC28-2026_438378.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
@@ -17,10 +14,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 
-## Clôturés (121)
+## Clôturés (124)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 23:50 | 86/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_86-2026_438176.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 30/12/2026 23:50 | 85/2026 | [Achat installation et mise en marche de Matériel médico-technique au profit des établissements sanitaires relevant du Di](2026-12-30_85-2026_438174.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
+| 30/12/2026 23:50 | 84/2026 | [Achat de Matériel médico-technique au profit des établissements sanitaires relevant du District Sanitaire M’diq-Fnideq.](2026-12-30_84-2026_438155.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
 | 30/12/2026 17:35 | 59-2026 | [Acquisition Moniteur de surveillance multiparamétrique compact (12 pouces minimum) pour le district sanitaire Hôpital La](2026-12-30_59-2026_438086.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 17:30 | 58-2026 | [Acquisition moniteur fœtal (cardiotocographe) avec monitorage maternel pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_58-2026_438081.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 30/12/2026 17:25 | 57-2026 | [Acquisition ECG 12 Pistes sur chariote pour le district sanitaire Hôpital Lalla Meriem](2026-12-30_57-2026_438077.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
@@ -118,6 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 12/12/2026 16:30 | 30/2026/CHPESS | [l’Achat de Matériel medico technique pour le Centre Hospitalier Provincial d'Essaouira (Hôpital Sidi Mohamed Ben Abdella](2026-12-12_30-2026-CHPESS_426741.md) | DIRECTEUR DU CENTRE HOSPITALIER PROVINCIAL ESSAOUIRA | ESSAOUIRA |
 | 12/12/2026 16:00 | 89/DPSPSG/2026 | [ACHAT DE FOURNITURE MEDICO - TECHNIQUES DE THERAPIE ET REEDUCATION FONCTIONNELLE POUR LE CENTRE INTEGRE REGIONAL D’APPAR](2026-12-12_89-DPSPSG-2026_424284.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE GUELMIM | GUELMIM |
 | 12/12/2026 15:00 | 48/2026/CHP/FBS | [Achat des pièces de rechanges pour matériel médicotechnique pour le CHP FBS](2026-12-12_48-2026-CHP-FBS_427269.md) | CENTRE HOSPITALIER PROVINCIAL DE FKIH BENSALEH | FQUIH BEN SALAH |
-| 12/12/2026 12:00 | 101/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_101-2026_426786.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
-| 12/12/2026 12:00 | 100/2026 | [ACHAT DE FAUTEUILS ROULANTS AU PROFIT DES FORMATIONS SANITAIRES RELEVANT DE LA DÉLÉGATION PROVINCIALE DE LA SANTÉ ET DE ](2026-12-12_100-2026_426772.md) | Délégation du Ministère de la Santé Guercif | GUERCIF |
-| 12/12/2026 00:00 | 86/chpt/2026 | [Achat de Matériel Médicaux Technique destine au service d’hospitalisation pour le Centre Hospitalier Provincial de Taour](2026-12-12_86-chpt-2026_426748.md) | CENTRE HOSPITALIER PROVINCIAL DE TAOURIRT | TAOURIRT |

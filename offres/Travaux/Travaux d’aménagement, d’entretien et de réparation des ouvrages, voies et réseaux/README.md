@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 22:00 | 48/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_48-2026_438145.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 31/12/2026 10:00 | 72/2026 | [Fourniture et pose d’abris à structure métallique légère pour le stationnement des véhicules du personnel de la Directio](2026-12-31_72-2026_437988.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 31/12/2026 10:00 | 139/ENSEM/2026 | [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques (une caution bancaire de 2000 DH est ](2026-12-31_139-ENSEM-2026_438134.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 31/12/2026 10:00 | 138/ENSEM/2026 | ❌ [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques](2026-12-31_138-ENSEM-2026_438132.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
@@ -20,10 +19,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
 | 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
 
-## Clôturés (246)
+## Clôturés (247)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 22:00 | 48/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_48-2026_438145.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 30/12/2026 21:00 | -47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_47-2026_438140.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 30/12/2026 18:00 | 49/2026 | [Travaux d'approfondissement manuel d'un puit existant (creusement supplémentaire avec cuvelage, captage et accessoires) ](2026-12-30_49-2026_438091.md) | Commune rurale de S. ABDELLAH OU SAID | TAROUDANNT |
 | 30/12/2026 15:00 | 29/2026 | [Fourniture et pose d'une clôture métallique pour le cimetière du Douar Oulad cherif](2026-12-30_29-2026_437841.md) | Commune BOURROUS | REHAMNA |
@@ -123,4 +123,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
 | 21/12/2026 09:00 | 54/2026 | [Travaux d’aménagement du mur de clôture des cimetières au sien de la commune](2026-12-21_54-2026_432941.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
-| 21/12/2026 09:00 | 82/12/FNC/2026 | [Travaux d’entretien et de réparation du réseau électrique : la remise en état du câble d’alimentation électrique desserv](2026-12-21_82-12-FNC-2026_432787.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES D'EL JADIDA | EL JADIDA |

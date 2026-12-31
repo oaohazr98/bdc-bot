@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (81)
+## ⏳ En cours (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 22:00 | 76/FSTBM/2026 | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-30_76-FSTBM-2026_438170.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 30/12/2026 23:00 | 195/ESTS/2026 | [ACHAT DE MATERIEL TECHNIQUE](2026-12-30_195-ESTS-2026_438184.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 07:00 | 209FCT-FSAC/2026 | [Achat de Matériel informatique pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-31_209FCT-FSAC-2026_438200.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 09:00 | 177/2026/FSO | [Achat d’un abonnement annuel à une plateforme de formation en ligne certifiante (Coursera Plus) au profit de la Faculté ](2026-12-31_177-2026-FSO_437644.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 09:00 | 180/2026/FSO | [Achat de matériel informatique pour la Faculté des Sciences d’Oujda](2026-12-31_180-2026-FSO_437978.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 09:00 | 179/2026/FSO | [Achat de matériel de bureau pour la Faculté des Sciences d’Oujda](2026-12-31_179-2026-FSO_437943.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
@@ -87,11 +84,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 16:00 | 04/ECIB/2026 | [Achat de matériel d'informatique pour le compte DE L'ECIB](2027-01-01_04-ECIB-2026_438750.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 02/01/2027 10:00 | 56/2026/FLSHO | [Achats de matériels informatiques](2027-01-02_56-2026-FLSHO_438806.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
+| 06/01/2027 12:00 | 62/2026 | [Achat de matériel informatique](2027-01-06_62-2026_438817.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 
-## Clôturés (1592)
+## Clôturés (1595)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 07:00 | 209FCT-FSAC/2026 | [Achat de Matériel informatique pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-31_209FCT-FSAC-2026_438200.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 23:00 | 195/ESTS/2026 | [ACHAT DE MATERIEL TECHNIQUE](2026-12-30_195-ESTS-2026_438184.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 30/12/2026 22:00 | 76/FSTBM/2026 | [Achat de matériel informatique (Station de calcul ) pour le Laboratoire de recherche LGEM de la Faculté des Sciences et ](2026-12-30_76-FSTBM-2026_438170.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 21:05 | 46/2026 | [Achat de matériel informatique au profit de l'école supérieure de Technologie Khénifra.](2026-12-30_46-2026_437897.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 20:50 | 21/12/FNC/2026 | [Achat de materiel informatique](2026-12-30_21-12-FNC-2026_438149.md) | FACULTE DES SCIENCES APPLIQUEES AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 30/12/2026 19:30 | 45/ESTE/2026 | [Achat de licences antivirus au profit de l'École Supérieure de Technologie d’Essaouira](2026-12-30_45-ESTE-2026_438130.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
@@ -189,6 +190,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 12:30 | 17/2026/AUESS | [Achat des climatiseurs y compris l'installation](2026-12-29_17-2026-AUESS_436656.md) | AGENCE URBAINE DE ESSAOUIRA | ESSAOUIRA |
 | 29/12/2026 12:00 | 66/BC/2026 | [ACHAT DE MATÉRIEL INFORMATIQUE ET RÉSEAU AU PROFIT DE LA DIRECTION PROVINCIALE DE CHTOUKA AÏT BAHA RELEVANT DE L’AREF SO](2026-12-29_66-BC-2026_436725.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 29/12/2026 12:00 | 34/2026/DRANEFRSK | [Achat et installation de matériels informatiques, pour le compte de la Direction Régionale de l’Agence Nationale des Eau](2026-12-29_34-2026-DRANEFRSK_437262.md) | DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS RABAT SALE KENITRA | KENITRA |
-| 29/12/2026 12:00 | 72/2026 | [Acquisition de matériel de photographie et de vidéographie destiné à la production de contenus visuels institutionnels e](2026-12-29_72-2026_437259.md) | MAISON DE L’ARTISAN | RABAT |
-| 29/12/2026 12:00 | 102/FSR/2026 | [Achat de matériel informatique dans le cadre du projet SCHISTES pour les besoins de la Faculté des Sciences 4 Avenue Ibn](2026-12-29_102-FSR-2026_437092.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 29/12/2026 12:00 | 97/FSR/2026 | [Achat de matériel informatique dans le cadre du projet Master Sciences Biomédicales pour les besoins de la Faculté des S](2026-12-29_97-FSR-2026_437033.md) | FACULTE DES SCIENCES- RABAT | RABAT |

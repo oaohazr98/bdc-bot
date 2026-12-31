@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 23:35 | 208FCT-FSAC/2026 | [Achat de Fournitures informatiques pour (Formation continue-FSAC)](2026-12-30_208FCT-FSAC-2026_438197.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 217FCT-FSAC/2026 | [Achat de fournitures informatiques pour Laboratoire de Physique des Hautes Énergies et Matière Condensée (LMPHE - FSAC)](2026-12-31_217FCT-FSAC-2026_438321.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 12:00 | 17/12/FNC/2026 | [Achat de fournitures informatiques et de logiciels, dans le cadre du Projet AVENIR - ESEFJ](2026-12-31_17-12-FNC-2026_438296.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
 | 31/12/2026 12:00 | 17/12/FNC/2026 | [Achat de fourniture informatiques au profit de l’ENSIASD Taroudant](2026-12-31_17-12-FNC-2026_438294.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
@@ -35,10 +34,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 01/01/2027 14:00 | 94/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2027-01-01_94-2026-DRF_438780.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (418)
+## Clôturés (419)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 23:35 | 208FCT-FSAC/2026 | [Achat de Fournitures informatiques pour (Formation continue-FSAC)](2026-12-30_208FCT-FSAC-2026_438197.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 20:15 | 07/2026/CRMEFTTH | [« ACHAT DE FOURNITURES INFORMATIQUES AU PROFIT DU CRMEFTTH ET SES ANTENNES PROVINCIALES ». EXERCICE 2026](2026-12-30_07-2026-CRMEFTTH_438131.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
 | 30/12/2026 20:00 | 46/ESTE/2026 | [Achat de fourniture informatique](2026-12-30_46-ESTE-2026_438137.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
 | 30/12/2026 17:45 | 116/12/FNC/2026 | [Achat de Fournitures informatiques](2026-12-30_116-12-FNC-2026_438095.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
@@ -138,4 +138,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 16:45 | OFP/DRFM/CFSOCIAL/N10/2026 | [Fournitures et pièces de rechange pour matériel technique et informatique ; matière d’œuvre destinés à la formation au p](2026-12-24_OFP-DRFM-CFSOCIAL-N10-2026_434580.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 24/12/2026 16:30 | 63/2026/SAD/GSTTTA | [L'ACHAT DE MANODETENDEURS AVEC BARBOTEURS.](2026-12-24_63-2026-SAD-GSTTTA_434547.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
 | 24/12/2026 16:30 | 20/2026 | [Achat de la Matière d'œuvre (Gestion et reseau) pour CFP Khouribga](2026-12-24_20-2026_434539.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
-| 24/12/2026 16:30 | 90/2026 | [Achat de diverses fournitures informatiques au profit de l’administration de la Cité Universitaire Marrakech.](2026-12-24_90-2026_435180.md) | CITE UNIVERSITAIRE MARRAKECH | MARRAKECH |

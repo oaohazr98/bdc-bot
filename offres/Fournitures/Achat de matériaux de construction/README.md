@@ -2,20 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 22:00 | 79/2026 | [Achat de matériel de construction( les échantillons et La présentation d'une caution de trois mille dirhams (3000,00 dhs](2026-12-30_79-2026_438165.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
 | 31/12/2026 14:00 | 38/2026 | [ACHAT DE GRILLES AVEC CADRES, Y COMPRIS DES APPAREILS SIPHOÏDES, AU PROFIT DE LA COMMUNE DE BOUFEKRANE.](2026-12-31_38-2026_438424.md) | Commune urbaine de BOUFKRANE | MEKNES |
 | 31/12/2026 15:00 | 90/2026 | [Achat des matériaux de construction pour le compte de la maison centrale moul bergui](2026-12-31_90-2026_435745.md) | DIRECTEUR MAISON CENTRALE MOUL BERGUI | SAFI |
 | 31/12/2026 23:50 | 11/2026 | [achat de ciment](2026-12-31_11-2026_438743.md) | Commune rurale de BOUCHABEL | TAOUNATE |
 
-## Clôturés (190)
+## Clôturés (192)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 08:00 | 56/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-31_56-2026_438105.md) | Commune MESKALA | ESSAOUIRA |
+| 30/12/2026 22:00 | 79/2026 | [Achat de matériel de construction( les échantillons et La présentation d'une caution de trois mille dirhams (3000,00 dhs](2026-12-30_79-2026_438165.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 15:00 | C106-2026 | [FOURNITURE ET INSTALLATION D’UNE PORTE COUPE-FEU](2026-12-29_C106-2026_434754.md) | OFFICE NATIONAL DES HYDROCARBURES ET DES MINES | MAROC, RABAT |
 | 28/12/2026 13:00 | 53/2026 | [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_53-2026_437250.md) | Commune MESKALA | ESSAOUIRA |
 | 28/12/2026 13:00 | 52/2026 | ❌ [ACHAT DE CIMENT TROTTOIRS ET CARREAUX](2026-12-28_52-2026_437245.md) | Commune MESKALA | ESSAOUIRA |
@@ -114,5 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:00 | 18/2026 | [ACHAT DE PEINTURE](2026-12-16_18-2026_430162.md) | COMMUNE DE BIR MEZOUI | MAROC, KHOURIBGA |
 | 16/12/2026 13:00 | 52/2026 | [Achat de produits de ferronneries.](2026-12-16_52-2026_430102.md) | Collectivité Territoriale de TATOFT | LARACHE |
 | 16/12/2026 12:40 | 37/2026 | [ACHAT DE PEINTURE.](2026-12-16_37-2026_430147.md) | Commune TASSEGDELT | MAROC, CHTOUKA-AIT BAHA |
-| 16/12/2026 12:30 | 26/2026/pt | [Achat de peinture](2026-12-16_26-2026-pt_429893.md) | Commune de SIDI AMAR | KHENIFRA |
-| 16/12/2026 12:00 | 25/2026/cm | [Achat de ciment](2026-12-16_25-2026-cm_429877.md) | Commune de SIDI AMAR | KHENIFRA |

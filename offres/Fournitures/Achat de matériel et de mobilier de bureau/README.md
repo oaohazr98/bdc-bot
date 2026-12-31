@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (61)
+## ⏳ En cours (57)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 22:00 | 96/2026/TDL | [Achat de matériel et mobilier de bureau.](2026-12-30_96-2026-TDL_438135.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
-| 30/12/2026 22:15 | 77/FSTBM/2026 | [Achat de mobilier de bureau (rayonnage de rangement ) pour Bibliothèque de la Faculté des Sciences et Technique Béni Mel](2026-12-30_77-FSTBM-2026_438173.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 30/12/2026 23:10 | 26/HB/2026/FSTBM | [Achat de matériel de bureau (copieurs numériques multifonction) pour Equipe formation LIASD de la FACULTE DES SCIENCES E](2026-12-30_26-HB-2026-FSTBM_438183.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 31/12/2026 07:00 | 210FCT-FSAC/2026 | [Achat de mobilier de bureau pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-31_210FCT-FSAC-2026_438204.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 08:30 | 35/2026/Menara | [Achat de mobilier et matériel de bureau pour l’année 2026](2026-12-31_35-2026-Menara_438021.md) | Arrondissement MENARA | MAROC, MARRAKECH |
 | 31/12/2026 09:00 | 178/2026/FSO | [Achat de Mobiliers de bureau pour la Faculté des Sciences d'Oujda](2026-12-31_178-2026-FSO_437649.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 09:00 | 23BI/2026/FSO | [Achat de matériel de bureau pour la Faculté des Sciences d’Oujda](2026-12-31_23BI-2026-FSO_438000.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
@@ -68,10 +64,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 11:00 | 31/2026 | [Achat de mobilier de bureau pour District Sanitaire Sidi Bernoussi](2027-01-01_31-2026_438220.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (849)
+## Clôturés (853)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 07:00 | 210FCT-FSAC/2026 | [Achat de mobilier de bureau pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-31_210FCT-FSAC-2026_438204.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
+| 30/12/2026 23:10 | 26/HB/2026/FSTBM | [Achat de matériel de bureau (copieurs numériques multifonction) pour Equipe formation LIASD de la FACULTE DES SCIENCES E](2026-12-30_26-HB-2026-FSTBM_438183.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 30/12/2026 22:15 | 77/FSTBM/2026 | [Achat de mobilier de bureau (rayonnage de rangement ) pour Bibliothèque de la Faculté des Sciences et Technique Béni Mel](2026-12-30_77-FSTBM-2026_438173.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
+| 30/12/2026 22:00 | 96/2026/TDL | [Achat de matériel et mobilier de bureau.](2026-12-30_96-2026-TDL_438135.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 30/12/2026 19:00 | 14-2026 | [Achat Mobilier de Bureau](2026-12-30_14-2026_438124.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - TANGER | TANGER-ASSILAH |
 | 30/12/2026 18:30 | BCH/03/2026 | [Achat de mobilier de bureau au profit du groupement des collectivités territoriales HIFD ASSIHA Toudgha - Province de Ti](2026-12-30_BCH-03-2026_438099.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES HIFD ASSIHA TOUDGHA | TINGHIR |
 | 30/12/2026 18:30 | 12/DR-Tanger/2026 | [Achat de mobilier de bureau pour la Direction Régionale de l’Entraide Nationale de la Région de Tanger-Tétouan-Al Hoceim](2026-12-30_12-DR-Tanger-2026_436424.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION TANGER-TETOUAN- AL HOCEIMA | TANGER-ASSILAH, TETOUAN, FAHS-ANJRA, LARACHE, OUEZZANE |
@@ -168,7 +168,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 12:00 | 69/2026 | [Achat de téléphones portables pour le compte de la Maison de l'Artisan](2026-12-28_69-2026_436579.md) | MAISON DE L’ARTISAN | RABAT |
 | 28/12/2026 12:00 | 18/2026/CBJ | [Acquisition de matériel de bureau pour le compte de la commune de BIR JDID.](2026-12-28_18-2026-CBJ_436446.md) | Commune urbaine de LBIR JDID | EL JADIDA |
 | 28/12/2026 12:00 | 28/2026CNSSDRANFA | [Acquisition de repose-pieds ergonomiques, au profit de la Direction Régionale CNSS ANFA et les agences qui lui sont ratt](2026-12-28_28-2026CNSSDRANFA_436192.md) | CNSS DIRECTION REGIONALE ANFA | CASABLANCA |
-| 28/12/2026 12:00 | 36/BC-ELEC/2026 | [ACHAT D'UN BUREAU MODULAIRE DE 6M * 3M POUR LE COMPTE DE LA COMMUNE DE TIT MELLIL](2026-12-28_36-BC-ELEC-2026_436082.md) | Commune urbaine de TIT MELLIL | MEDIOUNA |
-| 28/12/2026 12:00 | 108/2026/ESTg/GSTTTA | [achat de mobilier de bureau pour district sanitaire de Tanger.](2026-12-28_108-2026-ESTg-GSTTTA_435777.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
-| 28/12/2026 12:00 | 207/IS/2026 | [Fourniture de tables pour le laboratoire Biobank.](2026-12-28_207-IS-2026_435764.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 28/12/2026 12:00 | 74/CCISRSK/2026 | [ACHAT DE Matériel De Bureau Pour la Chambre de Commerce, d’Industrie et de Services de la Région de Rabat-Salé-Kenitra (](2026-12-28_74-CCISRSK-2026_434926.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |

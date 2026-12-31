@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 15:00 | SODEP/F/38/2026 | [Demande d’acquisition de pièces de rechange nécessaires à l’entretien et à la maintenance du parc des engins et véhicule](2026-12-31_SODEP-F-38-2026_438398.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
+
+## Clôturés (55)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 30/12/2026 23:00 | 194/ESTS/2026 | [ACHAT DE PIECES DE PIECES DE RECHANGE ET PNEUMATIQUES POUR VEHICULE](2026-12-30_194-ESTS-2026_438181.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 15:00 | SODEP/F/38/2026 | [Demande d’acquisition de pièces de rechange nécessaires à l’entretien et à la maintenance du parc des engins et véhicule](2026-12-31_SODEP-F-38-2026_438398.md) | SOCIETE DE DEVELOPPEMENT PROVINCIAL DE TAZA | TAZA |
-
-## Clôturés (54)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 16:15 | 56/2026/BC/ORTAF | [ACHAT DE PIECES DE RECHANGE ET DE PNEUMATIQUE (2ème partie).](2026-12-30_56-2026-BC-ORTAF_437914.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET | ERRACHIDIA |
 | 30/12/2026 15:00 | 34/2026 | [grosses réparations de véhicules du parc communal](2026-12-30_34-2026_437848.md) | Commune rurale de S. ABDELLAH EL BOCHOUARI | CHTOUKA-AIT BAHA |
 | 30/12/2026 12:00 | 14/2026 | [Fourniture de piéces de rechange et de pneumatique pour les véhicules de la commune](2026-12-30_14-2026_437237.md) | Commune SIDI LAAROUSSI | ESSAOUIRA |

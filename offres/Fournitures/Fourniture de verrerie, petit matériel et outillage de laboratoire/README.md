@@ -2,12 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (24)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 22:40 | 243/2026 | [Achat de petit matériel de laboratoire au profit de l'ENSA Safi](2026-12-30_243-2026_438177.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 30/12/2026 23:20 | 244/2026 | [Achat de petit équipement au profit de l'ENSA Safi (Q)](2026-12-30_244-2026_438190.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 10:00 | AV-61-ESTS-2026 | [Achat de kits et composants électroniques pour laboratoire](2026-12-31_AV-61-ESTS-2026_437595.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 10:00 | AV-62-ESTS-2026 | [Achat de fournitures et produits de laboratoire](2026-12-31_AV-62-ESTS-2026_437604.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
 | 31/12/2026 10:00 | 036/2026 | [Achat d'outillage de laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_036-2026_438199.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
@@ -31,10 +29,12 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 21:15 | 99/2026/LOARC | [ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2026-12-31_99-2026-LOARC_438729.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 31/12/2026 22:15 | 28/FNC/2026 | [Achat de petit outillage](2026-12-31_28-FNC-2026_438741.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (199)
+## Clôturés (201)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 23:20 | 244/2026 | [Achat de petit équipement au profit de l'ENSA Safi (Q)](2026-12-30_244-2026_438190.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 30/12/2026 22:40 | 243/2026 | [Achat de petit matériel de laboratoire au profit de l'ENSA Safi](2026-12-30_243-2026_438177.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 20:00 | 32/2026/CRRAK | [Achat de petit outillage et des consommables de laboratoire pour les unités du Centre Régional de la Recherche Agronomiq](2026-12-30_32-2026-CRRAK_438128.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 30/12/2026 18:30 | 53/12/PUCD/2026 | [Achat de petit outillage au profit du Laboratoire de Fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadida](2026-12-30_53-12-PUCD-2026_438098.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 30/12/2026 17:00 | 22/FNC/2026 | [Achat de petit outillages Chimie Physique](2026-12-30_22-FNC-2026_438031.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
@@ -133,5 +133,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 10:00 | 17/12/PUCD/2026 | [Achat de petit outillage au profit du laboratoire de physico-chimie des matériaux LPCM de la Faculté des Sciences d’El J](2026-12-24_17-12-PUCD-2026_434571.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 23/12/2026 13:30 | 115/FSTE-2026 | [Achat de Petit outillage destiné au Département Sciences de l’Ingénieur de la Faculté des Sciences et Techniques d’Errac](2026-12-23_115-FSTE-2026_434252.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | MAROC, ERRACHIDIA |
 | 23/12/2026 13:10 | 157/ESTS/2026 | [FOURNITURE DE PETIT MATERIEL ET OUTILLAGE DE LABORATOIRES](2026-12-23_157-ESTS-2026_434243.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 23/12/2026 12:30 | 7/1/FNC/2026 | [Achat de fournitures pour les travaux de terrain et de laboratoire 2GBEI](2026-12-23_7-1-FNC-2026_434152.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-| 23/12/2026 12:20 | 105/12/FNC/2026 | [Achat de Petit Outillage](2026-12-23_105-12-FNC-2026_434136.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |

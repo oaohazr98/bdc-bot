@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (65)
+## ⏳ En cours (64)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 22:55 | 205FCT-FSAC/2026 | [Travaux d’installation et de mise à niveau des infrastructures informatiques et réseaux, y compris le câblage et l’inter](2026-12-30_205FCT-FSAC-2026_438182.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 09:00 | 22/2026/SAP/IMM | [Travaux de réfection des parties effondrées du marbre de deux façades du bâtiment abritant les services du 3ème Arrondis](2026-12-31_22-2026-SAP-IMM_437681.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 31/12/2026 09:00 | 23/2026/SAP/IMM | [Travaux de réfection des parties effondrées du marbre de deux façades du bâtiment abritant les services du 3ème Arrondis](2026-12-31_23-2026-SAP-IMM_437860.md) | PREFECTURE DE POLICE DE LAAYOUNE | LAAYOUNE |
 | 31/12/2026 09:00 | 72/ESTC/2026 | [Achat et installation de climatiseurs pour les la buvette des enseignants, salle de réunion et bureau de l'ESTC](2026-12-31_72-ESTC-2026_438188.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
@@ -72,10 +71,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/01/2027 12:00 | 138/2026 | [la synchronisation de l'ordre des phases au niveau de l'installation électrique du CC Mechraa Belksiri.](2027-01-11_138-2026_438217.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 | 14/01/2027 12:00 | 140/2026 | [Branchement MT du PT du site SDK_901 du réseau National TETRA et Fibre Optique de la DGSN à Jbel Tissera à Sidi Kacem.](2027-01-14_140-2026_438807.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (863)
+## Clôturés (864)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 22:55 | 205FCT-FSAC/2026 | [Travaux d’installation et de mise à niveau des infrastructures informatiques et réseaux, y compris le câblage et l’inter](2026-12-30_205FCT-FSAC-2026_438182.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 17:00 | 266/2026 | [TRAVAUX D'ENTRETIEN DES L'ANCIEN MORGUE DE FONCTION - PROVINCE DE CHEFCHAOUEN](2026-12-30_266-2026_438019.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 30/12/2026 17:00 | 63/2026/EACCE | [Travaux de rénovation au niveau du bâtiment administratif de l’EACCE à Marrakech](2026-12-30_63-2026-EACCE_438006.md) | ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS | MARRAKECH |
 | 30/12/2026 16:50 | 190/ESTS/2026 | [TRAVAUX D'AMENAGEMENT D'ENTRETIEN ET DE REPARATION DE LA BUVETTE DE L'ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI](2026-12-30_190-ESTS-2026_438025.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -175,4 +175,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 28/12/2026 11:00 | 19-BCN-2026-CRIRSK | [Travaux d’entretien et réparation au niveau du Centre Régional d’Investissement de Rabat-Salé-Kénitra](2026-12-28_19-BCN-2026-CRIRSK_434696.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION RABAT-SALE-KENITRA | RABAT |
 | 28/12/2026 11:00 | 74/2026 | [TRAVAUX D’AMENAGEMENT ET DE RÉHABILITATION DU SIEGE DE L'INSPECTION PROVINCIALE RELEVANT DE LA DIRECTION PROVINCIALE DE ](2026-12-28_74-2026_436255.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MEKNES | MEKNES |
 | 28/12/2026 11:00 | 86/FMPM/2026 | [Travaux d’entretien et réparation des bâtiments administratifs au profit de la Faculté de Médecine et de Pharmacie de Ma](2026-12-28_86-FMPM-2026_436205.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
-| 28/12/2026 11:00 | 71/CCISRSK/2026 | [travaux d’aménagement d’un logement de la Chambre de commerce, d’industrie et de services de la région de Rabat Salé Ken](2026-12-28_71-CCISRSK-2026_435501.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |

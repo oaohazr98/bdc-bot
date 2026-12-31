@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (27)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 30/12/2026 21:30 | 64/2026/CRRAE | [Entretien et réparation des installations technique de laboratoire Palminra relevant de centre régional de la recherche ](2026-12-30_64-2026-CRRAE_438159.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
-| 30/12/2026 21:50 | 65/2026/CRRAE | [Réparation de matériels technique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-30_65-2026-CRRAE_438167.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 11:00 | 25/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima.](2026-12-31_25-2026-CFPALHOCEIMA_438038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
 | 31/12/2026 12:00 | 05/2026/GST-CS/DSM | [ENTRETIEN, REPARATION ET MISE EN MARCHE D’UN AUTOCLAVE HORIZONTAL DU CHP DE MEDIOUNA RELEVANT DU DISTRICT SANITAIRE MEDI](2026-12-31_05-2026-GST-CS-DSM_437869.md) | DISTRICT SANITAIRE MEDIOUNA | MEDIOUNA |
 | 31/12/2026 12:00 | 15/2026/HKH-GST-RSK | [Réparation et mise en état du numériseur](2026-12-31_15-2026-HKH-GST-RSK_437842.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
@@ -36,10 +34,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 
-## Clôturés (305)
+## Clôturés (307)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 30/12/2026 21:50 | 65/2026/CRRAE | [Réparation de matériels technique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-30_65-2026-CRRAE_438167.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 30/12/2026 21:30 | 64/2026/CRRAE | [Entretien et réparation des installations technique de laboratoire Palminra relevant de centre régional de la recherche ](2026-12-30_64-2026-CRRAE_438159.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 19:00 | 51/2026/CUK1 | [Maintenance et entretien de matériel informatique et technique de la Cité Universitaire de Kénitra 1.](2026-12-30_51-2026-CUK1_438122.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
 | 30/12/2026 17:00 | 85/12/FNC/2026 | [TRAVAUX D’ENTRETIEN ET DE REPARATION DE MOBILIER DE BUREAU pour le compte de la Faculté des Lettres et des Sciences Huma](2026-12-30_85-12-FNC-2026_437953.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:00 | 81/12/FNC2026 | [entretien et réparation du matériel informatique pour le compte de la Faculté des Lettres et des Sciences Humaines d’Aga](2026-12-30_81-12-FNC2026_437912.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -138,5 +138,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 10/12/FNC/2026 | [Entretien et réparation des photocopieurs au profit de la FEGG.](2026-12-25_10-12-FNC-2026_435343.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
 | 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
 | 25/12/2026 11:00 | 64/2026 | [Entretien et remise en état des quatre (4) serres existantes de la ferme pédagogique de la Cité des Métiers et des Compé](2026-12-25_64-2026_435272.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 10:30 | HER/38/2026 | [REPARATION DE LAVEUR DES ENDOSCOPES](2026-12-25_HER-38-2026_434788.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 10:30 | HER/43/2026 | [REPARATION DE THERMOSODEUSE](2026-12-25_HER-43-2026_434898.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
