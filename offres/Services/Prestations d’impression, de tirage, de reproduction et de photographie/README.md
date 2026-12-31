@@ -2,16 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:30 | 71/12/FNC2026 | [Impression d’ouvrage en faveur d’équipe de recherche GEAMDD](2026-12-31_71-12-FNC2026_437672.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 16:00 | 24/2026 | [Fourniture et impression des Notebooks au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_24-2026_438588.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
-| 31/12/2026 16:00 | 020/2026 | [Fourniture et impression des notebook format 17 × 24 cm, livré avec un stylo assorti à la couleur du notebook au profit ](2026-12-31_020-2026_438561.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
-| 31/12/2026 16:00 | 14/26 | [Impression de documents pour répondre aux besoins de la Fédération des Chambres Marocaines de Commerce, d’Industrie et d](2026-12-31_14-26_438540.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
-| 31/12/2026 16:05 | 179/2026 | [Prestations d'impression](2026-12-31_179-2026_438586.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 31/12/2026 16:20 | R1BCDGST17/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-31_R1BCDGST17-2026_438605.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 31/12/2026 18:30 | 82/26 | [FRAIS D'IMPRESSION](2026-12-31_82-26_438683.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
 | 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
@@ -20,10 +14,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (400)
+## Clôturés (406)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:20 | R1BCDGST17/2026 | [PRESTATION D'IMPRESSION DE SUPPORTS ET OBJETS DE COMMUNICATION POUR LA DIRECTION GENERALE DU GST-RSK](2026-12-31_R1BCDGST17-2026_438605.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
+| 31/12/2026 16:05 | 179/2026 | [Prestations d'impression](2026-12-31_179-2026_438586.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 31/12/2026 16:00 | 24/2026 | [Fourniture et impression des Notebooks au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_24-2026_438588.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
+| 31/12/2026 16:00 | 020/2026 | [Fourniture et impression des notebook format 17 × 24 cm, livré avec un stylo assorti à la couleur du notebook au profit ](2026-12-31_020-2026_438561.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES DE SAFI | MAROC, SAFI |
+| 31/12/2026 16:00 | 14/26 | [Impression de documents pour répondre aux besoins de la Fédération des Chambres Marocaines de Commerce, d’Industrie et d](2026-12-31_14-26_438540.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
+| 31/12/2026 15:30 | 71/12/FNC2026 | [Impression d’ouvrage en faveur d’équipe de recherche GEAMDD](2026-12-31_71-12-FNC2026_437672.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:20 | 72/12/FNC2026 | [Impression d’ouvrage en faveur d’équipe de recherche MAHMCI](2026-12-31_72-12-FNC2026_437690.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:15 | 251/2026 | [Prestation d'impression au profit de l'ENSA Safi](2026-12-31_251-2026_438526.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 15:00 | 121/26 | [Impression d'un article au profit de l'école normale supérieure de Meknès](2026-12-31_121-26_438420.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
@@ -118,9 +118,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 16:00 | 112/26 | [Impression de livre intitulé"المقاربات البيداغوجية الأسس والاجراءات au profit de l'ENS de Meknès](2026-12-26_112-26_435601.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
 | 26/12/2026 15:30 | 69-ESEFB-2026 | [Prestation d’Impression des Documents au profit de l’école supérieure de l’éducation et de la formation de Berrechid.](2026-12-26_69-ESEFB-2026_436342.md) | ECOLE SUPERIEURE D'EDUCATION ET DE LA FORMATION DE BERRECHID | BERRECHID |
 | 26/12/2026 14:30 | 41/ESTE/2026 | [Prestation d'impression](2026-12-26_41-ESTE-2026_436325.md) | ECOLE SUPERIEURE DE TECHNOLOGIE ESSAOUIRA | ESSAOUIRA |
-| 26/12/2026 13:05 | 28/2026 | [Frais d’impression dans le cadre de l’organisation des Doctoriales organisées par le laboratoire LARGESS de la Faculté d](2026-12-26_28-2026_436163.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 26/12/2026 13:00 | 27/2026 | [Frais d’impression dans le cadre de l’organisation de la journée d’études organisée par le laboratoire LARGESS de la Fac](2026-12-26_27-2026_436149.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 26/12/2026 12:00 | 063/2026 | [impression des supports de communication au profit de la formation et accompagnement des jeunes dans la création du cont](2026-12-26_063-2026_436150.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | MOHAMMADIA |
-| 26/12/2026 12:00 | 36/12/FNC/2026 | [Frais d'impression pour IRF SIC](2026-12-26_36-12-FNC-2026_436120.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 26/12/2026 12:00 | 97/FLSHM-MOH/2026 | [Impression des ouvrages](2026-12-26_97-FLSHM-MOH-2026_436068.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 26/12/2026 12:00 | 27/2026 | [Impressions dans le cadre : التكوين والتدريب ودعم القدرات وتنمية الكفاءات لفائدة موظفي ومنتخبي جهة الداخلة وادي الذهب](2026-12-26_27-2026_436040.md) | PRESIDENCE DE L'UNIVERSITEE ABDELMALEK ESSAADI | TETOUAN |

@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:30 | 57/2026 | [Achat de mobilier de bureau](2026-12-31_57-2026_438546.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
-| 31/12/2026 15:30 | BCDSR/33/2026 | [Achat du mobilier de bureau.](2026-12-31_BCDSR-33-2026_438515.md) | DISTRICT SANITAIRE RABAT | RABAT |
-| 31/12/2026 15:55 | BCDGST192026 | [ACHAT DE MOBILIER DE BUREAU](2026-12-31_BCDGST192026_438558.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
-| 31/12/2026 16:00 | 23/2026 | [Achat de matériel de bureau au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_23-2026_438573.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
-| 31/12/2026 16:00 | 19/2026 | [Achat de mobilier de bureau du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_19-2026_438505.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
-| 31/12/2026 16:00 | 32-12/2026 | [Achat de radiateurs électriques à bain d’huile](2026-12-31_32-12-2026_438366.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
-| 31/12/2026 16:30 | 17/2026/ANDA | [Achat de mobilier de bureau au profit de l’ANDA.](2026-12-31_17-2026-ANDA_438574.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
 | 31/12/2026 16:45 | 134/FSTE-2026 | [Achat de matériel et mobilier de bureau](2026-12-31_134-FSTE-2026_438530.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 16:50 | 255/2026 | [Achat de matériel de bureau au profit de l'ENSA Safi](2026-12-31_255-2026_438639.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 17:00 | 37/2026-BC-AUAH | [Achat de mobilier de bureau.](2026-12-31_37-2026-BC-AUAH_438642.md) | AGENCE URBAINE D'AL HOCEIMA | MAROC, AL HOCEIMA |
@@ -36,10 +29,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 01/01/2027 11:00 | 31/2026 | [Achat de mobilier de bureau pour District Sanitaire Sidi Bernoussi](2027-01-01_31-2026_438220.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (881)
+## Clôturés (888)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:30 | 17/2026/ANDA | [Achat de mobilier de bureau au profit de l’ANDA.](2026-12-31_17-2026-ANDA_438574.md) | AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'AQUACULTURE | RABAT |
+| 31/12/2026 16:00 | 23/2026 | [Achat de matériel de bureau au profit de la Faculté des Sciences Juridiques et Politiques de Safi.](2026-12-31_23-2026_438573.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE SAFI | MAROC, SAFI |
+| 31/12/2026 16:00 | 19/2026 | [Achat de mobilier de bureau du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_19-2026_438505.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 31/12/2026 16:00 | 32-12/2026 | [Achat de radiateurs électriques à bain d’huile](2026-12-31_32-12-2026_438366.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 31/12/2026 15:55 | BCDGST192026 | [ACHAT DE MOBILIER DE BUREAU](2026-12-31_BCDGST192026_438558.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
+| 31/12/2026 15:30 | 57/2026 | [Achat de mobilier de bureau](2026-12-31_57-2026_438546.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
+| 31/12/2026 15:30 | BCDSR/33/2026 | [Achat du mobilier de bureau.](2026-12-31_BCDSR-33-2026_438515.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 31/12/2026 15:15 | 83/BC/2026 | [ACHAT DE MOBILIER DE BUREAU AU PROFIT DU SIEGE DE LA DIRECTION PROVINCIALE D’AGADIR IDAOUTANANE DE L’ACADEMIE REGIONALE ](2026-12-31_83-BC-2026_438495.md) | AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE | AGADIR IDA OU TANANE |
 | 31/12/2026 15:15 | 24/ONOUSC/2026 | [Achat de rayonnage léger pour les locaux d’archives de l’ONOUSC.](2026-12-31_24-ONOUSC-2026_438399.md) | OFFICE NATIONAL DES OEUVRES UNIVERSITAIRES SOCALES ET CULTURELLES | MAROC, RABAT |
 | 31/12/2026 15:00 | 54/2026/FLSHO | [Achats de Mobilier de Bureau pour le Compte de la FLSHO](2026-12-31_54-2026-FLSHO_438498.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
@@ -133,10 +133,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:00 | 172/ESTS/2026 | [ACHAT DE MATERIEL DE BUREAU](2026-12-29_172-ESTS-2026_437486.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 29/12/2026 14:00 | 111/FSR/2026 | [Achat de mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-29_111-FSR-2026_437467.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 29/12/2026 13:00 | 079/2026 | [Achat de mobilier de bureau au profit de la faculté des lettres et des sciences humaines Ain Chock de Casablanca.](2026-12-29_079-2026_437479.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 29/12/2026 12:00 | 13/CRICS/26 | [Achat et installation des imprimantes pour le Centre Régional d'Investissement de la Région de Casablanca Settat](2026-12-29_13-CRICS-26_436470.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION CASABLANCA - SETTAT | CASABLANCA |
-| 29/12/2026 12:00 | 134/ENSEM/2026 | [Fourniture d'un ensemble de mobilier et d'accessoires décoratifs destinés à l'aménagement et à l'équipement d'un studio ](2026-12-29_134-ENSEM-2026_433887.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
-| 29/12/2026 12:00 | 131/ENSEM/2026 | [Fourniture de mobilier sur mesure et panneaux pour habillage décoratif intérieur pour équipement d'un espace d'accueil (](2026-12-29_131-ENSEM-2026_433886.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
-| 29/12/2026 12:00 | 100/2026 | [Achat de matériel et de mobilier de bureau pour le compte de la Faculté des Sciences de Tétouan.](2026-12-29_100-2026_436885.md) | FACULTE DES SCIENCES TETOUAN | TETOUAN |
-| 29/12/2026 12:00 | 99/MOB/2026 | [Acquisition d’un fauteuil président et de fauteuils visiteurs au profit de la Faculté des Sciences Juridiques, Économiqu](2026-12-29_99-MOB-2026_435666.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AGDAL | RABAT |
-| 29/12/2026 12:00 | 29/DSHH/2026/GST-CS | [Fourniture et pose de stores enrouleurs et de caches à l’Hôpital Al Hassani et au Centre Médical de Proximité (CMP) de L](2026-12-29_29-DSHH-2026-GST-CS_437340.md) | DISTRICT SANITAIRE HAY HASSANI | CASABLANCA |
-| 29/12/2026 11:30 | 14/2026 | [Acquisition de matériels de bureau au profit de l’Académie Régionale de l’Education et de Formation de la Région Tanger ](2026-12-29_14-2026_436861.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |

@@ -2,20 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:40 | 105/FLSHM-MOH/2026 | [Achat de fourniture informatique](2026-12-31_105-FLSHM-MOH-2026_438544.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
-| 31/12/2026 16:25 | 67/2026/CRRAE | [Achat de Fourniture Informatique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-31_67-2026-CRRAE_438624.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 17:00 | 93/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2026-12-31_93-2026-DRF_438640.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 | 31/12/2026 17:30 | 26/2026 | [Acquisition de fournitures informatiques au profit du Centre Régional des Métiers de l'Education et de la Formation de l](2026-12-31_26-2026_438570.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 01/01/2027 14:00 | 94/2026/DRF | [Achat de fournitures informatiques pour le compte du Ministère du Tourisme, de l’Artisanat, et de l’Economie Solidaire -](2027-01-01_94-2026-DRF_438780.md) | Ministère du Tourisme de l'Artisanat et de l'Economie Solidaire-Département du Tourisme- | RABAT |
 
-## Clôturés (441)
+## Clôturés (443)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:25 | 67/2026/CRRAE | [Achat de Fourniture Informatique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-31_67-2026-CRRAE_438624.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 31/12/2026 15:40 | 105/FLSHM-MOH/2026 | [Achat de fourniture informatique](2026-12-31_105-FLSHM-MOH-2026_438544.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 31/12/2026 15:20 | 105/ENSATE/2026 | [Achat de Fournitures Informatiques - Projet de recherche](2026-12-31_105-ENSATE-2026_438541.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 31/12/2026 15:10 | FSBM_BC_145/26 | [Achat de fournitures accessoires pour les écrans interactifs dans le cadre de la digitalisation](2026-12-31_FSBM_BC_145-26_438519.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 15:10 | 13/26 | [Achat de fournitures pour matériel informatique pour répondre aux besoins de la Fédération des Chambres Marocaines de Co](2026-12-31_13-26_438514.md) | Fédération des Chambres Marocaines de Commerce d’Industrie et de Services | RABAT |
@@ -114,5 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | 12/2026 | [Achat de Fourniture pour Matériel Technique et Informatique](2026-12-25_12-2026_435378.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
 | 25/12/2026 16:00 | 15/12/FNC/2026 | [Achat de Piles Bouton Lithium CR2032 3V pour PC.](2026-12-25_15-12-FNC-2026_435369.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 16:00 | 68/2026 | [ACHAT DE FOURNITURE POUR MATERIEL INFORMATIQUE AU PROFIT DU LA DIRECTION PROVINCIALE DE L’AREF-DT A ERRACHIDIA.](2026-12-25_68-2026_435818.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
-| 25/12/2026 15:00 | 90/ENSATE/2026 | [Achat de fournitures informatiques pour les départements de l'ENSA de Tétouan](2026-12-25_90-ENSATE-2026_435635.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 25/12/2026 15:00 | 28/2026 | [Achat de fournitures pour matériel technique et informatique](2026-12-25_28-2026_435402.md) | Commune urbaine de LAHRAOUYINE | MEDIOUNA |

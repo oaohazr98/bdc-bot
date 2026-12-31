@@ -2,22 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (5)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:30 | BCDGST182026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-31_BCDGST182026_438523.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
-| 31/12/2026 16:00 | 132/FSTE-2026 | [Achat de matériel et équipement audiovisuel pour les amphithéatres de la FST](2026-12-31_132-FSTE-2026_438437.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 17:35 | 21/12/FNC/2026 | [Achat de matériel de sonorisation portable](2026-12-31_21-12-FNC-2026_438671.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 19:45 | 25/FNC/2026 | [Achat de matériel audiovisuel](2026-12-31_25-FNC-2026_438709.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 19:45 | 5/FNC/2026 | [Achat de matériel audiovisuel](2026-12-31_5-FNC-2026_438705.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
 | 31/12/2026 20:00 | 15/FNC/2026 | [Achat de matériel audiovisuel](2026-12-31_15-FNC-2026_438717.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 20:15 | 26/FNC/2026 | [Achat de matériel audio visuel](2026-12-31_26-FNC-2026_438720.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (272)
+## Clôturés (274)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:00 | 132/FSTE-2026 | [Achat de matériel et équipement audiovisuel pour les amphithéatres de la FST](2026-12-31_132-FSTE-2026_438437.md) | FACULTE DES SCIENCES ET TECHNIQUES D'ERRACHIDIA | ERRACHIDIA |
+| 31/12/2026 15:30 | BCDGST182026 | [ACHAT DE MATERIEL AUDIO VISUEL](2026-12-31_BCDGST182026_438523.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 31/12/2026 15:25 | 60/2026/BC/AMSSNuR | [Acquisition, installation, intégration, configuration et mise en service de solutions audio, visioconférence et affichag](2026-12-31_60-2026-BC-AMSSNuR_438537.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 31/12/2026 14:35 | FSBM_BC_143/26 | [Achat d'une Station haute performance pour production audiovisuelle dans le cadre de la digitalisation](2026-12-31_FSBM_BC_143-26_438485.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 14:35 | FSBM_BC_142/26 | [Achat de casque de réalité virtuelle dans le cadre des primes d'excellence](2026-12-31_FSBM_BC_142-26_438482.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
@@ -116,5 +116,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:00 | 19/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-23_19-2026-CFPALHOCEIMA_434387.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
 | 23/12/2026 16:00 | 42/2026/INRH/CRDAKHLA | [Achat de téléviseurs Smart TV au profit du Centre Régional de l’INRH à Dakhla.](2026-12-23_42-2026-INRH-CRDAKHLA_434370.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | OUED ED DAHAB |
 | 23/12/2026 15:00 | 78/CUT/2026 | [Achat de fourniture audio-visuel pour la Cité Universitaire de Tétouan.](2026-12-23_78-CUT-2026_434384.md) | CITE UNIVERSITAIRE TETOUAN | TETOUAN |
-| 23/12/2026 15:00 | 159/ESTS/2026 | [ACHAT DE MATERIEL AUDIO VISUEL FICHE TECHNIQUE A ENVOYER AVANT ATTRIBUTION DU BON DE COMMANDE](2026-12-23_159-ESTS-2026_434380.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 23/12/2026 15:00 | 09/12/FNC/2026 | [Achat de matériel d'enseignement pour Amphis de l'Ecole.](2026-12-23_09-12-FNC-2026_434276.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR | AGADIR IDA OU TANANE |

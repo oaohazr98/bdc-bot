@@ -2,17 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:35 | BC88/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-31_BC88-2026-81300_438547.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
-| 31/12/2026 16:00 | 56/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL NADOR](2026-12-31_56-2026_438516.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
-| 31/12/2026 16:00 | 041/2026 | [Achat de fournitures de bureau au profit de la Faculté des Sciences Appliquées.](2026-12-31_041-2026_438333.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 16:10 | 20/2026 | [Achat de fournitures de bureau](2026-12-31_20-2026_438600.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
-| 31/12/2026 16:10 | 02/FNC/FEGA/2026 | [Achat d'encre pour duplicopieurs Riso au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_02-FNC-FEGA-2026_438597.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 16:15 | 03/FNC/FEGA/2026 | [Achat de fournitures de bureau au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_03-FNC-FEGA-2026_438611.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 16:30 | 138/2026 | [Achat des onduleurs pour la polyclinique CNSS Tanger](2026-12-31_138-2026_438581.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 31/12/2026 17:00 | 28/2026/ABHSM | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DE L'ABHSM.](2026-12-31_28-2026-ABHSM_438637.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 17:00 | 66/2026/81700 | [Achat des fournitures de bureau pour la polyclinique CNSS SETTAT](2026-12-31_66-2026-81700_438603.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 17:00 | 68/2026/81700 | [achat fournitures informatique pour la polyclinique CNSS SETTAT.](2026-12-31_68-2026-81700_438601.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
@@ -23,10 +16,17 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 04/01/2027 12:00 | 15/2026/SDR-CSD | [Achat de fournitures de bureau pour le compte de la société de Développement Régional Casablanca Settat Développement](2027-01-04_15-2026-SDR-CSD_438813.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 07/01/2027 09:00 | 10/RDT/2026 | [ACHAT DE FOURNITURES DE BUREAU ET DE PAPETERIE AU PROFIT DU CONSEIL DE LA RÉGION DRÂA-TAFILALET.](2027-01-07_10-RDT-2026_438809.md) | REGION DE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (775)
+## Clôturés (782)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:30 | 138/2026 | [Achat des onduleurs pour la polyclinique CNSS Tanger](2026-12-31_138-2026_438581.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
+| 31/12/2026 16:15 | 03/FNC/FEGA/2026 | [Achat de fournitures de bureau au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_03-FNC-FEGA-2026_438611.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:10 | 20/2026 | [Achat de fournitures de bureau](2026-12-31_20-2026_438600.md) | FONDS DE SOLIDARITE CONTRE LES EVENEMENTS CATASTROPHIQUES | RABAT |
+| 31/12/2026 16:10 | 02/FNC/FEGA/2026 | [Achat d'encre pour duplicopieurs Riso au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_02-FNC-FEGA-2026_438597.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 56/2026 | [ACHAT DE LA FOURNITURE DE BUREAU AU PROFIT DE CFPL NADOR](2026-12-31_56-2026_438516.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
+| 31/12/2026 16:00 | 041/2026 | [Achat de fournitures de bureau au profit de la Faculté des Sciences Appliquées.](2026-12-31_041-2026_438333.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 15:35 | BC88/2026/81300 | [Achat de fournitures de bureau au profit de la polyclinique CNSS ZIRAOUI](2026-12-31_BC88-2026-81300_438547.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 31/12/2026 15:15 | 19/2026 | [Achat de fournitures pour matériels informatiques pour le compte du Programme de Valorisation Durable des Ksour et Kasba](2026-12-31_19-2026_438527.md) | DIRECTEUR NATIONAL DU PROGRAMME DE VALORISATION DURABLE DES KSOUR ET KASBAH | RABAT |
 | 31/12/2026 15:15 | 92/12/FNC2026 | [Achat de fournitures de bureau en faveur du laboratoire de recherche GEAMDD](2026-12-31_92-12-FNC2026_438430.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:00 | 18/2026 | [Achat de fournitures de bureau pour le compte du Programme de Valorisation Durable des Ksour et Kasbah du Maroc](2026-12-31_18-2026_438513.md) | DIRECTEUR NATIONAL DU PROGRAMME DE VALORISATION DURABLE DES KSOUR ET KASBAH | RABAT |
@@ -120,10 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 14:15 | 87/ONSSA/DRFM/2026 | [Achat de fournitures du Bureau destinées à la Direction régionale de l’ONSSA de Fès-Meknès](2026-12-28_87-ONSSA-DRFM-2026_437045.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | MEKNES |
 | 28/12/2026 14:00 | 08/AMDIE/2026 | [Achat de fournitures de bureau pour le compte de l'AMDIE.](2026-12-28_08-AMDIE-2026_436921.md) | AGENCE MAROCAINE DE DEVELOPPEMENT DES INVESTISSEMENTS ET DES EXPORTATIONS | RABAT |
 | 28/12/2026 14:00 | 26/2026/ABHSM | [ACHAT DE FOURNITURES DE BUREAU POUR LE COMPTE DE L'ABHSM.](2026-12-28_26-2026-ABHSM_436684.md) | AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA | AGADIR IDA OU TANANE |
-| 28/12/2026 13:30 | 72/2026 | [Achat de boîtes à suggestions et à réclamations destinées aux différents centres de santé relevant de la délégation prov](2026-12-28_72-2026_436492.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ZAGOURA | ZAGORA |
-| 28/12/2026 13:00 | 19/2026 | [Fournitures de bureau au profit de la commune de Souk l’Qolla](2026-12-28_19-2026_436144.md) | Collectivité Territoriale de SOUK L'QOLLA | LARACHE |
-| 28/12/2026 13:00 | 17/2026 | [Achat de fournitures de bureau pour le compte de la direction provinciale de l’éducation nationale, du préscolaire et du](2026-12-28_17-2026_436428.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
-| 28/12/2026 12:00 | 26/2026/CRRAK | [Achat de fourniture de bureau](2026-12-28_26-2026-CRRAK_436208.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
-| 28/12/2026 12:00 | 09/12/FNC/2026 | [Achat de fourniture de bureau au profit de l’ENSIASD Taroudant](2026-12-28_09-12-FNC-2026_436621.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
-| 28/12/2026 12:00 | 33/2026 | [Achat de Fournitures de bureau et informatique au profit des services administratives de la direction Provinciale de L’A](2026-12-28_33-2026_436744.md) | DIRECTION PROVINCIALE DE L'ACADEMIE REGIONALE DE L’EDUCATION ET DE LA FORMATION A LA PROVINCE D’AL-HOCEIMA | AL HOCEIMA |
-| 28/12/2026 12:00 | 21/FLSHM/2026 | [Achat de fournitures de bureau au profit de la faculté des lettres et des sciences humaines de Marrakech](2026-12-28_21-FLSHM-2026_437081.md) | Faculté des lettres et des sciences humaines Marrakech | MARRAKECH |

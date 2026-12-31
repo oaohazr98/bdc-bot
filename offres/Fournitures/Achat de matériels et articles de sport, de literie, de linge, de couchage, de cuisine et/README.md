@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:00 | 18/12/FNC/2026 | [Achat de matériel et articles de cuisine](2026-12-31_18-12-FNC-2026_438583.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 31/12/2026 16:15 | 180/2026 | [Acquisition d'articles de sport](2026-12-31_180-2026_438598.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 31/12/2026 16:20 | 181/2026 | [Acquisition d'une table de ping-pong](2026-12-31_181-2026_438612.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
 | 05/01/2027 10:00 | 16/2026 | [Achat de linge hospitalier (draps, couvertures, Protège oreiller imperméable, Oreiller et housses de matelas) au profit ](2027-01-05_16-2026_438138.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (301)
+## Clôturés (305)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:20 | 181/2026 | [Acquisition d'une table de ping-pong](2026-12-31_181-2026_438612.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
+| 31/12/2026 16:15 | 180/2026 | [Acquisition d'articles de sport](2026-12-31_180-2026_438598.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 31/12/2026 16:00 | 18/12/FNC/2026 | [Achat de matériel et articles de cuisine](2026-12-31_18-12-FNC-2026_438583.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 15:25 | 129/2026/81000 | [Achat de divers matériel de cuisine pour la polyclinique CNSS Hay Hassani](2026-12-31_129-2026-81000_438506.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 31/12/2026 14:30 | 509/ENA/2026 | [Fourniture de chaises de restaurant monobloc en polypropylène, avec accoudoirs intégrés, assise et dossier perforés, des](2026-12-31_509-ENA-2026_438447.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 31/12/2026 13:00 | AVBC87/ENSC/2026 | [Achat de matériels de cuisine](2026-12-31_AVBC87-ENSC-2026_438375.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
@@ -113,7 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 30/2026 | [Achat de machine à laver professionnel](2026-12-25_30-2026_435526.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 25/12/2026 12:00 | 48/2026 | [ACHAT D ARTICLES DE SPORT](2026-12-25_48-2026_435374.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 25/12/2026 12:00 | 20/DR-CASABLANCA/2026 | [l’acquisition du matériel pour le centre de protection sociale Commune de Had Soualem à Berrechid relevant de la Directi](2026-12-25_20-DR-CASABLANCA-2026_435188.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - CASABLANCA SETTAT | BERRECHID |
-| 24/12/2026 17:00 | 16/DR-BENIMELLAL/2026 | [Acquisition du matériel de cuisine destiné aux centres relevant à la Direction régionale et directions provinciales rele](2026-12-24_16-DR-BENIMELLAL-2026_435242.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | BENI MELLAL, KHOURIBGA |
-| 24/12/2026 16:30 | 82/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-24_82-2026-SAD-GSTTTA_435108.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 24/12/2026 16:20 | 03-26-BF-FD-CMC | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et de buanderie : Achat d’article](2026-12-24_03-26-BF-FD-CMC_435082.md) | OFPPT/ DIRECTION REGIONALE MARRAKECH-SAFI | MARRAKECH |
-| 24/12/2026 15:30 | 44-2026 | [Achat de linges pour l’hôpital sidi Othmane relevant du District Sanitaire Moulay Rachid.](2026-12-24_44-2026_435106.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |

@@ -2,17 +2,16 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (290)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:00 | 29/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_29-SB-BC-2026_438528.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 16:30 | 30/SB-BC/2026 | [Achat de produits D'hygiène et de désinfection pour les établissements scolaires relevant de la direction provinciale de](2026-12-31_30-SB-BC-2026_438536.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
-
-## Clôturés (288)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 31/12/2026 16:00 | 29/SB-BC/2026 | [ACHAT DES PRODUITS D'HYGIENE ET BAIN POUR LES INTERNES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_29-SB-BC-2026_438528.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
 | 31/12/2026 14:00 | 103/2026 | [Achat de produits d’entretien](2026-12-31_103-2026_438357.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
 | 31/12/2026 13:15 | BC31/2026/ABHM | [Achat de détergent, produits de Nettoyage et de droguerie.](2026-12-31_BC31-2026-ABHM_438405.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 31/12/2026 10:00 | 21/2026 | [ACHAT DE PRODUIT DE NETTOYAGE AU COMPTE DE LA C.T DRARGA.](2026-12-31_21-2026_425740.md) | Commune de DRARGUA | MAROC, AGADIR IDA OU TANANE |
@@ -111,5 +110,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 20/12/2026 14:00 | 44-bc-2026 | ❌ [Décision d’annulation de l’avis d’achat sur bon de commande n° 39-bc-2026 Le Président de la commune de boumalne dades d](2026-12-20_44-bc-2026_433087.md) | Commune urbaine de BOUMALNE-DADES | TINGHIR |
 | 20/12/2026 13:00 | 27/CTAAI/2026 | [Achat de produits désinfectants](2026-12-20_27-CTAAI-2026_433224.md) | Commune rurale de AIT AISSI IHAHANE | ESSAOUIRA |
 | 20/12/2026 12:00 | 15/2026 | [Achat de produits d’entretien et de nettoyage](2026-12-20_15-2026_415069.md) | Commune EL GANTOUR | YOUSSOUFIA |
-| 19/12/2026 22:00 | 37/2026 | [ACHAT DE PRODUITS DESINFECTANTS](2026-12-19_37-2026_432880.md) | GROUPEMENT DE COLLECTIVITES TERRITORIALES "JIBAL LAYACHI MELOUYA" POUR LA PRESERVATION DE L'HYGIENE | MIDELT |
-| 19/12/2026 22:00 | 79/2026 | [entretien et renouvellement de petit matériel](2026-12-19_79-2026_432891.md) | Commune de BOUMIA | MIDELT |

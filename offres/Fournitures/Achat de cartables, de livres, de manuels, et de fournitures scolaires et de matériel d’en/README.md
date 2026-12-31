@@ -2,13 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:00 | 43/2026 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-31_43-2026_438582.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
-| 31/12/2026 16:00 | QH07/2026 | [Passation d’un bon de commande relatif à l’achat de fournitures scolaires destinés à la formation pour les filières de l](2026-12-31_QH07-2026_438568.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
-| 31/12/2026 16:00 | 106/FLSHM-MOH/2026 | [Achat de matériel d'enseignement](2026-12-31_106-FLSHM-MOH-2026_438565.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 31/12/2026 17:30 | 19/2026 | ❌ [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_19-2026_438065.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 31/12/2026 17:45 | 257/2026 | [Achat de matériel d'enseignement au profit de l'ENSA Safi](2026-12-31_257-2026_438677.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 18:00 | 20/2026 | [Fournitures scolaires destinées aux établissements scolaires relevant de la direction du MENPFPQ à Settat.](2026-12-31_20-2026_438102.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
@@ -21,10 +18,13 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:35 | 212/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_212-ESTS-2026_438748.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 
-## Clôturés (216)
+## Clôturés (219)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:00 | 43/2026 | [Achat de fournitures d’enseignements dans le cadre des activités parascolaires pour les établissements scolaires relevan](2026-12-31_43-2026_438582.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI KACEM | SIDI KACEM |
+| 31/12/2026 16:00 | QH07/2026 | [Passation d’un bon de commande relatif à l’achat de fournitures scolaires destinés à la formation pour les filières de l](2026-12-31_QH07-2026_438568.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
+| 31/12/2026 16:00 | 106/FLSHM-MOH/2026 | [Achat de matériel d'enseignement](2026-12-31_106-FLSHM-MOH-2026_438565.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
 | 31/12/2026 14:00 | 97/MR/2026 | [Achat de matières et fournitures d'enseignement pour la direction provinciale de Marrakech](2026-12-31_97-MR-2026_438439.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MARRAKECH | MARRAKECH |
 | 31/12/2026 14:00 | 61/2026 | [Achat de matériel d’enseignement dans le cadre des primes d’excellence](2026-12-31_61-2026_438429.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
 | 31/12/2026 13:30 | FSBM_BC_139/26 | [Achat de matériel d'enseignements dans le cadre de la digitalisation](2026-12-31_FSBM_BC_139-26_434001.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
@@ -122,6 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 23/12/2026 15:30 | 20/2026 | [Achat de matériel d'enseignement au profit de l'École Supérieure de Technologie de Tétouan (ESTT).](2026-12-23_20-2026_433936.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE TETOUAN | TETOUAN |
 | 23/12/2026 15:00 | 24/EXP/2026 | [Achat de Fournitures d'enseignement au profit des établissements scolaires relevant de la Direction Provinciale de TAOUR](2026-12-23_24-EXP-2026_433948.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT | TAOURIRT |
 | 23/12/2026 15:00 | 37/2026 | [ACHAT DES LIVRES POUR LA REMISE EN PRIX.](2026-12-23_37-2026_434345.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 23/12/2026 14:30 | 28/SB-BC/2026 | [ACHAT DE FOURNITURES D'ENSEIGNEMENT POUR LES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BENNO](2026-12-23_28-SB-BC-2026_434171.md) | DIRECTION PROVINCIAL SIDI BENNOUR | SIDI BENNOUR |
-| 23/12/2026 14:00 | 89/I2S/2026 | [Achat de matériel d’enseignement dans le cadre du projet de recherche « les plantes médicinales et récupération sportive](2026-12-23_89-I2S-2026_434250.md) | INSTITUT DES SCIENCES DU SPORT - SETTAT | SETTAT |
-| 23/12/2026 12:10 | 41/BC/2026 | [ACHAT DE FOURNITURES D’ENSEIGNEMENT AU PROFIT DE LA DIRECTION PROVINCIALE DE MIDELT](2026-12-23_41-BC-2026_434092.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE MIDELT | MIDELT |

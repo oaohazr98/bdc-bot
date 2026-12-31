@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (22)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:40 | 178/2026 | [Prestation de pause-café améliorée pour le 21 janvier 2027](2026-12-31_178-2026_438557.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 31/12/2026 16:00 | 19/CPMAC/2026 | [Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occasio](2026-12-31_19-CPMAC-2026_438230.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
-| 31/12/2026 16:30 | 19/12/FNC/2026 | [Couverture des besoins en réception de la Faculté Chariaa Ait Melloul](2026-12-31_19-12-FNC-2026_438625.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 17:00 | 59/2026 | [Réception à l’occasion de l’Organisation d’un séminaire sous le thème sous le thème « صعوبة المقاولة » au profit de la C](2026-12-31_59-2026_438626.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 17:30 | BC65-2026 | [Pause café et service a l'occasion d'une visite de la commission provincial](2026-12-31_BC65-2026_436512.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
 | 31/12/2026 17:35 | BC66-2026 | [frais de restauration au profit du personnel de l'établissement](2026-12-31_BC66-2026_438672.md) | DIRECTION DE LA PRISON AGRICOLE DE ROMMANI | KHEMISSET |
@@ -29,11 +26,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 10:00 | BC-275-ISSS-2026 | [Prestation de restauration pour l’Institut Supérieur des Sciences de la Santé -Settat.](2027-01-04_BC-275-ISSS-2026_438845.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 04/01/2027 12:00 | 54/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2027-01-04_54-2026-DPJL_438760.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
 | 04/01/2027 12:00 | 01/2027 | [Frais de restauration et de réception pour l'organisation des activités scientifiques de la Faculté Sciences Juridiques ](2027-01-04_01-2027_438847.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
+| 04/01/2027 12:30 | 02/2027 | [Frais d'hébergement des invites aux activités scientifiques de la faculté Sciences Juridiques et Politiques de Fès (hébe](2027-01-04_02-2027_438866.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
+| 05/01/2027 10:00 | 49/2026/OFPPT/DRBK | [Prestation de pause-café au profit des participants à la formation continue organisée au sein de la CMC Béni Mellal pour](2027-01-05_49-2026-OFPPT-DRBK_438869.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 
-## Clôturés (579)
+## Clôturés (582)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:30 | 19/12/FNC/2026 | [Couverture des besoins en réception de la Faculté Chariaa Ait Melloul](2026-12-31_19-12-FNC-2026_438625.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 31/12/2026 16:00 | 19/CPMAC/2026 | [Prestation d'hébergement au profit des marins pêcheurs, des membres, du personnel et des invités de la CPMAC à l'occasio](2026-12-31_19-CPMAC-2026_438230.md) | CHAMBRE DES PECHES MARITIMES ATLANTIQUE CENTRE AGADIR | MAROC, AGADIR IDA OU TANANE |
+| 31/12/2026 15:40 | 178/2026 | [Prestation de pause-café améliorée pour le 21 janvier 2027](2026-12-31_178-2026_438557.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 15:20 | 73/12/FNC/2026 | [Frais de réception au profit des invités participants au colloque « تقديم كتاب سوس الانسان والمجال والتاريخ » Organisé à](2026-12-31_73-12-FNC-2026_437733.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:15 | 91/12/FNC/2026 | [Frais de réception au profit des invités participants au colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية الت](2026-12-31_91-12-FNC-2026_438292.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 14:00 | 27/2026/ABHDON | [Prestation d’hébergement en hôtel 4* et 3* pour la réunion du conseil d’administration de l’Agence du Bassin hydraulique](2026-12-31_27-2026-ABHDON_438401.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM, TAN-TAN |
@@ -131,6 +133,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 15:00 | 107/2026/CRRAR | ❌ [Prestations de restauration (pause-café et déjeuner) pour 50 personnes, le mardi 23 mars 2027 dans le cadre de l’Atelier](2026-12-25_107-2026-CRRAR_435654.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 25/12/2026 15:00 | 91/ENSATE/2026 | [Hébergement dans le cadre d'une soutenance d'habilitation.](2026-12-25_91-ENSATE-2026_435639.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
 | 25/12/2026 14:40 | 33/2026 | [Externalisation des prestations d’accueil et d’orientation des malades pour le compte de l’hôpital et le centre des cons](2026-12-25_33-2026_435681.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-| 25/12/2026 14:30 | 09/2026 | [Prestations de réception et de restauration au profit des invités du laboratoire LAREJS de la Faculté des Sciences Jurid](2026-12-25_09-2026_435674.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
-| 25/12/2026 14:00 | 66/12/FNC/2025 | [frais de restauration des invitées de la faculté des lettres et des sciences humaines](2026-12-25_66-12-FNC-2025_435594.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 14:00 | 65/12/FNC/2026 | [frais de réception des invitées de la faculté des lettres et des sciences humaines](2026-12-25_65-12-FNC-2026_435585.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

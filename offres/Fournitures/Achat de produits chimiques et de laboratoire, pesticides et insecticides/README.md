@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 16:00 | 119/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_119-FSR-2026_438348.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 18:00 | 132/FSSM/2026 | [Achat de matière première au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-31_132-FSSM-2026_438661.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 31/12/2026 20:00 | 83/FSTBM/2026 | [Achat de produits chimiques pour le Laboratoire de Génie Biologique de la Faculté des Sciences et Techniques de Béni Mel](2026-12-31_83-FSTBM-2026_438706.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 20:35 | 85/FSTBM/2026 | [Achat de produits et consommables de laboratoire pour la Faculté des Sciences et Techniques de Béni Mellal](2026-12-31_85-FSTBM-2026_438708.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -14,10 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 04/01/2027 12:00 | 18/2026 | [Achat de réactif de laboratoire pour le compte de l'Hôpital de référence de Khemisset et ses annexes.](2027-01-04_18-2026_438772.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 04/01/2027 12:00 | 11/2026/INRH/CRN | [ACHAT DE PRODUITS CHIMIQUES POUR LSSMM DU CENTRE RÉGIONAL NADOR](2027-01-04_11-2026-INRH-CRN_438837.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
 
-## Clôturés (151)
+## Clôturés (152)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:00 | 119/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_119-FSR-2026_438348.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 12:00 | 0039-2026 | [Achat de produits chimiques, au profit de la direction régionale de l’Office National de Sécurité Sanitaire des Produits](2026-12-31_0039-2026_438280.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 30/12/2026 21:30 | 241/2026 | [Achat de produit chimique au profit de l'ENSA Safi (Q)](2026-12-30_241-2026_438156.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 18:00 | 26/2026 | [Achat de matières d’œuvre et petit outillage des Additifs alimentaires chimiques spécifiques destinés à la formation au ](2026-12-30_26-2026_438096.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AGROALIMENTAIRE ET PLASTURGIE A CASABLANCA | MAROC, CASABLANCA |
@@ -117,4 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 10:30 | 62/ONSSA/DR-RSK/2026 | [Achat de capsules de phéromones au profit des services de la Direction Régionale de l’ONSSA de Rabat-Salé-Kénitra.](2026-12-17_62-ONSSA-DR-RSK-2026_430492.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION RABAT - SALE - KENITRA | RABAT |
 | 17/12/2026 10:00 | 83/2026/CRRAR | [Achat de Produits chimiques pour le Centre Régional de la Recherche Agronomique de Rabat dans le cadre du projet MCRDV](2026-12-17_83-2026-CRRAR_426939.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
 | 17/12/2026 10:00 | 92/2026INRH/CRT | [Achat de produits chimiques pour LSSMM-CR-TANGER (envoi des fiches techniques avants la date d’ouverture)](2026-12-17_92-2026INRH-CRT_430485.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | TANGER-ASSILAH |
-| 16/12/2026 14:00 | 244/2026 | [ACHAT DE REACTIFS POUR AUTOMATE DE BIOCHIMIE POUR DISTRICT SANITAIRE DE CHEFCHAOUEN.](2026-12-16_244-2026_430235.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |

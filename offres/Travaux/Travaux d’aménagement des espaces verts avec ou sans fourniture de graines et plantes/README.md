@@ -2,17 +2,17 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
+
+## Clôturés (89)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 16:20 | 57/2026/DRPS | [Aménagement d'espaces verts, installation d'un réseau d'irrigation, fourniture de plantes et travaux divers de réparatio](2026-12-31_57-2026-DRPS_438591.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
-| 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
-
-## Clôturés (88)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 12:30 | 256/2026 | [Fourniture et travaux de plantation du Gazon sur l'espace vert de la FSTT.](2026-12-31_256-2026_438308.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
 | 31/12/2026 12:03 | 21/2026/CTT | [AMENAGEMENT D’UN ESPACE VERT A KSER TALTFRAOUT LA COMMUNE TERRITORIALE TADIGHOUST.](2026-12-31_21-2026-CTT_438290.md) | Commune rurale de TADIGHOUST | ERRACHIDIA |
 | 30/12/2026 21:25 | 16/12/FNC/2026 | [Exécution des Travaux d’aménagement des espaces verts sur une surface d’environ 1540 m2 de l’ENSIASD Taroudant.](2026-12-30_16-12-FNC-2026_438150.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |

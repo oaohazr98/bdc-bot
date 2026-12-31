@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 16:35 | 133/2026/PSSINARA | [l’achat de détendeurs d’oxygène à prise rapide pour bouteilles d’oxygène au profit de la Polyclinique CNSS INARA](2026-12-31_133-2026-PSSINARA_438630.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
-
-## Clôturés (25)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 14:00 | 55-2026 | [Achat des filtres et manches destinés aux isolateurs de chimiothérapie de marque NuAire PharmaGard, modèle NU-SPR797-400](2026-12-30_55-2026_437727.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 28/12/2026 11:00 | 53-2026 | [Achat des filtres et manches destinés aux isolateurs de chimiothérapie de marque NuAire PharmaGard, modèle NU-SPR797-400](2026-12-28_53-2026_436946.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 | 28/12/2026 10:30 | 130/2026/PSSINARA | [l’achat de détendeurs d’oxygène à prise rapide pour bouteilles d’oxygène au profit de la Polyclinique CNSS INARA](2026-12-28_130-2026-PSSINARA_436822.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |

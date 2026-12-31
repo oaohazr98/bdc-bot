@@ -6,15 +6,16 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:40 | 58/2026 | [Achat de bouteille d’eau minérale (33cl)](2026-12-31_58-2026_438555.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 31/12/2026 17:15 | 20/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES](2026-12-31_20-12-FNC-2026_438652.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 22:30 | 28/DR-LAAYOUNE/2026 | [Achat de denrées alimentaires destinées aux personnes en difficulté relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_28-DR-LAAYOUNE-2026_438747.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
 | 04/01/2027 10:00 | 58/2026/DRPS | [Achat de produits alimentaires (épicerie, conserves, pain, viandes, volailles, poissons frais, fruits et légumes) pour l](2027-01-04_58-2026-DRPS_438836.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
+| 05/01/2027 12:00 | 127/2026/INRH/DGMN | [Fourniture et ravitaillement en vivres pour la campagne en mer du navire de recherche AL AMIR MOULAY ABDALLAH](2027-01-05_127-2026-INRH-DGMN_438799.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
 
-## Clôturés (139)
+## Clôturés (140)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 15:40 | 58/2026 | [Achat de bouteille d’eau minérale (33cl)](2026-12-31_58-2026_438555.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 31/12/2026 15:07 | 19/12/FNC/2026 | [Achat des produits alimentaires au profit de l’ENSIASD Taroudant](2026-12-31_19-12-FNC-2026_438504.md) | ECOLE NATIONALE SUPERIEURE DE L'INTELLIGENCE ARTIFICIELLE ET SCIENCES DES DONNEES TAROUDANT | TAROUDANNT |
 | 31/12/2026 15:00 | 58/2026 | [Achat de produits alimentaires à usage humain pour les personnes démunies de la commune Mechouar Fès - Jdid .](2026-12-31_58-2026_438368.md) | Commune urbaine de MECHOUAR FES JDID | FES |
 | 31/12/2026 14:42 | 125/2026/81000 | [Achats produits alimentaire](2026-12-31_125-2026-81000_438492.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
@@ -114,4 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 15:40 | 163/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES BESOINS DU SECRETARIAT GENERAL DE LA PROVINCE DE BENSLIMANE](2026-12-14_163-2026_429426.md) | GOUVERNEUR DE BENSLIMANE | MAROC, BENSLIMANE |
 | 14/12/2026 15:00 | OFP/DRFM/CFSOCIAL/N03/2026 | [Achat de produits alimentaires pour usage humain ; matière d’œuvre destinés à la formation au profit du Complexe de Form](2026-12-14_OFP-DRFM-CFSOCIAL-N03-2026_428098.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOCIAL FES | MAROC, FES |
 | 14/12/2026 12:00 | 45/CRIMS/2026 | [Achat de produits alimentaires pour usage humains pour le Centre Régional d'Investissement Marrakech - Safi](2026-12-14_45-CRIMS-2026_426546.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION MARRAKECH-SAFI | MARRAKECH |
-| 14/12/2026 12:00 | 30/DTR/2026 | [l’achat de produits alimentaires destinés aux réceptions organisées par la DTR](2026-12-14_30-DTR-2026_427099.md) | LA DIRECTION DES TRANSPORTS ROUTIERS | RABAT |

@@ -2,15 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 15:30 | 109/2026 | [Travaux d’installation d’une porte coulissante ou battante automatique hermétique y compris la pose, les essais et la mi](2026-12-31_109-2026_438509.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
-| 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 16:00 | 98/2026/PSSAGADIR | [Travaux Mise à niveau des mesures de sécurités des installations techniques au nivea des locaux technique de la Polyclin](2026-12-31_98-2026-PSSAGADIR_438538.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 16:05 | 66/2026/CRRAE | [Travaux d’agencement et d’installation d’équipement technique pour le centre régional de la recherche agronomique Errach](2026-12-31_66-2026-CRRAE_438590.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 31/12/2026 16:55 | 116/2026 | [La mise en sécurité des fluides médicaux par le Changement des installations fluides au profit de la polyclinique CNSS K](2026-12-31_116-2026_438644.md) | POLYCLINIQUE CNSS – KENITRA | MAROC, KENITRA |
 | 31/12/2026 16:55 | 134/2026/81000 | [Acquisition et installation des portes en inox au profit de la Polyclinique CNSS Hay Hassani.](2026-12-31_134-2026-81000_438636.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 17:30 | 134/2026/PSSINARA | [la mise en sécurité du générateur d’oxygène et fluides médicaux pour la polyclinique CNSS Inara,](2026-12-31_134-2026-PSSINARA_438664.md) | POLYCLINIQUE CNSS - INARA | CASABLANCA |
@@ -23,10 +18,15 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 04/01/2027 13:00 | 89/2026 | [Travaux d'éclairage public à Souk Tlat et Marché municipal d'Inezgane.](2027-01-04_89-2026_438849.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (226)
+## Clôturés (231)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 16:05 | 66/2026/CRRAE | [Travaux d’agencement et d’installation d’équipement technique pour le centre régional de la recherche agronomique Errach](2026-12-31_66-2026-CRRAE_438590.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 31/12/2026 16:00 | 100/2026/PSSAGADIR | [Fourniture et installation d’une centrale d’oxygéne 2*5 au profil de la polyclinique CNSS Agadir.](2026-12-31_100-2026-PSSAGADIR_438550.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 99/2026/PSSAGADIR | [Installation et mise en service d’un détecteur adressable biotechnologie optique optique et thermique au profil de la po](2026-12-31_99-2026-PSSAGADIR_438543.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 16:00 | 98/2026/PSSAGADIR | [Travaux Mise à niveau des mesures de sécurités des installations techniques au nivea des locaux technique de la Polyclin](2026-12-31_98-2026-PSSAGADIR_438538.md) | POLYCLINIQUE CNSS – AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 15:30 | 109/2026 | [Travaux d’installation d’une porte coulissante ou battante automatique hermétique y compris la pose, les essais et la mi](2026-12-31_109-2026_438509.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 15:25 | 131/2026/81000 | [Achat de matériels de stérilisation](2026-12-31_131-2026-81000_438511.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 15:00 | 128/2026/81000 | [Acquisition et installation des espaces de déshabillage au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_128-2026-81000_438468.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 15:00 | 102-2026-BF | [Acquisition et installation de matériel et de câblage des réseaux informatique, téléphonique et électrique dans le cadre](2026-12-31_102-2026-BF_438443.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
@@ -122,8 +122,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 13:00 | 22/2026 | [Entretien courant des ouvrages d'éclairage public profit de La commune d’ABDELGHAYA SOUAHEL](2026-12-21_22-2026_432665.md) | Commune ABDELGHAYA SOUAHEL | MAROC, AL HOCEIMA |
 | 21/12/2026 12:00 | 15-2026 | [Fourniture et installation de climatiseurs et d'un système de sonorisation au profit du CRMEF SOUSS MASSA-siège principa](2026-12-21_15-2026_433034.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
 | 21/12/2026 12:00 | 56F/2026 | [Fourniture et pose d’une installation solaire photovoltaïque hybride pour le grand bâtiment administratif de la Faculté ](2026-12-21_56F-2026_433053.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
-| 21/12/2026 11:00 | 60-2026-CNSSDRO | [Fourniture, installation et mise en service d’un écran interactif 98 pouces et une table de mixage au niveau de la Direc](2026-12-21_60-2026-CNSSDRO_431465.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, OUJDA-ANGAD |
-| 21/12/2026 11:00 | 08/2026 | [Travaux d’aménagement des cimetières aux douars : Ait Belhcen, Ihandar, Ait laabas, ouaouamatret , Inmel , Aabari , Ait ](2026-12-21_08-2026_432672.md) | Commune rurale de EN-NZALA | MIDELT |
-| 21/12/2026 10:00 | 62-2026-CNSSDRO | [Fourniture, installation et mise en service d’un onduleur online double conversion pour l’alimentation secourue de l’age](2026-12-21_62-2026-CNSSDRO_431476.md) | CNSS DIRECTION REGIONALE DE L'ORIENT | MAROC, NADOR |
-| 21/12/2026 10:00 | 35/12/FNC2026 | [Achat de projecteur et luminaire solaire pour le compte de la Faculté des Lettres et des Sciences Humaines d’Agadir](2026-12-21_35-12-FNC2026_432415.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 21/12/2026 10:00 | 30/2026 | [Travaux d’installation des stores pour salle de réunion au sein de l’Université Sidi Mohamed Ben Abdellah de Fes.](2026-12-21_30-2026_433491.md) | PRESIDENCE DE L'UNIVERSITE SIDI MOHAMED BEN ABDELLAH | MAROC, FES |
