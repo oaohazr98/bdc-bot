@@ -2,14 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 10:00 | 21/2026 | [Aquisition de pupitres au profit des établissements scolaires relevant de la direction provinciale de l’AREFTTH a Tétoua](2026-12-31_21-2026_438067.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
-| 31/12/2026 12:00 | 51/BC/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-31_51-BC-2026_438261.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 18-2026 | [achat de mobilier d'enseignement au profit du CRMEF SOUSS MASSA-siège principal à inzegane](2026-12-31_18-2026_438115.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
-| 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
 | 31/12/2026 13:00 | 124/FSR/2026 | [Achat de mobilier d'enseignement pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_124-FSR-2026_438330.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 14:30 | 67/12/FNC/2026 | [Achat de mobilier de bureau](2026-12-31_67-12-FNC-2026_438445.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 31/12/2026 15:00 | 260/2026 | [ACHAT DE MOBILIER D'ENSEIGNEMENT](2026-12-31_260-2026_438500.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |
@@ -21,10 +17,14 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 22:00 | 29/2026/FDAS | [Achat de matériels d’enseignement pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanc](2026-12-31_29-2026-FDAS_438731.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
 | 31/12/2026 23:30 | 512/ENA/2026 | [Acquisition de mobilier pédagogique au profit de l’École Nationale d’Agriculture de Meknès.](2026-12-31_512-ENA-2026_438752.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 
-## Clôturés (67)
+## Clôturés (71)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:30 | 35-2026 | ❌ [Décision d'annulation du bon de commande N°32-2026 le Président de la commune ELFAID Lent décide d'annulation de l’avis ](2026-12-31_35-2026_411416.md) | C.T.de EL FAID | MAROC, TAROUDANNT |
+| 31/12/2026 12:00 | 51/BC/2026 | [Achat de mobilier d'enseignement pour les centres du 2ème chance nouvelle génération relevant de la Direction Provincial](2026-12-31_51-BC-2026_438261.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 18-2026 | [achat de mobilier d'enseignement au profit du CRMEF SOUSS MASSA-siège principal à inzegane](2026-12-31_18-2026_438115.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION SOUSS MASSA | INEZGANE-AIT MELLOUL |
+| 31/12/2026 10:00 | 21/2026 | [Aquisition de pupitres au profit des établissements scolaires relevant de la direction provinciale de l’AREFTTH a Tétoua](2026-12-31_21-2026_438067.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
 | 30/12/2026 17:40 | 56/2026 | [Poste marguerite avec séparation et support unité centrale et Bureau professeur](2026-12-30_56-2026_438028.md) | ECOLE SUPERIEURE ROI FAHD DE TRADUCTION | TANGER-ASSILAH |
 | 30/12/2026 16:30 | 39/FNC/2026 | [Achat de matériel scientifique](2026-12-30_39-FNC-2026_438010.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - OUARZAZATE | OUARZAZATE |
 | 30/12/2026 16:00 | 15/12/FNC/2026 | [Achat des stores occultantes pour le compte de la Faculté de Médecine et de Pharmacie- Laayoune.](2026-12-30_15-12-FNC-2026_437882.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE LAAYOUNE | LAAYOUNE |

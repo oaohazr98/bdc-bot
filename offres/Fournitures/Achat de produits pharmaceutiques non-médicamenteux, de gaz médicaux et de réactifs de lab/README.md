@@ -2,12 +2,13 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 13:00 | BC29/2026 | [ACHAT DE CONSOMMABLES PHARMACEUTIQUES POUR LE DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC29-2026_438392.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 04/01/2027 10:00 | 48-2026 | [achats des produits chimiques pour CS SALAMA 3 relevant du District Sanitaire Moulay Rachid](2027-01-04_48-2026_438766.md) | DISTRICT SANITAIRE MOULAY RACHID | CASABLANCA |
+| 05/01/2027 10:00 | 23/2026 | [Achat d'oxygène médical en bouteille (y compris consigne) pour les établissements sanitaires du District Sanitaire Sidi ](2027-01-05_23-2026_438812.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 
 ## Clôturés (111)
 

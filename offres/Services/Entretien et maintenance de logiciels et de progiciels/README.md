@@ -2,9 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 05/01/2027 09:30 | 37/2026 | [La maintenance du progiciel du Parfeu pour le compte de l'Agence Urbaine de Taza-Taounate au titre de l'année 2027](2027-01-05_37-2026_438832.md) | AGENCE URBAINE DE TAZA | TAZA |
 
 ## Clôturés (27)
 

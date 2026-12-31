@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:00 | 171/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-31_171-2026_438307.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 31/12/2026 12:00 | 175/2026/FSJES/UMI | [IMPRESSON DES CHEMISES À RABATS](2026-12-31_175-2026-FSJES-UMI_438285.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
-| 31/12/2026 12:00 | 57/2026 | [Impression pour la conférence « The 3rd International Workshop on Artificial Intelligence, Mechanical and Civil Engineer](2026-12-31_57-2026_438273.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
-| 31/12/2026 12:00 | 53/2026/FLSHO | [Frais d’édition d’ouvrage pour le service des affaires culturelles.](2026-12-31_53-2026-FLSHO_438234.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
-| 31/12/2026 12:00 | 41/12/FNC/2026 | [IMPRESSION SUR ENVELOPPES](2026-12-31_41-12-FNC-2026_438171.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 12:45 | 09/2026/CRMEFTTH | [IMPRESSION REVUE SCIENTIFIQUE SEMESTRILLE PUBLIEE PAR LE CRMEF TANGER TETOUAN ALHOCEIMA «من مجلة معارف تربوية العدد 9 و ](2026-12-31_09-2026-CRMEFTTH_438372.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION TANGER TETOUAN AL HOUCEIMA | TANGER-ASSILAH |
 | 31/12/2026 13:10 | 138/2026 | [Achat de toners ORIGINALS pour les imprimantes de la faculté au titre de l’année universitaire 2026-2027 pour le compte ](2026-12-31_138-2026_435075.md) | FACULTE DES SCIENCES JURIDIQUES, ECONOMIQUES ET SOCIALES AIN CHOCK- CASABLANCA | CASABLANCA |
 | 31/12/2026 13:30 | AV44/BC/2026 | [PRESTATION D’impression](2026-12-31_AV44-BC-2026_438367.md) | ECOLE NORMALE SUPERIEURE DE RABAT | RABAT |
@@ -32,10 +27,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (388)
+## Clôturés (393)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 171/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-31_171-2026_438307.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
+| 31/12/2026 12:00 | 175/2026/FSJES/UMI | [IMPRESSON DES CHEMISES À RABATS](2026-12-31_175-2026-FSJES-UMI_438285.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
+| 31/12/2026 12:00 | 57/2026 | [Impression pour la conférence « The 3rd International Workshop on Artificial Intelligence, Mechanical and Civil Engineer](2026-12-31_57-2026_438273.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA | CASABLANCA |
+| 31/12/2026 12:00 | 53/2026/FLSHO | [Frais d’édition d’ouvrage pour le service des affaires culturelles.](2026-12-31_53-2026-FLSHO_438234.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 31/12/2026 12:00 | 41/12/FNC/2026 | [IMPRESSION SUR ENVELOPPES](2026-12-31_41-12-FNC-2026_438171.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 18:25 | BCN55DR-FES/2026 | [Prestations D’impression des Diplômes des Centres relevant de la Direction Régionale de l’Entraide Nationale de la Régio](2026-12-30_BCN55DR-FES-2026_438090.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 17:30 | 11/2026/CRIDOE | [achat de supports imprimés et d'articles promotionnels au profit du Centre Régional d'Investissement de Dakhla Oued Edda](2026-12-30_11-2026-CRIDOE_437961.md) | CENTRE REGIONAL D'INVESTISSEMENT - REGION DAKHLA-OUED EDDAHAB | DAKHLA |
 | 30/12/2026 17:05 | 46/BC/2026 | [PRESTATION D’IMPRESSION AU PROFIT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI RELEVANT DE L’AREF DE CASABLANCA-SETTAT](2026-12-30_46-BC-2026_438058.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
@@ -131,8 +131,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | 14/12/FNC/2026 | [Conception et impression dossiers d’inscription et feuilles d'examen](2026-12-25_14-12-FNC-2026_435790.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |
 | 25/12/2026 16:00 | 45/2026/OFPPT/DRBK | [Impression des livrets de la formation par apprentissage pour le compte de la Direction Régionale Béni Mellal – Khénifra](2026-12-25_45-2026-OFPPT-DRBK_435676.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 | 25/12/2026 16:00 | 16/26 | [Prestation d'impression et reproduction photographique.](2026-12-25_16-26_435640.md) | AGENCE URBAINE DE NADOR | NADOR |
-| 25/12/2026 15:15 | 12/2026 | [Frais d'impression au profit du laboratoire LAREJS de la Faculté des Sciences Juridiques et Politiques d’El Jadida à l’o](2026-12-25_12-2026_435765.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
-| 25/12/2026 15:00 | 89/ENSATE/2026 | [Impression des dépliants et des rollups pour l'administration de l'ENSA tétouan](2026-12-25_89-ENSATE-2026_435535.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 25/12/2026 14:30 | 10/2026 | [Frais d'impression au profit du laboratoire LAREJS de la Faculté des Sciences Juridiques et Politiques d’El Jadida à l’o](2026-12-25_10-2026_435680.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
-| 25/12/2026 14:30 | 106/2026/CRRAR | [Consultation pour conception, impression et multiplication des supports de communication pour l’Atelier de restitution d](2026-12-25_106-2026-CRRAR_435645.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE RABAT | RABAT |
-| 25/12/2026 14:00 | 011/2026 | [Prestations d'impression des feuilles d'examens au profit de la faculté d'Economie et de gestion de Safi.](2026-12-25_011-2026_435399.md) | FACULTE D'ECONOMIE ET DE GESTION DE SAFI | SAFI |

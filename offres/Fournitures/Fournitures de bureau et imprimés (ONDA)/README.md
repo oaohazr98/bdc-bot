@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (10)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 12:00 | DP_054/NDR/26 | [Fourniture de consommable de bureautique](2026-12-31_DP_054-NDR-26_438129.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |
-
-## Clôturés (9)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 28/12/2026 15:00 | DP-076/RAK/2026 | [FOURNITURE DE BUREAU POUR L’AEROPORT MARRAKECH MENARA](2026-12-28_DP-076-RAK-2026_437162.md) | ONDA - AEROPORT MARRAKECH MENARA | MARRAKECH |
 | 28/12/2026 13:00 | DP-075/RAK/2026 | [Fourniture de photocopie des fiches de test et des fiches de vérification des équipements de sûreté de l'Aéroport Marrak](2026-12-28_DP-075-RAK-2026_436525.md) | ONDA - AEROPORT MARRAKECH MENARA | MARRAKECH |
 | 28/12/2026 12:00 | DP_050/NDR/26 | [FOURNITURE DU CONSOMMABLE BUREAUTIQUE](2026-12-28_DP_050-NDR-26_435932.md) | ONDA - AEROPORT NADOR EL AROUI | MAROC, NADOR |

@@ -2,21 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (32)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 09:00 | 182/2026/FSO | [Achat de fourniture de bureau pour la Faculté des Sciences d’Oujda](2026-12-31_182-2026-FSO_438046.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
-| 31/12/2026 10:00 | 48/2026/CBD | [Achat de fournitures de bureau et de documentation](2026-12-31_48-2026-CBD_437579.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
-| 31/12/2026 10:00 | 122/2026 | [Achat des ouvrages pour la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaires (régi](2026-12-31_122-2026_438073.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
-| 31/12/2026 10:00 | 52/2026/FLSHO | [Achats de fournitures de bureau pour le compte de la FLSHO](2026-12-31_52-2026-FLSHO_438133.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
-| 31/12/2026 12:00 | 51/RH/2026/EXP | [ACHAT DE RAMETTE DE PAPIERS AU PROFIT DU CENTRE PROVINCIAL DU SYSTEME D’INFORMATION RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_51-RH-2026-EXP_438306.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
-| 31/12/2026 12:00 | 123/FSR/2026 | [Achat de fournitures de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_123-FSR-2026_438277.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 12:00 | 36/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DU CONSEIL DE LA PRÉFECTURE DE TANGER ASILAH.](2026-12-31_36-2026_438271.md) | PREFECTURE de TANGER-ASILAH | TANGER-ASSILAH |
-| 31/12/2026 12:00 | 50/FMD/2026 | [Achat de fourniture de bureau au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-31_50-FMD-2026_438268.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
-| 31/12/2026 12:00 | 123/2026 | [Achat des ouvrages pour la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaires (régi](2026-12-31_123-2026_438221.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
-| 31/12/2026 12:00 | 44/ENSAH/2026 | [Achat de fournitures de bureau (Enveloppes) au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-31_44-ENSAH-2026_438209.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
-| 31/12/2026 12:15 | 49/2026 | [Achat d’agendas de qualité en similicuir avec fermeture aimantée, personnalisés, au profit du personnel académique et ad](2026-12-31_49-2026_438254.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 31/12/2026 12:45 | 61/12/FNC/2026 | [Acquisition de fournitures de bureau au profit de la Faculté des Sciences D’El Jadida.](2026-12-31_61-12-FNC-2026_438248.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 13:00 | 148/2026/ENSAO | [Achat de fournitures de bureau](2026-12-31_148-2026-ENSAO_438380.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 14:00 | ACH26-0046 | [La présente consultation de Référencement, lancée par Casablanca Baia, concerne l’achat des fournitures de bureau.](2026-12-31_ACH26-0046_436693.md) | SOCIETE CASABLANCA BAÏA | CASABLANCA |
@@ -46,13 +35,25 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:00 | 04/12/FNC/2026 | [Achat de fourniture de bureaux.](2026-12-31_04-12-FNC-2026_438572.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 17:30 | 28/2026 | [Acquisition de fournitures de bureau au profit du Centre Régional des Métiers de l'Education et de la Formation de la Ré](2026-12-31_28-2026_438666.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE RABAT-SALE- KENITRA | RABAT |
 | 31/12/2026 17:30 | BC32/2026/ABHM | [Achat de fourniture de bureau](2026-12-31_BC32-2026-ABHM_438662.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
+| 02/01/2027 12:15 | 10/2026/4C | [Achat des cachets](2027-01-02_10-2026-4C_438835.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 04/01/2027 12:00 | 15/2026/SDR-CSD | [Achat de fournitures de bureau pour le compte de la société de Développement Régional Casablanca Settat Développement](2027-01-04_15-2026-SDR-CSD_438813.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 07/01/2027 09:00 | 10/RDT/2026 | [ACHAT DE FOURNITURES DE BUREAU ET DE PAPETERIE AU PROFIT DU CONSEIL DE LA RÉGION DRÂA-TAFILALET.](2027-01-07_10-RDT-2026_438809.md) | REGION DE DRAA TAFILALET | ERRACHIDIA |
 
-## Clôturés (748)
+## Clôturés (759)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:15 | 49/2026 | [Achat d’agendas de qualité en similicuir avec fermeture aimantée, personnalisés, au profit du personnel académique et ad](2026-12-31_49-2026_438254.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 31/12/2026 12:00 | 51/RH/2026/EXP | [ACHAT DE RAMETTE DE PAPIERS AU PROFIT DU CENTRE PROVINCIAL DU SYSTEME D’INFORMATION RELEVANT DE LA DIRECTION PROVINCIALE](2026-12-31_51-RH-2026-EXP_438306.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE RHAMNA | REHAMNA |
+| 31/12/2026 12:00 | 123/FSR/2026 | [Achat de fournitures de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_123-FSR-2026_438277.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | 36/2026 | [ACHAT DE FOURNITURES DE BUREAU AU PROFIT DU CONSEIL DE LA PRÉFECTURE DE TANGER ASILAH.](2026-12-31_36-2026_438271.md) | PREFECTURE de TANGER-ASILAH | TANGER-ASSILAH |
+| 31/12/2026 12:00 | 50/FMD/2026 | [Achat de fourniture de bureau au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-31_50-FMD-2026_438268.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
+| 31/12/2026 12:00 | 123/2026 | [Achat des ouvrages pour la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaires (régi](2026-12-31_123-2026_438221.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
+| 31/12/2026 12:00 | 44/ENSAH/2026 | [Achat de fournitures de bureau (Enveloppes) au profit de L’Ecole Nationale des Sciences Appliquées d’AL Hoceima](2026-12-31_44-ENSAH-2026_438209.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES D'AL-HOCEIMA | AL HOCEIMA |
+| 31/12/2026 10:00 | 48/2026/CBD | [Achat de fournitures de bureau et de documentation](2026-12-31_48-2026-CBD_437579.md) | Commune urbaine de BENI DRAR | OUJDA-ANGAD |
+| 31/12/2026 10:00 | 122/2026 | [Achat des ouvrages pour la Direction Régionale de l'Office National de Sécurité Sanitaire et produits Alimentaires (régi](2026-12-31_122-2026_438073.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA | MAROC, TANGER-ASSILAH |
+| 31/12/2026 10:00 | 52/2026/FLSHO | [Achats de fournitures de bureau pour le compte de la FLSHO](2026-12-31_52-2026-FLSHO_438133.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
+| 31/12/2026 09:00 | 182/2026/FSO | [Achat de fourniture de bureau pour la Faculté des Sciences d’Oujda](2026-12-31_182-2026-FSO_438046.md) | FACULTE DES SCIENCES OUJDA | OUJDA-ANGAD |
 | 31/12/2026 07:00 | 211FCT-FSAC/2026 | [Achat de fournitures de bureau pour Laboratoire d'Analyse Mathématique, Algèbre et Applications (LAM2A-FSAC)](2026-12-31_211FCT-FSAC-2026_438207.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 23:00 | 2026/DP/25 | [Achat de toners d'origine pour imprimantes](2026-12-30_2026-DP-25_435972.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 30/12/2026 22:30 | 103/FLSHM-MOH/2026 | [Achat de fourniture de bureau](2026-12-30_103-FLSHM-MOH-2026_438161.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES DE MOHAMMEDIA | MAROC, MOHAMMADIA |
@@ -142,14 +143,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 28/12/2026 10:00 | 27/12/fnc/2026 | [Fourniture de bureau](2026-12-28_27-12-fnc-2026_436331.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |
 | 28/12/2026 10:00 | 06/2026/PLOT/CFSK | [Achat de fournitures de bureau (Boite d’archive) pour la Prison Local Outita.](2026-12-28_06-2026-PLOT-CFSK_436290.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SIDI KACEM | SIDI KACEM |
 | 28/12/2026 10:00 | HER/48/2026 | [ACHAT DE FOURNITURE DE BUREAU](2026-12-28_HER-48-2026_436272.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 28/12/2026 10:00 | 14/2026 | [Achat de Fourniture de bureau au profit de la Faculté des Sciences Juridiques et Politiques d’El Jadida au titre de l'an](2026-12-28_14-2026_436187.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 10:00 | 68/11/FNC/2026 | [Achat de fourniture de bureau en faveur d’équipe de recherche ERGNC](2026-12-28_68-11-FNC-2026_436175.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 28/12/2026 10:00 | 26/2026 | [Achat de fourniture de bureau au profit de la FEG d’El Jadida au titre de l’année 2026.](2026-12-28_26-2026_436142.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
-| 28/12/2026 10:00 | 35/12/PUCD/2026 | [Achat de fourniture de bureau au profit de la Faculté des Sciences d’El Jadida dans le cadre du projet MarCNoWA GMES AFR](2026-12-28_35-12-PUCD-2026_436553.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
-| 28/12/2026 10:00 | 63/2026 | [AQUISITION DES RAMES DE PAPIERS POUR LES SERVICES RELEVANT DE LA DIRECTION PROVINCIALES DE BERRECHID.](2026-12-28_63-2026_436629.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID | BERRECHID |
-| 28/12/2026 10:00 | 38/2026/AKKA | [Achat de fourniture pour matériel informatique.](2026-12-28_38-2026-AKKA_436833.md) | Commune urbaine de AKKA | TATA |
-| 28/12/2026 10:00 | HLAT/14/2026 | [ACHAT DES ENVELOPPES DE RADIOLOGIE ET DES IMPRIMES TECHNIQUES POUR L'HOPITAL LALAL AICHA TEMARA](2026-12-28_HLAT-14-2026_436763.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 28/12/2026 10:00 | 117/26 | [Achat des ouvrages ou profit deL' ENS MEKNES](2026-12-28_117-26_436785.md) | ECOLE NORMALE SUPERIEURE DE MEKNES | MEKNES |
-| 28/12/2026 10:00 | 162/2026 | [Achat de la fourniture bureau au profil de la DRO](2026-12-28_162-2026_437117.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD |
-| 28/12/2026 10:00 | AV-54-ESTS-2026 | [Achat de fournitures de bureau](2026-12-28_AV-54-ESTS-2026_434940.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - SALE | SALE |
-| 28/12/2026 09:30 | 26/12/fnc/2026 | [Fourniture de bureau](2026-12-28_26-12-fnc-2026_436321.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES AGADIR | AGADIR IDA OU TANANE |

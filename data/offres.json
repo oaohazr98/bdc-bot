@@ -1393180,5 +1393180,2812 @@
   ],
   "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2027-01-06_62-2026_438817.md",
   "ajoute_le": "31/12/2026 08:24"
+ },
+ "438837": {
+  "id": 438837,
+  "ref": "11/2026/INRH/CRN",
+  "objet": "ACHAT DE PRODUITS CHIMIQUES POUR LSSMM DU CENTRE RÉGIONAL NADOR",
+  "acheteur": "INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE",
+  "lieu": "NADOR",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits chimiques et de laboratoire, pesticides et insecticides",
+  "mise_en_ligne": "31/12/2026 12:22",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438837",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Bouillon rappaport-vassiliadis soja (RVS)",
+    "specs": "Marque Biokar ou équivalent (code : BK148HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison - Joindre les fiches techniques des articles avant la date limite de réception des devis à l’adresse : i.lachal@inrh.ma"
+   },
+   {
+    "num": "#02",
+    "designation": "Gélose nutritive à 2%",
+    "specs": "Marque Biokar ou équivalent (code : BK185HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#03",
+    "designation": "Bouillon MULLER-KAUFFMANN",
+    "specs": "Marque Biokar ou équivalent (code : BK135HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#04",
+    "designation": "Bouillon Trypto-caseine soja (TSB)",
+    "specs": "Marque Biokar ou équivalent (code : BK046HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#05",
+    "designation": "Gélose XLD",
+    "specs": "Marque Biokar ou équivalent (code : BK058HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#06",
+    "designation": "API 20E avec Kit Révélateur",
+    "specs": "Accessoires : 25 galeries API 20 E. 25 fiches de résultats. 25 boîtes d’incubation",
+    "Unité de mesure": "KIT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 1 an à partir de la date de livraison"
+   },
+   {
+    "num": "#07",
+    "designation": "Réactif Kovacs",
+    "specs": "-",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#08",
+    "designation": "Filtres Whatman 47 mm",
+    "specs": "Porosité 47 mm",
+    "Unité de mesure": "Unité",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#09",
+    "designation": "Hydroxyde de sodium NAOH",
+    "specs": "Pastilles",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#10",
+    "designation": "Bouillon au glutamate modifié",
+    "specs": "Marque Biokar ou équivalent (code : BK186HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#11",
+    "designation": "Milieu TBX",
+    "specs": "Marque Biokar ou équivalent (code : BK146HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#12",
+    "designation": "Tryptone Sel",
+    "specs": "Marque Biokar ou équivalent (code : BK014HA)",
+    "Unité de mesure": "Unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#13",
+    "designation": "Disque Test oxydase",
+    "specs": "—",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#14",
+    "designation": "Acide acétique",
+    "specs": "Glacial 100%",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Réactif catalase",
+    "specs": "—",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#16",
+    "designation": "Réactif de Chlorine total pour photomètre Milwaukee MI524-0",
+    "specs": "—",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#17",
+    "designation": "Lugol pour microscopie et bactériologie",
+    "specs": "__",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 1 an à partir de la date de livraison"
+   },
+   {
+    "num": "#18",
+    "designation": "Fuchsine de Ziehl solution pour microscopie",
+    "specs": "—",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 1 an à partir de la date de livraison"
+   },
+   {
+    "num": "#19",
+    "designation": "Violet de Gentiane solution pour microscopie",
+    "specs": "___",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 1 an à partir de la date de livraison"
+   },
+   {
+    "num": "#20",
+    "designation": "Fuchsine diluée solution pour microscopie",
+    "specs": "___",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 1 an à partir de la date de livraison"
+   },
+   {
+    "num": "#21",
+    "designation": "Solution de décoloration (différenciation) pour microscopie",
+    "specs": "__",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 1 an à partir de la date de livraison"
+   },
+   {
+    "num": "#22",
+    "designation": "Tube à centrifuger",
+    "specs": "Gradué, en polypropylène (pp), avec jupe, 50 ml, Convient pour le stockage cryogénique à -80 °C",
+    "Unité de mesure": "Unité",
+    "Quantité": "250",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Chlorure de potassium (KCl)",
+    "specs": "KCl 3 mol/l",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#24",
+    "designation": "Solution de conductivité 25 µS/cm",
+    "specs": "25,0 µS/cm ± 5 % à 25 °C",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   },
+   {
+    "num": "#25",
+    "designation": "Solution de conductivité 5 µS/cm",
+    "specs": "5,0 µS/cm ± 5 % à 25 °C",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Délai de péremption minimum 2 ans à partir de la date de livraison"
+   }
+  ],
+  "conditions": [
+   "No Designation des Caracteristiques et Unitede Quantite Garanties exigees Prestations Specifications mesure Bouillonrappaport- MarqueBiokarouequivalent Delai deperemption 1 vassiliadissoja(RVS) (code:BK148HA) Unite 1 minimum2ansapartirde la",
+   "MarqueBiokarouequivalent Delai deperemption 2 Gelosenutritivea2% (code:BK185HA) Unite 1 minimum2ansapartirdela datedelivraison BouillonMULLER- MarqueBiokarouequivalent Delaideperemption",
+   "BouillonTrypto- MarqueBiokarouéquivalent Delai deperemption 4 caseine soja(TSB) (code:BK046HA) Unite 1 minimum2ansapartirdela datedelivraison MarqueBiokar ou équivalent Delai de peremption",
+   "Accessoires:25galeriesAPI Delai deperemption 6 API20EavecKit 20E.25fiches de resultats. Kit 1 minimum1anneeapartirde Revelateur 25boitesd'incubation la date delivraison(galeries etrevelateurs)",
+   "Delai deperemption 7 ReactifKovacs Unite 1 minimum2ansapartir dela datedelivraison FiltresWhatman47 Delai deperemption",
+   "Bouillonauglutamate MarqueBiokarouéquivalent Delai deperemption 10 modifie (code:BK186HA) Unite 6 minimum2ansapartirdela datedelivraison MarqueBiokarouéquivalent Delaideperemption",
+   "MarqueBiokarouequivalent Delai deperemption 12 TryptoneSel (code:BK014HA) Unite 3 minimum2ansapartir de la datedelivraison Signe : FADILI Mohamed",
+   "N° Designation des Caracteristiques et Unite de Quantite Garanties exigees Prestations Specifications mesure Delai deperemption 13 DisqueTestoxydase Unite 1 minimum 2 ansa partir de la",
+   "Delaideperemption 15 Reactifcatalase Unite 1 minimum2ansapartirdela datedelivraison ReactifdeChlorine Delai deperemption",
+   "Lugolpour Delai deperemption 17 microscopieet Unite 1 minimum1 anapartir de la bacteriologie datedelivraison Fuchsinede Ziehl Delai deperemption",
+   "VioletdeGentiane Delai deperemption 19 solutionpour Unite 1 minimum1anapartir dela microscopie date delivraison Fuchsinediluee Delai deperemption",
+   "decoloration Delai deperemption 21 （differenciation)pour Unite 1 minimum1anapartir dela microscopie datedelivraison Gradue,enpolypropylene",
+   "Chloruredepotassium Delai deperemption 23 (KCI) KCl3mol/1 Unite 1 minimum2ans apartir dela dated'achat Solutionde Delai deperemption",
+   "Solutionde Delai deperemption 25 conductivite5μS/cm 5,0μS/cm±5%a25℃ Unite 1 minimum2ansapartirdela dated'achat Exigences : Fiche technique a envoyer a l'adresse électronique i.lachal@inrh.ma,",
+   "Delai d'executiondelaprestation:4mois Date et heure limite de reception des devis des concurrents : le 04/01/2027 a 12H00 Les plis des concurrents sont deposes par voie electronique dans le portail des marches publics accessibleal'adresse:www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS D'ACHAT N°11-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438837/58419578"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits chimiques et de laboratoire, pesticides et insecticides/2027-01-04_11-2026-INRH-CRN_438837.md",
+  "ajoute_le": "31/12/2026 12:24"
+ },
+ "438836": {
+  "id": 438836,
+  "ref": "58/2026/DRPS",
+  "objet": "Achat de produits alimentaires (épicerie, conserves, pain, viandes, volailles, poissons frais, fruits et légumes) pour l’Internat de l’ISTA Laâyoune relevant de la Direction Régionale des provinces du sud /OFPPT",
+  "acheteur": "OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD",
+  "lieu": "LAAYOUNE",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits alimentaires pour usage humain",
+  "mise_en_ligne": "31/12/2026 12:18",
+  "date_limite": "04/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438836",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Ail",
+    "specs": "Ail sec blanc ou violet, sain, entier, ferme, sans germination, conforme aux normes sanitaires",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#2",
+    "designation": "Beurre frais",
+    "specs": "Beurre pasteurisé pur lait de vache, 82 % de matière grasse minimum (transport frigorifique exigé, agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#3",
+    "designation": "Beurre rance (smen)",
+    "specs": "Beurre rance traditionnel (smen) pur lait de vache, conditionné en pot hermétique étiqueté (agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "1",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#4",
+    "designation": "Bouillon",
+    "specs": "Bouillon culinaire de volaille en paquet de 90 cubes, conforme aux normes sanitaires (agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#5",
+    "designation": "Café moulu sous vide",
+    "specs": "Café moulu pur arabica/robusta torréfié, emballé sous vide en paquet de 200 g (agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "16",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#6",
+    "designation": "sardine conserve",
+    "specs": "Sardines en conserve à l'huile végétale, boîte de 125 g (poids net égoutté min. 90 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "400",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#7",
+    "designation": "Cannelle moulu",
+    "specs": "Cannelle moulue pure à 100 %, sans additifs ni colorants, en sachet hermétique étiqueté d'origine",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#8",
+    "designation": "Citron confit",
+    "specs": "Citron confit au sel, entier, ferme, en récipient hermétique alimentaire étiqueté (agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#9",
+    "designation": "Colorant alimentaire",
+    "specs": "Colorant alimentaire autorisé conforme aux normes marocaines (NM), en paquet de 50 sachets de 20 g",
+    "Unité de mesure": "Un",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#10",
+    "designation": "Confiture de abricot",
+    "specs": "Confiture d'abricot extra en boîte 4/4 (850 ml, poids net min. 850 g, teneur en fruits ≥ 45 %), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#11",
+    "designation": "Couscous de blé dur",
+    "specs": "Couscous de blé dur calibre moyen, 1er choix, conforme aux normes marocaines (NM)",
+    "Unité de mesure": "Kg",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#12",
+    "designation": "Cumin moulu",
+    "specs": "Cumin moulu pur à 100 %, sans additifs, en sachet hermétique étiqueté d'origine",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#13",
+    "designation": "Curcuma",
+    "specs": "Curcuma moulu pur à 100 %, sans additifs ni colorants, en sachet hermétique étiqueté d'origine",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#14",
+    "designation": "Datte de bonne qualité",
+    "specs": "Dattes entières variété Majhoul ou Boufeggous ou Jihel, calibre moyen à gros, saines, sans parasites ni fermentation, conforme aux NM",
+    "Unité de mesure": "Kg",
+    "Quantité": "14",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#15",
+    "designation": "Farine blé tendre",
+    "specs": "Farine de blé tendre de luxe (type T45/T55), 1er choix, conforme aux normes marocaines (NM)",
+    "Unité de mesure": "Kg",
+    "Quantité": "18",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#16",
+    "designation": "Fromage",
+    "specs": "Fromage fondu en portions (paquet de 96 portions de 15 g env.), min. 40 % MG/ES (transport frigorifique, agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "26",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#17",
+    "designation": "Gingembre moulu",
+    "specs": "Gingembre moulu pur à 100 %, sans additifs, en sachet hermétique étiqueté d'origine",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#18",
+    "designation": "Haricot sec blanc",
+    "specs": "Haricot sec blanc, grains entiers, propres, homogènes, sans charançons ni impuretés, récolte récente",
+    "Unité de mesure": "Kg",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#19",
+    "designation": "Huile de table",
+    "specs": "Huile de table raffinée végétale en bidon alimentaire scellé de 5 litres (agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "14",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#20",
+    "designation": "Huile d'olives",
+    "specs": "Huile d'olive vierge extra ou vierge courante conforme aux NM, en bouteille scellée de 1 litre (agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "24",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#21",
+    "designation": "Lait en poudre",
+    "specs": "Lait entier en poudre instantané, boîte métallique hermétique de 2,5 kg (agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#22",
+    "designation": "Lait UHT",
+    "specs": "Lait entier UHT stérilisé en brique de 500 ml (1/2 litre), agréé ONSSA",
+    "Unité de mesure": "Un",
+    "Quantité": "240",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#23",
+    "designation": "Lentille",
+    "specs": "Lentilles sèches triées, propres, sans pierres ni charançons, récolte récente",
+    "Unité de mesure": "Kg",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#24",
+    "designation": "Levure chimique",
+    "specs": "Levure chimique alimentaire en paquet de 10 sachets de 7 g à 8 g",
+    "Unité de mesure": "Pqt",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#25",
+    "designation": "Filet de maquereau",
+    "specs": "Filets de maquereau en conserve à l'huile végétale, boîte de 125 g (poids net égoutté min. 85 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#26",
+    "designation": "Olives verte dénoyauté",
+    "specs": "Olives vertes dénoyautées en boîte 4/4 (850 ml, poids net égoutté min. 450 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "14",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#27",
+    "designation": "Olives vertes",
+    "specs": "Olives vertes entières (avec noyaux), calibre moyen, en boîte 4/4 (850 ml, poids net égoutté min. 500 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "14",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#28",
+    "designation": "Œuf",
+    "specs": "Œufs frais de poule, catégorie A, calibre moyen/gros (55 g à 65 g), propres, livrés en alvéoles neuves (centre agréé ONSSA)",
+    "Unité de mesure": "Pce",
+    "Quantité": "1920",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#29",
+    "designation": "Pain baguette",
+    "specs": "Pain baguette de 200 g net à base de farine de blé tendre de luxe, frais du jour, cuisson complète",
+    "Unité de mesure": "Un",
+    "Quantité": "9000",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#30",
+    "designation": "Paprika",
+    "specs": "Paprika / Piment doux moulu pur à 100 %, sans colorants ni amidon, en sachet hermétique étiqueté d'origine",
+    "Unité de mesure": "Kg",
+    "Quantité": "3",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#31",
+    "designation": "Petit pain",
+    "specs": "Petit pain rond de 100 g net à base de farine de blé tendre de luxe, frais du jour, cuisson complète",
+    "Unité de mesure": "Un",
+    "Quantité": "840",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#32",
+    "designation": "Petit pois",
+    "specs": "Petits pois extra-fins ou fins au naturel en boîte 4/4 (850 ml, poids net égoutté min. 530 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "14",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#33",
+    "designation": "Pois chiche",
+    "specs": "Pois chiches secs triés, calibre moyen à gros, propres, sans charançons, récolte récente",
+    "Unité de mesure": "Kg",
+    "Quantité": "12",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#34",
+    "designation": "Poivre noir moulu",
+    "specs": "Poivre noir moulu pur à 100 %, sans additifs, en sachet hermétique étiqueté d'origine",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#35",
+    "designation": "Pruneaux Sec",
+    "specs": "Pruneaux secs entiers dénoyautés ou avec noyaux, moelleux, sans moisissures, en sachet étiqueté",
+    "Unité de mesure": "Kg",
+    "Quantité": "5",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#36",
+    "designation": "Raisin sec",
+    "specs": "Raisins secs blonds ou bruns sans pépins, propres, sains, sans fermentation, en sachet étiqueté",
+    "Unité de mesure": "Kg",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#37",
+    "designation": "Riz",
+    "specs": "Riz blanc long grain étuvé (incollable), 1er choix, sans brisures ni impuretés",
+    "Unité de mesure": "Kg",
+    "Quantité": "40",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#38",
+    "designation": "Sel de cuisine",
+    "specs": "Sel de cuisine fin iodé, conforme aux normes marocaines (NM), en paquet étanche de 500 g",
+    "Unité de mesure": "Un",
+    "Quantité": "48",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#39",
+    "designation": "Semoule de blé fine",
+    "specs": "Semoule de blé dur fine, 1er choix, conforme aux normes marocaines (NM)",
+    "Unité de mesure": "Kg",
+    "Quantité": "14",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#40",
+    "designation": "Spaghetti",
+    "specs": "Pâtes alimentaires type Spaghetti de blé dur 100 %, 1er choix, conformes aux NM",
+    "Unité de mesure": "Kg",
+    "Quantité": "29",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#41",
+    "designation": "Sucre semoule",
+    "specs": "Sucre semoule blanc raffiné, 1er choix, conforme aux normes marocaines (NM)",
+    "Unité de mesure": "Kg",
+    "Quantité": "96",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#42",
+    "designation": "The vert",
+    "specs": "Thé vert en grains type Chunmee ou Gunpowder, faible taux d'humidité et d'impuretés, conforme aux NM, paquet de 200 g",
+    "Unité de mesure": "Un",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#43",
+    "designation": "Tomates concentrées",
+    "specs": "Double concentré de tomates (28 % Brix min.) en boîte 4/4 (850 ml, poids net min. 800 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "16",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#44",
+    "designation": "Vermicelle",
+    "specs": "Pâtes alimentaires type Vermicelle de blé dur 100 %, 1er choix, conformes aux NM",
+    "Unité de mesure": "Kg",
+    "Quantité": "12",
+    "TVA (%)": "10",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#45",
+    "designation": "Vinaigre d'alcool",
+    "specs": "Vinaigre d'alcool blanc alimentaire (6° min.) en flacon scellé de 0,50 L (agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#46",
+    "designation": "Yaourt normal",
+    "specs": "Yaourt ferme ou brassé nature sucré ou aromatisé, pot individuel de 100 g à 110 g (transport frigorifique, agréé ONSSA)",
+    "Unité de mesure": "Un",
+    "Quantité": "800",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#47",
+    "designation": "Petit pois casse",
+    "specs": "Pois cassés secs triés, propres, sans charançons ni impuretés, récolte récente",
+    "Unité de mesure": "Kg",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#48",
+    "designation": "Fromage rouge",
+    "specs": "Fromage à pâte pressée non cuite type Edam (boule ou barre), min. 40 % MG/ES (transport frigorifique, agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#49",
+    "designation": "Les pates visse",
+    "specs": "Pâtes alimentaires courtes type Torsades (vis) de blé dur 100 %, 1er choix, conformes aux NM",
+    "Unité de mesure": "Kg",
+    "Quantité": "14",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#50",
+    "designation": "Champignons",
+    "specs": "Champignons de Paris entiers ou émincés au naturel en boîte 4/4 (850 ml, poids net égoutté min. 460 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "18",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#51",
+    "designation": "Maïs doux",
+    "specs": "Maïs doux en grains au naturel en boîte 4/4 (850 ml, poids net égoutté min. 530 g), agréé ONSSA",
+    "Unité de mesure": "Boite",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#52",
+    "designation": "Viande hachée",
+    "specs": "Viande hachée pure bœuf (15 % MG max.), hachée sur place ou livrée sous vide étiquetée d'un atelier agréé ONSSA (transport frigorifique)",
+    "Unité de mesure": "Kg",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#53",
+    "designation": "Viande de bœufs avec os",
+    "specs": "Viande de bœuf/veau fraîche avec os (épaule ou collier, max. 20 % d'os et de gras), estampillée abattoir agréé ONSSA (transport frigorifique)",
+    "Unité de mesure": "Kg",
+    "Quantité": "132",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#54",
+    "designation": "Viande de bœufs sans os",
+    "specs": "Viande de bœuf/veau fraîche sans os (cuisse ou épaule parée), estampillée abattoir agréé ONSSA (transport frigorifique)",
+    "Unité de mesure": "Kg",
+    "Quantité": "32",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#55",
+    "designation": "Poulet déplumé évidé",
+    "specs": "Poulet de chair frais déplumé, évidé, sans abats, calibre 1,2 kg à 1,5 kg, issu d'abattoir avicole agréé ONSSA (transport frigorifique)",
+    "Unité de mesure": "Kg",
+    "Quantité": "324",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#56",
+    "designation": "Filet de dinde",
+    "specs": "Filet de dinde frais (blanc de dinde désossé sans peau), issu d'abattoir agréé ONSSA (transport frigorifique)",
+    "Unité de mesure": "Kg",
+    "Quantité": "91",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#57",
+    "designation": "Pageot ration",
+    "specs": "Pageot frais entier de ration (pièce de 250 g à 350 g), branchies rouges, yeux brillants, transport frigorifique (agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "84",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#58",
+    "designation": "Sardines fraiches",
+    "specs": "Sardines fraîches entières de 1ère fraîcheur, fermes, brillantes, transport frigorifique (agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "108",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#59",
+    "designation": "Sole ration",
+    "specs": "Sole fraîche entière de ration (pièce de 200 g à 300 g), ferme, de 1ère fraîcheur, transport frigorifique (agréé ONSSA)",
+    "Unité de mesure": "Kg",
+    "Quantité": "84",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#60",
+    "designation": "Aubergine",
+    "specs": "Aubergines fraîches, fermes, peau lisse et brillante, sans taches ni meurtrissures, calibre moyen",
+    "Unité de mesure": "Kg",
+    "Quantité": "24",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#61",
+    "designation": "Banane",
+    "specs": "Bananes fraîches de 1er choix, saines, fermes, maturité homogène (jaune à pointe verte), sans taches noires ni chocs, calibre ≥ 14 cm",
+    "Unité de mesure": "Kg",
+    "Quantité": "96",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#62",
+    "designation": "Betterave",
+    "specs": "Betteraves rouges fraîches, saines, fermes, sans feuilles ni terre adhérente, calibre moyen",
+    "Unité de mesure": "Kg",
+    "Quantité": "84",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#63",
+    "designation": "Carottes",
+    "specs": "Carottes fraîches, saines, fermes, droites, sans fanes ni terre, non ligneuses, calibre moyen",
+    "Unité de mesure": "Kg",
+    "Quantité": "270",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#64",
+    "designation": "Céleri blanche",
+    "specs": "Céleri blanc frais en branches, sain, ferme, feuilles bien vertes, sans jaunissement ni terre",
+    "Unité de mesure": "Kg",
+    "Quantité": "21",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#65",
+    "designation": "Choux rouge",
+    "specs": "Choux rouges frais, pommes fermes et serrées, sains, sans feuilles abîmées",
+    "Unité de mesure": "Kg",
+    "Quantité": "36",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#66",
+    "designation": "Choux blanc",
+    "specs": "Choux blancs frais, pommes fermes et serrées, sains, sans feuilles abîmées",
+    "Unité de mesure": "Kg",
+    "Quantité": "14",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#67",
+    "designation": "Citron",
+    "specs": "Citrons frais jaunes, juteux, peau saine sans taches, calibre moyen",
+    "Unité de mesure": "Kg",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#68",
+    "designation": "Concombre",
+    "specs": "Concombres frais, droits, fermes, peau verte sans jaunissement, calibre moyen",
+    "Unité de mesure": "Kg",
+    "Quantité": "120",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#69",
+    "designation": "Coriandre",
+    "specs": "Coriandre fraîche en feuilles vertes, saine, non flétrie, sans racines ni terre",
+    "Unité de mesure": "Kg",
+    "Quantité": "21",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#70",
+    "designation": "Courgettes",
+    "specs": "Courgettes fraîches, fermes, peau lisse et brillante, calibre moyen (15 à 20 cm)",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#71",
+    "designation": "Haricot vert",
+    "specs": "Haricots verts frais, fins, tendres, cassants, sans fils ni taches",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#72",
+    "designation": "Mandarine",
+    "specs": "Mandarines ou clémentines fraîches de saison (ou fruit de saison équivalent selon mercuriale), saines, juteuses, calibre ≥ 55 mm",
+    "Unité de mesure": "Kg",
+    "Quantité": "54",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#73",
+    "designation": "Menthe",
+    "specs": "Menthe fraîche verte, aromatique, feuilles saines non flétries ni jaunies",
+    "Unité de mesure": "Kg",
+    "Quantité": "6",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#74",
+    "designation": "Navet",
+    "specs": "Navets blancs frais, sains, fermes, non creux ni fibreux, sans fanes, calibre moyen",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#75",
+    "designation": "Oignons",
+    "specs": "Oignons secs rouges ou blancs, sains, fermes, tuniques intactes, non germés ni pourris, calibre ≥ 50 mm",
+    "Unité de mesure": "Kg",
+    "Quantité": "216",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#76",
+    "designation": "Orange",
+    "specs": "Oranges fraîches à jus ou de table, saines, fermes, juteuses, sans moisissures, calibre ≥ 65 mm",
+    "Unité de mesure": "Kg",
+    "Quantité": "108",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#77",
+    "designation": "Persil",
+    "specs": "Persil plat frais, feuilles bien vertes, sain, non flétri, sans racines ni terre",
+    "Unité de mesure": "Kg",
+    "Quantité": "27",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#78",
+    "designation": "Petit pois frais",
+    "specs": "Petits pois frais en cosses pleines et vertes (ou surgelés agréés ONSSA hors saison), sains, sans parasites",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#79",
+    "designation": "Poivron rouge",
+    "specs": "Poivrons rouges frais, charnus, fermes, peau brillante, sans taches ni meurtrissures",
+    "Unité de mesure": "Kg",
+    "Quantité": "22",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#80",
+    "designation": "Poivron vert",
+    "specs": "Poivrons verts frais, charnus, fermes, peau brillante, sans taches ni meurtrissures",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#81",
+    "designation": "Pomme de terre",
+    "specs": "Pommes de terre de consommation, saines, fermes, propres, non germées, non verdies, non talées, calibre ≥ 45 mm",
+    "Unité de mesure": "Kg",
+    "Quantité": "240",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#82",
+    "designation": "Pomme fruit",
+    "specs": "Pommes de table fraîches (Golden ou Gala), saines, fermes, croquantes, sans chocs ni taches, calibre ≥ 65 mm",
+    "Unité de mesure": "Kg",
+    "Quantité": "144",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#83",
+    "designation": "Potiron",
+    "specs": "Potiron (courge rouge) frais, chair ferme et saine, sans moisissures ni parties molles",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#84",
+    "designation": "Tomates fraiche",
+    "specs": "Tomates fraîches rondes, fermes, saines, coloration rouge homogène (non trop mûres ni vertes), sans défauts, calibre ≥ 55 mm",
+    "Unité de mesure": "Kg",
+    "Quantité": "240",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   },
+   {
+    "num": "#85",
+    "designation": "Salade verte",
+    "specs": "Salade verte fraîche (laitue), pommes bien formées, feuilles croquantes et saines, sans terre ni jaunissement",
+    "Unité de mesure": "Kg",
+    "Quantité": "23",
+    "TVA (%)": "0",
+    "Garanties exigées": "Dossier administratif"
+   }
+  ],
+  "conditions": [
+   "OFPPT Office de la Formation Professionnelle et de laPromotiondu Travail Lan woie de Pavendr Avis d'achat sur bon de commande",
+   "oN Designation Caracteristiques et specifications Unite Qté Garanties Exigee 1 Ail Ail sec blanc ou violet, sain, entier, ferme, sans Kg 2 Dossier germination,conforme auxnormes sanitaires administratif Beurre pasteurise pur lait de vache,82 % de matiere",
+   "2 Beurre frais grasse minimum (transport frigorifique exigé, agreé Kg 24 Dossier ONSSA) administratif 3 Beurre rance (smen) Beurre rance traditionnel (smen) pur lait de vache, Kg 1 Dossier conditionneenpothermetiqueetiquete(agreeONssA) administratif",
+   "4 Bouillon Bouillon culinaire devolaille enpaquet de 90 cubes, Un 2 Dossier conforme auxnormes sanitaires(agreeONssA) administratif 5 Cafémoulusousvide Café moulu pur arabica/robusta torrefie,emballe sous Un 16 Dossier videen paquet de 200g(agreeONSSA) administratif",
+   "6 sardine conserve Sardines en conserve a I'huilevegetale,boite de 125g Boite 400 Dossier (poids net egoutte min.90 g),agree ONSSA administratif 7 Cannelle moulu Cannelle moulue pure a 100 %, sans additifs ni colorants, Kg 2 Dossier ensachet hermetiqueetiqueted'origine administratif",
+   "8 Citron confit Citron confit au sel, entier, ferme, en recipient Kg 2 Dossier hermetiquealimentaireetiquete(agreeONssA) administratif 9 Colorantalimentaire Colorantalimentaireautoriseconforme aux normes Un 2 Dossier marocaines(NM),en paquet de50sachetsde20g administratif",
+   "10 Confiture d'abricot Confiture d'abricot extra enboite 4/4(850 ml, poids net Boite 40 Dossier min.850g,teneurenfruits≥45%),agreeONsSA administratif 11 Couscous de ble dur Couscous deblédurcalibremoyen,1er choix,conforme Kg 40 Dossier aux normes marocaines (NM) administratif",
+   "12 Cuminmoulu Cumin moulu pur a 100 %,sans additifs,en sachet Kg 2 Dossier hermetiqueetiqueted'origine administratif 13 Curcuma Curcuma moulu pur a 100 %, sans additifs ni colorants, Kg 2 Dossier ensachethermetiqueetiqueted'origine administratif",
+   "14 Dattedebonnequalite calibre moyen a gros, saines, sans parasites ni Kg 14 Dossier fermentation,conformeauxNM administratif 15 Farine ble tendre Farine de blé tendre de luxe(type T45/T55),1er choix, Kg 18 Dossier conforme aux normes marocaines (NM) administratif",
+   "16 Fromage g env.), min. 40 % MG/ES (transport frigorifique, agréé Un 26 Dossier ONSSA) administratif 17 Gingembre moulu Gingembre moulu pur a 100 %, sans additifs,en sachet Kg 2 Dossier hermetique etiqueted'origine administratif",
+   "N° Designation Caracteristiques et specifications Unite Qte. Garanties Exigee 18 Haricot sec blanc Haricot sec blanc, grains entiers, propres,homogenes, Kg 24 Dossier sans charancons niimpuretes,recolte recente administratif 19 Huile de table Huile de table raffinee vegetale enbidon alimentaire Un 14 Dossier",
+   "20 Huiled'olives Huiled'oliveviergeextraouviergecouranteconforme Un 24 Dossier auxNM,enbouteille scellee de 1 litre(agreeONSSA) administratif 21 Lait en poudre Lait entier en poudre instantane,boite metallique Un 10 Dossier hermetique de2,5kg(agreeONSSA) administratif",
+   "22 Lait UHT Lait entier UHT sterilisé en brique de.500 ml (1/2 litre), Un 240 Dossier agreeONSSA administratif 23 Lentille Lentilles seches triees, propres, sans pierres ni Kg 24 Dossier charancons,recolterecente administratif",
+   "24 Levure chimique Levure chimique alimentaire enpaquetde10 sachets de Pqt 2 Dossier 7ga8g administratif 25 Filet de maquereau Filets de maquereau enconservea I'huilevegetale,boite Boite 400 Dossier de 125g (poids net égoutte min.85g),agree ONSSA administratif",
+   "26 Olives verte denoyaute Olives vertes denoyautees en boite 4/4 (850 ml,poids Boite 14 Dossier net egoutte min.450 g),agreé ONSSA administratif Olives vertes entieres (avec noyaux),calibre moyen,en 27 Olives vertes boite 4/4 (850 ml, poids net égoutte min.500 g), agreé Boite 14 Dossier",
+   "28 CEuf ga 65g),propres,livres en alvéoles neuves (centre agreé Pce 1.920 Dossier ONSSA) administratif 29 Pain baguette Painbaguettede200gnetabasedefarinedebletendre Un 9.000 Dossier de luxe,frais du jour,cuisson complete administratif",
+   "30 Paprika Paprika /Piment douxmoulu pura 100 %,sans colorants Kg 3 Dossier ni amidon,ensachethermetique etiquete d'origine administratif 31 Petit pain Petitpain rond de 100g neta base defarine deblé Un 840 Dossier tendredeluxe,frais du jour,cuissoncomplete administratif",
+   "32 Petitpois Petits pois extra-fins ou fins au naturel en boite 4/4(850 Boite 14 Dossier ml,poidsnetegouttemin.530g),agree ONsSA administratif 33 Pois chiche Pois chiches secs triés, calibre moyen a gros, propres, Kg 12 Dossier sans charancons,recolte recente administratif",
+   "34 Poivre noir moulu Poivre noir moulu pur a 100 %, sans additifs, en sachet Kg 2 Dossier hermetiqueetiqueted'origine administratif 35 Pruneaux Sec Pruneaux secs entiers denoyautes ou avec noyaux, Kg 5 Dossier moelleux,sansmoisissures,ensachetetiquete administratif",
+   "36 Raisin sec Raisins secs blonds ou bruns sans pepins,propres,sains, Kg 5 Dossier sansfermentation,ensachetetiquete administratif 37 Riz Riz blanc long grain étuve (incollable), 1er choix, sans Kg 40 Dossier brisures ni impuretes administratif",
+   "38 Sel de cuisine Sel decuisinefiniode,conforme auxnormesmarocaines Un 48 Dossier (NM),en paquetetanche de500g administratif 39 Semoule deblefine Semouledebledurfine,1erchoix,conformeauxnormes Kg 14 Dossier marocaines (NM) administratif",
+   "40 Spaghetti Pates alimentaires type Spaghetti de ble dur 100 %,1er Kg 29 Dossier choix,conformesauxNM administratif DRPS Avenue Mahajj Mohamed VI, B.P 1148 LAAYOUNE Direction Regionale des Provinces du Sud DRPS . : 0528 99 18 34-Fax : 0528 99 18 42",
+   "N Designation Caracteristiques et specifications Unite Qté Garanties Exigee 41 Sucre semoule Sucre semoule blanc raffiné，1er choix,conforme aux Kg 96 Dossier normes marocaines(NM) administratif Thevert engrains type Chunmee ou Gunpowder,faible",
+   "42 The vert taux d'humidité et d'impuretes，conforme auxNM, Un 30 Dossier paquet de200g administratif 43 Tomatesconcentrees Double concentre de tomates (28 % Brix min.) en boite Boite 16 Dossier 4/4(850 ml,poids net min.800 g),agréé ONSSA administratif",
+   "44 Vermicelle Pates alimentaires type Vermicelle de ble dur 100 %,1er Kg 12 Dossier choix,conformes aux NM administratif 45 Vinaigred'alcool Vinaigre d'alcool blanc alimentaire(6°min.)en flacon Un 10 Dossier scellede0,50L(agreeONSSA) administratif"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'achat sur BC 58-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438836/58419357"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits alimentaires pour usage humain/2027-01-04_58-2026-DRPS_438836.md",
+  "ajoute_le": "31/12/2026 12:25"
+ },
+ "438835": {
+  "id": 438835,
+  "ref": "10/2026/4C",
+  "objet": "Achat des cachets",
+  "acheteur": "CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC",
+  "lieu": "RABAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "31/12/2026 12:11",
+  "date_limite": "02/01/2027 12:15",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438835",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Tampon Signature",
+    "specs": "Tampon Signature / Titre •Version Arabe •Version Anglaise •Version Française Type : Tampon auto-encreur (Trodat 4926/4927 ou Colop 55/60) Forme & Dimensions : Rectangulaire 75 × 25 mm Encre : BLEU Caractéristiques et spécifications : Tampon Signature / Titre •Version Arabe •Version Anglaise •Version Française Type : Tampon autoencreur (Trodat 4926/4927 ou Colop 55/60) Forme & Dimensions : Rectangulaire 75 × 25 mm Encre : BLEU Délai de livraison : 1 jour. Lieu de livraison : Rabat",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Cachet Officiel Rond",
+    "specs": "Cachet Officiel Rond Présidence (Arabe) •Cachet Officiel Rond Présidence (Anglais) •Cachet Officiel Rond Présidence (Français) Type : Tampon auto-encreur (Trodat 46045/46050 ou Colop R45/R50) Forme & Dimensions : Circulaire Ø 50 mm Encre : BLEU Caractéristiques et spécifications : •Cachet Officiel Rond Présidence (Arabe) •Cachet Officiel Rond Présidence (Anglais) •Cachet Officiel Rond Présidence (Français) Type : Tampon autoencreur (Trodat 46045/46050 ou Colop R45/R50) Forme & Dimensions : Circulaire Ø 50 mm Encre : BLEU Délai de livraison : 1 jour. Lieu de livraison : Rabat",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2027-01-02_10-2026-4C_438835.md",
+  "ajoute_le": "31/12/2026 12:25"
+ },
+ "438833": {
+  "id": 438833,
+  "ref": "SEA/36/2026",
+  "objet": "Fourniture de matériels et de câbles pour le réseau téléphonique de la prison locale de souk elarbaa du gharb",
+  "acheteur": "DIRECTEUR DE LA PRISON LOCALE SOUK-LARBAA",
+  "lieu": "KENITRA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "31/12/2026 12:01",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438833",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Cable réseau téléphonique extérieur 20 paire 0.5mm",
+    "specs": "20 paire de 0.5mm en cuivre",
+    "Unité de mesure": "m",
+    "Quantité": "300",
+    "TVA (%)": "20",
+    "Garanties exigées": "L'approbation de l'échantillon est obligatoire avant la livraison"
+   },
+   {
+    "num": "#2",
+    "designation": "Cable réseau téléphonique extérieur 2 paire 0.5mm",
+    "specs": "2 paire de 0.5mm en cuivre",
+    "Unité de mesure": "m",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "L'approbation de l'échantillon est obligatoire avant la livraison"
+   },
+   {
+    "num": "#3",
+    "designation": "Appareil téléphonique filaire sans afficheur",
+    "specs": "Bon qualité",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "L'approbation de l'échantillon est obligatoire avant la livraison"
+   },
+   {
+    "num": "#4",
+    "designation": "Appareil téléphonique filaire avec afficheur",
+    "specs": "Bon qualité",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "L'approbation de l'échantillon est obligatoire avant la livraison"
+   }
+  ],
+  "conditions": [
+   "1 Cablereseautelephonique 20paire de 0.5mm en EXIGEES exterieur20paire0.5mm cuivre 300 Metre 2 Cablereseau telephonique exterieur2paire0.5mm 2pairede0.5mm encuivre 400 Metre",
+   "Lieu d'execution : prison locale de souk elarbaa du gharb Delai d'exécution :cinq jours a compter de la date de notification de l'ordre de service de commencementdesprestationlanotificationdubon decommande.",
+   "Date etheure limites de reception des devis des concurrents : 4 /oAl&ita A H Les plis des concurrents sont deposés par voie électronique dans le portail des marchés publics accessible a I'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "31122026_Avis d'achat sur bons de commande n° SEA_36_2n_^ presÎa.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438833/58419011"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2027-01-04_SEA-36-2026_438833.md",
+  "ajoute_le": "31/12/2026 12:26"
+ },
+ "438832": {
+  "id": 438832,
+  "ref": "37/2026",
+  "objet": "La maintenance du progiciel du Parfeu pour le compte de l'Agence Urbaine de Taza-Taounate au titre de l'année 2027",
+  "acheteur": "AGENCE URBAINE DE TAZA",
+  "lieu": "TAZA",
+  "categorie": "Services",
+  "nature": "Entretien et maintenance de logiciels et de progiciels",
+  "mise_en_ligne": "31/12/2026 11:42",
+  "date_limite": "05/01/2027 09:30",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438832",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Maintenance du progiciel pour parfeu XGS 21000",
+    "specs": "- Niveau de la licence: Renouvelement standard Protection (Standard Protection bundle) - Durée de l'abonnement: une (01) année - Pare-feu de base: Pare-feu dynamique, VPN, Sans fil - Protection réseau (Network Protection): IPS, Sophos X-Ops, Gestion des appareils SD-RED - Protection WEB (Web Protection): Sécurité et contrôle du Web, Contrôle des applications, Protection contre les malwares Web - Support renforcé: Assistance technique du constructeur, l'accès aux mises à jour du firmware SFOS, aux correctifs de sécurité et aux évolutions logicielles.",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Maintenancedu -Durée deI'abonnement:une (01) année progiciel pour -Pare-feu debase:Pare-feu dynamique,VPN,Sans fil parfeuXGS -Protection réseau(NetworkProtection): IPS,SophosX-Ops, 1 21000 GestiondesappareilsSD-RED Unité 1"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis BC 37 - 2026_.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438832/58417816"
+   }
+  ],
+  "fiche": "offres/Services/Entretien et maintenance de logiciels et de progiciels/2027-01-05_37-2026_438832.md",
+  "ajoute_le": "31/12/2026 12:26"
+ },
+ "438831": {
+  "id": 438831,
+  "ref": "06-2026",
+  "objet": "l’étude géotechnique de fondation du terrain support du projet concernant les travaux de construction et d’équipement du bureau communnal d’hygiène (BCH) à la ville de Touissit (Construction)",
+  "acheteur": "Province de JERADA",
+  "lieu": "JERADA",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "31/12/2026 11:20",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438831",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Reconnaissance de terrain par sondages en puits (cinq puits)",
+    "specs": "reconnaissance de terrain par sondage en puit (cinq puits)",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Essais de laboratoire",
+    "specs": "effectué les essais de laboratoire concernant l’étude géotechnique",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Rapport d'études",
+    "specs": "Présenter un rapport d’étude illustré de photo",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Les concurrents doivent déposer leur offre par voie électronique au portail des marchés publics (www.marchespublics.gov.ma.) 2 - le lieux des prestations : ville de Touissit.",
+   "3- délai d’exécution des travaux : 15 jours à partir du lendemain de la notification du bon de commande",
+   "4- date et heure limite de réceptions des devis des concurrent : 05/01/2027 à 10 heures.",
+   "5-garanties exigées :",
+   "Qualification et classification des laboratoires de BTP Activité Qualification Catégorie"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "bon de commande 06-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438831/58416675"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2027-01-05_06-2026_438831.md",
+  "ajoute_le": "31/12/2026 12:26"
+ },
+ "438830": {
+  "id": 438830,
+  "ref": "BCHMS/62/2026",
+  "objet": "ACHAT DE MEDICAMENT",
+  "acheteur": "GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI",
+  "lieu": "RABAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "31/12/2026 11:17",
+  "date_limite": "06/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438830",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "FENTANYLE 100/2 µ G/ML AMP INJECTABLE",
+    "specs": "FENTANYLE 100/2 µ G/ML AMP INJECTABLE",
+    "Unité de mesure": "AMP DE 2ML",
+    "Quantité": "1500",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:HMSRABAT -Delai d'execution:15Jours -Date et heurelimitesde reception des devis:06/01/2027 En casderetardd'execution,unepenalitederetardsera appliquée au tauxde1(unpourmille)du montant du",
+   "Les plis desconcurents sont deposesparvoieélectronique dans leportail des marchespublics accessiblea l'adressewww.marchespublics.gov.ma RueLamfadelCherkaouiRabat/Tél:+212537676464/Fax:+212537775856/gst.rsk@sante.gov.mia gst.rsk@sante.g0v.ma/+212537775856:ull/+212537676464:ll/blJl"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BCHMS-62-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438830/58416630"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2027-01-06_BCHMS-62-2026_438830.md",
+  "ajoute_le": "31/12/2026 12:27"
+ },
+ "438829": {
+  "id": 438829,
+  "ref": "35/2026",
+  "objet": "Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedia, durant la période du 05/01/2027 au 30/04/2027.",
+  "acheteur": "CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA",
+  "lieu": "MOHAMMADIA",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "31/12/2026 11:34",
+  "date_limite": "02/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438829",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "District Mohammedia",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Centre de sante productive et de détection précoce du cancer du sein et du col utérin",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Centre de sante Ain Harouda",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Centre de sante Ain Teki",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Centre de sante SIHAM",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Centre de sante BAHMAD",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "UNITE DENTAIRE MARWA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Centre de sante MARWA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Centre de sante Beny Yekhlef",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Centre de sante SIDI MOUSSA BEN ALI",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Centre de sante SIDI MOUSSA EL MAJDOUB",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Centre de sante CHABAB",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Centre de sante RIAD",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Centre de sante HASSANIA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Centre de sante KASBAH",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Centre de sante BRADAA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Centre de sante CDTMR",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Centre de sante ALIA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Centre des Maladies Chroniques",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Centre de sante FATH I",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Centre de sante FATH II",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Centre de sante JNAN ZNATA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Centre de sante DIAR EL MANSOUR",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Centre de sante ASSAFA",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Centre de sante EL BADR",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Bureau matériel et Bureau biomédical (HASSANIA)",
+    "specs": "1 agent (3h/Jour) 3 Jours/7 (Lundi, mercredi, vendredi)",
+    "Unité de mesure": "heure",
+    "Quantité": "154",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Maison d’accouchement Ain harouda",
+    "specs": "2 agents (6H/Jour ) 7Jours/7",
+    "Unité de mesure": "heure",
+    "Quantité": "1435",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "OBJET : Prestation de nettoyage et desinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedia, durant la periode du 05/01/2027 au 30/04/2027.",
+   "Article3:Visite des lieux UneVisitedeslieuxserarecommandeeauniveaudescentresdesanteafindepermettreaux soumissionnairesdeposerleursquestions.",
+   "Lieu d'execution:District sanitaire Mohammedia Delai d'execution : 4mois a partir du 05/01/2027 Date et heure limites de réception des devis des concurrents : 02/01/2027 a 12h00mn NB : Les plis des concurrents sont deposes par voie électronique dans le portail des marchés publics",
+   "vigueur, doit justifier du respect du SMlG, et de Iaffiliation du personnel a la CNsS, Le salaire horaire ne peut etre inferieur a 17,92 dhs/heure conformement a l'accordsocial signe a partir du 01/01/2026."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS BC N35 ANNEE 2026 (1).zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438829/58417094"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-02_35-2026_438829.md",
+  "ajoute_le": "31/12/2026 12:27"
+ },
+ "438828": {
+  "id": 438828,
+  "ref": "28/ADS-CRF/2026",
+  "objet": "Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l ADS à la région de Fês er Meknès",
+  "acheteur": "COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES",
+  "lieu": "FES, MEKNES",
+  "categorie": "Services",
+  "nature": "Prestation de jardinage, de gardiennage et de nettoyage",
+  "mise_en_ligne": "31/12/2026 11:23",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438828",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "LA REALISATION DES PRESTATION DE GARDIENNAGE ET SECURITÉ DES LOCAUX DE LA COORDINATION DE L ADS À LA RÉGION FES MEKNES",
+    "specs": "8h/24h,6j/7j pour le mois de Janvier 2027",
+    "Unité de mesure": "Agent",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir les termes de references en annexe"
+   }
+  ],
+  "conditions": [
+   "Lieu delivraison:",
+   "Delai d'execution:Le prestataire est tenu decommencer lesprestations a compter du 05/01/2027au31/01/2027.",
+   "L'exigencedesbons de sorties dumentsignes,parlesresponsablesde tout materieletéquipementsortant;",
+   "CONDITIONSETREGLEMENTDESSOMMESDUES Lespaiementsseronteffectuesalafindumoiseta termeéchuapresreceptiondes facturesétabliesen5exemplairesportantlasignatureduprestataire.Lesfactures doiventetrearreteesentouteslettres,certifieesexactesetsigneesparleprestataire",
+   "Les piecesjustifiant lerespect du paiementdesalaire（notamment SMlG journalier,Charges sociales, taxe professionnelle,perte du travail ..)et le bordereaudedeclarationdessalairesdelaCNssconcernantlesagentsde securiteengagesau titredel'executiondesprestationsdupresentBC,",
+   "LapiecedelivreeparlaCNss(Attestationdessalaries)attestantladeclaration effective,sous forme delistenominative,de tous lesagents de securité employes dans le cadre du present BC.",
+   "des pieces susvisees.",
+   "Les offresdel'ANAPECne sont pas acceptees;"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis n°28_ADS_CRF_2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438828/58416868"
+   }
+  ],
+  "fiche": "offres/Services/Prestation de jardinage, de gardiennage et de nettoyage/2027-01-04_28-ADS-CRF-2026_438828.md",
+  "ajoute_le": "31/12/2026 12:28"
+ },
+ "438827": {
+  "id": 438827,
+  "ref": "102/ODCO/2026",
+  "objet": "Acquisition d’une licence perpétuelle Microsoft Office Home & Business 2024 pour le PC hybride Microsoft Surface Pro 11 Copilot+ de l’Office du Développement de la Coopération",
+  "acheteur": "OFFICE DE DEVELOPPEMENT DE LA COOPERATION",
+  "lieu": "RABAT",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "31/12/2026 11:14",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438827",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Licence perpétuelle Microsoft Office Home & Business 2024 (Famille et Petite Entreprise 2024), 1 utilisateur / 1 PC.",
+    "specs": "• Applications incluses : Word, Excel, PowerPoint, OneNote et Outlook, versions classiques 2024 pour Windows. • Licence perpétuelle (achat unique, sans abonnement), usage commercial autorisé, pour un (1) PC. • Compatibilité : Windows 11, y compris processeur ARM (Snapdragon) du Surface Pro 11 Copilot+ de l’ODCO. • Langue : français ; licence rattachée au compte Microsoft désigné par l’ODCO. • Mises à jour de sécurité Microsoft pendant la durée de support de la version 2024. Aucun matériel n’est inclus. L’installation, l’activation de la licence ainsi que toutes les prestations y afférentes sont à la charge du prestataire. • Compte Microsoft doit être au nom de l’ODCO",
+    "Unité de mesure": "U",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Voir termes de référence"
+   }
+  ],
+  "conditions": [
+   "N° Designation Quantite Unite de Garantie mesure sexigees Licence perpetuelle Microsoft Office Home & Business 2024 (Famille et Petite Entreprise 2024), 1 utilisateur /",
+   "L'installation, I'activation de la licence ainsi que toutes les prestations y afferentes sont a la charge du prestataire.",
+   "Lieu d'execution : Rabat.",
+   "Delai d'execution ou date de livraison de la prestation : 2 jours.",
+   "Date et heure limites de reception des devis des concurrents : 04/01/2027 a 12h00.",
+   "Les plis des concurrents sont deposes par voie electronique dans le portail marocain des marches publics accessible a I'adresse www.marchespublics.gov.ma.",
+   "tout concurrent devra respecter sous peine d'ecartement de la concurrence.",
+   "refusees et entrainent le rejet dela livraison.",
+   "Activation et garantie : Activation réussie sur le Surface Pro 11 de l'ODCO ; en cas d'échec d'activation ou de desactivation ulterieure imputable a la licence, remplacement sans frais par le prestataire.",
+   "Acces du prestataire limites a 1'installation et retires apres la reception ; les donnees du poste sont confidentielles.",
+   "Clé de produit ou certificat issu du canal officiel Microsoft Licence/cled'activation (produit, reference, licence perpetuelle), avec la facture du revendeur agree."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis 102 ODCO 2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438827/58416457"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2027-01-04_102-ODCO-2026_438827.md",
+  "ajoute_le": "31/12/2026 12:28"
+ },
+ "438826": {
+  "id": 438826,
+  "ref": "07/2026",
+  "objet": "l’étude topographique de fondation du terrain support du projet concernant les travaux de construction et d’équipement du bureau communnal d’hygiène (BCH) à la ville de Touissit (Construction)",
+  "acheteur": "Province de JERADA",
+  "lieu": "JERADA",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "31/12/2026 11:21",
+  "date_limite": "05/01/2027 11:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438826",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Plan côté à l'échelle adéquat",
+    "specs": "(en 03 exemplaire et sur support informatique)",
+    "Unité de mesure": "ens",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Plan parcellaire à l'échelle adéquat",
+    "specs": "(en 03 exemplaire et sur support informatique)",
+    "Unité de mesure": "ens",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Les concurrents doivent déposer leur offre par voie électronique au portail des marchés publics (www.marchespublics.gov.ma.) 2 - le lieux des prestations : ville de Touissit.",
+   "3- délai d’exécution des travaux : 15 jours à partir du lendemain de la notification du bon de commande",
+   "4- date et heure limite de réceptions des devis des concurrent : 05/01/2027 à 11 heures."
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BON DE COMMANDE TOPO 07-2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438826/58415717"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2027-01-05_07-2026_438826.md",
+  "ajoute_le": "31/12/2026 12:28"
+ },
+ "438825": {
+  "id": 438825,
+  "ref": "03/2027",
+  "objet": "LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE IBN ALKHATIB Centre des CPGE LAAYOUNE.",
+  "acheteur": "Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE",
+  "lieu": "LAAYOUNE",
+  "categorie": "Services",
+  "nature": "Prestations d’hôtellerie, d’hébergement, de réception et de restauration",
+  "mise_en_ligne": "31/12/2026 10:41",
+  "date_limite": "02/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438825",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Petit déjeuner",
+    "specs": "MENU ORDINAIRE « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "4340",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Déjeuner",
+    "specs": "MENU ORDINAIRE « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "4650",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Diner",
+    "specs": "MENU ORDINAIRE « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "4340",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "F'tour Ramadan",
+    "specs": "MENU DE RAMADAN « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "3080",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Dîner Ramdan",
+    "specs": "MENU DE RAMADAN « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "3080",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "S’hour Ramdan",
+    "specs": "MENU DE RAMADAN « HEBDOMADAIRE »",
+    "Unité de mesure": "U",
+    "Quantité": "3080",
+    "TVA (%)": "10",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Le lieu d’exécution est L’internat du LYCEE LISSANE EDDINE IBN AL KHATIB Centre des CPGE LAAYOUNE relevant de l’AREF LAAYOUNE SAKIA ALMHAMRA.",
+   "Lieu d’exécution des prestations Repas INTERNAT LYCEE LISSANE EDDINE IBN ALKHATIB CENTRE DES CPGE",
+   "Un plan hebdomadaire sera établi par le chef de services matériels et financiers et soumis à l’approbation du directeur de l’établissement et mis à la disposition du prestataire du service pour exécution après la certification du Médecin de la santé scolaire. Tout changement dans ce plan doit avoir l’accord de l’administration Le jus d’orange 100% pur jus unité de 230g (230ml) ou équivalent de 200 ml à 250 ml MENU DE RAMADAN « HEBDOMADAIRE » Repas",
+   "Un plan hebdomadaire sera établi par le chef de services matériels et financiers et soumis à l’approbation du directeur de l’établissement et mis à la disposition du prestataire du service pour exécution après la certification du Médecin de la santé scolaire. Tout changement dans ce plan doit avoir l’accord de l’administration.",
+   "PLAT PRINCIPAL (GROSSE PIECE) Viande sans os 02 fois par semaine 120 grammes",
+   "Menus pour élèves à un régime spécifique : Le médecin habilité par la direction de l’établissement (conventionné) est seul autorisé à prescrire un menu approprié pour les élèves soumis à des conditions d’équilibre diététique ou à un régime spécifique, des menus conséquents seront servis à condition que le directeur de l’établissement concerné en avise le titulaire du bon de commande.",
+   "Il est spécifié que les produits alimentaires devront répondre à toutes les normes de qualité, d’hygiène, de salubrité conformément à la législation en vigueur.",
+   "2. Le titulaire du bon de commande est tenu d’apporter à cette tâche le maximum de soins. Les distributions et livraisons des repas doivent s'effectuer selon les horaires fixés par écrit signé en commun accord avec l’administration de l’établissement.",
+   "RECEPTION DES REPAS.",
+   "2. La réception est faite par le directeur de l’établissement, le gestionnaire des services financiers et matériel et le surveillant général de l’internat qui doivent vérifier :",
+   "La conformité aux conditions d’hygiène.",
+   "4. Quand des risques sanitaires sont avérés au moment de la réception des repas ou au cours des contrôles effectués par l’Administration de l’Etablissement, le titulaire sera sommé de retirer immédiatement la consommation des repas contestés, indépendamment des poursuites qui pourraient être engagées dans la législation sur la répression des fraudes et la conformité sanitaire ainsi que des sanctions contractuelles qui pourraient être prises. Le titulaire est ensuite tenu de prendre des mesures concrètes pour assurer la prestation objet de contestation.",
+   "5. Quand le titulaire n’a pas remédié aux anomalies constatées, ou quand il n’a pas procédé à la livraison des repas conformément aux prescriptions de la commande, l’administration de l’établissement est en droit de s’approvisionner immédiatement chez d’autres fournisseurs pour assurer le service au dépend du prestataire. Les dépenses occasionnées seront déduites des factures et de la caution définitive du titulaire en sus des frais relatifs au service.",
+   "1- Pour prévenir tout risque de contamination des repas qu'elle produise, le titulaire du bon de commande doit effectuer un autocontrôle sur la conformité des matières premières et produits finis aux critères microbiologiques réglementaires.",
+   "2- L'autocontrôle commence de la réception, stockage, transformations, distribution, jusqu'au lavage vaisselle et doit être assisté par un hygiéniste.",
+   "Le titulaire du bon de commande doit procéder à la conservation d’un repas témoin de tous les repas (plat) servis au moins (3) jours dans les conditions exigées par la réglementation en vigueur.",
+   "CONDITIONS PARTICULIERES CONCERNANT LE TITULAIRE.",
+   "La liste nominative avec numéros de CIN ainsi que la qualification du personnel doivent être fournies au Directeur de l’établissement avant son affectation sur le site.",
+   "La répartition du personnel doit se faire de façon à assurer les services dans les bonnes conditions à savoir 06 personnes au moins devraient être présentes au petit déjeuner, 06 personnes pendant le déjeuner et 06 personnes au repas du dîner. Pour le mois du RAMADAN, la totalité de l’équipe doit être présente durant les repas à servir (FTOUR, Dîner et SHOR). En cas de repos hebdomadaire ou congés de quelque nature que ce soit, le remplacement devra immédiatement être assuré c) L’administration de l’établissement pourra s'opposer au recrutement ou au maintien d'un ou plusieurs employés du titulaire, sans avoir justifier sa demande et sans que sa responsabilité puisse être engagée.",
+   "d) Le prestataire s'engage à appliquer les textes légaux et réglementaires en vigueur en matière de Sécurité Sociale, de Législation du Travail et de Législation Fiscale.",
+   "e) En termes d'hygiène du personnel, le Titulaire devra mettre en application toutes les mesures réglementaires prévues. Un règlement intérieur du Titulaire devra être affiché dans les locaux mis à sa disposition.",
+   "h) Le prestataire aura la responsabilité de la définition des tâches, de l’organisation et de la qualification du personnel. Il indiquera dans sa proposition :",
+   "La liste du personnel et sa qualification ;",
+   "i) Lors du service des repas (Petit déjeuner, déjeuner, dîner ou également FTOUR, Dîner et SHOR), la présence du représentant du gérant sur le lieu de service est obligatoire, à défaut un assistant qui aura les pleins pouvoirs de prise de décision et de responsabilité. Une coordination sans faille doit être mise en place entre la production et le self afin d’éviter les arrêts et le manque de produit.",
+   "2. VISITES MEDICALES :"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "CPT SUR BC 03-2027.RCE.CPGE.LSH DV.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438825/58415007"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’hôtellerie, d’hébergement, de réception et de restauration/2027-01-02_03-2027_438825.md",
+  "ajoute_le": "31/12/2026 12:29"
+ },
+ "438820": {
+  "id": 438820,
+  "ref": "02/BC/2027",
+  "objet": "Assistance technique et suivi des travaux d’Aménagement de la route reliant la commune IGUIDI Province de TAROUDANT et la commune d’IJOUKAK Province d’Al HAOUZ (du PK 18+000 au PK 35+000) relevant de la CT IGUIDI province de TAROUDANT",
+  "acheteur": "C.T. D' IGUIDI",
+  "lieu": "TAROUDANNT",
+  "categorie": "Services",
+  "nature": "Prestations d’assistance et de conseil technique, juridique et comptable",
+  "mise_en_ligne": "31/12/2026 11:01",
+  "date_limite": "04/01/2027 13:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438820",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Assistance technique et suivi des travaux d’Aménagement de la route reliant la commune IGUIDI Province de TAROUDANT et la commune d’IJOUKAK Province d’Al HAOUZ (du PK 18+000 au PK 35+000) relevant de la CT IGUIDI province de TAROUDANT",
+    "specs": "-Établissement de la fiche technique et Estimation des travaux -Établissement des DCE -Suivi et Contrôle des Travaux ... -Assistance technique jusq'à à la réunion de réception provisoire et réception définitive des travaux -Etablissement des documents techniques nécessaires à la cloture des projets Documents fournis en 05 exemplaires et un support numérique DWG/PDF...",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "les certificats des agréments de B.E.T dans les domaines D4, D5 ..et D17…. Les Conventions avec un Cabinet Topographique et un Laboratoire doivent être déposé au bureau d’ordre de la C.T IGUIDI ou envoyé par Email à cctiguidi@gmail.com avant ouvertu"
+   }
+  ],
+  "conditions": [
+   "Lieu d'exécution : Siège de la C.ï lGUlDl Délai d'exécution . 01 Mois à compter du lendemain de la date de notification de bon de commanrle -Date et heure limites de réception des devis des concurrents : .ül &..je§l|..Tk;......\". à iZh00 min",
+   "Les plis des concurrents sont à déposés par voie elecronique dans le 6iortaii des mârcé puSlics accessible à I'adresse www=mafchéspu§lics.qov.rn?",
+   "Çarantie* exigée* Unlté §ara*téristiq ues et spécifications Aménagement"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS AMENAGEMNT DU MUR DE CLOTURE AU SIEGE DE LA COMMUNE 2027_20261231_0001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438820/58409941"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’assistance et de conseil technique, juridique et comptable/2027-01-04_02-BC-2027_438820.md",
+  "ajoute_le": "31/12/2026 12:29"
+ },
+ "438819": {
+  "id": 438819,
+  "ref": "01/BC/2027",
+  "objet": "AMENAGEMENT ET REPARATION D'UN MUR DE CLOTURE DU SIEGE DE LA C.T IGUIDI PROVINCE DE TAROUDANT. D'UNE LONGUEUR DE 20 ML ET D'UNE HAUTEUR DE 3 M,",
+  "acheteur": "C.T. D' IGUIDI",
+  "lieu": "TAROUDANNT",
+  "categorie": "Travaux",
+  "nature": "Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs",
+  "mise_en_ligne": "31/12/2026 09:07",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438819",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "Aménagement et réparation d'un mur de clôture d'une longueur de 20 ml et d'une hauteur de 3 m, du siège de la CT Iguidi province de Taroudant :",
+    "specs": "Y compris Démolition et reconstruction d'un mur de clôture menaçant ruine de 20 ml x 3 m de hauteur, y compris démolition et évacuation des gravats, terrassements, béton de propreté, gros béton, semelle filante en béton armé, remblais compactés, maçonnerie d'agglos de 20 cm, 7 poteaux et couronnement en béton armé, enduit sur les deux faces, joint de dilatation et peinture vinylique en deux couches sur les deux faces.",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'exécution : Siège de la C.ï lGUlDl Délai d'exécution . 01 Mois à compter du lendemain de la date de notification de bon de commanrle -Date et heure limites de réception des devis des concurrents : .ül &..je§l|..Tk;......\". à iZh00 min",
+   "Les plis des concurrents sont à déposés par voie elecronique dans le 6iortaii des mârcé puSlics accessible à I'adresse www=mafchéspu§lics.qov.rn?",
+   "Çarantie* exigée* Unlté §ara*téristiq ues et spécifications Aménagement"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS AMENAGEMNT DU MUR DE CLOTURE AU SIEGE DE LA COMMUNE 2027_20261231_0001.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438819/58409700"
+   }
+  ],
+  "fiche": "offres/Travaux/Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs/2027-01-04_01-BC-2027_438819.md",
+  "ajoute_le": "31/12/2026 12:30"
+ },
+ "438812": {
+  "id": 438812,
+  "ref": "23/2026",
+  "objet": "Achat d'oxygène médical en bouteille (y compris consigne) pour les établissements sanitaires du District Sanitaire Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab",
+  "mise_en_ligne": "31/12/2026 11:46",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438812",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Achat d'oxygène médical en bouteille (y compris consigne) pour les établissements sanitaires du District Sanitaire Sidi Bennour",
+    "specs": "Achat d'oxygène médical en bouteille (y compris consigne) pour les établissements sanitaires du District Sanitaire Sidi Bennour",
+    "Unité de mesure": "M3",
+    "Quantité": "7000",
+    "TVA (%)": "0",
+    "Garanties exigées": "Voir Annexe"
+   }
+  ],
+  "conditions": [
+   "Achat d'oxygene medical en Achat d'oxygene medical en exigees bouteille (y compris consigne) bouteille (y compris consigne) pour Voir pour lesetablissements sanitaires lesetablissementssanitaires du M3 7000 Annexe duDistrictSanitaireSidiBennour DistrictSanitaireSidiBennour",
+   "Lieu d'execution : District Sanitaire Sidi Bennour Delai d'execution : 05 jours Les plis des concurrents sont deposes par voie electroniques dans le portail des marches publics accessible a l'adresse:www.marchespublics.gov.ma",
+   "1.1. Exigences generales L'oxygene medical gaz propose doit etre conforme a la norme NM 03.2.191 relative aux bonnes pratiques de fabrication et aux exigences applicables a 1'oxygene medical, ainsi qu'aux normes et reglementations en vigueur. L'oxygene medical doit etre livre dans des contenants appropriés",
+   "Les indications relatives aux conditions de conservation et de stockage.",
+   "Gaz medical Teneur exigee Oxygene (O2) ≥99,5 % V/V Dioxyde de carbone (CO2) ≤300ppmV/V Monoxyde de carbone (CO) ≤5 ppmV/V",
+   "Une fiche technique detaillée precisant les caracteristiques physiques, chimiques et techniques de l'oxygene medical gazpropose;",
+   "normes appliquees pour établir sa conformite ;",
+   "des emballages ainsi que les certifications qualite disponibles, le cas écheant.",
+   "conditionnement (analyse, lotissement, transport dedie, etc.) ;",
+   "Le lieu de conditionnement et les procedures utilisees (circuit des recipients, processus de conditionnement,lotissement et analyse);",
+   "Chaque livraison doit etre accompagnee d'un bulletin d'analyse correspondant au produit livre et attestant sa conformite aux specifications de qualite exigees.",
+   "ARTICLE 2 : INSTALLATIONS ET MATERIELS DE STOCKAGE 2.1.Bouteilles Le conditionnement de I'oxygene medical gaz doit etre assure dans des bouteilles adaptees garantissant la conservation du produit, sa qualite ainsi que la securite de son stockage et de sa",
+   "bouteilles doivent repondre a toutes les specifications des normes et reglementations en vigueur.",
+   "Ameliorer les conditions de stockage et de manipulation;",
+   "Garantir la securite des personnes et des installations.",
+   "Les solutions proposees doivent respecter les exigences techniques et reglementaires applicables a l'oxygene medical."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis23sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438812/58417871"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab/2027-01-05_23-2026_438812.md",
+  "ajoute_le": "31/12/2026 12:32"
+ },
+ "438795": {
+  "id": 438795,
+  "ref": "DPETL27/2026",
+  "objet": "Etude de dédoublement de la RP 3016 Du PK 0+000 au PK 6+700- Province de médiouna -",
+  "acheteur": "DIRECTEUR REGIONAL D'EQUIPEMENT GRAND CASA ET DIRECTEUR PROVINCIAL D'EQUIPEMENT DU GRAND CASA",
+  "lieu": "MEDIOUNA",
+  "categorie": "Services",
+  "nature": "Études, conseil et formation",
+  "mise_en_ligne": "31/12/2026 11:00",
+  "date_limite": "08/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438795",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "levé linéaire de l'axe du tracé",
+    "specs": "voir pièce jointe",
+    "Unité de mesure": "Km",
+    "Quantité": "6.7",
+    "TVA (%)": "20",
+    "Garanties exigées": "caution provisoire d'un montant de 1000 .00 Dhs + dossier technique"
+   },
+   {
+    "num": "#2",
+    "designation": "implantation et matérialisation de l'axe du tracé",
+    "specs": "voir pièce jointe",
+    "Unité de mesure": "km",
+    "Quantité": "6.7",
+    "TVA (%)": "20",
+    "Garanties exigées": "Caution provisoire d'un montant de 1 000 .00DH+ dossier technique"
+   },
+   {
+    "num": "#3",
+    "designation": "établissement des plans et états parcellaires",
+    "specs": "voir pièce jointe",
+    "Unité de mesure": "km",
+    "Quantité": "6.7",
+    "TVA (%)": "20",
+    "Garanties exigées": "Caution provisoire d'un montant de 1 000 .00DH + dossier technique"
+   },
+   {
+    "num": "#4",
+    "designation": "Projet d'exécution",
+    "specs": "voir pièce jointe",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "Caution provisoire d'un montant de 1 000 .00DH+ dossier technique"
+   }
+  ],
+  "conditions": [
+   "No Designation Caracteristiques Unite de Quantite Garanties exigees ct specifications mesure Levelineairedel'axe du trace Km 6.7",
+   "Implantation et materialisation de l'axe du Caution 2 trace Km 6.7 provisoire d'un Voir piece Etablissement des plans et etats parcellaire. jointe montant de",
+   "dossier technique 4 Projet d'execution FT 1 Lieud'execution:Province deMediouna Delai d'execution ou date de livraison de la prestation : 01 mois au plus tard a compter de la",
+   "Date et heure limites de reception des devis des concurrents : 08/o /Qo&Ta Ao .f Les plis des concurrents sont deposés par voie électronique dans le portail des marches publics accessible a ladresse www.marchespublics.gov.ma taplectrice Provinciale delEqulpement,",
+   "Garantie exigees :",
+   "Casablanca exige :",
+   "Caution provisoire :",
+   "La production du cautionnement a titre de garantie une Caution provisoire d'un montant de 1000.00 Dhs (mille dirhams) établie au nom de la direction provinciale de I'équipement du transport et de la logistique de Casablanca portant L'objet du present bon de commande.",
+   "Un dossier technique comprenant :",
+   "Les concurrents doivent produire le certificat d'agrement dans le domaine d'activite D4, delivre dans le cadre du systeme d'agrement tient lieu du dossier technique.",
+   "Le cautionnement provisoire reste acquis au maitre d'ouvrage dans le cas d'abandon du prestataire.",
+   "Le cautionnement provisoire est restitue au prestataire qu'apres achevement de I'étude et cloture du bon de commande.",
+   "Le concurrent doit deposer I'original du cautionnement provisoire, le dossier technique dans un pli ferme au bureau d'ordre de la DPETL De Casablanca avant la date et l'heure limite de reception des devis.",
+   "Ce Prix remunere au kilometre, le leve lineaire de Iaxe du trace compris la production de tous les dossiers y afferents.",
+   "Implantation et materialisation de polygonale y compris la production de tous les dossiersy afferents;",
+   "de tous les dossiers y afferents.",
+   "dossiers y afferents.",
+   "production de tous les dossiers y afferents, et ce pour chaque liaison."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "BC N27.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438795/58415680"
+   }
+  ],
+  "fiche": "offres/Services/Études, conseil et formation/2027-01-08_DPETL27-2026_438795.md",
+  "ajoute_le": "31/12/2026 12:34"
+ },
+ "438759": {
+  "id": 438759,
+  "ref": "43/2026",
+  "objet": "ACHAT DE VÉHICULE TRANSPORT A LA COMMUNE D’ER-RTEB PROVINCE D'ERRACHIDIA.",
+  "acheteur": "Commune rurale de ER-RTEB",
+  "lieu": "ERRACHIDIA",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel de transport, de citernes et d’engins",
+  "mise_en_ligne": "31/12/2026 09:51",
+  "date_limite": "04/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438759",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "ACHAT DE VEHICULE TRANSPORT A LA COMMUNE D’ER-RTEB",
+    "specs": "TRANSPORT PERSONNEL 21 PLACES MOTORISATIONS • Motorisation : diesel 2 DCI • Cylindrée (cm³) : 1997 • Puissance maxi kw cee (ch) :8 (150 ch) • Boîte de vitesses : bvm 6 • Consommation cycle mixte : 5.8 • Émissions CO₂ (g/km) : 156 Caractéristiques de la transformation • Aménagement transport : o Master L4H3 – 21 places ou similaires • Habillage des parois latérales et pavillon recouvert • Fourniture et pose des sièges individuels avec ceinture de sécurité ventrale • Rideaux sur l'ensemble des baies latérales droite et gauche • Passages de roues habillés et plafonniers d’éclairage intérieur • Un marchepied électrique • 3 extincteurs 2 kg • Installation chrono tachygraphe • Garantie transformation par le constructeur : 3 ans ou 100 000 km pièces • Climatisation des passagers Équipements de série véhicule • Aide au freinage ABS • Airbag conducteur • Nouvel ESP • Motricité renforcée • Aide au démarrage en côte • Accoudoir conducteur • 2 sièges passagers • Radio CD MP3 • Kit mains-libres Bluetooth • Rétroviseurs externes à double champ de vision • Condamnation des portes automatiques • Lève-vitres électrique • Direction assistée • Porte latérale droite coulissante vitrée • Roue de secours complète, Cric de levage, clé de roue et triangle de signalisation, Gilet. • Panneaux latéraux vitrés avec issue de secours • Climatisation avant  SIGLAGE : Le véhicule sera livré en mentionnant d’une façon lisible les inscriptions suivantes : En langue arabe : « جماعة الرتب »,et en langue française: « Commune D’ER-RTEB » sur les deux côtés du véhicule, et en langue Amazigh «ⵜⴰⴳⵔⴰⵡⵜ ⵏ ⵔⵔⵜⴱ جماعة الرتب » .",
+    "Unité de mesure": "FT",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de matériel de transport, de citernes et d’engins/2027-01-04_43-2026_438759.md",
+  "ajoute_le": "31/12/2026 12:34"
+ },
+ "438160": {
+  "id": 438160,
+  "ref": "22/2026",
+  "objet": "Achat des articles d’électricité pour le District Sanitaire Sidi Bennour.",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "31/12/2026 11:45",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438160",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Panel led apparent blanc 60*60- 6500k 65w",
+    "specs": "Panel led apparent blanc 60*60- 6500k 65w",
+    "Unité de mesure": "Unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Lampe tube néon t8 36w g13 blanche ingelec 1.20 m",
+    "specs": "Lampe tube néon t8 36w g13 blanche ingelec 1.20 m",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Prise de courant 2p+t ,16a 230v prise 2p+GRIS",
+    "specs": "Prise de courant 2p+t ,16a 230v prise 2p+GRIS",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Interrupteur simple allumage gamme Ingelec 16a 230v",
+    "specs": "Interrupteur simple allumage gamme Ingelec 16a 230v",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Starter S10 de 4W a 65W philips",
+    "specs": "Starter S10 de 4W a 65W philips",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Starter électrique S-P 4-22 W 220 V Philips",
+    "specs": "Starter électrique S-P 4-22 W 220 V Philips",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Ampoule LED circulaire de puissance 80 W, haute luminosité, flux lumineux minimal de 8 000 lumens, rendement lumineux de 100 lm/W, durée de vie nominale de 30 000 heures,",
+    "specs": "Ampoule LED circulaire de puissance 80 W, haute luminosité, flux lumineux minimal de 8 000 lumens, rendement lumineux de 100 lm/W, durée de vie nominale de 30 000 heures,",
+    "Unité de mesure": "Unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Lampe led 15w B22 - lumiere blanche ingelec",
+    "specs": "Lampe led 15w B22 - lumiere blanche ingelec",
+    "Unité de mesure": "Unité",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Lampe led 15w E27 lumiere blanche ingelec",
+    "specs": "Lampe led 15w E27 lumiere blanche ingelec",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Câble électrique 3*2.5 mm 2 100 m ingelec",
+    "specs": "Câble électrique 3*2.5 mm 2 100 m ingelec",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Projecteur extérieur : 500W super lumineux Projecteur 3000 K Blanc Chaud 50000 LM – IP 65 étanche Réglable avec étrier pour jardin",
+    "specs": "Projecteur extérieur : 500W super lumineux Projecteur 3000 K Blanc Chaud 50000 LM – IP 65 étanche Réglable avec étrier pour jardin",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Interrupteur horaire électronique Tension U : 230 - 230 V Préci¬sion de marche par jour : 1,50 s ; Inter¬valle minimum entre 2 périodes de commu¬ta¬tion : 1 min ; Nombre de canaux : 1",
+    "specs": "Interrupteur horaire électronique Tension U : 230 - 230 V Préci¬sion de marche par jour : 1,50 s ; Inter¬valle minimum entre 2 périodes de commu¬ta¬tion : 1 min ; Nombre de canaux : 1",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "No Designation Caracteristiques et Unite de Quantite Garanties specifications mesure exigees Panel led apparent blanc60*60- Panel led apparent blanc 60*60- 50 1 6500k65w 6500k65w u",
+   "Date limite de reception des devis des concurrents : le05 /0l &09十 α 0 Delaid'execution:05JOURS Les plis des concurrents sont deposés par voie électronique dans le portail des marchés publics accessible a l'adresse www.alrchespublics.gov.ma Signature du Directeurddistrict"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis22sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438160/58417796"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2027-01-05_22-2026_438160.md",
+  "ajoute_le": "31/12/2026 12:35"
+ },
+ "438154": {
+  "id": 438154,
+  "ref": "21/2026",
+  "objet": "Achat des articles de plomberie pour le District Sanitaire Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "31/12/2026 11:45",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438154",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Robinet de lavabo à bec orientable, 1/2″ finition chrome",
+    "specs": "Robinet de lavabo à bec orientable, 1/2″ finition chrome",
+    "Unité de mesure": "Unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Robinet d’arrêt d’équerre 1/2 1/2″″",
+    "specs": "Robinet d’arrêt d’équerre 1/2 1/2″″",
+    "Unité de mesure": "Unité",
+    "Quantité": "30",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Robinet de cuisine, 1/2″ finition chrome ,pose sur mural",
+    "specs": "Robinet de cuisine, 1/2″ finition chrome ,pose sur mural",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Mitigeur de lavabo, 1/2″ finition chrome ,pose sur lavabo",
+    "specs": "Mitigeur de lavabo, 1/2″ finition chrome ,pose sur lavabo",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Mitigeur de douche, ½ “ finition chromée",
+    "specs": "Mitigeur de douche, ½ “ finition chromée",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Tête de robinet mélangeur de lavabo 1/2",
+    "specs": "Tête de robinet mélangeur de lavabo 1/2",
+    "Unité de mesure": "Unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Siphon de lavabo extensible, 2 parties, Ø 40 mm, avec bonde Ø 80 mm, vis en inox 304, longueur 75 cm",
+    "specs": "Siphon de lavabo extensible, 2 parties, Ø 40 mm, avec bonde Ø 80 mm, vis en inox 304, longueur 75 cm",
+    "Unité de mesure": "Unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Flexible d’alimentation de lavabo 1/2″",
+    "specs": "Flexible d’alimentation de lavabo 1/2″",
+    "Unité de mesure": "Unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Robinet de jardin 1/2″ en laiton",
+    "specs": "Robinet de jardin 1/2″ en laiton",
+    "Unité de mesure": "Unité",
+    "Quantité": "25",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Colle PVC pour canalisations, contenance moyenne (125 à 250 ml)",
+    "specs": "Colle PVC pour canalisations, contenance moyenne (125 à 250 ml)",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Ruban d’étanchéité PTFE (Téflon), longueur 12 m",
+    "specs": "Ruban d’étanchéité PTFE (Téflon), longueur 12 m",
+    "Unité de mesure": "Unité",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Mécanisme de chasse d’eau pour réservoir de toilette anglaise",
+    "specs": "Mécanisme de chasse d’eau pour réservoir de toilette anglaise",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Douchette hygiénique avec flexible",
+    "specs": "Douchette hygiénique avec flexible",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Abattant pour toilette anglaise, compatible avec les cuvettes existantes",
+    "specs": "Abattant pour toilette anglaise, compatible avec les cuvettes existantes",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:District SanitaireSidi Bennour Delaid'execution:05jours Les plis des concurrents sont deposes par voie électroniques dans le portail des marches publics accessiblea1'adresse:www.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis21sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438154/58417750"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2027-01-05_21-2026_438154.md",
+  "ajoute_le": "31/12/2026 12:36"
+ },
+ "438152": {
+  "id": 438152,
+  "ref": "20/2026",
+  "objet": "Achat d’outillage au profil de l’unité de maintenance biomédicale pour Le District sanitaire de Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "31/12/2026 11:44",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438152",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Enrouleur de câble électrique :",
+    "specs": "04 prises, longueur 40m; section 3x1,5mm2 équipé d'un disjoncteur thermique",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Perceuse percussion",
+    "specs": "marque :BOSH , ou similaire : changement d'outils rapide et sans clé , sélecteur vissage/ perçage, molette pour le réglage électronique de la vitesse variateur électronique, réversibilité mandrin automatique débrayage de sécurité ,même puissance en rotation gauche qu'en rotation droite, vitesse en charge de 0 à 2600 tr/mn plateau de balai de charbon rotatif plus élevée des charbons, livrée avec poignée mandrin à vis central",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Aspirateur",
+    "specs": "25 litre pour nettoyage d'appareils 1200 W marque : NUMATIC , ou similaire",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Meuleuse",
+    "specs": "2 mains / Tronçonneuse d’angle diam 125 mm : bon choix",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Lampe Baladeuse",
+    "specs": "LED Rechargeable sans Fil Lampe Torche Puissante Inspection LED Aimantée, Deux Lumières 3W",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "MULTIMETRE A AFFICHAGE DIGITAL :",
+    "specs": "Plages de mesures approximatives : Tension continue et alternative : 0,1 à 600 V. Courant continu et alternatif : 50 μA à 10 A. Résistances : 0,1 à 20 MΩ. Livré avec gaine antichoc et cordons de mesure.",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Pack clé à molette",
+    "specs": "113 A Facom ou similaire : Polie chromée. Ouverture : 20,27,30,34 mm",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "PINCE A BECS DEMI-RONDS :",
+    "specs": "Capacité de coupe acier : 2 mm, Longueur : 200 mm environ ,Manches gainées",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "PINCE A BECS PLATS :",
+    "specs": "Longueur des becs : 50 mm environ,Longueur totale : 160 mm environ, Manches gainés",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "PINCE UNIVERSELLE :",
+    "specs": "Capacité de coupe acier : 1,8 mm Longueur : 160 mm environ. Manches gainées",
+    "Unité de mesure": "Unité",
+    "Quantité": "1",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "PINCE ETAU :",
+    "specs": "En acier. Capacité : 50 mm environ. Longueur : 220 mm environ",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "PINCE COUPANTE DIAGONALE :",
+    "specs": "Capacité de coupe acier : 2 mm Longueur : 160 mm environ. Manches gainées",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "PINCE MULTIPRISES :",
+    "specs": "Capacité : 60 mm environ. Longueur : 250 mm environ. Manches gainées",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "PINCE POUR CIRCLIPS EXTERIEURS :",
+    "specs": "Becs coudés. Capacité approximative : de 10 à 20 mm",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Objet de la prestation : Achat d'outillage au profil de 1'unite de maintenance biomedicale pour Le District sanitaire de Sidi Bennour.",
+   "N° N specifications E QTE Garanties exigees Enrouleur de cable electrique:04prises, ENROULEUR longueur 40m; section 3x1,5mm2 équipe",
+   "Perceuse percussion marque:BOsH,ou similaire:changementd'outilsrapideet sans cle,selecteurvissage/percage, molettepourlereglageelectronique de",
+   "3 ASPIRATEUR d'appareils 1200 W marque :NUMATIC, U 1 ou similaire 4 MEULEUSE Meuleuse 2 mains / Tronconneuse U 1 d'angle diam125mm:bon choix",
+   "1 2 2 2 2 Les plis des concurrents sont deposes par voie lectroniques dans le portail des marches publics U U U U U U CGL- LbiLI cLL.lL District Sanitaire Sidi Bennour PINCE A BECS DEMI-RONDS : Capacité de environ,Manches gainees PINCE A BECS PLATS : Longueur des becs : 50 mm environ,Longueur totale : 160 mm environ, Manches gaines PINCE UNIVERSELLE: Capacite de coupe acier : 1,8 mm Longueur :160 mm environ.Manches gainees PINCE ETAU : En acier. Capacite : 50 mm environ. Longueur : 220 mm environ PINCE COUPANTEDIAGONALE:Capacité decoupe acier:2mmLongueur:160mm environ. Manches gainees PINCEMULTIPRISES:Capacite:60 mm environ. Longueur : 250 mm environ. Manchesgainees PINCE POUR CIRCLIPS EXTERIEURS:BeCS coudes. Capacite approximative : de 10 a 20 mm Lieu d'execution : District Sanitaire Sidi Bennour Signature du Directeur de district .Sp+tat T Casablana. ADI Dr YGST Districe!",
+   "+0++AOI++CO+EEOWSE-OEEe+ suqes eeeog PINCEA BECS DEMI- RONDS PINCE A BECS PLATS PINCE UNIVERSELL PINCE ETAU PINCE COUPANTE DIAGONALE PINCE MULTIPRISES PINCE POUR CIRCLIPS EXTERIEURS Delai d'execution : 05 jours 8 9 10 1 12 3 切 Scanne avec CamScanner"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis20sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438152/58417713"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2027-01-05_20-2026_438152.md",
+  "ajoute_le": "31/12/2026 12:37"
+ },
+ "438144": {
+  "id": 438144,
+  "ref": "19/2026",
+  "objet": "Achat des articles Quincaillerie pour le District Sanitaire Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "31/12/2026 11:44",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438144",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Cylindre pour serrure",
+    "specs": "Cylindre pour serrure",
+    "Unité de mesure": "Unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Poignée pour porte en bois",
+    "specs": "Poignée pour porte en bois",
+    "Unité de mesure": "Unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Vachette a verro",
+    "specs": "Vachette a verro",
+    "Unité de mesure": "Unité",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Verrou à loquet coulissant en acier inoxydable 304, Ø 14 mm, longueur 160 mm",
+    "specs": "Verrou à loquet coulissant en acier inoxydable 304, Ø 14 mm, longueur 160 mm",
+    "Unité de mesure": "Unité",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Support de moniteur",
+    "specs": "Support de moniteur",
+    "Unité de mesure": "Unité",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Poignée de porte en aluminium, carré de 8 mm, avec ressort de rappel intégré",
+    "specs": "Poignée de porte en aluminium, carré de 8 mm, avec ressort de rappel intégré",
+    "Unité de mesure": "Unité",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Poignée de fenêtre en aluminium, carré de 8 mm, avec ressort de rappel intégré",
+    "specs": "Poignée de fenêtre en aluminium, carré de 8 mm, avec ressort de rappel intégré",
+    "Unité de mesure": "Unité",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:District Sanitaire Sidi Bennour Delai d'execution : 05 jours Les plis des concurrents sont deposés par voie électroniques dans le portail des marches publics accessible a I'adresse:www.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis19sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438144/58417665"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2027-01-05_19-2026_438144.md",
+  "ajoute_le": "31/12/2026 12:37"
+ },
+ "438142": {
+  "id": 438142,
+  "ref": "18/2026",
+  "objet": "Acquisition de photocopieurs multifonctions couleur avec accessoires au profit des services (RH, Achats et Approvisionnement, Commission médicale, SAA et HP Zemamra) relevant du District Sanitaire de Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériel technique, de logiciels et de matériel informatique",
+  "mise_en_ligne": "31/12/2026 11:43",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438142",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Photocopieur multifonction couleur pour les services : RH, Achats et Approvisionnement",
+    "specs": "Vitesse d'impression : 33 pages/minute en noir et blanc et en couleur. Équipements : Chargeur automatique de documents et 02 armoires à papier. Impression : Impression directe sans pilote des fichiers PDF, XPS, DOCX, XLSX, PPTX, JPEG, TIFF, PS et PCL. Impression mobile depuis un appareil mobile. Personnalisation du pilote d'impression. Gestion intelligente de la file d'attente des travaux. Mode économie de toner. Copie : Suppression automatique des pages blanches. Interface utilisateur intuitive et moderne. Accès rapide aux paramètres fréquemment utilisés. Fax : Transfert des fax entrants par e-mail ou vers un dossier SMB. Fonction IP-Fax en couleur et noir et blanc. Fonction PC-Fax. Carnet d'adresses partagé. Sélection du bac d'alimentation et du bac de sortie. Numérisation : Suppression automatique des pages blanches. Annotation des documents numérisés (date, heure, numéro de classement ou texte personnalisé). Aperçu en temps réel. Programmes de numérisation prédéfinis. Fonction Scan-to-Me / Scan-to-Home vers une adresse e-mail ou un dossier SMB selon les informations Active Directory. Sécurité : Gestion des droits d'accès par utilisateur, jusqu'à 1 000 comptes. Authentification par mot de passe, nom d'utilisateur et mot de passe, carte d'identité ou scanner biométrique. Accessoires : Deux (02) kits complets de toner Documentation technique et manuel d’utilisation à livrer obligatoirement avec le photocopieur.",
+    "Unité de mesure": "Unité",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Certificat de garantie un an"
+   },
+   {
+    "num": "#2",
+    "designation": "Photocopieur multifonction couleur pour les services : Commission médicale, SAA et HP Zemamra",
+    "specs": "Vitesse d'impression : 33 pages/minute en noir et blanc et en couleur. Équipements : Chargeur automatique de documents et 01 armoires à papier. Impression : Impression directe sans pilote des fichiers PDF, XPS, DOCX, XLSX, PPTX, JPEG, TIFF, PS et PCL. Impression mobile depuis un appareil mobile. Personnalisation du pilote d'impression. Gestion intelligente de la file d'attente des travaux. Mode économie de toner. Copie : Suppression automatique des pages blanches. Interface utilisateur intuitive et moderne. Accès rapide aux paramètres fréquemment utilisés. Fax : Transfert des fax entrants par e-mail ou vers un dossier SMB. Fonction IP-Fax en couleur et noir et blanc. Fonction PC-Fax. Carnet d'adresses partagé. Sélection du bac d'alimentation et du bac de sortie. Numérisation : Suppression automatique des pages blanches. Annotation des documents numérisés (date, heure, numéro de classement ou texte personnalisé). Aperçu en temps réel. Programmes de numérisation prédéfinis. Fonction Scan-to-Me / Scan-to-Home vers une adresse e-mail ou un dossier SMB selon les informations Active Directory. Sécurité : Gestion des droits d'accès par utilisateur, jusqu'à 1 000 comptes. Authentification par mot de passe, nom d'utilisateur et mot de passe, carte d'identité ou scanner biométrique. Accessoires : Une (01) Table mobile, Deux (02) kits complets de toner Documentation technique et manuel d’utilisation à livrer obligatoirement avec le photocopieur.",
+    "Unité de mesure": "Unité",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Certificat de garantie un an"
+   }
+  ],
+  "conditions": [
+   "ment dossierSMB.FonctionIP-Faxencouleuretnoiret Certifi blanc. Fonction PC-Fax. Carnet d'adresses partage. unite 2 cat de Selection du bac d'alimentation et du bac de sortie. garanti Numerisation : Suppression automatique des pages eunan",
+   "une adresse e-mail ou un dossierSMB selon les informations Active Directory.",
+   "livrer obligatoirement avec le photocopieur.",
+   "medicale, dossierSMB.Fonction IP-Faxen couleur et noir et Certifi SAAetHP blanc. Fonction PC-Fax. Carnet d'adresses partage. cat de 2 Zemamra Selection du bac d'alimentation et du bac de sortie. unite 3 Numerisation : Suppression automatique des pages garanti",
+   "une adresse e-mail ou un dossier SMB selon les informations Active Directory.",
+   "Lieu d'execution:DistrictSanitaireSidiBennour Delaid'execution:05jours Les plis des concurrents sont deposes par voie electroniques dans le portail des marches publics accessible a 1'adresse : www.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis18sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438142/58417633"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériel technique, de logiciels et de matériel informatique/2027-01-05_18-2026_438142.md",
+  "ajoute_le": "31/12/2026 12:38"
+ },
+ "438141": {
+  "id": 438141,
+  "ref": "17/2026",
+  "objet": "Acquisition de tenues professionnelles et de vêtements de travail destinés au personnel du District Sanitaire Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’habillement",
+  "mise_en_ligne": "31/12/2026 11:43",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438141",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Blouse Blanche Médicale",
+    "specs": "-Taille déterminées par le Centre Hospitalier Provincial Sidi Bennour (S à XXL ou plus). Personnalisation : insigne (Broderie) –Impression durable –conforme aux normes hospitalière (résistant, confort, lavages Fréquents).",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Pyjamas (Tunique+Pantalon)",
+    "specs": "-Coupe avec col en V Taille et Couleur déterminées par le Centre Hospitalier Provincial Sidi Bennour (S à XXL ou plus). Personnalisation : insigne (Broderie) –Impression durable –conforme aux normes hospitalière (résistant, confort, lavages Fréquents).",
+    "Unité de mesure": "Unité",
+    "Quantité": "350",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Tenue ambulancier blanc (Gilet+Pantalon)",
+    "specs": "Taille déterminées par le Centre Hospitalier Provincial Sidi Bennour (S à XXL ou plus). Personnalisation : insigne (Broderie) –Impression durable –conforme aux normes hospitalière (résistant, confort, lavages Fréquents) Bandes rétro- réfléchissantes",
+    "Unité de mesure": "Unité",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "conforme aux normes hospitaliere (resistant, confort, lavages Fréquents).",
+   "conforme aux normes hospitaliere (resistant, confort,lavages Frequents).",
+   "(Gilet+Pan conforme aux normes hospitaliere (resistant, confort, lavages talon) Frequents)Bandes retro-reflechissantes NB : Le soumissionnaire est tenu de deposer un échantillon de chaque article propose, conformement aux caracteristiques et specifications techniques exigees, pour examen et",
+   "validation prealablement a l'attribution du BC. L'attribution du BC est conditionnee par la conformite des échantillons presentes.",
+   "Lieu d’execution:District Sanitaire Sidi Bennour Delai d'execution: 05 jours Les plis des concurrents sont deposés par voie électroniques dans le portail des marches publics accessible a 1'adresse:www.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis17sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438141/58417610"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’habillement/2027-01-05_17-2026_438141.md",
+  "ajoute_le": "31/12/2026 12:39"
+ },
+ "438138": {
+  "id": 438138,
+  "ref": "16/2026",
+  "objet": "Achat de linge hospitalier (draps, couvertures, Protège oreiller imperméable, Oreiller et housses de matelas) au profit du District Sanitaire Sidi Bennour",
+  "acheteur": "DISTRICT SANITAIRE SIDI BENNOUR",
+  "lieu": "SIDI BENNOUR",
+  "categorie": "Fournitures",
+  "nature": "Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et",
+  "mise_en_ligne": "31/12/2026 11:43",
+  "date_limite": "05/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438138",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Drap de lit hospitalier",
+    "specs": "Drap destiné à la literie hospitalière, confectionné en tissu 100 % coton ou mélange coton-polyester, doux au toucher, résistant aux lavages industriels répétés et à la désinfection, de couleur blanche, avec finition ourlée sur les quatre côtés. Tissu résistant, non irritant et absorbant, lavable à haute température. Dimensions : 160 × 250 cm.",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Couverture de lit hospitalière",
+    "specs": "Couverture de lit hospitalier, en matière chaude et douce (polaire ou acrylique), de couleur unie, résistante aux lavages fréquents à haute température et à la désinfection, non irritante, adaptée à un usage hospitalier intensif. Dimensions : 150 × 220 cm.",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Protège oreiller imperméable",
+    "specs": "Protège oreiller imperméable anti acariens avec fermeture enveloppe dimension 50 x 70 Composition : Coton éponge + Polyuréthane imperméable Grammage : 200 G / 32 Tissu : Ultra respirant et absorbant Technologie : Imperméable- Hypoallergique, anti acariens, lavable Fermeture : Enveloppe simple et pratique Entretien : résistant au lavage en machine",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Oreiller",
+    "specs": "Oreiller Dimension : 70 X 45 Garnissage: fibre boule Housse en poly coton déhoussable et lavable Oreiller traité contre les allergies Gonflant",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Housse de matelas hospitalier",
+    "specs": "Housse de matelas hospitalier Housse de protection imperméable pour matelas de lit hospitalier, en tissu résistant, protégeant le matelas contre les liquides, les souillures et les contaminations. Surface lisse, non irritante, facile à nettoyer et à désinfecter, avec fermeture par fermeture éclair, résistante aux lavages et à la désinfection répétés. Dimensions : 90 × 190 × 20 cm.",
+    "Unité de mesure": "Unité",
+    "Quantité": "400",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:DistrictSanitaireSidi Bennour Delai d'exécution: 05 jours Les plis des concurrents sont deposes par voie électroniques dans le portail des marchés publics accessible a I'adresse : www.marchespublics.gov.ma"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis16sur2026.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438138/58417563"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et/2027-01-05_16-2026_438138.md",
+  "ajoute_le": "31/12/2026 12:40"
  }
 }

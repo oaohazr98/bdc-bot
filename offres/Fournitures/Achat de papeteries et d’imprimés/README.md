@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:00 | 36/2026 | [Achat d’imprimés destinés au service affaires estudiantines de la cité universitaire d’Oujda.](2026-12-31_36-2026_438325.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
-| 31/12/2026 12:00 | 216FCT-FSAC/2026 | [Achat de papeterie pour (Admnistration-FSAC)](2026-12-31_216FCT-FSAC-2026_438236.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 16:00 | 67/2026/81700 | [achat des imprimés pour la polyclinique CNSS SETTAT.](2026-12-31_67-2026-81700_438580.md) | POLYCLINIQUE CNSS – SETTAT | SETTAT |
 | 31/12/2026 16:00 | BCHPAS/47/2026 | [ACHAT D'INMPRIME TECHNIQUE](2026-12-31_BCHPAS-47-2026_438533.md) | HOPITAL ARRAZI - SALE | SALE |
 | 31/12/2026 16:05 | 01/FNC/FEGA/2026 | [Achat de papeterie au profit de la faculté d’économie et de gestion d’Agadir.](2026-12-31_01-FNC-FEGA-2026_438593.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 18:10 | 259/2026 | [Achat de papeterie au profit de l'ENSA Safi](2026-12-31_259-2026_438684.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 
-## Clôturés (128)
+## Clôturés (130)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 36/2026 | [Achat d’imprimés destinés au service affaires estudiantines de la cité universitaire d’Oujda.](2026-12-31_36-2026_438325.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
+| 31/12/2026 12:00 | 216FCT-FSAC/2026 | [Achat de papeterie pour (Admnistration-FSAC)](2026-12-31_216FCT-FSAC-2026_438236.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 23:30 | 245/2026 | [Achat papeterie au profit de l'ENSA Safi](2026-12-30_245-2026_438194.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 18:20 | 55/2026/DRPS | [Edition et impression des Agendas et note book de bureau 2026 au profit de personnel de la Direction Régionale des Provi](2026-12-30_55-2026-DRPS_438107.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | LAAYOUNE |
 | 30/12/2026 16:30 | 114/2026 | [Achat des imprimés](2026-12-30_114-2026_436443.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
@@ -115,5 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 10:00 | 57-BG-2026 | [Achat de papeterie et imprimés pour le compte de la Préfecture de Mohammedia](2026-12-14_57-BG-2026_428089.md) | GOUVERNEUR DE LA PREFECTURE DE MOHAMMADIA | MOHAMMADIA |
 | 14/12/2026 10:00 | 34/2026/CHPT | [Achat des imprimés au profit du centre hospitalier provincial de Tinghir](2026-12-14_34-2026-CHPT_429178.md) | Centre Hospitalier Provincial de Tinghir | TINGHIR |
 | 14/12/2026 10:00 | 107/2026/BG | [Achat de papeterie](2026-12-14_107-2026-BG_428864.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE SIDI BERNOUSSI | CASABLANCA |
-| 14/12/2026 10:00 | 13/2026/BC | [ACHAT DE FOURNITURE DE BUREAU PAPIER ET IMPRIMES](2026-12-14_13-2026-BC_429040.md) | Commune de ANFEG | SIDI IFNI |
-| 14/12/2026 09:30 | 009/2026 | [ACHAT DES IMPRIMES](2026-12-14_009-2026_427835.md) | Commune LOUADAINE | MOULAY-YACOUB |

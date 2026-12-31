@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (20)
+## ⏳ En cours (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 31/12/2026 15:00 | 128/2026/81000 | [Acquisition et installation des espaces de déshabillage au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_128-2026-81000_438468.md) | POLYCLINIQUE CNSS – HAY HASSANI | CASABLANCA |
 | 31/12/2026 15:00 | 102-2026-BF | [Acquisition et installation de matériel et de câblage des réseaux informatique, téléphonique et électrique dans le cadre](2026-12-31_102-2026-BF_438443.md) | FACULTE DES SCIENCES ET TECHNIQUES D'AL HOCEIMA | AL HOCEIMA |
 | 31/12/2026 15:00 | 104/2026 | [Fourniture des équipements nécessaires à l'entretien et à la mise à niveau du circuit des fluides médicaux de la Polycli](2026-12-31_104-2026_438365.md) | POLYCLINIQUE CNSS – OUJDA | OUJDA-ANGAD |
@@ -27,10 +26,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (221)
+## Clôturés (222)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 11:00 | BCHMS/60/2026 | [Acquisition de deux onduleurs triphasés](2026-12-31_BCHMS-60-2026_437835.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 | 30/12/2026 21:30 | 74/FSTBM/2026 | [Fourniture et installation de matériel et accessoires divers nécessaires pour le réseau internet aux salles de TP d'info](2026-12-30_74-FSTBM-2026_437540.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 20:55 | 45/2026 | [fournitures et pose des climatiseurs pour les salles informatiques de l'école supérieure de Technologie Khénifra.](2026-12-30_45-2026_437701.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 30/12/2026 19:00 | 95/2026/TDL | [Travaux d’aménagement et d'installation du réseau d'irrigation pour une superficie de 1,5 hectare au domaine expérimenta](2026-12-30_95-2026-TDL_438106.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -130,4 +130,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 09:00 | 246/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE POUR LE DISTRICT SANITAIRE DE CHEFCHAOUEN](2026-12-21_246-2026_432029.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 09:00 | 249/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE JEBHA )PROVINCE DE CHEFCHAOUEN](2026-12-21_249-2026_432509.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
 | 21/12/2026 09:00 | 248/2026 | [INSTALLATION ET MISE EN SERVICE DU RÉSEAU INFORMATIQUE ET CÂBLAGE STRUCTURE ( CENTRE BAB AIN )PROVINCE DE CHEFCHAOUEN](2026-12-21_248-2026_432494.md) | DISTRICT SANITAIRE CHEFCHAOUEN | CHEFCHAOUEN |
-| 21/12/2026 09:00 | 169/2026/FSJES/UMI | [TRAVAUX D'EXTENSION ET DE CENTRALISATION DES CAMÉRAS DE SURVEILLANCE DANS LES LOCAUX DE LA FSJES MEKNES](2026-12-21_169-2026-FSJES-UMI_433064.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |

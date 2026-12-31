@@ -2,19 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (25)
+## ⏳ En cours (16)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 09:30 | 26/DR-ERRACHIDIA/2026 | [L’acquisition du Matériel Audio pour le Centre d’appui à la protection de l’Enfance ERRACHIDIA.](2026-12-31_26-DR-ERRACHIDIA-2026_438164.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
-| 31/12/2026 10:00 | 28/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-31_28-2026_437992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
-| 31/12/2026 10:00 | 24/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-31_24-2026-CFPALHOCEIMA_438005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
-| 31/12/2026 12:00 | 65/ENCG-UMI/2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-31_65-ENCG-UMI-2026_438251.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
-| 31/12/2026 12:00 | 121/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-31_121-2026_438245.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-| 31/12/2026 12:00 | 28V/2026/FDAS | [Achat de matériels audiovisuel pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-31_28V-2026-FDAS_438243.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
-| 31/12/2026 12:00 | 116/FSR/2026 | [Achat de matériel audiovisuel pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_116-FSR-2026_438148.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 12:00 | 117/FSR/2026 | [Achat de matériel audiovisuel (Ecran mural) pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_117-FSR-2026_438247.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 12:15 | 59/12/FNC/2026 | [Acquisition d’un Haut-parleur pour le département de Géologie de la Faculté des Sciences D’El Jadida.](2026-12-31_59-12-FNC-2026_438233.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 13:00 | 176/2026/FSJES/UMI | [ACHAT DES TELEPHONES PORTABLES](2026-12-31_176-2026-FSJES-UMI_438352.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES MEKNES | MEKNES |
 | 31/12/2026 13:00 | BCHPAS/46/2026 | [Achat de matériel technique (connecteurs pour téléviseurs)](2026-12-31_BCHPAS-46-2026_438337.md) | HOPITAL ARRAZI - SALE | SALE |
 | 31/12/2026 13:00 | 109/2026 | [achat de télévision pour la prison locale nador](2026-12-31_109-2026_438328.md) | DIRECTEUR DE LA PRISON LOCAL DE NADOR | NADOR |
@@ -32,10 +23,19 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 20:00 | 15/FNC/2026 | [Achat de matériel audiovisuel](2026-12-31_15-FNC-2026_438717.md) | FACULTE DES SCIENCES HUMAINES ET SOCIALES - TAROUDANT | TAROUDANNT |
 | 31/12/2026 20:15 | 26/FNC/2026 | [Achat de matériel audio visuel](2026-12-31_26-FNC-2026_438720.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
 
-## Clôturés (254)
+## Clôturés (263)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:15 | 59/12/FNC/2026 | [Acquisition d’un Haut-parleur pour le département de Géologie de la Faculté des Sciences D’El Jadida.](2026-12-31_59-12-FNC-2026_438233.md) | FACULTE DES SCIENCES - EL JADIDA | MAROC, EL JADIDA |
+| 31/12/2026 12:00 | 65/ENCG-UMI/2026 | [Acquisition d’un kit photographique professionnel complet](2026-12-31_65-ENCG-UMI-2026_438251.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - MEKNES | MEKNES |
+| 31/12/2026 12:00 | 121/2026 | [Achat de matériels audiovisuels destinés à la Direction Régionale de l’ONSSA à Casablanca Settat](2026-12-31_121-2026_438245.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 31/12/2026 12:00 | 28V/2026/FDAS | [Achat de matériels audiovisuel pour la Faculté des Sciences Juridiques, Économiques et Sociales Ain Sebâa – Casablanca](2026-12-31_28V-2026-FDAS_438243.md) | FACULTE DES SCIENCES JURIDIQUES ECONOMIQUES ET SOCIALES AÏN SEBAA DE CASABLANCA | CASABLANCA |
+| 31/12/2026 12:00 | 116/FSR/2026 | [Achat de matériel audiovisuel pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_116-FSR-2026_438148.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | 117/FSR/2026 | [Achat de matériel audiovisuel (Ecran mural) pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_117-FSR-2026_438247.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 10:00 | 28/2026 | [Achat de matériel audiovisuel au profit de la Direction Régionale de l’ONSSA Marrakech-Safi.](2026-12-31_28-2026_437992.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
+| 31/12/2026 10:00 | 24/2026/CFPALHOCEIMA | [Fourniture et pose de lampe et de starter à l'ISTHT Al-Hoceima relevant de Complexe de Formation professionnel Al Hoceim](2026-12-31_24-2026-CFPALHOCEIMA_438005.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | TANGER-ASSILAH |
+| 31/12/2026 09:30 | 26/DR-ERRACHIDIA/2026 | [L’acquisition du Matériel Audio pour le Centre d’appui à la protection de l’Enfance ERRACHIDIA.](2026-12-31_26-DR-ERRACHIDIA-2026_438164.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
 | 30/12/2026 21:10 | 47/2026 | [ACHAT DE MATERIEL AUDIOVISUEL AU PRFIT DE L'ECOLE SUPERIEURE DE TECHNOLOGIE DE KHENIFRA](2026-12-30_47-2026_437911.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC |
 | 30/12/2026 17:32 | BCN52/PDR-FES/2026 | [L’ achat d’ appareil photo pour Espace Multifonction pour femme EMF AL KARIA TAOUNATE relevant de la Direction Régionale](2026-12-30_BCN52-PDR-FES-2026_438070.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | TAOUNATE |
 | 30/12/2026 17:10 | 24/DR-BENIMELLAL/2026 | [Acquisition du matériel de sonorisation destiné au siège de la Direction régionale de l'Entraide Nationale à la région d](2026-12-30_24-DR-BENIMELLAL-2026_438064.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - BENI MELLAL KHENIFRA | MAROC, BENI MELLAL |
@@ -127,12 +127,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 22/12/2026 12:00 | 24/ENCGM/2026 | [Achat de matériel audiovisuel pour l'ENCG Marrakech](2026-12-22_24-ENCGM-2026_433399.md) | ECOLE NATIONALE DE COMMERCE ET GESTION .MARRAKECH | MARRAKECH |
 | 22/12/2026 12:00 | 28-INV-2026 | [Achat de matériel audio-visuel de l’IPSM de Mohammedia.](2026-12-22_28-INV-2026_433813.md) | DIRECTEUR DE L' INSTITUT TECHNIQUE PRINCE SIDI MOHAMMED DE GESTION ET DE COMMERCE AGRICOLE MOHAMMADIA | MOHAMMADIA |
 | 22/12/2026 09:00 | 66/2026 | [Achat de microphones cravate sans fil rechargeables destinés à la Faculté de Médecine et de Pharmacie de Béni Mellal.](2026-12-22_66-2026_433242.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |
-| 21/12/2026 18:00 | 015/2026 | [Fourniture, installation et mise en service d’un écran LED intérieur – Surface ≥ 16,59 m²](2026-12-21_015-2026_433699.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
-| 21/12/2026 18:00 | 22/2026 | [Acquisition et installation de matériel divers au profit de l’Ecole Supérieure de Technologie de Taounate.](2026-12-21_22-2026_433844.md) | École Supérieure de Technologie de Taounate | MAROC, TAOUNATE |
-| 21/12/2026 16:00 | 12/2026 | [Acquisition de matériels Audiovisuel au profit de l’Académie Régionale de l’Education et de Formation de la Région Tange](2026-12-21_12-2026_432401.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION TANGER-TEOUAN-ALHOUCEIMA | TETOUAN |
-| 21/12/2026 12:00 | 63/CCISRSK/2026 | [Fourniture, installation et mise en service d’un mur d’affichage LED Intérieur P2.5 et de deux totems d’affichage numéri](2026-12-21_63-CCISRSK-2026_431521.md) | CHAMBRE DE COMMERCE, D'INDUSTRIE ET DE SERVICES DE LA REGION DE RABAT SALE KENITRA | RABAT |
-| 21/12/2026 12:00 | 01/12/FNC/2026 | [ACHAT D'ECRAN INTERACTIF POUR SALLE DE COURS](2026-12-21_01-12-FNC-2026_431438.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 21/12/2026 12:00 | 02/12/FNC/2026 | [Achat de matériel audiovisuel - écran géant LED pour 2 amphis théâtre](2026-12-21_02-12-FNC-2026_432874.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 21/12/2026 12:00 | 057/2026 | [Achat d'Écran interactif au profit Master spécialisé au sein de la faculté des lettres et des sciences humaines ain choc](2026-12-21_057-2026_433754.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
-| 21/12/2026 12:00 | 014/2026 | [Achat de matériel audiovisuel au profit de la faculté des sciences appliquées de Safi.](2026-12-21_014-2026_433694.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | MAROC, SAFI |
-| 21/12/2026 11:00 | 225/2026 | [ACHAT DE MATERIEL AUDIOVISUEL](2026-12-21_225-2026_432561.md) | FACULTE DES SCIENCES ET TECHNIQUES TANGER | MAROC, TANGER-ASSILAH |

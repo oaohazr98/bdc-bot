@@ -6,10 +6,6 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:00 | 16/12/FNC/2026 | [Achat d'outillage et de matériel d'atelier](2026-12-31_16-12-FNC-2026_438305.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 31/12/2026 12:00 | 122/FSR/2026 | [Achat d'articles de plomberie pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_122-FSR-2026_438259.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 12:00 | consultation16/2026 | [Achat d'articles électriques au profit de la Faculté des Langues, Lettres et des Arts d'Errachidia](2026-12-31_consultation16-2026_437729.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
-| 31/12/2026 12:40 | 32/2026 | [Achat de petit outillage et de matériel d’arrosage (asperseurs et tuyaux d’arrosage) au profit de la Faculté d’Économie ](2026-12-31_32-2026_438309.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
 | 31/12/2026 13:30 | 14PRD/2026 | [Achat de Matière d’Œuvre et Petit Outillage pour la filière « PLOMBERIE DE BATIMENT » nécessaires pour la formation au C](2026-12-31_14PRD-2026_438388.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE TIZNIT - TAFRAOUT | TIZNIT |
 | 31/12/2026 14:00 | 126/2026/81000 | [Achat des miroirs au profit de la Polyclinique CNSS Hay Hassani](2026-12-31_126-2026-81000_438455.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 31/12/2026 14:00 | QH04/2026 | [Passation d’un bon de commande relatif à l’achat de matière d’œuvre et petit outillage pour la filière plomberie sanitai](2026-12-31_QH04-2026_437288.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
@@ -28,12 +24,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:00 | 038/2026 | [Achat de fournitures électriques au profit de la Faculté des Sciences Appliquées de Safi.](2026-12-31_038-2026_438240.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:10 | CRE12-2026 | [Passation d’un bon de commande relatif à l’achat de petits outillages pour la filière Menuiserie Aluminium Destinés la f](2026-12-31_CRE12-2026_438602.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE BATIMENT - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 16:30 | 28/2026/CRRAAGD | [Achat de fournitures diverses au profit du Centre Régional de la Recherche Agronomique d’Agadir](2026-12-31_28-2026-CRRAAGD_438629.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'AGADIR | CHTOUKA-AIT BAHA |
+| 05/01/2027 10:00 | 22/2026 | [Achat des articles d’électricité pour le District Sanitaire Sidi Bennour.](2027-01-05_22-2026_438160.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 05/01/2027 10:00 | 21/2026 | [Achat des articles de plomberie pour le District Sanitaire Sidi Bennour](2027-01-05_21-2026_438154.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 05/01/2027 10:00 | 20/2026 | [Achat d’outillage au profil de l’unité de maintenance biomédicale pour Le District sanitaire de Sidi Bennour](2027-01-05_20-2026_438152.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 05/01/2027 10:00 | 19/2026 | [Achat des articles Quincaillerie pour le District Sanitaire Sidi Bennour](2027-01-05_19-2026_438144.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 06/01/2027 11:00 | 02/be/2027 | [Achat de conduites et accessoires hydrauliques pour le réseau d'alimentation en eau potable.](2027-01-06_02-be-2027_438782.md) | Commune TAKATE | ESSAOUIRA |
 
-## Clôturés (607)
+## Clôturés (611)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:40 | 32/2026 | [Achat de petit outillage et de matériel d’arrosage (asperseurs et tuyaux d’arrosage) au profit de la Faculté d’Économie ](2026-12-31_32-2026_438309.md) | FACULTE D'ECONOMIE ET DE GESTION - EL JADIDA | MAROC, EL JADIDA |
+| 31/12/2026 12:00 | 16/12/FNC/2026 | [Achat d'outillage et de matériel d'atelier](2026-12-31_16-12-FNC-2026_438305.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
+| 31/12/2026 12:00 | 122/FSR/2026 | [Achat d'articles de plomberie pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_122-FSR-2026_438259.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | consultation16/2026 | [Achat d'articles électriques au profit de la Faculté des Langues, Lettres et des Arts d'Errachidia](2026-12-31_consultation16-2026_437729.md) | FACULTE DES LANGUES ,DES LETTRES ET DES ARTS - ERRACHIDIA | MAROC, ERRACHIDIA |
 | 30/12/2026 22:10 | 242/2026 | [Achat d'articles de droguerie à usage artistique destinés à la réalisation de travaux de peinture et de décoration dans ](2026-12-30_242-2026_438175.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 18:00 | 31/2026/CRRAK | [Achat de fournitures diverses](2026-12-30_31-2026-CRRAK_438027.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 30/12/2026 17:40 | 114/2026/ESTg/GSTTTA | [Achat d’articles et accessoires de plomberie pour district sanitaire de Tanger](2026-12-30_114-2026-ESTg-GSTTTA_438085.md) | ESPACE - DISTRICT SANITAIRE TANGER | TANGER-ASSILAH |
@@ -130,7 +134,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 18:30 | 32/2026 | [achat de matériel de plomberie sanitaire](2026-12-25_32-2026_435951.md) | CITE UNIVERSITAIRE SOUISSI 1 RABAT | RABAT |
 | 25/12/2026 18:30 | 46/2026 | [Achat de matériel d’ entretien et réparation du réseau et des points d’eau à la commune territoriale laaouinate province](2026-12-25_46-2026_433856.md) | Commune rurale de LAAOUINATE | JERADA |
 | 25/12/2026 16:35 | 67/2026 | [ACHAT D'ARTICLES DE DROGUERIE, D'ELECTRICITE ET DE MENUISERIE AU PROFIT DE LA DP DE L’AREF-DT A ERRACHIDIA.](2026-12-25_67-2026_435870.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
-| 25/12/2026 16:00 | 04/2026CFA | [Fourniture et pose de robinet de service pour sanitaire à filetage male ½, à montage mural](2026-12-25_04-2026CFA_435725.md) | OFPPT - COMPLEXE DE FORMATION PROFESSIONNELLE AGADIR | AGADIR IDA OU TANANE |
-| 25/12/2026 16:00 | 148/2026 | [Acquisition de fournitures de plomberie](2026-12-25_148-2026_435717.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
-| 25/12/2026 16:00 | CMC-FM58/2026 | [Achat de matière d’œuvre et de petit outillage destinés à la formation pour la CMC Fès-Meknès](2026-12-25_CMC-FM58-2026_435660.md) | OFPPT/DIRECTION REGIONALE FES-MEKNES | FES |
-| 25/12/2026 16:00 | 147/2026 | [Acquisition de fournitures de plomberie](2026-12-25_147-2026_435652.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |

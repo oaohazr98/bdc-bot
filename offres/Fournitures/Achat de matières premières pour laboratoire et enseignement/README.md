@@ -2,22 +2,22 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 10:00 | 037/2026 | [Achat de matières premières pour laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_037-2026_438203.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
-| 31/12/2026 12:00 | 40/12/FNC/2026 | [ACHAT DE PILES](2026-12-31_40-12-FNC-2026_438166.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
-| 31/12/2026 12:00 | 06/2026 | [Achat de matières premières](2026-12-31_06-2026_437805.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
 | 31/12/2026 13:00 | 74/ESTC/2026 | [Achat de matière première pour le Département Génie mécanique](2026-12-31_74-ESTC-2026_438201.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 31/12/2026 17:25 | 153/2026/FPL | [Achat de produits chimiques et de réactifs Dans le cadre du projet Medacornet de la FPL.](2026-12-31_153-2026-FPL_438663.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 18:45 | 54/12/PUCD/2026 | [Achat de matière première au profit du laboratoire de fabrication « FABLAB » de l’Université Chouaib Doukkali d’El Jadid](2026-12-31_54-12-PUCD-2026_438688.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 31/12/2026 22:40 | 129/FSR/2026 | [Achat de matières premières pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_129-FSR-2026_438736.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 
-## Clôturés (116)
+## Clôturés (119)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 40/12/FNC/2026 | [ACHAT DE PILES](2026-12-31_40-12-FNC-2026_438166.md) | FACULTE DES SCIENCES AGADIR | AGADIR IDA OU TANANE |
+| 31/12/2026 12:00 | 06/2026 | [Achat de matières premières](2026-12-31_06-2026_437805.md) | BTS LYCEE QUALIFIANT MEHDI BEN BARKA - OUJDA | OUJDA-ANGAD |
+| 31/12/2026 10:00 | 037/2026 | [Achat de matières premières pour laboratoire pour la Faculté des Sciences Appliquées de Safi](2026-12-31_037-2026_438203.md) | FACULTE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 30/12/2026 23:30 | 206FCT-FSAC/2026 | [Achat de Matière première pour (Département Chimie-FSAC)](2026-12-30_206FCT-FSAC-2026_438189.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
 | 30/12/2026 18:00 | 95/FMPM/2026 | [Achat de matières premières au profit de la Faculté de médecine et de pharmacie.](2026-12-30_95-FMPM-2026_437941.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 30/12/2026 16:30 | 201FCT-FSAC/2026 | [Achat de matières premières pour Laboratoire d'Immunologie et Biodiversité (LIB -FSAC)](2026-12-30_201FCT-FSAC-2026_437986.md) | FACULTE DES SCIENCES AIN CHOCK DE CASABLANCA | CASABLANCA |
@@ -115,6 +115,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 15:00 | 69/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_69-FMPM-2026_430307.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 15:00 | 67/FMPM/2026 | [Achat de matières premières au profit de la Faculté de Médecine et de Pharmacie de Marrakech.](2026-12-16_67-FMPM-2026_430024.md) | FACULTE DE MEDECINE ET DE PHARMACIE DE MARRAKECH | MARRAKECH |
 | 16/12/2026 14:00 | 51/FPK/2026 | [Achat de Matières premières.](2026-12-16_51-FPK-2026_429827.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
-| 16/12/2026 14:00 | 48/FPK/2026 | [Achat de Matières premières.](2026-12-16_48-FPK-2026_429811.md) | FACULTE POLYDISCIPLINAIRE KHOURIBGA | KHOURIBGA |
-| 16/12/2026 13:00 | Consultation134-2026ENSAM | [Achat de matières premières de laboratoire de recherche au profit de L'ENSAM de Meknès](2026-12-16_Consultation134-2026ENSAM_426919.md) | ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - MEKNES | MAROC, MEKNES |
-| 16/12/2026 12:00 | 46/ESEFO/2026 | [ACHAT DE MATIÈRE PREMIÈRE : Génie Électrique / Informatique Industrielle / Génie Mécanique / Génie des Procédés/ Physiqu](2026-12-16_46-ESEFO-2026_427494.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'OUJDA | OUJDA-ANGAD |

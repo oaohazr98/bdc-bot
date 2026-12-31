@@ -2,17 +2,17 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 15:10 | 51/2026 | [Achat de billet d'avion (Aller/ Retour) à l’étranger au profit du Directeur de l'école supérieure de technologie.](2026-12-31_51-2026_438508.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+
+## Clôturés (62)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 12:00 | 06-12-2026-FNC | [Achat de billet d'avion pour la FEG Ait Melloul](2026-12-31_06-12-2026-FNC_438113.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL |
-| 31/12/2026 15:10 | 51/2026 | [Achat de billet d'avion (Aller/ Retour) à l’étranger au profit du Directeur de l'école supérieure de technologie.](2026-12-31_51-2026_438508.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-
-## Clôturés (61)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 16:00 | 92/ONSSA/DRFM/2026 | [Acheminement et transport d'échantillons de produits alimentaires d'origine animale et végétale et d'aliments pour anima](2026-12-30_92-ONSSA-DRFM-2026_437929.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | TANGER-ASSILAH, FES, MEKNES, EL-HAJEB, IFRANE, MOULAY-YACOUB, SEFROU, BOULEMANE, TAOUNATE, TAZA, RABAT, CASABLANCA, BENSLIMANE |
 | 30/12/2026 12:00 | 73/FNC/2026 | [achat de billets d'avion](2026-12-30_73-FNC-2026_437639.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES - KENITRA | KENITRA |
 | 29/12/2026 13:20 | 51/EXP/2026 | [TRANSPORT DE MATERIEL D’ENSEIGNEMENT, DE BUREAU et DENREES POUR les lycées QUALIFIANTS RELEVANT DE LA DP SIDI IFNI AREF ](2026-12-29_51-EXP-2026_437477.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI IFNI | SIDI IFNI |

@@ -2,15 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (42)
+## ⏳ En cours (39)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:00 | 167/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_167-2026_438312.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD, JERADA, BERKANE, FIGUIG |
-| 31/12/2026 12:00 | 30/ADS-CRTTA/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de l’Agence de Développement Social à Tanger et à A](2026-12-31_30-ADS-CRTTA-2026_438295.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
-| 31/12/2026 12:00 | 29/ADS-CRTTA/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de l’Agence de Développement Social à Tanger et ](2026-12-31_29-ADS-CRTTA-2026_438291.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
-| 31/12/2026 12:00 | 04/CEA-INFRASTRUCTURE/2026 | [Gardiennage pour le complexe Bouskoura](2026-12-31_04-CEA-INFRASTRUCTURE-2026_438237.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-| 31/12/2026 12:00 | 78/FSTBM/2026 | [Prestation de Jardinage, Entretien et Maintenance des espaces verts de la FST BENI MELLAL](2026-12-31_78-FSTBM-2026_438187.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 13:00 | 54/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_54-2026_438341.md) | COMPLEXE DE FORMATION PROFESSIONNELLE NADOR | NADOR |
 | 31/12/2026 13:00 | 05/CEA-INFRASTRUCTURE/2026 | [Nettoyage pour le complexe Bouskoura](2026-12-31_05-CEA-INFRASTRUCTURE-2026_438339.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
 | 31/12/2026 13:30 | 56/2026/DRPS | [PRESTATION DE NETTOYAGE, D’ENTRETIEN ET D’HYGIÈNE DES LOCAUX ET ÉTABLISSEMENTS RELEVANT DE LA DIRECTION RÉGIONALE DES PR](2026-12-31_56-2026-DRPS_438395.md) | OFPPT/DIRECTION REGIONALE DES PROVINCES DU SUD | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA, DAKHLA |
@@ -47,12 +42,19 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 02/01/2027 10:00 | 49/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2027-01-02_49-2026_438805.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
 | 02/01/2027 10:30 | 02/CRD/2027 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2027-01-02_02-CRD-2027_438770.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
 | 02/01/2027 10:30 | 01/CRD/2027 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2027-01-02_01-CRD-2027_438768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
+| 02/01/2027 12:00 | 35/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2027-01-02_35-2026_438829.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 04/01/2027 10:00 | 23/SMGA/DAAJ/2026 | [ENTRETIEN ET NETTOYAGE DES BATIMENTS ADMINISTRATIFS << CHELLAH » GERES PAR LA DIRECTION DES AFFAIRES ADMINISTRATIVES ET ](2027-01-04_23-SMGA-DAAJ-2026_438792.md) | MINISTERE DE L'EQUIPEMENT ET DE L'EAU | RABAT |
+| 04/01/2027 12:00 | 28/ADS-CRF/2026 | [Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l ADS à la région de Fês er ](2027-01-04_28-ADS-CRF-2026_438828.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES | FES, MEKNES |
 
-## Clôturés (186)
+## Clôturés (191)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 167/2026 | [Prestations de gardiennage et de surveillance physique des locaux, des biens et des personnes ainsi que la prévention et](2026-12-31_167-2026_438312.md) | OFPPT/DIRECTION REGIONALE DE L'ORIENTAL | OUJDA-ANGAD, JERADA, BERKANE, FIGUIG |
+| 31/12/2026 12:00 | 30/ADS-CRTTA/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de l’Agence de Développement Social à Tanger et à A](2026-12-31_30-ADS-CRTTA-2026_438295.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
+| 31/12/2026 12:00 | 29/ADS-CRTTA/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de l’Agence de Développement Social à Tanger et ](2026-12-31_29-ADS-CRTTA-2026_438291.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH, AL HOCEIMA |
+| 31/12/2026 12:00 | 04/CEA-INFRASTRUCTURE/2026 | [Gardiennage pour le complexe Bouskoura](2026-12-31_04-CEA-INFRASTRUCTURE-2026_438237.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
+| 31/12/2026 12:00 | 78/FSTBM/2026 | [Prestation de Jardinage, Entretien et Maintenance des espaces verts de la FST BENI MELLAL](2026-12-31_78-FSTBM-2026_438187.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 30/12/2026 15:15 | 91/ONSSA/DRFM/2026 | [Prestations de jardinage, de fourniture de végétaux et d’entretien des espaces verts de la Direction Régionale de l’ONSS](2026-12-30_91-ONSSA-DRFM-2026_437856.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION FES-MEKNES | FES, MEKNES, EL-HAJEB, IFRANE, SEFROU |
 | 30/12/2026 15:00 | 27/2026 | [Nettoyage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l’Aménagement du Te](2026-12-30_27-2026_437803.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
 | 30/12/2026 15:00 | 26/2026 | [Surveillance et Gardiennage du Bâtiment Administratif de l’Inspection Régionale de l’Urbanisme de l’Architecture et de l](2026-12-30_26-2026_437791.md) | INSPECTION REGIONAL DE L'HABITAT DE L'URBANISME ET DE L'AMENAGEMENT DE L'ESPACE FES-BOULMANE | FES |
@@ -148,8 +150,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 23/12/2026 16:30 | 05/2026/4C | [Réalisation des prestations de gardiennage et de surveillance des locaux du Centre 4C Maroc.](2026-12-23_05-2026-4C_432279.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
 | 23/12/2026 16:00 | 19/2026 | [Prestation relative au nettoyage du siège des bâtiments administratifs de la commune d’EL HAJEB du 01/01/2027 au 30/06/2](2026-12-23_19-2026_434444.md) | Commune urbaine de EL HAJEB | EL-HAJEB |
 | 23/12/2026 14:45 | 03/DRTO/2026 | [Gardiennage et surveillance du siège de la Délégation Régionale du Tourisme de l’Oriental du 01/02/2027 au 26/12/2027](2026-12-23_03-DRTO-2026_434360.md) | DELEGATION REGIONALE DU TOURISME OUJDA-ANGAD | OUJDA-ANGAD |
-| 23/12/2026 13:45 | 02/DPTN/2027 | [Gardiennage et surveillance du siège de la Délégation Provinciale du Tourisme de Nador du 01/02/2027 au 01/12/2027.](2026-12-23_02-DPTN-2027_434292.md) | DELEGATION REGIONALE DU TOURISME OUJDA-ANGAD | NADOR |
-| 23/12/2026 13:00 | 01/DRTO/2027 | [Nettoyage des sièges de la Délégation Régionale du Tourisme de l’Oriental et de la Délégation Provinciale du Tourisme de](2026-12-23_01-DRTO-2027_434219.md) | DELEGATION REGIONALE DU TOURISME OUJDA-ANGAD | OUJDA-ANGAD, NADOR |
-| 23/12/2026 12:45 | 07/2026 | [Hygiène et nettoyage des locaux des hôpitaux relevant du centre hospitalier provincial de Sidi Bennour du 01/01/2026 au ](2026-12-23_07-2026_434203.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
-| 23/12/2026 12:10 | 1/2027-2 | [Prestation de jardinage, de gardiennage et de nettoyage des locaux de la DELEGATION REGIONALE DE TOURISME DE MARRAKECH-s](2026-12-23_1-2027-2_432876.md) | DELEGUE REGIONAL DE TOURISME MARRAKECH-SAFI | MARRAKECH, ESSAOUIRA, SAFI |
-| 23/12/2026 12:00 | 12/12/FNC/2026 | [Prestation de jardinage et d'entretien des espaces verts de l’Ecole Nationale de Commerce et de Gestion d’Agadir du mois](2026-12-23_12-12-FNC-2026_433503.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION AGADIR | AGADIR IDA OU TANANE |

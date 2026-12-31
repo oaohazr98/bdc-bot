@@ -2,18 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (18)
+## ⏳ En cours (11)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 09:15 | 75/2026 | [ACHAT DES MARMITES DE CUISINE](2026-12-31_75-2026_438121.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
-| 31/12/2026 09:30 | 15/12/FNC/2026 | [Achat des articles de sport au profit de l’ESEFJ](2026-12-31_15-12-FNC-2026_438123.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
-| 31/12/2026 10:00 | 23/2026 | [acquisition d’armoires frigorifiques au profit des internats relevant de la direction provinciale de l’AREFTTH a Tétouan](2026-12-31_23-2026_438083.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
-| 31/12/2026 10:00 | 22/2026 | [acquisition de matelas au profit des internats relevant de la direction provinciale de l’AREFTTH a Tétouan au titre de l](2026-12-31_22-2026_438079.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
-| 31/12/2026 10:00 | 60/2026 | [Achat d’articles de sport](2026-12-31_60-2026_438044.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
-| 31/12/2026 11:00 | 154/2026/81800 | [Fourniture et installation d'une hotte professionnelle d'extraction en inox pour la cuisine de la polyclinique CNSS Marr](2026-12-31_154-2026-81800_437775.md) | POLYCLINIQUE CNSS – MARRAKECH | MARRAKECH |
-| 31/12/2026 12:00 | 121/FSR/2026 | [Achat d'articles de sport pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_121-FSR-2026_438255.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 12:00 | 18/MDD/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-31_18-MDD-2026_438212.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TINGHIR | MAROC, TINGHIR |
 | 31/12/2026 13:00 | AVBC87/ENSC/2026 | [Achat de matériels de cuisine](2026-12-31_AVBC87-ENSC-2026_438375.md) | ECOLE NORMALE SUPERIEURE AIN CHOK | CASABLANCA |
 | 31/12/2026 13:00 | 37/2026 | [Achat d’articles de sport au profit des résidents de la cite universitaire OUJDA.](2026-12-31_37-2026_438336.md) | CITE UNIVERSITAIRE OUJDA | OUJDA-ANGAD |
 | 31/12/2026 13:00 | 91/2026/SAD/GSTTTA | [L’Achat des Articles de Couchage pour l’Hôpital Universitaire Général et l’Hôpital Universitaire Mère & Enfant.](2026-12-31_91-2026-SAD-GSTTTA_438112.md) | GROUPEMENT SANITAIRE TERRITORIAL TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
@@ -24,11 +16,20 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 31/12/2026 16:20 | 181/2026 | [Acquisition d'une table de ping-pong](2026-12-31_181-2026_438612.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 31/12/2026 16:20 | 253/2026 | [Achat d'article de sport au profit de l'ENSA Safi](2026-12-31_253-2026_438576.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 17:00 | 20/2026 | [Achat des produits d’hygiène pour les établissements de soins relevant du district sanitaire Ain Sebaa Hay Mohammadi](2026-12-31_20-2026_438641.md) | DISTRICT SANITAIRE AIN SEBAA HAY MOHAMMADI | CASABLANCA |
+| 05/01/2027 10:00 | 16/2026 | [Achat de linge hospitalier (draps, couvertures, Protège oreiller imperméable, Oreiller et housses de matelas) au profit ](2027-01-05_16-2026_438138.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 
-## Clôturés (288)
+## Clôturés (296)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 121/FSR/2026 | [Achat d'articles de sport pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_121-FSR-2026_438255.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | 18/MDD/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-31_18-MDD-2026_438212.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TINGHIR | MAROC, TINGHIR |
+| 31/12/2026 11:00 | 154/2026/81800 | [Fourniture et installation d'une hotte professionnelle d'extraction en inox pour la cuisine de la polyclinique CNSS Marr](2026-12-31_154-2026-81800_437775.md) | POLYCLINIQUE CNSS – MARRAKECH | MARRAKECH |
+| 31/12/2026 10:00 | 23/2026 | [acquisition d’armoires frigorifiques au profit des internats relevant de la direction provinciale de l’AREFTTH a Tétouan](2026-12-31_23-2026_438083.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
+| 31/12/2026 10:00 | 22/2026 | [acquisition de matelas au profit des internats relevant de la direction provinciale de l’AREFTTH a Tétouan au titre de l](2026-12-31_22-2026_438079.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TETOUAN | TETOUAN |
+| 31/12/2026 10:00 | 60/2026 | [Achat d’articles de sport](2026-12-31_60-2026_438044.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
+| 31/12/2026 09:30 | 15/12/FNC/2026 | [Achat des articles de sport au profit de l’ESEFJ](2026-12-31_15-12-FNC-2026_438123.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'EL JADIDA | EL JADIDA |
+| 31/12/2026 09:15 | 75/2026 | [ACHAT DES MARMITES DE CUISINE](2026-12-31_75-2026_438121.md) | DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION | RABAT |
 | 30/12/2026 21:35 | 192/ESTS/2026 | [ACHAT DES ARTICLES DE SPORT](2026-12-30_192-ESTS-2026_438158.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 17:30 | BC53/DR-FES/2026 | [Achat de matériel de cuisine destiné à la Direction Régionale de l’Entraide Nationale de la Région Fès-Meknès](2026-12-30_BC53-DR-FES-2026_438080.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |
 | 30/12/2026 17:15 | 83/2026 | [Acquisition d’une machine à laver automatique au profit des établissements sanitaires relevant du District Sanitaire M’d](2026-12-30_83-2026_438054.md) | DISTRICT SANITAIRE M DIQ FNIDEQ | MDIQ-FNIDEQ |
@@ -121,11 +122,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 12:00 | 76/2026/TDL | [Achat de matériel de cuisine](2026-12-24_76-2026-TDL_433921.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
 | 24/12/2026 11:00 | 93/2026 | [Achat d'articles de sport pour l'athlétisme à l'ENSM](2026-12-24_93-2026_434338.md) | ECOLE NORMALE SUPERIEURE MARRAKECH | MARRAKECH |
 | 24/12/2026 10:00 | 40/2026 | [Achat des Matériels sportif](2026-12-24_40-2026_434466.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
-| 24/12/2026 10:00 | 60/2026 | [Achat d'articles de sport pour cite universitaire sais 1 Fès.](2026-12-24_60-2026_434220.md) | CITE UNIVERSITAIRE SAISS I FES | FES |
-| 23/12/2026 17:00 | 7/12/FNC/2026 | [Achat d'articles de sport au profit de la FEGG.](2026-12-23_7-12-FNC-2026_434541.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
-| 23/12/2026 16:15 | 20/2026/CFPALHOCEIMA | [Acquisition de petit Outillage de cuisine pour l’internat de l'ISTHT Al-Hoceima.](2026-12-23_20-2026-CFPALHOCEIMA_434478.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
-| 23/12/2026 15:50 | 21/DR-LAAYOUNE/2026 | [Acquisition de matériel de cuisine destiné aux centres sociaux relevant de la Direction régionale de l’Entraide national](2026-12-23_21-DR-LAAYOUNE-2026_433354.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE, BOUJDOUR, TARFAYA, ES-SEMARA |
-| 23/12/2026 15:20 | 40/2026 | [L’Achat d’articles de sport au profit de la Commune de Berkane.](2026-12-23_40-2026_434231.md) | Commune urbaine de BERKANE | BERKANE |
-| 23/12/2026 13:00 | 25/2026 | [ACHAT D'ARTICLES DE SPORT](2026-12-23_25-2026_434215.md) | Arrondissement BNI MAKADA | TANGER-ASSILAH |
-| 23/12/2026 12:00 | 65/2026 | [ACHAT DE MATÉRIEL DU SPORT POUR LES CENTRES SPORTIFS RELEVANTS DE LA DIRECTION PROVINCIALE AUPRES DE L’AREF- DRAA TAFILA](2026-12-23_65-2026_431784.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA | ERRACHIDIA |
-| 23/12/2026 12:00 | 29/LQIT/2026 | [Achat des articles Hygiène et bain des internes du Lycée Qualifiant Ibn Taymia de Marrakech.](2026-12-23_29-LQIT-2026_433959.md) | LYCEE QUALIFIANT IBN TIMIYA - CENTRE CPGE MARRAKECH | MARRAKECH |

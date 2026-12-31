@@ -6,14 +6,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 12:15 | BC29/2026/ABHM | [Achat d’habillement.](2026-12-31_BC29-2026-ABHM_438324.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 31/12/2026 14:10 | 127/2026/81000 | [Achat de linge](2026-12-31_127-2026-81000_438458.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
+| 05/01/2027 10:00 | 17/2026 | [Acquisition de tenues professionnelles et de vêtements de travail destinés au personnel du District Sanitaire Sidi Benno](2027-01-05_17-2026_438141.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 07/01/2027 16:00 | BC01/2027/ABHS | [Achat et livraison des effets d’habillement au profit des chauffeurs de l’Agence du Bassin Hydraulique du Sebou sise dan](2027-01-07_BC01-2027-ABHS_438794.md) | AGENCE DU BASSIN HYDRAULIQUE DU SEBOU | FES |
 
-## Clôturés (152)
+## Clôturés (153)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:15 | BC29/2026/ABHM | [Achat d’habillement.](2026-12-31_BC29-2026-ABHM_438324.md) | AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA | OUJDA-ANGAD |
 | 30/12/2026 22:00 | BC/DSS/4/2026 | [Achat d'habillement au profit du personnel relevant du District Sanitaire Salé](2026-12-30_BC-DSS-4-2026_438001.md) | DISTRICT SANITAIRE SALE | SALE |
 | 30/12/2026 22:00 | 193/ESTS/2026 | [ACHAT D'HABILLEMENT](2026-12-30_193-ESTS-2026_438168.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 30/12/2026 16:15 | 45/2026/INRH/CRDAKHLA | [Besoins en habillement pour le CR-INRH-Dakhla](2026-12-30_45-2026-INRH-CRDAKHLA_437895.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | DAKHLA |
@@ -113,4 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 14:00 | 256/2026 | [Achat de costumes complets au profit des chauffeurs de la fondation nationale des musées](2026-12-14_256-2026_427973.md) | FONDATION NATIONALE DES MUSEES | RABAT |
 | 14/12/2026 12:00 | 31/2026 | [ACHAT D HABILLEMENT POUR DES AGENTS AYANT DROIT](2026-12-14_31-2026_427595.md) | Commune urbaine de SIDI YAHYA EL GHARB | SIDI SLIMANE |
 | 14/12/2026 12:00 | 30/2026 | [Achat d’habillement des agents y ayant droit de la commune de Saada](2026-12-14_30-2026_428652.md) | Commune SAADA | MARRAKECH |
-| 14/12/2026 12:00 | 05/2026/ABR | [Achat d’habillement pour le compte de l’Aménagement du barrage Rhiss — Province d’Al Hoceïma](2026-12-14_05-2026-ABR_429124.md) | Chef d'Aménagement du Barrage RHISS | AL HOCEIMA |

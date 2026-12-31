@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (25)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 10:00 | 07-12-2026-FNC | [Réalisation des prestations de réception relatives à l’organisation d'une conférence à FEG AIT MELLOUL.](2026-12-31_07-12-2026-FNC_438126.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
-| 31/12/2026 10:30 | 87/2026/INRH/SIEGE/CASABLANCA | [Prestation d’hébergement en demi-pension (DP) au sein d’un hôtel 4 Etoiles . Du 26/01/2027 au 31/01/2027](2026-12-31_87-2026-INRH-SIEGE-CASABLANCA_437899.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
-| 31/12/2026 11:30 | 32/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-31_32-2026_438179.md) | Commune OULAD IMLOUL | REHAMNA |
 | 31/12/2026 13:50 | 107/2026 | [Organisation d’une pause-café à l’occasion de la visite d’une délégation de la ville de Paterson USA (Le 12 Janvier 2027](2026-12-31_107-2026_438342.md) | Commune urbaine de KENITRA | KENITRA |
 | 31/12/2026 14:00 | 27/2026/ABHDON | [Prestation d’hébergement en hôtel 4* et 3* pour la réunion du conseil d’administration de l’Agence du Bassin hydraulique](2026-12-31_27-2026-ABHDON_438401.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | GUELMIM, TAN-TAN |
 | 31/12/2026 15:15 | 91/12/FNC/2026 | [Frais de réception au profit des invités participants au colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية الت](2026-12-31_91-12-FNC-2026_438292.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
@@ -32,12 +29,16 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 01/01/2027 16:00 | 05/ECIB/2026 | [Prestation de réception, de restauration liés aux actions ou assemblée et activités Du conseil de l’Etablissement de Coo](2027-01-01_05-ECIB-2026_438791.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 01/01/2027 18:00 | 28/2026/ABHDON | [Restauration Des Participants Aux Réunions Du Conseil D’administration Au Profit De L’agence Du Bassin Hydraulique De Dr](2027-01-01_28-2026-ABHDON_438808.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | TAN-TAN |
 | 02/01/2027 10:00 | 02/2027 | [LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE ](2027-01-02_02-2027_438811.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
+| 02/01/2027 12:00 | 03/2027 | [LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE ](2027-01-02_03-2027_438825.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
 | 04/01/2027 12:00 | 54/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2027-01-04_54-2026-DPJL_438760.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
 
-## Clôturés (572)
+## Clôturés (575)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 11:30 | 32/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-31_32-2026_438179.md) | Commune OULAD IMLOUL | REHAMNA |
+| 31/12/2026 10:30 | 87/2026/INRH/SIEGE/CASABLANCA | [Prestation d’hébergement en demi-pension (DP) au sein d’un hôtel 4 Etoiles . Du 26/01/2027 au 31/01/2027](2026-12-31_87-2026-INRH-SIEGE-CASABLANCA_437899.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | AGADIR IDA OU TANANE |
+| 31/12/2026 10:00 | 07-12-2026-FNC | [Réalisation des prestations de réception relatives à l’organisation d'une conférence à FEG AIT MELLOUL.](2026-12-31_07-12-2026-FNC_438126.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
 | 30/12/2026 23:00 | 75/2026/AUTTT | [Organisation d'une réception "pause café" et un déjeuner à l'occasion de l'Organisation des sessions de formation au pro](2026-12-30_75-2026-AUTTT_438180.md) | AGENCE URBAINE DE TAROUDANNT | TAROUDANNT |
 | 30/12/2026 21:00 | 04/PG/2026 | [Hébergement au profit de l'Ecole Normale Supérieure Tétouan](2026-12-30_04-PG-2026_438146.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
 | 30/12/2026 20:00 | 40/ENSSUP/2026 | [Restauration au profit de l'Ecole Normale Supérieure Tétouan.](2026-12-30_40-ENSSUP-2026_438136.md) | ECOLE NORMALE SUPERIEURE DE TETOUAN | MDIQ-FNIDEQ |
@@ -135,6 +136,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 65/2026 | [fourniture de produits alimentaires](2026-12-25_65-2026_434495.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE CASABLANCA | MAROC, CASABLANCA |
 | 25/12/2026 12:00 | 45/2026 | [Prestation de restauration dans le cadre d’une journée de formation au profit du corps administratif de la FEG USMS ,qui](2026-12-25_45-2026_435404.md) | FACULTE D'ECONOMIE ET DE GESTION BENI MELLAL | BENI MELLAL |
 | 25/12/2026 12:00 | 06/12/FNC/2026 | [ACHAT DE PRODUITS ALIMENTAIRES POUR LES LABORATOIRES DE RECHERCHE](2026-12-25_06-12-FNC-2026_433644.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 12:00 | 05/12/FNC/2026 | [RECEPTION DES INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTÉ CHARIAA](2026-12-25_05-12-FNC-2026_433498.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 12:00 | 04//12/FNC/2026 | [RECEPTION DES PARTICIPANTS ET INVITES DES LABORATOIRES DE RECHERCHE DE LA FACULTE CHARIAA](2026-12-25_04-12-FNC-2026_433467.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 11:00 | 34-FONCT-2026 | [Prestations de restauration dans le cadre de l’organisation des sessions de formation au profit du personnel de l’Agence](2026-12-25_34-FONCT-2026_433428.md) | AGENCE URBAINE D'AGADIR | AGADIR IDA OU TANANE, INEZGANE-AIT MELLOUL, CHTOUKA-AIT BAHA, TAROUDANNT, TIZNIT, TATA |

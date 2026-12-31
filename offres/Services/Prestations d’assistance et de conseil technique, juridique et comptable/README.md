@@ -2,12 +2,13 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 15:00 | 28/2026 | [Assistance pour la clôture de la convention N°1/2024 concurrent la gestion déléguée du service public des déchets ménage](2026-12-31_28-2026_437852.md) | Commune rurale de MY BOUSSELHAM | KENITRA |
 | 04/01/2027 10:30 | 45/CCISTTA/2026 | [L’AUDIT COMPTABLE ET FINANCIER DE LA CHAMBRE DE COMMERCE D’INDUSTRIE ET DE SERVICES DE LA REGION TANGER TETOUAN AL HOCEI](2027-01-04_45-CCISTTA-2026_437204.md) | CHAMBRE DE COMMERCE D'INDUSTRIE ET DE SERVICES DE LA REGION DE Tanger-Tetouan- Al hoceima | TANGER-ASSILAH |
+| 04/01/2027 13:00 | 02/BC/2027 | [Assistance technique et suivi des travaux d’Aménagement de la route reliant la commune IGUIDI Province de TAROUDANT et l](2027-01-04_02-BC-2027_438820.md) | C.T. D' IGUIDI | TAROUDANNT |
 
 ## Clôturés (85)
 

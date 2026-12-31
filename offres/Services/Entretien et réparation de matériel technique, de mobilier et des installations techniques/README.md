@@ -2,25 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (27)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 11:00 | 25/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima.](2026-12-31_25-2026-CFPALHOCEIMA_438038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
-| 31/12/2026 12:00 | 05/2026/GST-CS/DSM | [ENTRETIEN, REPARATION ET MISE EN MARCHE D’UN AUTOCLAVE HORIZONTAL DU CHP DE MEDIOUNA RELEVANT DU DISTRICT SANITAIRE MEDI](2026-12-31_05-2026-GST-CS-DSM_437869.md) | DISTRICT SANITAIRE MEDIOUNA | MEDIOUNA |
-| 31/12/2026 12:00 | 15/2026/HKH-GST-RSK | [Réparation et mise en état du numériseur](2026-12-31_15-2026-HKH-GST-RSK_437842.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 14/2026/HKH-GST-RSK | [Réparation et remise en état d'un autoclave horizontal](2026-12-31_14-2026-HKH-GST-RSK_437834.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 13/2026/HKH-GST-RSK | [Réparation et remise en état d'une colonne de fibroscopie](2026-12-31_13-2026-HKH-GST-RSK_437831.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 12/2026/HKH-GST-RSK | [Réparation et remise en état des tables chauffantes et d'une table de réanimation néonatale](2026-12-31_12-2026-HKH-GST-RSK_437828.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 10/2026/HKH-GST-RSK | [Réparation et remise en état du numériseur](2026-12-31_10-2026-HKH-GST-RSK_437771.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 09/2026 | [Réparation et remise en état de marche l'amplificateur de brillance](2026-12-31_09-2026_437757.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 08/2026 | [Demande de maintenance et de remise en état de marche de 3 climatiseurs gainables à l’hôpital de référence de KHemisset](2026-12-31_08-2026_437751.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
-| 31/12/2026 12:00 | 04RGON/2026 | [Prestation de service d’entretien et maintenance d’Ascenseur de l’Agence Régionale de l’ANAPEC Guelmim Oued Noun.](2026-12-31_04RGON-2026_438302.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | GUELMIM |
-| 31/12/2026 12:00 | 47/BC/2026 | [ENTRETIEN ET REPARATION DU MATERIEL, RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI ET DE L’AREF DE CASABLANCA-S](2026-12-31_47-BC-2026_438084.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
-| 31/12/2026 12:00 | 120/2026 | [Réparation du matériel de laboratoire Régional d’analyses et de recherches de Casablanca relevant de la Direction Région](2026-12-31_120-2026_437996.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
-| 31/12/2026 12:00 | HLAT/26/2026 | [ENTRETIEN ET REPARATION D'ECHOCARDIOGRAPHIE.](2026-12-31_HLAT-26-2026_437933.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
-| 31/12/2026 12:20 | 0040-2026 | [Entretien et réparation du matériel technique, au profit de la direction régionale de l’Office National de Sécurité Sani](2026-12-31_0040-2026_438293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
-| 31/12/2026 12:30 | 17/2026/HKH-GST-RSK | [Réparation et remise en état d'un TOCOCARDIOGRAPHE](2026-12-31_17-2026-HKH-GST-RSK_438340.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 31/12/2026 14:00 | 35/RABAT/2026 | [Entretien et réparation de matériel de confection au profit de la direction Régionale de l'Entraide Nationale de la régi](2026-12-31_35-RABAT-2026_438402.md) | DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DE LA REGION DE RABAT SALE KENITRA | KENITRA |
 | 31/12/2026 14:30 | FSBM_BC_136/26_BIS | [Entretien et réparation de matériel scientifique et de laboratoire (LCPMA)](2026-12-31_FSBM_BC_136-26_BIS_438198.md) | FACULTE DES SCIENCES BEN M'SIK DE CASABLANCA | CASABLANCA |
 | 31/12/2026 15:00 | 71/2026 | [Entretien général du poste de transformation électrique et remplacement du câble électrique armé et de la boîte de coupu](2026-12-31_71-2026_438481.md) | CITE UNIVERSITAIRE TAZA | TAZA |
@@ -34,10 +19,25 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 
-## Clôturés (307)
+## Clôturés (322)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:30 | 17/2026/HKH-GST-RSK | [Réparation et remise en état d'un TOCOCARDIOGRAPHE](2026-12-31_17-2026-HKH-GST-RSK_438340.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:20 | 0040-2026 | [Entretien et réparation du matériel technique, au profit de la direction régionale de l’Office National de Sécurité Sani](2026-12-31_0040-2026_438293.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB, DAKHLA |
+| 31/12/2026 12:00 | 05/2026/GST-CS/DSM | [ENTRETIEN, REPARATION ET MISE EN MARCHE D’UN AUTOCLAVE HORIZONTAL DU CHP DE MEDIOUNA RELEVANT DU DISTRICT SANITAIRE MEDI](2026-12-31_05-2026-GST-CS-DSM_437869.md) | DISTRICT SANITAIRE MEDIOUNA | MEDIOUNA |
+| 31/12/2026 12:00 | 15/2026/HKH-GST-RSK | [Réparation et mise en état du numériseur](2026-12-31_15-2026-HKH-GST-RSK_437842.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 14/2026/HKH-GST-RSK | [Réparation et remise en état d'un autoclave horizontal](2026-12-31_14-2026-HKH-GST-RSK_437834.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 13/2026/HKH-GST-RSK | [Réparation et remise en état d'une colonne de fibroscopie](2026-12-31_13-2026-HKH-GST-RSK_437831.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 12/2026/HKH-GST-RSK | [Réparation et remise en état des tables chauffantes et d'une table de réanimation néonatale](2026-12-31_12-2026-HKH-GST-RSK_437828.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 10/2026/HKH-GST-RSK | [Réparation et remise en état du numériseur](2026-12-31_10-2026-HKH-GST-RSK_437771.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 09/2026 | [Réparation et remise en état de marche l'amplificateur de brillance](2026-12-31_09-2026_437757.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 08/2026 | [Demande de maintenance et de remise en état de marche de 3 climatiseurs gainables à l’hôpital de référence de KHemisset](2026-12-31_08-2026_437751.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
+| 31/12/2026 12:00 | 04RGON/2026 | [Prestation de service d’entretien et maintenance d’Ascenseur de l’Agence Régionale de l’ANAPEC Guelmim Oued Noun.](2026-12-31_04RGON-2026_438302.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION GUELMIM OUED NOUN | GUELMIM |
+| 31/12/2026 12:00 | 47/BC/2026 | [ENTRETIEN ET REPARATION DU MATERIEL, RELEVANT DE LA DIRECTION PROVINCIALE DE SIDI BERNOUSSI ET DE L’AREF DE CASABLANCA-S](2026-12-31_47-BC-2026_438084.md) | DELEGUE A LA PREFECTURE D'ARRONDISSEMENT SIDI BARNOUSSI | CASABLANCA |
+| 31/12/2026 12:00 | 120/2026 | [Réparation du matériel de laboratoire Régional d’analyses et de recherches de Casablanca relevant de la Direction Région](2026-12-31_120-2026_437996.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION CASABLANCA - SETTAT | CASABLANCA |
+| 31/12/2026 12:00 | HLAT/26/2026 | [ENTRETIEN ET REPARATION D'ECHOCARDIOGRAPHIE.](2026-12-31_HLAT-26-2026_437933.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
+| 31/12/2026 11:00 | 25/2026/CFPALHOCEIMA | [Entretien et Réparation du matériel et Outillage relevant de complexe de Formation professionnel Al-Hoceima.](2026-12-31_25-2026-CFPALHOCEIMA_438038.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE AL HOCEIMA | AL HOCEIMA |
 | 30/12/2026 21:50 | 65/2026/CRRAE | [Réparation de matériels technique pour le centre régional de la recherche agronomique d’Errachidia.](2026-12-30_65-2026-CRRAE_438167.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 21:30 | 64/2026/CRRAE | [Entretien et réparation des installations technique de laboratoire Palminra relevant de centre régional de la recherche ](2026-12-30_64-2026-CRRAE_438159.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 30/12/2026 19:00 | 51/2026/CUK1 | [Maintenance et entretien de matériel informatique et technique de la Cité Universitaire de Kénitra 1.](2026-12-30_51-2026-CUK1_438122.md) | CITE UNIVERSITAIRE KENITRA | MAROC, KENITRA |
@@ -123,18 +123,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 17:30 | 61/2026/DR4/ONSSA | [Maintenance des installations techniques et téléphoniques](2026-12-25_61-2026-DR4-ONSSA_435371.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 25/12/2026 17:15 | 64/2026/DR4/ONSSA | [Entretien et réparation de matériel technique (HPLC) pour le Laboratoire Régional d'Analyses et de Recherches de Berkane](2026-12-25_64-2026-DR4-ONSSA_435915.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | BERKANE |
 | 25/12/2026 17:00 | 13/2026 | [Entretien du poste de transformation HTA/BT de l’Agence Urbaine d’Errachidia-Midelt, traitement de la fuite d’huile du t](2026-12-25_13-2026_435885.md) | AGENCE URBAINE D'ERRACHIDIA | ERRACHIDIA |
-| 25/12/2026 16:40 | 17/2026 | [RÉPARATION ET REMISE EN ÉTAT DES AUTOCLAVES DES CENTRES DE SANTE IBN TOFAIL, MERS SULTAN, MASSIRA ET AL FIDA](2026-12-25_17-2026_435883.md) | DISTRICT SANITAIRE EL FIDA MERS SULTAN | CASABLANCA |
-| 25/12/2026 15:30 | 05/ARO/2026 | [ENTRETIEN ET MAINTENANCE DE L'ASCENSEUR DE L’AGENCE REGIONALE DE L’ORIENTAL DURANT L’ANNEE 2027.](2026-12-25_05-ARO-2026_435665.md) | AGENCE NATIONALE DE PROMOTION DE L EMPLOI ET DES COMPETENCES -REGION DE L ORIENTALE | OUJDA-ANGAD |
-| 25/12/2026 14:50 | 36/2026 | [Entretien et réparation d'une chambre froide installée au niveau de la pharmacie hospitalière de l'hôpital, relevant du ](2026-12-25_36-2026_435747.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-| 25/12/2026 14:45 | 35/2026 | [Entretien et réparation d'une chambre froide installée au niveau de la pharmacie hospitalière de l'hôpital, relevant du ](2026-12-25_35-2026_435742.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-| 25/12/2026 14:45 | 36/2026 | [Réparation et remise en marche de trois (03) ascenseurs au profit du District Sanitaire Casa-Anfa.](2026-12-25_36-2026_435706.md) | DISTRICT SANITAIRE CASA - ANFA | CASABLANCA |
-| 25/12/2026 14:00 | 68/2026 | [Entretien et réparation des équipements technico-pédagogiques de la Cité des Métiers et des Compétences (CMC) Tanger – p](2026-12-25_68-2026_435533.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 14:00 | 04/2026-ANAPEC-TTA | [Prestation de service d’entretien et maintenance d’«Ascenseur» de l’Agence Régionale de l’ANAPEC Tanger-Tétouan-Al Hocei](2026-12-25_04-2026-ANAPEC-TTA_435160.md) | AGENCE NATIONALE DE PROMOTION DE L'EMPLOI ET DES COMPETENCES-REGION TANGER TETOUAN AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 13:30 | 67/2026 | [Entretien et réparation de trois (03) chaudières, de leurs ballons de stockage d’eau chaude sanitaire (ECS) et des circu](2026-12-25_67-2026_435442.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 13:30 | 08/2026/CFPTC | [Entretien et réparation des immeubles (éclairage, serrurerie, robinetterie et peinture) de l’établissement de formation ](2026-12-25_08-2026-CFPTC_435567.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 25/12/2026 13:00 | 110/FSTM/2026 | [Entretien et réparation des photocopieuses (Pièces et Main-d'œuvre) pour la FSTM](2026-12-25_110-FSTM-2026_435325.md) | FACULTE DES SCIENCES ET TECHNIQUES MARRAKECH | MARRAKECH |
-| 25/12/2026 12:05 | 41/2026 | [Réparation Et Entretien Des Climatiseurs pour la Direction Provinciale de Benslimane.](2026-12-25_41-2026_435352.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BENSLIMANE | BENSLIMANE |
-| 25/12/2026 12:00 | 25/2026/CAGOR | [l’entretien et la réparation du matériel technique et électronique de la Chambre d’Agriculture de la Région de l’Orienta](2026-12-25_25-2026-CAGOR_435123.md) | CHAMBRE D'AGRICULTURE DE LA REGION DE L'ORIENTALE | OUJDA-ANGAD, NADOR, DRIOUCH, JERADA, BERKANE, TAOURIRT, GUERCIF, FIGUIG |
-| 25/12/2026 12:00 | 10/12/FNC/2026 | [Entretien et réparation des photocopieurs au profit de la FEGG.](2026-12-25_10-12-FNC-2026_435343.md) | FACULTE D'ECONOMIE ET DE GESTION DE GUELMIM | GUELMIM |
-| 25/12/2026 11:00 | HER/39/2026 | [REPARATION D'AUTOCLAVE A VAPEUR STERILISATEUR A VAPEUR SN°261104](2026-12-25_HER-39-2026_434864.md) | GSTRSK - HOPITAL D'ENFANTS | RABAT |
-| 25/12/2026 11:00 | 64/2026 | [Entretien et remise en état des quatre (4) serres existantes de la ferme pédagogique de la Cité des Métiers et des Compé](2026-12-25_64-2026_435272.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |

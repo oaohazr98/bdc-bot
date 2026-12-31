@@ -2,16 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 10:00 | 72/2026 | [Fourniture et pose d’abris à structure métallique légère pour le stationnement des véhicules du personnel de la Directio](2026-12-31_72-2026_437988.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
-| 31/12/2026 10:00 | 139/ENSEM/2026 | [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques (une caution bancaire de 2000 DH est ](2026-12-31_139-ENSEM-2026_438134.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
-| 31/12/2026 10:00 | 138/ENSEM/2026 | ❌ [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques](2026-12-31_138-ENSEM-2026_438132.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
-| 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
-| 31/12/2026 12:00 | 118/FSR/2026 | [Aménagement du Service des Ressources Humaines de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_118-FSR-2026_438246.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 12:00 | 41/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL.](2026-12-31_41-2026_437061.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
 | 31/12/2026 14:00 | 34/GCTCS/2026 | [TRAVAUX DE REPARATION DE LA CLOTURE DU CIMETIERE AL GHOFRANE ;SIS A COMMUNE MEJJATIA OULED TALEB PROVINCE DE MEDIOUNE](2026-12-31_34-GCTCS-2026_437824.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES COOPERATION SOCIALE | MEDIOUNA |
 | 31/12/2026 15:00 | 29/2026 | [Aménagement d'un ouvrage d'art au douar tikhroubine agadir](2026-12-31_29-2026_438369.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
 | 31/12/2026 15:30 | 30/2026 | [Aménagement de deux ouvrages d'art un au douar rguiba et un au douar agadir](2026-12-31_30-2026_438452.md) | Commune rurale de SIDI EL JAZOULI | ESSAOUIRA |
@@ -19,10 +13,16 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 31/12/2026 17:35 | 66/2026 | [ENTRETIEN DES OUVRAGES D’ÉCLAIRAGE PUBLIC AU NIVEAU DES DOUARS RELEVANT DE LA COMMUNE TERRITORIALE DE JAIDATE.](2026-12-31_66-2026_438674.md) | Commune JAIDATE | REHAMNA |
 | 07/01/2027 11:00 | 30/2026 | [Travaux de réhabilitation de la voie menant à l'école Al Bouhtori (Longueur 190 ML).](2027-01-07_30-2026_438727.md) | Commune rurale de AIT YADINE | KHEMISSET |
 
-## Clôturés (247)
+## Clôturés (253)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 12:00 | 7/2026 | ❌ [DÉCISION D'ANNULATION DE L’AVIS D’ACHAT SUR BON DE COMMANDE N° : 1/2026 le Président de la commune Bni Lent décide d'ann](2026-12-31_7-2026_351070.md) | COMMUNE BNI LENT | TAZA |
+| 31/12/2026 12:00 | 118/FSR/2026 | [Aménagement du Service des Ressources Humaines de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_118-FSR-2026_438246.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 12:00 | 41/2026 | [RÉALISATION D'UN REVÊTEMENT EN BÉTON IMPRIMÉ LA COMMUNE DE MARTIL.](2026-12-31_41-2026_437061.md) | Commune urbaine de MARTIL | MDIQ-FNIDEQ |
+| 31/12/2026 10:00 | 72/2026 | [Fourniture et pose d’abris à structure métallique légère pour le stationnement des véhicules du personnel de la Directio](2026-12-31_72-2026_437988.md) | OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA | TANGER-ASSILAH |
+| 31/12/2026 10:00 | 139/ENSEM/2026 | [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques (une caution bancaire de 2000 DH est ](2026-12-31_139-ENSEM-2026_438134.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
+| 31/12/2026 10:00 | 138/ENSEM/2026 | ❌ [Fourniture et pose de dalles en béton armé pour couverture d'ouvrages hydrauliques](2026-12-31_138-ENSEM-2026_438132.md) | ECOLE NATIONALE SUPERIEURE D'ELECTRICITE ET MECANIQUE - CASABLANCA | CASABLANCA |
 | 30/12/2026 22:00 | 48/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_48-2026_438145.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 30/12/2026 21:00 | -47/2026 | [TRAVAUX D’ AMÉNAGEMENT ET TRAITEMENT DES POINTS NOIRS AU NIVEAU DES PISTES DES DOUARS SUIVANTS ( AOULLASSEN ; ATTBACH ; ](2026-12-30_47-2026_438140.md) | Commune rurale de IOUNANE | MAROC, CHEFCHAOUEN |
 | 30/12/2026 18:00 | 49/2026 | [Travaux d'approfondissement manuel d'un puit existant (creusement supplémentaire avec cuvelage, captage et accessoires) ](2026-12-30_49-2026_438091.md) | Commune rurale de S. ABDELLAH OU SAID | TAROUDANNT |
@@ -117,9 +117,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 21/12/2026 10:00 | 93/2026 | [L'entretien et réparation courant des réseaux et installation d'électricité](2026-12-21_93-2026_432534.md) | Commune urbaine de ASILAH | TANGER-ASSILAH |
 | 21/12/2026 10:00 | 05/2026 | [: aménagement de Ralentisseur de vitesse (dos d'âne) en caoutchouc au profit de la commune Outabouabane.](2026-12-21_05-2026_432835.md) | Commune rurale de OUTA BOUABANE | TAOUNATE |
 | 21/12/2026 10:00 | 52/2026 | [TRAVAUX D'AMENAGEMENT DE DALLAGE AU CENTRE AIT BEN ATTOU A LA COMMUNE TIGRIGRA](2026-12-21_52-2026_432723.md) | CT TIGRIGRA | IFRANE |
-| 21/12/2026 10:00 | 22/2026 | [Aménagement murs de clôture cimetières EL BOUIYA.](2026-12-21_22-2026_433144.md) | Commune rurale de AARAB SEBBAH GHERIS | ERRACHIDIA |
-| 21/12/2026 10:00 | 22/2026 | [Travaux de creusement d'un forage d'eau par méthode rotative au DOUAR AIT BEN AHMED, MYGOU KEROUAL ET AIT SLIMANE](2026-12-21_22-2026_433348.md) | Commune rurale de AIT MAJDEN | AZILAL |
-| 21/12/2026 09:00 | 152/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_152-ESTS-2026_432222.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 21/12/2026 09:00 | 151/ESTS/2026 | [TRAVAUX D'AMENAGEMENT DES VOIES (PARKING) visite des lieux obligatoire le vendredi 18/12/2026 à 16h](2026-12-21_151-ESTS-2026_431876.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 21/12/2026 09:00 | 18/kta/2026 | [AMENAGEMENT PISTE LABLIDA](2026-12-21_18-kta-2026_432548.md) | Commune rurale de KTAOUA | ZAGORA |
-| 21/12/2026 09:00 | 54/2026 | [Travaux d’aménagement du mur de clôture des cimetières au sien de la commune](2026-12-21_54-2026_432941.md) | Commune rurale de ZAOUIAT SAISS | EL JADIDA |
