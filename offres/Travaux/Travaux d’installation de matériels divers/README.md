@@ -2,20 +2,20 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 04/01/2027 10:00 | 42/2026/SRERRACHIDIA/SAR/SM | [TRAVAUX D’AMENAGEMENT ET D’INSTALLATION DU PRE-CABLAGE RESEAU ELECTRIQUE ET CLIMATISATION DE LA SALLE TECHNIQUE AU BATIM](2027-01-04_42-2026-SRERRACHIDIA-SAR-SM_437461.md) | CHEF DE SURETE REGIONAL D'ERRACHIDIA | ERRACHIDIA |
 | 04/01/2027 13:00 | BCDGST212026 | [Travaux d’installation d’un écran Géant au Centre Médical de Proximité Youssoufia relevant du GST RSK.](2027-01-04_BCDGST212026_438786.md) | GROUPEMENT SANITAIRE TERRITORIAL RABAT - SALE - KENITRA | RABAT |
 | 04/01/2027 13:00 | 89/2026 | [Travaux d'éclairage public à Souk Tlat et Marché municipal d'Inezgane.](2027-01-04_89-2026_438849.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 16/03/2027 14:00 | 6/2026 | ❌ [TRAVAUX D'INSTALLATION D'UN ABRIS A LA STATION DU TAXIS](2027-03-16_6-2026_316430.md) | Commune IZEMMOUREN | AL HOCEIMA |
 
-## Clôturés (237)
+## Clôturés (238)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 23:00 | 139/2026 | [Travaux de mise en sécurité du générateur d’oxygène et des installations de fluides médicaux de la Polyclinique CNSS de ](2026-12-31_139-2026_438745.md) | POLYCLINIQUE CNSS – TANGER | MAROC, TANGER-ASSILAH |
 | 31/12/2026 20:30 | 2026/DP/35 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (16 caméras IP 4 MP), extérieure (y co](2026-12-31_2026-DP-35_438722.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 20:00 | 2026/DP/34 | [Travaux d'aménagement et d'installation du système de vidéosurveillance IP (CCTV) (46 caméras IP 4MP), extérieure (y com](2026-12-31_2026-DP-34_438712.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 31/12/2026 19:00 | 18/2026/TDL/CHB | [Travaux d'installation d'un séchoir solaire statique ventilé pour le séchage du paprika, équipé de tables mobiles et d'u](2026-12-31_18-2026-TDL-CHB_438595.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -115,4 +115,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 22/12/2026 10:00 | 24/2026 | [Fourniture et installation d’un système solaire photovoltaïque au( douar ouled njima) profit de la Commune de Sidi Boume](2026-12-22_24-2026_432911.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
 | 22/12/2026 10:00 | 25/2026 | [Fourniture et installation matériel de pompage](2026-12-22_25-2026_432916.md) | Commune rurale de SIDI BOUMEHDI | SETTAT |
 | 22/12/2026 10:00 | 30/2026-GST/FM | [Travaux d’installation de matériels divers.](2026-12-22_30-2026-GST-FM_433480.md) | GROUPEMENT SANITAIRE TERRITORIAL FES - MEKNES | FES |
-| 22/12/2026 09:00 | 76/2026 | [Travaux d’installation des climatiseurs au profit de la faculté de médecine et de pharmacie de Béni Mellal.](2026-12-22_76-2026_433445.md) | FACULTE DE MEDECINE ET DE PHARMACIE BENI MELLAL | MAROC, BENI MELLAL |

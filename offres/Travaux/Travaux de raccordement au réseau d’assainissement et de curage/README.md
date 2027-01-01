@@ -2,18 +2,18 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 01/01/2027 14:00 | 27/2026 | [Travaux de raccordement au réseau d’assainissement et de curage au centre de zaggota – commune de zaggota](2027-01-01_27-2026_438778.md) | Commune rurale de ZAGGOTA | SIDI KACEM |
+| 04/01/2027 12:00 | 26/2026 | ❌ [Travaux de raccordement au réseau d’assainissement et de curage au centre de zaggota – commune de zaggota](2027-01-04_26-2026_438769.md) | Commune rurale de ZAGGOTA | SIDI KACEM |
+
+## Clôturés (20)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 22:30 | 80/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-31_80-2026_438742.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
-| 01/01/2027 14:00 | 27/2026 | [Travaux de raccordement au réseau d’assainissement et de curage au centre de zaggota – commune de zaggota](2027-01-01_27-2026_438778.md) | Commune rurale de ZAGGOTA | SIDI KACEM |
-| 04/01/2027 12:00 | 26/2026 | ❌ [Travaux de raccordement au réseau d’assainissement et de curage au centre de zaggota – commune de zaggota](2027-01-04_26-2026_438769.md) | Commune rurale de ZAGGOTA | SIDI KACEM |
-
-## Clôturés (19)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 30/12/2026 12:30 | 45/2026 | [TRAVAUX DE RACCORDEMENT](2026-12-30_45-2026_437613.md) | Commune urbaine de MECHOUAR DE CASA | CASABLANCA |
 | 29/12/2026 15:00 | 78/2026 | [Travaux de curage, pompage des réseaux d’assainissement ,débouchage hydraulique (camion hydrocureur) des canalisations ,](2026-12-29_78-2026_437481.md) | CITE UNIVERSITAIRE BENI MELLAL | BENI MELLAL |
 | 29/12/2026 12:00 | 20/2026/CBS | [Curage du réseau d’assainissement de la Commune de Bni Smih](2026-12-29_20-2026-CBS_436636.md) | Commune rurale de BNI SMIH | CHEFCHAOUEN |

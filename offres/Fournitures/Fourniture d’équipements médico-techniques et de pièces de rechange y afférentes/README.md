@@ -2,18 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+| 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
+
+## Clôturés (129)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 22:00 | 105/2026/DMSPSD | [Achat de mobilier hospitalier destinés à la Délégation du Ministère de la Santé et de la Protection Sociale de la Provin](2026-12-31_105-2026-DMSPSD_438738.md) | Délégation Provinciale de Driouch | DRIOUCH |
-| 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-
-## Clôturés (128)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 14:00 | 124/2026/81000 | [acquisition et installation de centrale de vide](2026-12-31_124-2026-81000_438448.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
 | 31/12/2026 13:00 | BCDSR/32/2026 | [Achat d'équipement médico technique](2026-12-31_BCDSR-32-2026_438391.md) | DISTRICT SANITAIRE RABAT | RABAT |
 | 31/12/2026 13:00 | BC28/2026 | [ACHAT D’APPAREILS DE DESINFECTION PAR VOIE AERIENNE DVA POUR DISTRICT SANITAIRE EL JADIDA](2026-12-31_BC28-2026_438378.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
@@ -113,4 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 13/12/2026 14:30 | 51/DMSBM/2026 | [ACHAT D’ONDULEUR ELECTRIQUE POUR PROTECTION DU MATERIEL MEDICO-TECHNIQUE TYPE ECHOGRAPHE ET ECG , POUR LA DMS A LA PROVI](2026-12-13_51-DMSBM-2026_428480.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BENI MELLAL | BENI MELLAL |
 | 13/12/2026 12:00 | BCN52-2026 | [L'achat d'un microscope pour le diagnostic des échantillons biologiques dans la prison locale de Khenifra](2026-12-13_BCN52-2026_427060.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |
 | 13/12/2026 12:00 | 97/2026/GST | [ACHAT ET INSTALLATION D’EQUIPEMENT MEDICO-HOSPITALIER DE DISTRICT SANITAIRE DE OUAZZANE.](2026-12-13_97-2026-GST_427348.md) | DISTRICT SANITAIRE DE OUEZZANE | OUEZZANE |
-| 12/12/2026 17:00 | 50/2026 | [ACHAT DES ACCESSOIRES DE L’EEG DE LA MARQUE NEUROSOFT ET DE MODELE NEURON-SPECTUM-4/EPM/S](2026-12-12_50-2026_427661.md) | CENTRE HOSPITALIER PROVINCIAL DE OUARZAZATE | OUARZAZATE |

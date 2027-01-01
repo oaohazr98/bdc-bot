@@ -2,19 +2,20 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (1)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 04/01/2027 09:00 | 102/2026/LOARC | ❌ [ANNULATION DE L' AVIS D'ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2027-01-04_102-2026-LOARC_438892.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
+
+## Clôturés (223)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 31/12/2026 22:15 | 28/FNC/2026 | [Achat de petit outillage](2026-12-31_28-FNC-2026_438741.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
+| 31/12/2026 21:15 | 99/2026/LOARC | [ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2026-12-31_99-2026-LOARC_438729.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 31/12/2026 21:00 | 87/FSTBM/2026 | [Achat de petit outillage de laboratoire pour le Laboratoire de Génie Biologique de la Faculté des Sciences et Techniques](2026-12-31_87-FSTBM-2026_438716.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 21:00 | 86/FSTBM/2026 | [Achat de composants électroniques et électriques pour le Département de Génie Électrique de la Faculté des Sciences et T](2026-12-31_86-FSTBM-2026_438711.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
-| 31/12/2026 21:15 | 99/2026/LOARC | [ACHATS DE PETIT OUTILLAGE ET DE PETIT ÉQUIPEMENT](2026-12-31_99-2026-LOARC_438729.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
-| 31/12/2026 22:15 | 28/FNC/2026 | [Achat de petit outillage](2026-12-31_28-FNC-2026_438741.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-
-## Clôturés (219)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 18:00 | 51/FMD/2026 | [Achat de petit outillage au profit de la Faculté de Médecine Dentaire de Rabat](2026-12-31_51-FMD-2026_438658.md) | FACULTE DE MEDECINE DENTAIRE DE RABAT | RABAT |
 | 31/12/2026 17:40 | 256/2026 | [Achat d'outillage et petit matériel au profit de l'ENSA Safi](2026-12-31_256-2026_438669.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 15:35 | 106/ENSATE/2026 | [Achat de de petit outillage et autre matériel pour les travaux pratiques - Projet Recherche](2026-12-31_106-ENSATE-2026_438553.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
@@ -111,7 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 25/12/2026 12:00 | 116/FSSM/2026 | [Achat de petits outillages pour la faculté des sciences Semlalia Marrakech](2026-12-25_116-FSSM-2026_435485.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 25/12/2026 12:00 | 373FSTM/2026 | [Achat de petit outillage](2026-12-25_373FSTM-2026_435445.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
 | 25/12/2026 12:00 | 87/ENSATE/2026 | [Achat de de petit outillage et autre matériel pour les travaux pratiques - Projet Recherche](2026-12-25_87-ENSATE-2026_435431.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE TETOUAN | TETOUAN |
-| 25/12/2026 12:00 | 253-2026FMPO | [Achat de petits équipements dans le cadre de la formation continue en microchirurgie.](2026-12-25_253-2026FMPO_435383.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
-| 25/12/2026 12:00 | 370FSTM/2026 | [Achat de petit matériel et outillage](2026-12-25_370FSTM-2026_435284.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 25/12/2026 12:00 | 369FSTM/2026 | [Achat de petit matériel et outillage](2026-12-25_369FSTM-2026_435281.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |
-| 25/12/2026 12:00 | 372FSTM/2026 | [Achat de petit outillage](2026-12-25_372FSTM-2026_435426.md) | FACULTE DES SCIENCES ET TECHNIQUES DE MOHAMMEDIA | MOHAMMADIA |

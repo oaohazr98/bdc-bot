@@ -6,14 +6,15 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 22:40 | 128/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_128-FSR-2026_438724.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 02/01/2027 23:15 | 68/2026/CRRAE | ❌ [Annulation BC n°40477-2026](2027-01-02_68-2026-CRRAE_438885.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 04/01/2027 12:00 | 18/2026 | [Achat de réactif de laboratoire pour le compte de l'Hôpital de référence de Khemisset et ses annexes.](2027-01-04_18-2026_438772.md) | GST - HOPITAL PREFECTORAL KHEMISSET | KHEMISSET |
 | 04/01/2027 12:00 | 11/2026/INRH/CRN | [ACHAT DE PRODUITS CHIMIQUES POUR LSSMM DU CENTRE RÉGIONAL NADOR](2027-01-04_11-2026-INRH-CRN_438837.md) | INSTITUT NATIONAL DE RECHERCHE HALIEUTIQUE | NADOR |
 
-## Clôturés (155)
+## Clôturés (156)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 22:40 | 128/FSR/2026 | [Achat de produits chimiques pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_128-FSR-2026_438724.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 20:35 | 85/FSTBM/2026 | [Achat de produits et consommables de laboratoire pour la Faculté des Sciences et Techniques de Béni Mellal](2026-12-31_85-FSTBM-2026_438708.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 20:00 | 83/FSTBM/2026 | [Achat de produits chimiques pour le Laboratoire de Génie Biologique de la Faculté des Sciences et Techniques de Béni Mel](2026-12-31_83-FSTBM-2026_438706.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
 | 31/12/2026 18:00 | 132/FSSM/2026 | [Achat de matière première au profit de la Faculté des Sciences Semlalia de Marrakech.](2026-12-31_132-FSSM-2026_438661.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
@@ -113,4 +114,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 17/12/2026 12:00 | BC-244-ISSS-2026 | [Achat de consommables dans le cadre du projet APRT 2026 « OSDS » au profit de l’Institut Supérieur des Sciences de la Sa](2026-12-17_BC-244-ISSS-2026_430303.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
 | 17/12/2026 12:00 | 66/ESTC/2026 | [Achat de produits chimiques pour laboratoire Génie de Procédés](2026-12-17_66-ESTC-2026_424033.md) | ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA | MAROC, CASABLANCA |
 | 17/12/2026 11:00 | 197/FZE/2026 | [Achat des réactifs pour le laboratoire de Bactériologie](2026-12-17_197-FZE-2026_430600.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
-| 17/12/2026 11:00 | 17/2026 | [Achat de produits chimiques, biologiques et de laboratoire, destinés au Laboratoire Régional d’Analyses et des Recherche](2026-12-17_17-2026_430387.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |

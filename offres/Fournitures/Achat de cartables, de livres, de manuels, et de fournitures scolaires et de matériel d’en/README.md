@@ -2,19 +2,18 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (4)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (230)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 21:15 | 54/2026 | [Achat d’accessoires et de matériel de musique, artistiques et culturels nationaux destinés à l’équipement des clubs para](2026-12-31_54-2026_438726.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-| 31/12/2026 21:45 | 53/2026 | [Achat de matériel d’enseignement au profit de l’École Supérieure de Technologie (EST) de Khénifra .](2026-12-31_53-2026_438718.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
-| 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:35 | 212/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_212-ESTS-2026_438748.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-
-## Clôturés (226)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 31/12/2026 22:25 | 213/ESTS/2026 | [ACHAT DE MATERIEL D'ENSEIGNEMENT](2026-12-31_213-ESTS-2026_438746.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 21:45 | 53/2026 | [Achat de matériel d’enseignement au profit de l’École Supérieure de Technologie (EST) de Khénifra .](2026-12-31_53-2026_438718.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
+| 31/12/2026 21:15 | 54/2026 | [Achat d’accessoires et de matériel de musique, artistiques et culturels nationaux destinés à l’équipement des clubs para](2026-12-31_54-2026_438726.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KHENIFRA | MAROC, KHENIFRA |
 | 31/12/2026 18:55 | 22/2026 | [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_22-2026_438127.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 31/12/2026 18:45 | 21/2026 | ❌ [Achat des tonner et des rames papiers pour imprimante et photocopieurs pour le compte de la direction provinciale de l’é](2026-12-31_21-2026_438116.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SETTAT | SETTAT |
 | 31/12/2026 18:25 | 83/2026 | [Achat de fournitures scolaires et de matériel d’Enseignement.](2026-12-31_83-2026_438692.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SALE | SALE |
@@ -111,7 +110,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 24/12/2026 13:00 | 68FC/2026/BIS | [Achat de matériel d'enseignement](2026-12-24_68FC-2026-BIS_434874.md) | UNIVERSITE MOHAMED V /FACULTE DE MEDECINE ET DE PHARMACIE RABAT | RABAT |
 | 24/12/2026 12:00 | 50/26 | [Achat de matériels scientifiques](2026-12-24_50-26_433446.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 24/12/2026 12:00 | 53/26 | [achat de petits outillages (BF)](2026-12-24_53-26_433616.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | 52/26 | [Achat de matériels scientifiques (BI)](2026-12-24_52-26_433581.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
-| 24/12/2026 12:00 | 40/2026 | [Achat de Fourniture d’enseignement au profit du centre de la formation continue de l’Académie Régionale d’Education et d](2026-12-24_40-2026_434428.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DAKHLA OUED EDDAHAB | DAKHLA |
-| 24/12/2026 12:00 | 78/2026 | [Achat de sièges pour auditorium pour équiper la salle des conférences et des soutenances à l'ENSA Khouribga.](2026-12-24_78-2026_434557.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |
-| 24/12/2026 12:00 | 75/2026 | [Achat de Hotte aspirante pour rejet externe pour les travaux pratiques de chimie au sein du département Génie des procéd](2026-12-24_75-2026_431752.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - KHOURIBGA | KHOURIBGA |

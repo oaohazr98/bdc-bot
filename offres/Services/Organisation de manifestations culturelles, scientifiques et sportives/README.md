@@ -2,18 +2,18 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (2)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 02/01/2027 16:00 | 37-12/2026 | [Achat de billets d’avion, de train et de TGV](2027-01-02_37-12-2026_438868.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+| 04/01/2027 09:00 | 35-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2027-01-04_35-12-2026_438834.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
+
+## Clôturés (79)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 23:40 | 513/ENA/2026 | [Organisation d’un séminaire de formation et de team building au profit de 70 membres du personnel de l’ENA de Meknès à I](2026-12-31_513-ENA-2026_438753.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | IFRANE |
-| 02/01/2027 16:00 | 37-12/2026 | [Achat de billets d’avion, de train et de TGV](2027-01-02_37-12-2026_438868.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
-| 04/01/2027 09:00 | 35-12/2026 | [Prestation d’hébergement dans un hôtel classé 4 étoiles à Tanger](2027-01-04_35-12-2026_438834.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
-
-## Clôturés (78)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 15:30 | 90/12/FNC2026 | [Achat d’articles affiche, dossier… dans le cadre du colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية التكيف/ا](2026-12-31_90-12-FNC2026_438276.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 15:15 | 29/2026 | [Organisation de manifestation professionnelle au profit de la Direction Régionale de l’ONSSA MA-SA.](2026-12-31_29-2026_438522.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION MARRAKECH-SAFI | MARRAKECH |
 | 31/12/2026 15:10 | 94/12/FNC/2026 | [Frais de restauration au profit des invités participants au colloque « المنظومة الساحلية بين تحديات الهشاشة واستراتيجية ](2026-12-31_94-12-FNC-2026_438435.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

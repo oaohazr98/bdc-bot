@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (12)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -13,7 +13,9 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 02/01/2027 12:00 | 03/2027 | [LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE ](2027-01-02_03-2027_438825.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
 | 02/01/2027 18:00 | 44/2026 | [Prestation de restauration des malades, personnel de garde et médecins internes de l’hôpital relevant du district sanita](2027-01-02_44-2026_438883.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
 | 02/01/2027 18:00 | 43/2026 | ❌ [Prestation de restauration des malades, personnel de garde et médecins internes de l’hôpital relevant du district sanita](2027-01-02_43-2026_438863.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
+| 02/01/2027 23:15 | 71/2026/CRRAE | ❌ [annulation consultation n°62-2026-CRRAE](2027-01-02_71-2026-CRRAE_438888.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 04/01/2027 10:00 | BC-275-ISSS-2026 | [Prestation de restauration pour l’Institut Supérieur des Sciences de la Santé -Settat.](2027-01-04_BC-275-ISSS-2026_438845.md) | INSTITUT SUPERIEUR DES SCIENCES DE LA SANTE SETTAT | MAROC, SETTAT |
+| 04/01/2027 11:00 | 01/2027 | [Prestation de Restauration des stagiaires de la formation initiale de l’institut des techniciens spécialisés spécialisés](2027-01-04_01-2027_438890.md) | DIRECTEUR DE L'INSTITUT TECHNIQUE AGRICOLE KHENIFRA | KHENIFRA |
 | 04/01/2027 12:00 | 54/2026/DPJL | [Hébergement et restauration des membres des comités judiciaires dans le cadre de l’organisation des audiences et des sém](2027-01-04_54-2026-DPJL_438760.md) | DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE | LAAYOUNE |
 | 04/01/2027 12:00 | 01/2027 | [Frais de restauration et de réception pour l'organisation des activités scientifiques de la Faculté Sciences Juridiques ](2027-01-04_01-2027_438847.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 | 04/01/2027 12:30 | 02/2027 | [Frais d'hébergement des invites aux activités scientifiques de la faculté Sciences Juridiques et Politiques de Fès (hébe](2027-01-04_02-2027_438866.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |

@@ -2,21 +2,21 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (6)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 31/12/2026 21:45 | 209/ESTS/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU](2026-12-31_209-ESTS-2026_438734.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 22:40 | 214/ESTS/2026 | [ACHAT DE MOBILIER DE BUREAU](2026-12-31_214-ESTS-2026_438749.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
-| 31/12/2026 22:40 | 130/FSR/2026 | [Achat de mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_130-FSR-2026_438740.md) | FACULTE DES SCIENCES- RABAT | RABAT |
-| 31/12/2026 23:30 | 511/ENA/2026 | [Achat de mobilier de bureau au profit de l’Ecole Nationale d’Agriculture de Meknès](2026-12-31_511-ENA-2026_438751.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 01/01/2027 11:00 | 31/2026 | [Achat de mobilier de bureau pour District Sanitaire Sidi Bernoussi](2027-01-01_31-2026_438220.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
 
-## Clôturés (904)
+## Clôturés (908)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 31/12/2026 23:30 | 511/ENA/2026 | [Achat de mobilier de bureau au profit de l’Ecole Nationale d’Agriculture de Meknès](2026-12-31_511-ENA-2026_438751.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
+| 31/12/2026 22:40 | 214/ESTS/2026 | [ACHAT DE MOBILIER DE BUREAU](2026-12-31_214-ESTS-2026_438749.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
+| 31/12/2026 22:40 | 130/FSR/2026 | [Achat de mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_130-FSR-2026_438740.md) | FACULTE DES SCIENCES- RABAT | RABAT |
+| 31/12/2026 21:45 | 209/ESTS/2026 | [ACHAT DE MATERIEL ET MOBILIER DE BUREAU](2026-12-31_209-ESTS-2026_438734.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 20:30 | 67/2026/DR4/ONSSA | [Achat de Matériel et de mobilier de bureau](2026-12-31_67-2026-DR4-ONSSA_438719.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
 | 31/12/2026 20:00 | 102/2026 | [L'achat des boîtes à suggestions murales au profit des formations sanitaires relevant de la délégation provinciale de la](2026-12-31_102-2026_438715.md) | Délegation du Ministere de la Santé de Midelt | MIDELT |
 | 31/12/2026 19:15 | 4/FNC/2026 | [Achat de mobilier de bureau](2026-12-31_4-FNC-2026_438703.md) | FACULTE D'ECONOMIE ET DE GESTION - TAROUDANT | TAROUDANNT |
@@ -113,7 +113,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:30 | 22/2026/ORH/SM | [Achat de matériel et mobilier de bureau pour le compte de l’ORMVA du Haouz.](2026-12-30_22-2026-ORH-SM_437662.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ | MARRAKECH |
 | 30/12/2026 12:00 | 2026/DP/32 | [Acquisition de fauteuils de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-32_437541.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
 | 30/12/2026 12:00 | 2026/DP/31 | [Fourniture fauteuils de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-31_437508.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 30/12/2026 12:00 | 2026/DP/30 | [Fourniture et montage du mobilier de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-30_435979.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 30/12/2026 12:00 | 102/2026 | [Achat de photocopieur au profit de Camping Municipal de Tiznit.](2026-12-30_102-2026_437597.md) | Commune urbaine de TIZNIT | TIZNIT |
-| 30/12/2026 12:00 | 26/2026 | [Achat de mobilier de bureau pour le siège de l’AREF MS.](2026-12-30_26-2026_437596.md) | ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION MARRAKECH-SAFI | MARRAKECH |
-| 30/12/2026 12:00 | 89/2026/EDST | [ACHAT ET INSTALLATION DE MOBILIER DE BUREAU DESTINE AUX DIFFERENTS ETABLISSEMENTS DE SANTE RELEVANT DE DISTRICT SANITAIR](2026-12-30_89-2026-EDST_437576.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |

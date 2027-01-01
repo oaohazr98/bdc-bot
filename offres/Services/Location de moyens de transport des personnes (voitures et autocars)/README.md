@@ -2,10 +2,11 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (3)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 04/01/2027 10:00 | 01/c.s.t/2027 | [LOCATION DE MOYENS DE TRANSPORT DES PERSONNES (VOITURE).](2027-01-04_01-c-s-t-2027_438891.md) | Collectivité Territoriale de SOUK TOLBA | LARACHE |
 | 04/01/2027 12:00 | 25/2026 | [Location de voiture sans chauffeur pour les raisons de service de la commune tafettachte province essaouira](2027-01-04_25-2026_438609.md) | Commune TAFETACHTE | ESSAOUIRA |
 | 04/01/2027 13:00 | 04/GCT-CS/2026 | [LOCATION DE VEHICULES AUTOMOBILES POUR UNE PERIODE DE 180 JOURS.](2027-01-04_04-GCT-CS-2026_438779.md) | GROUPEMENT DES COLLECTIVITES TERRITORIALES CASABLANCA SETTAT DE DISTRIBUTION | CASABLANCA |
 

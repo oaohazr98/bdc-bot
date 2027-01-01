@@ -2,10 +2,12 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 02/01/2027 23:15 | 73/2026/CRRAE | ❌ [Annulation BC N°58410/2026](2027-01-02_73-2026-CRRAE_438894.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
+| 02/01/2027 23:15 | 70/2026/CRRAE | ❌ [Annulation consultation N°44-2026-CRRAE](2027-01-02_70-2026-CRRAE_438887.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE D'ERRACHIDIA | ERRACHIDIA |
 | 04/01/2027 13:00 | 91/2026 | [Étude technique relative à la Régularisation de la situation foncière du terrain T22939/60 destinés à des activités](2027-01-04_91-2026_438857.md) | Commune urbaine de INEZGANE | INEZGANE-AIT MELLOUL |
 | 05/01/2027 10:00 | 06-2026 | [l’étude géotechnique de fondation du terrain support du projet concernant les travaux de construction et d’équipement du](2027-01-05_06-2026_438831.md) | Province de JERADA | JERADA |
 | 05/01/2027 11:00 | 07/2026 | [l’étude topographique de fondation du terrain support du projet concernant les travaux de construction et d’équipement d](2027-01-05_07-2026_438826.md) | Province de JERADA | JERADA |

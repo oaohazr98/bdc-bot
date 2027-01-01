@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 04/01/2027 12:00 | 22/2026 | [Prestation d’achat de cadeaux pour la clôture de la compagne de sensibilisation du programme TAHFIZ-NISWA.](2027-01-04_22-2026_438777.md) | REGION de ORIENTAL | OUJDA-ANGAD |
+
+## Clôturés (147)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 21:30 | 101/2026/LOARC | [ACHAT DE PORTRAITS DE SA MAJESTÉ LE ROI MOHAMED VI, DE DRAPEAUX ET DE PLAQUES DE SIGNALISATION EN PVC](2026-12-31_101-2026-LOARC_438732.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
-| 04/01/2027 12:00 | 22/2026 | [Prestation d’achat de cadeaux pour la clôture de la compagne de sensibilisation du programme TAHFIZ-NISWA.](2027-01-04_22-2026_438777.md) | REGION de ORIENTAL | OUJDA-ANGAD |
-
-## Clôturés (146)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 16:00 | 147/2026/FPL | [Fourniture de supports de communication personnalisés et de coffrets de distinction pour la FPL.](2026-12-31_147-2026-FPL_437004.md) | FACULTE POLYDISCIPLINAIRE A LARACHE | LARACHE |
 | 31/12/2026 14:45 | 127/FSR/2026 | [Distribution des Trophées pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_127-FSR-2026_438478.md) | FACULTE DES SCIENCES- RABAT | RABAT |
 | 31/12/2026 14:45 | 501/ENA/2026 | [Achat de Drapeaux nationaux et portraits officiels pour l'ENA de Meknès](2026-12-31_501-ENA-2026_435705.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
@@ -112,4 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 15/12/2026 11:00 | 13/2026 | [achat de petit matériel fongible de décoration et de pavoisement pour l'année 2026](2026-12-15_13-2026_428122.md) | Commune OUED NAANAA | SETTAT |
 | 14/12/2026 22:00 | 48/CRO-DOE/2026 | [Achat des prix des concours d’apprentissage par cœur du Saint Coran au profit du des Conseils des Oulémas de la région D](2026-12-14_48-CRO-DOE-2026_429572.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
 | 14/12/2026 22:00 | 47/CRO-DOE/2026 | [Achat des prix destinés aux gagnants du concours « جائزة الإبداع في الثوابت الدينية والسيرة النبوية »au profit du consei](2026-12-14_47-CRO-DOE-2026_429571.md) | CONSEIL REGIONAL DES OULEMAS DE LA REGION DAKHLA OUED EDDAHAB | DAKHLA |
-| 14/12/2026 17:45 | 88/2026 | [Achat de Drapeaux officiels du Maroc 2026 au profit de la délégation du ministère de la santé et de la protection social](2026-12-14_88-2026_429497.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |

@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (154)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 31/12/2026 21:15 | 27/FNC/2026 | [Achat de matériel technique](2026-12-31_27-FNC-2026_438728.md) | FACULTE DES SCIENCES APPLIQUEES - TAROUDANT | TAROUDANNT |
-
-## Clôturés (153)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 16:25 | 252/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_252-2026_438549.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:20 | 254/2026 | [Achat de fourniture informatique au profit de l'ENSA Safi](2026-12-31_254-2026_438594.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES DE SAFI | SAFI |
 | 31/12/2026 16:00 | 61/2026 | [Achat de fourniture Informatique](2026-12-31_61-2026_438532.md) | ECOLE NORMALE SUPERIEURE DE L'ENSEIGNEMENT TECHNIQUE DE MOHAMMEDIA | MOHAMMADIA |
@@ -111,4 +110,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 16/12/2026 13:30 | 37/2026/ABHT | [Achat des accessoires et fournitures pour équipement informatique](2026-12-16_37-2026-ABHT_429982.md) | AGENCE DU BASSIN HYDRAULIQUE TENSIFT | MARRAKECH |
 | 16/12/2026 13:30 | 48/2026 | [Fournitures pour matériel technique et informatique](2026-12-16_48-2026_430237.md) | Commune ADASSIL | CHICHAOUA |
 | 16/12/2026 12:00 | 60/2026/DRSPSRO | [Achat de Fournitures informatiques destiné à la DRSPSRO](2026-12-16_60-2026-DRSPSRO_429935.md) | DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL | OUJDA-ANGAD |
-| 16/12/2026 12:00 | 05/LTIA/2026 | [Achat Lampe pour vidéo projecteur destine au lycée technique al idrissi](2026-12-16_05-LTIA-2026_429860.md) | LYCEE TECHNIQUE AL IDRISSI | AGADIR IDA OU TANANE |
