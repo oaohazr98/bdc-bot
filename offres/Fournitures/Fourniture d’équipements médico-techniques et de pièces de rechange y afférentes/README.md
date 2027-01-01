@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (131)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 01/01/2027 16:30 | 37/2026 | [Achat de flexible pour District Sanitaire Sidi Bernoussi](2027-01-01_37-2026_438552.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-
-## Clôturés (130)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 01/01/2027 14:30 | 34/2026 | [Achat de matériel médico-technique pour District Sanitaire Sidi Bernoussi.](2027-01-01_34-2026_438356.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 31/12/2026 22:00 | 105/2026/DMSPSD | [Achat de mobilier hospitalier destinés à la Délégation du Ministère de la Santé et de la Protection Sociale de la Provin](2026-12-31_105-2026-DMSPSD_438738.md) | Délégation Provinciale de Driouch | DRIOUCH |
 | 31/12/2026 14:00 | 124/2026/81000 | [acquisition et installation de centrale de vide](2026-12-31_124-2026-81000_438448.md) | POLYCLINIQUE CNSS – HAY HASSANI | MAROC, CASABLANCA |
@@ -111,4 +110,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 09:00 | 105/2026/CHR/BM | [ACHAT DE PIECES DE RECHANGE POUR LES EQUIPEMENT MEDICO-TECHNIQUE AU SERVICE REANIMATION DUCENTRE HOSPITALIER REGIONAL DE](2026-12-14_105-2026-CHR-BM_428363.md) | CENTRE HOSPITALIER REGIONAL DE BENI MELLAL | BENI MELLAL |
 | 13/12/2026 16:00 | 50/2026 | [achat d’autoclaves destinés au laboratoire de sante publique relevant de la délégation de la santé et de la protection s](2026-12-13_50-2026_428045.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE KELAA ES-SRAGHNA | EL KELAA DES SRAGHNA |
 | 13/12/2026 14:30 | 51/DMSBM/2026 | [ACHAT D’ONDULEUR ELECTRIQUE POUR PROTECTION DU MATERIEL MEDICO-TECHNIQUE TYPE ECHOGRAPHE ET ECG , POUR LA DMS A LA PROVI](2026-12-13_51-DMSBM-2026_428480.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE BENI MELLAL | BENI MELLAL |
-| 13/12/2026 12:00 | BCN52-2026 | [L'achat d'un microscope pour le diagnostic des échantillons biologiques dans la prison locale de Khenifra](2026-12-13_BCN52-2026_427060.md) | DIRECTEUR DE LA PRISON DE KHENIFRA | KHENIFRA |

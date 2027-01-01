@@ -1,6 +1,6 @@
 # Bons de commande par domaine
 
-Mis à jour le 01/01/2027 à 16:22. **140** avis en cours.
+Mis à jour le 01/01/2027 à 20:22. **141** avis en cours.
 
 ## 🛒 Fournitures (52 en cours)
 
@@ -21,9 +21,9 @@ Mis à jour le 01/01/2027 à 16:22. **140** avis en cours.
 | [Achat de matériel et de mobilier de bureau](Fournitures/Achat%20de%20mat%C3%A9riel%20et%20de%20mobilier%20de%20bureau/README.md) | **1** | 910 |
 | [Achat de matériel électrique, de groupes électrogènes, d’électropompes et de motopompes de](Fournitures/Achat%20de%20mat%C3%A9riel%20%C3%A9lectrique%2C%20de%20groupes%20%C3%A9lectrog%C3%A8nes%2C%20d%E2%80%99%C3%A9lectropompes%20et%20de%20motopompes%20de/README.md) | **1** | 82 |
 | [Achat de matériels et articles de sport, de literie, de linge, de couchage, de cuisine et](Fournitures/Achat%20de%20mat%C3%A9riels%20et%20articles%20de%20sport%2C%20de%20literie%2C%20de%20linge%2C%20de%20couchage%2C%20de%20cuisine%20et/README.md) | **1** | 307 |
+| [Achat de pièces de rechange pour matériel technique et informatique](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **1** | 155 |
 | [Fourniture de fongibles médicaux et de fils chirurgicaux](Fournitures/Fourniture%20de%20fongibles%20m%C3%A9dicaux%20et%20de%20fils%20chirurgicaux/README.md) | **1** | 94 |
 | [Fourniture de verrerie, petit matériel et outillage de laboratoire](Fournitures/Fourniture%20de%20verrerie%2C%20petit%20mat%C3%A9riel%20et%20outillage%20de%20laboratoire/README.md) | **1** | 224 |
-| [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **1** | 131 |
 | [Fournitures et pièces de rechange pour matériel technique et informatique](Fournitures/Fournitures%20et%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **1** | 447 |
 | [Fournitures et produits d’entretien et de nettoyage](Fournitures/Fournitures%20et%20produits%20d%E2%80%99entretien%20et%20de%20nettoyage/README.md) | **1** | 291 |
 | [Achat de cartables, de livres, de manuels, et de fournitures scolaires et de matériel d’en](Fournitures/Achat%20de%20cartables%2C%20de%20livres%2C%20de%20manuels%2C%20et%20de%20fournitures%20scolaires%20et%20de%20mat%C3%A9riel%20d%E2%80%99en/README.md) | **0** | 230 |
@@ -41,7 +41,6 @@ Mis à jour le 01/01/2027 à 16:22. **140** avis en cours.
 | [Achat de papeteries et d’imprimés](Fournitures/Achat%20de%20papeteries%20et%20d%E2%80%99imprim%C3%A9s/README.md) | **0** | 134 |
 | [Achat de pièces de rechange et pneumatiques pour véhicules et engins](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20et%20pneumatiques%20pour%20v%C3%A9hicules%20et%20engins/README.md) | **0** | 56 |
 | [Achat de pièces de rechange pour les équipements médicotechniques](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20les%20%C3%A9quipements%20m%C3%A9dicotechniques/README.md) | **0** | 26 |
-| [Achat de pièces de rechange pour matériel technique et informatique](Fournitures/Achat%20de%20pi%C3%A8ces%20de%20rechange%20pour%20mat%C3%A9riel%20technique%20et%20informatique/README.md) | **0** | 154 |
 | [Achat de produits d’impression, de reproduction et de photographie](Fournitures/Achat%20de%20produits%20d%E2%80%99impression%2C%20de%20reproduction%20et%20de%20photographie/README.md) | **0** | 101 |
 | [Achat de produits pour traitement d’eau potable](Fournitures/Achat%20de%20produits%20pour%20traitement%20d%E2%80%99eau%20potable/README.md) | **0** | 6 |
 | [Achat d’affiches et d’articles publicitaires](Fournitures/Achat%20d%E2%80%99affiches%20et%20d%E2%80%99articles%20publicitaires/README.md) | **0** | 30 |
@@ -64,6 +63,7 @@ Mis à jour le 01/01/2027 à 16:22. **140** avis en cours.
 | [Fourniture des consommables dentaires](Fournitures/Fourniture%20des%20consommables%20dentaires/README.md) | **0** | 6 |
 | [Fourniture d’alevins, de naissains, de boutures d’algues, d’animaux marins et poissons](Fournitures/Fourniture%20d%E2%80%99alevins%2C%20de%20naissains%2C%20de%20boutures%20d%E2%80%99algues%2C%20d%E2%80%99animaux%20marins%20et%20poissons/README.md) | **0** | 2 |
 | [Fourniture d’engrais, de graines, de plantes, de plants et de portoirs](Fournitures/Fourniture%20d%E2%80%99engrais%2C%20de%20graines%2C%20de%20plantes%2C%20de%20plants%20et%20de%20portoirs/README.md) | **0** | 75 |
+| [Fourniture d’équipements médico-techniques et de pièces de rechange y afférentes](Fournitures/Fourniture%20d%E2%80%99%C3%A9quipements%20m%C3%A9dico-techniques%20et%20de%20pi%C3%A8ces%20de%20rechange%20y%20aff%C3%A9rentes/README.md) | **0** | 131 |
 | [Fourniture pour matériel informatique et bureautique (ONDA)](Fournitures/Fourniture%20pour%20mat%C3%A9riel%20informatique%20et%20bureautique%20%28ONDA%29/README.md) | **0** | 6 |
 | [Fournitures de bureau et imprimés (ONDA)](Fournitures/Fournitures%20de%20bureau%20et%20imprim%C3%A9s%20%28ONDA%29/README.md) | **0** | 10 |
 | [Fournitures de composants électriques (chargeurs, onduleurs, régulateurs, batteries) desti](Fournitures/Fournitures%20de%20composants%20%C3%A9lectriques%20%28chargeurs%2C%20onduleurs%2C%20r%C3%A9gulateurs%2C%20batteries%29%20desti/README.md) | **0** | 1 |
@@ -86,12 +86,12 @@ Mis à jour le 01/01/2027 à 16:22. **140** avis en cours.
 | [Produits alimentaires pour usage humain et animal (ONDA)](Fournitures/Produits%20alimentaires%20pour%20usage%20humain%20et%20animal%20%28ONDA%29/README.md) | **0** | 2 |
 | [Signalétique et signalisation (ONDA)](Fournitures/Signal%C3%A9tique%20et%20signalisation%20%28ONDA%29/README.md) | **0** | 4 |
 
-## 🧰 Services (67 en cours)
+## 🧰 Services (68 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **26** | 247 |
-| [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **12** | 608 |
+| [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **28** | 249 |
+| [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **11** | 608 |
 | [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **9** | 423 |
 | [Prestations topographiques et océanographiques](Services/Prestations%20topographiques%20et%20oc%C3%A9anographiques/README.md) | **4** | 98 |
 | [Location de moyens de transport des personnes (voitures et autocars)](Services/Location%20de%20moyens%20de%20transport%20des%20personnes%20%28voitures%20et%20autocars%29/README.md) | **3** | 45 |

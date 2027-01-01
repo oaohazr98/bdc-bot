@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 04/01/2027 08:00 | FEG02/2027 | [Achat de fournitures informatique](2027-01-04_FEG02-2027_438897.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 
 ## Clôturés (154)
 
