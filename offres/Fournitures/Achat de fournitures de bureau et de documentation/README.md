@@ -2,11 +2,12 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (3)
+## ⏳ En cours (4)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 02/01/2027 12:15 | 10/2026/4C | [Achat des cachets](2027-01-02_10-2026-4C_438835.md) | CENTRE DE COMPETENCES EN CHANGEMENT CLIMATIQUE DU MAROC | RABAT |
+| 04/01/2027 10:00 | 02/2027/DPLA | [Achat de fourniture de bureau au profit de prison locale d'assilah](2027-01-04_02-2027-DPLA_438889.md) | DIRECTEUR DE LA PRISON LOCALE D'ASSILAH | TANGER-ASSILAH |
 | 04/01/2027 12:00 | 15/2026/SDR-CSD | [Achat de fournitures de bureau pour le compte de la société de Développement Régional Casablanca Settat Développement](2027-01-04_15-2026-SDR-CSD_438813.md) | SDR CASABLANCA SETTAT DEVELOPPEMENT | CASABLANCA |
 | 07/01/2027 09:00 | 10/RDT/2026 | [ACHAT DE FOURNITURES DE BUREAU ET DE PAPETERIE AU PROFIT DU CONSEIL DE LA RÉGION DRÂA-TAFILALET.](2027-01-07_10-RDT-2026_438809.md) | REGION DE DRAA TAFILALET | ERRACHIDIA |
 

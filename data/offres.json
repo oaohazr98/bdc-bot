@@ -1403260,5 +1403260,723 @@
   ],
   "fiche": "offres/Fournitures/Achat de produits chimiques et de laboratoire, pesticides et insecticides/2027-01-02_68-2026-CRRAE_438885.md",
   "ajoute_le": "01/01/2027 08:23"
+ },
+ "438895": {
+  "id": 438895,
+  "ref": "01/2027/NM",
+  "objet": "Achat d’articles électriques et de plomberies sanitaire, pour la gare routière de Nador « SDL NADOR MOUSSAFIRIN.SA »Route National 19, Nador.",
+  "acheteur": "SOCIETE DE DEVELOPPEMENT LOCAL NADOR MOUSSAFIRIN",
+  "lieu": "NADOR",
+  "categorie": "Fournitures",
+  "nature": "Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe",
+  "mise_en_ligne": "01/01/2027 11:30",
+  "date_limite": "05/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438895",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Collier Serrage Samta Wh 2.7x250",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "1000",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Commutateur 0-1 Tosun ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Réglette Led Etanche Sans Lampe Tsf7 T8l 2x18w Tosun ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Lampe Tube Led Tt-T8l12-20w 1.20m 220v 6500k Tosun ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "175",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Multiprise 5p+T 3poste 1.5m Ingelec ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Relais De Contrôle Max Et Min De Tension Tdp -1p 40a Tosun ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Voyant Led Avec Voltmetre+Ampermetre+Frequence Tosun ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Voyant Led Avec Voltmètre Grand Affichage Ad22-Rvb Tosun R/V ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Mécanisme Complet Pour Réservoirs 4296 & E4315 Jacob Delafon ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Flexible Mf 1/2×1/2 50 Cm Roxy – Raccord Professionnel",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Robinet Poussoir Lavabo Te 15",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Jofel ou équivalent Porte-Papier Toilette En Rouleau - Grand Format",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "JOFEL ou équivalent Distributeur De Savon Liquide",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "8",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "STRIP LED 50M NEON 120 LED VERT Et Rouge POUR LES MOSQUEES",
+    "specs": ".",
+    "Unité de mesure": "M",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Siphon De Lavabo Avec Bande S/40",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Silicone 7070 Transparent 300 Ml",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "12",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Generic Colle Pvc Rigide 250ml",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Robinet De Jardin 1/2 Pouce En Laiton – Poignée Bleue Arco ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "6",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Tuyau D'arrosage Renforcé Antivrille 50m Pour Jardin Et Travaux Haute Qualité",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Poignée De Porte Yquem Sur Rosace, Inox, Ressort De Rappel",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "15",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "STOPASTRAL ou équivalent 5kg",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "Peinture Acrylique Pour Murs Et Plafonds Blanc Mat 24 Kg BOREAL PRO ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "Itry Laque 5kg Rouge Atlas ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "Itry Laque 5kg Blanc Atlas ou équivalent",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "5",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "Pinceau De Peinture À Poignée En Bois Largeur 51 Millimètres Pour Peintures Et Vernis",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "Rouleau De Peinture Lux 20 Centimètres Pour Murs Intérieurs Et Extérieurs",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "4",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "Rouleau 100mm - Hrc0610012",
+    "specs": ".",
+    "Unité de mesure": "U",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Lieu d'execution:Lagareroutiere deNador《NADORMOUSSAFIRIN》 Delai d'execution : 04 jrs (quatre jours).",
+   "Les plis des concurrents sont deposespar voie electronique dans le portail desmarchés publics accessible a l'adresse."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "Avis d'Achat.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438895/58432193"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe/2027-01-05_01-2027-NM_438895.md",
+  "ajoute_le": "01/01/2027 12:22"
+ },
+ "438889": {
+  "id": 438889,
+  "ref": "02/2027/DPLA",
+  "objet": "Achat de fourniture de bureau au profit de prison locale d'assilah",
+  "acheteur": "DIRECTEUR DE LA PRISON LOCALE D'ASSILAH",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Fournitures",
+  "nature": "Achat de fournitures de bureau et de documentation",
+  "mise_en_ligne": "01/01/2027 09:05",
+  "date_limite": "04/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438889",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Rame de papier A4 80g",
+    "specs": "Rame de 80g A4 de 500 feuille 210X297 MM blanc 1 er qualité",
+    "Unité de mesure": "rame",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Recharge agrafeuse 24/6 de 1 er qualité",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "Stylo bleu bic",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "600",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "Marquer tableau 1 er qualité",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Registre 2m",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Registre 4m",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Chemise bulle, paquète de 250",
+    "specs": "-",
+    "Unité de mesure": "paquet",
+    "Quantité": "20",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Boite d’archive cartonné de 10 cm",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Chemise cartonne divers couleur, paquet de 100",
+    "specs": "-",
+    "Unité de mesure": "paquet",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Agrafeuse géant format",
+    "specs": "-",
+    "Unité de mesure": "u",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [],
+  "fiche": "offres/Fournitures/Achat de fournitures de bureau et de documentation/2027-01-04_02-2027-DPLA_438889.md",
+  "ajoute_le": "01/01/2027 12:22"
+ },
+ "433775": {
+  "id": 433775,
+  "ref": "01/2027/DPLA",
+  "objet": "Achat de médicament pour les détenus malade au profit de prison d’Assilah",
+  "acheteur": "DIRECTEUR DE LA PRISON LOCALE D'ASSILAH",
+  "lieu": "TANGER-ASSILAH",
+  "categorie": "Fournitures",
+  "nature": "Achat de médicaments",
+  "mise_en_ligne": "01/01/2027 09:04",
+  "date_limite": "04/01/2027 10:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/433775",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "ALPRAZ 0.5 MG DE 28 CP",
+    "specs": "_",
+    "Unité de mesure": "boite",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "cette offre d'achat est réservée aux les pharmaciens autorisés à y participer"
+   },
+   {
+    "num": "#2",
+    "designation": "ALPRAZ 1 MG DE 14 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "300",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "ANAFRANIL 25 MG,30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "ANAFRANIL 75 MG,20 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "ARTANE 5 MG,20 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "ATHYMIL 30 MG,20 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "60",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "CARBAMAZIPINE 200 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "15",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "CILENTRA 10 MG 28 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "DEPAKINE 500 MG,30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "5",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "GARDENAL 5MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "25",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "LARGACTIL 100 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "5",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "LUDIOMIL 25 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "LYRICA 75 MG 56 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "11",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "LYSANXIA 10 MG 40 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "25",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "MEDIZAPINE 10 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "150",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "MEDIZAPINE 2,5 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "MEDIZAPINE 5 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "NODEP 50 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "25",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "NOZINAN 100 MG 20 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "NOZINAN 25 MG 20 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "50",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "O-LINE 10 MG 28 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "35",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#22",
+    "designation": "SERDEP 20 MG 28 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#23",
+    "designation": "SEROQUEL 100 MG,30 cp",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "10",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#24",
+    "designation": "SEROQUEL 25 MG 60 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#25",
+    "designation": "SERTRALINE 100 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#26",
+    "designation": "TARAXET 25 MG 30 CP",
+    "specs": "_",
+    "Unité de mesure": "boite",
+    "Quantité": "100",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#27",
+    "designation": "TEGRETOL 400 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#28",
+    "designation": "TEMESTA 1 MG 50 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#29",
+    "designation": "TEMESTA 2,5 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#30",
+    "designation": "URBANYL 10 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "40",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#31",
+    "designation": "VERDEP 150 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "15",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#32",
+    "designation": "ZEPAM 6 MG 30 CP",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "200",
+    "TVA (%)": "0",
+    "Garanties exigées": "cette offre d'achat est réservée aux les pharmaciens autorisés à y participer"
+   },
+   {
+    "num": "#33",
+    "designation": "ANXIOL 6 MG , 30 cp",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "30",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#34",
+    "designation": "ESPERAL 200 MG, 60 cp",
+    "specs": "-",
+    "Unité de mesure": "boite",
+    "Quantité": "20",
+    "TVA (%)": "0",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "Delai d'executionou datedelivraisondelaprestation:5jours apresnotification debon de commande -Date et heure limites de reception des devis des concurrents:o4//a 10H00 NB:",
+   "la livraisonsera effectuer d'unefaconquotidienneetselonla commande journaliere dela prisonlocaled'assilahetselonlesbesoinsdeIetablissement -en casd'urgence le titulaire du B/Cretenu devra effectuer lemedicamentnecessaires dans lesplusbrefs delaisy compris messamediset les dimanches ainsi que lesjours feries et ceuxa"
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d'achat 01-2027 medicament.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/433775/58426149"
+   }
+  ],
+  "fiche": "offres/Fournitures/Achat de médicaments/2027-01-04_01-2027-DPLA_433775.md",
+  "ajoute_le": "01/01/2027 12:23"
  }
 }

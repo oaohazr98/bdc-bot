@@ -2,7 +2,7 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (5)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 05/01/2027 10:00 | 21/2026 | [Achat des articles de plomberie pour le District Sanitaire Sidi Bennour](2027-01-05_21-2026_438154.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 05/01/2027 10:00 | 20/2026 | [Achat d’outillage au profil de l’unité de maintenance biomédicale pour Le District sanitaire de Sidi Bennour](2027-01-05_20-2026_438152.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 05/01/2027 10:00 | 19/2026 | [Achat des articles Quincaillerie pour le District Sanitaire Sidi Bennour](2027-01-05_19-2026_438144.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
+| 05/01/2027 12:00 | 01/2027/NM | [Achat d’articles électriques et de plomberies sanitaire, pour la gare routière de Nador « SDL NADOR MOUSSAFIRIN.SA »Rout](2027-01-05_01-2027-NM_438895.md) | SOCIETE DE DEVELOPPEMENT LOCAL NADOR MOUSSAFIRIN | NADOR |
 | 06/01/2027 11:00 | 02/be/2027 | [Achat de conduites et accessoires hydrauliques pour le réseau d'alimentation en eau potable.](2027-01-06_02-be-2027_438782.md) | Commune TAKATE | ESSAOUIRA |
 
 ## Clôturés (629)

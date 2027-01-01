@@ -2,17 +2,17 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (1)
+
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
+
+## Clôturés (909)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 01/01/2027 11:00 | 31/2026 | [Achat de mobilier de bureau pour District Sanitaire Sidi Bernoussi](2027-01-01_31-2026_438220.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 04/01/2027 10:00 | 01/BC/2027 | [Fourniture et installation du matériel de climatisation au profit de la direction provinciale de l’Académie Régionale de](2027-01-04_01-BC-2027_438767.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'INZEGANE AIT MELLOUL | INEZGANE-AIT MELLOUL |
-
-## Clôturés (908)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 23:30 | 511/ENA/2026 | [Achat de mobilier de bureau au profit de l’Ecole Nationale d’Agriculture de Meknès](2026-12-31_511-ENA-2026_438751.md) | ECOLE NATIONALE D’AGRICULTURE DE MEKNES | MEKNES |
 | 31/12/2026 22:40 | 214/ESTS/2026 | [ACHAT DE MOBILIER DE BUREAU](2026-12-31_214-ESTS-2026_438749.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 22:40 | 130/FSR/2026 | [Achat de mobilier de bureau pour les besoins de la Faculté des Sciences 4 Avenue Ibn Battouta, Rabat.](2026-12-31_130-FSR-2026_438740.md) | FACULTE DES SCIENCES- RABAT | RABAT |
@@ -112,4 +112,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 12:45 | 26/DR-LAAYOUNE/2026 | [Acquisition de mobilier de bureau au profit des centres sociaux relevant de la Direction régionale de l’Entraide nationa](2026-12-30_26-DR-LAAYOUNE-2026_437631.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - LAAYOUNE-SAKIA EL-HAMRA | MAROC, LAAYOUNE |
 | 30/12/2026 12:30 | 22/2026/ORH/SM | [Achat de matériel et mobilier de bureau pour le compte de l’ORMVA du Haouz.](2026-12-30_22-2026-ORH-SM_437662.md) | OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ | MARRAKECH |
 | 30/12/2026 12:00 | 2026/DP/32 | [Acquisition de fauteuils de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-32_437541.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |
-| 30/12/2026 12:00 | 2026/DP/31 | [Fourniture fauteuils de bureaux dans le nouveau bâtiment de l’Institut](2026-12-30_2026-DP-31_437508.md) | INSTITUT UNIVERSITAIRE D'ETUDES AFRICAINES EURO MEDITERRANEENNES ET IBERO AMERICAINES | RABAT |

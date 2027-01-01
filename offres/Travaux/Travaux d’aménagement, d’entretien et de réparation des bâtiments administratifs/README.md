@@ -2,12 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (16)
+## ⏳ En cours (14)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 11:30 | 32/2026 | [Travaux d’entretien et réparation des matériels d’incendies installés à l’hôpital de proximité Sidi Moumen relevant du D](2027-01-01_32-2026_438244.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-| 01/01/2027 12:00 | 19/2026 | [: Aménagement de la décharge publique](2027-01-01_19-2026_438346.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
 | 01/01/2027 16:20 | BC33/2026 | [FOURNITURE ET POSE DES PLAQUES SIGNALETIQUE EN PLEXIGLAS AU PROFIT DU DISTRICT SANITAIRE EL JADIDA.](2027-01-01_BC33-2026_438803.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 02/01/2027 09:00 | 06/2026 | [Travaux de maintenance du siege de la commune ouled ftata](2027-01-02_06-2026_438762.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 02/01/2027 15:30 | 137/2026 | [Travaux d’entretien du bâtiment administratif « Maison de la Diète Méditerranéenne » – Tranche II.](2027-01-02_137-2026_438818.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
@@ -23,10 +21,12 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/01/2027 12:00 | 138/2026 | [la synchronisation de l'ordre des phases au niveau de l'installation électrique du CC Mechraa Belksiri.](2027-01-11_138-2026_438217.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 | 14/01/2027 12:00 | 140/2026 | [Branchement MT du PT du site SDK_901 du réseau National TETRA et Fibre Optique de la DGSN à Jbel Tissera à Sidi Kacem.](2027-01-14_140-2026_438807.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (916)
+## Clôturés (918)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 01/01/2027 12:00 | 19/2026 | [: Aménagement de la décharge publique](2027-01-01_19-2026_438346.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
+| 01/01/2027 11:30 | 32/2026 | [Travaux d’entretien et réparation des matériels d’incendies installés à l’hôpital de proximité Sidi Moumen relevant du D](2027-01-01_32-2026_438244.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 31/12/2026 20:35 | 100/2026/LOARC | [REALISATION DES TRAVAUX D’AMENAGEMENT DES LOCAUX DU LOARC](2026-12-31_100-2026-LOARC_438723.md) | LABORATOIRE OFFICIEL D’ANALYSE ET DE RECHERCHE CHIMIQUE | CASABLANCA |
 | 31/12/2026 20:00 | 61/2026 | [AMENAGEMENT DES DIFFERNETS SERVICES ET CENTRES RELEVANT DU DISTRICT SANITAIRE DE LARACHE](2026-12-31_61-2026_438710.md) | DISTRICT SANITAIRE LARACHE | LARACHE |
 | 31/12/2026 19:40 | 27/HB/2026/FSTBM | [Réalisation d’un prototype maison écologique laboratoire à base des adobes en terre renforcée par la fibre naturelle loc](2026-12-31_27-HB-2026-FSTBM_438678.md) | FACULTE DES SCIENCES ET TECHNIQUES BENI MELLAL | BENI MELLAL |
@@ -125,5 +125,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
 | 29/12/2026 12:30 | 23/DR-ERACHIDIA/2026 | [TRAVAUX D’AMENAGEMENT DU CEF TISSAGDELT RELEVANT DE LA DIRECTION REGIONALE DE L’ENTRAIDE NATIONALE DRAA TAFILALET](2026-12-29_23-DR-ERACHIDIA-2026_437470.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - DRAA TAFILALEL | ERRACHIDIA |
-| 29/12/2026 12:00 | 22/2026 | [Entretien et réparation de matériel (pompe) pour CFP Khouribga.](2026-12-29_22-2026_436519.md) | OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE KHOURIBGA | KHOURIBGA |
-| 29/12/2026 12:00 | 18/IMANOR/2026 | [TRAVAUX DE PEINTURE EXTERIEURE DE LA FACADE DU BATIMENT DE L'IMANOR](2026-12-29_18-IMANOR-2026_430566.md) | INSTITUT MAROCAIN DE NORMALISATION | RABAT |

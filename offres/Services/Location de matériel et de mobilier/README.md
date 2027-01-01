@@ -2,16 +2,15 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 01/01/2027 12:00 | 17/CEA-CC/2026 | [Prestation de sonorisation et d’éclairage scénique et d’ambiance de l’événement « ID YENNAYER »](2027-01-01_17-CEA-CC-2026_437103.md) | CASABLANCA EVENTS AND ANIMATIONS | CASABLANCA |
-
-## Clôturés (25)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 31/12/2026 15:10 | BC84/2026/81300 | [Location et recharge appareils diffuseurs période du 01/01/2027 au 31/12/2027 au profit de la polyclinique CNSS Ziraoui](2026-12-31_BC84-2026-81300_438512.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 31/12/2026 15:05 | BC83/2026/81300 | [Location de photocopieur et imprimantes au profit de la polyclinique CNSS ZIRAOUI pour 12 mois à partir de 01/01/2027 au](2026-12-31_BC83-2026-81300_438503.md) | POLYCLINIQUE CNSS – ZIRAOUI | CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |
 | 30/12/2026 12:00 | 117/2026 | [location des imprimantes et photocopieurs u compris le consommable nécessaire pour la polyclinique cnss el jadida](2026-12-30_117-2026_436514.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
