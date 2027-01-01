@@ -2,9 +2,11 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (0)
+## ⏳ En cours (1)
 
-_Aucun avis en cours._
+| Date limite | Réf | Objet | Acheteur | Lieu |
+|---|---|---|---|---|
+| 05/01/2027 12:00 | 56/2026 | [Achat de produits d’hygiène destinés au district sanitaire de Laâyoune.](2027-01-05_56-2026_438848.md) | GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA | LAAYOUNE |
 
 ## Clôturés (290)
 

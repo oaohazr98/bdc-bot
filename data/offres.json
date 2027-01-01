@@ -1403978,5 +1403978,295 @@
   ],
   "fiche": "offres/Fournitures/Achat de médicaments/2027-01-04_01-2027-DPLA_433775.md",
   "ajoute_le": "01/01/2027 12:23"
+ },
+ "438896": {
+  "id": 438896,
+  "ref": "FEG01/2027",
+  "objet": "Prestation de conception et impression pour journée d’Alternance",
+  "acheteur": "FACULTE D'ECONOMIE ET DE GESTION DE SETTAT",
+  "lieu": "SETTAT",
+  "categorie": "Services",
+  "nature": "Prestations d’impression, de tirage, de reproduction et de photographie",
+  "mise_en_ligne": "01/01/2027 13:20",
+  "date_limite": "04/01/2027 08:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438896",
+  "articles": [
+   {
+    "num": "#01",
+    "designation": "conception et impression",
+    "specs": "Roll Up 200*85",
+    "Unité de mesure": "U",
+    "Quantité": "2",
+    "TVA (%)": "20",
+    "Garanties exigées": "Respect de la qualité"
+   },
+   {
+    "num": "#02",
+    "designation": "conception et impression",
+    "specs": "Banderole 5 m * 1m",
+    "Unité de mesure": "U",
+    "Quantité": "3",
+    "TVA (%)": "20",
+    "Garanties exigées": "Respect de la qualité"
+   },
+   {
+    "num": "#03",
+    "designation": "conception et impression",
+    "specs": "Badges personnalisés",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Respect de la qualité"
+   },
+   {
+    "num": "#04",
+    "designation": "conception et impression",
+    "specs": "Attestations sur carton avec étui pour attestation",
+    "Unité de mesure": "U",
+    "Quantité": "10",
+    "TVA (%)": "20",
+    "Garanties exigées": "Respect de la qualité"
+   }
+  ],
+  "conditions": [
+   "LIEUX DE LIVRAISON : La Faculté D’économie Et De Gestion De Settat.",
+   "DATE DE LIVRAISON : 1 journée après attribution du BC.",
+   "DELAI DE PAIEMENT : 60 JOURS APRÈS RÉCÉPTION DE FACTURE.",
+   "DATE ET HEURE LIMITES DE RECEPTION DES DEVIS DES CONCURRENTS :",
+   "Les plis des concurrents sont déposés par voie électronique dans le portail des marchés publics accessible à l'adresse www.marchespublics.gov.ma N° DESIGNATION",
+   "GARANTIES EXIGÉS 1 Conception et impression :",
+   "Attestations sur carton avec étui pour attestation Unité 10"
+  ],
+  "ocr": false,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "AVIS BON DE COMMANDE 012027.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438896/58432513"
+   }
+  ],
+  "fiche": "offres/Services/Prestations d’impression, de tirage, de reproduction et de photographie/2027-01-04_FEG01-2027_438896.md",
+  "ajoute_le": "01/01/2027 15:50"
+ },
+ "438848": {
+  "id": 438848,
+  "ref": "56/2026",
+  "objet": "Achat de produits d’hygiène destinés au district sanitaire de Laâyoune.",
+  "acheteur": "GROUPEMENT SANITAIRE TERRITORIAL LAAYOUN SAKIA EL HAMRA",
+  "lieu": "LAAYOUNE",
+  "categorie": "Fournitures",
+  "nature": "Fournitures et produits d’entretien et de nettoyage",
+  "mise_en_ligne": "01/01/2027 13:48",
+  "date_limite": "05/01/2027 12:00",
+  "annule": false,
+  "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/438848",
+  "articles": [
+   {
+    "num": "#1",
+    "designation": "Eau de Javel, flacon de 5 L",
+    "specs": "Eau de Javel, flacon de 5 L",
+    "Unité de mesure": "Flacon 5 L",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#2",
+    "designation": "Eau de Javel, flacon de 1 L",
+    "specs": "Eau de Javel, flacon de 1 L",
+    "Unité de mesure": "Flacon 1 L",
+    "Quantité": "500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#3",
+    "designation": "SANICROIX, flacon de 5 L",
+    "specs": "SANICROIX, flacon de 5 L",
+    "Unité de mesure": "Flacon 5 L",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#4",
+    "designation": "SANICROIX, flacon de 1 L",
+    "specs": "SANICROIX, flacon de 1 L",
+    "Unité de mesure": "Flacon 1 L",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#5",
+    "designation": "Lessive en poudre 100 g",
+    "specs": "Lessive en poudre 100 g",
+    "Unité de mesure": "Sachet",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#6",
+    "designation": "Savon liquide antibactérien, flacon 500 ml (carton de 12)",
+    "specs": "Savon liquide antibactérien, flacon 500 ml (carton de 12)",
+    "Unité de mesure": "Flacon",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#7",
+    "designation": "Papier hygiénique (paquet de 36)",
+    "specs": "Papier hygiénique (paquet de 36)",
+    "Unité de mesure": "paquet",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#8",
+    "designation": "Papier mouchoir type Kleenex : paquet de 550 unités",
+    "specs": "Papier mouchoir type Kleenex : paquet de 550 unités",
+    "Unité de mesure": "Paquet",
+    "Quantité": "150",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#9",
+    "designation": "Désodorisant / rafraîchisseur d’air en spray 300 ml",
+    "specs": "Désodorisant / rafraîchisseur d’air en spray 300 ml",
+    "Unité de mesure": "Flacon",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#10",
+    "designation": "Savon en morceaux",
+    "specs": "Savon en morceaux",
+    "Unité de mesure": "Unité",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#11",
+    "designation": "Lessive en poudre 750 g",
+    "specs": "Lessive en poudre 750 g",
+    "Unité de mesure": "Sachet",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#12",
+    "designation": "Sac plastique à poignées (porte-main)",
+    "specs": "Sac plastique à poignées (porte-main)",
+    "Unité de mesure": "Unité",
+    "Quantité": "1500",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#13",
+    "designation": "Sac poubelle 60 L",
+    "specs": "Sac poubelle 60 L",
+    "Unité de mesure": "Rouleau",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#14",
+    "designation": "Sac poubelle 30 L",
+    "specs": "Sac poubelle 30 L",
+    "Unité de mesure": "Rouleau",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#15",
+    "designation": "Sac plastique grand modèle noir",
+    "specs": "Sac plastique grand modèle noir",
+    "Unité de mesure": "Rouleau",
+    "Quantité": "100",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#16",
+    "designation": "Éponge multi-usage",
+    "specs": "Éponge multi-usage",
+    "Unité de mesure": "unite",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#17",
+    "designation": "Brosse de nettoyage en plastique",
+    "specs": "Brosse de nettoyage en plastique",
+    "Unité de mesure": "Unité",
+    "Quantité": "40",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#18",
+    "designation": "Gants ménagers",
+    "specs": "Gants ménagers",
+    "Unité de mesure": "unite",
+    "Quantité": "60",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#19",
+    "designation": "Gex fin",
+    "specs": "Gex fin",
+    "Unité de mesure": "unite",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#20",
+    "designation": "Gex gros",
+    "specs": "Gex gros",
+    "Unité de mesure": "unite",
+    "Quantité": "50",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   },
+   {
+    "num": "#21",
+    "designation": "Papier essuie-tout de cuisine grand format",
+    "specs": "Papier essuie-tout de cuisine grand format",
+    "Unité de mesure": "Rouleau",
+    "Quantité": "200",
+    "TVA (%)": "20",
+    "Garanties exigées": "-"
+   }
+  ],
+  "conditions": [
+   "TOTALTOUTESTAXESCOMPRISES(TTC) Lieu d'execution:L'HopitalMlyHassanBenELMehdi,Laayoune.",
+   "Delai d'exécution ou date de livraison : O2 jours apres la notification de l'attribution du bon de commande.",
+   "Date et heurelimite de réception des devis desconcurrents: Le 05/01/2027a 11h00.",
+   "Les plisdes concurrentssont deposésparvoie électronique dansle portail des marchéspublics accessible al'adresse www.marchespublics.gov.ma."
+  ],
+  "ocr": true,
+  "erreurs": [],
+  "pieces": [
+   {
+    "nom": "avis d achat 56.zip",
+    "url": "https://www.marchespublics.gov.ma/bdc/entreprise/consultation/download/438848/58432601"
+   }
+  ],
+  "fiche": "offres/Fournitures/Fournitures et produits d’entretien et de nettoyage/2027-01-05_56-2026_438848.md",
+  "ajoute_le": "01/01/2027 15:50"
  }
 }

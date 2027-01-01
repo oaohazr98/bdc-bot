@@ -2,17 +2,16 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (2)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (334)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 01/01/2027 14:10 | 42/2026 | [Entretien et réparation d'un ascenseur monte malade 04 niveaux (SS+RDC+2 étages ) marque KONE installé à l’hôpital Ben m](2027-01-01_42-2026_438771.md) | DISTRICT SANITAIRE BEN M'SICK | MAROC, CASABLANCA |
-
-## Clôturés (332)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
+| 01/01/2027 14:00 | 33/2026 | [entretien et réparation des ascenseurs installer à l’hôpital Al Mansour et CMP Sidi Moumen](2027-01-01_33-2026_438335.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
 | 31/12/2026 17:30 | 207/ESTS/2026 | [ENTRETIEN ET REPARATION DES TONDEUSES](2026-12-31_207-ESTS-2026_438665.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 17:10 | 69/BC/2026 | [Entretien et réparation des vidéoprojecteurs (maintenance préventive, remplacement des lampes et fourniture de pièces de](2026-12-31_69-BC-2026_438645.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CHTOUKA AIT BAHA | CHTOUKA-AIT BAHA |
 | 31/12/2026 17:00 | 92/2026/TDL | [Entretien et réparation du matériel, y compris le remplacement des pièces défectueuses, qui sont à la charge du prestata](2026-12-31_92-2026-TDL_437916.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TADLA | BENI MELLAL |
@@ -111,5 +110,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 23:00 | OFPPT/DRBK/CFPSSFBS/02/2026 | [Entretien et réparation du matériel et outillage des établissements du complexe de la formation professionnelle Souk Seb](2026-12-27_OFPPT-DRBK-CFPSSFBS-02-2026_436253.md) | COMPLEXE DE FORMATION PROFESSIONNELLE SOUK SEBT FQUIH BEN SALAH | FQUIH BEN SALAH |
 | 27/12/2026 13:00 | 84/2026/EST/DST | [Réparation et maintenance de trois photocopieurs INEO 287 et d’un photocopieur BIZHUB C257i, y compris pièces de rechang](2026-12-27_84-2026-EST-DST_436587.md) | ESPACE - DISTRICT SANITAIRE TETOUAN | TETOUAN |
 | 27/12/2026 13:00 | 19/2026 | [Entretien et réparations des installations techniques, électriques, électroniques, sanitaires et divers dans le siège de](2026-12-27_19-2026_436528.md) | AGENCE URBAINE D'OUARZAZATE-ZAGORA | OUARZAZATE, TINGHIR, ZAGORA |
-| 27/12/2026 12:00 | 45/2026 | [REPARATION DES DEUX NUMERISEURS, RELEVANT DU CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA](2026-12-27_45-2026_436806.md) | CENTRE HOSPITALIER PROVINCIAL DE CHICHAOUA | CHICHAOUA |
-| 27/12/2026 11:00 | 41/2026 | [entretien et réparation des photocopieurs](2026-12-27_41-2026_436343.md) | Commune rurale de OULAD AISSA | EL JADIDA |

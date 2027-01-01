@@ -6,14 +6,15 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 14:00 | 11/2026/Annulation | ❌ [Décision annulation avis BC 11/2026 : Le présent bon de commande est annulé en raison d’incomplétude de document relatif](2027-01-01_11-2026-Annulation_438774.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN REGION GUELMIM -OUED NOUN | GUELMIM |
+| 04/01/2027 08:00 | FEG01/2027 | [Prestation de conception et impression pour journée d’Alternance](2027-01-04_FEG01-2027_438896.md) | FACULTE D'ECONOMIE ET DE GESTION DE SETTAT | SETTAT |
 | 04/01/2027 10:00 | 76/CTAMRI/2026 | [PRESTATION D’IMPRESSION POUR LES SERVICES ET LES EVENEMENTS ORGANISES PAR LA COMMUNE TAMRI.](2027-01-04_76-CTAMRI-2026_438764.md) | Commune de TAMRI | AGADIR IDA OU TANANE |
 | 05/01/2027 12:00 | 45/2026/DGI | [confection et édition de « la Charte du contribuable en matière de contrôle fiscal- édition 2027 » pour le compte de la ](2027-01-05_45-2026-DGI_438331.md) | DIRECTEUR DES IMPOTS -RABAT | RABAT |
 
-## Clôturés (410)
+## Clôturés (411)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 01/01/2027 14:00 | 11/2026/Annulation | ❌ [Décision annulation avis BC 11/2026 : Le présent bon de commande est annulé en raison d’incomplétude de document relatif](2027-01-01_11-2026-Annulation_438774.md) | DIRECTEUR REGIONAL DU HAUT COMMISSARIAT AU PLAN REGION GUELMIM -OUED NOUN | GUELMIM |
 | 31/12/2026 21:00 | 2026/DP/15 | [PRESTATIONS D’IMPRESSION](2026-12-31_2026-DP-15_438725.md) | INSTITUT D ETUDES ET DE RECHERCHES POUR L ARABISATION | RABAT |
 | 31/12/2026 20:15 | 208/ESTS/2026 | [Prestation de Reproduction des brochures des départements de l'ESTS.](2026-12-31_208-ESTS-2026_438721.md) | ECOLE SUPERIEURE DE TECHNOLOGIE DE SAFI | SAFI |
 | 31/12/2026 18:40 | 084/2026 | [Prestation d’impression de livre pour le compte de la FLSHAC](2026-12-31_084-2026_438696.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES AIN CHOCK CASABLANCA | CASABLANCA |
@@ -113,4 +114,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 27/12/2026 14:00 | 57/12/FNC/2026 | [Prestations d’impression.](2026-12-27_57-12-FNC-2026_436904.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 27/12/2026 13:30 | 126/2026 | [Prestations d'impression sur sous-verres, stylos et pin's](2026-12-27_126-2026_433114.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
 | 26/12/2026 18:35 | BC-124/2026 | [Impression d’attestations au profit de la Présidence de l'Université sultan moulay Slimane de Béni Mellal](2026-12-26_BC-124-2026_436499.md) | PRESIDENCE DE L'UNIVERSITE SULTAN MOULAY SLIMANE | BENI MELLAL |
-| 26/12/2026 18:00 | 83/flb/2026 | [Impression et édition d'ouvrages scientifiques et pédagogiques au profit des laboratoires de la Faculté des lettres et d](2026-12-26_83-flb-2026_436480.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES BEN MSIK CASABLANCA | MAROC, CASABLANCA, MOHAMMADIA, EL JADIDA, NOUACEUR, MEDIOUNA, BENSLIMANE, BERRECHID, SETTAT, SIDI BENNOUR |

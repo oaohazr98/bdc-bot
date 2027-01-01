@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (10)
+## ⏳ En cours (9)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 13:00 | 71/2026/PL-KENITRA | [Achat de médicaments pour les détenus de la Prison Locale Kénitra](2027-01-01_71-2026-PL-KENITRA_438757.md) | DIRECTEUR DE LA PRISON LOCALE DE KENITRA | KENITRA |
 | 01/01/2027 16:00 | 03/27/ELARJAT1 | [Achat de médicaments pour les détenus de la prison locale EL ARJAT 1](2027-01-01_03-27-ELARJAT1_438797.md) | DIRECTEUR DE LA PRISON LOCALE EL ARJAT 1 | SALE |
 | 04/01/2027 10:00 | 81/2026 | [ACHAT DE DROTAVERINE POUR L HOPITAL AZZAMOURI DE KENITRA](2027-01-04_81-2026_438790.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
 | 04/01/2027 10:00 | 80/2026 | [ACHAT DE MEDICAMENT POUR L HOPITAL AZZAMOURI DE KENITRA](2027-01-04_80-2026_438788.md) | GST - HOPITAL AZZAMOURI KENITRA | KENITRA |
@@ -17,10 +16,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 06/01/2027 11:00 | 214/YL/2026 | [Achat de VACCIN ANTIGRIPPE.](2027-01-06_214-YL-2026_438801.md) | INSTITUT PASTEUR DU MAROC | CASABLANCA |
 | 06/01/2027 12:00 | BCHMS/62/2026 | [ACHAT DE MEDICAMENT](2027-01-06_BCHMS-62-2026_438830.md) | GSTRSK - HÔPITAL DE LA MATERNITÉ SOUISSI | RABAT |
 
-## Clôturés (121)
+## Clôturés (122)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 01/01/2027 13:00 | 71/2026/PL-KENITRA | [Achat de médicaments pour les détenus de la Prison Locale Kénitra](2027-01-01_71-2026-PL-KENITRA_438757.md) | DIRECTEUR DE LA PRISON LOCALE DE KENITRA | KENITRA |
 | 31/12/2026 15:00 | 33/2026/CRRAK | [Achat de médicaments au profit du Centre Régional de la Recherche Agronomique de Kenitra](2026-12-31_33-2026-CRRAK_438465.md) | INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE KENITRA | KENITRA |
 | 31/12/2026 14:00 | R1/HLAT/15/2026 | [ACHAT DE MÉDICAMENTS.](2026-12-31_R1-HLAT-15-2026_438289.md) | GST - HOPITAL PREFECTORAL LALLA AICHA TEMARA | SKHIRATE-TEMARA |
 | 31/12/2026 12:30 | 172/2026 | [Acquisition de médicaments](2026-12-31_172-2026_438354.md) | ECOLE NATIONALE SUPERIEURE D’ARTS ET METIERS (ENSAM) RABAT | MAROC, RABAT |
@@ -120,4 +120,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 14/12/2026 06:00 | BC75-2026PLAM2 | [Achat des médicaments pour les soins des détenus de la prison locale Ait Melloul 2](2026-12-14_BC75-2026PLAM2_429051.md) | DIRECTEUR DE LA PRISON LOCALE D'AIT MELLOUL 2 | INEZGANE-AIT MELLOUL |
 | 13/12/2026 17:00 | 79/2026/drsps-dt | [ACHAT DE SERUM ANTI VIPERIN](2026-12-13_79-2026-drsps-dt_428918.md) | DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET | ERRACHIDIA |
 | 13/12/2026 15:30 | 47/2026/CHRG | [Achat de médicaments au profil du CHR Guelmim](2026-12-13_47-2026-CHRG_428301.md) | Centre Hospitalier Régional de Guelmim | MAROC |
-| 13/12/2026 15:00 | 24/2026 | [Achat de médicaments pour le Centre de sauvegarde de l’enfance à Témara relevant de la Direction Préfectorale de SKHIRAT](2026-12-13_24-2026_428467.md) | Directiion Provinciale de la Jeunesse et des Sports - Skhirat-Temara | SKHIRATE-TEMARA |

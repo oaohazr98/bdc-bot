@@ -2,13 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (26)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 15:00 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438776.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE GUELMIM | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
-| 01/01/2027 15:30 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438793.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
-| 01/01/2027 15:45 | 101/ODCO/2026 | [Prestation de nettoyage des locaux de l’Office du Développement de la Cooperation.](2027-01-01_101-ODCO-2026_438800.md) | OFFICE DE DEVELOPPEMENT DE LA COOPERATION | TANGER-ASSILAH, OUJDA-ANGAD, FES, RABAT, SALE, BENI MELLAL, CASABLANCA, MARRAKECH, ERRACHIDIA, AGADIR IDA OU TANANE, GUELMIM, LAAYOUNE, DAKHLA |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
@@ -36,10 +33,13 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 06/01/2027 10:00 | 151/FONC/2026 | [Prestation d'hygiène et de nettoyage des locaux administratifs de la Faculté d'Économie et de Gestion de Kénitra](2027-01-06_151-FONC-2026_438867.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 06/01/2027 10:00 | 204/FSK/2026 | [Prestations d’hygiène et de nettoyage des locaux administratifs de la Faculté des Sciences de Kénitra](2027-01-06_204-FSK-2026_438851.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 
-## Clôturés (218)
+## Clôturés (221)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 01/01/2027 15:45 | 101/ODCO/2026 | [Prestation de nettoyage des locaux de l’Office du Développement de la Cooperation.](2027-01-01_101-ODCO-2026_438800.md) | OFFICE DE DEVELOPPEMENT DE LA COOPERATION | TANGER-ASSILAH, OUJDA-ANGAD, FES, RABAT, SALE, BENI MELLAL, CASABLANCA, MARRAKECH, ERRACHIDIA, AGADIR IDA OU TANANE, GUELMIM, LAAYOUNE, DAKHLA |
+| 01/01/2027 15:30 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438793.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
+| 01/01/2027 15:00 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438776.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE GUELMIM | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
 | 31/12/2026 19:00 | 21/2026 | [Prestations de Sécurité et de Gardiennage des Locaux de L’Agence Urbaine d’El Kelâa des Sraghna-Rhamna et de Son Antenne](2026-12-31_21-2026_438697.md) | AGENCE URBAINE D'EL KELAA DES SRAGHNA | EL KELAA DES SRAGHNA, REHAMNA |
 | 31/12/2026 17:00 | 04/CASM/2027 | [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027.](2026-12-31_04-CASM-2027_438648.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
 | 31/12/2026 17:00 | 04/CASM/2026 | ❌ [Nettoyage du siège de la chambre d’artisanat Souss Massa du 01-01-2027 au 31-03-2027](2026-12-31_04-CASM-2026_438635.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | AGADIR IDA OU TANANE |
@@ -137,6 +137,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 16:00 | 2/1/FNC/2027 | [Prestation de service de jardinage et d’entretien des espaces verts de l’ESEF Ait Melloul (2 Agents) Du 01/01/2027 Au 31](2026-12-25_2-1-FNC-2027_435781.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 16:00 | 1/1/FNC/2027 | [Prestations de nettoyage des locaux de l'ESEF Aït Melloul (5 agents) pour une durée de12 mois (du 1er janvier 2027 au 31](2026-12-25_1-1-FNC-2027_435752.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
 | 25/12/2026 16:00 | 45/ADS-CRRSK/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de la Coordination Régionale de l’Agence de Déve](2026-12-25_45-ADS-CRRSK-2026_435578.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
-| 25/12/2026 16:00 | 44/ADS-CRRSK/2026 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2026-12-25_44-ADS-CRRSK-2026_435568.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION RABAT-SALE-KENITRA | RABAT, KENITRA |
-| 25/12/2026 16:00 | 0037-2026 | [Entretien des espaces verts du site des services provinciaux de Dakhla, au profit de la direction régionale de l’Office ](2026-12-25_0037-2026_435623.md) | OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION DAKHLA OUED EDDAHAB | OUED ED DAHAB |
-| 25/12/2026 15:00 | 97/BG/2026 | [Prestations de nettoyage du siège de la Préfecture d'Arrondissement Hay Hassani -Casablanca- et de la piscine de la rési](2026-12-25_97-BG-2026_435716.md) | GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENT DE HAY HASSANI | CASABLANCA |

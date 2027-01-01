@@ -2,16 +2,15 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (0)
+
+_Aucun avis en cours._
+
+## Clôturés (19)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
 | 01/01/2027 15:00 | 35/2026 | [Achat de chaise roulante pour District Sanitaire Sidi Bernoussi](2027-01-01_35-2026_438379.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
-
-## Clôturés (18)
-
-| Date limite | Réf | Objet | Acheteur | Lieu |
-|---|---|---|---|---|
 | 19/12/2026 12:30 | AA_BC_71_2026ACAD | [Achat de lunettes destinée aux établissements scolaires primaire et collégial relevant de la direction provinciale de JE](2026-12-19_AA_BC_71_2026ACAD_431727.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE JERRADA | JERADA |
 | 16/12/2026 20:50 | 99/2026 | [ACHAT DES ARTICLES AU PROFIT DES VIEILLARDS, ADULTES ET ENFANTS INFIRMES ET INCURABLES RELEVANT DE LA DELEGATION DE LA S](2026-12-16_99-2026_430802.md) | DELEGUE DU MINISTERE DE LA SANTE PREFECTURE MARRAKECH | MARRAKECH |
 | 15/12/2026 20:00 | 24/2026 | [ACHAT D’APPAREILLAGE POUR L’AIDE SOCIALE A L'ENFANCE](2026-12-15_24-2026_429779.md) | DELEGUE PROVINCIAL DE LA SANTE A LA PROVINCE OUED EDDAHAB | OUED ED DAHAB |
