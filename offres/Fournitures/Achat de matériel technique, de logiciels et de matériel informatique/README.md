@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (8)
+## ⏳ En cours (7)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 16:00 | 04/ECIB/2026 | [Achat de matériel d'informatique pour le compte DE L'ECIB](2027-01-01_04-ECIB-2026_438750.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 02/01/2027 10:00 | 56/2026/FLSHO | [Achats de matériels informatiques](2027-01-02_56-2026-FLSHO_438806.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 02/01/2027 15:00 | 36-12/2026 | [Renouvellement des licences Microsoft Office 365](2027-01-02_36-12-2026_438850.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
@@ -15,10 +14,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 05/01/2027 10:00 | 18/2026 | [Acquisition de photocopieurs multifonctions couleur avec accessoires au profit des services (RH, Achats et Approvisionne](2027-01-05_18-2026_438142.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 06/01/2027 12:00 | 62/2026 | [Achat de matériel informatique](2027-01-06_62-2026_438817.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 
-## Clôturés (1670)
+## Clôturés (1671)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 01/01/2027 16:00 | 04/ECIB/2026 | [Achat de matériel d'informatique pour le compte DE L'ECIB](2027-01-01_04-ECIB-2026_438750.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 31/12/2026 21:20 | 63/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_63-2026-BC-AMSSNuR_438730.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 31/12/2026 18:00 | 81/26 | [Achat de matériels informatiques](2026-12-31_81-26_438680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
 | 31/12/2026 17:30 | 45/DR-MARRAKECH/2026 | [Acquisition de machines de confection au profit des centres sociaux relevant de la Direction Régionale de l’Entraide Nat](2026-12-31_45-DR-MARRAKECH-2026_438634.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - MARRAKECH - SAFI | MARRAKECH |
@@ -118,4 +118,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 79/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_79-12-FNC-2026_437893.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:00 | 78/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-30_78-12-FNC-2026_437884.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:00 | 77/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_77-12-FNC-2026_437874.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 16:55 | BC51/DR-FES/2026 | [Achat de matériel informatique au profit de la Direction Régionale de l’Entraide Nationale de la Région Fès Meknès (2ème](2026-12-30_BC51-DR-FES-2026_438049.md) | DIRECTION REGIONALE DE L'ENTRAIDE NATIONALE - FES-MEKNES | FES |

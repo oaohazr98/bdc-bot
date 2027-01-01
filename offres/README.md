@@ -1,13 +1,13 @@
 # Bons de commande par domaine
 
-Mis à jour le 01/01/2027 à 15:50. **146** avis en cours.
+Mis à jour le 01/01/2027 à 16:22. **140** avis en cours.
 
-## 🛒 Fournitures (54 en cours)
+## 🛒 Fournitures (52 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Achat de médicaments](Fournitures/Achat%20de%20m%C3%A9dicaments/README.md) | **9** | 131 |
-| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **8** | 1678 |
+| [Achat de médicaments](Fournitures/Achat%20de%20m%C3%A9dicaments/README.md) | **8** | 131 |
+| [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **7** | 1678 |
 | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **6** | 635 |
 | [Achat de carburants et de lubrifiants](Fournitures/Achat%20de%20carburants%20et%20de%20lubrifiants/README.md) | **4** | 118 |
 | [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **4** | 792 |
@@ -86,12 +86,12 @@ Mis à jour le 01/01/2027 à 15:50. **146** avis en cours.
 | [Produits alimentaires pour usage humain et animal (ONDA)](Fournitures/Produits%20alimentaires%20pour%20usage%20humain%20et%20animal%20%28ONDA%29/README.md) | **0** | 2 |
 | [Signalétique et signalisation (ONDA)](Fournitures/Signal%C3%A9tique%20et%20signalisation%20%28ONDA%29/README.md) | **0** | 4 |
 
-## 🧰 Services (70 en cours)
+## 🧰 Services (67 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
 | [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **26** | 247 |
-| [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **14** | 608 |
+| [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **12** | 608 |
 | [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **9** | 423 |
 | [Prestations topographiques et océanographiques](Services/Prestations%20topographiques%20et%20oc%C3%A9anographiques/README.md) | **4** | 98 |
 | [Location de moyens de transport des personnes (voitures et autocars)](Services/Location%20de%20moyens%20de%20transport%20des%20personnes%20%28voitures%20et%20autocars%29/README.md) | **3** | 45 |
@@ -100,7 +100,6 @@ Mis à jour le 01/01/2027 à 15:50. **146** avis en cours.
 | [Organisation de manifestations culturelles, scientifiques et sportives](Services/Organisation%20de%20manifestations%20culturelles%2C%20scientifiques%20et%20sportives/README.md) | **2** | 81 |
 | [Prestations d’assistance et de conseil technique, juridique et comptable](Services/Prestations%20d%E2%80%99assistance%20et%20de%20conseil%20technique%2C%20juridique%20et%20comptable/README.md) | **2** | 88 |
 | [Entretien et maintenance de logiciels et de progiciels](Services/Entretien%20et%20maintenance%20de%20logiciels%20et%20de%20progiciels/README.md) | **1** | 28 |
-| [Entretien et maintenance des équipements informatique](Services/Entretien%20et%20maintenance%20des%20%C3%A9quipements%20informatique/README.md) | **1** | 117 |
 | [Prestations de contrôle et d’analyse des échantillons prélevés sur les produits, matériel](Services/Prestations%20de%20contr%C3%B4le%20et%20d%E2%80%99analyse%20des%20%C3%A9chantillons%20pr%C3%A9lev%C3%A9s%20sur%20les%20produits%2C%20mat%C3%A9riel/README.md) | **1** | 26 |
 | [Prestations de publicité, de sensibilisation et supports multimédia](Services/Prestations%20de%20publicit%C3%A9%2C%20de%20sensibilisation%20et%20supports%20multim%C3%A9dia/README.md) | **1** | 17 |
 | [Prestations médicales, hospitalières, radiologiques, d’analyse médicale et de brancardage](Services/Prestations%20m%C3%A9dicales%2C%20hospitali%C3%A8res%2C%20radiologiques%2C%20d%E2%80%99analyse%20m%C3%A9dicale%20et%20de%20brancardage/README.md) | **1** | 13 |
@@ -109,6 +108,7 @@ Mis à jour le 01/01/2027 à 15:50. **146** avis en cours.
 | [Collecte des produits biologiques et sanguins](Services/Collecte%20des%20produits%20biologiques%20et%20sanguins/README.md) | **0** | 2 |
 | [Contrôle réglementaire et veille légale et réglementaire (ONDA)](Services/Contr%C3%B4le%20r%C3%A9glementaire%20et%20veille%20l%C3%A9gale%20et%20r%C3%A9glementaire%20%28ONDA%29/README.md) | **0** | 1 |
 | [Direction, animation et participation des artistes, intellectuels, conférenciers et techni](Services/Direction%2C%20animation%20et%20participation%20des%20artistes%2C%20intellectuels%2C%20conf%C3%A9renciers%20et%20techni/README.md) | **0** | 4 |
+| [Entretien et maintenance des équipements informatique](Services/Entretien%20et%20maintenance%20des%20%C3%A9quipements%20informatique/README.md) | **0** | 117 |
 | [Entretien et réparation de matériel et de mobilier (ONDA)](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20et%20de%20mobilier%20%28ONDA%29/README.md) | **0** | 3 |
 | [Entretien et réparation de matériel technique, de mobilier et des installations techniques](Services/Entretien%20et%20r%C3%A9paration%20de%20mat%C3%A9riel%20technique%2C%20de%20mobilier%20et%20des%20installations%20techniques/README.md) | **0** | 334 |
 | [Entretien et réparation des groupes électrogène et onduleurs (ONDA)](Services/Entretien%20et%20r%C3%A9paration%20des%20groupes%20%C3%A9lectrog%C3%A8ne%20et%20onduleurs%20%28ONDA%29/README.md) | **0** | 1 |
@@ -144,11 +144,11 @@ Mis à jour le 01/01/2027 à 15:50. **146** avis en cours.
 | [Traduction simultanée et traduction des documents et des œuvres littéraires, scientifiques](Services/Traduction%20simultan%C3%A9e%20et%20traduction%20des%20documents%20et%20des%20%C5%93uvres%20litt%C3%A9raires%2C%20scientifiques/README.md) | **0** | 2 |
 | [Transport, acconage, magasinage et transit](Services/Transport%2C%20acconage%2C%20magasinage%20et%20transit/README.md) | **0** | 63 |
 
-## 🏗️ Travaux (22 en cours)
+## 🏗️ Travaux (21 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **14** | 932 |
+| [Travaux d’aménagement, d’entretien et de réparation des bâtiments administratifs](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%2C%20d%E2%80%99entretien%20et%20de%20r%C3%A9paration%20des%20b%C3%A2timents%20administratifs/README.md) | **13** | 932 |
 | [Travaux d’installation de matériels divers](Travaux/Travaux%20d%E2%80%99installation%20de%20mat%C3%A9riels%20divers/README.md) | **4** | 242 |
 | [Travaux de raccordement au réseau d’assainissement et de curage](Travaux/Travaux%20de%20raccordement%20au%20r%C3%A9seau%20d%E2%80%99assainissement%20et%20de%20curage/README.md) | **1** | 22 |
 | [Travaux d’aménagement des espaces verts avec ou sans fourniture de graines et plantes](Travaux/Travaux%20d%E2%80%99am%C3%A9nagement%20des%20espaces%20verts%20avec%20ou%20sans%20fourniture%20de%20graines%20et%20plantes/README.md) | **1** | 90 |

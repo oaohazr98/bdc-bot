@@ -2,12 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (14)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 01/01/2027 16:00 | BC-PH-2026 | [Prestations d’hébergements au profit des responsables du Ministère Délégué Chargé de l'Artisanat et de l’économie Solida](2027-01-01_BC-PH-2026_438765.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | RABAT |
-| 01/01/2027 16:00 | 05/ECIB/2026 | [Prestation de réception, de restauration liés aux actions ou assemblée et activités Du conseil de l’Etablissement de Coo](2027-01-01_05-ECIB-2026_438791.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 01/01/2027 18:00 | 28/2026/ABHDON | [Restauration Des Participants Aux Réunions Du Conseil D’administration Au Profit De L’agence Du Bassin Hydraulique De Dr](2027-01-01_28-2026-ABHDON_438808.md) | Agence du Bassain Hydraulique de DRAA OUED NOUN | TAN-TAN |
 | 02/01/2027 10:00 | 02/2027 | [LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE ](2027-01-02_02-2027_438811.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
 | 02/01/2027 12:00 | 03/2027 | [LA RESTAURATION COLLECTIVE AU PROFIT DES ETUDIANTS DES CLASSES PREPARATOIRES AUX GRANDES ECOLES AU LYCEE LISSANE EDDINE ](2027-01-02_03-2027_438825.md) | Lycée Qualifiant Lissane Eddine Bnou Elkhatib Laayoune Centre CPGE | LAAYOUNE |
@@ -21,10 +19,12 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 12:30 | 02/2027 | [Frais d'hébergement des invites aux activités scientifiques de la faculté Sciences Juridiques et Politiques de Fès (hébe](2027-01-04_02-2027_438866.md) | FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES-FES | FES |
 | 05/01/2027 10:00 | 49/2026/OFPPT/DRBK | [Prestation de pause-café au profit des participants à la formation continue organisée au sein de la CMC Béni Mellal pour](2027-01-05_49-2026-OFPPT-DRBK_438869.md) | OFPPT/ DIRECTION REGIONALE BENI MELLAL - KHENIFRA | BENI MELLAL |
 
-## Clôturés (594)
+## Clôturés (596)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 01/01/2027 16:00 | BC-PH-2026 | [Prestations d’hébergements au profit des responsables du Ministère Délégué Chargé de l'Artisanat et de l’économie Solida](2027-01-01_BC-PH-2026_438765.md) | DIRECTEUR REGIONAL DE L'ARTISANAT REGION RABAT-ZEMOUR-ZAIER | RABAT |
+| 01/01/2027 16:00 | 05/ECIB/2026 | [Prestation de réception, de restauration liés aux actions ou assemblée et activités Du conseil de l’Etablissement de Coo](2027-01-01_05-ECIB-2026_438791.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 31/12/2026 20:15 | 06/12/FNC/FEGA/2026 | [RESTAURATION ET PAUSE CAFE POUR COLLOQUE, FACULTE D’ECONOMIE ET DE GESTION AGADIR.](2026-12-31_06-12-FNC-FEGA-2026_438701.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 20:00 | 05/12/FNC/FEGA/2026 | [RESTAURATION POUR COLLOQUE, FACULTE D’ECONOMIE ET DE GESTION AGADIR.](2026-12-31_05-12-FNC-FEGA-2026_438695.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 31/12/2026 19:45 | 04/12/FNC-FEGA/2026 | [PAUSE-CAFE AMELIOREE AU PROFIT DE LA FACULE D ECONOMIE ET DE GESTION AGADIR.](2026-12-31_04-12-FNC-FEGA-2026_438693.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
@@ -123,5 +123,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 25/12/2026 22:00 | DSS/2/2026 | [Frais de réception et de restauration d'un séminaire au profit du personnel du District Sanitaire Sale du 04/01/2026 au ](2026-12-25_DSS-2-2026_433229.md) | DISTRICT SANITAIRE SALE | SALE |
 | 25/12/2026 17:30 | 31/2026 | [FRAIS DE RESTAURATION ET DE RECEPTION AU PROFIL DE LA COMMUNE](2026-12-25_31-2026_435878.md) | Commune OULAD IMLOUL | REHAMNA |
 | 25/12/2026 16:30 | 18/2026/DRCA-RSK | [Prestation de restauration des participants aux journées de formation organisées dans le cadre de l’assistance technique](2026-12-25_18-2026-DRCA-RSK_435872.md) | Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra | KHEMISSET, SIDI KACEM |
-| 25/12/2026 16:30 | 136/2026/ENSAO | [Achat de matériel et mobilier de bureau](2026-12-25_136-2026-ENSAO_435869.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
-| 25/12/2026 16:30 | 135/2026/ENSAO | [JOURNÉE SCIENTIFIQUE DU SPORT & REMISE DES TROPHÉES Maroc 2030 : l’ingénierie entre en jeu](2026-12-25_135-2026-ENSAO_435861.md) | ECOLE NATIONALE DES SCIENCES APPLIQUEES - OUJDA | OUJDA-ANGAD |
