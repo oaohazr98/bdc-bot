@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (28)
+## ⏳ En cours (29)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 05/01/2027 10:00 | 55/12/PUCD/2026 | [Prestation de jardinage au profit de la Présidence de l’Université Chouaib Doukkali du 01/01/2027 au 31/12/2027.](2027-01-05_55-12-PUCD-2026_438881.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 05/01/2027 12:00 | 01/IS/2027 | [PRESTATION DE NETTOYAGE DES LOCAUX DE L’INSTITUT SCIENTIFIQUE DE RABAT, PAR DEUX AGENT DE NETTOYAGE](2027-01-05_01-IS-2027_438899.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 05/01/2027 12:00 | 01/IS/BF/2027 | [PRESTATION DE NETTOYAGE DES LOCAUX DE L’INSTITUT SCIENTIFIQUE DE RABAT, PAR DEUX AGENT DE NETTOYAGE](2027-01-05_01-IS-BF-2027_438898.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |
+| 05/01/2027 12:00 | 01/GARD/2026 | [Prestation de Sécurité et gardiennage des établissements scolaires et administratifs relevant de la direction provincial](2027-01-05_01-GARD-2026_438884.md) | DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE | MAROC, LAAYOUNE |
 | 06/01/2027 10:00 | 195/FONC/2026/UIT | [Travaux d’entretien des espaces verts intérieurs et extérieurs des Etablissements relevant de l’Université Ibn Tofail de](2027-01-06_195-FONC-2026-UIT_438856.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
 | 06/01/2027 10:00 | 100/FNC/2026 | [Prestations d’hygiène et de nettoyage des locaux administratifs au profit de l’Ecole Supérieure de Technologie de Kenitr](2027-01-06_100-FNC-2026_438846.md) | ECOLE SUPERIEURE DE TECHNOLOGIE - KENITRA | KENITRA |
 | 06/01/2027 10:00 | 194/FONC/2026/UIT | [Prestations d’hygiène et de nettoyage des locaux administratifs des établissements relevant de l’Université Ibn Tofail d](2027-01-06_194-FONC-2026-UIT_438843.md) | PRESIDENCE DE L'UNIVERSITE IBN TOFAIL KENITRA | KENITRA |
