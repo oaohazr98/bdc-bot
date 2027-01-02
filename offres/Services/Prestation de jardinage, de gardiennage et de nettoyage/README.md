@@ -2,7 +2,7 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (23)
+## ⏳ En cours (24)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 16:00 | 04-2027 | [Prestation d’Entretien et de nettoyage de la Délégation Provinciale du Tourisme à Al Hoceima, du 25 janvier au 24 décemb](2027-01-04_04-2027_438879.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | AL HOCEIMA |
 | 04/01/2027 16:00 | 03-2027 | [Prestation d’Entretien et de nettoyage des locaux de la Délégation Régionale du Tourisme à Fès, du 25 janvier au 24 déce](2027-01-04_03-2027_438878.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | FES |
 | 04/01/2027 16:00 | 02-2027 | [Prestation de surveillance et gardiennage de la Délégation Provinciale du Tourisme à AL Hoceima, du 25 janvier au 24 déc](2027-01-04_02-2027_438877.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | AL HOCEIMA |
+| 05/01/2027 09:00 | 03/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-05_03-CRMEFLSH-NETTOYAGE-2027_438904.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 05/01/2027 10:00 | 55/12/PUCD/2026 | [Prestation de jardinage au profit de la Présidence de l’Université Chouaib Doukkali du 01/01/2027 au 31/12/2027.](2027-01-05_55-12-PUCD-2026_438881.md) | PRESIDENT DE L'UNIVERSITE CHOUAIB DOUKKALI | EL JADIDA |
 | 05/01/2027 12:00 | 01/IS/2027 | [PRESTATION DE NETTOYAGE DES LOCAUX DE L’INSTITUT SCIENTIFIQUE DE RABAT, PAR DEUX AGENT DE NETTOYAGE](2027-01-05_01-IS-2027_438899.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |
 | 05/01/2027 12:00 | 01/IS/BF/2027 | [PRESTATION DE NETTOYAGE DES LOCAUX DE L’INSTITUT SCIENTIFIQUE DE RABAT, PAR DEUX AGENT DE NETTOYAGE](2027-01-05_01-IS-BF-2027_438898.md) | INSTITUT SCIENTIFIQUE - UNIVERSITE MOHAMMED V DE RABAT | RABAT |

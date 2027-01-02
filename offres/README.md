@@ -1,8 +1,8 @@
 # Bons de commande par domaine
 
-Mis à jour le 02/01/2027 à 12:23. **131** avis en cours.
+Mis à jour le 02/01/2027 à 14:29. **133** avis en cours.
 
-## 🛒 Fournitures (50 en cours)
+## 🛒 Fournitures (51 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
@@ -10,8 +10,8 @@ Mis à jour le 02/01/2027 à 12:23. **131** avis en cours.
 | [Achat de matériel technique, de logiciels et de matériel informatique](Fournitures/Achat%20de%20mat%C3%A9riel%20technique%2C%20de%20logiciels%20et%20de%20mat%C3%A9riel%20informatique/README.md) | **6** | 1678 |
 | [Achat d’articles de droguerie, de quincaillerie, d’électricité, de menuiserie et de plombe](Fournitures/Achat%20d%E2%80%99articles%20de%20droguerie%2C%20de%20quincaillerie%2C%20d%E2%80%99%C3%A9lectricit%C3%A9%2C%20de%20menuiserie%20et%20de%20plombe/README.md) | **6** | 635 |
 | [Achat de carburants et de lubrifiants](Fournitures/Achat%20de%20carburants%20et%20de%20lubrifiants/README.md) | **4** | 118 |
+| [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **4** | 793 |
 | [Achat de produits pharmaceutiques non-médicamenteux, de gaz médicaux et de réactifs de lab](Fournitures/Achat%20de%20produits%20pharmaceutiques%20non-m%C3%A9dicamenteux%2C%20de%20gaz%20m%C3%A9dicaux%20et%20de%20r%C3%A9actifs%20de%20lab/README.md) | **4** | 116 |
-| [Achat de fournitures de bureau et de documentation](Fournitures/Achat%20de%20fournitures%20de%20bureau%20et%20de%20documentation/README.md) | **3** | 792 |
 | [Achat de produits chimiques et de laboratoire, pesticides et insecticides](Fournitures/Achat%20de%20produits%20chimiques%20et%20de%20laboratoire%2C%20pesticides%20et%20insecticides/README.md) | **3** | 159 |
 | [Achat de produits alimentaires pour usage animal](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20animal/README.md) | **2** | 17 |
 | [Achat de produits alimentaires pour usage humain](Fournitures/Achat%20de%20produits%20alimentaires%20pour%20usage%20humain/README.md) | **2** | 144 |
@@ -86,11 +86,11 @@ Mis à jour le 02/01/2027 à 12:23. **131** avis en cours.
 | [Produits alimentaires pour usage humain et animal (ONDA)](Fournitures/Produits%20alimentaires%20pour%20usage%20humain%20et%20animal%20%28ONDA%29/README.md) | **0** | 2 |
 | [Signalétique et signalisation (ONDA)](Fournitures/Signal%C3%A9tique%20et%20signalisation%20%28ONDA%29/README.md) | **0** | 4 |
 
-## 🧰 Services (60 en cours)
+## 🧰 Services (61 en cours)
 
 | Domaine | En cours | Total |
 |---|---|---|
-| [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **23** | 251 |
+| [Prestation de jardinage, de gardiennage et de nettoyage](Services/Prestation%20de%20jardinage%2C%20de%20gardiennage%20et%20de%20nettoyage/README.md) | **24** | 252 |
 | [Prestations d’hôtellerie, d’hébergement, de réception et de restauration](Services/Prestations%20d%E2%80%99h%C3%B4tellerie%2C%20d%E2%80%99h%C3%A9bergement%2C%20de%20r%C3%A9ception%20et%20de%20restauration/README.md) | **10** | 609 |
 | [Études, conseil et formation](Services/%C3%89tudes%2C%20conseil%20et%20formation/README.md) | **9** | 423 |
 | [Location de moyens de transport des personnes (voitures et autocars)](Services/Location%20de%20moyens%20de%20transport%20des%20personnes%20%28voitures%20et%20autocars%29/README.md) | **3** | 45 |
