@@ -2,11 +2,10 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (13)
+## ⏳ En cours (12)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 02/01/2027 09:00 | 06/2026 | [Travaux de maintenance du siege de la commune ouled ftata](2027-01-02_06-2026_438762.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 02/01/2027 15:30 | 137/2026 | [Travaux d’entretien du bâtiment administratif « Maison de la Diète Méditerranéenne » – Tranche II.](2027-01-02_137-2026_438818.md) | Commune urbaine de CHEFCHAOUEN | CHEFCHAOUEN |
 | 02/01/2027 16:30 | 106/2026/SIM | [LA DETECTION ET LA REPARATION DES FUITES D'EAU ET LE REMPLACEMENT DU PPR ET PVC ENDOMMAGE ET LA REFECTION DU FAUX PLAFON](2027-01-02_106-2026-SIM_438374.md) | PREFET DE LA POLICE RABAT-SALE | SKHIRATE-TEMARA |
 | 04/01/2027 08:00 | 94/2026 | [TRAVAUX DE DEMOLITION DE 3 LOGEMENTS PREFABRIQUES AU CENTRE DE SANTE RURAL NIVEAU 1 TARMIGTE COMMUNE TARMIGTE A LA PROVI](2027-01-04_94-2026_438756.md) | DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE OUARZAZATE | OUARZAZATE |
@@ -20,10 +19,11 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 11/01/2027 12:00 | 138/2026 | [la synchronisation de l'ordre des phases au niveau de l'installation électrique du CC Mechraa Belksiri.](2027-01-11_138-2026_438217.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 | 14/01/2027 12:00 | 140/2026 | [Branchement MT du PT du site SDK_901 du réseau National TETRA et Fibre Optique de la DGSN à Jbel Tissera à Sidi Kacem.](2027-01-14_140-2026_438807.md) | CHEF DE LA SURETE PROVINCIAL DE KENITRA | SIDI KACEM |
 
-## Clôturés (919)
+## Clôturés (920)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 02/01/2027 09:00 | 06/2026 | [Travaux de maintenance du siege de la commune ouled ftata](2027-01-02_06-2026_438762.md) | Commune rurale de OULAD FTATA | KHOURIBGA |
 | 01/01/2027 16:20 | BC33/2026 | [FOURNITURE ET POSE DES PLAQUES SIGNALETIQUE EN PLEXIGLAS AU PROFIT DU DISTRICT SANITAIRE EL JADIDA.](2027-01-01_BC33-2026_438803.md) | DISTRICT SANITAIRE EL JADIDA | EL JADIDA |
 | 01/01/2027 12:00 | 19/2026 | [: Aménagement de la décharge publique](2027-01-01_19-2026_438346.md) | Commune rurale de B.AHMED CHERQUIA | CHEFCHAOUEN |
 | 01/01/2027 11:30 | 32/2026 | [Travaux d’entretien et réparation des matériels d’incendies installés à l’hôpital de proximité Sidi Moumen relevant du D](2027-01-01_32-2026_438244.md) | DISTRICT SANITAIRE SIDI BERNOUSSI | MAROC, CASABLANCA |
@@ -123,4 +123,3 @@ Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 | 29/12/2026 14:00 | 125/FSSM/2026 | [Travaux d’aménagement d’entretien et de réparation d’une salle relevant du Département de Physique, au profit de la Facu](2026-12-29_125-FSSM-2026_437476.md) | FACULTE DES SCIENCES SEMLALIA | MARRAKECH |
 | 29/12/2026 13:00 | 131/2026/CHM6M | [Travaux de rénovation de la canalisation extérieur d’alimentation en eau potable, à l’arrière du bâtiment de la maternit](2026-12-29_131-2026-CHM6M_436690.md) | CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - MARRAKECH | MARRAKECH |
 | 29/12/2026 13:00 | 13/FONC/DRCATTH/2026 | [ENTRETIEN ET REPARATION DE BATIMENTS ADMINISTRATIFS, DES EQUIPEMENTS ET DES INSTALLATIONS RELEVANT DE LA DRCA TTH (LARAC](2026-12-29_13-FONC-DRCATTH-2026_436937.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |
-| 29/12/2026 13:00 | 24/INV/DRCATTH/2026 | [TRAVAUX D’AMENAGEMENT, D’INSTALLATION (FOURNITURE , POSE et MISE EN SERVICE) DE CLISMATISEURS AU NIVEAU DE BATIMENTS ADM](2026-12-29_24-INV-DRCATTH-2026_436986.md) | Office National du Conseil Agricole Direction Régionale Tanger Tetouan Al hoceima | LARACHE |

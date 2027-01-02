@@ -2,17 +2,10 @@
 
 Catégorie : **Services** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (29)
+## ⏳ En cours (23)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
-| 02/01/2027 10:00 | 49/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2027-01-02_49-2026_438805.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
-| 02/01/2027 10:30 | 02/CRD/2027 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2027-01-02_02-CRD-2027_438770.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
-| 02/01/2027 10:30 | 01/CRD/2027 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2027-01-02_01-CRD-2027_438768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
-| 02/01/2027 12:00 | 35/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2027-01-02_35-2026_438829.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
 | 02/01/2027 15:50 | 23/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DE L’ ANNEXE DE LA DELEGATION PROVINCIALE DU TOURISME DE OUARZAZATE A ZAGORA, PAR](2027-01-02_23-2026_438802.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | ZAGORA |
 | 02/01/2027 16:10 | 24/2026 | [SURVEILLANCE DES LOCAUX ADMINISTRATIFS DES DELEGATIONS PROVINCIALES DU TOURISME DE OUARZAZATE ET TATA PAR 02 AGENTS DE S](2027-01-02_24-2026_438876.md) | DELEGUE PROVINCIAL DU TOURISME OUARZAZATE | OUARZAZATE, TATA |
 | 02/01/2027 18:15 | 09-12-2026-FNC | [Prestations de jardinage et d'entretien des espaces verts de la FEG AIT MELLOUL du 05/01/2027 au 04/04/2027](2027-01-02_09-12-2026-FNC_438815.md) | FACULTE D'ECONOMIE ET DE GESTION - AIT MELLOUL | INEZGANE-AIT MELLOUL |
@@ -21,6 +14,7 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 04/01/2027 12:00 | 28/ADS-CRF/2026 | [Réalisation de la prestation de gardiennage et de sécurité des locaux de la coordination de l ADS à la région de Fês er ](2027-01-04_28-ADS-CRF-2026_438828.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION FES - MEKNES | FES, MEKNES |
 | 04/01/2027 12:00 | 01/01/FNC/2027 | [Frais de nettoyage, d'entretien et de propreté des locaux de la Faculté Chariaa d'Ait Melloul Du 04/01/2027 Au 30/06/202](2027-01-04_01-01-FNC-2027_438875.md) | FACULTE DE CHARIAA DE AGADIR | INEZGANE-AIT MELLOUL |
 | 04/01/2027 12:00 | 125/2026 | [Prestation de service de surveillance et gardiennage](2027-01-04_125-2026_438873.md) | POLYCLINIQUE CNSS – EL JADIDA | EL JADIDA |
+| 04/01/2027 15:10 | 01/FNC-FEGA/2027 | [Prestation de jardinage, entretien des espaces verts de 12 mois (du 05/01/2027 au 31/12/2027) au profit de la Faculté d’](2027-01-04_01-FNC-FEGA-2027_438901.md) | FACULTE D'ECONOMIE ET DE GESTION - AGADIR | AGADIR IDA OU TANANE |
 | 04/01/2027 16:00 | 01-2027 | [Prestation de surveillance et gardiennage de la Délégation Régionale du Tourisme à Fès, du 25 janvier au 24 décembre 202](2027-01-04_01-2027_438874.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | FES |
 | 04/01/2027 16:00 | 04-2027 | [Prestation d’Entretien et de nettoyage de la Délégation Provinciale du Tourisme à Al Hoceima, du 25 janvier au 24 décemb](2027-01-04_04-2027_438879.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | AL HOCEIMA |
 | 04/01/2027 16:00 | 03-2027 | [Prestation d’Entretien et de nettoyage des locaux de la Délégation Régionale du Tourisme à Fès, du 25 janvier au 24 déce](2027-01-04_03-2027_438878.md) | DELEGUE REGIONAL DE TOURISME FES AL JADID | FES |
@@ -36,10 +30,17 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 06/01/2027 10:00 | 151/FONC/2026 | [Prestation d'hygiène et de nettoyage des locaux administratifs de la Faculté d'Économie et de Gestion de Kénitra](2027-01-06_151-FONC-2026_438867.md) | FACULTE D'ECONOMIE ET DE GESTION KENITRA | KENITRA |
 | 06/01/2027 10:00 | 204/FSK/2026 | [Prestations d’hygiène et de nettoyage des locaux administratifs de la Faculté des Sciences de Kénitra](2027-01-06_204-FSK-2026_438851.md) | FACULTE DES SCIENCES KENITRA | KENITRA |
 
-## Clôturés (221)
+## Clôturés (228)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 02/01/2027 12:00 | 35/2026 | [Prestation de nettoyage et désinfection des locaux des formations sanitaires relevant du district sanitaire de Mohammedi](2027-01-02_35-2026_438829.md) | CENTRE HOSPITALIER PREFECTORAL DE MOHAMMADIA | MOHAMMADIA |
+| 02/01/2027 10:30 | 02/CRD/2027 | [Réalisation des prestations de nettoyage dans les locaux de la Coordination Régionale de l’Agence de Développement Socia](2027-01-02_02-CRD-2027_438770.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
+| 02/01/2027 10:30 | 01/CRD/2027 | [Réalisation des prestations de gardiennage et de sécurité des locaux de la Coordination Régionale de l’Agence de Dévelop](2027-01-02_01-CRD-2027_438768.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION DAKHLA - OUED EDDAHAB | DAKHLA |
+| 02/01/2027 10:00 | 49/2026 | [Entretien des espaces verts des formations sanitaires (09 établissements de soins de santé primaire et siège du district](2027-01-02_49-2026_438805.md) | DISTRICT SANITAIRE AIN CHOCK | CASABLANCA |
+| 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027. | [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438755.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 02/01/2027 09:00 | 02/CRMEFLSH-GARD/2027 | ❌ [Prestations de gardiennage, de surveillance et de sécurité des locaux du Centre Régional des Métiers de l'Éducation et d](2027-01-02_02-CRMEFLSH-GARD-2027_438735.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
+| 02/01/2027 09:00 | 01/CRMEFLSH-NETTOYAGE/2027 | [Entretien et nettoyage des locaux relevant du Centre Régional des Métiers de l’Éducation et de la Formation de la Région](2027-01-02_01-CRMEFLSH-NETTOYAGE-2027_438733.md) | CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DE LA REGION LAAYOUNE SAKIA EL HAMRA | LAAYOUNE |
 | 01/01/2027 15:45 | 101/ODCO/2026 | [Prestation de nettoyage des locaux de l’Office du Développement de la Cooperation.](2027-01-01_101-ODCO-2026_438800.md) | OFFICE DE DEVELOPPEMENT DE LA COOPERATION | TANGER-ASSILAH, OUJDA-ANGAD, FES, RABAT, SALE, BENI MELLAL, CASABLANCA, MARRAKECH, ERRACHIDIA, AGADIR IDA OU TANANE, GUELMIM, LAAYOUNE, DAKHLA |
 | 01/01/2027 15:30 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438793.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE OUED EDDAHAB | OUED ED DAHAB, AOUSSERD, DAKHLA |
 | 01/01/2027 15:00 | 01/2027 | [Prestation de gardiennage et de surveillance des bâtiments administratifs des services déconcentrés du Haut-commissariat](2027-01-01_01-2027_438776.md) | DELEGUE PROVINCIAL AU HAUT COMMISSARIAT AUX ANCIENS RESISTANTS ET MEMBRES ARMEE DE LIBERATION DE GUELMIM | GUELMIM, ASSA-ZAG, TAN-TAN, SIDI IFNI |
@@ -133,10 +134,3 @@ Catégorie : **Services** · [← Tous les domaines](../../README.md)
 | 26/12/2026 13:00 | 34/FNC/2026 | [Frais de nettoyage et d'entretien de propreté des locaux de l’Ecole Nationale de Commerce et de Gestion - DAKHLA Du 02/0](2026-12-26_34-FNC-2026_435521.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 13:00 | 01-01-FNC-2027 | [a prestation de gardiennage et de surveillance des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 0](2026-12-26_01-01-FNC-2027_435509.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
 | 26/12/2026 13:00 | 02-01-FNC-2027 | [Nettoyage et entretien de propreté des locaux de l’Ecole Nationale des Technologies Avancées de Dakhla. Du 02/01/2027 Au](2026-12-26_02-01-FNC-2027_435504.md) | ECOLE NATIONALE DES TECHNOLOGIES AVANCEES - DAKHLA | OUED ED DAHAB |
-| 26/12/2026 12:00 | 35/2026/BKH | [Entretien courant des espaces verts, des jardins et des forêts au profit de la Commune Beni Kloug.](2026-12-26_35-2026-BKH_436104.md) | Commune rurale de BNI KHLOUG | SETTAT |
-| 26/12/2026 10:00 | 06/2026 | [PRESTATIONS DE NETTOYAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES SP](2026-12-26_06-2026_435290.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
-| 26/12/2026 10:00 | 05/2026 | [PRESTATIONS DE GARDIENNAGE POUR TROIS PISCINES RELEVANT DU SEGMA « SERVICE DE CONTRÔLE DES ÉTABLISSEMENTS ET DES SALLES ](2026-12-26_05-2026_435287.md) | SERVICE DU CONTROLE DES ETABLISSEMENTS ET DES SALLES SPORTIVES | MDIQ-FNIDEQ, LARACHE |
-| 25/12/2026 16:00 | 85/2026 | [Gardiennage et sécurité et nettoyage relative à l’organisation de la foire provinciale d’artisanat à Taroudant Du 23 au ](2026-12-25_85-2026_434640.md) | CHAMBRE DE L'ARTISANAT DE LA REGION SOUSS-MASSA | TAROUDANNT |
-| 25/12/2026 16:00 | 2/1/FNC/2027 | [Prestation de service de jardinage et d’entretien des espaces verts de l’ESEF Ait Melloul (2 Agents) Du 01/01/2027 Au 31](2026-12-25_2-1-FNC-2027_435781.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 16:00 | 1/1/FNC/2027 | [Prestations de nettoyage des locaux de l'ESEF Aït Melloul (5 agents) pour une durée de12 mois (du 1er janvier 2027 au 31](2026-12-25_1-1-FNC-2027_435752.md) | ECOLE SUPERIEURE D'EDUCATION ET DE FORMATION D'AGADIR | INEZGANE-AIT MELLOUL |
-| 25/12/2026 16:00 | 45/ADS-CRRSK/2026 | [Réalisation des prestations de nettoyage et d’entretien dans les locaux de la Coordination Régionale de l’Agence de Déve](2026-12-25_45-ADS-CRRSK-2026_435578.md) | COORDINATION REGIONALE DE L'AGENCE DE DEVELOPPEMENT SOCIAL DE LA REGION RABAT-SALE-KENITRA | RABAT, KENITRA |

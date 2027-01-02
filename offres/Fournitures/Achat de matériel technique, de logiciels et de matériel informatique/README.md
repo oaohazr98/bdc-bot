@@ -2,11 +2,10 @@
 
 Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (7)
+## ⏳ En cours (6)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
-| 02/01/2027 10:00 | 56/2026/FLSHO | [Achats de matériels informatiques](2027-01-02_56-2026-FLSHO_438806.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 02/01/2027 15:00 | 36-12/2026 | [Renouvellement des licences Microsoft Office 365](2027-01-02_36-12-2026_438850.md) | ECOLE NATIONALE DE COMMERCE ET DE GESTION DE TANGER | TANGER-ASSILAH |
 | 04/01/2027 10:30 | 26/2026 | [Abonnements aux outils d'intelligence artificielle générative et de formation à distance.](2027-01-04_26-2026_436974.md) | INSTITUT SUPERIEUR DE LA MAGISTRATURE | SALE |
 | 04/01/2027 12:00 | SEA/36/2026 | [Fourniture de matériels et de câbles pour le réseau téléphonique de la prison locale de souk elarbaa du gharb](2027-01-04_SEA-36-2026_438833.md) | DIRECTEUR DE LA PRISON LOCALE SOUK-LARBAA | KENITRA |
@@ -14,10 +13,11 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 05/01/2027 10:00 | 18/2026 | [Acquisition de photocopieurs multifonctions couleur avec accessoires au profit des services (RH, Achats et Approvisionne](2027-01-05_18-2026_438142.md) | DISTRICT SANITAIRE SIDI BENNOUR | SIDI BENNOUR |
 | 06/01/2027 12:00 | 62/2026 | [Achat de matériel informatique](2027-01-06_62-2026_438817.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES - RABAT | RABAT |
 
-## Clôturés (1671)
+## Clôturés (1672)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 02/01/2027 10:00 | 56/2026/FLSHO | [Achats de matériels informatiques](2027-01-02_56-2026-FLSHO_438806.md) | FACULTÉ DES LETTRES ET DES SCIENCES HUMAINES OUJDA | OUJDA-ANGAD |
 | 01/01/2027 16:00 | 04/ECIB/2026 | [Achat de matériel d'informatique pour le compte DE L'ECIB](2027-01-01_04-ECIB-2026_438750.md) | ETABLISSEMENT DE COOPERATION INTERCOMMUNALE AL BOUGHAZ | TANGER-ASSILAH |
 | 31/12/2026 21:20 | 63/2026/BC/AMSSNuR | [Extension de la couverture Wi-Fi et support constructeur et maintenance des équipements réseau de l'AMSSNuR](2026-12-31_63-2026-BC-AMSSNuR_438730.md) | AGENCE MAROCAINE DE SURETE ET DE SECURITE NUCLEAIRES ET RADIOLOGIQUES | RABAT |
 | 31/12/2026 18:00 | 81/26 | [Achat de matériels informatiques](2026-12-31_81-26_438680.md) | ECOLE SUPERIEURE DE TECHNOLOGIE OUJDA | OUJDA-ANGAD |
@@ -117,4 +117,3 @@ Catégorie : **Fournitures** · [← Tous les domaines](../../README.md)
 | 30/12/2026 17:00 | 28/12/HB/2026 | [Achat de Matériel scientifique](2026-12-30_28-12-HB-2026_437908.md) | ECOLE NATIONALE DES SCIENCES APPLIQUES D'EL JADIDA | MAROC, EL JADIDA |
 | 30/12/2026 17:00 | 79/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_79-12-FNC-2026_437893.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
 | 30/12/2026 17:00 | 78/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR](2026-12-30_78-12-FNC-2026_437884.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |
-| 30/12/2026 17:00 | 77/12/FNC/2026 | [Achat de matériel informatique pour le compte de la faculté des lettres et des sciences humaines d’AGADIR.](2026-12-30_77-12-FNC-2026_437874.md) | FACULTE DES LETTRES ET DES SCIENCES HUMAINES- AGADIR | AGADIR IDA OU TANANE |

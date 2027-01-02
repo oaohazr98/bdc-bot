@@ -2,10 +2,11 @@
 
 Catégorie : **Travaux** · [← Tous les domaines](../../README.md)
 
-## ⏳ En cours (1)
+## ⏳ En cours (2)
 
 | Date limite | Réf | Objet | Acheteur | Lieu |
 |---|---|---|---|---|
+| 04/01/2027 12:00 | 01-2027FMPDO | [Entretien du jardin de la Faculté de Médecine de Pharmacie et de Médecine Dentaire d’Oujda du 06/01/2027 Au 31/12/2027.](2027-01-04_01-2027FMPDO_438900.md) | FACULTE DE MEDECINE ET DE PHARMACIE OUJDA | OUJDA-ANGAD |
 | 10/01/2027 11:00 | 80/2026 | [Travaux d'aménagement des espaces verts au niveau de la Province d'Assa Zag.](2027-01-10_80-2026_429122.md) | GOUVERNEUR DE LA PROVINCE D'ASSA-ZAG | ASSA-ZAG |
 
 ## Clôturés (89)
